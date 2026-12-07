@@ -1,98 +1,113 @@
 ---
 title: About
+heading: About the Index
+kicker: UP Film Institute Film Archives & Library
+lede: A bibliographic index to the film periodicals held by the UPFI Film Archives & Library, compiled according to the indexing standards of the International Federation of Film Archives (FIAF).
 layout: about
 permalink: /about.html
-# include CollectionBuilder info at bottom
 credits: true
-# Edit the markdown on in this file to describe your collection
-# Look in _includes/feature for options to easily add features to the page
 ---
+{% assign st = site.data['index-stats'] %}
 
-{% include feature/jumbotron.html objectid="s.wsj.net/public/resources/images/BN-HI237_WORKFA_M_20150310105119.jpg" %}
+## The index
 
-{% include feature/nav-menu.html sections="About the Collection" %}
+The UPFI Film Periodical Index describes the contents of the film magazines, journals and newsletters in the collections of the UP Film Institute (UPFI) Film Archives & Library, University of the Philippines Diliman. Each issue is catalogued as a whole, and each article in it is described in its own record. An article record gives the source issue and pages, the author, the title as printed, the type of article, an abstract where one has been written, and index headings for the people, organisations, films and subjects it discusses.
 
-## About the Film Periodical Collection
+The index is meant for students, researchers and anyone tracing what was written about a film, a filmmaker or a film culture, and where it was published. It points to the printed issues held at UPFI. The full text of the articles is not reproduced here.
 
-The Film Periodical Collection of the UPFI Film Archive & Library comprises a diverse range of local and international magazines, journals, and newsletters focused on cinema, media, and visual culture. Collected through subscriptions, donations, and academic exchanges, the collection includes both mainstream and scholarly publications that document the evolving discourse on film aesthetics, criticism, industry practices, and cultural movements.
+## The collections
 
-This collection serves as a vital resource for students, researchers, and film enthusiasts, offering insights into historical and contemporary perspectives on cinema. It reflects the plural and dynamic landscape of film culture in the Philippines and across the globe.
+The UPFI Film Archives & Library holds three periodical collections.
 
-Currently, the UPFI Film Archive and Library maintains three distinct periodical collections:
+**Teddy Co Film Periodical Collection.** Film periodicals from the estate of the late Teddy Co, film historian, curator and archivist, donated to UPFI in December 2024. They reflect his long engagement with Southeast Asian and world cinema and include many rare and hard-to-find titles. All issues catalogued in the index so far come from this collection.
 
-### Teddy Co Film Periodical Collection
-This collection contains film periodicals donated from the estate of the late Teddy Co, noted film historian, curator, and archivist. The materials reflect his deep engagement with Southeast Asian and World cinema. The collection was formally donated to the UPFI in December 2024 and offers a unique, personal archive of rare and historical film publications.
+**UPFI Film Periodical Collection.** The Institute's core collection of film magazines and academic journals, built up over many years, with titles such as *Sight & Sound*, *Film Comment* and *Cinema Scope*.
 
-### UPFI Film Periodical Collection
-This is the Institute’s core periodical collection, composed of scholarly film magazines and academic journals accumulated over the years. It includes titles such as Sight & Sound, Film Comment, and Cinema Scope, among others, serving as a key research tool for cinema studies in the Philippines.
+**UPFI News Clippings.** Newspaper and magazine clippings on film, gathered since the UPFI Film Center was established in 1976. They chart Philippine cinema as reported in the mainstream and alternative press.
 
-### UPFI News Clippings
-An extensive archive of newspaper and magazine clippings, this collection is the result of active documentation of film-related news, articles, and features from the establishment of the UPFI Film Center in 1976 to the present. It provides a chronological view of Philippine cinema’s development as seen through mainstream and alternative press coverage.
+## Scope and coverage
 
-## Access Policy for UPFI Film Periodicals
+The periodical holdings number around 1,200 volumes. Cataloguing began with the Teddy Co Collection. The index now covers {{ st.issues_fmt }} issues of {{ st.magazines_fmt }} titles, published between {{ st.year_from }} and {{ st.year_to }}, and {{ st.articles_fmt }} article records.
 
-### Who Can Access
-* UPFI / UP System students, faculty, and staff: full reading room access.
-* Alumni, external researchers, and the public: access may be approved on a case-by-case basis.
+Indexing is done in two passes. First every article in an issue is recorded with its source, pages, author, title and type. Index headings and abstracts are then added issue by issue. So far {{ st.articles_with_headings_fmt }} articles have index headings and {{ st.articles_with_abstracts_fmt }} have abstracts. Search and browse by heading will grow as this work continues.
 
-### Where & How
-* All periodicals are for reading room use only.
-* Borrowing or removal from the Archives is not allowed.
+## Indexing standards
 
-### Handling Guidelines
-* Use pencils only; no pens, markers, or sticky notes.
-* Gloves may be required for fragile issues.
-* No food, drink, or smoking in the reading room.
+Records follow the FIAF *P.I.P. Indexing Rules* of the International Index to Film Periodicals and the *FIAFCat Procedures*. Headings are taken from FIAF's controlled vocabularies:
 
-### Supervision & Requests
-* Rare or fragile periodicals may require staff supervision.
-* Users are encouraged to request periodicals in advance.
+<dl class="about-defs">
+<dt>Subject headings</dt><dd>FIAF General Subject Headings (for example, <span class="sc">Censorship</span> or <span class="sc">1950s in films</span>). Terms not used are referred to the preferred heading, so a search for <em>Fifties in films</em> leads to <span class="sc">1950s in films</span>.</dd>
+<dt>Film description</dt><dd>Film title with country, director and year, as in <span class="sc">Cape Fear</span> (US, Martin Scorsese, 1991). Countries use FIAF's two-letter codes, which are not the ISO codes (JA is Japan, SP Spain).</dd>
+<dt>Biographical</dt><dd>Persons discussed in the article, in the form <span class="sc">Surname, Forename</span>.</dd>
+<dt>Corporate name</dt><dd>Studios, festivals, archives and other organisations, from the FIAF list of corporate names.</dd>
+<dt>Nature of the article</dt><dd>The FIAF article types, such as review, interview or filmography, and what the article contains, such as illustrations or a bibliography.</dd>
+</dl>
 
-### Copying / Reproduction
-* Photocopying or scanning requires staff approval.
-* Some fragile or restricted issues may not be reproduced.
+**Local practice.** FIAF allows short reviews to be grouped, up to six in one entry. UPFI indexes each short review as a separate record, so that every film reviewed can be found on its own. New headings proposed by indexers are marked for checking before they are added to the authority lists.
 
-## STEP-BY-STEP Procedure for Accessing Film Periodicals
+## Using the index
 
-### 1. Identify the Periodical
-* Visit: UPFI Film Periodical Index (https://periodicals.vercel.app/)
-* Search: Use the search bar to find specific titles, subjects, or keywords.
-Note: Record the title, issue, and location (e.g., "Teddy co periodical collection section").
+- **[Search]({{ '/search.html' | relative_url }})** looks through titles, authors, abstracts and headings, including referred terms.
+- **[Browse]({{ '/browse.html' | relative_url }})** filters articles by magazine, year, type of article and heading.
+- **[Magazines]({{ '/magazines/' | relative_url }})** lists every title with its catalogued issues and covers. Each issue page shows its contents.
+- The **index tag** pages list every [subject]({{ '/subjects.html' | relative_url }}), [film personality]({{ '/biographical.html' | relative_url }}), [organisation]({{ '/corporate.html' | relative_url }}) and [film title]({{ '/titles.html' | relative_url }}) used so far.
 
-### 2. Submit an Access Request
-* Complete: Fill out the Access Request Form <insert link> with the periodical details and your research purpose.
-* Submit: Send the form to the UPFI Film Archives & Library at least 2 working days in advance.
+## Citing
 
-### 3. Visit the Reading Room
-* Location: The UPFI Film Archives and Library is located at the 2F Ishmael Bernal Gallery, UPFI Film Center, Osmeña Road, UP Diliman, Quezon City.
-* Bring: A valid UP ID or government-issued ID.
-* Check-in: Report to the reading room staff upon arrival.
-* Library hours: Monday to Friday: 8AM to 5PM. 
+Each article page gives a citation in Chicago note style, for example:
 
-### 4. Access Materials On-Site
-* Use: All periodicals must be read on-site; borrowing is not permitted.
-* Handle: Follow handling guidelines provided by staff to ensure preservation.
+<p class="about-cite">Lee Server, “<em>Naked Killer</em> (1992) and <em>Naked Killer 2</em> (1993) (Raped by an Angel),” <em>Asian Trash Cinema</em> 1, no. 5 (1994): 15–17.</p>
 
-### 5. Copying/Reproduction
-* Request: Obtain prior approval from staff for any copying or reproduction.
-* Restrictions: Some materials may not be available for reproduction due to preservation concerns.
+Replace the page placeholder on the article page with the pages you consulted. To cite the index itself:
 
-## About the Indexing Progress
+<p class="about-cite">UP Film Institute Film Archives &amp; Library. <em>UPFI Film Periodical Index</em>. Quezon City: University of the Philippines Film Institute, {{ site.time | date: "%Y" }}. <a href="{{ '/' | absolute_url }}">{{ '/' | absolute_url }}</a>.</p>
 
-The periodical collection currently holds around 1200+ volumes of magazines. As of now, the progress is as follows: 
+## Access and visits
 
-#### Teddy Co Collection
+The periodicals are for reading-room use only and cannot be borrowed.
 
-No. of Magazines = 769 volumes;
+<div class="about-cols">
+<div markdown="1">
 
-No. of Magazines Volumes Cataloged = 8 [issues](https://periodicals.vercel.app/browse.html#Issue%20Record)  ;
+### Who may use them
 
-No. of Magazines Volumes Indexed = 3 issues (Percent Completion = 0.39%) (as of August 19, 2025)
-   * [UPFI-PER-2025-00001 - Cinemaya: The Asian Film Quarterly, 2003, 59, no. 1 [Issue]](https://periodicals.vercel.app/browse.html#Cinemaya%3A%20The%20Asian%20Film%20Quarterly%2C%20Vol.%2059%2C%20no.%201%20(Summer%202003))
-   * [UPFI-PER-2025-00002 - Asian Trash Cinema, Vol. 1, no. 5 (1994)](https://periodicals.vercel.app/browse.html#Asian%20Trash%20Cinema%2C%20Vol.%201%2C%20no.%205%20(1994))
-   * [UPFI-PER-2025-00003 - Cinemaya: The Asian Film Quarterly, Vol. 38, no. 1 (Autumn 1997)](https://periodicals.vercel.app/browse.html#Cinemaya%3A%20The%20Asian%20Film%20Quarterly%2C%20Vol.%2038%2C%20no.%201%20(Autumn%201997))
+- Students, faculty and staff of UPFI and the UP System have full reading-room access.
+- Alumni, outside researchers and members of the public may be admitted case by case.
 
+### Handling
 
+- Use pencils only: no pens, markers or sticky notes.
+- Gloves may be required for fragile issues.
+- No food, drink or smoking in the reading room.
+- Rare or fragile issues may be consulted only under staff supervision.
+- Photocopying and scanning need staff approval, and some issues cannot be copied.
 
-<!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
+</div>
+<div markdown="1">
 
+### Requesting a visit
+
+1. **Find the issue.** Note the title, issue and collection shown in the index.
+2. **Send an access request** at least two working days ahead, with the periodical details and your research purpose. <span class="todo">To add: link to the access request form</span>
+3. **Visit the reading room.** Bring a UP ID or a government-issued ID and check in with the staff.
+
+### Where and when
+
+UPFI Film Archives & Library<br>
+2F Ishmael Bernal Gallery, UPFI Film Center<br>
+Osmeña Road, UP Diliman, Quezon City
+
+Monday to Friday, 8 AM to 5 PM
+
+<span class="todo">To add: contact email or phone</span>
+
+</div>
+</div>
+
+## Credits
+
+**Indexing.** A. Mendizabal (indexing and checking), A. Aquino and K. C. Rodrin. Each record's history shows who created and checked it. <span class="todo">To add: project lead or supervising archivist, and any other contributors</span>
+
+**Collection.** The Teddy Co Collection was donated to UPFI by the estate of Teddy Co in December 2024.
+
+**Standards.** Indexing follows the rules of the International Federation of Film Archives (FIAF) and uses its subject and corporate-name headings.

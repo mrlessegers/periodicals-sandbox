@@ -77,7 +77,30 @@ def main():
         w = csv.DictWriter(fh, fieldnames=SITE_COLS, extrasaction="ignore")
         w.writeheader()
         w.writerows(out)
+    write_stats(issues, articles)
     print(f"wrote {len(out)} records ({len(issues)} issues, {len(articles)} articles) to {OUT.relative_to(ROOT)}")
+
+
+def write_stats(issues, articles):
+    """Figures for the About page: _data/index-stats.json."""
+    import json
+    import re
+    years = [int(m.group()) for i in issues for m in [re.search(r"\d{4}", i.get("date") or "")] if m]
+    headed = [a for a in articles if any(a.get(f) for f in (
+        "subject", "biographical_heading", "corporate_name_heading", "film_description_heading", "TV_description_heading"))]
+    stats = {
+        "magazines": len({i["periodical_name"] for i in issues}),
+        "issues": len(issues),
+        "articles": len(articles),
+        "articles_with_headings": len(headed),
+        "articles_with_abstracts": sum(1 for a in articles if a.get("abstract")),
+        "issues_with_covers": sum(1 for i in issues if i.get("filename")),
+        "year_from": min(years) if years else None,
+        "year_to": max(years) if years else None,
+    }
+    for k in ("magazines", "issues", "articles", "articles_with_headings", "articles_with_abstracts"):
+        stats[k + "_fmt"] = f"{stats[k]:,}"
+    (ROOT / "_data" / "index-stats.json").write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
