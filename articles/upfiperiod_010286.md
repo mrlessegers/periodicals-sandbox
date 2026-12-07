@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Knock me up, knock me down: image of pregnancy in Hollywood films."
+title_html: "Knock me up, knock me down: image of pregnancy in Hollywood films."
+permalink: "/articles/upfiperiod_010286.html"
+objectid: "upfiperiod_010286"
+article_identifier: "UPFI-TCC-PER-00152.145"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Lucca, Violet", "first_last": "Violet Lucca", "last": "Lucca", "first": "Violet", "initials": "V."}]
+pages: "p. 79 (1 p)"
+page_range: "79"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00152"
+issue_label: "Vol. 49, no. 1 (Jan-Feb 2013)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00152.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2013"
+link_external: ""
+position: 145
+issue_total: 146
+nearby: [{"id": "upfiperiod_010283", "title": "Readings - Original cinema: where it all began (and who paid for it).", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010284", "title": "In brief - I do and I don't: a history of marriage in the movies.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010285", "title": "In brief - Screen Jesus: portrayals of Christ in television and film.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010286", "title": "Knock me up, knock me down: image of pregnancy in Hollywood films.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010287", "title": "Closing shots - The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010285", "title": "In brief - Screen Jesus: portrayals of Christ in television and film."}
+next: {"id": "upfiperiod_010287", "title": "Closing shots - The Film Society of Lincoln Center special events."}
+citations: {"chicago": "Violet Lucca, “Knock me up, knock me down: image of pregnancy in Hollywood films,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 79.", "mla": "Lucca, Violet. “Knock me up, knock me down: image of pregnancy in Hollywood films.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 79.", "apa": "Lucca, V. (2013, Jan-Feb). Knock me up, knock me down: image of pregnancy in Hollywood films. <em>Film Comment</em>, <em>49</em>(1), 79."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-28 (Entry Created; A. Mendizabal)"
+---

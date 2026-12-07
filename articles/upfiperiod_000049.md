@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Deadly Friend."
+title_html: "<em>Deadly Friend.</em>"
+permalink: "/articles/upfiperiod_000049.html"
+objectid: "upfiperiod_000049"
+article_identifier: "UPFI-TCC-PER-00002.028"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Shusett, Gary", "first_last": "Gary Shusett", "last": "Shusett", "first": "Gary", "initials": "G."}]
+pages: "pp. 41, 59 (2 p)"
+page_range: "41, 59"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.022.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00002"
+issue_label: "Vol. 17, no. 2 (Mar 1987)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00010.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1987"
+link_external: ""
+position: 28
+issue_total: 60
+nearby: [{"id": "upfiperiod_000046", "title": "The Makeup of <em>Star Trek</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_000047", "title": "<em>Trick or Treat.</em>", "pages": "pp. 40, 59 (2 p)", "here": false}, {"id": "upfiperiod_000048", "title": "Kevin Yagher on the makeup for <em>Trick or Treat.</em>", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_000049", "title": "<em>Deadly Friend.</em>", "pages": "pp. 41, 59 (2 p)", "here": true}, {"id": "upfiperiod_000050", "title": "Shooting the live-action flight scens for <em>The Boy Who Could Fly</em>.", "pages": "pp. 42, 58 (2 p)", "here": false}, {"id": "upfiperiod_000051", "title": "<em>The Boy Wo Could Fly.</em>", "pages": "pp. 43, 56 (2 p)", "here": false}, {"id": "upfiperiod_000052", "title": "<em>Demons.</em>", "pages": "pp. 44, 54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_000048", "title": "Kevin Yagher on the makeup for <em>Trick or Treat.</em>"}
+next: {"id": "upfiperiod_000050", "title": "Shooting the live-action flight scens for <em>The Boy Who Could Fly</em>."}
+citations: {"chicago": "Gary Shusett, “<em>Deadly Friend.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 41, 59.", "mla": "Shusett, Gary. “<em>Deadly Friend.</em>.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 41, 59.", "apa": "Shusett, G. (1987, Mar). Deadly Friend.. <em>Cinefantastique</em>, <em>17</em>(2), 41, 59."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2025-10-17 (Entry Created; A. Mendizabal)"
+---

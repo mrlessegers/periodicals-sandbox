@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "The Dark Horse - Robinson Devor on Zoo."
+title_html: "The Dark Horse - Robinson Devor on Zoo."
+permalink: "/articles/upfiperiod_002219.html"
+objectid: "upfiperiod_002219"
+article_identifier: "UPFI-TCC-PER-00054.007"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Nelson, Rob", "first_last": "Rob Nelson", "last": "Nelson", "first": "Rob", "initials": "R."}]
+pages: "pp. 34-37 (4 p)"
+page_range: "34–37"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinema Scope"
+magazine_slug: "cinema-scope"
+issue_id: "UPFI-TCC-PER-00054"
+issue_label: "no. 30 (Spring 2007)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%20Covers/UPFI-PER-2025-00055.jpg?raw=true"
+issue_publisher: "Mark Peranson"
+issue_year: "2007"
+link_external: ""
+position: 7
+issue_total: 21
+nearby: [{"id": "upfiperiod_002216", "title": "Inside/Out: A Modest Proposal Concerning William A. Wellman.", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_002217", "title": "A Relay Race of the Weak - Bong Joon-ho's <em>The Host</em>.", "pages": "pp. 26-29 (4 p)", "here": false}, {"id": "upfiperiod_002218", "title": "Phil Solomon Visits San Andreas and Escapes, Not Unscathed - Notes on Two Recent Works.", "pages": "pp. 30-33 (4 p)", "here": false}, {"id": "upfiperiod_002219", "title": "The Dark Horse - Robinson Devor on Zoo.", "pages": "pp. 34-37 (4 p)", "here": true}, {"id": "upfiperiod_002220", "title": "From Sundance to Berlin - More Films About Buildings and Fools.", "pages": "pp. 38-42 (5 p)", "here": false}, {"id": "upfiperiod_002221", "title": "Bullet Boy - Jason Kohn and Manda Bala (Send a Bullet).", "pages": "pp. 43-47 (5 p)", "here": false}, {"id": "upfiperiod_002222", "title": "Sundance - Fall From Grace.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002218", "title": "Phil Solomon Visits San Andreas and Escapes, Not Unscathed - Notes on Two Recent Works."}
+next: {"id": "upfiperiod_002220", "title": "From Sundance to Berlin - More Films About Buildings and Fools."}
+citations: {"chicago": "Rob Nelson, “The Dark Horse - Robinson Devor on Zoo,” <em>Cinema Scope</em> no. 30 (Spring 2007): 34–37.", "mla": "Nelson, Rob. “The Dark Horse - Robinson Devor on Zoo.” <em>Cinema Scope</em>, no. 30, Spring 2007, pp. 34–37.", "apa": "Nelson, R. (2007, Spring). The Dark Horse - Robinson Devor on Zoo. <em>Cinema Scope</em>(30), 34–37."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-02-11 (Entry Created; K.C. Rodrin); 2026-02-12 (Entry Checked; A. Mendizabal)"
+---

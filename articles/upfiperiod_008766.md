@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Me, myself, and him."
+title_html: "Me, myself, and him."
+permalink: "/articles/upfiperiod_008766.html"
+objectid: "upfiperiod_008766"
+article_identifier: "UPFI-TCC-PER-00127.031"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Thompson, David", "first_last": "David Thompson", "last": "Thompson", "first": "David", "initials": "D."}]
+pages: "pp. 38-40 (3 p)"
+page_range: "38–40"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00127"
+issue_label: "Vol. 24, no. 4 (Apr 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00127.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2014"
+link_external: ""
+position: 31
+issue_total: 104
+nearby: [{"id": "upfiperiod_008763", "title": "Between the walls.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_008764", "title": "Age of innocence.", "pages": "pp. 33-36 (4 p)", "here": false}, {"id": "upfiperiod_008765", "title": "Songs of freedom.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_008766", "title": "Me, myself, and him.", "pages": "pp. 38-40 (3 p)", "here": true}, {"id": "upfiperiod_008767", "title": "The interview - Jeremy Thomas part 1 the making of a super-producer.", "pages": "pp. 42-46 (5 p)", "here": false}, {"id": "upfiperiod_008768", "title": "Wide angle - Create your own truth.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_008769", "title": "Wide angle -  American refugees.", "pages": "p. 51 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008765", "title": "Songs of freedom."}
+next: {"id": "upfiperiod_008767", "title": "The interview - Jeremy Thomas part 1 the making of a super-producer."}
+citations: {"chicago": "David Thompson, “Me, myself, and him,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 38–40.", "mla": "Thompson, David. “Me, myself, and him.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, pp. 38–40.", "apa": "Thompson, D. (2014, Apr). Me, myself, and him. <em>Sight and Sound</em>, <em>24</em>(4), 38–40."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-27 (Entry Created; K. Rodrin); 2026-10-21 (Entry Checked; A. Mendizabal)"
+---

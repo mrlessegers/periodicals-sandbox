@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - The cove."
+title_html: "Reviews - The cove."
+permalink: "/articles/upfiperiod_008680.html"
+objectid: "upfiperiod_008680"
+article_identifier: "UPFI-TCC-PER-00126.040"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Taylor, Matthew", "first_last": "Matthew Taylor", "last": "Taylor", "first": "Matthew", "initials": "M."}]
+pages: "p. 53 (1 p)"
+page_range: "53"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00126"
+issue_label: "Vol. 19, no. 11 (Nov 2009)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00126.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2009"
+link_external: ""
+position: 40
+issue_total: 94
+nearby: [{"id": "upfiperiod_008677", "title": "Reviews - Baabarr.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008678", "title": "Reviews - Beyond a Reasonable Doubt.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008679", "title": "Reviews - Colin.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008680", "title": "Reviews - The cove.", "pages": "p. 53 (1 p)", "here": true}, {"id": "upfiperiod_008681", "title": "Reviews - Dead man running.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008682", "title": "Reviews - Died young stayed pretty.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_008683", "title": "Reviews - District 13 Ultimatum.", "pages": "pp. 55-56 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008679", "title": "Reviews - Colin."}
+next: {"id": "upfiperiod_008681", "title": "Reviews - Dead man running."}
+citations: {"chicago": "Matthew Taylor, “Reviews - The cove,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 53.", "mla": "Taylor, Matthew. “Reviews - The cove.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 53.", "apa": "Taylor, M. (2009, Nov). Reviews - The cove. <em>Sight and Sound</em>, <em>19</em>(11), 53."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-26 (Entry Created; K. Rodrin); 2026-10-15 (Entry Checked; A. Mendizabal)"
+---

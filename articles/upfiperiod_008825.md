@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Play it cool."
+title_html: "Reviews - Play it cool."
+permalink: "/articles/upfiperiod_008825.html"
+objectid: "upfiperiod_008825"
+article_identifier: "UPFI-TCC-PER-00127.090"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Pratt, Vic", "first_last": "Vic Pratt", "last": "Pratt", "first": "Vic", "initials": "V."}]
+pages: "p. 99 (1 p)"
+page_range: "99"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00127"
+issue_label: "Vol. 24, no. 4 (Apr 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00127.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2014"
+link_external: ""
+position: 90
+issue_total: 104
+nearby: [{"id": "upfiperiod_008822", "title": "Reviews - Appointment with death: the killers.", "pages": "p. 97 (1 p)", "here": false}, {"id": "upfiperiod_008823", "title": "Reviews - Films by Radley Metzger.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_008824", "title": "Reviews - Mouchette.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_008825", "title": "Reviews - Play it cool.", "pages": "p. 99 (1 p)", "here": true}, {"id": "upfiperiod_008826", "title": "Reviews - The poirot collection.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008827", "title": "Reviews - The Agatha Christine collection.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008828", "title": "Reviews - Bates Motel - season 1.", "pages": "p. 100 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008824", "title": "Reviews - Mouchette."}
+next: {"id": "upfiperiod_008826", "title": "Reviews - The poirot collection."}
+citations: {"chicago": "Vic Pratt, “Reviews - Play it cool,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 99.", "mla": "Pratt, Vic. “Reviews - Play it cool.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 99.", "apa": "Pratt, V. (2014, Apr). Reviews - Play it cool. <em>Sight and Sound</em>, <em>24</em>(4), 99."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-27 (Entry Created; K. Rodrin); 2026-10-21 (Entry Checked; A. Mendizabal)"
+---

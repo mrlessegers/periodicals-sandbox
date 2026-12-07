@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Delta."
+title_html: "Reviews - Delta."
+permalink: "/articles/upfiperiod_008714.html"
+objectid: "upfiperiod_008714"
+article_identifier: "UPFI-TCC-PER-00126.074"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Stables, Kate", "first_last": "Kate Stables", "last": "Stables", "first": "Kate", "initials": "K."}]
+pages: "p. 85 (1 p)"
+page_range: "85"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00126"
+issue_label: "Vol. 19, no. 11 (Nov 2009)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00126.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2009"
+link_external: ""
+position: 74
+issue_total: 94
+nearby: [{"id": "upfiperiod_008711", "title": "Close-up - England expects: that Hamilton woman; Alexander Korda's private lies.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008712", "title": "Reviews - All the right noises.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008713", "title": "Reviews - Butterfly kiss.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008714", "title": "Reviews - Delta.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008715", "title": "Reviews - Diaries notes and sketches (aka Walden).", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008716", "title": "Reviews - Diary for my children.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008717", "title": "Reviews - Gervaise.", "pages": "p. 86 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008713", "title": "Reviews - Butterfly kiss."}
+next: {"id": "upfiperiod_008715", "title": "Reviews - Diaries notes and sketches (aka Walden)."}
+citations: {"chicago": "Kate Stables, “Reviews - Delta,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 85.", "mla": "Stables, Kate. “Reviews - Delta.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 85.", "apa": "Stables, K. (2009, Nov). Reviews - Delta. <em>Sight and Sound</em>, <em>19</em>(11), 85."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-26 (Entry Created; K. Rodrin); 2026-10-15 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "We are the Best!"
+title_html: "<em>We are the Best!</em>"
+permalink: "/articles/upfiperiod_002301.html"
+objectid: "upfiperiod_002301"
+article_identifier: "UPFI-TCC-PER-00057.017"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Anderson, Jason", "first_last": "Jason Anderson", "last": "Anderson", "first": "Jason", "initials": "J."}]
+pages: "pp. 54-55 (2 p)"
+page_range: "54–55"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinema Scope"
+magazine_slug: "cinema-scope"
+issue_id: "UPFI-TCC-PER-00057"
+issue_label: "no. 57 (Winter 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%20Covers/UPFI-PER-2025-00058.jpg?raw=true"
+issue_publisher: "Mark Peranson"
+issue_year: "2014"
+link_external: ""
+position: 17
+issue_total: 26
+nearby: [{"id": "upfiperiod_002298", "title": "<em>Mouton.</em>", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002299", "title": "<em>Redemption.</em>", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_002300", "title": "<em>Rhymes for Young Ghouls.</em>", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002301", "title": "<em>We are the Best!</em>", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_002302", "title": "<em>The Wind Rises</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002303", "title": "<em>Why Don't You Play Hell?</em>", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002304", "title": "Yes and/or No.", "pages": "pp. 60-66 (7 p)", "here": false}]
+prev: {"id": "upfiperiod_002300", "title": "<em>Rhymes for Young Ghouls.</em>"}
+next: {"id": "upfiperiod_002302", "title": "<em>The Wind Rises</em>."}
+citations: {"chicago": "Jason Anderson, “<em>We are the Best!</em>,” <em>Cinema Scope</em> no. 57 (Winter 2014): 54–55.", "mla": "Anderson, Jason. “<em>We are the Best!</em>.” <em>Cinema Scope</em>, no. 57, Winter 2014, pp. 54–55.", "apa": "Anderson, J. (2014, Winter). We are the Best!. <em>Cinema Scope</em>(57), 54–55."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-02-25 (Entry Created; K.C. Rodrin); 2026-02-26 (Entry Checked; A. Mendizabal)"
+---

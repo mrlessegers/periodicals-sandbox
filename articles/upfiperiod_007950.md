@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Television - Trespassers to be prosecuted."
+title_html: "Television - Trespassers to be prosecuted."
+permalink: "/articles/upfiperiod_007950.html"
+objectid: "upfiperiod_007950"
+article_identifier: "UPFI-TCC-PER-00119.016"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Cathode, Ray", "first_last": "Ray Cathode", "last": "Cathode", "first": "Ray", "initials": "R."}]
+pages: "p. 32 (2 p)"
+page_range: "32"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00119"
+issue_label: "Vol. 8, no. 4 (Apr 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00119.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 16
+issue_total: 97
+nearby: [{"id": "upfiperiod_007947", "title": "Sight and sound a-z of cinema - w : war.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_007948", "title": "Television - BBC serials loses its place at the table.", "pages": "p. 32 (2 p)", "here": false}, {"id": "upfiperiod_007949", "title": "Television - TV's top 100.", "pages": "p. 32 (2 p)", "here": false}, {"id": "upfiperiod_007950", "title": "Television - Trespassers to be prosecuted.", "pages": "p. 32 (2 p)", "here": true}, {"id": "upfiperiod_007951", "title": "Television - C4: back to basics.", "pages": "p. 32 (2 p)", "here": false}, {"id": "upfiperiod_007952", "title": "Docusoap: truth or dare?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007953", "title": "Reviews - Bodily fluids - the river/heliu.", "pages": "pp. 34-35 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007949", "title": "Television - TV's top 100."}
+next: {"id": "upfiperiod_007951", "title": "Television - C4: back to basics."}
+citations: {"chicago": "Ray Cathode, “Television - Trespassers to be prosecuted,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 32.", "mla": "Cathode, Ray. “Television - Trespassers to be prosecuted.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 32.", "apa": "Cathode, R. (1998, Apr). Television - Trespassers to be prosecuted. <em>Sight and Sound</em>, <em>8</em>(4), 32."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-17 (Entry Created; A. Mendizabal)"
+---

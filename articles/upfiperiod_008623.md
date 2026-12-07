@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Nobody knows."
+title_html: "Reviews - Nobody knows."
+permalink: "/articles/upfiperiod_008623.html"
+objectid: "upfiperiod_008623"
+article_identifier: "UPFI-TCC-PER-00125.075"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Stables, Kate", "first_last": "Kate Stables", "last": "Stables", "first": "Kate", "initials": "K."}]
+pages: "p. 85 (1 p)"
+page_range: "85"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00125"
+issue_label: "Vol. 15, no. 6 (June 2005)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00125.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2005"
+link_external: ""
+position: 75
+issue_total: 91
+nearby: [{"id": "upfiperiod_008620", "title": "Reviews - The iron giant.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_008621", "title": "Reviews - Johnny Guitar.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008622", "title": "Reviews - Mahler.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008623", "title": "Reviews - Nobody knows.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008624", "title": "Reviews - One from the heart.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008625", "title": "Reviews - The ascent of man.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008626", "title": "Reviews - Day of the triffids.", "pages": "p. 85 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008622", "title": "Reviews - Mahler."}
+next: {"id": "upfiperiod_008624", "title": "Reviews - One from the heart."}
+citations: {"chicago": "Kate Stables, “Reviews - Nobody knows,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 85.", "mla": "Stables, Kate. “Reviews - Nobody knows.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 85.", "apa": "Stables, K. (2005, June). Reviews - Nobody knows. <em>Sight and Sound</em>, <em>15</em>(6), 85."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-24 (Entry Created; K. Rodrin); 2026-10-15 (Entry Checked; A. Mendizabal)"
+---

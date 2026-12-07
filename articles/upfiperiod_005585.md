@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Books - Wales and Cinema: The First 100 Years."
+title_html: "Books - Wales and Cinema: The First 100 Years."
+permalink: "/articles/upfiperiod_005585.html"
+objectid: "upfiperiod_005585"
+article_identifier: "UPFI-TCC-PER-00098.063"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Christie, Ian", "first_last": "Ian Christie", "last": "Christie", "first": "Ian", "initials": "I."}, {"name": "Felperin, Leslie", "first_last": "Leslie Felperin", "last": "Felperin", "first": "Leslie", "initials": "L."}, {"name": "Roddick, Nick", "first_last": "Nick Roddick", "last": "Roddick", "first": "Nick", "initials": "N."}]
+pages: "p. 35 (1 p)"
+page_range: "35"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00098"
+issue_label: "Vol. 5, no. 8 (Aug 1995)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00098.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1995"
+link_external: ""
+position: 63
+issue_total: 147
+nearby: [{"id": "upfiperiod_005582", "title": "Books - Freedom of the Press Throughout the World: 1995 Report.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005583", "title": "Books - The MAP-TV Guide to FIlm and Television Collections in Europe.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005584", "title": "Books - A Political Companion to American Film.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005585", "title": "Books - Wales and Cinema: The First 100 Years.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005586", "title": "Obsession - The Shock of the old.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005587", "title": "Review - Asterix Conquers America (Asterix in Amerika).", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_005588", "title": "Review - Barnabo of the Mountains (Barnabo delle Montagne).", "pages": "p. 39 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005584", "title": "Books - A Political Companion to American Film."}
+next: {"id": "upfiperiod_005586", "title": "Obsession - The Shock of the old."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Wales and Cinema: The First 100 Years,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books - Wales and Cinema: The First 100 Years.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Wales and Cinema: The First 100 Years. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-11 (Entry Created; A. Mendizabal)"
+---

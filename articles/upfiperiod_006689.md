@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - The Stendhal Syndrome."
+title_html: "Video - <em>The Stendhal Syndrome</em>."
+permalink: "/articles/upfiperiod_006689.html"
+objectid: "upfiperiod_006689"
+article_identifier: "UPFI-TCC-PER-00107.061"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 60 (1 p)"
+page_range: "60"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00107"
+issue_label: "Vol. 7, no. 4 (Apr 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00107.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1997"
+link_external: ""
+position: 61
+issue_total: 97
+nearby: [{"id": "upfiperiod_006686", "title": "Video - <em>Orbit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006687", "title": "Video - <em>Rattled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006688", "title": "Video - <em>Spill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006689", "title": "Video - <em>The Stendhal Syndrome</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006690", "title": "Private View - Looking back...", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006691", "title": "Video - <em>To Sir With Love 2</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006692", "title": "Video - <em>The Basketball Diaries</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006688", "title": "Video - <em>Spill</em>."}
+next: {"id": "upfiperiod_006690", "title": "Private View - Looking back..."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Stendhal Syndrome</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Stendhal Syndrome</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - The Stendhal Syndrome. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-03-19 (Entry Created; A. Mendizabal)"
+---

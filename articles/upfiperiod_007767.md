@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - The devil's own."
+title_html: "Video - The devil's own."
+permalink: "/articles/upfiperiod_007767.html"
+objectid: "upfiperiod_007767"
+article_identifier: "UPFI-TCC-PER-00117.083"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 60 (1 p)"
+page_range: "60"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00117"
+issue_label: "Vol. 8, no. 2 (Feb 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00117.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 83
+issue_total: 129
+nearby: [{"id": "upfiperiod_007764", "title": "Video - Big night.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007765", "title": "Video - Crying freeman.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007766", "title": "Video - Dangerous ground.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007767", "title": "Video - The devil's own.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007768", "title": "Video - Entertaining angels the Dorothy Day story.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007769", "title": "Video - The fifth element/ le cinquieme element.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007770", "title": "Video - High school high.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007766", "title": "Video - Dangerous ground."}
+next: {"id": "upfiperiod_007768", "title": "Video - Entertaining angels the Dorothy Day story."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The devil's own,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The devil's own.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - The devil's own. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-16 (Entry Created; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Wide angle - Create your own truth."
+title_html: "Wide angle - Create your own truth."
+permalink: "/articles/upfiperiod_008768.html"
+objectid: "upfiperiod_008768"
+article_identifier: "UPFI-TCC-PER-00127.033"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Anderson, Jason", "first_last": "Jason Anderson", "last": "Anderson", "first": "Jason", "initials": "J."}]
+pages: "pp. 48-49 (2 p)"
+page_range: "48–49"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00127"
+issue_label: "Vol. 24, no. 4 (Apr 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00127.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2014"
+link_external: ""
+position: 33
+issue_total: 104
+nearby: [{"id": "upfiperiod_008765", "title": "Songs of freedom.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_008766", "title": "Me, myself, and him.", "pages": "pp. 38-40 (3 p)", "here": false}, {"id": "upfiperiod_008767", "title": "The interview - Jeremy Thomas part 1 the making of a super-producer.", "pages": "pp. 42-46 (5 p)", "here": false}, {"id": "upfiperiod_008768", "title": "Wide angle - Create your own truth.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_008769", "title": "Wide angle -  American refugees.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008770", "title": "Wide angle -  How to write a film on a piano.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008771", "title": "Wide angle -  The world of silent cinema.", "pages": "p. 53 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008767", "title": "The interview - Jeremy Thomas part 1 the making of a super-producer."}
+next: {"id": "upfiperiod_008769", "title": "Wide angle -  American refugees."}
+citations: {"chicago": "Jason Anderson, “Wide angle - Create your own truth,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 48–49.", "mla": "Anderson, Jason. “Wide angle - Create your own truth.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, pp. 48–49.", "apa": "Anderson, J. (2014, Apr). Wide angle - Create your own truth. <em>Sight and Sound</em>, <em>24</em>(4), 48–49."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-27 (Entry Created; K. Rodrin); 2026-10-21 (Entry Checked; A. Mendizabal)"
+---

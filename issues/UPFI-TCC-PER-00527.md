@@ -16,6 +16,9 @@ pages: ""
 cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00527.jpg?raw=true"
 link_external: ""
 availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 prev: {"id": "UPFI-TCC-PER-00526", "label": "Vol. 18, no. 94 (Summer 2011)"}
 next: {"id": "UPFI-TCC-PER-00528", "label": "Vol. 19, no. 100 (Summer/Early Fall 2012)"}
 articles: []

@@ -16,6 +16,9 @@ pages: ""
 cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Res%20Covers/UPFI-PER-2025-00335.jpg?raw=true"
 link_external: ""
 availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 prev: {"id": "UPFI-TCC-PER-00334", "label": "Vol. 7, no. 4 (July-Aug 2004)"}
 next: {"id": "UPFI-TCC-PER-00336", "label": "Vol. 8, no. 1 (Jan-Feb 2005)"}
 articles: []

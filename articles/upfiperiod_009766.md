@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Behind Blue Eyes: The Wonderful, Horrible Life of Klaus Kinski."
+title_html: "Behind Blue Eyes: The Wonderful, Horrible Life of Klaus Kinski."
+permalink: "/articles/upfiperiod_009766.html"
+objectid: "upfiperiod_009766"
+article_identifier: "UPFI-TCC-PER-00146.030"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "McDonagh, Maitland", "first_last": "Maitland McDonagh", "last": "McDonagh", "first": "Maitland", "initials": "M."}]
+pages: "pp. 48-53 (6 p)"
+page_range: "48–53"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00146"
+issue_label: "Vol. 43, no. 4 (July-Aug 2007)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00146.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2007"
+link_external: ""
+position: 30
+issue_total: 65
+nearby: [{"id": "upfiperiod_009763", "title": "Burnt By The Sun: Danny Boyle's Dazzling Deep-Space Spectacle. ", "pages": "pp. 30-35 (6 p)", "here": false}, {"id": "upfiperiod_009764", "title": "The Master's Mercurial Mistress: How Norman Mailer Courted Chaos 24 Frames per Second. ", "pages": "pp. 36-42 (7 p)", "here": false}, {"id": "upfiperiod_009765", "title": "Boys To Men: Shane Meadows caps his 10-year exploration of working-class masculinity in crisis with This is England.", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_009766", "title": "Behind Blue Eyes: The Wonderful, Horrible Life of Klaus Kinski.", "pages": "pp. 48-53 (6 p)", "here": true}, {"id": "upfiperiod_009767", "title": "Festivals / Cannes - Femmes Rule.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009768", "title": "Festivals / Cannes - Beyond the Law: Hot pursuits, quest for meaning, and fact-finding missions.", "pages": "pp. 57-59 (3 p)", "here": false}, {"id": "upfiperiod_009769", "title": "Festivals / Cannes - Premature Celebration: A solid year but no major breakthroughs.", "pages": "pp. 60-63 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_009765", "title": "Boys To Men: Shane Meadows caps his 10-year exploration of working-class masculinity in crisis with This is England."}
+next: {"id": "upfiperiod_009767", "title": "Festivals / Cannes - Femmes Rule."}
+citations: {"chicago": "Maitland McDonagh, “Behind Blue Eyes: The Wonderful, Horrible Life of Klaus Kinski,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 48–53.", "mla": "McDonagh, Maitland. “Behind Blue Eyes: The Wonderful, Horrible Life of Klaus Kinski.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 48–53.", "apa": "McDonagh, M. (2007, July-Aug). Behind Blue Eyes: The Wonderful, Horrible Life of Klaus Kinski. <em>Film Comment</em>, <em>43</em>(4), 48–53."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-16 (Entry Created; A. Aquino); 2026-09-08 (Entry Checked; A. Mendizabal)"
+---

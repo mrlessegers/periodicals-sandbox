@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Fluke."
+title_html: "Video - <em>Fluke</em>."
+permalink: "/articles/upfiperiod_006349.html"
+objectid: "upfiperiod_006349"
+article_identifier: "UPFI-TCC-PER-00104.120"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Kermode, Mark", "first_last": "Mark Kermode", "last": "Kermode", "first": "Mark", "initials": "M."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 68 (1 p)"
+page_range: "68"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00104"
+issue_label: "Vol. 6, no. 5 (May 1996)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00104.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1996"
+link_external: ""
+position: 120
+issue_total: 162
+nearby: [{"id": "upfiperiod_006346", "title": "Video - <em>Suite 16</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006347", "title": "Video - <em>Under Seige 2: Dark Territory</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006348", "title": "Video - <em>Avenging Angel</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006349", "title": "Video - <em>Fluke</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006350", "title": "Video - <em>Lipstick Camera</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006351", "title": "Video - <em>Night Hunter</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006352", "title": "Video - <em>No Exit</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006348", "title": "Video - <em>Avenging Angel</em>."}
+next: {"id": "upfiperiod_006350", "title": "Video - <em>Lipstick Camera</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Fluke</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Fluke</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 68.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Fluke. <em>Sight and Sound</em>, <em>6</em>(5), 68."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-03-09 (Entry Created; A. Mendizabal)"
+---

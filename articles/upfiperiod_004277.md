@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - L'Accompagnatrice."
+title_html: "Video - <em>L'Accompagnatrice</em>."
+permalink: "/articles/upfiperiod_004277.html"
+objectid: "upfiperiod_004277"
+article_identifier: "UPFI-TCC-PER-00086.070"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Kermode, Mark", "first_last": "Mark Kermode", "last": "Kermode", "first": "Mark", "initials": "M."}, {"name": "Dean, Peter", "first_last": "Peter Dean", "last": "Dean", "first": "Peter", "initials": "P."}]
+pages: "p. 61 (1 p)"
+page_range: "61"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00086"
+issue_label: "Vol. 4, no. 3 (Mar 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00086.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1994"
+link_external: ""
+position: 70
+issue_total: 116
+nearby: [{"id": "upfiperiod_004274", "title": "Video - <em>Troubleshooters Trapped Beneath the Earth</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004275", "title": "The unlikely lads.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004276", "title": "Video - <em>Woman of Desire</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004277", "title": "Video - <em>L'Accompagnatrice</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004278", "title": "Video - <em>Apres l'Amour</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004279", "title": "Video - <em>The Awful Truth</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004280", "title": "Video - <em>The Baby of Macon</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004276", "title": "Video - <em>Woman of Desire</em>."}
+next: {"id": "upfiperiod_004278", "title": "Video - <em>Apres l'Amour</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>L'Accompagnatrice</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>L'Accompagnatrice</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - L'Accompagnatrice. <em>Sight and Sound</em>, <em>4</em>(3), 61."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-06-01 (Entry Created; A. Mendizabal)"
+---

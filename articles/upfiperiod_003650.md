@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Point Break."
+title_html: "Video - <em>Point Break</em>."
+permalink: "/articles/upfiperiod_003650.html"
+objectid: "upfiperiod_003650"
+article_identifier: "UPFI-TCC-PER-00081.107"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Dean, Peter", "first_last": "Peter Dean", "last": "Dean", "first": "Peter", "initials": "P."}]
+pages: "p. 61 (1 p)"
+page_range: "61"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00081"
+issue_label: "Vol. 3, no. 3 (Mar 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00081.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1993"
+link_external: ""
+position: 107
+issue_total: 131
+nearby: [{"id": "upfiperiod_003647", "title": "Video - <em>The Naked Gun 2 1/2: The Smell of Fear</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003648", "title": "Video - <em>On the Black Hill</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003649", "title": "Video - <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003650", "title": "Video - <em>Point Break</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003651", "title": "Video - <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003652", "title": "Video - <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003653", "title": "Video - <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003649", "title": "Video - <em>Pink Narcissus</em>."}
+next: {"id": "upfiperiod_003651", "title": "Video - <em>The Ritz</em>."}
+citations: {"chicago": "Peter Dean, “Video - <em>Point Break</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>Point Break</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - Point Break. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-19 (Entry Created; A. Mendizabal)"
+---

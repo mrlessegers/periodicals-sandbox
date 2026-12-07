@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "On Screen: Yume (Dreams)."
+title_html: "On Screen: <em>Yume (Dreams)</em>."
+permalink: "/articles/upfiperiod_001585.html"
+objectid: "upfiperiod_001585"
+article_identifier: "UPFI-TCC-PER-00035.015"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Sato, Tadao", "first_last": "Tadao Sato", "last": "Sato", "first": "Tadao", "initials": "T."}]
+pages: "pp. 33-35 (2 p)"
+page_range: "33–35"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinemaya: The Asian Film Quarterly"
+magazine_slug: "cinemaya-the-asian-film-quarterly"
+issue_id: "UPFI-TCC-PER-00035"
+issue_label: "Vol. 8, no. 1 (Summer-July-Sept 1990)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Covers/UPFI-PER-2025-00038.jpg?raw=true"
+issue_publisher: "Network for the Promotion of Asian Cinema (NETPAC)"
+issue_year: "1990"
+link_external: ""
+position: 15
+issue_total: 40
+nearby: [{"id": "upfiperiod_001582", "title": "On Screen: <em>Meiyou Taiyang De Rizi (Sunless Days)</em>.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_001583", "title": "On Screen: <em>Kaal Abhirati (Time Addiction)</em>.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_001584", "title": "On Screen: <em>Mane (House)</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_001585", "title": "On Screen: <em>Yume (Dreams)</em>.", "pages": "pp. 33-35 (2 p)", "here": true}, {"id": "upfiperiod_001586", "title": "On Screen: <em>Siri Medura (The Mansion)</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_001587", "title": "On Screen: <em>Shok (Shock)</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_001588", "title": "Reports - Pakistan - Trigger Happy Filmmakers.", "pages": "p. 38 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001584", "title": "On Screen: <em>Mane (House)</em>."}
+next: {"id": "upfiperiod_001586", "title": "On Screen: <em>Siri Medura (The Mansion)</em>."}
+citations: {"chicago": "Tadao Sato, “On Screen: <em>Yume (Dreams)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 8, no. 1 (Summer-July-Sept 1990): 33–35.", "mla": "Sato, Tadao. “On Screen: <em>Yume (Dreams)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 8, no. 1, Summer-July-Sept 1990, pp. 33–35.", "apa": "Sato, T. (1990, Summer-July-Sept). On Screen: Yume (Dreams). <em>Cinemaya: The Asian Film Quarterly</em>, <em>8</em>(1), 33–35."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-01-28 (Entry Created; A. Mendizabal)"
+---

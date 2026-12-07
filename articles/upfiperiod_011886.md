@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "The watchdog barks."
+title_html: "The watchdog barks."
+permalink: "/articles/upfiperiod_011886.html"
+objectid: "upfiperiod_011886"
+article_identifier: "UPFI-TCC-PER-00167.001"
+nature: "Editorial"
+nature_code: "ED Editorial"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Lucas, Tim", "first_last": "Tim Lucas", "last": "Lucas", "first": "Tim", "initials": "T."}]
+pages: "p. 3 (1 p)"
+page_range: "3"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Video Watchdog"
+magazine_slug: "video-watchdog"
+issue_id: "UPFI-TCC-PER-00167"
+issue_label: "Vol. 1, no. 147 (Feb-Mar 2009)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Video%20Watchdog%20Covers/UPFI-PER-2025-00167.jpg?raw=true"
+issue_publisher: "Tim and Donna Lucas"
+issue_year: "2009"
+link_external: ""
+position: 1
+issue_total: 29
+nearby: [{"id": "upfiperiod_011886", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011887", "title": "Dog bytes - The Andromeda strain.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011888", "title": "Dog bytes - Chungking express.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011889", "title": "Dog bytes - Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}]
+prev: null
+next: {"id": "upfiperiod_011887", "title": "Dog bytes - The Andromeda strain."}
+citations: {"chicago": "Tim Lucas, “The watchdog barks,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 3.", "mla": "Lucas, Tim. “The watchdog barks.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, p. 3.", "apa": "Lucas, T. (2009, Feb-Mar). The watchdog barks. <em>Video Watchdog</em>, <em>1</em>(147), 3."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-09 (Entry Created; A. Mendizabal)"
+---

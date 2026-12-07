@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Review - She Hate Me."
+title_html: "Review - She Hate Me. "
+permalink: "/articles/upfiperiod_009494.html"
+objectid: "upfiperiod_009494"
+article_identifier: "UPFI-TCC-PER-00141.042"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Lee, Nathan", "first_last": "Nathan Lee", "last": "Lee", "first": "Nathan", "initials": "N."}]
+pages: "pp. 74-75 (2 p)"
+page_range: "74–75"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00141"
+issue_label: "Vol. 40, no. 4 (July-Aug 2004)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00141.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2004"
+link_external: ""
+position: 42
+issue_total: 57
+nearby: [{"id": "upfiperiod_009491", "title": "Review - Red Lights. ", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009492", "title": "Review - Los Angeles Plays Itself. ", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009493", "title": "Review - The Terminal.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_009494", "title": "Review - She Hate Me. ", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_009495", "title": "Off the Shelf - Cavell's Conversations.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_009496", "title": "Off the Shelf - In Brief: Devotional Cinema. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009497", "title": "Off the Shel - In Brief: Cuban Cinema. ", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009493", "title": "Review - The Terminal."}
+next: {"id": "upfiperiod_009495", "title": "Off the Shelf - Cavell's Conversations."}
+citations: {"chicago": "Nathan Lee, “Review - She Hate Me,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 74–75.", "mla": "Lee, Nathan. “Review - She Hate Me.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, pp. 74–75.", "apa": "Lee, N. (2004, July-Aug). Review - She Hate Me. <em>Film Comment</em>, <em>40</em>(4), 74–75."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-09 (Entry Created; A. Aquino); 2026-09-07 (Entry Checked; A. Mendizabal)"
+---

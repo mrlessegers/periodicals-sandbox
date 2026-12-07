@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Recommended."
+title_html: "Recommended. "
+permalink: "/articles/upfiperiod_009780.html"
+objectid: "upfiperiod_009780"
+article_identifier: "UPFI-TCC-PER-00146.044"
+nature: "List"
+nature_code: "L List"
+nature2: []
+nature2_raw: []
+authors: []
+pages: "pp. 74-75 (2 p)"
+page_range: "74–75"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00146"
+issue_label: "Vol. 43, no. 4 (July-Aug 2007)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00146.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2007"
+link_external: ""
+position: 44
+issue_total: 65
+nearby: [{"id": "upfiperiod_009777", "title": "Screenings - Dans Paris. ", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009778", "title": "Screenings - Balls of Fury. ", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009779", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009780", "title": "Recommended. ", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_009781", "title": "Homemovies - New DVD Releases - Director's Cut Pick: Inland Empire.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009782", "title": "Homemovies - New DVD Releases - Editor's Pick: Malpertuis. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009783", "title": "Homemovies - New DVD Releases - Recommended: The Pirate. ", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009779", "title": "Top 10. "}
+next: {"id": "upfiperiod_009781", "title": "Homemovies - New DVD Releases - Director's Cut Pick: Inland Empire."}
+citations: {"chicago": "“Recommended,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 74–75.", "mla": "“Recommended.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 74–75.", "apa": "(2007, July-Aug). Recommended. <em>Film Comment</em>, <em>43</em>(4), 74–75."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-16 (Entry Created; A. Aquino); 2026-09-08 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "In brief - I do and I don't: a history of marriage in the movies."
+title_html: "In brief - I do and I don't: a history of marriage in the movies."
+permalink: "/articles/upfiperiod_010284.html"
+objectid: "upfiperiod_010284"
+article_identifier: "UPFI-TCC-PER-00152.143"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Canfield, Kevin", "first_last": "Kevin Canfield", "last": "Canfield", "first": "Kevin", "initials": "K."}]
+pages: "p. 79 (1 p)"
+page_range: "79"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00152"
+issue_label: "Vol. 49, no. 1 (Jan-Feb 2013)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00152.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2013"
+link_external: ""
+position: 143
+issue_total: 146
+nearby: [{"id": "upfiperiod_010281", "title": "Home movies - Animation pick - The point (MVD Visual, $14.95).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010282", "title": "Home movies - Nonfiction pick - Chronicle of a summer (Criterion, $29.95).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010283", "title": "Readings - Original cinema: where it all began (and who paid for it).", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010284", "title": "In brief - I do and I don't: a history of marriage in the movies.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010285", "title": "In brief - Screen Jesus: portrayals of Christ in television and film.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010286", "title": "Knock me up, knock me down: image of pregnancy in Hollywood films.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010287", "title": "Closing shots - The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010283", "title": "Readings - Original cinema: where it all began (and who paid for it)."}
+next: {"id": "upfiperiod_010285", "title": "In brief - Screen Jesus: portrayals of Christ in television and film."}
+citations: {"chicago": "Kevin Canfield, “In brief - I do and I don't: a history of marriage in the movies,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 79.", "mla": "Canfield, Kevin. “In brief - I do and I don't: a history of marriage in the movies.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 79.", "apa": "Canfield, K. (2013, Jan-Feb). In brief - I do and I don't: a history of marriage in the movies. <em>Film Comment</em>, <em>49</em>(1), 79."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-28 (Entry Created; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "From Beyond."
+title_html: "<em>From Beyond.</em>"
+permalink: "/articles/upfiperiod_000064.html"
+objectid: "upfiperiod_000064"
+article_identifier: "UPFI-TCC-PER-00002.043"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "LPR", "first_last": "LPR", "last": "LPR", "first": "", "initials": ""}]
+pages: "p. 50 (1 p)"
+page_range: "50"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.031.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00002"
+issue_label: "Vol. 17, no. 2 (Mar 1987)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00010.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1987"
+link_external: ""
+position: 43
+issue_total: 60
+nearby: [{"id": "upfiperiod_000061", "title": "<em>Crawlspace.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000062", "title": "<em>Deadtime Stories.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000063", "title": "<em>Firewalker.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000064", "title": "<em>From Beyond.</em>", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000065", "title": "<em>Ghost Warrior.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000066", "title": "<em>Golden Child.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000067", "title": "<em>The Invisible Dead.</em>", "pages": "p. 51 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_000063", "title": "<em>Firewalker.</em>"}
+next: {"id": "upfiperiod_000065", "title": "<em>Ghost Warrior.</em>"}
+citations: {"chicago": "LPR, “<em>From Beyond.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 50.", "mla": "LPR. “<em>From Beyond.</em>.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 50.", "apa": "LPR (1987, Mar). From Beyond.. <em>Cinefantastique</em>, <em>17</em>(2), 50."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2025-10-17 (Entry Created; A. Mendizabal)"
+---

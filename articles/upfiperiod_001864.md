@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "On Screen - Qunian Dongtian (Heartbreak Island)."
+title_html: "On Screen - <em>Qunian Dongtian (Heartbreak Island)</em>."
+permalink: "/articles/upfiperiod_001864.html"
+objectid: "upfiperiod_001864"
+article_identifier: "UPFI-TCC-PER-00043.012"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Cheah, Philip", "first_last": "Philip Cheah", "last": "Cheah", "first": "Philip", "initials": "P."}]
+pages: "pp. 27-28 (2 p)"
+page_range: "27–28"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinemaya: The Asian Film Quarterly"
+magazine_slug: "cinemaya-the-asian-film-quarterly"
+issue_id: "UPFI-TCC-PER-00043"
+issue_label: "Vol. 31, no. 1 (Winter 1995-1996)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Covers/UPFI-PER-2025-00046.jpg?raw=true"
+issue_publisher: "Network for the Promotion of Asian Cinema (NETPAC)"
+issue_year: "1995-1996"
+link_external: ""
+position: 12
+issue_total: 38
+nearby: [{"id": "upfiperiod_001861", "title": "On Screen - <em>Duoluo Tianshi (Fallen Angels)</em>.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_001862", "title": "On Screen - <em>Tunnu Ki Tina (Tunnu's Tina)</em>.", "pages": "pp. 25-26 (2 p)", "here": false}, {"id": "upfiperiod_001863", "title": "On Screen - <em>Anantha Rathriya (Endless Night)</em>.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_001864", "title": "On Screen - <em>Qunian Dongtian (Heartbreak Island)</em>.", "pages": "pp. 27-28 (2 p)", "here": true}, {"id": "upfiperiod_001865", "title": "On Screen - <em>Ask Olumden Soguktur (Love Colder Than Death)</em>.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_001866", "title": "A Matter of Craft.", "pages": "pp. 30-39 (10 p)", "here": false}, {"id": "upfiperiod_001867", "title": "Life Beyond Image: Notes on Mani Kaul.", "pages": "pp. 40-45 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_001863", "title": "On Screen - <em>Anantha Rathriya (Endless Night)</em>."}
+next: {"id": "upfiperiod_001865", "title": "On Screen - <em>Ask Olumden Soguktur (Love Colder Than Death)</em>."}
+citations: {"chicago": "Philip Cheah, “On Screen - <em>Qunian Dongtian (Heartbreak Island)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 27–28.", "mla": "Cheah, Philip. “On Screen - <em>Qunian Dongtian (Heartbreak Island)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, pp. 27–28.", "apa": "Cheah, P. (1995-1996, Winter). On Screen - Qunian Dongtian (Heartbreak Island). <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 27–28."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-02-12 (Entry Created; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Body Snatchers."
+title_html: "<em>Body Snatchers</em>."
+permalink: "/articles/upfiperiod_000539.html"
+objectid: "upfiperiod_000539"
+article_identifier: "UPFI-TCC-PER-00012.002"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Holder, Keith", "first_last": "Keith Holder", "last": "Holder", "first": "Keith", "initials": "K."}]
+pages: "pp. 4-5 (2 p)"
+page_range: "4–5"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00012%20Articles/CFQ.24.1.(Jun1993).004.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00012"
+issue_label: "Vol. 24, no. 1 (June 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00019.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1993"
+link_external: ""
+position: 2
+issue_total: 31
+nearby: [{"id": "upfiperiod_000538", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_000539", "title": "<em>Body Snatchers</em>.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_000540", "title": "The New Invasion.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000541", "title": "<em>Boxing Helena</em>.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000542", "title": "Nintendo's \"Bladerunner\": <em>Super Mario Bros</em>.", "pages": "pp. 8-9, 11-12, 14 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_000538", "title": "Editorial."}
+next: {"id": "upfiperiod_000540", "title": "The New Invasion."}
+citations: {"chicago": "Keith Holder, “<em>Body Snatchers</em>,” <em>Cinefantastique</em> 24, no. 1 (June 1993): 4–5.", "mla": "Holder, Keith. “<em>Body Snatchers</em>.” <em>Cinefantastique</em>, vol. 24, no. 1, June 1993, pp. 4–5.", "apa": "Holder, K. (1993, June). Body Snatchers. <em>Cinefantastique</em>, <em>24</em>(1), 4–5."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-01-12 (Entry Created; A. Mendizabal)"
+---

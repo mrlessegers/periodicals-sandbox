@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Opening shots -  Homme Fatale."
+title_html: "Opening shots -  Homme Fatale."
+permalink: "/articles/upfiperiod_009455.html"
+objectid: "upfiperiod_009455"
+article_identifier: "UPFI-TCC-PER-00141.003"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: []
+pages: "p. 6 (1 p)"
+page_range: "6"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00141"
+issue_label: "Vol. 40, no. 4 (July-Aug 2004)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00141.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2004"
+link_external: ""
+position: 3
+issue_total: 57
+nearby: [{"id": "upfiperiod_009453", "title": "Editor's letter - 11/2.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009454", "title": "Opening shots - it's Valhalla Time.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009455", "title": "Opening shots -  Homme Fatale.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009456", "title": "Opening shots -  Bad Sex.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009457", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009458", "title": "Opening shots -  24-Hour Party Person.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009454", "title": "Opening shots - it's Valhalla Time."}
+next: {"id": "upfiperiod_009456", "title": "Opening shots -  Bad Sex."}
+citations: {"chicago": "“Opening shots -  Homme Fatale,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 6.", "mla": "“Opening shots -  Homme Fatale.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 6.", "apa": "(2004, July-Aug). Opening shots -  Homme Fatale. <em>Film Comment</em>, <em>40</em>(4), 6."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-09 (Entry Created; A. Aquino); 2026-09-07 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Film Reviews - Ai Weiwei: Never Sorry."
+title_html: "Film Reviews - Ai Weiwei: Never Sorry."
+permalink: "/articles/upfiperiod_002697.html"
+objectid: "upfiperiod_002697"
+article_identifier: "UPFI-TCC-PER-00069.009"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Kraicer, Shelly", "first_last": "Shelly Kraicer", "last": "Kraicer", "first": "Shelly", "initials": "S."}]
+pages: "pp. 49-51 (2 p)"
+page_range: "49–51"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cineaste"
+magazine_slug: "cineaste"
+issue_id: "UPFI-TCC-PER-00069"
+issue_label: "Vol. 37, no. 4 (Fall 2012)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cineaste%20Covers/UPFI-PER-2025-00069.jpg?raw=true"
+issue_publisher: "Cineaste Publishers"
+issue_year: "2012"
+link_external: ""
+position: 9
+issue_total: 34
+nearby: [{"id": "upfiperiod_002694", "title": "From 35mm to DCP: A Critical Symposium on the Changing Face of Motion Picture Exhibition featuring commentary by David Bordwell, Grover Crisp, The Ferroni Brigade, Scott Foundas, Bruce Goldstein, Haden Guest, Ned Hinkle, J. Hoberman, James Quandt, D.N. Rodowick, and Jonathan Rosenbaum.", "pages": "pp. 32-42 (11 p)", "here": false}, {"id": "upfiperiod_002695", "title": "Surviving A Nonlinear Way of Work: Veteran Film Editors Talk About Transitions.", "pages": "pp. 43-47 (5 p)", "here": false}, {"id": "upfiperiod_002696", "title": "Film Reviews - The Invisible War.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002697", "title": "Film Reviews - Ai Weiwei: Never Sorry.", "pages": "pp. 49-51 (2 p)", "here": true}, {"id": "upfiperiod_002698", "title": "Film Reviews - Farewell, My Queen.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002699", "title": "Film Reviews - Prometheus.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002700", "title": "Film Reviews - Compliance.", "pages": "pp. 55-57 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002696", "title": "Film Reviews - The Invisible War."}
+next: {"id": "upfiperiod_002698", "title": "Film Reviews - Farewell, My Queen."}
+citations: {"chicago": "Shelly Kraicer, “Film Reviews - Ai Weiwei: Never Sorry,” <em>Cineaste</em> 37, no. 4 (Fall 2012): 49–51.", "mla": "Kraicer, Shelly. “Film Reviews - Ai Weiwei: Never Sorry.” <em>Cineaste</em>, vol. 37, no. 4, Fall 2012, pp. 49–51.", "apa": "Kraicer, S. (2012, Fall). Film Reviews - Ai Weiwei: Never Sorry. <em>Cineaste</em>, <em>37</em>(4), 49–51."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-26 (Entry Created; K.C. Rodrin); 2026-08-17 (Entry Checked; A. Mendizabal)"
+---

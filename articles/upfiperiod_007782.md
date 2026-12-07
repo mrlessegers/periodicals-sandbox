@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Firehouse."
+title_html: "Video - Firehouse."
+permalink: "/articles/upfiperiod_007782.html"
+objectid: "upfiperiod_007782"
+article_identifier: "UPFI-TCC-PER-00117.098"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 60 (1 p)"
+page_range: "60"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00117"
+issue_label: "Vol. 8, no. 2 (Feb 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00117.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 98
+issue_total: 129
+nearby: [{"id": "upfiperiod_007779", "title": "Video - Bullet.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007780", "title": "Video - Contagious.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007781", "title": "Video - Double take.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007782", "title": "Video - Firehouse.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007783", "title": "Video - Joyride.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007784", "title": "Video - The killing grounds.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007785", "title": "Video - Ravager.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007781", "title": "Video - Double take."}
+next: {"id": "upfiperiod_007783", "title": "Video - Joyride."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Firehouse,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Firehouse.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Firehouse. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-16 (Entry Created; A. Mendizabal)"
+---

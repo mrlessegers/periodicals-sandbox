@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Into the inferno."
+title_html: "Reviews - Into the inferno."
+permalink: "/articles/upfiperiod_009073.html"
+objectid: "upfiperiod_009073"
+article_identifier: "UPFI-TCC-PER-00130.045"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Johnston, Trevor", "first_last": "Trevor Johnston", "last": "Johnston", "first": "Trevor", "initials": "T."}]
+pages: "pp. 77-78 (2 p)"
+page_range: "77–78"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00130"
+issue_label: "Vol. 26, no. 12 (Dec 2016)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00130.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2016"
+link_external: ""
+position: 45
+issue_total: 89
+nearby: [{"id": "upfiperiod_009070", "title": "Reviews - Indignation.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_009071", "title": "Reviews - Inferno.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009072", "title": "Reviews - The innocents.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009073", "title": "Reviews - Into the inferno.", "pages": "pp. 77-78 (2 p)", "here": true}, {"id": "upfiperiod_009074", "title": "Reviews - I, Olga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009075", "title": "Reviews - Jack Reacher never go back.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009076", "title": "Reviews - Magnus.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009072", "title": "Reviews - The innocents."}
+next: {"id": "upfiperiod_009074", "title": "Reviews - I, Olga."}
+citations: {"chicago": "Trevor Johnston, “Reviews - Into the inferno,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 77–78.", "mla": "Johnston, Trevor. “Reviews - Into the inferno.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 77–78.", "apa": "Johnston, T. (2016, Dec). Reviews - Into the inferno. <em>Sight and Sound</em>, <em>26</em>(12), 77–78."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-21 (Entry Created; K. Rodrin); 2026-10-27(Entry Checked; A. Mendizabal)"
+---

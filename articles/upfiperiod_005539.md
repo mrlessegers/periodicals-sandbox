@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr."
+title_html: "Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr."
+permalink: "/articles/upfiperiod_005539.html"
+objectid: "upfiperiod_005539"
+article_identifier: "UPFI-TCC-PER-00098.017"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Christie, Ian", "first_last": "Ian Christie", "last": "Christie", "first": "Ian", "initials": "I."}, {"name": "Felperin, Leslie", "first_last": "Leslie Felperin", "last": "Felperin", "first": "Leslie", "initials": "L."}, {"name": "Roddick, Nick", "first_last": "Nick Roddick", "last": "Roddick", "first": "Nick", "initials": "N."}]
+pages: "p. 32 (1 p)"
+page_range: "32"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00098"
+issue_label: "Vol. 5, no. 8 (Aug 1995)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00098.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1995"
+link_external: ""
+position: 17
+issue_total: 147
+nearby: [{"id": "upfiperiod_005536", "title": "Books - A Haunted Life: A Biography of Anthony Perkins.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005537", "title": "Books - Ken & Em: The Biography of Kenneth Branagh and Emma Thompson.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005538", "title": "Books - Michael Redgrave: My Father.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005539", "title": "Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_005540", "title": "Books - Orson Welles: The Road to Xanadu.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005541", "title": "Books - Lana: The Life and Loves of Lana Turner.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005542", "title": "Books - River Pheonix: The Biography.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005538", "title": "Books - Michael Redgrave: My Father."}
+next: {"id": "upfiperiod_005540", "title": "Books - Orson Welles: The Road to Xanadu."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 32.", "mla": "Christie, Ian, et al. “Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 32.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr. <em>Sight and Sound</em>, <em>5</em>(8), 32."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-11 (Entry Created; A. Mendizabal)"
+---

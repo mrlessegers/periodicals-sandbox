@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Moral Thoughts."
+title_html: "Video - <em>Moral Thoughts</em>."
+permalink: "/articles/upfiperiod_003942.html"
+objectid: "upfiperiod_003942"
+article_identifier: "UPFI-TCC-PER-00083.108"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Dean, Peter", "first_last": "Peter Dean", "last": "Dean", "first": "Peter", "initials": "P."}]
+pages: "p. 61 (1 p)"
+page_range: "61"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00083"
+issue_label: "Vol. 3, no. 12 (Dec 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00083.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1993"
+link_external: ""
+position: 108
+issue_total: 143
+nearby: [{"id": "upfiperiod_003939", "title": "Video - <em>The Little Foxes</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003940", "title": "Video - <em>Man Bites Dog (C'est arrive pres de chez vosu)/Pas de C4 pour Daniel Daniel</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003941", "title": "Video - <em>Miditerraneo</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003942", "title": "Video - <em>Moral Thoughts</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003943", "title": "Video - <em>The Muppet Christmas Carol</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003944", "title": "Video - <em>The Mystery of Edwin Drood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003945", "title": "Video - <em>Nana</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003941", "title": "Video - <em>Miditerraneo</em>."}
+next: {"id": "upfiperiod_003943", "title": "Video - <em>The Muppet Christmas Carol</em>."}
+citations: {"chicago": "Peter Dean, “Video - <em>Moral Thoughts</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video - <em>Moral Thoughts</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video - Moral Thoughts. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-25 (Entry Created; A. Mendizabal)"
+---

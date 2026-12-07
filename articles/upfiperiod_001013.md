@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "1996 in Review: Laserblast - 1996: The Special Edition."
+title_html: "1996 in Review: Laserblast - 1996: The Special Edition."
+permalink: "/articles/upfiperiod_001013.html"
+objectid: "upfiperiod_001013"
+article_identifier: "UPFI-TCC-PER-00023.028"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Fisher, Dennis K.", "first_last": "Dennis K. Fisher", "last": "Fisher", "first": "Dennis K.", "initials": "D. K."}]
+pages: "pp. 52-54 (3 p)"
+page_range: "52–54"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00023%20Articles/CFQ.28.10(Apr1997).052.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00023"
+issue_label: "Vol. 28, no. 10 (Apr 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00026.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1997"
+link_external: ""
+position: 28
+issue_total: 41
+nearby: [{"id": "upfiperiod_001010", "title": "1996 in Review: Cinema - A Year of Overwhelming Films?", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001011", "title": "1996 in Review: Soundtrax - A Fistful of Great Scores.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_001012", "title": "1996 in Review: DTV - The Best of Years, the Worst of Years.", "pages": "pp. 51-52, 62 (3 p)", "here": false}, {"id": "upfiperiod_001013", "title": "1996 in Review: Laserblast - 1996: The Special Edition.", "pages": "pp. 52-54 (3 p)", "here": true}, {"id": "upfiperiod_001014", "title": "<em>Michael</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_001015", "title": "<em>The Preacher's Wife</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_001016", "title": "<em>The Relic</em>.", "pages": "p. 15 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001012", "title": "1996 in Review: DTV - The Best of Years, the Worst of Years."}
+next: {"id": "upfiperiod_001014", "title": "<em>Michael</em>."}
+citations: {"chicago": "Dennis K. Fisher, “1996 in Review: Laserblast - 1996: The Special Edition,” <em>Cinefantastique</em> 28, no. 10 (Apr 1997): 52–54.", "mla": "Fisher, Dennis K.. “1996 in Review: Laserblast - 1996: The Special Edition.” <em>Cinefantastique</em>, vol. 28, no. 10, Apr 1997, pp. 52–54.", "apa": "Fisher, D. K. (1997, Apr). 1996 in Review: Laserblast - 1996: The Special Edition. <em>Cinefantastique</em>, <em>28</em>(10), 52–54."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-01-16 (Entry Created; A. Mendizabal)"
+---

@@ -170,7 +170,7 @@
     var html = '';
     hits.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (it) {
       var isIssue = data.facets[0].values[it.lvl[0]] === 'Issue';
-      var href = isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'item.html?id=' + it.id;
+      var href = isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'articles/' + it.id + '.html';
       var img = it.img ? (it.img.indexOf('http') === 0 ? it.img : data.img[0] + it.img + data.img[1]) : '';
       var yr = it.yr ? facetByKey.yr.values[it.yr[0]] : '';
       html += '<div class="result d-flex gap-3 py-3 border-bottom">' +

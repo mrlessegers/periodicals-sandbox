@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Ali's Rumble."
+title_html: "Ali's Rumble."
+permalink: "/articles/upfiperiod_006731.html"
+objectid: "upfiperiod_006731"
+article_identifier: "UPFI-TCC-PER-00108.005"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Early, Gerald", "first_last": "Gerald Early", "last": "Early", "first": "Gerald", "initials": "G."}]
+pages: "pp. 10-12 (3 p)"
+page_range: "10–12"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00108"
+issue_label: "Vol. 7, no. 5 (May 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00108.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1997"
+link_external: ""
+position: 5
+issue_total: 133
+nearby: [{"id": "upfiperiod_006728", "title": "The Business - Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged...", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006729", "title": "Hong Kong Notes - Hong Kong's greatest hits.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006730", "title": "The Infiltrator.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006731", "title": "Ali's Rumble.", "pages": "pp. 10-12 (3 p)", "here": true}, {"id": "upfiperiod_006732", "title": "To the End of the World.", "pages": "pp. 14-17 (4 p)", "here": false}, {"id": "upfiperiod_006733", "title": "Sleeping with Guns.", "pages": "pp. 18-21 (4 p)", "here": false}, {"id": "upfiperiod_006734", "title": "King of the Hill.", "pages": "pp. 22-24 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_006730", "title": "The Infiltrator."}
+next: {"id": "upfiperiod_006732", "title": "To the End of the World."}
+citations: {"chicago": "Gerald Early, “Ali's Rumble,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 10–12.", "mla": "Early, Gerald. “Ali's Rumble.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, pp. 10–12.", "apa": "Early, G. (1997, May). Ali's Rumble. <em>Sight and Sound</em>, <em>7</em>(5), 10–12."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-03-23 (Entry Created; A. Mendizabal)"
+---

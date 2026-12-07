@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "In brief - Videoland: movie culture at the American video store."
+title_html: "In brief - Videoland: movie culture at the American video store."
+permalink: "/articles/upfiperiod_010526.html"
+objectid: "upfiperiod_010526"
+article_identifier: "UPFI-TCC-PER-00155.070"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Herbert, Daniel", "first_last": "Daniel Herbert", "last": "Herbert", "first": "Daniel", "initials": "D."}]
+pages: "p. 79 (1 p)"
+page_range: "79"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00155"
+issue_label: "Vol. 50, no. 3 (Mar-Apr 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00155.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2014"
+link_external: ""
+position: 70
+issue_total: 71
+nearby: [{"id": "upfiperiod_010523", "title": "Readings - The reluctant auteur: genre filmmaker Joe Dante doesn't buy the critical line on his career.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010524", "title": "In brief - Edgar G. Ulmer: A filmmaker at the margins.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010525", "title": "In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010526", "title": "In brief - Videoland: movie culture at the American video store.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010527", "title": "Graphic detail - Anselmo Ballester.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010525", "title": "In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012."}
+next: {"id": "upfiperiod_010527", "title": "Graphic detail - Anselmo Ballester."}
+citations: {"chicago": "Daniel Herbert, “In brief - Videoland: movie culture at the American video store,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 79.", "mla": "Herbert, Daniel. “In brief - Videoland: movie culture at the American video store.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 79.", "apa": "Herbert, D. (2014, Mar-Apr). In brief - Videoland: movie culture at the American video store. <em>Film Comment</em>, <em>50</em>(3), 79."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-10-06 (Entry Created; A. Mendizabal)"
+---

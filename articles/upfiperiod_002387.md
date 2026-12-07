@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Robert Nelson's Bleu Shut."
+title_html: "Robert Nelson's <em>Bleu Shut</em>."
+permalink: "/articles/upfiperiod_002387.html"
+objectid: "upfiperiod_002387"
+article_identifier: "UPFI-TCC-PER-00060.026"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Stephens, Chuck", "first_last": "Chuck Stephens", "last": "Stephens", "first": "Chuck", "initials": "C."}]
+pages: "p. 80 (1 p)"
+page_range: "80"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinema Scope"
+magazine_slug: "cinema-scope"
+issue_id: "UPFI-TCC-PER-00060"
+issue_label: "no. 67 (Summer 2016)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%20Covers/UPFI-PER-2025-00060.jpg?raw=true"
+issue_publisher: "Mark Peranson"
+issue_year: "2016"
+link_external: ""
+position: 26
+issue_total: 26
+nearby: [{"id": "upfiperiod_002384", "title": "<em>Love & Friendship</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002385", "title": "<em>Everybody Wants Some!!</em>", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002386", "title": "<em>The Walking<em>.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_002387", "title": "Robert Nelson's <em>Bleu Shut</em>.", "pages": "p. 80 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_002386", "title": "<em>The Walking<em>."}
+next: null
+citations: {"chicago": "Chuck Stephens, “Robert Nelson's <em>Bleu Shut</em>,” <em>Cinema Scope</em> no. 67 (Summer 2016): 80.", "mla": "Stephens, Chuck. “Robert Nelson's <em>Bleu Shut</em>.” <em>Cinema Scope</em>, no. 67, Summer 2016, p. 80.", "apa": "Stephens, C. (2016, Summer). Robert Nelson's Bleu Shut. <em>Cinema Scope</em>(67), 80."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-02-26 (Entry Created; K.C. Rodrin); 2026-04-07 (Entry Checked; A. Mendizabal)"
+---

@@ -16,6 +16,9 @@ pages: ""
 cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Outre%20Covers/UPFI-PER-2025-00248.jpg?raw=true"
 link_external: ""
 availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 prev: {"id": "UPFI-TCC-PER-00247", "label": "Vol. 1, no. 3 (Sept 1995)"}
 next: {"id": "UPFI-TCC-PER-00249", "label": "Vol. 1, no. 5 (May 1996)"}
 articles: []

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Jurassic Park - Stan Winston."
+title_html: "<em>Jurassic Park</em> - Stan Winston."
+permalink: "/articles/upfiperiod_000585.html"
+objectid: "upfiperiod_000585"
+article_identifier: "UPFI-TCC-PER-00013.016"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Biodrowski, Steve", "first_last": "Steve Biodrowski", "last": "Biodrowski", "first": "Steve", "initials": "S."}]
+pages: "pp. 29-30 (2 p)"
+page_range: "29–30"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00013%20Articles/CFQ.24.2.(Aug1993).029.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00013"
+issue_label: "Vol. 24, no. 2 (Aug 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00020.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1993"
+link_external: ""
+position: 16
+issue_total: 38
+nearby: [{"id": "upfiperiod_000582", "title": "Jurassic Wannabe - Carnosaur!", "pages": "pp. 23, 60 (2 p)", "here": false}, {"id": "upfiperiod_000583", "title": "Jurassic Classic - O'Brien's \"Oso Si-Papu\".", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_000584", "title": "<em>Jurassic Park</em> - Dennis Muren. ", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_000585", "title": "<em>Jurassic Park</em> - Stan Winston.", "pages": "pp. 29-30 (2 p)", "here": true}, {"id": "upfiperiod_000586", "title": "Jurassic Wannabe - Prehysteria.", "pages": "pp. 31, 60 (2 p)", "here": false}, {"id": "upfiperiod_000587", "title": "<em>Robocop 3</em>.", "pages": "pp. 32-33, 35-38, 41, 43-44, 46 (10 p)", "here": false}, {"id": "upfiperiod_000588", "title": "<em>Robocop 3</em> - Special Efffects.", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_000584", "title": "<em>Jurassic Park</em> - Dennis Muren. "}
+next: {"id": "upfiperiod_000586", "title": "Jurassic Wannabe - Prehysteria."}
+citations: {"chicago": "Steve Biodrowski, “<em>Jurassic Park</em> - Stan Winston,” <em>Cinefantastique</em> 24, no. 2 (Aug 1993): 29–30.", "mla": "Biodrowski, Steve. “<em>Jurassic Park</em> - Stan Winston.” <em>Cinefantastique</em>, vol. 24, no. 2, Aug 1993, pp. 29–30.", "apa": "Biodrowski, S. (1993, Aug). Jurassic Park - Stan Winston. <em>Cinefantastique</em>, <em>24</em>(2), 29–30."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-01-13 (Entry Created; A. Mendizabal)"
+---

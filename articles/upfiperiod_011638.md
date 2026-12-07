@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "The watchdog barks."
+title_html: "The watchdog barks."
+permalink: "/articles/upfiperiod_011638.html"
+objectid: "upfiperiod_011638"
+article_identifier: "UPFI-TCC-PER-00161.001"
+nature: "Editorial"
+nature_code: "ED Editorial"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Lucas, Tim", "first_last": "Tim Lucas", "last": "Lucas", "first": "Tim", "initials": "T."}]
+pages: "p. 3 (1 p)"
+page_range: "3"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Video Watchdog"
+magazine_slug: "video-watchdog"
+issue_id: "UPFI-TCC-PER-00161"
+issue_label: "Vol. 1, no. 30 (Sept-Dec 1995)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Video%20Watchdog%20Covers/UPFI-PER-2025-00161.jpg?raw=true"
+issue_publisher: "Tim and Donna Lucas"
+issue_year: "1995"
+link_external: ""
+position: 1
+issue_total: 53
+nearby: [{"id": "upfiperiod_011638", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011639", "title": "Watchdog news - Films that mega-bite! a look at fantastic CD-ROM", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011640", "title": "Watchdog news - Night of the living dead.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_011641", "title": "Watchdog news - Godzilla vs Megalon.", "pages": "p. 5 (1 p)", "here": false}]
+prev: null
+next: {"id": "upfiperiod_011639", "title": "Watchdog news - Films that mega-bite! a look at fantastic CD-ROM"}
+citations: {"chicago": "Tim Lucas, “The watchdog barks,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 3.", "mla": "Lucas, Tim. “The watchdog barks.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 3.", "apa": "Lucas, T. (1995, Sept-Dec). The watchdog barks. <em>Video Watchdog</em>, <em>1</em>(30), 3."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-04 (Entry Created; A. Mendizabal)"
+---

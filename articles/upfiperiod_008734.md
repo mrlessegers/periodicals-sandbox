@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Book reviews - Dekalog 3: On film festivals."
+title_html: "Book reviews - Dekalog 3: On film festivals."
+permalink: "/articles/upfiperiod_008734.html"
+objectid: "upfiperiod_008734"
+article_identifier: "UPFI-TCC-PER-00126.094"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "James, Nick", "first_last": "Nick James", "last": "James", "first": "Nick", "initials": "N."}]
+pages: "p. 93 (1 p)"
+page_range: "93"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00126"
+issue_label: "Vol. 19, no. 11 (Nov 2009)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00126.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2009"
+link_external: ""
+position: 94
+issue_total: 94
+nearby: [{"id": "upfiperiod_008731", "title": "Book reviews - Cooke's class: Alistair Cooke at the movies.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008732", "title": "Book reviews - Beyond hammer: British horror cinema since 1970.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008733", "title": "Book reviews - Frankly, my dear.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_008734", "title": "Book reviews - Dekalog 3: On film festivals.", "pages": "p. 93 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_008733", "title": "Book reviews - Frankly, my dear."}
+next: null
+citations: {"chicago": "Nick James, “Book reviews - Dekalog 3: On film festivals,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 93.", "mla": "James, Nick. “Book reviews - Dekalog 3: On film festivals.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 93.", "apa": "James, N. (2009, Nov). Book reviews - Dekalog 3: On film festivals. <em>Sight and Sound</em>, <em>19</em>(11), 93."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-26 (Entry Created; K. Rodrin); 2026-10-15 (Entry Checked; A. Mendizabal)"
+---

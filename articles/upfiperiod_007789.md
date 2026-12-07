@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Angels with dirty faces."
+title_html: "Video - Angels with dirty faces."
+permalink: "/articles/upfiperiod_007789.html"
+objectid: "upfiperiod_007789"
+article_identifier: "UPFI-TCC-PER-00117.105"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 61 (1 p)"
+page_range: "61"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00117"
+issue_label: "Vol. 8, no. 2 (Feb 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00117.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 105
+issue_total: 129
+nearby: [{"id": "upfiperiod_007786", "title": "Private view - Taking changes", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007787", "title": "Video - The stepsister.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007788", "title": "Video - Top of the world.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007789", "title": "Video - Angels with dirty faces.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007790", "title": "Video - L'Appartement.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007791", "title": "Video - Ashes and diamonds/Popiol I diament.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007792", "title": "Video - The birdman of Alcatraz.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007788", "title": "Video - Top of the world."}
+next: {"id": "upfiperiod_007790", "title": "Video - L'Appartement."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Angels with dirty faces,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Angels with dirty faces.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Angels with dirty faces. <em>Sight and Sound</em>, <em>8</em>(2), 61."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-16 (Entry Created; A. Mendizabal)"
+---

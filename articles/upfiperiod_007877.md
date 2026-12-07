@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - A futher gesture."
+title_html: "Video - A futher gesture."
+permalink: "/articles/upfiperiod_007877.html"
+objectid: "upfiperiod_007877"
+article_identifier: "UPFI-TCC-PER-00118.063"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 60 (1 p)"
+page_range: "60"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00118"
+issue_label: "Vol. 8, no. 3 (Mar 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00118.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 63
+issue_total: 119
+nearby: [{"id": "upfiperiod_007874", "title": "Video - Geoffrey Macnab visits theatrical boarding house and assesses an Italian western and a Hong Kong mafia.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007875", "title": "Video - B*A*P*S.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007876", "title": "Video - Career girls.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007877", "title": "Video - A futher gesture.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007878", "title": "Video - Grosse pointe blank.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007879", "title": "Video - Murder at 1600.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007880", "title": "Video - One fine day.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007876", "title": "Video - Career girls."}
+next: {"id": "upfiperiod_007878", "title": "Video - Grosse pointe blank."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - A futher gesture,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - A futher gesture.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - A futher gesture. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-17 (Entry Created; A. Mendizabal)"
+---

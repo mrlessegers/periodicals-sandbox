@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Close encounters."
+title_html: "Close encounters."
+permalink: "/articles/upfiperiod_008569.html"
+objectid: "upfiperiod_008569"
+article_identifier: "UPFI-TCC-PER-00125.021"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Araki, Greg", "first_last": "Greg Araki", "last": "Araki", "first": "Greg", "initials": "G."}]
+pages: "pp. 32-34 (3 p)"
+page_range: "32–34"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00125"
+issue_label: "Vol. 15, no. 6 (June 2005)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00125.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2005"
+link_external: ""
+position: 21
+issue_total: 91
+nearby: [{"id": "upfiperiod_008566", "title": "Interview - Under the skin.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_008567", "title": "Anatomy of a skin flick.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_008568", "title": "The Godard interview: I, a man of the image.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_008569", "title": "Close encounters.", "pages": "pp. 32-34 (3 p)", "here": true}, {"id": "upfiperiod_008570", "title": "The fickle finger of fame.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_008571", "title": "Reviews - Mother courage.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008572", "title": "Reviews - Adam & Paul.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008568", "title": "The Godard interview: I, a man of the image."}
+next: {"id": "upfiperiod_008570", "title": "The fickle finger of fame."}
+citations: {"chicago": "Greg Araki, “Close encounters,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 32–34.", "mla": "Araki, Greg. “Close encounters.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 32–34.", "apa": "Araki, G. (2005, June). Close encounters. <em>Sight and Sound</em>, <em>15</em>(6), 32–34."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-24 (Entry Created; K. Rodrin); 2026-10-15 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Rape of the Vampire (Le Viol du vampire)."
+title_html: "Video - <em>Rape of the Vampire (Le Viol du vampire)</em>."
+permalink: "/articles/upfiperiod_004796.html"
+objectid: "upfiperiod_004796"
+article_identifier: "UPFI-TCC-PER-00090.112"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Kermode, Mark", "first_last": "Mark Kermode", "last": "Kermode", "first": "Mark", "initials": "M."}, {"name": "Dean, Peter", "first_last": "Peter Dean", "last": "Dean", "first": "Peter", "initials": "P."}]
+pages: "p. 63 (1 p)"
+page_range: "63"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00090"
+issue_label: "Vol. 4, no. 8 (Aug 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00090.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1994"
+link_external: ""
+position: 112
+issue_total: 112
+nearby: [{"id": "upfiperiod_004793", "title": "Video - <em>Le Chat</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004794", "title": "Video - <em>Game of Death II</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004795", "title": "Video - <em>The Indecent Woman (De Onfatsoenlijke Vrouw)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004796", "title": "Video - <em>Rape of the Vampire (Le Viol du vampire)</em>.", "pages": "p. 63 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_004795", "title": "Video - <em>The Indecent Woman (De Onfatsoenlijke Vrouw)</em>."}
+next: null
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Rape of the Vampire (Le Viol du vampire)</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Rape of the Vampire (Le Viol du vampire)</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Rape of the Vampire (Le Viol du vampire). <em>Sight and Sound</em>, <em>4</em>(8), 63."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-02 (Entry Created; A. Mendizabal)"
+---

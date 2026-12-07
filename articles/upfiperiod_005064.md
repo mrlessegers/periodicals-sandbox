@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - The Last Seduction."
+title_html: "Video - <em>The Last Seduction</em>."
+permalink: "/articles/upfiperiod_005064.html"
+objectid: "upfiperiod_005064"
+article_identifier: "UPFI-TCC-PER-00093.042"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Kermode, Mark", "first_last": "Mark Kermode", "last": "Kermode", "first": "Mark", "initials": "M."}, {"name": "Dean, Peter", "first_last": "Peter Dean", "last": "Dean", "first": "Peter", "initials": "P."}]
+pages: "p. 59 (1 p)"
+page_range: "59"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00093"
+issue_label: "Vol. 4, no. 12 (Dec 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00093.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1994"
+link_external: ""
+position: 42
+issue_total: 109
+nearby: [{"id": "upfiperiod_005061", "title": "Video - <em>Dersu Uzala</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005062", "title": "Video - <em>Bicycle Thieves (Ladri di biciclette)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005063", "title": "Video - <em>Highway Patrolman (El Patrullero)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005064", "title": "Video - <em>The Last Seduction</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_005065", "title": "Video - <em>Josh and S.A.M.</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005066", "title": "Video - <em>Shoah</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005067", "title": "Video - <em>Dangerous Game</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005063", "title": "Video - <em>Highway Patrolman (El Patrullero)</em>."}
+next: {"id": "upfiperiod_005065", "title": "Video - <em>Josh and S.A.M.</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Last Seduction</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Last Seduction</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - The Last Seduction. <em>Sight and Sound</em>, <em>4</em>(12), 59."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-09 (Entry Created; A. Mendizabal)"
+---

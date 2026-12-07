@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Books - Lee: a romance."
+title_html: "Books - Lee: a romance."
+permalink: "/articles/upfiperiod_007404.html"
+objectid: "upfiperiod_007404"
+article_identifier: "UPFI-TCC-PER-00114.041"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Roddick, Nick", "first_last": "Nick Roddick", "last": "Roddick", "first": "Nick", "initials": "N."}]
+pages: "p. 33 (1 p)"
+page_range: "33"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00114"
+issue_label: "Vol. 7, no. 11 (Nov 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00114.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1997"
+link_external: ""
+position: 41
+issue_total: 134
+nearby: [{"id": "upfiperiod_007401", "title": "Books - Surfing the zeitgeist.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007402", "title": "Books - Foster child: an intimate biography of Jodie Foster.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007403", "title": "Books - Joyce and Ginnie: the letters of Joyce Grenfell and Virginia Graham.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007404", "title": "Books - Lee: a romance.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007405", "title": "Books - The Sharon Stone story; uncaged: the biography of Nicolas Cage.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007406", "title": "Books - Stanley Kubrick: a biogaphy.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007407", "title": "Books - Hurrell's Hollywood portraits.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007403", "title": "Books - Joyce and Ginnie: the letters of Joyce Grenfell and Virginia Graham."}
+next: {"id": "upfiperiod_007405", "title": "Books - The Sharon Stone story; uncaged: the biography of Nicolas Cage."}
+citations: {"chicago": "Nick Roddick, “Books - Lee: a romance,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 33.", "mla": "Roddick, Nick. “Books - Lee: a romance.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 33.", "apa": "Roddick, N. (1997, Nov). Books - Lee: a romance. <em>Sight and Sound</em>, <em>7</em>(11), 33."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-15 (Entry Created; A. Mendizabal)"
+---

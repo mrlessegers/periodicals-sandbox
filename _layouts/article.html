@@ -1,0 +1,175 @@
+---
+# One article record. Data: front matter written by scripts/build_articles.py
+layout: default
+---
+{%- assign browse = '/browse.html' | relative_url -%}
+{%- assign issue_url = '/issues/' | append: page.issue_id | append: '.html' | relative_url -%}
+{%- assign mag_url = '/magazines/' | append: page.magazine_slug | append: '.html' | relative_url -%}
+{%- assign h = page.headings -%}
+{%- assign n_head = h.films.size | plus: h.people.size | plus: h.organisations.size | plus: h.tv.size | plus: h.subjects.size -%}
+<article class="article-record" itemscope itemtype="https://schema.org/Article">
+<div class="article-head">
+  <div class="container py-4">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb mb-3">
+      <li class="breadcrumb-item"><a href="{{ '/magazines/' | relative_url }}">Magazines</a></li>
+      <li class="breadcrumb-item"><a href="{{ mag_url }}">{{ page.magazine | escape }}</a></li>
+      <li class="breadcrumb-item"><a href="{{ issue_url }}">{{ page.issue_label | escape }}</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Article {{ page.position }} of {{ page.issue_total }}</li>
+    </ol></nav>
+    <div class="row align-items-end g-4">
+      <div class="col-lg-9">
+        <p class="article-kicker mb-2">
+          {%- if page.nature != "" %}<a href="{{ browse }}#n1={{ page.nature_code | url_encode }}">{{ page.nature | escape }}</a>{% endif -%}
+          {%- for n in page.nature2 %} <span class="sep">·</span> <a href="{{ browse }}#n2={{ page.nature2_raw[forloop.index0] | url_encode }}">{{ n | escape }}</a>{% endfor -%}
+        </p>
+        <h1 class="article-title" itemprop="headline">{{ page.title_html }}</h1>
+        {%- if page.authors.size > 0 %}
+        <p class="article-byline">by {% for p in page.authors %}<a href="{{ browse }}#au={{ p.name | url_encode }}" itemprop="author">{{ p.first_last | escape }}</a>{% unless forloop.last %}{% if forloop.rindex == 2 %} and {% else %}, {% endif %}{% endunless %}{% endfor %}</p>
+        {%- endif %}
+        <p class="article-source mb-0">In <a href="{{ mag_url }}"><em itemprop="isPartOf">{{ page.magazine | escape }}</em></a>, <a href="{{ issue_url }}">{{ page.issue_label | escape }}</a>{% if page.page_range != "" %}, {% if page.page_range contains '–' %}pp.{% else %}p.{% endif %} {{ page.page_range }}{% endif %}</p>
+      </div>
+      <div class="col-lg-3 text-lg-end">
+        <a class="btn btn-warning" href="#cite">Cite this article</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row g-5">
+    <div class="col-lg-8">
+
+      {%- if page.abstract != "" %}
+      <section class="mb-5" aria-labelledby="abstract-h">
+        <h2 id="abstract-h" class="section-label">Abstract</h2>
+        <blockquote class="article-abstract" itemprop="abstract">{{ page.abstract }}</blockquote>
+      </section>
+      {%- endif %}
+
+      <section class="mb-5" aria-labelledby="index-h">
+        <h2 id="index-h" class="section-label">Indexed under</h2>
+        {%- if n_head == 0 %}
+        <p class="text-muted">No subject headings yet for this article.</p>
+        {%- endif %}
+        {%- if h.films.size > 0 %}
+        <h3 class="heading-group">Films</h3>
+        <ul class="film-list list-unstyled">
+          {%- for f in h.films %}
+          <li><a href="{{ browse }}#film={{ f.heading | url_encode }}" class="film-title">{{ f.title | escape }}</a>
+            <span class="film-meta">{% if f.director %}{{ f.director | escape }}{% endif %}{% if f.country %}{% if f.director %} · {% endif %}{{ f.country | escape }}{% endif %}{% if f.year %}{% if f.director or f.country %} · {% endif %}{{ f.year }}{% endif %}</span></li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+        {%- if h.people.size > 0 %}
+        <h3 class="heading-group">People</h3>
+        <p>{% for x in h.people %}<a class="heading-tag" href="{{ browse }}#per={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>
+        {%- endif %}
+        {%- if h.organisations.size > 0 %}
+        <h3 class="heading-group">Organisations</h3>
+        <p>{% for x in h.organisations %}<a class="heading-tag" href="{{ browse }}#org={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>
+        {%- endif %}
+        {%- if h.tv.size > 0 %}
+        <h3 class="heading-group">Television</h3>
+        <p>{% for x in h.tv %}<a class="heading-tag" href="{{ browse }}#tv={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>
+        {%- endif %}
+        {%- if h.subjects.size > 0 %}
+        <h3 class="heading-group">Subjects</h3>
+        <p>{% for x in h.subjects %}<a class="heading-tag subject" href="{{ browse }}#sub={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>
+        {%- endif %}
+      </section>
+
+      <section id="cite" class="mb-5 cite-box" aria-labelledby="cite-h">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+          <h2 id="cite-h" class="section-label mb-0">Cite this article</h2>
+          <div class="btn-group btn-group-sm" role="tablist" aria-label="Citation style">
+            <button type="button" class="btn btn-outline-secondary active" data-style="chicago" role="tab" aria-selected="true">Chicago</button>
+            <button type="button" class="btn btn-outline-secondary" data-style="mla" role="tab" aria-selected="false">MLA</button>
+            <button type="button" class="btn btn-outline-secondary" data-style="apa" role="tab" aria-selected="false">APA</button>
+          </div>
+        </div>
+        <p class="cite-text" id="citeText" data-chicago="{{ page.citations.chicago | escape }}" data-mla="{{ page.citations.mla | escape }}" data-apa="{{ page.citations.apa | escape }}">{{ page.citations.chicago }}</p>
+        <button type="button" class="btn btn-sm btn-primary" id="copyCite">Copy citation</button>
+        <span class="small text-muted ms-2" id="copyNote" aria-live="polite"></span>
+      </section>
+
+      <section aria-labelledby="record-h">
+        <h2 id="record-h" class="section-label">Record details</h2>
+        <dl class="record-dl">
+          <dt>Article ID</dt><dd>{{ page.article_identifier }}</dd>
+          {%- if page.pages != "" %}<dt>Pages</dt><dd>{{ page.pages | escape }}</dd>{% endif %}
+          {%- if page.nature_code != "" %}<dt>Article type (FIAF)</dt><dd>{{ page.nature_code | escape }}{% for n in page.nature2_raw %}; {{ n | escape }}{% endfor %}</dd>{% endif %}
+          {%- if page.language != "" %}<dt>Language</dt><dd>{% if page.language == "eng" %}English{% else %}{{ page.language | escape }}{% endif %}</dd>{% endif %}
+          {%- if page.issue_publisher != "" %}<dt>Publisher</dt><dd>{{ page.issue_publisher | escape }}</dd>{% endif %}
+          {%- if page.source != "" %}<dt>Collection</dt><dd>{{ page.source | escape }}</dd>{% endif %}
+          {%- if page.location != "" %}<dt>Shelf location</dt><dd>{{ page.location | escape }}</dd>{% endif %}
+          {%- if page.access_conditions != "" %}<dt>Access</dt><dd>{{ page.access_conditions | escape }}</dd>{% endif %}
+          {%- if page.rightsstatement != "" %}<dt>Rights</dt><dd><a href="{{ page.rightsstatement }}" target="_blank" rel="noopener">{% if page.rightsstatement contains 'InC-EDU' %}In Copyright – Educational Use Permitted{% elsif page.rightsstatement contains 'InC' %}In Copyright{% elsif page.rightsstatement contains 'NoC' %}No Copyright{% else %}Rights statement{% endif %}</a></dd>{% endif %}
+          {%- if page.indexing_history != "" %}<dt>Indexing history</dt><dd class="small">{{ page.indexing_history | escape }}</dd>{% endif %}
+        </dl>
+      </section>
+    </div>
+
+    <aside class="col-lg-4">
+      <div class="issue-panel mb-4">
+        <div class="d-flex gap-3">
+          {%- if page.issue_cover != "" %}<a href="{{ issue_url }}" class="flex-shrink-0"><img class="issue-panel-cover" src="{{ page.issue_cover }}" alt="Cover of {{ page.magazine | escape }}, {{ page.issue_label | escape }}" loading="lazy"></a>{% endif %}
+          <div>
+            <div class="section-label mb-1">Published in</div>
+            <a class="issue-panel-mag" href="{{ mag_url }}">{{ page.magazine | escape }}</a>
+            <div class="small">{{ page.issue_label | escape }}</div>
+            <div class="small text-muted">Article {{ page.position }} of {{ page.issue_total }}</div>
+          </div>
+        </div>
+        <div class="d-grid gap-2 mt-3">
+          <a class="btn btn-outline-secondary btn-sm" href="{{ issue_url }}">Issue contents</a>
+          {%- if page.link_external != "" %}<a class="btn btn-outline-secondary btn-sm" href="{{ page.link_external }}" target="_blank" rel="noopener">Read the issue online &#8599;</a>{% endif %}
+        </div>
+      </div>
+
+      {%- if page.image != "" and page.image != page.issue_cover %}
+      <div class="mb-4">
+        <div class="section-label mb-2">Article pages</div>
+        <a class="page-scan spotlight" href="{{ page.image }}" data-download="true" title="View the page scan full screen">
+          <img src="{{ page.image }}" alt="Scan of the article pages" loading="lazy">
+          <span class="page-scan-hint">View full screen</span>
+        </a>
+      </div>
+      {%- endif %}
+
+      <nav class="toc-panel" aria-label="Nearby articles in this issue">
+        <div class="section-label mb-2">In this issue</div>
+        <ol class="list-unstyled mb-2">
+          {%- for n in page.nearby %}
+          <li{% if n.here %} class="here" aria-current="page"{% endif %}>{% if n.here %}<span>{{ n.title }}</span>{% else %}<a href="{{ '/articles/' | append: n.id | append: '.html' | relative_url }}">{{ n.title }}</a>{% endif %}<small>{{ n.pages | escape }}</small></li>
+          {%- endfor %}
+        </ol>
+        <a class="small fw-semibold" href="{{ issue_url }}">All {{ page.issue_total }} articles &rarr;</a>
+      </nav>
+    </aside>
+  </div>
+
+  <nav class="article-pager row g-3 mt-5" aria-label="Previous and next article in this issue">
+    <div class="col-md-6">{% if page.prev %}<a class="pager-card" href="{{ '/articles/' | append: page.prev.id | append: '.html' | relative_url }}"><span class="pager-dir">&larr; Previous in issue</span><span class="pager-title">{{ page.prev.title }}</span></a>{% endif %}</div>
+    <div class="col-md-6">{% if page.next %}<a class="pager-card text-md-end" href="{{ '/articles/' | append: page.next.id | append: '.html' | relative_url }}"><span class="pager-dir">Next in issue &rarr;</span><span class="pager-title">{{ page.next.title }}</span></a>{% endif %}</div>
+  </nav>
+</div>
+</article>
+<script src="{{ '/assets/lib/spotlight.bundle.js' | relative_url }}"></script>
+<script>
+(function () {
+  var box = document.getElementById('citeText'), note = document.getElementById('copyNote');
+  document.querySelectorAll('[data-style]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('[data-style]').forEach(function (x) { x.classList.toggle('active', x === b); x.setAttribute('aria-selected', x === b); });
+      box.innerHTML = box.dataset[b.dataset.style]; note.textContent = '';
+    });
+  });
+  document.getElementById('copyCite').addEventListener('click', function () {
+    var html = box.innerHTML, text = box.textContent;
+    function done() { note.textContent = 'Copied'; }
+    if (navigator.clipboard && window.ClipboardItem) {
+      navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([text], { type: 'text/plain' }) })]).then(done, function () { navigator.clipboard.writeText(text).then(done); });
+    } else if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done); }
+  });
+})();
+</script>
