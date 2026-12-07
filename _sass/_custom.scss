@@ -382,3 +382,39 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
 .hi-card.hi-film .hi-card-top a { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
 .hi-card.hi-lc { border-top-color: #2c5d7c; }
 .hi-open { font-weight: 700; color: $crimson; text-decoration: none; }
+
+/* Search page (_layouts/search.html) */
+.search-intro { max-width: 56rem; }
+.search-page #q { font-size: 1.05rem; }
+.search-tips { background: #fff; border: 1px solid $rule; padding: 1rem 1.25rem; max-width: 60rem; font-size: .9rem; }
+.search-tips dl { display: grid; grid-template-columns: 8rem 1fr; gap: .35rem 1rem; margin: 0; }
+.search-tips dt { font-weight: 700; color: $crimson; }
+.search-tips dd { margin: 0; }
+.search-tips code, .search-intro code { background: $paper-2; color: $ink; padding: 0 .25rem; border-radius: 2px; }
+.adv-panel { background: #fff; border: 1px solid $rule; border-top: 3px solid $crimson; padding: 1rem 1.25rem; }
+.adv-row { display: flex; gap: .5rem; align-items: center; margin-bottom: .5rem; }
+.adv-row .adv-op { flex: 0 0 5.5rem; }
+.adv-row .adv-field { flex: 0 0 13rem; }
+.adv-row:first-child .adv-op { visibility: hidden; }
+.adv-row .adv-del { color: $muted; font-size: 1.3rem; line-height: 1; text-decoration: none; padding: 0 .3rem; }
+.active-query { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .75rem; }
+.qchip { display: inline-flex; align-items: center; gap: .35rem; background: $ink; color: #fff; font-size: .82rem; padding: .2rem .25rem .2rem .6rem; border-radius: 2px; }
+.qchip.neg { background: #5c5650; text-decoration: none; }
+.qchip em { color: $amber; font-style: normal; }
+.qchip button { border: 0; background: none; color: #fff; opacity: .7; font-size: 1rem; line-height: 1; padding: 0 .2rem; }
+.qchip button:hover { opacity: 1; }
+.refine { background: #fff; border: 1px solid $rule; padding: .9rem 1rem; }
+.refine-h { font-family: inherit; font-size: .72rem !important; letter-spacing: .14em; text-transform: uppercase; color: $crimson; margin-bottom: .6rem; }
+.refine-group + .refine-group { border-top: 1px solid $rule; margin-top: .6rem; padding-top: .6rem; }
+.refine-label { font-weight: 700; font-size: .85rem; margin-bottom: .25rem; }
+.refine ul { list-style: none; padding: 0; margin: 0; }
+.refine li { display: flex; justify-content: space-between; gap: .5rem; font-size: .85rem; line-height: 1.3; padding: .1rem 0; }
+.refine li button { border: 0; background: none; padding: 0; text-align: left; color: $ink; }
+.refine li button:hover { color: $crimson; text-decoration: underline; }
+.refine-n { color: $muted; font-size: .78rem; }
+.search-page .result-thumb { width: 72px; height: 96px; object-fit: cover; background: #f1f1f1; flex-shrink: 0; }
+.search-page .result-title { font-size: 1.05rem; }
+.search-page .result-tags .tag { display: inline-block; font-size: .75rem; padding: 0 .35rem; margin: 0 .25rem .25rem 0; border: 1px solid $rule; background: #fff; color: $ink; text-decoration: none; border-radius: 2px; }
+.search-page .result-tags .tag:hover { border-color: $crimson; color: $crimson; }
+.search-page mark { background: rgba(217, 162, 27, .38); color: inherit; padding: 0 .05em; }
+.search-none { background: #fff; border: 1px solid $rule; padding: 1rem 1.25rem; max-width: 40rem; }

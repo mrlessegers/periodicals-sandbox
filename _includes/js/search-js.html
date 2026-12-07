@@ -1,0 +1,311 @@
+<script src="{{ '/assets/js/heading-groups.js' | relative_url }}"></script>
+<script>
+/* Search page. Query language: words (prefix match), "phrases", OR, -word / NOT word, field:word, field:"phrase", year:1990-1999.
+ * URL: ?q=…&mag=…&from=…&to=…&type=…&rec=article|issue&sort=…&page=…  (the advanced form only builds these). */
+(function () {
+  var BASE = {{ '/' | relative_url | jsonify }};
+  var PER_PAGE = 25;
+  var FIELDS = {   // query field -> [label, haystack keys]
+    any: ['Any field', ['t', 'au', 'ab', 'h', 'mag', 'iss', 'n1']],
+    title: ['Title', ['t']], author: ['Author', ['au']], abstract: ['Abstract', ['ab']],
+    heading: ['Any index heading', ['h']], subject: ['FIAF subject', ['sub']], lc: ['LC subject', ['lcsh']],
+    person: ['Person', ['per']], org: ['Organisation', ['org']], film: ['Film', ['film']], tv: ['TV title', ['tv']],
+    magazine: ['Magazine', ['mag']], type: ['Article type', ['n1', 'n2']], year: ['Year', []]
+  };
+  var ALIAS = { ti: 'title', au: 'author', ab: 'abstract', sub: 'subject', su: 'subject', lcsh: 'lc', per: 'person', name: 'person', organisation: 'org', organization: 'org', corp: 'org', mag: 'magazine', journal: 'magazine', kw: 'any' };
+  var WEIGHT = { t: 6, h: 4, sub: 4, lcsh: 4, per: 4, org: 4, film: 4, tv: 4, au: 3, ab: 2, x: 2, mag: 1, iss: 1, n1: 1, n2: 1 };
+  var ROW_FIELDS = ['any', 'title', 'author', 'abstract', 'heading', 'subject', 'lc', 'person', 'org', 'film', 'tv'];
+
+  var data, items, fk = {}, state = {}, lastHits = [];
+  var el = function (id) { return document.getElementById(id); };
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function norm(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function reEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+  /* ---------- query parsing ---------- */
+  function parse(q) {
+    var re = /(-)?(?:([a-z]+):)?(?:"([^"]*)"?|(\S+))/gi, m, clauses = [], pendingNot = false, joinOr = false;
+    while ((m = re.exec(q))) {
+      var word = m[4], phrase = m[3];
+      if (!m[1] && !m[2] && word === 'OR') { joinOr = clauses.length > 0; continue; }
+      if (!m[1] && !m[2] && word === 'AND') continue;
+      if (!m[1] && !m[2] && word === 'NOT') { pendingNot = true; continue; }
+      var field = (m[2] || 'any').toLowerCase(); field = ALIAS[field] || field;
+      if (!FIELDS[field]) { field = 'any'; word = m[0].replace(/^-/, ''); phrase = undefined; }
+      var text = phrase !== undefined ? phrase : word;
+      if (!text || !norm(text).replace(/[^a-z0-9]/g, '')) { continue; }
+      var t = { field: field, text: text, phrase: phrase !== undefined, neg: !!m[1] || pendingNot };
+      pendingNot = false;
+      if (field === 'year') { var y = text.match(/(\d{4})(?:\s*[-–]\s*(\d{4}))?/); if (!y) continue; t.from = +y[1]; t.to = +(y[2] || y[1]); }
+      else t.re = new RegExp('(^|[^a-z0-9])' + reEsc(norm(text).trim()).replace(/\s+/g, '[^a-z0-9]+') + (t.phrase ? '(?![a-z0-9])' : ''));
+      if (joinOr && !t.neg && clauses.length && !clauses[clauses.length - 1].neg) clauses[clauses.length - 1].alts.push(t);
+      else clauses.push({ neg: t.neg, alts: [t] });
+      joinOr = false;
+    }
+    return clauses;
+  }
+  function describe(t) {
+    var v = t.field === 'year' ? (t.from === t.to ? t.from : t.from + '–' + t.to) : (t.phrase ? '“' + t.text + '”' : t.text);
+    return (t.field === 'any' ? '' : FIELDS[t.field][0] + ': ') + v;
+  }
+  function quote(v) { v = v.trim(); return /\s|:/.test(v) && !/^".*"$/.test(v) ? '"' + v.replace(/"/g, '') + '"' : v; }
+
+  /* ---------- data ---------- */
+  fetch(BASE + 'assets/data/browse.json').then(function (r) { return r.json(); }).then(function (d) {
+    data = d; items = d.items;
+    d.facets.forEach(function (f) { fk[f.key] = f; });
+    function vals(it, k, withLabels) { var f = fk[k]; if (!f || !it[k]) return ''; return it[k].map(function (i) { return f.values[i] + (withLabels && f.labels ? ' ' + f.labels[i] : ''); }).join(' | '); }
+    items.forEach(function (it) {
+      var hs = { t: it.t, au: vals(it, 'au'), ab: it.abf || it.ab || '', sub: vals(it, 'sub'), lcsh: vals(it, 'lcsh'), per: vals(it, 'per'), org: vals(it, 'org'),
+        film: vals(it, 'film', true), tv: vals(it, 'tv'), mag: vals(it, 'mag'), iss: vals(it, 'iss'), n1: vals(it, 'n1'), n2: vals(it, 'n2'), x: it.x || '' };
+      hs.h = [hs.sub, hs.lcsh, hs.per, hs.org, hs.film, hs.tv, hs.x].join(' | ');
+      it._h = {}; Object.keys(hs).forEach(function (k) { it._h[k] = norm(hs[k]); });
+      it._y = it.yr ? +fk.yr.values[it.yr[0]] : null;
+      it._issue = fk.lvl.values[it.lvl[0]] === 'Issue';
+    });
+    el('loadNote').textContent = items.length.toLocaleString() + ' issues and articles';
+    el('magList').innerHTML = fk.mag.values.slice().sort().map(function (m) { return '<option value="' + esc(m) + '">'; }).join('');
+    el('advType').innerHTML += (fk.n1 ? fk.n1.values.slice().sort() : []).map(function (v) { return '<option value="' + esc(v) + '">' + esc(v) + '</option>'; }).join('');
+    readUrl(); run(false);
+    window.addEventListener('popstate', function () { readUrl(); run(false); });
+  }).catch(function () { el('loadNote').textContent = 'The index could not be loaded. Reload the page to try again.'; });
+
+  /* ---------- matching ---------- */
+  function matchTerm(it, t) {
+    if (t.field === 'year') return it._y !== null && it._y >= t.from && it._y <= t.to ? 1 : 0;
+    var keys = t.field === 'any' ? ['t', 'au', 'ab', 'sub', 'lcsh', 'per', 'org', 'film', 'tv', 'x', 'mag', 'iss', 'n1'] : (t.field === 'heading' ? ['sub', 'lcsh', 'per', 'org', 'film', 'tv', 'x'] : FIELDS[t.field][1]);
+    var score = 0;
+    keys.forEach(function (k) { if (t.re.test(it._h[k])) score = Math.max(score, WEIGHT[k] || 1); });
+    return score;
+  }
+  function search() {
+    var clauses = parse(state.q || ''), filt = [];
+    if (state.mag) filt.push(function (it) { return fk.mag.values[it.mag[0]] === state.mag; });
+    if (state.from || state.to) { var a = +state.from || 0, b = +state.to || 9999; filt.push(function (it) { return it._y !== null && it._y >= a && it._y <= b; }); }
+    if (state.type) filt.push(function (it) { return it.n1 && fk.n1.values[it.n1[0]] === state.type; });
+    if (state.rec) filt.push(function (it) { return state.rec === 'issue' ? it._issue : !it._issue; });
+    var positive = clauses.some(function (c) { return !c.neg; });
+    if (!positive && !filt.length) return null;
+    var hits = [];
+    items.forEach(function (it) {
+      for (var i = 0; i < filt.length; i++) if (!filt[i](it)) return;
+      var score = 0;
+      for (var c = 0; c < clauses.length; c++) {
+        var best = 0; clauses[c].alts.forEach(function (t) { best = Math.max(best, matchTerm(it, t)); });
+        if (clauses[c].neg ? best : !best) return;
+        score += best;
+      }
+      if (!it._issue) score += .1;
+      hits.push({ it: it, s: score });
+    });
+    var title = function (h) { return norm(h.it.t); };
+    var by = {
+      rel: function (a, b) { return b.s - a.s || a.it.o - b.it.o; },
+      new: function (a, b) { return (b.it._y || 0) - (a.it._y || 0) || a.it.o - b.it.o; },
+      old: function (a, b) { return (a.it._y || 9999) - (b.it._y || 9999) || a.it.o - b.it.o; },
+      mag: function (a, b) { return a.it.o - b.it.o; },
+      title: function (a, b) { return title(a) < title(b) ? -1 : title(a) > title(b) ? 1 : 0; }
+    };
+    hits.sort(by[state.sort] || by.rel);
+    return { hits: hits, clauses: clauses };
+  }
+
+  /* ---------- URL and form ---------- */
+  var KEYS = ['q', 'mag', 'from', 'to', 'type', 'rec', 'sort', 'page'];
+  function readUrl() {
+    var p = new URLSearchParams(location.search); state = {};
+    KEYS.forEach(function (k) { if (p.get(k)) state[k] = p.get(k); });
+    el('q').value = state.q || '';
+    el('sortSelect').value = state.sort || 'rel';
+    el('advMag').value = state.mag || ''; el('advFrom').value = state.from || ''; el('advTo').value = state.to || ''; el('advType').value = state.type || '';
+    (document.querySelector('input[name=rec][value="' + (state.rec || '') + '"]') || el('recAll')).checked = true;
+    buildRows(parse(state.q || ''));
+    if (state.mag || state.from || state.to || state.type || state.rec) openPanel('adv', true);
+  }
+  function writeUrl(push) {
+    var p = new URLSearchParams();
+    KEYS.forEach(function (k) { if (state[k] && !(k === 'page' && +state.page === 1) && !(k === 'sort' && state.sort === 'rel')) p.set(k, state[k]); });
+    var url = location.pathname + (p.toString() ? '?' + p.toString() : '');
+    history[push ? 'pushState' : 'replaceState'](null, '', url);
+  }
+  function rowHtml(r) {
+    r = r || { op: 'AND', field: 'any', text: '' };
+    return '<div class="adv-row">' +
+      '<select class="form-select form-select-sm adv-op" aria-label="Combine"><option' + (r.op === 'AND' ? ' selected' : '') + '>AND</option><option' + (r.op === 'OR' ? ' selected' : '') + '>OR</option><option' + (r.op === 'NOT' ? ' selected' : '') + '>NOT</option></select>' +
+      '<select class="form-select adv-field" aria-label="Field">' + ROW_FIELDS.map(function (f) { return '<option value="' + f + '"' + (f === r.field ? ' selected' : '') + '>' + FIELDS[f][0] + '</option>'; }).join('') + '</select>' +
+      '<input class="form-control adv-text" type="text" aria-label="Search for" placeholder="word or “exact phrase”" value="' + esc(r.text) + '">' +
+      '<button type="button" class="btn btn-link adv-del" title="Remove this line" aria-label="Remove this line">&times;</button></div>';
+  }
+  function buildRows(clauses) {
+    var rows = [];
+    clauses.forEach(function (c, i) {
+      c.alts.forEach(function (t, j) {
+        if (t.field === 'year') return;
+        rows.push({ op: c.neg ? 'NOT' : (j > 0 ? 'OR' : 'AND'), field: ROW_FIELDS.indexOf(t.field) > -1 ? t.field : 'any', text: t.phrase ? '"' + t.text + '"' : t.text });
+      });
+    });
+    while (rows.length < 3) rows.push(null);
+    el('advRows').innerHTML = rows.map(rowHtml).join('');
+  }
+  function rowsToQuery() {
+    var parts = [];
+    el('advRows').querySelectorAll('.adv-row').forEach(function (r) {
+      var text = r.querySelector('.adv-text').value.trim(); if (!text) return;
+      var field = r.querySelector('.adv-field').value, op = r.querySelector('.adv-op').value;
+      var words = /^".*"$/.test(text) ? [text] : (field === 'any' ? text.split(/\s+/) : [quote(text)]);
+      var s = words.map(function (w) { return (field === 'any' ? '' : field + ':') + w; }).join(' ');
+      if (op === 'NOT') s = words.map(function (w) { return '-' + (field === 'any' ? '' : field + ':') + w; }).join(' ');
+      if (op === 'OR' && parts.length) parts.push('OR');
+      parts.push(s);
+    });
+    return parts.join(' ');
+  }
+  function openPanel(which, open) {
+    var b = el(which + 'Toggle'), p = el(which + 'Panel');
+    if (open === undefined) open = p.hidden;
+    p.hidden = !open; b.setAttribute('aria-expanded', open);
+    if (which === 'adv') { el('q').disabled = open; el('q').placeholder = open ? 'Using the advanced search below' : el('q').getAttribute('data-ph'); }
+  }
+  el('q').setAttribute('data-ph', el('q').placeholder);
+
+  /* ---------- rendering ---------- */
+  function tagList(it, k) {
+    var f = fk[k]; if (!f || !it[k]) return '';
+    return it[k].map(function (i) { return '<a class="tag" href="?q=' + encodeURIComponent((k === 'au' ? 'author:' : 'type:') + quote(f.values[i])) + '">' + esc(f.values[i]) + '</a>'; }).join('');
+  }
+  function groups(it) {
+    function g(k, kind) { var f = fk[k]; if (!f || !it[k]) return []; return it[k].map(function (i) { return [f.labels ? f.labels[i] : f.values[i], f.values[i], kind === undefined ? (f.notes ? f.notes[i] : '') : kind]; }); }
+    return { s: g('sub', ''), l: g('lcsh', ''), f: g('film'), p: g('per', 'per').concat(g('org', 'org')), t: g('tv', '') };
+  }
+  function snippet(it, res) {
+    var full = it.abf || it.ab || ''; if (!full) return '';
+    var n = norm(full), at = -1;
+    res.forEach(function (re) { var m = re.exec(n); if (m && (at < 0 || m.index < at)) at = m.index; });
+    if (at < 260 || full.length <= 360) return full.length > 360 ? full.slice(0, 360).replace(/\s+\S*$/, '') + '…' : full;
+    var start = full.lastIndexOf(' ', at - 80);
+    return '…' + full.slice(start + 1, start + 361).replace(/\s+\S*$/, '') + '…';
+  }
+  function highlight(root, res) {
+    if (!res.length) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var text = node.nodeValue, n = norm(text), ranges = [];
+      if (n.length !== text.length) return; // decomposed characters: skip rather than misplace marks
+      res.forEach(function (re) {
+        var g = new RegExp(re.source, 'g'), m;
+        while ((m = g.exec(n))) { var s = m.index + m[1].length; ranges.push([s, m.index + m[0].length]); if (g.lastIndex === m.index) g.lastIndex++; }
+      });
+      if (!ranges.length) return;
+      ranges.sort(function (a, b) { return a[0] - b[0]; });
+      var frag = document.createDocumentFragment(), pos = 0;
+      ranges.forEach(function (r) {
+        if (r[0] < pos) return;
+        frag.appendChild(document.createTextNode(text.slice(pos, r[0])));
+        var mk = document.createElement('mark'); mk.textContent = text.slice(r[0], r[1]); frag.appendChild(mk); pos = r[1];
+      });
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+  function refine(hits) {
+    var defs = [['type', 'n1', 'Article type', 8], ['magazine', 'mag', 'Magazine', 8], ['year', 'yr', 'Year', 10], ['subject', 'sub', 'FIAF subject', 8],
+      ['lc', 'lcsh', 'LC subject', 6], ['person', 'per', 'Person', 8], ['film', 'film', 'Film', 6], ['org', 'org', 'Organisation', 5]];
+    var html = '<h2 class="h6 refine-h">Refine these results</h2>';
+    defs.forEach(function (d) {
+      var f = fk[d[1]]; if (!f) return;
+      var c = {}; hits.forEach(function (h) { (h.it[d[1]] || []).forEach(function (i) { c[i] = (c[i] || 0) + 1; }); });
+      var top = Object.keys(c).sort(function (a, b) { return c[b] - c[a] || (f.values[a] < f.values[b] ? -1 : 1); }).slice(0, d[3]);
+      if (top.length < 2 && !(top.length === 1 && c[top[0]] < hits.length)) return;
+      if (d[1] === 'yr') top.sort(function (a, b) { return f.values[a] - f.values[b]; });
+      html += '<div class="refine-group"><div class="refine-label">' + d[2] + '</div><ul>' + top.map(function (i) {
+        var label = f.labels ? f.labels[i] : f.values[i];
+        return '<li><button type="button" data-add="' + esc(d[0] + ':' + quote(f.values[i])) + '">' + esc(label) + '</button><span class="refine-n">' + c[i] + '</span></li>';
+      }).join('') + '</ul></div>';
+    });
+    el('refine').innerHTML = hits.length > 1 ? html : '';
+  }
+  function run(push) {
+    if (!data) return;
+    var r = search();
+    if (!r) { el('searchOut').hidden = true; el('searchEmpty').hidden = true; writeUrl(push); return; }
+    var hits = r.hits; lastHits = hits;
+    var pages = Math.max(1, Math.ceil(hits.length / PER_PAGE)), page = Math.min(pages, +state.page || 1);
+    el('searchOut').hidden = false;
+    el('numberOf').textContent = hits.length.toLocaleString() + (hits.length === 1 ? ' record' : ' records') + (hits.length > PER_PAGE ? ' · page ' + page + ' of ' + pages : '');
+    // active query chips
+    var chips = [];
+    r.clauses.forEach(function (c, ci) { chips.push('<span class="qchip' + (c.neg ? ' neg' : '') + '">' + (c.neg ? 'not ' : '') + c.alts.map(function (t) { return esc(describe(t)); }).join(' <em>or</em> ') + '<button type="button" data-drop="' + ci + '" aria-label="Remove">&times;</button></span>'); });
+    if (state.mag) chips.push('<span class="qchip">Magazine: ' + esc(state.mag) + '<button type="button" data-unset="mag" aria-label="Remove">&times;</button></span>');
+    if (state.from || state.to) chips.push('<span class="qchip">Years: ' + esc((state.from || '…') + '–' + (state.to || '…')) + '<button type="button" data-unset="from,to" aria-label="Remove">&times;</button></span>');
+    if (state.type) chips.push('<span class="qchip">Type: ' + esc(state.type) + '<button type="button" data-unset="type" aria-label="Remove">&times;</button></span>');
+    if (state.rec) chips.push('<span class="qchip">' + (state.rec === 'issue' ? 'Issues only' : 'Articles only') + '<button type="button" data-unset="rec" aria-label="Remove">&times;</button></span>');
+    el('activeQuery').innerHTML = chips.join('');
+    var res = [];
+    r.clauses.forEach(function (c) { if (!c.neg) c.alts.forEach(function (t) { if (t.re) res.push(t.re); }); });
+    var magV = fk.mag.values, out = el('results');
+    out.innerHTML = hits.slice((page - 1) * PER_PAGE, page * PER_PAGE).map(function (h) {
+      var it = h.it, isIssue = it._issue;
+      var href = isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'articles/' + it.id + '.html';
+      var img = it.img ? (it.img.indexOf('http') === 0 ? it.img : data.img[0] + it.img + data.img[1]) : '';
+      var ab = snippet(it, res);
+      return '<div class="result d-flex gap-3 py-3 border-bottom">' +
+        '<a href="' + href + '" tabindex="-1" aria-hidden="true">' + (img ? '<img class="result-thumb" loading="lazy" src="' + esc(img) + '" alt="">' : '<div class="result-thumb"></div>') + '</a>' +
+        '<div class="flex-grow-1 min-w-0">' +
+        '<div><span class="badge ' + (isIssue ? 'bg-dark' : 'bg-secondary') + ' me-1">' + (isIssue ? 'Issue' : 'Article') + '</span><a class="fw-bold result-title" href="' + href + '">' + esc(it.t || '(untitled)') + '</a></div>' +
+        '<div class="small text-muted"><a class="text-muted" href="' + BASE + 'magazines/' + it.ms + '.html">' + esc(magV[it.mag[0]]) + '</a>' +
+          (isIssue ? '' : ' · <a class="text-muted" href="' + BASE + 'issues/' + it.ii + '.html">' + esc(data.issues[it.ii] || it.ii) + '</a>') + (it.pg ? ' · ' + esc(it.pg) : '') + (isIssue && it._y ? ' · ' + it._y : '') + '</div>' +
+        (it.au ? '<div class="small mt-1 result-tags">' + tagList(it, 'au') + '</div>' : '') +
+        (ab ? '<p class="small text-muted mb-1 mt-1 abstract">' + esc(ab) + '</p>' : '') +
+        (it.n1 ? '<div class="mt-1 result-tags">' + tagList(it, 'n1') + '</div>' : '') + window.headingGroups(groups(it), BASE + 'browse.html') +
+        '</div></div>';
+    }).join('') || '<div class="search-none"><p><b>No records match.</b></p><ul><li>Check the spelling, or try fewer words.</li><li>Words in quotes must appear together, in that order.</li><li>Remove a field, year or magazine limit above.</li></ul></div>';
+    highlight(out, res);
+    refine(hits);
+    var pg = '';
+    if (pages > 1) {
+      var li = function (p, label, dis, act) { return '<li class="page-item' + (dis ? ' disabled' : '') + (act ? ' active' : '') + '"><button class="page-link" data-page="' + p + '">' + label + '</button></li>'; };
+      pg += li(page - 1, '&laquo;', page === 1);
+      var a = Math.max(1, page - 2), b = Math.min(pages, page + 2);
+      if (a > 1) pg += li(1, '1') + (a > 2 ? '<li class="page-item disabled"><span class="page-link">…</span></li>' : '');
+      for (var p = a; p <= b; p++) pg += li(p, p, false, p === page);
+      if (b < pages) pg += (b < pages - 1 ? '<li class="page-item disabled"><span class="page-link">…</span></li>' : '') + li(pages, pages);
+      pg += li(page + 1, '&raquo;', page === pages);
+    }
+    el('pager').innerHTML = pg;
+    writeUrl(push);
+  }
+
+  /* ---------- events ---------- */
+  el('searchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!el('advPanel').hidden) {
+      state.q = rowsToQuery(); el('q').value = state.q;
+      state.mag = el('advMag').value.trim(); state.from = el('advFrom').value.trim(); state.to = el('advTo').value.trim(); state.type = el('advType').value;
+      state.rec = (document.querySelector('input[name=rec]:checked') || {}).value || '';
+    } else state.q = el('q').value.trim();
+    state.page = 1; run(true);
+  });
+  el('advToggle').addEventListener('click', function () {
+    var opening = el('advPanel').hidden;
+    if (opening) buildRows(parse(el('q').value));
+    openPanel('adv', opening);
+  });
+  el('tipsToggle').addEventListener('click', function () { openPanel('tips'); });
+  el('addRow').addEventListener('click', function () { el('advRows').insertAdjacentHTML('beforeend', rowHtml()); });
+  el('advClear').addEventListener('click', function () { buildRows([]); el('advMag').value = el('advFrom').value = el('advTo').value = ''; el('advType').value = ''; el('recAll').checked = true; });
+  el('advRows').addEventListener('click', function (e) { var b = e.target.closest('.adv-del'); if (b) b.parentNode.remove(); });
+  el('sortSelect').addEventListener('change', function () { state.sort = this.value; state.page = 1; run(true); });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b || !data) return;
+    if (b.dataset.page) { state.page = +b.dataset.page; run(true); el('numberOf').scrollIntoView({ behavior: 'smooth' }); }
+    else if (b.dataset.add) { state.q = ((state.q || '') + ' ' + b.dataset.add).trim(); el('q').value = state.q; state.page = 1; buildRows(parse(state.q)); run(true); }
+    else if (b.dataset.drop !== undefined) {
+      var cl = parse(state.q || ''); cl.splice(+b.dataset.drop, 1);
+      state.q = cl.map(function (c) { return c.alts.map(function (t) { var f = t.field === 'any' ? '' : t.field + ':'; var v = t.field === 'year' ? (t.from === t.to ? t.from : t.from + '-' + t.to) : (t.phrase ? '"' + t.text + '"' : t.text); return (c.neg ? '-' : '') + f + v; }).join(' OR '); }).join(' ');
+      el('q').value = state.q; state.page = 1; buildRows(cl); run(true);
+    } else if (b.dataset.unset) { b.dataset.unset.split(',').forEach(function (k) { delete state[k]; }); readFormFromState(); state.page = 1; run(true); }
+  });
+  function readFormFromState() { el('advMag').value = state.mag || ''; el('advFrom').value = state.from || ''; el('advTo').value = state.to || ''; el('advType').value = state.type || ''; (document.querySelector('input[name=rec][value="' + (state.rec || '') + '"]') || el('recAll')).checked = true; }
+})();
+</script>
