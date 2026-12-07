@@ -308,6 +308,9 @@ function api_(p) {
       out = getRecord(p.payload || {});
     } else if (p.fn === 'getIssueArticles') {
       out = getIssueArticles(p.payload || {});
+    } else if (p.fn === 'lookupLoc' || p.fn === 'lookupFilms') {
+      checkKey_(p.key);
+      out = (p.fn === 'lookupLoc' ? lookupLoc : lookupFilms)(p.payload || {});
     } else if (p.fn === 'whoami') {
       out = { name: checkKey_(p.key) };
     } else if (saves[p.fn]) {
@@ -570,9 +573,62 @@ function addNewHeadings_(a) {
     if (AUTHORITY_TABS.indexOf(h.tab) < 0) return;
     var tab = readTab_(h.tab);
     if (!tab.rows.some(function (r) { return r.heading === h.heading; })) {
-      appendRow_(h.tab, { heading: h.heading, note: 'Added from the article form ' + today_() + (a.indexer ? ' by ' + a.indexer : '') + ' — to be checked', times_used: '1', source: 'UPFI local' });
+      appendRow_(h.tab, { heading: h.heading, note: 'Added from the article form ' + today_() + (a.indexer ? ' by ' + a.indexer : '') + ' — to be checked' + (h.note ? '. Source: ' + String(h.note).slice(0, 300) : ''), times_used: '1', source: 'UPFI local' });
       added.push(TABS[h.tab] + ': ' + h.heading);
     }
   });
   return added;
+}
+
+/* ---------------- outside lookups ---------------- */
+/* Called from the article form. Results are only suggestions: the form converts them to FIAF form
+ * and the cataloguer checks them before they are added (marked "to be checked"). */
+
+function fetchJson_(url, what) {
+  var res;
+  try {
+    res = UrlFetchApp.fetch(url, { muteHttpExceptions: true, headers: { Accept: 'application/json, application/sparql-results+json' } });
+  } catch (e) {
+    throw new Error(what + ' could not be reached. Try again in a moment.');
+  }
+  if (res.getResponseCode() !== 200) throw new Error(what + ' did not answer (HTTP ' + res.getResponseCode() + '). Try again in a moment.');
+  return JSON.parse(res.getContentText('UTF-8'));
+}
+
+/* Library of Congress Name Authority File (id.loc.gov suggest2), personal or corporate names. */
+function lookupLoc(q) {
+  var text = String(q.q || '').trim();
+  if (text.length < 2) throw new Error('Type at least two letters.');
+  var url = 'https://id.loc.gov/authorities/names/suggest2?searchtype=keyword&count=12&q=' + encodeURIComponent(text) +
+    '&rdftype=' + (q.type === 'corporate' ? 'CorporateName' : 'PersonalName');
+  var j = fetchJson_(url, 'The Library of Congress');
+  return (j.hits || []).map(function (h) {
+    return { label: h.aLabel || h.suggestLabel || h.label || '', uri: h.uri || '' };
+  }).filter(function (h) { return h.label; });
+}
+
+/* Wikidata: films (or TV titles) matching the words, with original title, year, directors and countries of origin. */
+function lookupFilms(q) {
+  var text = String(q.q || '').trim();
+  if (text.length < 2) throw new Error('Type at least two letters.');
+  var types = q.tv ? 'wd:Q5398426 wd:Q21191270 wd:Q506240 wd:Q1259759' : 'wd:Q11424 wd:Q24862 wd:Q506240 wd:Q202866 wd:Q93204 wd:Q24869 wd:Q229390';
+  var sparql =
+    'SELECT ?film (SAMPLE(?lab) AS ?label) (SAMPLE(?ot) AS ?orig) (MIN(YEAR(?d)) AS ?year) (MIN(?num) AS ?rank) ' +
+    '(GROUP_CONCAT(DISTINCT ?dirLabel; separator="|") AS ?dirs) (GROUP_CONCAT(DISTINCT ?cname; separator="|") AS ?countries) WHERE { ' +
+    'SERVICE wikibase:mwapi { bd:serviceParam wikibase:api "EntitySearch"; wikibase:endpoint "www.wikidata.org"; ' +
+    'mwapi:search ' + JSON.stringify(text) + '; mwapi:language "en"; mwapi:limit "30". ?film wikibase:apiOutputItem mwapi:item. ?num wikibase:apiOrdinal true. } ' +
+    '?film wdt:P31 ?type . VALUES ?type { ' + types + ' } ' +
+    'OPTIONAL { ?film rdfs:label ?lab . FILTER(LANG(?lab) = "en") } ' +
+    'OPTIONAL { ?film wdt:P1476 ?ot } OPTIONAL { ?film wdt:P577 ?d } ' +
+    'OPTIONAL { ?film wdt:P57 ?dir . ?dir rdfs:label ?dirLabel . FILTER(LANG(?dirLabel) = "en") } ' +
+    'OPTIONAL { ?film wdt:P495 ?c . ?c rdfs:label ?cname . FILTER(LANG(?cname) = "en") } ' +
+    '} GROUP BY ?film ORDER BY ?rank LIMIT 12';
+  var j = fetchJson_('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(sparql), 'Wikidata');
+  return ((j.results || {}).bindings || []).map(function (b) {
+    function v(k) { return b[k] ? b[k].value : ''; }
+    return {
+      qid: v('film').replace(/^.*\//, ''), label: v('label'), orig: v('orig'), year: v('year'),
+      directors: v('dirs') ? v('dirs').split('|') : [], countries: v('countries') ? v('countries').split('|') : []
+    };
+  });
 }
