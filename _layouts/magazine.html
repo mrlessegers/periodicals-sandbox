@@ -40,6 +40,9 @@ document.querySelectorAll('#yearFilter button').forEach(function (btn) {
     });
   });
 });
+</script>
+<script src="{{ '/assets/js/heading-groups.js' | relative_url }}"></script>
+<script>
 (function () {
   var data = null, box = document.getElementById('magSearch'), out = document.getElementById('magResults');
   var itemUrl = "{{ '/articles/' | relative_url }}", browseUrl = "{{ '/browse.html' | relative_url }}#", issueUrl = "{{ '/issues/' | relative_url }}";
@@ -52,8 +55,8 @@ document.querySelectorAll('#yearFilter button').forEach(function (btn) {
       return terms.every(function (t) { return hay.indexOf(t) > -1; });
     });
     var rows = hits.slice(0, 200).map(function (a) {
-      var tags = a.h.map(function (h) { return '<a class="badge rounded-pill bg-light text-dark border fw-normal text-decoration-none me-1" href="' + browseUrl + encodeURIComponent(h) + '">' + esc(h) + '</a>'; }).join('');
-      return '<tr><td><a href="' + itemUrl + a.id + '.html">' + esc(a.t) + '</a><div class="small text-muted">' + esc(a.a) + '</div>' + (a.ab ? '<p class="small text-muted mb-1">' + esc(a.ab.length > 300 ? a.ab.slice(0, 300) + '\u2026' : a.ab) + '</p>' : '') + (tags ? '<div class="mt-1">' + tags + '</div>' : '') + '</td>' +
+      var tags = window.headingGroups(a.g, browseUrl.replace(/#$/, ''));
+      return '<tr><td><a href="' + itemUrl + a.id + '.html">' + esc(a.t) + '</a><div class="small text-muted">' + esc(a.a) + '</div>' + (a.ab ? '<p class="small text-muted mb-1">' + esc(a.ab.length > 300 ? a.ab.slice(0, 300) + '\u2026' : a.ab) + '</p>' : '') + tags + '</td>' +
              '<td><a href="' + issueUrl + a.i + '.html">' + esc(a.l) + '</a></td><td>' + esc(a.p) + '</td><td>' + esc(a.n) + '</td></tr>';
     }).join('');
     out.innerHTML = '<p>' + hits.length + ' article' + (hits.length === 1 ? '' : 's') + ' found' + (hits.length > 200 ? ', showing the first 200' : '') + '.</p>' +

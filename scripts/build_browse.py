@@ -52,6 +52,18 @@ def load_countries():
         return {r["code"].strip(): r["country"].strip() for r in csv.DictReader(fh) if r.get("code")}
 
 
+def facet_entry(key, label, vals):
+    """Facet values, plus display labels for headings (title case, film year) used by the result tags."""
+    f = {"key": key, "label": label, "values": vals}
+    if key == "film":
+        parts = [build_pages.film_label(v) for v in vals]
+        f["labels"] = [f"{t} ({y})" if y else t for t, y, _ in parts]
+        f["notes"] = [n for _, _, n in parts]
+    elif key in ("per", "org", "tv"):
+        f["labels"] = [build_pages.smart_title(v) for v in vals]
+    return f
+
+
 def build(rows, slugs):
     use_for = build_pages.load_use_for()
     countries = load_countries()
@@ -121,7 +133,7 @@ def build(rows, slugs):
 
     data = {
         "img": [IMG_PREFIX, IMG_SUFFIX],
-        "facets": [{"key": k, "label": label, "values": values[k]} for k, (label, _) in FACETS.items() if values[k]],
+        "facets": [facet_entry(k, label, values[k]) for k, (label, _) in FACETS.items() if values[k]],
         "issues": {k: v["label"] for k, v in issue_info.items()},
         "items": items,
     }

@@ -1,3 +1,4 @@
+<script src="{{ '/assets/js/heading-groups.js' | relative_url }}"></script>
 <script>
 (function () {
   var BASE = {{ '/' | relative_url | jsonify }};
@@ -40,7 +41,7 @@
   }
   function lookup(term) {
     // a term from an older link: select it as a filter if it is a heading, author or magazine, else search for it
-    var t = term.replace(/\s*\((F|T) (Film|TV)\)\s*$/, '').trim().toLowerCase();
+    var t = term.replace(/\s*\((F|T) (Film|TV)[^)]*\)\s*$/, '').trim().toLowerCase();
     for (var n = 0; n < LOOKUP_KEYS.length; n++) {
       var f = facetByKey[LOOKUP_KEYS[n]]; if (!f) continue;
       for (var i = 0; i < f.values.length; i++) if (f.values[i].toLowerCase() === t) { add(f.key, i); return; }
@@ -162,6 +163,14 @@
     }).join('');
   }
 
+  function groups(it) {
+    function g(k, kind) {
+      var f = facetByKey[k]; if (!f || !it[k]) return [];
+      return it[k].map(function (i) { return [f.labels ? f.labels[i] : f.values[i], f.values[i], kind === undefined ? (f.notes ? f.notes[i] : '') : kind]; });
+    }
+    return { s: g('sub', ''), f: g('film'), p: g('per', 'per').concat(g('org', 'org')), t: g('tv', '') };
+  }
+
   function renderResults(hits) {
     var total = hits.length, pages = Math.max(1, Math.ceil(total / PER_PAGE));
     if (page > pages) page = pages;
@@ -185,7 +194,7 @@
         '</div>' +
         (it.au ? '<div class="small mt-1">' + tags(it, 'au') + '</div>' : '') +
         (it.ab ? '<p class="small text-muted mb-1 mt-1 abstract">' + esc(it.ab) + '</p>' : '') +
-        '<div class="mt-1">' + tags(it, 'n1') + tags(it, 'per') + tags(it, 'org') + tags(it, 'film') + tags(it, 'tv') + tags(it, 'sub') + '</div>' +
+        (it.n1 ? '<div class="mt-1">' + tags(it, 'n1') + '</div>' : '') + window.headingGroups(groups(it), BASE + 'browse.html') +
         '</div></div>';
     });
     if (!total) html = '<p class="text-muted my-4">No records match. Remove a filter or change the search.</p>';
