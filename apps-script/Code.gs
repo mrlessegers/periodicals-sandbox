@@ -34,6 +34,7 @@ function onOpen() {
     .addItem('New issue…', 'openIssueForm')
     .addItem('New article…', 'openArticleForm')
     .addItem('Change an issue cover…', 'openCoverForm')
+    .addItem('Edit a record…', 'openEditForm')
     .addSeparator()
     .addItem('Import FIAF authority lists', 'importFiafAuthorities')
     .addSeparator()
@@ -44,6 +45,7 @@ function onOpen() {
 function openMagazineForm() { openForm_('magazine', 'New magazine record', 720, 560); }
 function openIssueForm() { openForm_('issue', 'New issue record', 820, 720); }
 function openArticleForm() { openForm_('article', 'New article record', 1100, 820); }
+function openEditForm() { openForm_('edit', 'Edit a record', 1100, 820); }
 function openCoverForm() { openForm_('cover', 'Issue cover', 820, 720); }
 
 function openForm_(mode, title, w, h) {
@@ -104,6 +106,7 @@ function getFormData(mode) {
     return { name: r.periodical_name, publisher: r.publisher, country: r.country, language: r.language, type: r.periodical_type };
   }).sort(function (a, b) { return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1; });
   out.countries = readTab_('countries').rows.map(function (r) { return [r.code, r.country]; });
+  if (mode === 'edit') mode = 'article';
   if (mode === 'issue' || mode === 'article' || mode === 'cover') {
     var issues = readTab_('issues').rows;
     var counts = {};
@@ -135,6 +138,7 @@ function getFormData(mode) {
 /* ---------------- save: magazine ---------------- */
 
 function saveMagazine(m) {
+  if (m.edit_id) return updateMagazine_(m);
   var name = String(m.periodical_name || '').trim();
   if (!name) throw new Error('Enter the magazine title.');
   var exists = readTab_('periodicals').rows.some(function (r) { return r.periodical_name.toLowerCase() === name.toLowerCase(); });
@@ -157,6 +161,7 @@ function issueHeading_(mag, vol, no, month, year) {
 }
 
 function saveIssue(x) {
+  if (x.edit_id) return updateIssue_(x);
   var lock = LockService.getDocumentLock(); lock.waitLock(20000);
   try {
     var mag = readTab_('periodicals').rows.filter(function (r) { return r.periodical_name === x.periodical_name; })[0];
@@ -189,6 +194,7 @@ function saveIssue(x) {
 /* ---------------- save: article ---------------- */
 
 function saveArticle(a) {
+  if (a.edit_id) return updateArticle_(a);
   var lock = LockService.getDocumentLock(); lock.waitLock(20000);
   try {
     var issue = readTab_('issues').rows.filter(function (r) { return r.identifier === a.issue_id; })[0];
@@ -202,15 +208,7 @@ function saveArticle(a) {
     var articleId = a.issue_id + '.' + pad_(n + 1, 3);
     var oid = nextObjectId_();
 
-    // headings that are new go onto their authority tab, flagged for checking
-    var added = [];
-    (a.newHeadings || []).forEach(function (h) {
-      var tab = readTab_(h.tab);
-      if (!tab.rows.some(function (r) { return r.heading === h.heading; })) {
-        appendRow_(h.tab, { heading: h.heading, note: 'Added from the article form ' + today_() + (a.indexer ? ' by ' + a.indexer : '') + ' — to be checked', times_used: '1', source: 'UPFI local' });
-        added.push(TABS[h.tab] + ': ' + h.heading);
-      }
-    });
+    var added = addNewHeadings_(a);
 
     var authors = a.authors || [];
     var first = authors[0] || {};
@@ -305,7 +303,11 @@ function api_(p) {
   try {
     var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, uploadCover: uploadCover, setIssueCover: setIssueCover };
     if (p.fn === 'getFormData') {
-      out = getFormData(['magazine', 'issue', 'article', 'cover'].indexOf(p.mode) > -1 ? p.mode : 'article');
+      out = getFormData(['magazine', 'issue', 'article', 'cover', 'edit'].indexOf(p.mode) > -1 ? p.mode : 'article');
+    } else if (p.fn === 'getRecord') {
+      out = getRecord(p.payload || {});
+    } else if (p.fn === 'getIssueArticles') {
+      out = getIssueArticles(p.payload || {});
     } else if (p.fn === 'whoami') {
       out = { name: checkKey_(p.key) };
     } else if (saves[p.fn]) {
@@ -419,4 +421,158 @@ function setIssueCover(c) {
   } finally {
     lock.releaseLock();
   }
+}
+
+/* ---------------- editing existing records ---------------- */
+/* The forms load a record with getRecord, and save it back through saveMagazine / saveIssue /
+ * saveArticle with edit_id set to the record's key (magazine name, issue identifier, article identifier).
+ * Only the fields the form shows are changed; every edit is added to the record's indexing history. */
+
+function getRecord(q) {
+  var kind = q.kind, id = String(q.id || '');
+  if (kind === 'magazine') {
+    var m = readTab_('periodicals').rows.filter(function (r) { return r.periodical_name === id; })[0];
+    if (!m) throw new Error('Magazine "' + id + '" not found.');
+    return { kind: kind, id: id, record: m };
+  }
+  if (kind === 'issue') {
+    var i = readTab_('issues').rows.filter(function (r) { return r.identifier === id; })[0];
+    if (!i) throw new Error('Issue ' + id + ' not found.');
+    return { kind: kind, id: id, record: i };
+  }
+  if (kind === 'article') {
+    var a = readTab_('articles').rows.filter(function (r) { return r.article_identifier === id || r.objectid === id; })[0];
+    if (!a) throw new Error('Article ' + id + ' not found.');
+    return { kind: kind, id: a.article_identifier, record: a };
+  }
+  throw new Error('Unknown record type.');
+}
+
+function getIssueArticles(q) {
+  return readTab_('articles').rows.filter(function (r) { return r.issue_id === q.issue_id; }).map(function (r) {
+    return { id: r.article_identifier, pages: r.pages, title: r.title, creator: r.creator };
+  });
+}
+
+function history_(old, who) {
+  var entry = today_() + ' (Edited' + (who ? '; ' + who : '') + ')';
+  return old ? old + '; ' + entry : entry;
+}
+
+/* Rewrite only the rows that match, in contiguous blocks, keeping every other column as it is. */
+function editRows_(key, match, change) {
+  var sh = sheet_(key), values = sh.getDataRange().getDisplayValues(), headers = values[0].map(String), changed = [];
+  for (var r = 1; r < values.length; r++) {
+    var o = {};
+    headers.forEach(function (h, i) { o[h] = values[r][i]; });
+    if (!match(o)) continue;
+    var upd = change(o) || {}, row = values[r].slice(), dirty = false;
+    Object.keys(upd).forEach(function (k) {
+      var i = headers.indexOf(k);
+      if (i > -1 && String(row[i]) !== String(upd[k] == null ? '' : upd[k])) { row[i] = upd[k] == null ? '' : upd[k]; dirty = true; }
+    });
+    if (dirty) changed.push([r, row]);
+  }
+  for (var a = 0; a < changed.length;) {
+    var b = a;
+    while (b + 1 < changed.length && changed[b + 1][0] === changed[b][0] + 1) b++;
+    var range = sh.getRange(changed[a][0] + 1, 1, b - a + 1, headers.length);
+    range.setNumberFormat('@');
+    range.setValues(changed.slice(a, b + 1).map(function (c) { return c[1]; }));
+    a = b + 1;
+  }
+  return changed.length;
+}
+
+function updateMagazine_(m) {
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    var old = m.edit_id, name = String(m.periodical_name || '').trim();
+    if (!name) throw new Error('Enter the magazine title.');
+    var rows = readTab_('periodicals').rows;
+    if (!rows.some(function (r) { return r.periodical_name === old; })) throw new Error('Magazine "' + old + '" not found.');
+    if (name !== old && rows.some(function (r) { return r.periodical_name.toLowerCase() === name.toLowerCase(); })) throw new Error('"' + name + '" is already in Periodicals.');
+    editRows_('periodicals', function (r) { return r.periodical_name === old; }, function () {
+      return { periodical_name: name, periodical_type: m.periodical_type || 'Magazine', publisher: m.publisher || '', country: m.country || '', language: m.language || '' };
+    });
+    var moved = 0;
+    if (name !== old) {
+      var headings = {};
+      editRows_('issues', function (r) { return r.periodical_name === old; }, function (r) {
+        var h = issueHeading_(name, r.volume, r.issue_number, r.month, r.date);
+        headings[r.identifier] = h;
+        return { periodical_name: name, source_heading: h, title: h };
+      });
+      moved = editRows_('articles', function (r) { return !!headings[r.issue_id]; }, function (r) { return { source_heading: headings[r.issue_id] }; });
+    }
+    return { name: name, renamed: name !== old, articles: moved };
+  } finally { lock.releaseLock(); }
+}
+
+function updateIssue_(x) {
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    var id = x.edit_id;
+    var issues = readTab_('issues').rows, cur = issues.filter(function (r) { return r.identifier === id; })[0];
+    if (!cur) throw new Error('Issue ' + id + ' not found.');
+    if (!/^\d{4}$/.test(String(x.date || ''))) throw new Error('Enter the year as four digits.');
+    if (!x.volume && !x.issue_number && !x.month) throw new Error('Enter at least a volume, an issue number or a month.');
+    var heading = issueHeading_(cur.periodical_name, x.volume, x.issue_number, x.month, x.date);
+    if (issues.some(function (r) { return r.identifier !== id && r.source_heading === heading; })) throw new Error('Another issue already has this heading: ' + heading);
+    editRows_('issues', function (r) { return r.identifier === id; }, function (r) {
+      return {
+        volume: x.volume || '', issue_number: x.issue_number || '', month: x.month || '', date: x.date,
+        source_heading: heading, title: heading, publisher: x.publisher || '', pages: x.pages || '',
+        filename: x.filename || '', link_external: x.link_external || '', availability: x.availability || '',
+        location: x.location || '', source: x.source || '', access_conditions: x.access_conditions || '',
+        rightsstatement: x.rightsstatement || '', indexing_history: history_(r.indexing_history, x.indexer)
+      };
+    });
+    var n = editRows_('articles', function (r) { return r.issue_id === id; }, function () {
+      return { source_heading: heading, link_external: x.link_external || '', location: x.location || '', source: x.source || '',
+        access_conditions: x.access_conditions || '', rightsstatement: x.rightsstatement || '' };
+    });
+    return { identifier: id, heading: heading, articles: n };
+  } finally { lock.releaseLock(); }
+}
+
+function updateArticle_(a) {
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    var id = a.edit_id;
+    if (!String(a.title || '').trim()) throw new Error('Enter the article title.');
+    if (!a.nature1) throw new Error('Choose a Nature 1 heading (article type).');
+    var added = addNewHeadings_(a);
+    var authors = a.authors || [], first = authors[0] || {};
+    var n = editRows_('articles', function (r) { return r.article_identifier === id; }, function (r) {
+      return {
+        pages: a.pages || '', title: a.title.trim(),
+        creator: authors.map(function (p) { return p.heading; }).join('; '),
+        'creator_last name': first.last || '', 'creator_first name': first.first || '',
+        creator_combined: first.first ? first.first + ' ' + first.last : (first.last || ''),
+        '2nd name': authors[1] ? authors[1].heading : '',
+        nature1_heading: a.nature1, nature2_heading: (a.nature2 || []).join('; '), abstract: a.abstract || '',
+        biographical_heading: (a.persons || []).join('; '), corporate_name_heading: (a.corporate || []).join('; '),
+        film_description_heading: (a.films || []).join('; '), TV_description_heading: (a.tv || []).join('; '),
+        subject: (a.subjects || []).join('; '), filename: a.filename || '',
+        indexing_history: history_(r.indexing_history, a.indexer)
+      };
+    });
+    if (!n && !readTab_('articles').rows.some(function (r) { return r.article_identifier === id; })) throw new Error('Article ' + id + ' not found.');
+    return { article_identifier: id, added: added, edited: true };
+  } finally { lock.releaseLock(); }
+}
+
+/* Headings that are new go onto their authority tab, flagged for checking. */
+function addNewHeadings_(a) {
+  var added = [];
+  (a.newHeadings || []).forEach(function (h) {
+    if (AUTHORITY_TABS.indexOf(h.tab) < 0) return;
+    var tab = readTab_(h.tab);
+    if (!tab.rows.some(function (r) { return r.heading === h.heading; })) {
+      appendRow_(h.tab, { heading: h.heading, note: 'Added from the article form ' + today_() + (a.indexer ? ' by ' + a.indexer : '') + ' — to be checked', times_used: '1', source: 'UPFI local' });
+      added.push(TABS[h.tab] + ': ' + h.heading);
+    }
+  });
+  return added;
 }
