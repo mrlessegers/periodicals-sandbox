@@ -79,7 +79,11 @@ function displayItem(record, prev_id, next_id, compound_object) {
     /* function to add item metadata */
     function generateMetadata(item) {
         var fields = '<dl>';
-        {% for f in fields %}{% if f.browse_link == "true" %}
+        if (item.issue_page) {
+            fields += '<dt class="field">Found in:</dt> <dd class="field-value"><a href="{{ '/' | relative_url }}' + item.issue_page + '">' + (item.source_heading || 'This issue') + '</a>' +
+                (item.magazine_page ? ' &middot; <a href="{{ '/' | relative_url }}' + item.magazine_page + '">All issues of ' + (item.periodical_name || 'this magazine') + '</a>' : '') + '</dd>';
+        }
+        {% for f in fields %}{% if f.field == "issue_page" or f.field == "magazine_page" %}{% continue %}{% endif %}{% if f.browse_link == "true" %}
         if (item[{{ f.field | jsonify }}]) {
             var topics = item[{{ f.field | jsonify }}].split(';');
             var browseLinks = "";

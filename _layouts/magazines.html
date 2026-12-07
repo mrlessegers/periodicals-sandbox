@@ -1,0 +1,60 @@
+---
+# list of all magazines; data written by scripts/build_pages.py
+layout: page
+---
+<h1>Magazines</h1>
+<p class="lead">{{ page.magazines | size }} magazines indexed. Choose one to see its issues and search its articles. Click a column heading to sort; click again to reverse.</p>
+<input id="magFilter" class="form-control mb-3" type="search" placeholder="Filter magazines by name or publisher" aria-label="Filter magazines">
+<table class="table table-hover" id="magTable">
+  <thead><tr>
+    <th scope="col" class="text-nowrap" aria-sort="ascending"><button type="button" class="btn btn-link p-0 fw-bold text-dark text-decoration-none sort-btn" data-col="0" data-type="text">Magazine <span class="sort-icon">&#9650;</span></button></th>
+    <th scope="col" class="text-nowrap"><button type="button" class="btn btn-link p-0 fw-bold text-dark text-decoration-none sort-btn" data-col="1" data-type="text">Publisher <span class="sort-icon">&#8693;</span></button></th>
+    <th scope="col" class="text-nowrap"><button type="button" class="btn btn-link p-0 fw-bold text-dark text-decoration-none sort-btn" data-col="2" data-type="num">Years <span class="sort-icon">&#8693;</span></button></th>
+    <th scope="col" class="text-end text-nowrap"><button type="button" class="btn btn-link p-0 fw-bold text-dark text-decoration-none sort-btn" data-col="3" data-type="num">Issues <span class="sort-icon">&#8693;</span></button></th>
+    <th scope="col" class="text-end text-nowrap"><button type="button" class="btn btn-link p-0 fw-bold text-dark text-decoration-none sort-btn" data-col="4" data-type="num">Articles <span class="sort-icon">&#8693;</span></button></th>
+  </tr></thead>
+  <tbody>
+  {%- for m in page.magazines %}
+    <tr><td><a href="{{ '/magazines/' | append: m.slug | append: '.html' | relative_url }}">{{ m.name | escape }}</a></td><td>{{ m.publisher | escape }}</td><td>{{ m.span }}</td><td class="text-end">{{ m.issues }}</td><td class="text-end">{{ m.articles }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+<script>
+(function () {
+  var tbody = document.querySelector('#magTable tbody');
+  var buttons = document.querySelectorAll('#magTable .sort-btn');
+  var state = { col: 0, dir: 1 };
+  function key(tr, col, type) {
+    var t = tr.children[col].textContent.trim();
+    if (type === 'num') { var m = t.match(/\d+/); return m ? parseInt(m[0], 10) : -1; }
+    return t.toLowerCase();
+  }
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var col = parseInt(btn.dataset.col, 10), type = btn.dataset.type;
+      state.dir = (state.col === col) ? -state.dir : (type === 'num' ? -1 : 1);
+      state.col = col;
+      var rows = Array.prototype.slice.call(tbody.rows);
+      rows.sort(function (a, b) {
+        var x = key(a, col, type), y = key(b, col, type);
+        if (x === y) return 0;
+        if (x === '' || x === -1) return 1;
+        if (y === '' || y === -1) return -1;
+        return (x < y ? -1 : 1) * state.dir;
+      });
+      rows.forEach(function (r) { tbody.appendChild(r); });
+      buttons.forEach(function (b) {
+        var on = b === btn;
+        b.querySelector('.sort-icon').innerHTML = on ? (state.dir === 1 ? '&#9650;' : '&#9660;') : '&#8693;';
+        b.parentNode.setAttribute('aria-sort', on ? (state.dir === 1 ? 'ascending' : 'descending') : 'none');
+      });
+    });
+  });
+})();
+document.getElementById('magFilter').addEventListener('input', function () {
+  var q = this.value.toLowerCase();
+  document.querySelectorAll('#magTable tbody tr').forEach(function (tr) {
+    tr.style.display = tr.textContent.toLowerCase().indexOf(q) > -1 ? '' : 'none';
+  });
+});
+</script>

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Res, Vol. 7, no. 6 (November/December 2004)"
+permalink: "/issues/UPFI-TCC-PER-00335.html"
+issue_id: "UPFI-TCC-PER-00335"
+objectid: "upfiperiod_011180"
+magazine: "Res"
+magazine_slug: "res"
+label: "Vol. 7, no. 6 (Nov-Dec 2004)"
+volume: "7"
+issue_number: "6"
+month: "Nov-Dec"
+year: "2004"
+publisher: "RES Media Group"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Res%20Covers/UPFI-PER-2025-00335.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00334", "label": "Vol. 7, no. 4 (July-Aug 2004)"}
+next: {"id": "UPFI-TCC-PER-00336", "label": "Vol. 8, no. 1 (Jan-Feb 2005)"}
+articles: []
+---

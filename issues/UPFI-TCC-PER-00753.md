@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Seed no. 5 (March/April 2003)"
+permalink: "/issues/UPFI-TCC-PER-00753.html"
+issue_id: "UPFI-TCC-PER-00753"
+objectid: "upfiperiod_011598"
+magazine: "Seed"
+magazine_slug: "seed"
+label: "no. 5 (Mar-Apr 2003)"
+volume: ""
+issue_number: "5"
+month: "Mar-Apr"
+year: "2003"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00753.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

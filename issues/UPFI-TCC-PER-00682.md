@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Screen International no. 1014 (June/July 1995)"
+permalink: "/issues/UPFI-TCC-PER-00682.html"
+issue_id: "UPFI-TCC-PER-00682"
+objectid: "upfiperiod_011527"
+magazine: "Screen International"
+magazine_slug: "screen-international"
+label: "no. 1014 (June-July 1995)"
+volume: ""
+issue_number: "1014"
+month: "June-July"
+year: "1995"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00682.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00680", "label": "no. 876 (Sept-Oct 1992)"}
+next: {"id": "UPFI-TCC-PER-00683", "label": "no. 1840 (Oct 2018)"}
+articles: []
+---

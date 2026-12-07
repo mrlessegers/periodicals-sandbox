@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "The Perfect Vision, Vol. 4, no. 13 (Spring 1992)"
+permalink: "/issues/UPFI-TCC-PER-00172.html"
+issue_id: "UPFI-TCC-PER-00172"
+objectid: "upfiperiod_010995"
+magazine: "The Perfect Vision"
+magazine_slug: "the-perfect-vision"
+label: "Vol. 4, no. 13 (Spring 1992)"
+volume: "4"
+issue_number: "13"
+month: "Spring"
+year: "1992"
+publisher: "Harry Pearson"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Perfect%20Vision%20Covers/UPFI-PER-2025-00172.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00171", "label": "Vol. 3, no. 12 (Winter 1991/1992)"}
+next: {"id": "UPFI-TCC-PER-00173", "label": "Vol. 5, no. 18 (Summer 1993)"}
+articles: []
+---

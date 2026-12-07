@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Toxic Horror no.  (February 1990)"
+permalink: "/issues/UPFI-TCC-PER-00717.html"
+issue_id: "UPFI-TCC-PER-00717"
+objectid: "upfiperiod_011562"
+magazine: "Toxic Horror"
+magazine_slug: "toxic-horror"
+label: "Feb 1990"
+volume: ""
+issue_number: ""
+month: "Feb"
+year: "1990"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00717.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 6, no. 2 (November 1980)"
+permalink: "/issues/UPFI-TCC-PER-00471.html"
+issue_id: "UPFI-TCC-PER-00471"
+objectid: "upfiperiod_011316"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 6, no. 2 (Nov 1980)"
+volume: "6"
+issue_number: "2"
+month: "Nov"
+year: "1980"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00471.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00470", "label": "Vol. 6, no. 1 (Oct 1980)"}
+next: {"id": "UPFI-TCC-PER-00472", "label": "Vol. 6, no. 3 (Dec 1980)"}
+articles: []
+---

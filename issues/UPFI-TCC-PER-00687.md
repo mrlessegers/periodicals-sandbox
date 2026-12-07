@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Newsweek no.  (February 1976)"
+permalink: "/issues/UPFI-TCC-PER-00687.html"
+issue_id: "UPFI-TCC-PER-00687"
+objectid: "upfiperiod_011532"
+magazine: "Newsweek"
+magazine_slug: "newsweek"
+label: "Feb 1976"
+volume: ""
+issue_number: ""
+month: "Feb"
+year: "1976"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00687.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00686", "label": "Aug 1975"}
+next: {"id": "UPFI-TCC-PER-00688", "label": "Oct 1976"}
+articles: []
+---

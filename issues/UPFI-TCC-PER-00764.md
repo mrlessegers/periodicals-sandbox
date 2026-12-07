@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Situations Project of The Radical Imagination, Vol. 4, no. 1 (Fall/Winter 2011)"
+permalink: "/issues/UPFI-TCC-PER-00764.html"
+issue_id: "UPFI-TCC-PER-00764"
+objectid: "upfiperiod_011609"
+magazine: "Situations Project of The Radical Imagination"
+magazine_slug: "situations-project-of-the-radical-imagination"
+label: "Vol. 4, no. 1 (Fall-Winter 2011)"
+volume: "4"
+issue_number: "1"
+month: "Fall-Winter"
+year: "2011"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00764.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

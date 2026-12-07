@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Documentary Box no. 5 (October 1994)"
+permalink: "/issues/UPFI-TCC-PER-00781.html"
+issue_id: "UPFI-TCC-PER-00781"
+objectid: "upfiperiod_011626"
+magazine: "Documentary Box"
+magazine_slug: "documentary-box"
+label: "no. 5 (Oct 1994)"
+volume: ""
+issue_number: "5"
+month: "Oct"
+year: "1994"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00781.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00780", "label": "Vol. 4 (Nov 1993)"}
+next: null
+articles: []
+---

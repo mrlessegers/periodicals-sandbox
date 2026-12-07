@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "The New Yorker no.  (March 8, 2010)"
+permalink: "/issues/UPFI-TCC-PER-00661.html"
+issue_id: "UPFI-TCC-PER-00661"
+objectid: "upfiperiod_011506"
+magazine: "The New Yorker"
+magazine_slug: "the-new-yorker"
+label: "March 8, 2010"
+volume: ""
+issue_number: ""
+month: "March 8,"
+year: "2010"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00661.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: {"id": "UPFI-TCC-PER-00662", "label": "October 11, 2010"}
+articles: []
+---

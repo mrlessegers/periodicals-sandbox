@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 8, no. 10 (September 1983)"
+permalink: "/issues/UPFI-TCC-PER-00477.html"
+issue_id: "UPFI-TCC-PER-00477"
+objectid: "upfiperiod_011322"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 8, no. 10 (Sept 1983)"
+volume: "8"
+issue_number: "10"
+month: "Sept"
+year: "1983"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00477.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00476", "label": "Vol. 8, no. 8 (June 1983)"}
+next: {"id": "UPFI-TCC-PER-00478", "label": "Vol. 9, no. 2 (Nov 1983)"}
+articles: []
+---

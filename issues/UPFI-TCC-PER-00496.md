@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 17, no. 1 (January / February 1992)"
+permalink: "/issues/UPFI-TCC-PER-00496.html"
+issue_id: "UPFI-TCC-PER-00496"
+objectid: "upfiperiod_011341"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 17, no. 1 (Jan-Feb 1992)"
+volume: "17"
+issue_number: "1"
+month: "Jan-Feb"
+year: "1992"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00496.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00495", "label": "Vol. 16, no. 7 (July 1991)"}
+next: null
+articles: []
+---

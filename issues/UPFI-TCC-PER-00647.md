@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Gorezone no. 24 (Winter 1992)"
+permalink: "/issues/UPFI-TCC-PER-00647.html"
+issue_id: "UPFI-TCC-PER-00647"
+objectid: "upfiperiod_011492"
+magazine: "Gorezone"
+magazine_slug: "gorezone"
+label: "no. 24 (Winter 1992)"
+volume: ""
+issue_number: "24"
+month: "Winter"
+year: "1992"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00647.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00646", "label": "no. 18 (Summer 1991)"}
+next: null
+articles: []
+---

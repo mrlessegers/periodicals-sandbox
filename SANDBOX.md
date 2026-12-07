@@ -17,6 +17,10 @@ The index is kept as separate tabs, one CSV per tab. These mirror the Google She
 
 Year, periodical, publisher, volume, number and month are entered once on the issue and copied onto every article when the site is built.
 
+## Magazine and issue pages
+
+The build also writes a page for every magazine (`magazines/<name>.md`, listing its issues by year, with a search across all its articles) and every issue (`issues/<identifier>.md`, listing its articles, with a search within the issue), plus the search data in `assets/data/magazines/`. These files are generated: edit the Sheet, not them. Their layouts are `_layouts/magazines.html`, `magazine.html` and `issue.html`.
+
 ## Editing in Google Sheets
 
 Indexers edit the [cataloguing workbook](https://docs.google.com/spreadsheets/d/1lh6cm1p5jBTre3AcBNxtWycF-Obe1z7JY3CG1HRpQUU/edit). The **Sync from Google Sheet** action downloads it every day at 02:00 Manila time (or when run by hand from the Actions tab), runs the FIAF check, and if there are no errors rebuilds the site. If the check finds errors, nothing is published and the run summary lists them. The Sheet must be shared as "Anyone with the link: Viewer". Tab IDs are in `sheets/source.json`.
@@ -24,7 +28,7 @@ Indexers edit the [cataloguing workbook](https://docs.google.com/spreadsheets/d/
 ## Scripts
 
 - `python3 scripts/pull_sheet.py` downloads the Sheet's tabs into `sheets/`.
-- `python3 scripts/build_site_data.py` builds `_data/upfifilmperiodical-index.csv`, the file the site reads.
+- `python3 scripts/build_site_data.py` builds `_data/upfifilmperiodical-index.csv`, the file the site reads, and the magazine and issue pages (`scripts/build_pages.py`).
 - `python3 scripts/validate.py` checks the tabs against the FIAF P.I.P. rules. Errors block publishing; warnings are a to-do list.
 - `python3 scripts/migrate_legacy.py LEGACY_CSV FIAF_COUNTRIES_CSV` was the one-time conversion from the live site's single CSV. What it changed, and what still needs a person, is in `migration-report.md`.
 

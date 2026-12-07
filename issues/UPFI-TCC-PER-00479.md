@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 9, no. 5 (March 1984)"
+permalink: "/issues/UPFI-TCC-PER-00479.html"
+issue_id: "UPFI-TCC-PER-00479"
+objectid: "upfiperiod_011324"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 9, no. 5 (Mar 1984)"
+volume: "9"
+issue_number: "5"
+month: "Mar"
+year: "1984"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00479.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00478", "label": "Vol. 9, no. 2 (Nov 1983)"}
+next: {"id": "UPFI-TCC-PER-00480", "label": "Vol. 11, no. 6 (Apr 1986)"}
+articles: []
+---

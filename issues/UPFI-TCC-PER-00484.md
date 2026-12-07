@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 12, no. 7 (May 1987)"
+permalink: "/issues/UPFI-TCC-PER-00484.html"
+issue_id: "UPFI-TCC-PER-00484"
+objectid: "upfiperiod_011329"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 12, no. 7 (May 1987)"
+volume: "12"
+issue_number: "7"
+month: "May"
+year: "1987"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00484.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00483", "label": "Vol. 12, no. 4 (Jan-Feb 1987)"}
+next: {"id": "UPFI-TCC-PER-00485", "label": "Vol. 13, no. 1 (Oct 1987)"}
+articles: []
+---

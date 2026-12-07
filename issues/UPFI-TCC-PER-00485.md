@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 13, no. 1 (October 1987)"
+permalink: "/issues/UPFI-TCC-PER-00485.html"
+issue_id: "UPFI-TCC-PER-00485"
+objectid: "upfiperiod_011330"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 13, no. 1 (Oct 1987)"
+volume: "13"
+issue_number: "1"
+month: "Oct"
+year: "1987"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00485.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00484", "label": "Vol. 12, no. 7 (May 1987)"}
+next: {"id": "UPFI-TCC-PER-00486", "label": "Vol. 13, no. 3 (Dec 1987)"}
+articles: []
+---

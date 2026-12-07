@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie Maker, Vol. 17, no. 90 (Fall 2011)"
+permalink: "/issues/UPFI-TCC-PER-00523.html"
+issue_id: "UPFI-TCC-PER-00523"
+objectid: "upfiperiod_011368"
+magazine: "Movie Maker"
+magazine_slug: "movie-maker"
+label: "Vol. 17, no. 90 (Fall 2011)"
+volume: "17"
+issue_number: "90"
+month: "Fall"
+year: "2011"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00523.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00522", "label": "Vol. 15, no. 75 (The Future of Filmmaking 2008)"}
+next: {"id": "UPFI-TCC-PER-00524", "label": "Vol. 18, no. 92 (Spring 2011)"}
+articles: []
+---

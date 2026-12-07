@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Realms of Fantasy, Vol. 10, no. 4 (April  2004)"
+permalink: "/issues/UPFI-TCC-PER-00652.html"
+issue_id: "UPFI-TCC-PER-00652"
+objectid: "upfiperiod_011497"
+magazine: "Realms of Fantasy"
+magazine_slug: "realms-of-fantasy"
+label: "Vol. 10, no. 4 (Apr 2004)"
+volume: "10"
+issue_number: "4"
+month: "Apr"
+year: "2004"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00652.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: {"id": "UPFI-TCC-PER-00653", "label": "Vol. 10, no. 11 (Oct 2004)"}
+articles: []
+---

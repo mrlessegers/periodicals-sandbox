@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Breathe no.  (July/August 2005)"
+permalink: "/issues/UPFI-TCC-PER-00760.html"
+issue_id: "UPFI-TCC-PER-00760"
+objectid: "upfiperiod_011605"
+magazine: "Breathe"
+magazine_slug: "breathe"
+label: "July-Aug 2005"
+volume: ""
+issue_number: ""
+month: "July-Aug"
+year: "2005"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00760.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

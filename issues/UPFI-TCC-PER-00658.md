@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Cinefex The Journal of Cinematic Illusions no. 132 (January 2013)"
+permalink: "/issues/UPFI-TCC-PER-00658.html"
+issue_id: "UPFI-TCC-PER-00658"
+objectid: "upfiperiod_011503"
+magazine: "Cinefex The Journal of Cinematic Illusions"
+magazine_slug: "cinefex-the-journal-of-cinematic-illusions"
+label: "no. 132 (Jan 2013)"
+volume: ""
+issue_number: "132"
+month: "Jan"
+year: "2013"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00658.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00657", "label": "no. 65 (Mar 1996)"}
+next: null
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Res, Vol. 5, no. 4 (July/August 2002)"
+permalink: "/issues/UPFI-TCC-PER-00328.html"
+issue_id: "UPFI-TCC-PER-00328"
+objectid: "upfiperiod_011173"
+magazine: "Res"
+magazine_slug: "res"
+label: "Vol. 5, no. 4 (July-Aug 2002)"
+volume: "5"
+issue_number: "4"
+month: "July-Aug"
+year: "2002"
+publisher: "RES Media Group"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Res%20Covers/UPFI-PER-2025-00328.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00327", "label": "Vol. 5, no. 3 (May-June 2002)"}
+next: {"id": "UPFI-TCC-PER-00329", "label": "Vol. 6, no. 5 (Nov-Dec 2002)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Scarlet Street: The Magazine of Mystery and Horror no. 16 (Fall 1994)"
+permalink: "/issues/UPFI-TCC-PER-00228.html"
+issue_id: "UPFI-TCC-PER-00228"
+objectid: "upfiperiod_011051"
+magazine: "Scarlet Street: The Magazine of Mystery and Horror"
+magazine_slug: "scarlet-street-the-magazine-of-mystery-and-horror"
+label: "no. 16 (Fall 1994)"
+volume: ""
+issue_number: "16"
+month: "Fall"
+year: "1994"
+publisher: "Scarlet Street, Inc."
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Scarlet%20Street%20Covers/UPFI-PER-2025-00228.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: {"id": "UPFI-TCC-PER-00229", "label": "no. 17 (Winter 1995)"}
+articles: []
+---

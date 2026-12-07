@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Television Asia no.  (September 1995)"
+permalink: "/issues/UPFI-TCC-PER-00600.html"
+issue_id: "UPFI-TCC-PER-00600"
+objectid: "upfiperiod_011445"
+magazine: "Television Asia"
+magazine_slug: "television-asia"
+label: "Sept 1995"
+volume: ""
+issue_number: ""
+month: "Sept"
+year: "1995"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Television%20Asia%20Covers/UPFI-PER-2025-00600.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00599", "label": "Apr 1995"}
+next: {"id": "UPFI-TCC-PER-00601", "label": "Oct 1995"}
+articles: []
+---

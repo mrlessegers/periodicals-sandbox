@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Script, Vol. 2, no. 3 (May/June 1996)"
+permalink: "/issues/UPFI-TCC-PER-00633.html"
+issue_id: "UPFI-TCC-PER-00633"
+objectid: "upfiperiod_011478"
+magazine: "Script"
+magazine_slug: "script"
+label: "Vol. 2, no. 3 (May-June 1996)"
+volume: "2"
+issue_number: "3"
+month: "May-June"
+year: "1996"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00633.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: {"id": "UPFI-TCC-PER-00634", "label": "Vol. 17, no. 1 (Jan-Feb 2011)"}
+articles: []
+---

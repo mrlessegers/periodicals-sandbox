@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Super 8 Filmaker, Vol. 7, no. 8 (December 1979)"
+permalink: "/issues/UPFI-TCC-PER-00383.html"
+issue_id: "UPFI-TCC-PER-00383"
+objectid: "upfiperiod_011228"
+magazine: "Super 8 Filmaker"
+magazine_slug: "super-8-filmaker"
+label: "Vol. 7, no. 8 (Dec 1979)"
+volume: "7"
+issue_number: "8"
+month: "Dec"
+year: "1979"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Super8%20Filmmaker%20Covers/UPFI-PER-2025-00383.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00382", "label": "Vol. 7, no. 6 (Sept-Oct 1979)"}
+next: {"id": "UPFI-TCC-PER-00384", "label": "Vol. 8, no. 1 (Jan-Feb 1980)"}
+articles: []
+---

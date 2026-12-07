@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Indie Slate, Vol. 14, no. 60 (2020)"
+permalink: "/issues/UPFI-TCC-PER-00669.html"
+issue_id: "UPFI-TCC-PER-00669"
+objectid: "upfiperiod_011514"
+magazine: "Indie Slate"
+magazine_slug: "indie-slate"
+label: "Vol. 14, no. 60 (2020)"
+volume: "14"
+issue_number: "60"
+month: ""
+year: "2020"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00669.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00670", "label": "Vol. 6, no. 29 (Winter 2003)"}
+next: null
+articles: []
+---

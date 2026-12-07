@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 12, no. 4 (January / February 1987)"
+permalink: "/issues/UPFI-TCC-PER-00483.html"
+issue_id: "UPFI-TCC-PER-00483"
+objectid: "upfiperiod_011328"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 12, no. 4 (Jan-Feb 1987)"
+volume: "12"
+issue_number: "4"
+month: "Jan-Feb"
+year: "1987"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00483.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00482", "label": "Vol. 11, no. 10 (Sept 1986)"}
+next: {"id": "UPFI-TCC-PER-00484", "label": "Vol. 12, no. 7 (May 1987)"}
+articles: []
+---

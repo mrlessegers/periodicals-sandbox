@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Fangoria no. 114 (July 1992)"
+permalink: "/issues/UPFI-TCC-PER-00254.html"
+issue_id: "UPFI-TCC-PER-00254"
+objectid: "upfiperiod_011099"
+magazine: "Fangoria"
+magazine_slug: "fangoria"
+label: "no. 114 (July 1992)"
+volume: ""
+issue_number: "114"
+month: "July"
+year: "1992"
+publisher: "Fangoria Publishing, LLC"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Fangoria%20Covers/UPFI-PER-2025-00254.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00253", "label": "no. 108 (Nov 1991)"}
+next: {"id": "UPFI-TCC-PER-00255", "label": "no. 130 (Mar 1994)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Filmmaker: The Magazine of Independent Film, Vol. 16, no. 3 (Spring 2008)"
+permalink: "/issues/UPFI-TCC-PER-00363.html"
+issue_id: "UPFI-TCC-PER-00363"
+objectid: "upfiperiod_011208"
+magazine: "Filmmaker: The Magazine of Independent Film"
+magazine_slug: "filmmaker-the-magazine-of-independent-film"
+label: "Vol. 16, no. 3 (Spring 2008)"
+volume: "16"
+issue_number: "3"
+month: "Spring"
+year: "2008"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmmaker%20Covers/UPFI-PER-2025-00363.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00362", "label": "Vol. 16, no. 2 (Winter 2008)"}
+next: {"id": "UPFI-TCC-PER-00364", "label": "Vol. 18, no. 2 (Winter 2010)"}
+articles: []
+---

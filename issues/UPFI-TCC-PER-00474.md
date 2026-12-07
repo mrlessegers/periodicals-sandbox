@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 8, no. 6 (April 1983)"
+permalink: "/issues/UPFI-TCC-PER-00474.html"
+issue_id: "UPFI-TCC-PER-00474"
+objectid: "upfiperiod_011319"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 8, no. 6 (Apr 1983)"
+volume: "8"
+issue_number: "6"
+month: "Apr"
+year: "1983"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00474.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00473", "label": "Vol. 7, no. 8 (June 1982)"}
+next: {"id": "UPFI-TCC-PER-00475", "label": "Vol. 8, no. 7 (May 1983)"}
+articles: []
+---

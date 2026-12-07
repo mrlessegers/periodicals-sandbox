@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Filmmaker: The Magazine of Independent Film, Vol. 20, no. 3 (Spring 2012)"
+permalink: "/issues/UPFI-TCC-PER-00368.html"
+issue_id: "UPFI-TCC-PER-00368"
+objectid: "upfiperiod_011213"
+magazine: "Filmmaker: The Magazine of Independent Film"
+magazine_slug: "filmmaker-the-magazine-of-independent-film"
+label: "Vol. 20, no. 3 (Spring 2012)"
+volume: "20"
+issue_number: "3"
+month: "Spring"
+year: "2012"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmmaker%20Covers/UPFI-PER-2025-00368.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00367", "label": "Vol. 20, no. 2 (Winter 2012)"}
+next: {"id": "UPFI-TCC-PER-00369", "label": "Vol. 20, no. 4 (Summer 2012)"}
+articles: []
+---

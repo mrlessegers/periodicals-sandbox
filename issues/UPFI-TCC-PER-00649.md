@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "The Independent Film & Video Monthly, Vol. 16, no. 9 (November 1993)"
+permalink: "/issues/UPFI-TCC-PER-00649.html"
+issue_id: "UPFI-TCC-PER-00649"
+objectid: "upfiperiod_011494"
+magazine: "The Independent Film & Video Monthly"
+magazine_slug: "the-independent-film-video-monthly"
+label: "Vol. 16, no. 9 (Nov 1993)"
+volume: "16"
+issue_number: "9"
+month: "Nov"
+year: "1993"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00649.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00648", "label": "Vol. 16, no. 6 (July 1993)"}
+next: null
+articles: []
+---

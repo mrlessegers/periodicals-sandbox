@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Indie Slate, Vol. 6, no. 29 (Winter 2003)"
+permalink: "/issues/UPFI-TCC-PER-00670.html"
+issue_id: "UPFI-TCC-PER-00670"
+objectid: "upfiperiod_011515"
+magazine: "Indie Slate"
+magazine_slug: "indie-slate"
+label: "Vol. 6, no. 29 (Winter 2003)"
+volume: "6"
+issue_number: "29"
+month: "Winter"
+year: "2003"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00670.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: {"id": "UPFI-TCC-PER-00669", "label": "Vol. 14, no. 60 (2020)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie Maker, Vol. 10, no. 49 (Winter 2003)"
+permalink: "/issues/UPFI-TCC-PER-00514.html"
+issue_id: "UPFI-TCC-PER-00514"
+objectid: "upfiperiod_011359"
+magazine: "Movie Maker"
+magazine_slug: "movie-maker"
+label: "Vol. 10, no. 49 (Winter 2003)"
+volume: "10"
+issue_number: "49"
+month: "Winter"
+year: "2003"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00514.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00513", "label": "Vol. 5, no. 28 (Apr 1998)"}
+next: {"id": "UPFI-TCC-PER-00515", "label": "Vol. 10, no. 50 (Spring 2003)"}
+articles: []
+---

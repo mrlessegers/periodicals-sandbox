@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie Maker, Vol. 21, no. 107 (Winter 2014)"
+permalink: "/issues/UPFI-TCC-PER-00532.html"
+issue_id: "UPFI-TCC-PER-00532"
+objectid: "upfiperiod_011377"
+magazine: "Movie Maker"
+magazine_slug: "movie-maker"
+label: "Vol. 21, no. 107 (Winter 2014)"
+volume: "21"
+issue_number: "107"
+month: "Winter"
+year: "2014"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00532.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00531", "label": "Vol. 20, no. 106 (Fall 2013)"}
+next: {"id": "UPFI-TCC-PER-00533", "label": "Vol. 21, no. 109 (Summer 2014)"}
+articles: []
+---
