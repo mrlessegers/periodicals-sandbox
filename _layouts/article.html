@@ -40,9 +40,9 @@ layout: default
     <div class="col-lg-8">
 
       {%- if page.abstract != "" %}
-      <section class="mb-5" aria-labelledby="abstract-h">
+      <section class="mb-5 abstract-block" aria-labelledby="abstract-h">
         <h2 id="abstract-h" class="section-label">Abstract</h2>
-        <blockquote class="article-abstract" itemprop="abstract">{{ page.abstract }}</blockquote>
+        <p class="article-abstract" itemprop="abstract" lang="en">{{ page.abstract }}</p>
       </section>
       {%- endif %}
 

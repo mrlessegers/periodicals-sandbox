@@ -185,14 +185,16 @@ hr { border-color: $rule; opacity: 1; }
 .article-kicker { text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 700; }
 .article-kicker a { color: $crimson; }
 .article-kicker .sep { color: $muted; }
-.article-title { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.12; font-weight: 900; margin-bottom: .6rem; }
+.article-title { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.2; font-weight: 700; margin-bottom: .6rem; }
 .article-title em { font-style: italic; font-weight: 700; }
-.article-byline { font-family: $serif; font-size: 1.25rem; font-style: italic; margin-bottom: .3rem; }
-.article-byline a { font-style: normal; font-weight: 700; color: $ink; border-bottom: 2px solid $amber; }
+.article-byline { font-size: 1.05rem; margin-bottom: .3rem; color: $muted; }
+.article-byline a { font-weight: 600; color: $ink; }
 .article-byline a:hover { color: $crimson; }
 .article-source { color: $muted; }
 .section-label { font-family: "Inter", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; font-weight: 700; color: $crimson; margin-bottom: .9rem; }
-.article-abstract { font-family: $serif; font-size: 1.3rem; line-height: 1.6; color: $ink; border-left: 4px solid $amber; padding: .2rem 0 .2rem 1.4rem; margin: 0; }
+.abstract-block { background: #fff; border: 1px solid $rule; padding: 1.25rem 1.5rem 1.1rem; }
+.abstract-block .section-label { color: $ink; font-size: .8rem; letter-spacing: .12em; border-bottom: 1px solid $rule; padding-bottom: .5rem; margin-bottom: .8rem; }
+.article-abstract { font-size: 1rem; line-height: 1.7; color: #2b2723; text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; }
 .heading-group { font-family: "Inter", sans-serif; font-size: .85rem; font-weight: 700; color: $muted; margin: 1.2rem 0 .5rem; }
 .film-list li { padding: .55rem 0; border-bottom: 1px solid $rule; }
 .film-list li:first-child { border-top: 1px solid $rule; }
