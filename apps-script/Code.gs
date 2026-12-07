@@ -6,6 +6,10 @@
  *   New issue…     adds a row to Issues, under a chosen magazine
  *   New article…   adds a row to Articles, under a chosen issue, with searchable heading pickers
  *   Import FIAF authority lists  merges the FIAF subject and corporate-name lists into the authority tabs
+ *   Add a cataloguer key… / Cataloguer keys…  give indexers access to the forms on the website
+ *
+ * Deployed as a web app, the same functions also serve the Catalogue page on the website
+ * (doGet/doPost below). Saving from the website needs a cataloguer key.
  *
  * Everything runs inside the spreadsheet (no server). Install: see apps-script/README.md.
  */
@@ -31,6 +35,9 @@ function onOpen() {
     .addItem('New article…', 'openArticleForm')
     .addSeparator()
     .addItem('Import FIAF authority lists', 'importFiafAuthorities')
+    .addSeparator()
+    .addItem('Add a cataloguer key…', 'addCataloguerKey')
+    .addItem('Cataloguer keys (list or revoke)…', 'manageCataloguerKeys')
     .addToUi();
 }
 function openMagazineForm() { openForm_('magazine', 'New magazine record', 720, 560); }
@@ -271,4 +278,93 @@ function mergeAuthority_(key, url) {
   range.setNumberFormat('@');
   range.setValues(values);
   return added + ' added, ' + updated + ' updated, ' + tab.rows.length + ' in total';
+}
+
+/* ---------------- web app: the Catalogue page on the website ---------------- */
+/*
+ * Deploy > New deployment > Web app, "Execute as: Me", "Who has access: Anyone".
+ * The page posts JSON as text/plain (no CORS preflight):
+ *   { fn: 'getFormData', mode: 'article' }
+ *   { fn: 'whoami', key: '…' }
+ *   { fn: 'saveMagazine' | 'saveIssue' | 'saveArticle', key: '…', payload: {…} }
+ * and gets back { ok: true, result: … } or { ok: false, error: '…' }.
+ * Reading is open (the index is public anyway); every save needs a valid cataloguer key.
+ */
+
+function doGet(e) { return api_(e && e.parameter ? e.parameter : {}); }
+function doPost(e) {
+  var p = {};
+  try { p = JSON.parse(e.postData.contents); } catch (x) { p = {}; }
+  return api_(p);
+}
+
+function api_(p) {
+  var out;
+  try {
+    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle };
+    if (p.fn === 'getFormData') {
+      out = getFormData(['magazine', 'issue', 'article'].indexOf(p.mode) > -1 ? p.mode : 'article');
+    } else if (p.fn === 'whoami') {
+      out = { name: checkKey_(p.key) };
+    } else if (saves[p.fn]) {
+      var who = checkKey_(p.key);
+      var payload = p.payload || {};
+      if (!String(payload.indexer || '').trim()) payload.indexer = who;
+      out = saves[p.fn](payload);
+    } else {
+      throw new Error('Unknown request.');
+    }
+    out = { ok: true, result: out };
+  } catch (err) {
+    out = { ok: false, error: err && err.message ? err.message : String(err) };
+  }
+  return ContentService.createTextOutput(JSON.stringify(out)).setMimeType(ContentService.MimeType.JSON);
+}
+
+/* Keys are kept in the script's properties, never in the Sheet (the Sheet is shared for viewing).
+ * Only a SHA-256 hash of each key is stored, so a key is shown once, when it is made. */
+function keyStore_() {
+  var raw = PropertiesService.getScriptProperties().getProperty('cataloguerKeys');
+  return raw ? JSON.parse(raw) : {};
+}
+function saveKeyStore_(store) { PropertiesService.getScriptProperties().setProperty('cataloguerKeys', JSON.stringify(store)); }
+function hash_(s) {
+  return Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, String(s), Utilities.Charset.UTF_8)
+    .map(function (b) { return ('0' + ((b + 256) % 256).toString(16)).slice(-2); }).join('');
+}
+function checkKey_(key) {
+  key = String(key || '').trim();
+  if (!key) throw new Error('Enter your cataloguer key to save records.');
+  var entry = keyStore_()[hash_(key)];
+  if (!entry) throw new Error('That cataloguer key is not valid. Ask the index administrator for a new one.');
+  return entry.name;
+}
+
+function addCataloguerKey() {
+  var ui = SpreadsheetApp.getUi();
+  var r = ui.prompt('Add a cataloguer key', 'Indexer\'s name as it should appear in the indexing history (e.g. A. Mendizabal):', ui.ButtonSet.OK_CANCEL);
+  if (r.getSelectedButton() !== ui.Button.OK) return;
+  var name = r.getResponseText().trim();
+  if (!name) return;
+  var key = Utilities.getUuid().replace(/-/g, '').slice(0, 20);
+  var store = keyStore_();
+  store[hash_(key)] = { name: name, created: today_() };
+  saveKeyStore_(store);
+  ui.alert('Key for ' + name, 'Give this key to ' + name + '. It is shown only once:\n\n' + key +
+    '\n\nThey paste it into the "Cataloguer key" box on the Catalogue page. Revoke it any time from UPFI Index > Cataloguer keys.', ui.ButtonSet.OK);
+}
+
+function manageCataloguerKeys() {
+  var ui = SpreadsheetApp.getUi();
+  var store = keyStore_(), hashes = Object.keys(store);
+  if (!hashes.length) { ui.alert('No cataloguer keys yet. Use UPFI Index > Add a cataloguer key…'); return; }
+  var list = hashes.map(function (h, i) { return (i + 1) + '. ' + store[h].name + ' (made ' + store[h].created + ')'; }).join('\n');
+  var r = ui.prompt('Cataloguer keys', list + '\n\nTo revoke a key, type its number. Leave blank to close.', ui.ButtonSet.OK_CANCEL);
+  if (r.getSelectedButton() !== ui.Button.OK) return;
+  var n = parseInt(r.getResponseText(), 10);
+  if (!n || n < 1 || n > hashes.length) return;
+  var who = store[hashes[n - 1]].name;
+  delete store[hashes[n - 1]];
+  saveKeyStore_(store);
+  ui.alert('Revoked the key for ' + who + '.');
 }

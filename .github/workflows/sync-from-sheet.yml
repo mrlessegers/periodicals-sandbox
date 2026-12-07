@@ -1,11 +1,11 @@
 name: Sync from Google Sheet
 
 # Pulls the cataloguing Sheet, checks it against the FIAF rules and, if there are no errors,
-# rebuilds the site data and commits it. Runs every day at 02:00 Manila time, or on demand
+# rebuilds the site data and commits it. Runs every hour (commits only when the Sheet changed), or on demand
 # from the Actions tab ("Run workflow").
 on:
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:

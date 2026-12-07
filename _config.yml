@@ -59,7 +59,11 @@ noindex: true
 # (this is done automatically by gh-pages build)
 #
 # ignore stuff
-exclude: [vendor, docs/, sheets/, scripts/, migration-report.md, SANDBOX.md, Gemfile, Gemfile.lock, Rakefile, README.md, LICENSE, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md]
+# Catalogue page (/catalogue.html): URL of the Sheet's script deployed as a web app
+# (Deploy > New deployment > Web app). Leave empty to keep the page disconnected.
+cataloguer-api: ""
+
+exclude: [vendor, docs/, sheets/, scripts/, apps-script/, data/fiaf/, migration-report.md, SANDBOX.md, Gemfile, Gemfile.lock, Rakefile, README.md, LICENSE, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md]
 # compress CSS output
 sass:
   style: compressed
