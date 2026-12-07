@@ -335,3 +335,50 @@ hr { border-color: $rule; opacity: 1; }
     &:hover { background: $crimson; color: #fff; }
     &[hidden] { display: none; }
 }
+
+/* A-Z heading indexes (_layouts/heading-index.html, heading-indexes.html) */
+.hi-intro { max-width: 52rem; }
+.hi-stats { color: $muted; font-size: .9rem; }
+.hi-empty { border: 1px dashed #d6ccbc; background: #fff; padding: 1.25rem; max-width: 40rem; }
+.hi-tools .btn { white-space: nowrap; }
+.hi-tools { display: flex; gap: .75rem; align-items: center; margin: 1rem 0 .75rem; max-width: 40rem; }
+.hi-letters { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 2px; padding: .5rem 0; margin-bottom: 1rem; background: $paper; border-bottom: 1px solid #e3dccf; }
+.hi-letters a, .hi-letters span { display: inline-block; min-width: 1.9rem; text-align: center; padding: .2rem 0; font-weight: 700; font-size: .9rem; border-radius: 2px; }
+.hi-letters a { color: $crimson; text-decoration: none; }
+.hi-letters a:hover { background: $crimson; color: #fff; }
+.hi-letters span { color: #c9c1b3; }
+.hi-letter { scroll-margin-top: 4rem; margin-bottom: 1.5rem; }
+.hi-letter h2 { font-family: $serif; font-size: 1.6rem; color: $crimson; border-bottom: 2px solid $crimson; padding-bottom: .15rem; margin-bottom: .6rem; }
+.hi-list { columns: 3 17rem; column-gap: 2.25rem; padding-left: 0; list-style: none; margin: 0; }
+.hi-list > li { break-inside: avoid; padding: .22rem 0; line-height: 1.3; font-size: .93rem; }
+.hi-list a { color: $ink; text-decoration: none; }
+.hi-list a:hover { color: $crimson; text-decoration: underline; }
+.hi-n { display: inline-block; min-width: 1.5rem; padding: 0 .35rem; margin-left: .2rem; font-size: .72rem; font-weight: 700; text-align: center; color: $muted; background: #ece6da; border-radius: 9px; vertical-align: 1px; }
+.hi-m { display: block; color: $muted; font-size: .8rem; }
+.hi-also { display: block; font-size: .8rem; color: $muted; }
+.hi-also a { color: #2c5d7c; }
+.hi-see { color: $muted; font-style: normal; }
+.hi-see .hi-uf { font-style: italic; }
+.hi-see a { color: #2c5d7c; }
+.hi-tv { font-size: .62rem; font-weight: 700; letter-spacing: .06em; padding: 0 .3rem; border: 1px solid $muted; color: $muted; border-radius: 2px; vertical-align: 2px; }
+.hi-caps .hi-h { font-size: .84rem; font-weight: 600; letter-spacing: .03em; }
+.hi-film .hi-h { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 1rem; }
+.hi-lc .hi-h { font-weight: 700; }
+.hi-lc ul { list-style: none; padding-left: .9rem; margin: .1rem 0 0; border-left: 2px solid rgba(44, 93, 124, .25); }
+.hi-lc ul li { font-size: .86rem; padding: .08rem 0; }
+.hi-lc ul a { color: #24485f; }
+ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
+.hi-none { color: $muted; font-style: italic; }
+.hi-card { height: 100%; background: #fff; border: 1px solid #e3dccf; border-top: 3px solid $crimson; padding: 1.25rem 1.4rem; }
+.hi-card h2 { font-family: $serif; font-size: 1.45rem; margin-bottom: .4rem; }
+.hi-card h2 a { color: $ink; text-decoration: none; }
+.hi-card h2 a:hover { color: $crimson; }
+.hi-count { font-family: Inter, sans-serif; font-size: .8rem; font-weight: 700; color: $muted; background: #ece6da; padding: .1rem .5rem; border-radius: 9px; vertical-align: middle; }
+.hi-card p { color: $muted; font-size: .9rem; }
+.hi-card-top { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .9rem; align-items: center; }
+.hi-card-label { font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: $crimson; margin-right: .3rem; }
+.hi-card-top a { font-size: .8rem; padding: .15rem .5rem; border: 1px solid #ddd3c3; background: $paper; color: $ink; text-decoration: none; border-radius: 2px; }
+.hi-card-top a:hover { border-color: $crimson; color: $crimson; }
+.hi-card.hi-film .hi-card-top a { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+.hi-card.hi-lc { border-top-color: #2c5d7c; }
+.hi-open { font-weight: 700; color: $crimson; text-decoration: none; }

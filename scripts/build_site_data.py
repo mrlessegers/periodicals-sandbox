@@ -14,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages  # noqa: E402
 import build_browse  # noqa: E402
+import build_heading_index
 import build_articles  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -72,6 +73,7 @@ def main():
 
     build_articles.build(periodicals, issues, articles, slugs)
     build_browse.build(out, slugs)
+    build_heading_index.build(articles)
 
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=SITE_COLS, extrasaction="ignore")

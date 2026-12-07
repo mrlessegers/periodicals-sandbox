@@ -1,0 +1,89 @@
+---
+# One A–Z index of headings. Data: front matter written by scripts/build_heading_index.py
+layout: page
+---
+{%- assign browse = '/browse.html' | relative_url -%}
+<div class="hi-page hi-{{ page.style }}">
+<nav aria-label="breadcrumb"><ol class="breadcrumb mb-2">
+  <li class="breadcrumb-item"><a href="{{ '/indexes.html' | relative_url }}">Indexes</a></li>
+  <li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li>
+</ol></nav>
+<h1>{{ page.title }}</h1>
+<p class="lead hi-intro">{{ page.intro }}</p>
+<p class="hi-stats">
+  {%- if page.total > 0 -%}
+  <b>{{ page.total }}</b> heading{% if page.total != 1 %}s{% endif %}{% if page.refs > 0 %}, <b>{{ page.refs }}</b> cross-reference{% if page.refs != 1 %}s{% endif %}{% endif %} · assigned {{ page.uses }} times in the articles. Click a heading to see its articles.
+  {%- endif -%}
+</p>
+{%- if page.total == 0 %}
+<div class="hi-empty">No {{ page.title }} have been assigned yet. They are added to article records from the <a href="{{ '/catalogue.html?mode=article' | relative_url }}">Catalogue</a> form and appear here after the next update.</div>
+{%- else %}
+<div class="hi-tools">
+  <input id="hiFilter" class="form-control" type="search" placeholder="Filter this index, e.g. {% if page.style == 'film' %}insiang{% elsif page.style == 'name' %}brocka{% else %}history{% endif %}" aria-label="Filter {{ page.title }}" autocomplete="off">
+  <div class="btn-group btn-group-sm" role="group" aria-label="Order">
+    <button type="button" class="btn btn-primary" data-order="az" aria-pressed="true">A–Z</button>
+    <button type="button" class="btn btn-outline-primary" data-order="n" aria-pressed="false">Most used</button>
+  </div>
+</div>
+<nav class="hi-letters" aria-label="Jump to letter">
+  {%- assign present = page.letters | map: "l" | join: "" -%}
+  {%- assign alphabet = "A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,#" | split: "," -%}
+  {%- for l in alphabet %}{% if present contains l %}<a href="#l-{% if l == '#' %}0{% else %}{{ l }}{% endif %}">{{ l }}</a>{% else %}<span aria-hidden="true">{{ l }}</span>{% endif %}{% endfor %}
+</nav>
+<p class="hi-none" id="hiNone" hidden>No heading matches.</p>
+<div id="hiAZ">
+{%- for g in page.letters %}
+<section class="hi-letter" id="l-{% if g.l == '#' %}0{% else %}{{ g.l }}{% endif %}">
+  <h2>{{ g.l }}</h2>
+  <ul class="hi-list">
+  {%- for e in g.items %}
+    {%- if e.see %}
+    <li class="hi-see" data-s="{{ e.t | downcase | escape }} {{ e.see | downcase | escape }}"><span class="hi-uf">{{ e.t | escape }}</span> <em>see</em> <a href="{{ browse }}#{{ e.k }}={{ e.v | url_encode }}">{{ e.see | escape }}</a></li>
+    {%- elsif e.subs %}
+    <li class="hi-lc" data-n="{{ e.n }}" data-s="{{ e.t | downcase | escape }}{% for x in e.subs %} {{ x[0] | downcase | escape }}{% endfor %}">
+      {%- if e.alone > 0 %}<a class="hi-h" href="{{ browse }}#lcsh={{ e.v | url_encode }}">{{ e.t | escape }}</a>{% else %}<a class="hi-h" href="{{ browse }}#q={{ e.v | url_encode }}">{{ e.t | escape }}</a>{% endif %} <span class="hi-n">{{ e.n }}</span>
+      <ul>{% for x in e.subs %}<li><a href="{{ browse }}#lcsh={{ x[2] | url_encode }}">-- {{ x[0] | escape }}</a> <span class="hi-n">{{ x[1] }}</span></li>{% endfor %}</ul>
+    </li>
+    {%- else %}
+    <li data-n="{{ e.n }}" data-s="{{ e.t | downcase | escape }} {{ e.m | downcase | escape }}"><a class="hi-h" href="{{ browse }}#{{ e.k }}={{ e.v | url_encode }}"{% if e.m %} title="{{ e.v | escape }}"{% endif %}>{{ e.t | escape }}</a>{% if e.tv %} <span class="hi-tv">TV</span>{% endif %} <span class="hi-n" title="{{ e.n }} article{% if e.n != 1 %}s{% endif %}">{{ e.n }}</span>
+      {%- if e.m %}<span class="hi-m">{{ e.m | escape }}</span>{% endif %}
+      {%- if e.also %}<span class="hi-also"><em>see also</em> {% for x in e.also %}<a href="{{ browse }}#{{ x[2] }}={{ x[1] | url_encode }}">{{ x[0] | escape }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</span>{% endif %}</li>
+    {%- endif %}
+  {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}
+</div>
+<ol class="hi-list hi-top" id="hiTop" hidden></ol>
+{%- endif %}
+</div>
+<script>
+(function () {
+  var f = document.getElementById('hiFilter'); if (!f) return;
+  var az = document.getElementById('hiAZ'), top = document.getElementById('hiTop'), none = document.getElementById('hiNone');
+  var letters = document.querySelector('.hi-letters'), order = 'az';
+  var items = Array.prototype.slice.call(az.querySelectorAll('.hi-list > li'));
+  function norm(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  items.forEach(function (li) { li._s = norm(li.dataset.s || li.textContent); });
+  function apply() {
+    var words = norm(f.value.trim()).split(/\s+/).filter(Boolean), shown = 0;
+    items.forEach(function (li) { var ok = words.every(function (w) { return li._s.indexOf(w) > -1; }); li.hidden = !ok; if (ok) shown++; });
+    az.querySelectorAll('.hi-letter').forEach(function (s) { s.hidden = !s.querySelector('.hi-list > li:not([hidden])'); });
+    if (order === 'n') {
+      top.innerHTML = '';
+      items.filter(function (li) { return !li.hidden && li.dataset.n; }).sort(function (a, b) { return b.dataset.n - a.dataset.n; }).slice(0, 200)
+        .forEach(function (li) { var c = li.cloneNode(true); c.hidden = false; top.appendChild(c); });
+    }
+    az.hidden = order === 'n'; top.hidden = order !== 'n'; letters.hidden = order === 'n' || words.length > 0;
+    none.hidden = shown > 0;
+  }
+  f.addEventListener('input', apply);
+  document.querySelectorAll('[data-order]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      order = b.dataset.order;
+      document.querySelectorAll('[data-order]').forEach(function (x) { var on = x === b; x.className = 'btn ' + (on ? 'btn-primary' : 'btn-outline-primary'); x.setAttribute('aria-pressed', on); });
+      apply();
+    });
+  });
+})();
+</script>

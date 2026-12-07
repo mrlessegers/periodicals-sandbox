@@ -1,0 +1,23 @@
+---
+# Overview of the A–Z heading indexes. Data: front matter written by scripts/build_heading_index.py
+layout: page
+---
+{%- assign browse = '/browse.html' | relative_url -%}
+<h1>Indexes</h1>
+<p class="lead">Every heading assigned to an article, in alphabetical lists by kind, with the number of articles under each. Choose an index, or go straight to one of the most used headings below.</p>
+<div class="row row-cols-1 row-cols-lg-2 g-4 hi-cards">
+{%- for x in page.indexes %}
+  <div class="col"><div class="hi-card hi-{{ x.style }}">
+    <h2><a href="{{ x.url | relative_url }}">{{ x.title }}</a> <span class="hi-count">{{ x.total }}</span></h2>
+    <p>{{ x.intro }}</p>
+    {%- if x.top.size > 0 %}
+    <div class="hi-card-top"><span class="hi-card-label">Most used</span>
+      {%- for t in x.top %}<a href="{{ browse }}#{% if x.style == 'lc' %}q{% else %}{{ t[3] }}{% endif %}={{ t[1] | url_encode }}">{{ t[0] | escape }} <span class="hi-n">{{ t[2] }}</span></a>{% endfor %}
+    </div>
+    {%- else %}
+    <p class="text-muted small mb-2">None assigned yet.</p>
+    {%- endif %}
+    <a class="hi-open" href="{{ x.url | relative_url }}">Open the A–Z list →</a>
+  </div></div>
+{%- endfor %}
+</div>
