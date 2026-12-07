@@ -5,7 +5,7 @@
   var PER_PAGE = 50, SHOW = 8;
   var OPEN = { lvl: 1, mag: 1, iss: 1, yr: 1, au: 1, n1: 1, sub: 1 };
   var YEAR_SORT = { yr: 1 }, ORDER_SORT = { lvl: 1, iss: 1 };
-  var LOOKUP_KEYS = ['sub', 'per', 'org', 'film', 'tv', 'au', 'mag', 'n1', 'n2', 'cty'];
+  var LOOKUP_KEYS = ['sub', 'lcsh', 'per', 'org', 'film', 'tv', 'au', 'mag', 'n1', 'n2', 'cty'];
 
   var data, items, facets, facetByKey = {}, sel = {}, q = '', page = 1, sort = 'mag';
   var showAll = {}, facetQuery = {}, collapsed = {};
@@ -168,7 +168,7 @@
       var f = facetByKey[k]; if (!f || !it[k]) return [];
       return it[k].map(function (i) { return [f.labels ? f.labels[i] : f.values[i], f.values[i], kind === undefined ? (f.notes ? f.notes[i] : '') : kind]; });
     }
-    return { s: g('sub', ''), f: g('film'), p: g('per', 'per').concat(g('org', 'org')), t: g('tv', '') };
+    return { s: g('sub', ''), l: g('lcsh', ''), f: g('film'), p: g('per', 'per').concat(g('org', 'org')), t: g('tv', '') };
   }
 
   function renderResults(hits) {

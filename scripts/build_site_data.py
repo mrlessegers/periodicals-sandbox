@@ -26,7 +26,7 @@ SITE_COLS = [
     "contents", "article_identifier", "source_heading", "title", "creator", "creator_last name",
     "creator_first name", "creator_combined", "2nd name", "publisher", "pages", "nature1_heading",
     "nature2_heading", "abstract", "language", "biographical_heading", "corporate_name_heading",
-    "film_description_heading", "TV_description_heading", "subject", "indexing_history", "link",
+    "film_description_heading", "TV_description_heading", "subject", "lcsh_subject", "indexing_history", "link",
     "type", "format", "availability", "copies", "link_external", "access_conditions",
     "rightsstatement", "location", "citation", "issue_page", "magazine_page",
 ]
@@ -87,7 +87,7 @@ def write_stats(issues, articles):
     import re
     years = [int(m.group()) for i in issues for m in [re.search(r"\d{4}", i.get("date") or "")] if m]
     headed = [a for a in articles if any(a.get(f) for f in (
-        "subject", "biographical_heading", "corporate_name_heading", "film_description_heading", "TV_description_heading"))]
+        "subject", "lcsh_subject", "biographical_heading", "corporate_name_heading", "film_description_heading", "TV_description_heading"))]
     stats = {
         "magazines": len({i["periodical_name"] for i in issues}),
         "issues": len(issues),

@@ -6,7 +6,7 @@ document.addEventListener('click', function (e) {
   b.textContent = open ? 'Show fewer' : b.dataset.more;
   b.setAttribute('aria-expanded', open);
 });
-/* Same markup built in JavaScript, for the magazine search and Browse results. g = {f, p, t, s}. */
+/* Same markup built in JavaScript, for the magazine search and Browse results. g = {f, p, t, s, l}. */
 window.headingGroups = function (g, browseUrl) {
   if (!g) return '';
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -19,6 +19,7 @@ window.headingGroups = function (g, browseUrl) {
   }
   var b = browseUrl;
   var out = row('hg-subjects', 'Subjects', g.s, 8, function (x, c) { return '<a class="hg-subject' + c + '" href="' + b + '#sub=' + encodeURIComponent(x[1]) + '">' + esc(x[0]) + '</a>'; }) +
+    row('hg-lcsh', 'LC subjects', g.l, 6, function (x, c) { return '<a class="hg-lc' + c + '" href="' + b + '#lcsh=' + encodeURIComponent(x[1]) + '">' + esc(x[0]) + '</a>'; }) +
     row('hg-films', 'Films', g.f, 4, function (x, c) { return '<a class="hg-film' + c + '" title="' + esc(x[2]) + '" href="' + b + '#film=' + encodeURIComponent(x[1]) + '">' + esc(x[0]) + '</a>'; }) +
     row('hg-people', 'People &amp; orgs', g.p, 6, function (x, c) { return '<a class="hg-person' + (x[2] === 'org' ? ' hg-org' : '') + c + '" href="' + b + '#' + x[2] + '=' + encodeURIComponent(x[1]) + '">' + esc(x[0]) + '</a>'; }) +
     row('hg-tv', 'Television', g.t, 99, function (x, c) { return '<a class="hg-film' + c + '" href="' + b + '#tv=' + encodeURIComponent(x[1]) + '">' + esc(x[0]) + '</a>'; });
