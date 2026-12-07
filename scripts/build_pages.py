@@ -189,7 +189,8 @@ def build(periodicals, issues, articles):
         (JSON_DIR / f"{slug}.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")),
                                                encoding="utf-8")
         index_rows.append({"name": name, "slug": slug, "issues": len(iss), "articles": n_articles,
-                           "span": span, "publisher": page["publisher"]})
+                           "span": span, "publisher": page["publisher"],
+                           "covers": [i["filename"] for i in iss if i.get("filename")]})
 
     (MAG_DIR / "index.md").write_text(front_matter({
         "layout": "magazines", "title": "Magazines", "permalink": "/magazines/", "magazines": index_rows,
