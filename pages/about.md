@@ -51,7 +51,7 @@ Records follow the FIAF *P.I.P. Indexing Rules* of the International Index to Fi
 - **[Search]({{ '/search.html' | relative_url }})** looks through titles, authors, abstracts and headings, including referred terms.
 - **[Browse]({{ '/browse.html' | relative_url }})** filters articles by magazine, year, type of article and heading.
 - **[Magazines]({{ '/magazines/' | relative_url }})** lists every title with its catalogued issues and covers. Each issue page shows its contents.
-- The **index tag** pages list every [subject]({{ '/subjects.html' | relative_url }}), [film personality]({{ '/biographical.html' | relative_url }}), [organisation]({{ '/corporate.html' | relative_url }}) and [film title]({{ '/titles.html' | relative_url }}) used so far.
+- The [**indexes**]({{ '/indexes.html' | relative_url }}) list every [subject]({{ '/subjects.html' | relative_url }}), [LC subject]({{ '/lc-subjects.html' | relative_url }}), [film personality]({{ '/biographical.html' | relative_url }}), [organisation]({{ '/corporate.html' | relative_url }}) and [film title]({{ '/titles.html' | relative_url }}) used so far, from A to Z, with the number of articles under each and references from terms not used.
 
 ## Citing
 

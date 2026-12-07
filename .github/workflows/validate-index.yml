@@ -22,8 +22,8 @@ jobs:
       - name: Check the site data is up to date with the sheets
         run: |
           python3 scripts/build_site_data.py
-          git add -N magazines issues articles assets/data/magazines assets/data/browse.json
-          git diff --exit-code -- _data/upfifilmperiodical-index.csv magazines issues articles assets/data/magazines assets/data/browse.json || {
+          git add -N magazines issues articles indexes assets/data/magazines assets/data/browse.json
+          git diff --exit-code -- _data/upfifilmperiodical-index.csv magazines issues articles indexes assets/data/magazines assets/data/browse.json || {
             echo "::error::The site data or magazine/issue pages are out of date. Run python3 scripts/build_site_data.py and commit the result."
             exit 1
           }

@@ -2,10 +2,12 @@ display_name,stub,dropdown_parent
 Home,/
 Magazines,/magazines/
 Browse,/browse.html
-Index Tags,
-Subjects,/subjects.html,Index Tags
-Film Personalities,/biographical.html,Index Tags
-Film Organizations,/corporate.html,Index Tags
-Film Titles,/titles.html,Index Tags
+Indexes,
+All indexes,/indexes.html,Indexes
+Subjects,/subjects.html,Indexes
+LC subjects,/lc-subjects.html,Indexes
+Film personalities,/biographical.html,Indexes
+Film organisations,/corporate.html,Indexes
+Film titles,/titles.html,Indexes
 About,/about.html
 Catalogue,/catalogue.html
