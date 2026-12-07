@@ -1,0 +1,235 @@
+<script>
+(function () {
+  var BASE = {{ '/' | relative_url | jsonify }};
+  var PER_PAGE = 50, SHOW = 8;
+  var OPEN = { lvl: 1, mag: 1, iss: 1, yr: 1, au: 1, n1: 1, sub: 1 };
+  var YEAR_SORT = { yr: 1 }, ORDER_SORT = { lvl: 1, iss: 1 };
+  var LOOKUP_KEYS = ['sub', 'per', 'org', 'film', 'tv', 'au', 'mag', 'n1', 'n2', 'cty'];
+
+  var data, items, facets, facetByKey = {}, sel = {}, q = '', page = 1, sort = 'mag';
+  var showAll = {}, facetQuery = {}, collapsed = {};
+  var el = function (id) { return document.getElementById(id); };
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+
+  fetch(BASE + 'assets/data/browse.json').then(function (r) { return r.json(); }).then(function (d) {
+    data = d; items = d.items; facets = d.facets.filter(function (f) { return f.values.length > 1; });
+    facets.forEach(function (f) { facetByKey[f.key] = f; collapsed[f.key] = !OPEN[f.key]; });
+    items.forEach(function (it) {
+      var parts = [it.t, it.ab || '', it.x || '', it.pg || ''];
+      d.facets.forEach(function (f) { (it[f.key] || []).forEach(function (v) { parts.push(f.values[v]); }); });
+      it._s = parts.join(' ').toLowerCase();
+    });
+    readHash();
+    render();
+    window.addEventListener('hashchange', function () { readHash(); render(); });
+  });
+
+  /* ---------- state <-> URL hash ---------- */
+  function readHash() {
+    sel = {}; q = ''; page = 1;
+    var h = decodeURIComponent(location.hash.slice(1).replace(/\+/g, ' '));
+    if (!h || h === 'maincontent') return;
+    if (location.hash.indexOf('=') === -1) { lookup(h); return; }  // old links: browse.html#TERM
+    new URLSearchParams(location.hash.slice(1)).forEach(function (v, k) {
+      if (k === 'q') { q = v; return; }
+      if (k === 'page') { page = parseInt(v, 10) || 1; return; }
+      if (k === 'sort') { sort = v; return; }
+      var f = facetByKey[k]; if (!f) return;
+      var i = f.values.indexOf(v); if (i > -1) add(k, i);
+    });
+  }
+  function lookup(term) {
+    // a term from an older link: select it as a filter if it is a heading, author or magazine, else search for it
+    var t = term.replace(/\s*\((F|T) (Film|TV)\)\s*$/, '').trim().toLowerCase();
+    for (var n = 0; n < LOOKUP_KEYS.length; n++) {
+      var f = facetByKey[LOOKUP_KEYS[n]]; if (!f) continue;
+      for (var i = 0; i < f.values.length; i++) if (f.values[i].toLowerCase() === t) { add(f.key, i); return; }
+    }
+    q = term;
+  }
+  function writeHash() {
+    var p = new URLSearchParams();
+    if (q) p.append('q', q);
+    Object.keys(sel).forEach(function (k) { sel[k].forEach(function (i) { p.append(k, facetByKey[k].values[i]); }); });
+    if (sort !== 'mag') p.append('sort', sort);
+    if (page > 1) p.append('page', page);
+    var s = p.toString();
+    history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
+  }
+  function add(k, i) { (sel[k] = sel[k] || new Set()).add(i); }
+  function toggle(k, i) {
+    if (sel[k] && sel[k].has(i)) { sel[k].delete(i); if (!sel[k].size) delete sel[k]; } else add(k, i);
+    if (k === 'mag' && sel.iss) { delete sel.iss; }  // issues belong to a magazine choice
+    page = 1; writeHash(); render();
+  }
+
+  /* ---------- filtering and counts ---------- */
+  function matches(it, k) {
+    var s = sel[k]; if (!s) return true;
+    var v = it[k]; if (!v) return false;
+    for (var n = 0; n < v.length; n++) if (s.has(v[n])) return true;
+    return false;
+  }
+  function compute() {
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    var keys = Object.keys(sel), counts = {}, hits = [];
+    facets.forEach(function (f) { counts[f.key] = new Array(f.values.length).fill(0); });
+    items.forEach(function (it) {
+      for (var w = 0; w < words.length; w++) if (it._s.indexOf(words[w]) === -1) return;
+      var miss = null, nMiss = 0;
+      for (var n = 0; n < keys.length; n++) if (!matches(it, keys[n])) { miss = keys[n]; if (++nMiss > 1) return; }
+      facets.forEach(function (f) {
+        if (nMiss === 1 && f.key !== miss) return;  // counts for a facet ignore that facet's own choices
+        (it[f.key] || []).forEach(function (v) { counts[f.key][v]++; });
+      });
+      if (nMiss === 0) hits.push(it);
+    });
+    return { counts: counts, hits: hits };
+  }
+
+  /* ---------- rendering ---------- */
+  function render() {
+    var r = compute();
+    el('loadingIcon').classList.add('d-none');
+    el('filterTextBox').value = q;
+    el('sortSelect').value = sort;
+    renderFacets(r.counts);
+    renderActive();
+    sortHits(r.hits);
+    renderResults(r.hits);
+  }
+
+  function renderFacets(counts) {
+    var html = '';
+    facets.forEach(function (f) {
+      if (f.key === 'iss' && !sel.mag) return;  // pick a magazine first, then its issues
+      var c = counts[f.key], s = sel[f.key] || new Set();
+      var idx = [];
+      for (var i = 0; i < f.values.length; i++) if (c[i] > 0 || s.has(i)) idx.push(i);
+      if (!idx.length) return;
+      if (YEAR_SORT[f.key]) idx.sort(function (a, b) { return f.values[b] - f.values[a]; });
+      else if (!ORDER_SORT[f.key]) idx.sort(function (a, b) { return (s.has(b) - s.has(a)) || (c[b] - c[a]) || f.values[a].localeCompare(f.values[b]); });
+      var fq = (facetQuery[f.key] || '').toLowerCase();
+      if (fq) idx = idx.filter(function (i) { return s.has(i) || f.values[i].toLowerCase().indexOf(fq) > -1; });
+      var total = idx.length, shown = showAll[f.key] || fq ? idx : idx.slice(0, SHOW);
+      var open = !collapsed[f.key] || s.size;
+      var id = 'facet-' + f.key;
+      html += '<div class="facet"><button type="button" class="facet-head" data-collapse="' + f.key + '" aria-expanded="' + !!open + '" aria-controls="' + id + '">' +
+        '<span>' + esc(f.label) + (s.size ? ' <span class="badge bg-primary">' + s.size + '</span>' : '') + '</span><span class="chev">&#9660;</span></button>' +
+        '<div id="' + id + '"' + (open ? '' : ' hidden') + '>';
+      if (f.values.length > 12) html += '<input type="search" class="form-control form-control-sm mb-1 facet-search" data-key="' + f.key + '" placeholder="Find ' + esc(f.label.toLowerCase()) + '" value="' + esc(facetQuery[f.key] || '') + '">';
+      html += '<ul class="facet-list">';
+      shown.forEach(function (i) {
+        html += '<li' + (c[i] ? '' : ' class="zero"') + '><label><input type="checkbox" class="form-check-input mt-0" data-key="' + f.key + '" data-i="' + i + '"' + (s.has(i) ? ' checked' : '') + '>' +
+          '<span class="v">' + esc(f.key === 'iss' ? f.values[i].split(' — ').slice(-1)[0] : f.values[i]) + '</span><span class="badge bg-light text-dark">' + c[i].toLocaleString() + '</span></label></li>';
+      });
+      html += '</ul>';
+      if (!fq && total > SHOW) html += '<button type="button" class="btn btn-link btn-sm p-0 mb-2 more" data-key="' + f.key + '">' + (showAll[f.key] ? 'Show fewer' : 'Show all ' + total) + '</button>';
+      html += '</div></div>';
+    });
+    var box = el('facets'), focus = document.activeElement && document.activeElement.classList.contains('facet-search') ? document.activeElement.dataset.key : null;
+    box.innerHTML = html;
+    if (focus) { var inp = box.querySelector('.facet-search[data-key="' + focus + '"]'); inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
+  }
+
+  function renderActive() {
+    var html = '';
+    if (q) html += '<button type="button" class="btn btn-sm btn-primary" data-clear-q="1">Search: ' + esc(q) + ' &times;</button>';
+    Object.keys(sel).forEach(function (k) {
+      var f = facetByKey[k];
+      sel[k].forEach(function (i) {
+        html += '<button type="button" class="btn btn-sm btn-primary" data-key="' + k + '" data-i="' + i + '" title="Remove this filter">' + esc(f.label) + ': ' + esc(f.values[i]) + ' &times;</button>';
+      });
+    });
+    el('activeFilters').innerHTML = html;
+  }
+
+  function sortHits(h) {
+    var yr = facetByKey.yr ? facetByKey.yr.values : [];
+    var y = function (it) { return it.yr ? +yr[it.yr[0]] : null; };
+    var mag = data.facets.filter(function (f) { return f.key === 'mag'; })[0].values;
+    if (sort === 'title') h.sort(function (a, b) { return a.t.localeCompare(b.t); });
+    else if (sort === 'new' || sort === 'old') {
+      var d = sort === 'new' ? -1 : 1;
+      h.sort(function (a, b) { var x = y(a), z = y(b); if (x === z) return a.o - b.o; if (x === null) return 1; if (z === null) return -1; return (x - z) * d; });
+    } else h.sort(function (a, b) { return mag[a.mag[0]].localeCompare(mag[b.mag[0]]) || (y(a) || 0) - (y(b) || 0) || a.o - b.o; });
+  }
+
+  function tags(it, k, cls) {
+    var f = facetByKey[k]; if (!f || !it[k]) return '';
+    return it[k].map(function (i) {
+      return '<button type="button" class="btn btn-outline-secondary btn-sm py-0 px-1 me-1 mb-1 tag ' + (cls || '') + '" data-key="' + k + '" data-i="' + i + '" title="Filter by ' + esc(f.label.toLowerCase()) + '">' + esc(f.values[i]) + '</button>';
+    }).join('');
+  }
+
+  function renderResults(hits) {
+    var total = hits.length, pages = Math.max(1, Math.ceil(total / PER_PAGE));
+    if (page > pages) page = pages;
+    el('numberOf').textContent = total.toLocaleString() + ' of ' + items.length.toLocaleString() + ' records';
+    var magV = data.facets.filter(function (f) { return f.key === 'mag'; })[0].values;
+    var html = '';
+    hits.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (it) {
+      var isIssue = data.facets[0].values[it.lvl[0]] === 'Issue';
+      var href = isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'item.html?id=' + it.id;
+      var img = it.img ? (it.img.indexOf('http') === 0 ? it.img : data.img[0] + it.img + data.img[1]) : '';
+      var yr = it.yr ? facetByKey.yr.values[it.yr[0]] : '';
+      html += '<div class="result d-flex gap-3 py-3 border-bottom">' +
+        '<a href="' + href + '" tabindex="-1" aria-hidden="true">' + (img ? '<img class="result-thumb" loading="lazy" src="' + esc(img) + '" alt="">' : '<div class="result-thumb"></div>') + '</a>' +
+        '<div class="flex-grow-1 min-w-0">' +
+        '<div><span class="badge ' + (isIssue ? 'bg-dark' : 'bg-secondary') + ' me-1">' + (isIssue ? 'Issue' : 'Article') + '</span>' +
+        '<a class="fw-bold" href="' + href + '">' + esc(it.t || '(untitled)') + '</a></div>' +
+        '<div class="small text-muted">' +
+          '<a class="text-muted" href="' + BASE + 'magazines/' + it.ms + '.html">' + esc(magV[it.mag[0]]) + '</a>' +
+          (isIssue ? '' : ' · <a class="text-muted" href="' + BASE + 'issues/' + it.ii + '.html">' + esc(data.issues[it.ii] || it.ii) + '</a>') +
+          (it.pg ? ' · ' + esc(it.pg) : '') + (isIssue && yr ? ' · ' + yr : '') +
+        '</div>' +
+        (it.au ? '<div class="small mt-1">' + tags(it, 'au') + '</div>' : '') +
+        (it.ab ? '<p class="small text-muted mb-1 mt-1 abstract">' + esc(it.ab) + '</p>' : '') +
+        '<div class="mt-1">' + tags(it, 'n1') + tags(it, 'per') + tags(it, 'org') + tags(it, 'film') + tags(it, 'tv') + tags(it, 'sub') + '</div>' +
+        '</div></div>';
+    });
+    if (!total) html = '<p class="text-muted my-4">No records match. Remove a filter or change the search.</p>';
+    el('browseItems').innerHTML = html;
+    renderPages(pages);
+  }
+
+  function renderPages(pages) {
+    var html = '';
+    if (pages > 1) {
+      var li = function (p, label, dis, act) { return '<li class="page-item' + (dis ? ' disabled' : '') + (act ? ' active' : '') + '"><button class="page-link" data-page="' + p + '">' + label + '</button></li>'; };
+      html += li(page - 1, '&laquo;', page === 1);
+      var a = Math.max(1, page - 2), b = Math.min(pages, page + 2);
+      if (a > 1) html += li(1, '1') + (a > 2 ? '<li class="page-item disabled"><span class="page-link">…</span></li>' : '');
+      for (var p = a; p <= b; p++) html += li(p, p, false, p === page);
+      if (b < pages) html += (b < pages - 1 ? '<li class="page-item disabled"><span class="page-link">…</span></li>' : '') + li(pages, pages);
+      html += li(page + 1, '&raquo;', page === pages);
+    }
+    document.querySelectorAll('.browse-pagination').forEach(function (u) { u.innerHTML = html; });
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('button, input[type=checkbox]');
+    if (!t || !data) return;
+    if (t.dataset.page) { page = +t.dataset.page; writeHash(); render(); el('browseItems').scrollIntoView({ behavior: 'smooth' }); return; }
+    if (t.dataset.collapse) { var k = t.dataset.collapse; collapsed[k] = t.getAttribute('aria-expanded') === 'true'; if (collapsed[k] && sel[k]) collapsed[k] = false; t.setAttribute('aria-expanded', !collapsed[k]); el('facet-' + k).hidden = collapsed[k]; return; }
+    if (t.classList.contains('more')) { showAll[t.dataset.key] = !showAll[t.dataset.key]; render(); return; }
+    if (t.dataset.clearQ) { q = ''; page = 1; writeHash(); render(); return; }
+    if (t.dataset.key && t.dataset.i !== undefined) {
+      var k2 = t.dataset.key, i = +t.dataset.i;
+      if (t.classList.contains('tag')) { if (sel[k2] && sel[k2].has(i)) return; add(k2, i); collapsed[k2] = false; page = 1; writeHash(); render(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+      toggle(k2, i);
+    }
+  });
+  el('clearAll').addEventListener('click', function () { sel = {}; q = ''; page = 1; facetQuery = {}; writeHash(); render(); });
+  var timer;
+  el('filterTextBox').addEventListener('input', function () {
+    var v = this.value; clearTimeout(timer);
+    timer = setTimeout(function () { q = v.trim(); page = 1; writeHash(); render(); }, 250);
+  });
+  el('sortSelect').addEventListener('change', function () { sort = this.value; page = 1; writeHash(); render(); });
+  document.addEventListener('input', function (e) {
+    if (e.target.classList.contains('facet-search')) { facetQuery[e.target.dataset.key] = e.target.value; render(); }
+  });
+})();
+</script>

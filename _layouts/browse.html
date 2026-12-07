@@ -1,55 +1,59 @@
 ---
-# collection "Browse" page
-layout: page
-custom-foot: js/browse-js.html
+# Browse page: every issue and article, filtered by a sidebar of facets.
+# Data: assets/data/browse.json, written by scripts/build_browse.py
+layout: page-full-width
+custom-foot: js/browse-facets-js.html
 ---
+<style>
+#facetSidebar .facet + .facet { border-top: 1px solid #e5e5e5; }
+#facetSidebar .facet-head { width: 100%; text-align: left; font-weight: 700; padding: .6rem 0; background: none; border: 0; display: flex; justify-content: space-between; align-items: center; }
+#facetSidebar .facet-head .chev { transition: transform .2s; font-size: .8rem; color: #888; }
+#facetSidebar .facet-head[aria-expanded="false"] .chev { transform: rotate(-90deg); }
+#facetSidebar .facet-list { list-style: none; padding: 0; margin: 0 0 .5rem; max-height: 22rem; overflow-y: auto; }
+#facetSidebar .facet-list li label { display: flex; gap: .4rem; align-items: flex-start; padding: .15rem 0; cursor: pointer; font-size: .9rem; line-height: 1.25; }
+#facetSidebar .facet-list li label span.v { flex: 1; word-break: break-word; }
+#facetSidebar .facet-list .badge { font-weight: 400; }
+#facetSidebar .facet-list li.zero { opacity: .45; }
+.result-thumb { width: 72px; height: 96px; object-fit: cover; background: #f1f1f1; flex-shrink: 0; }
+.result .abstract { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.result .tag { font-size: .75rem; }
+#activeFilters .btn { font-size: .8rem; }
+@media (min-width: 992px) { #facetSidebar { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; } }
+</style>
 
+<div class="px-lg-2">
 {{ content }}
-
-<div class="row mb-3 justify-content-center">
-    <div class="col-md-8 text-center">
-        <form role="search" id="browseFilter" onsubmit="submitFilter(); return false;">
-            <div class="input-group input-group-lg">
-                <input type="text" class="form-control" id="filterTextBox" placeholder="Filter ... " aria-label="Search"> 
-                <button class="btn btn-success" type="submit" title="Filter items" id="filterButton">Search</button>
-                <button class="btn btn-outline-secondary filter" onclick="resetFilter(); return false;" data-filter="">Reset</button>
-            </div>
-        </form>
-        <div class="h2" id="numberOf"></div>
+<div class="row">
+  <aside class="col-lg-3 mb-3">
+    <button class="btn btn-outline-primary w-100 d-lg-none mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#facetSidebar" aria-expanded="false" aria-controls="facetSidebar">Filters</button>
+    <div id="facetSidebar" class="collapse d-lg-block pe-lg-2" aria-label="Filters">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h2 class="h5 mb-0">Filter by</h2>
+        <button type="button" class="btn btn-link btn-sm p-0" id="clearAll">Clear all</button>
+      </div>
+      <div id="facets"><p class="text-muted small">Loading filters…</p></div>
     </div>
-    <div class="col-md-2">
-        <div class="dropdown">
-            <button class="btn btn-secondary mt-1 dropdown-toggle" type="button" id="browseSortButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                Sort by <span id="sortFilter">Random</span>
-            </button>
-            <div class="dropdown-menu browse-sort-menu" aria-labelledby="browseSortButton">
-                <button class="dropdown-item browse-sort-item active" data-filter="random">Random</button>
-                <button class="dropdown-item browse-sort-item" data-filter="title">Title</button>
-                {% assign sort_options = site.data.config-browse | where_exp: 'i','i.sort_name != nil' %}
-                {% for o in sort_options %}
-                <button class="dropdown-item browse-sort-item" data-filter="{{ o.field | escape }}">{{ o.sort_name }}</button>
-                {% endfor %}
-            </div>
-        </div>
+  </aside>
+  <div class="col-lg-9">
+    <form role="search" id="browseFilter" class="mb-2" onsubmit="return false;">
+      <div class="input-group">
+        <input type="search" class="form-control" id="filterTextBox" placeholder="Search titles, authors, headings and abstracts" aria-label="Search">
+        <select class="form-select flex-grow-0 w-auto" id="sortSelect" aria-label="Sort results">
+          <option value="mag">Magazine order</option>
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+          <option value="title">Title A–Z</option>
+        </select>
+      </div>
+    </form>
+    <div id="activeFilters" class="d-flex flex-wrap gap-1 mb-2"></div>
+    <div class="d-flex justify-content-between align-items-center flex-wrap mb-2">
+      <div class="h5 mb-0" id="numberOf" aria-live="polite"></div>
+      <nav aria-label="Top page navigation"><ul class="pagination pagination-sm mb-0 flex-wrap browse-pagination"></ul></nav>
     </div>
+    <div id="loadingIcon" class="text-center my-5"><div class="spinner-border text-dark" role="status"><span class="visually-hidden">Loading...</span></div></div>
+    <div id="browseItems"></div>
+    <nav aria-label="Bottom page navigation" class="d-flex justify-content-center my-3"><ul class="pagination flex-wrap browse-pagination"></ul></nav>
+  </div>
 </div>
-
-<!-- Top Pagination Controls -->
-<div class="d-flex justify-content-center my-3">
-    <nav aria-label="Top page navigation">
-        <ul class="pagination flex-wrap justify-content-center browse-pagination"></ul>
-    </nav>
-</div>
-
-<div id="loadingIcon" class="text-center">
-    <div class="spinner-border text-dark" role="status"><span class="visually-hidden">Loading...</span></div>
-</div>
-
-<div class="row" id="browseItems"></div>
-
-<!-- Bottom Pagination Controls -->
-<div class="d-flex justify-content-center my-4">
-    <nav aria-label="Bottom page navigation">
-        <ul class="pagination flex-wrap justify-content-center browse-pagination"></ul>
-    </nav>
 </div>

@@ -2,8 +2,8 @@
 title: Browse
 layout: browse
 permalink: /browse.html
-# see _data/config-browse.csv for display options
-# the Browse visualization will be added below the content in this file
+# filters and data: _layouts/browse.html, _includes/js/browse-facets-js.html, scripts/build_browse.py
 ---
 
-## Browse Items
+<h1 class="h2">Browse the index</h1>
+<p class="text-muted">Every issue and article in the index. Narrow the list with the filters on the left: pick a magazine, then one of its issues, a year, an author, an article type or any indexed heading. Click a tag on a result to filter by it.</p>
