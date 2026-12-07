@@ -142,6 +142,9 @@ def build(periodicals, issues, articles, slugs):
                 "tv": [build_pages.display_heading(h) for h in build_pages.split_multi(a.get("TV_description_heading"))],
                 "subjects": [build_pages.display_heading(h) for h in build_pages.split_multi(a.get("subject"))],
             }
+            lcsh = [build_pages.lcsh_display(h) for h in build_pages.split_multi(a.get("lcsh_subject"))]
+            if lcsh:  # only when present, so older pages stay unchanged
+                headings["lcsh"] = lcsh
             page = {
                 "layout": "article",
                 "title": build_pages.strip_tags(a["title"]) or a["article_identifier"],

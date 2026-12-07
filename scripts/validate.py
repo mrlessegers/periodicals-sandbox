@@ -97,11 +97,15 @@ def main():
             for c in m.group("countries").split("/"):
                 if c not in countries:
                     errors["Film heading country code not on the FIAF list"].append(f"{ref}: {film}")
+        for h in split_multi(a.get("lcsh_subject")):
+            parts = h.split("--")
+            if any(not p.strip() for p in parts) or " --" in h or "-- " in h:
+                warnings["LC subject heading not in LC form (Heading--Subdivision, no spaces round --, no empty parts)"].append(f"{ref}: {h}")
         for field in HEADING_FIELDS:
             for h in split_multi(a[field]):
                 if h not in authorities[field]:
                     warnings[f"Heading not yet on the {AUTHORITY_FILES[field]} authority tab"].append(f"{ref}: {h}")
-        if not any(a[f].strip() for f in HEADING_FIELDS):
+        if not any(a[f].strip() for f in HEADING_FIELDS) and not a.get("lcsh_subject", "").strip():
             warnings["No heading (FIAF: every entry has at least one)"].append(ref)
         if not a["abstract"].strip() and not (set(n1) & REVIEW_NATURES):
             warnings["No abstract (FIAF: obligatory except film reviews)"].append(ref)

@@ -38,6 +38,7 @@ FACETS = {
     "film": ("Film", "film_description_heading"),
     "tv": ("TV title", "TV_description_heading"),
     "sub": ("Subject", "subject"),
+    "lcsh": ("LC subject", "lcsh_subject"),
     "cty": ("Film country", None),
     "lang": ("Language", "language"),
 }
@@ -115,7 +116,8 @@ def build(rows, slugs):
                 continue
             for v in vals:
                 extra.extend(use_for.get(v, []))
-            it[key] = [ref(key, build_pages.display_heading(v)) for v in vals]
+            show = build_pages.lcsh_display if key == "lcsh" else build_pages.display_heading
+            it[key] = [ref(key, show(v)) for v in vals]
         codes = []
         for film in build_pages.split_multi(r.get("film_description_heading")):
             m = FILM_COUNTRY.search(film)

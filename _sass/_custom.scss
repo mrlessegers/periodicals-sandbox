@@ -252,6 +252,14 @@ hr { border-color: $rule; opacity: 1; }
 /* subjects: compact crimson-edged chips */
 .hg-subject { font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: .15rem .45rem; border: 1px solid rgba($crimson, .35); background: rgba($crimson, .05); color: $crimson; border-radius: 2px; }
 .hg-subject:hover { background: $crimson; color: #fff; }
+.hg-lcsh .hg-label { color: #2c5d7c; }
+.hg-lc { font-size: .78rem; font-weight: 600; padding: .12rem .45rem; border: 1px solid rgba(44, 93, 124, .35); background: rgba(44, 93, 124, .05); color: #24485f; border-radius: 2px; }
+.hg-lc:hover { background: #2c5d7c; color: #fff; }
+.lcsh-list li { margin-bottom: .35rem; }
+.lcsh-list a { display: inline-block; text-decoration: none; color: $ink; padding: .2rem .55rem; border-left: 3px solid #2c5d7c; background: #fff; font-size: .9rem; }
+.lcsh-list a:hover { background: #f3f7fa; }
+.lcsh-list .lc-main { font-weight: 700; }
+.lcsh-list .lc-sep { color: #8a8a8a; margin: 0 .35rem; font-weight: 400; }
 /* films: italic titles separated by thin rules */
 .hg-film { font-family: $serif; font-style: italic; color: $ink; }
 .hg-film:hover { color: $crimson; }

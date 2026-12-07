@@ -40,6 +40,7 @@ Records follow the FIAF *P.I.P. Indexing Rules* of the International Index to Fi
 <dt>Film description</dt><dd>Film title with country, director and year, as in <span class="sc">Cape Fear</span> (US, Martin Scorsese, 1991). Countries use FIAF's two-letter codes, which are not the ISO codes (JA is Japan, SP Spain).</dd>
 <dt>Biographical</dt><dd>Persons discussed in the article, in the form <span class="sc">Surname, Forename</span>.</dd>
 <dt>Corporate name</dt><dd>Studios, festivals, archives and other organisations, from the FIAF list of corporate names.</dd>
+<dt>LC subject headings</dt><dd>Alongside the FIAF subjects, articles can also carry Library of Congress Subject Headings, with their subdivisions, as in <em>Motion pictures -- Philippines -- History</em>. These help readers who search library catalogues the LC way.</dd>
 <dt>Nature of the article</dt><dd>The FIAF article types, such as review, interview or filmography, and what the article contains, such as illustrations or a bibliography.</dd>
 </dl>
 

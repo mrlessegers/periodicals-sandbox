@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MAG_DIR = ROOT / "magazines"
 ISSUE_DIR = ROOT / "issues"
 JSON_DIR = ROOT / "assets" / "data" / "magazines"
-HEADING_FIELDS = ["subject", "biographical_heading", "corporate_name_heading",
+HEADING_FIELDS = ["subject", "lcsh_subject", "biographical_heading", "corporate_name_heading",
                   "film_description_heading", "TV_description_heading"]
 AUTHORITY_FILES = ["persons", "corporate_bodies", "films", "tv_titles", "subjects"]
 
@@ -46,12 +46,17 @@ def display_heading(h):
     return re.sub(r"\s*\((F|T) (Film|TV)[^)]*\)\s*$", "", h)
 
 
+def lcsh_display(h):
+    """'Motion pictures--Philippines--History' -> 'Motion pictures -- Philippines -- History'"""
+    return " -- ".join(p.strip() for p in (h or "").split("--") if p.strip())
+
+
 def article_terms(a, use_for):
     """(headings to show, extra search text) for one article."""
     shown, extra = [], []
     for f in HEADING_FIELDS:
         for h in split_multi(a.get(f)):
-            shown.append(display_heading(h))
+            shown.append(lcsh_display(h) if f == "lcsh_subject" else display_heading(h))
             extra.extend(use_for.get(h, []))
     return shown, extra
 
@@ -84,9 +89,9 @@ def film_label(heading):
 
 
 def grouped_headings(a):
-    """Headings by category for display: films, people & organisations, TV, subjects.
+    """Headings by category for display: films, people & organisations, TV, subjects, LC subjects.
     Each entry is [label shown, heading value used for the Browse link, tooltip]."""
-    g = {"f": [], "p": [], "t": [], "s": []}
+    g = {"f": [], "p": [], "t": [], "s": [], "l": []}
     for h in split_multi(a.get("film_description_heading")):
         d = display_heading(h)
         title, year, inner = film_label(d)
@@ -101,6 +106,9 @@ def grouped_headings(a):
     for h in split_multi(a.get("subject")):
         d = display_heading(h)
         g["s"].append([d, d, ""])
+    for h in split_multi(a.get("lcsh_subject")):
+        d = lcsh_display(h)
+        g["l"].append([d, d, ""])
     return {k: v for k, v in g.items() if v}
 
 

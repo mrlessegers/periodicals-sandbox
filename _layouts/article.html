@@ -6,7 +6,7 @@ layout: default
 {%- assign issue_url = '/issues/' | append: page.issue_id | append: '.html' | relative_url -%}
 {%- assign mag_url = '/magazines/' | append: page.magazine_slug | append: '.html' | relative_url -%}
 {%- assign h = page.headings -%}
-{%- assign n_head = h.films.size | plus: h.people.size | plus: h.organisations.size | plus: h.tv.size | plus: h.subjects.size -%}
+{%- assign n_head = h.films.size | plus: h.people.size | plus: h.organisations.size | plus: h.tv.size | plus: h.subjects.size | plus: h.lcsh.size -%}
 <article class="article-record" itemscope itemtype="https://schema.org/Article">
 <div class="article-head">
   <div class="container py-4">
@@ -76,6 +76,14 @@ layout: default
         {%- if h.subjects.size > 0 %}
         <h3 class="heading-group">Subjects</h3>
         <p>{% for x in h.subjects %}<a class="heading-tag subject" href="{{ browse }}#sub={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>
+        {%- endif %}
+        {%- if h.lcsh.size > 0 %}
+        <h3 class="heading-group">Library of Congress subjects</h3>
+        <ul class="lcsh-list list-unstyled">
+          {%- for x in h.lcsh %}{%- assign segs = x | split: ' -- ' %}
+          <li><a href="{{ browse }}#lcsh={{ x | url_encode }}">{% for p in segs %}{% unless forloop.first %}<span class="lc-sep" aria-hidden="true">--</span>{% endunless %}<span class="lc-seg{% if forloop.first %} lc-main{% endif %}">{{ p | escape }}</span>{% endfor %}</a></li>
+          {%- endfor %}
+        </ul>
         {%- endif %}
       </section>
 

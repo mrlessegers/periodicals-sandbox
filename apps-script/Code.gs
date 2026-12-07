@@ -73,6 +73,21 @@ function readTab_(key) {
   return { headers: headers, rows: rows };
 }
 
+/* Adds a column to a tab if it is missing (e.g. lcsh_subject on an older Articles tab). */
+function ensureColumn_(key, name) {
+  var sh = sheet_(key), last = sh.getLastColumn();
+  var headers = sh.getRange(1, 1, 1, last).getValues()[0].map(function (h) { return String(h).trim(); });
+  if (headers.indexOf(name) > -1) return;
+  if (sh.getMaxColumns() <= last) sh.insertColumnAfter(last);
+  sh.getRange(1, last + 1).setValue(name);
+}
+
+function lcshList_(list) {
+  return (list || []).map(function (h) {
+    return String(h).split(/\s*--\s*/).map(function (p) { return p.trim(); }).filter(Boolean).join('--');
+  }).filter(Boolean).join('; ');
+}
+
 function appendRow_(key, obj) {
   var sh = sheet_(key);
   var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String);
@@ -131,6 +146,11 @@ function getFormData(mode) {
       String(a.creator || '').split(/\s*;\s*/).forEach(function (c) { if (c) creators[c] = (creators[c] || 0) + 1; });
     });
     out.creators = Object.keys(creators).sort();
+    var lc = {};
+    readTab_('articles').rows.forEach(function (a) {
+      String(a.lcsh_subject || '').split(/\s*;\s*/).forEach(function (h) { if (h) lc[h] = (lc[h] || 0) + 1; });
+    });
+    out.lcsh = Object.keys(lc).sort().map(function (h) { return [h, lc[h]]; });
   }
   return out;
 }
@@ -209,6 +229,7 @@ function saveArticle(a) {
     var oid = nextObjectId_();
 
     var added = addNewHeadings_(a);
+    ensureColumn_('articles', 'lcsh_subject');
 
     var authors = a.authors || [];
     var first = authors[0] || {};
@@ -223,7 +244,7 @@ function saveArticle(a) {
       language: a.language || issue.language || 'eng',
       biographical_heading: (a.persons || []).join('; '), corporate_name_heading: (a.corporate || []).join('; '),
       film_description_heading: (a.films || []).join('; '), TV_description_heading: (a.tv || []).join('; '),
-      subject: (a.subjects || []).join('; '),
+      subject: (a.subjects || []).join('; '), lcsh_subject: lcshList_(a.lcsh),
       filename: a.filename || '', link_external: issue.link_external || '',
       availability: issue.availability || '', copies: issue.copies || '', location: issue.location || '', source: issue.source || '',
       type: issue.type || 'Image;StillImage', format: issue.format || 'image/jpg',
@@ -308,9 +329,9 @@ function api_(p) {
       out = getRecord(p.payload || {});
     } else if (p.fn === 'getIssueArticles') {
       out = getIssueArticles(p.payload || {});
-    } else if (p.fn === 'lookupLoc' || p.fn === 'lookupFilms') {
+    } else if (p.fn === 'lookupLoc' || p.fn === 'lookupFilms' || p.fn === 'lookupLcsh') {
       checkKey_(p.key);
-      out = (p.fn === 'lookupLoc' ? lookupLoc : lookupFilms)(p.payload || {});
+      out = ({ lookupLoc: lookupLoc, lookupFilms: lookupFilms, lookupLcsh: lookupLcsh })[p.fn](p.payload || {});
     } else if (p.fn === 'whoami') {
       out = { name: checkKey_(p.key) };
     } else if (saves[p.fn]) {
@@ -546,6 +567,7 @@ function updateArticle_(a) {
     if (!String(a.title || '').trim()) throw new Error('Enter the article title.');
     if (!a.nature1) throw new Error('Choose a Nature 1 heading (article type).');
     var added = addNewHeadings_(a);
+    ensureColumn_('articles', 'lcsh_subject');
     var authors = a.authors || [], first = authors[0] || {};
     var n = editRows_('articles', function (r) { return r.article_identifier === id; }, function (r) {
       return {
@@ -557,7 +579,7 @@ function updateArticle_(a) {
         nature1_heading: a.nature1, nature2_heading: (a.nature2 || []).join('; '), abstract: a.abstract || '',
         biographical_heading: (a.persons || []).join('; '), corporate_name_heading: (a.corporate || []).join('; '),
         film_description_heading: (a.films || []).join('; '), TV_description_heading: (a.tv || []).join('; '),
-        subject: (a.subjects || []).join('; '), filename: a.filename || '',
+        subject: (a.subjects || []).join('; '), lcsh_subject: lcshList_(a.lcsh), filename: a.filename || '',
         indexing_history: history_(r.indexing_history, a.indexer)
       };
     });
@@ -605,6 +627,34 @@ function lookupLoc(q) {
   return (j.hits || []).map(function (h) {
     return { label: h.aLabel || h.suggestLabel || h.label || '', uri: h.uri || '' };
   }).filter(function (h) { return h.label; });
+}
+
+/* Library of Congress Subject Headings (id.loc.gov suggest2).
+ * kind: subject  main headings and established strings (keyword search)
+ *       begins   established LCSH strings that begin with the text, e.g. "Motion pictures--Philippines--"
+ *       topic / form / period  free-floating subdivisions (topical, form, chronological)
+ *       place    geographic names (LC name authorities), for a main heading or a geographic subdivision */
+var LCSH_BASE = 'https://id.loc.gov/authorities/subjects/suggest2';
+var LCSH_COLL = 'http://id.loc.gov/authorities/subjects/collection_';
+function lookupLcsh(q) {
+  var text = String(q.q || '').trim(), kind = q.kind || 'subject';
+  if (text.length < 2) throw new Error('Type at least two letters.');
+  function get(base, params) {
+    var url = base + '?count=' + (kind === 'begins' ? 40 : 15) + '&q=' + encodeURIComponent(text) +
+      Object.keys(params).map(function (k) { return '&' + k + '=' + encodeURIComponent(params[k]); }).join('');
+    return (fetchJson_(url, 'The Library of Congress').hits || []).map(function (h) {
+      return { label: String(h.aLabel || h.suggestLabel || h.label || '').replace(/^-+\s*/, ''), uri: h.uri || '' };
+    }).filter(function (h) { return h.label; });
+  }
+  if (kind === 'begins') return get(LCSH_BASE, {});
+  if (kind === 'place') return get('https://id.loc.gov/authorities/names/suggest2', { searchtype: 'keyword', rdftype: 'Geographic' })
+    .concat(get(LCSH_BASE, { searchtype: 'keyword', rdftype: 'Geographic' }));
+  if (kind === 'form') return get(LCSH_BASE, { searchtype: 'keyword', memberOf: LCSH_COLL + 'GenreFormSubdivisions' });
+  if (kind === 'topic' || kind === 'period') {
+    var hits = get(LCSH_BASE, { searchtype: 'keyword', memberOf: LCSH_COLL + 'Subdivisions', rdftype: kind === 'topic' ? 'Topic' : 'Temporal' });
+    return hits.length ? hits : get(LCSH_BASE, { searchtype: 'keyword', memberOf: LCSH_COLL + 'Subdivisions' });
+  }
+  return get(LCSH_BASE, { searchtype: 'keyword' });
 }
 
 /* Wikidata: films (or TV titles) matching the words, with original title, year, directors and countries of origin. */
