@@ -43,7 +43,7 @@ def load_use_for():
 
 
 def display_heading(h):
-    return re.sub(r"\s*\((F|T) (Film|TV)\)\s*$", "", h)
+    return re.sub(r"\s*\((F|T) (Film|TV)[^)]*\)\s*$", "", h)
 
 
 def article_terms(a, use_for):
@@ -54,6 +54,54 @@ def article_terms(a, use_for):
             shown.append(display_heading(h))
             extra.extend(use_for.get(h, []))
     return shown, extra
+
+
+SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "de", "for", "from", "in", "of", "on", "or", "the", "to", "vs.", "vs", "with"}
+FILM_HEADING = re.compile(r"^(?P<title>.*?)\s*\((?P<inner>[^()]*)\)\s*$")
+
+
+def smart_title(text):
+    """'GODZILLA VS. MECHAGODZILLA II' -> 'Godzilla vs. Mechagodzilla II' (display only; links keep the heading)."""
+    out = []
+    for n, w in enumerate(text.split()):
+        lw = w.lower()
+        if re.fullmatch(r"[IVXLC]+[.,:]?", w) and len(w.strip(".,:")) > 1 or re.fullmatch(r"\d+\S*", w):
+            out.append(w)
+        elif n and lw in SMALL_WORDS:
+            out.append(lw)
+        else:
+            out.append("-".join(re.sub(r"^(\W*)(\w)", lambda m: m.group(1) + m.group(2).upper(), p.lower(), count=1) for p in w.split("-")))
+    return " ".join(out)
+
+
+def film_label(heading):
+    """'THE SWORDSMAN (HK, Tsui Hark, 1990)' -> ('The Swordsman', '1990', 'HK, Tsui Hark, 1990')."""
+    m = FILM_HEADING.match(heading)
+    if not m:
+        return smart_title(heading), "", ""
+    year = re.findall(r"\d{4}(?:-\d{4})?", m.group("inner"))
+    return smart_title(m.group("title")), (year[-1] if year else ""), m.group("inner")
+
+
+def grouped_headings(a):
+    """Headings by category for display: films, people & organisations, TV, subjects.
+    Each entry is [label shown, heading value used for the Browse link, tooltip]."""
+    g = {"f": [], "p": [], "t": [], "s": []}
+    for h in split_multi(a.get("film_description_heading")):
+        d = display_heading(h)
+        title, year, inner = film_label(d)
+        g["f"].append([f"{title} ({year})" if year else title, d, inner])
+    for field, kind in (("biographical_heading", "per"), ("corporate_name_heading", "org")):
+        for h in split_multi(a.get(field)):
+            d = display_heading(h)
+            g["p"].append([smart_title(d), d, kind])
+    for h in split_multi(a.get("TV_description_heading")):
+        d = display_heading(h)
+        g["t"].append([smart_title(d), d, ""])
+    for h in split_multi(a.get("subject")):
+        d = display_heading(h)
+        g["s"].append([d, d, ""])
+    return {k: v for k, v in g.items() if v}
 
 
 def slugify(name):
@@ -157,7 +205,7 @@ def build(periodicals, issues, articles):
                 "indexing_history": i.get("indexing_history", ""),
                 "prev": {"id": prev_i["identifier"], "label": issue_label(prev_i)} if prev_i else None,
                 "next": {"id": next_i["identifier"], "label": issue_label(next_i)} if next_i else None,
-                "articles": [dict(zip(("headings", "find"), (lambda t: (t[0], " ".join(t[1]).strip()))(article_terms(a, use_for))),
+                "articles": [dict(headings=grouped_headings(a), find=" ".join(article_terms(a, use_for)[1]).strip(),
                                   id=a["objectid"], title=a["title"], creator=a.get("creator", ""),
                                   pages=a.get("pages", ""), nature=a.get("nature1_heading", ""),
                                   abstract=strip_tags(a.get("abstract", "")))
@@ -170,7 +218,7 @@ def build(periodicals, issues, articles):
                     "id": a["objectid"], "t": strip_tags(a["title"]), "a": a.get("creator", ""),
                     "p": a.get("pages", ""), "n": a.get("nature1_heading", ""),
                     "i": i["identifier"], "l": label,
-                    "h": shown, "x": " ".join(extra),
+                    "h": shown, "g": grouped_headings(a), "x": " ".join(extra),
                     "ab": strip_tags(a.get("abstract", "")),
                 })
         yrs = sorted({int(y) for k in years for y in re.findall(r"\d{4}", k)})

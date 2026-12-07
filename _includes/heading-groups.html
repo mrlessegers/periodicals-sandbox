@@ -1,0 +1,14 @@
+{%- comment -%}
+  Index headings of one article, grouped by category.
+  include.g = {"f": films, "p": people & organisations, "t": TV, "s": subjects}; each entry [label, heading, note].
+  Long groups show the first few and a "+N more" button (handled by assets/js/heading-groups.js).
+{%- endcomment -%}
+{%- assign g = include.g -%}{%- assign b = '/browse.html' | relative_url -%}
+{%- if g.f or g.p or g.t or g.s -%}
+<div class="hg">
+  {%- if g.s %}<div class="hg-row hg-subjects"><span class="hg-label">Subjects</span><div class="hg-items">{% for x in g.s %}<a class="hg-subject{% if forloop.index > 8 %} hg-extra{% endif %}" href="{{ b }}#sub={{ x[1] | url_encode }}">{{ x[0] | escape }}</a>{% endfor %}{% if g.s.size > 8 %}<button type="button" class="hg-toggle" data-more="+{{ g.s.size | minus: 8 }} more">+{{ g.s.size | minus: 8 }} more</button>{% endif %}</div></div>{% endif %}
+  {%- if g.f %}<div class="hg-row hg-films"><span class="hg-label">Films</span><div class="hg-items">{% for x in g.f %}<a class="hg-film{% if forloop.index > 4 %} hg-extra{% endif %}" title="{{ x[2] | escape }}" href="{{ b }}#film={{ x[1] | url_encode }}">{{ x[0] | escape }}</a>{% endfor %}{% if g.f.size > 4 %}<button type="button" class="hg-toggle" data-more="+{{ g.f.size | minus: 4 }} more">+{{ g.f.size | minus: 4 }} more</button>{% endif %}</div></div>{% endif %}
+  {%- if g.p %}<div class="hg-row hg-people"><span class="hg-label">People &amp; orgs</span><div class="hg-items">{% for x in g.p %}<a class="hg-person{% if x[2] == 'org' %} hg-org{% endif %}{% if forloop.index > 6 %} hg-extra{% endif %}" href="{{ b }}#{{ x[2] }}={{ x[1] | url_encode }}">{{ x[0] | escape }}</a>{% endfor %}{% if g.p.size > 6 %}<button type="button" class="hg-toggle" data-more="+{{ g.p.size | minus: 6 }} more">+{{ g.p.size | minus: 6 }} more</button>{% endif %}</div></div>{% endif %}
+  {%- if g.t %}<div class="hg-row hg-tv"><span class="hg-label">Television</span><div class="hg-items">{% for x in g.t %}<a class="hg-film" href="{{ b }}#tv={{ x[1] | url_encode }}">{{ x[0] | escape }}</a>{% endfor %}</div></div>{% endif %}
+</div>
+{%- endif -%}
