@@ -1,0 +1,10 @@
+name: Probe IA
+on:
+  push:
+    branches: [probe/ia]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/probe_ia.py $(cat probe-items.txt 2>/dev/null)
