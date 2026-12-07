@@ -16,6 +16,9 @@ pages: ""
 cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Cinematographer%20Covers/UPFI-PER-2025-00308.jpg?raw=true"
 link_external: ""
 availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 prev: {"id": "UPFI-TCC-PER-00307", "label": "Vol. 73, no. 4 (Apr 1992)"}
 next: {"id": "UPFI-TCC-PER-00309", "label": "Vol. 73, no. 7 (July 1992)"}
 articles: []

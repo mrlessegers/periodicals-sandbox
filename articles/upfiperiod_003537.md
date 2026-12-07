@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - The Charlie Chapline Collection."
+title_html: "Video - <em>The Charlie Chapline Collection</em>."
+permalink: "/articles/upfiperiod_003537.html"
+objectid: "upfiperiod_003537"
+article_identifier: "UPFI-TCC-PER-00080.089"
+nature: "Review"
+nature_code: "R Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Green, William", "first_last": "William Green", "last": "Green", "first": "William", "initials": "W."}]
+pages: "p. 62 (1 p)"
+page_range: "62"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00080"
+issue_label: "Vol. 3, no. 2 (Feb 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00080.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1993"
+link_external: ""
+position: 89
+issue_total: 94
+nearby: [{"id": "upfiperiod_003534", "title": "Video - <em>Pierrot le fou</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003535", "title": "Video - <em>A Strange Place to Meet (Drole d'endroit pour une rencontre)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003536", "title": "Video - <em>Volere, Volare</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003537", "title": "Video - <em>The Charlie Chapline Collection</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003538", "title": "Video - <em>The Circus/A Day's Pleasure</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003539", "title": "Video - <em>Monsieur Verdoux</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003540", "title": "Video - <em>Limelight</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003536", "title": "Video - <em>Volere, Volare</em>."}
+next: {"id": "upfiperiod_003538", "title": "Video - <em>The Circus/A Day's Pleasure</em>."}
+citations: {"chicago": "William Green, “Video - <em>The Charlie Chapline Collection</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 62.", "mla": "Green, William. “Video - <em>The Charlie Chapline Collection</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 62.", "apa": "Green, W. (1993, Feb). Video - The Charlie Chapline Collection. <em>Sight and Sound</em>, <em>3</em>(2), 62."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-19 (Entry Created; A. Mendizabal)"
+---

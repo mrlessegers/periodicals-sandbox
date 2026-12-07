@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - From cineaste to CINEASTE."
+title_html: "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - From cineaste to CINEASTE."
+permalink: "/articles/upfiperiod_002811.html"
+objectid: "upfiperiod_002811"
+article_identifier: "UPFI-TCC-PER-00072.012"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Liebman, Stuart", "first_last": "Stuart Liebman", "last": "Liebman", "first": "Stuart", "initials": "S."}]
+pages: "p. 34 (1 p)"
+page_range: "34"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cineaste"
+magazine_slug: "cineaste"
+issue_id: "UPFI-TCC-PER-00072"
+issue_label: "Vol. 42, no. 4 (Fall 2017)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cineaste%20Covers/UPFI-PER-2025-00072.jpg?raw=true"
+issue_publisher: "Cineaste Publishers"
+issue_year: "2017"
+link_external: ""
+position: 12
+issue_total: 61
+nearby: [{"id": "upfiperiod_002808", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - Cineaste at Fifty.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_002809", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - Cineaste and Queer Cinema.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_002810", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - \"Breaking in\" to Cineaste.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_002811", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - From cineaste to CINEASTE.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_002812", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - Cineaste Memories and Friends.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_002813", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - \nProvocations.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_002814", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - Slouching Towards Cineaste.", "pages": "p. 36 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002810", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - \"Breaking in\" to Cineaste."}
+next: {"id": "upfiperiod_002812", "title": "What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - Cineaste Memories and Friends."}
+citations: {"chicago": "Stuart Liebman, “What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - From cineaste to CINEASTE,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 34.", "mla": "Liebman, Stuart. “What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - From cineaste to CINEASTE.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 34.", "apa": "Liebman, S. (2017, Fall). What This Magazine Means to Us and to Film Culture: Reflections on Fifty Years of Cineaste - From cineaste to CINEASTE. <em>Cineaste</em>, <em>42</em>(4), 34."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-06-11 (Entry Created; K.C. Rodrin); 2026-08-17 (Entry Checked; A. Mendizabal)"
+---

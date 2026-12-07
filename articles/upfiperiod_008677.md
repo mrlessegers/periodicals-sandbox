@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Baabarr."
+title_html: "Reviews - Baabarr."
+permalink: "/articles/upfiperiod_008677.html"
+objectid: "upfiperiod_008677"
+article_identifier: "UPFI-TCC-PER-00126.037"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Ramachandran, Naman", "first_last": "Naman Ramachandran", "last": "Ramachandran", "first": "Naman", "initials": "N."}]
+pages: "p. 51 (1 p)"
+page_range: "51"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00126"
+issue_label: "Vol. 19, no. 11 (Nov 2009)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00126.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2009"
+link_external: ""
+position: 37
+issue_total: 94
+nearby: [{"id": "upfiperiod_008674", "title": "Reviews - Lessons in life - An education.", "pages": "pp. 48-49 & 57 (3 p)", "here": false}, {"id": "upfiperiod_008675", "title": "Reviews - Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews - Army of crime.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008677", "title": "Reviews - Baabarr.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_008678", "title": "Reviews - Beyond a Reasonable Doubt.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008679", "title": "Reviews - Colin.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008680", "title": "Reviews - The cove.", "pages": "p. 53 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008676", "title": "Reviews - Army of crime."}
+next: {"id": "upfiperiod_008678", "title": "Reviews - Beyond a Reasonable Doubt."}
+citations: {"chicago": "Naman Ramachandran, “Reviews - Baabarr,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 51.", "mla": "Ramachandran, Naman. “Reviews - Baabarr.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 51.", "apa": "Ramachandran, N. (2009, Nov). Reviews - Baabarr. <em>Sight and Sound</em>, <em>19</em>(11), 51."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-26 (Entry Created; K. Rodrin); 2026-10-15 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Batman, The Origin of Batgirl."
+title_html: "Batman, The Origin of Batgirl."
+permalink: "/articles/upfiperiod_000704.html"
+objectid: "upfiperiod_000704"
+article_identifier: "UPFI-TCC-PER-00016.013"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Garcia, Bob", "first_last": "Bob Garcia", "last": "Garcia", "first": "Bob", "initials": "B."}]
+pages: "pp. 37-41 (5 p)"
+page_range: "37–41"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["SUPERHEROES IN FILMS", "COMIC STRIP CHARACTERS IN FILMS", "HOLLYWOOD"]}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)_p037.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00016"
+issue_label: "Vol. 24;25, no. 6 & 1 (Feb 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)_p001.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1994"
+link_external: "https://archive.org/details/cinefantastique_1970-2002/Cinefantastique%20Vol%2024%20No%206-Vol%2025%20No%201%20%28Feb%201994%29/"
+position: 13
+issue_total: 47
+nearby: [{"id": "upfiperiod_000701", "title": "Batman, Comic Co-Creator Bill Finger.", "pages": "pp. 27 (1 p)", "here": false}, {"id": "upfiperiod_000702", "title": "Batman, Comic Book Art Direction.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_000703", "title": "Batman, Batmusic.", "pages": "pp. 32-36 (5 p)", "here": false}, {"id": "upfiperiod_000704", "title": "Batman, The Origin of Batgirl.", "pages": "pp. 37-41 (5 p)", "here": true}, {"id": "upfiperiod_000705", "title": "Batman, The Joker.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_000706", "title": "Batman, Lorenzo Semple, Guru of Camp.", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_000707", "title": "Batman, Comic Book Makeup.", "pages": "pp. 48-51 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_000703", "title": "Batman, Batmusic."}
+next: {"id": "upfiperiod_000705", "title": "Batman, The Joker."}
+citations: {"chicago": "Bob Garcia, “Batman, The Origin of Batgirl,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 37–41.", "mla": "Garcia, Bob. “Batman, The Origin of Batgirl.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, pp. 37–41.", "apa": "Garcia, B. (1994, Feb). Batman, The Origin of Batgirl. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 37–41."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2025-06-19 (Created; A. Mendizabal)"
+---

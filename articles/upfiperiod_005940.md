@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Books - Fellini on Fellini."
+title_html: "Books - <em>Fellini on Fellini</em>."
+permalink: "/articles/upfiperiod_005940.html"
+objectid: "upfiperiod_005940"
+article_identifier: "UPFI-TCC-PER-00101.065"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Christie, Ian", "first_last": "Ian Christie", "last": "Christie", "first": "Ian", "initials": "I."}, {"name": "Felperin, Leslie", "first_last": "Leslie Felperin", "last": "Felperin", "first": "Leslie", "initials": "L."}, {"name": "Roddick, Nick", "first_last": "Nick Roddick", "last": "Roddick", "first": "Nick", "initials": "N."}]
+pages: "p. 38 (1 p)"
+page_range: "38"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00101"
+issue_label: "Vol. 5, no. 11 (Nov 1995)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00101.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1995"
+link_external: ""
+position: 65
+issue_total: 157
+nearby: [{"id": "upfiperiod_005937", "title": "Books - <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005938", "title": "Books - <em>De Niro</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005939", "title": "Books - <em>Eddie Cantor: A Life in Show Business</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005940", "title": "Books - <em>Fellini on Fellini</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_005941", "title": "Books - <em>Gracie Fields: The Authorized Biography</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005942", "title": "Books - <em>The Girl With the Million Dollar Legs: Betty Grable</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005943", "title": "Books - <em>James Whale: A Biography</em>.", "pages": "p. 39 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005939", "title": "Books - <em>Eddie Cantor: A Life in Show Business</em>."}
+next: {"id": "upfiperiod_005941", "title": "Books - <em>Gracie Fields: The Authorized Biography</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Fellini on Fellini</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 38.", "mla": "Christie, Ian, et al. “Books - <em>Fellini on Fellini</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 38.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Fellini on Fellini. <em>Sight and Sound</em>, <em>5</em>(11), 38."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-13 (Entry Created; A. Mendizabal)"
+---

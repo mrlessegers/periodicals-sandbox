@@ -21,8 +21,10 @@ layout: page
       {%- if page.pages != "" %}<dt class="col-sm-3">Pages</dt><dd class="col-sm-9">{{ page.pages | escape }}</dd>{% endif %}
       {%- if page.availability != "" %}<dt class="col-sm-3">Online copy</dt><dd class="col-sm-9">{% if page.link_external != "" %}<a href="{{ page.link_external }}" target="_blank" rel="noopener">View online</a>{% else %}{{ page.availability | escape }}{% endif %}</dd>{% endif %}
       <dt class="col-sm-3">Articles indexed</dt><dd class="col-sm-9">{{ page.articles | size }}</dd>
+      {%- if page.location != "" %}<dt class="col-sm-3">Shelf location</dt><dd class="col-sm-9">{{ page.location | escape }}</dd>{% endif %}
+      {%- if page.access_conditions != "" %}<dt class="col-sm-3">Access</dt><dd class="col-sm-9">{{ page.access_conditions | escape }}</dd>{% endif %}
+      {%- if page.indexing_history != "" %}<dt class="col-sm-3">Indexing history</dt><dd class="col-sm-9 small">{{ page.indexing_history | escape }}</dd>{% endif %}
     </dl>
-    <a class="btn btn-outline-primary btn-sm" href="{{ '/item.html' | relative_url }}?id={{ page.objectid }}">Full issue record</a>
   </div>
 </div>
 
@@ -32,7 +34,7 @@ layout: page
   <thead><tr><th scope="col">Pages</th><th scope="col">Article</th><th scope="col">Author</th><th scope="col">Type</th></tr></thead>
   <tbody>
   {%- for a in page.articles %}
-    <tr data-find="{{ a.find | escape }}"><td class="text-nowrap">{{ a.pages | escape }}</td><td><a href="{{ '/item.html' | relative_url }}?id={{ a.id }}">{{ a.title }}</a>
+    <tr data-find="{{ a.find | escape }}"><td class="text-nowrap">{{ a.pages | escape }}</td><td><a href="{{ '/articles/' | append: a.id | append: '.html' | relative_url }}">{{ a.title }}</a>
       {%- if a.abstract != "" %}<p class="small text-muted mb-1 mt-1">{{ a.abstract | escape }}</p>{% endif %}
       {%- if a.headings.size > 0 %}<div class="mt-1">{% for h in a.headings %}<a class="badge rounded-pill bg-light text-dark border fw-normal text-decoration-none me-1" title="All articles indexed under this heading" href="{{ '/browse.html' | relative_url }}#{{ h | uri_escape }}">{{ h | escape }}</a>{% endfor %}</div>{% endif %}</td><td>{{ a.creator | escape }}</td><td>{{ a.nature | escape }}</td></tr>
   {%- endfor %}

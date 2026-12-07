@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Jack Said."
+title_html: "Reviews - Jack Said."
+permalink: "/articles/upfiperiod_008695.html"
+objectid: "upfiperiod_008695"
+article_identifier: "UPFI-TCC-PER-00126.055"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Osmond, Andrew", "first_last": "Andrew Osmond", "last": "Osmond", "first": "Andrew", "initials": "A."}]
+pages: "pp. 68-69 (2 p)"
+page_range: "68–69"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00126"
+issue_label: "Vol. 19, no. 11 (Nov 2009)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00126.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2009"
+link_external: ""
+position: 55
+issue_total: 94
+nearby: [{"id": "upfiperiod_008692", "title": "Reviews - Henri-Georges Clouzot's inferno.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008693", "title": "Reviews - The imaginarium of doctor Parnassus.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008694", "title": "Reviews - Ip Man.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008695", "title": "Reviews - Jack Said.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_008696", "title": "Reviews - Katalin Varga.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_008697", "title": "Reviews - Le Donk & Scor-Zay-Zee.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008698", "title": "Reviews - Love exposure.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008694", "title": "Reviews - Ip Man."}
+next: {"id": "upfiperiod_008696", "title": "Reviews - Katalin Varga."}
+citations: {"chicago": "Andrew Osmond, “Reviews - Jack Said,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 68–69.", "mla": "Osmond, Andrew. “Reviews - Jack Said.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 68–69.", "apa": "Osmond, A. (2009, Nov). Reviews - Jack Said. <em>Sight and Sound</em>, <em>19</em>(11), 68–69."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-26 (Entry Created; K. Rodrin); 2026-10-15 (Entry Checked; A. Mendizabal)"
+---

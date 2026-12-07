@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Bob Roberts."
+title_html: "Video - <em>Bob Roberts</em>."
+permalink: "/articles/upfiperiod_003909.html"
+objectid: "upfiperiod_003909"
+article_identifier: "UPFI-TCC-PER-00083.075"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Dean, Peter", "first_last": "Peter Dean", "last": "Dean", "first": "Peter", "initials": "P."}]
+pages: "p. 60 (1 p)"
+page_range: "60"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00083"
+issue_label: "Vol. 3, no. 12 (Dec 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00083.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1993"
+link_external: ""
+position: 75
+issue_total: 143
+nearby: [{"id": "upfiperiod_003906", "title": "Video - <em>School Ties</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003907", "title": "Video - <em>Witchboard: The Return</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003908", "title": "Video - <em>Bitter Moon (Lunes de fiel)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003909", "title": "Video - <em>Bob Roberts</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003910", "title": "Video - <em>City of Joy</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003911", "title": "Video - <em>Come on, George!</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003912", "title": "Video - <em>The Cowboy and the Lady</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003908", "title": "Video - <em>Bitter Moon (Lunes de fiel)</em>."}
+next: {"id": "upfiperiod_003910", "title": "Video - <em>City of Joy</em>."}
+citations: {"chicago": "Peter Dean, “Video - <em>Bob Roberts</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Dean, Peter. “Video - <em>Bob Roberts</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Dean, P. (1993, Dec). Video - Bob Roberts. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-25 (Entry Created; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Riff-raff realism."
+title_html: "Riff-raff realism."
+permalink: "/articles/upfiperiod_007945.html"
+objectid: "upfiperiod_007945"
+article_identifier: "UPFI-TCC-PER-00119.011"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Wollen, Peter", "first_last": "Peter Wollen", "last": "Wollen", "first": "Peter", "initials": "P."}]
+pages: "pp. 18-22 (5 p)"
+page_range: "18–22"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00119"
+issue_label: "Vol. 8, no. 4 (Apr 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00119.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 11
+issue_total: 97
+nearby: [{"id": "upfiperiod_007942", "title": "Absolute precision.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007943", "title": "Scuzzballs like us.", "pages": "pp. 10-13 (4 p)", "here": false}, {"id": "upfiperiod_007944", "title": "Returning to zero.", "pages": "pp. 14-17 (4 p)", "here": false}, {"id": "upfiperiod_007945", "title": "Riff-raff realism.", "pages": "pp. 18-22 (5 p)", "here": true}, {"id": "upfiperiod_007946", "title": "Moonshine maverick.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_007947", "title": "Sight and sound a-z of cinema - w : war.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_007948", "title": "Television - BBC serials loses its place at the table.", "pages": "p. 32 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007944", "title": "Returning to zero."}
+next: {"id": "upfiperiod_007946", "title": "Moonshine maverick."}
+citations: {"chicago": "Peter Wollen, “Riff-raff realism,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 18–22.", "mla": "Wollen, Peter. “Riff-raff realism.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 18–22.", "apa": "Wollen, P. (1998, Apr). Riff-raff realism. <em>Sight and Sound</em>, <em>8</em>(4), 18–22."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-17 (Entry Created; A. Mendizabal)"
+---

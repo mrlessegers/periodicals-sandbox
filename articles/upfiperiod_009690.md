@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Must-See Movies."
+title_html: "Must-See Movies."
+permalink: "/articles/upfiperiod_009690.html"
+objectid: "upfiperiod_009690"
+article_identifier: "UPFI-TCC-PER-00145.007"
+nature: "List"
+nature_code: "L List"
+nature2: []
+nature2_raw: []
+authors: []
+pages: "p. 8 (1 p)"
+page_range: "8"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00145"
+issue_label: "Vol. 41, no. 6 (Nov-Dec 2005)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00145.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2005"
+link_external: ""
+position: 7
+issue_total: 52
+nearby: [{"id": "upfiperiod_009687", "title": "Opening shots - Multiplex.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009688", "title": "Opening shots - Career Career. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009689", "title": "Opening shots - Spectacular Situation.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009690", "title": "Must-See Movies.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009691", "title": "Opening Shots - Art Imitates Art. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009692", "title": "Opening shots - Obey. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009693", "title": "Opening shots - The Needle And The Damage Done. ", "pages": "p. 9 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009689", "title": "Opening shots - Spectacular Situation."}
+next: {"id": "upfiperiod_009691", "title": "Opening Shots - Art Imitates Art. "}
+citations: {"chicago": "“Must-See Movies,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 8.", "mla": "“Must-See Movies.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 8.", "apa": "(2005, Nov-Dec). Must-See Movies. <em>Film Comment</em>, <em>41</em>(6), 8."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-15 (Entry Created; A. Aquino); 2026-09-08 (Entry Checked; A. Mendizabal)"
+---

@@ -177,3 +177,52 @@ hr { border-color: $rule; opacity: 1; }
 .btn-link:hover { color: $crimson-dark; }
 .bg-light { background-color: $paper-2 !important; }
 .breadcrumb.bg-light, nav .breadcrumb { background-color: transparent !important; padding-left: 0 !important; }
+
+/* ---------- article record ---------- */
+.article-head { background: $paper-2; border-bottom: 1px solid $rule; }
+.article-kicker { text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 700; }
+.article-kicker a { color: $crimson; }
+.article-kicker .sep { color: $muted; }
+.article-title { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.12; font-weight: 900; margin-bottom: .6rem; }
+.article-title em { font-style: italic; font-weight: 700; }
+.article-byline { font-family: $serif; font-size: 1.25rem; font-style: italic; margin-bottom: .3rem; }
+.article-byline a { font-style: normal; font-weight: 700; color: $ink; border-bottom: 2px solid $amber; }
+.article-byline a:hover { color: $crimson; }
+.article-source { color: $muted; }
+.section-label { font-family: "Inter", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; font-weight: 700; color: $crimson; margin-bottom: .9rem; }
+.article-abstract { font-family: $serif; font-size: 1.3rem; line-height: 1.6; color: $ink; border-left: 4px solid $amber; padding: .2rem 0 .2rem 1.4rem; margin: 0; }
+.heading-group { font-family: "Inter", sans-serif; font-size: .85rem; font-weight: 700; color: $muted; margin: 1.2rem 0 .5rem; }
+.film-list li { padding: .55rem 0; border-bottom: 1px solid $rule; }
+.film-list li:first-child { border-top: 1px solid $rule; }
+.film-title { font-family: $serif; font-weight: 700; font-size: 1.1rem; color: $ink; text-transform: capitalize; }
+.film-title:hover { color: $crimson; }
+.film-meta { display: block; font-size: .88rem; color: $muted; }
+.heading-tag { display: inline-block; font-size: .82rem; font-weight: 600; padding: .25rem .6rem; margin: 0 .35rem .45rem 0; border: 1px solid #d6ccbc; background: #fff; color: $ink; border-radius: 2px; }
+.heading-tag:hover { background: $crimson; border-color: $crimson; color: #fff; }
+.heading-tag.subject { background: $paper-2; }
+.cite-box { background: #fff; border: 1px solid $rule; border-top: 4px solid $crimson; padding: 1.3rem 1.4rem; }
+.cite-text { font-family: $serif; font-size: 1.05rem; line-height: 1.6; padding-left: 2em; text-indent: -2em; margin: .6rem 0 1rem; }
+.cite-box .btn-outline-secondary.active { background: $ink; border-color: $ink; color: #fff; }
+.record-dl { display: grid; grid-template-columns: minmax(9rem, 1fr) 3fr; margin: 0; }
+.record-dl dt, .record-dl dd { padding: .55rem 0; border-top: 1px solid $rule; margin: 0; }
+.record-dl dt { color: $muted; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding-top: .7rem; }
+.issue-panel { background: $ink; color: rgba(#fff, .85); padding: 1.2rem; }
+.issue-panel .section-label { color: $amber; }
+.issue-panel-cover { width: 96px; box-shadow: 0 .4rem .8rem rgba(0, 0, 0, .5); }
+.issue-panel-mag { display: block; font-family: $serif; font-weight: 700; font-size: 1.2rem; color: #fff; line-height: 1.2; margin-bottom: .2rem; }
+.issue-panel-mag:hover { color: $amber; }
+.issue-panel .text-muted { color: rgba(#fff, .55) !important; }
+.issue-panel .btn-outline-secondary { color: #fff; border-color: rgba(#fff, .35); }
+.issue-panel .btn-outline-secondary:hover { background: $amber; border-color: $amber; color: $ink; }
+.page-scan { display: block; position: relative; border: 1px solid $rule; background: #fff; padding: .5rem; }
+.page-scan img { width: 100%; display: block; }
+.page-scan-hint { position: absolute; right: .9rem; bottom: .9rem; background: rgba($ink, .85); color: #fff; font-size: .75rem; font-weight: 600; padding: .2rem .5rem; }
+.toc-panel ol li { padding: .5rem 0 .5rem .8rem; border-left: 3px solid $rule; font-size: .9rem; line-height: 1.3; }
+.toc-panel ol li small { display: block; color: $muted; font-size: .75rem; margin-top: .15rem; }
+.toc-panel ol li a { color: $ink; }
+.toc-panel ol li a:hover { color: $crimson; }
+.toc-panel ol li.here { border-left-color: $crimson; font-weight: 700; background: #fff; }
+.pager-card { display: block; height: 100%; padding: 1rem 1.2rem; background: #fff; border: 1px solid $rule; color: $ink; transition: border-color .15s, box-shadow .15s; }
+.pager-card:hover { color: $ink; border-color: $crimson; box-shadow: 0 .4rem .9rem rgba($ink, .08); }
+.pager-dir { display: block; text-transform: uppercase; letter-spacing: .12em; font-size: .7rem; font-weight: 700; color: $crimson; margin-bottom: .3rem; }
+.pager-title { font-family: $serif; font-weight: 700; font-size: 1.05rem; }

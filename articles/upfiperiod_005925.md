@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Books - Essentials of Mass Communication Theory."
+title_html: "Books - <em>Essentials of Mass Communication Theory</em>."
+permalink: "/articles/upfiperiod_005925.html"
+objectid: "upfiperiod_005925"
+article_identifier: "UPFI-TCC-PER-00101.050"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Christie, Ian", "first_last": "Ian Christie", "last": "Christie", "first": "Ian", "initials": "I."}, {"name": "Felperin, Leslie", "first_last": "Leslie Felperin", "last": "Felperin", "first": "Leslie", "initials": "L."}, {"name": "Roddick, Nick", "first_last": "Nick Roddick", "last": "Roddick", "first": "Nick", "initials": "N."}]
+pages: "pp. 37-38(2 p)"
+page_range: "37–38"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00101"
+issue_label: "Vol. 5, no. 11 (Nov 1995)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00101.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1995"
+link_external: ""
+position: 50
+issue_total: 157
+nearby: [{"id": "upfiperiod_005922", "title": "Books - <em>Visions of the Past: The Challenge of Film to Our Idea of History</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005923", "title": "Books - <em>Whom God Wishes To Destroy: Francis Coppola and the New Hollywood</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005924", "title": "Books - <em>The Cyborg Handbook</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005925", "title": "Books - <em>Essentials of Mass Communication Theory</em>.", "pages": "pp. 37-38(2 p)", "here": true}, {"id": "upfiperiod_005926", "title": "Books - <em>Moving Experiences: Understanding Television's Influences and Effects</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005927", "title": "Books - <em>On Television and Comedy: Essays on Style, Theme, Performer and Writer</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005928", "title": "Books - <em>Out In Culture: Gay, Lesbian and Queer Essays on Popular Culture</em>.", "pages": "p. 38 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005924", "title": "Books - <em>The Cyborg Handbook</em>."}
+next: {"id": "upfiperiod_005926", "title": "Books - <em>Moving Experiences: Understanding Television's Influences and Effects</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Essentials of Mass Communication Theory</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 37–38.", "mla": "Christie, Ian, et al. “Books - <em>Essentials of Mass Communication Theory</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, pp. 37–38.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Essentials of Mass Communication Theory. <em>Sight and Sound</em>, <em>5</em>(11), 37–38."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-13 (Entry Created; A. Mendizabal)"
+---

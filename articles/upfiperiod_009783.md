@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Homemovies - New DVD Releases - Recommended: The Pirate."
+title_html: "Homemovies - New DVD Releases - Recommended: The Pirate. "
+permalink: "/articles/upfiperiod_009783.html"
+objectid: "upfiperiod_009783"
+article_identifier: "UPFI-TCC-PER-00146.047"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Jones, Kent", "first_last": "Kent Jones", "last": "Jones", "first": "Kent", "initials": "K."}]
+pages: "p. 75 (1 p)"
+page_range: "75"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00146"
+issue_label: "Vol. 43, no. 4 (July-Aug 2007)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00146.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2007"
+link_external: ""
+position: 47
+issue_total: 65
+nearby: [{"id": "upfiperiod_009780", "title": "Recommended. ", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009781", "title": "Homemovies - New DVD Releases - Director's Cut Pick: Inland Empire.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009782", "title": "Homemovies - New DVD Releases - Editor's Pick: Malpertuis. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009783", "title": "Homemovies - New DVD Releases - Recommended: The Pirate. ", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009784", "title": "Cult Corner. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009785", "title": "Avant-Garde. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009786", "title": "Hot Docs. ", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009782", "title": "Homemovies - New DVD Releases - Editor's Pick: Malpertuis. "}
+next: {"id": "upfiperiod_009784", "title": "Cult Corner. "}
+citations: {"chicago": "Kent Jones, “Homemovies - New DVD Releases - Recommended: The Pirate,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 75.", "mla": "Jones, Kent. “Homemovies - New DVD Releases - Recommended: The Pirate.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 75.", "apa": "Jones, K. (2007, July-Aug). Homemovies - New DVD Releases - Recommended: The Pirate. <em>Film Comment</em>, <em>43</em>(4), 75."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-16 (Entry Created; A. Aquino); 2026-09-08 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Public enemy #1."
+title_html: "Video - Public enemy #1."
+permalink: "/articles/upfiperiod_007026.html"
+objectid: "upfiperiod_007026"
+article_identifier: "UPFI-TCC-PER-00110.065"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 60 (1 p)"
+page_range: "60"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00110"
+issue_label: "Vol. 7, no. 7 (July 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00110.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1997"
+link_external: ""
+position: 65
+issue_total: 90
+nearby: [{"id": "upfiperiod_007023", "title": "Video - Hellraiser IV: Bloodline.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007024", "title": "Video - Mashal law.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007025", "title": "Video - Mrs. Winterbourne.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007026", "title": "Video - Public enemy #1.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007027", "title": "Video - The rage.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007028", "title": "Private view - It was grim, I was happy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007029", "title": "Video - Raven.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007025", "title": "Video - Mrs. Winterbourne."}
+next: {"id": "upfiperiod_007027", "title": "Video - The rage."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Public enemy #1,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Public enemy #1.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Public enemy #1. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-14 (Entry Created; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Full Tilt Boogie."
+title_html: "<em>Full Tilt Boogie</em>."
+permalink: "/articles/upfiperiod_001322.html"
+objectid: "upfiperiod_001322"
+article_identifier: "UPFI-TCC-PER-00029.061"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Biodrowski, Steve", "first_last": "Steve Biodrowski", "last": "Biodrowski", "first": "Steve", "initials": "S."}]
+pages: "p. 125 (1 p)"
+page_range: "125"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00029%20Articles/CFQ.30.9-10.(Nov1998).125.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00029"
+issue_label: "Vol. 30, no. 9 & 10 (Nov 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00032.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1998"
+link_external: ""
+position: 61
+issue_total: 61
+nearby: [{"id": "upfiperiod_001319", "title": "<em>Halloween H2O: 20 Years Later.</em>", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_001320", "title": "<em>Disturbing Behavior</em>.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_001321", "title": "<em>Ever After: A Cinderella Story</em>.", "pages": "p. 125 (1 p)", "here": false}, {"id": "upfiperiod_001322", "title": "<em>Full Tilt Boogie</em>.", "pages": "p. 125 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_001321", "title": "<em>Ever After: A Cinderella Story</em>."}
+next: null
+citations: {"chicago": "Steve Biodrowski, “<em>Full Tilt Boogie</em>,” <em>Cinefantastique</em> 30, no. 9 & 10 (Nov 1998): 125.", "mla": "Biodrowski, Steve. “<em>Full Tilt Boogie</em>.” <em>Cinefantastique</em>, vol. 30, no. 9 & 10, Nov 1998, p. 125.", "apa": "Biodrowski, S. (1998, Nov). Full Tilt Boogie. <em>Cinefantastique</em>, <em>30</em>(9 & 10), 125."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-01-26 (Entry Created; A. Mendizabal)"
+---

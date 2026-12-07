@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Full contact/ xia dao gao fei."
+title_html: "Reviews - Full contact/ xia dao gao fei."
+permalink: "/articles/upfiperiod_007615.html"
+objectid: "upfiperiod_007615"
+article_identifier: "UPFI-TCC-PER-00116.028"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Tse, David", "first_last": "David Tse", "last": "Tse", "first": "David", "initials": "D."}]
+pages: "p. 41 (1 p)"
+page_range: "41"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00116"
+issue_label: "Vol. 8, no. 1 (Jan 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00116.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 28
+issue_total: 96
+nearby: [{"id": "upfiperiod_007612", "title": "Reviews - The devil's advocate.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007613", "title": "Reviews - Devil's island/djoflaeyjan.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007614", "title": "Reviews - Frisk.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007615", "title": "Reviews - Full contact/ xia dao gao fei.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_007616", "title": "Reviews - A further gesture.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007617", "title": "Reviews - George of the jungle.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007618", "title": "Reviews - Hard eight.", "pages": "p. 44 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007614", "title": "Reviews - Frisk."}
+next: {"id": "upfiperiod_007616", "title": "Reviews - A further gesture."}
+citations: {"chicago": "David Tse, “Reviews - Full contact/ xia dao gao fei,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 41.", "mla": "Tse, David. “Reviews - Full contact/ xia dao gao fei.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 41.", "apa": "Tse, D. (1998, Jan). Reviews - Full contact/ xia dao gao fei. <em>Sight and Sound</em>, <em>8</em>(1), 41."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-16 (Entry Created; A. Mendizabal)"
+---

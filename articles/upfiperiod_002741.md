@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Home Video - General Della Rovere."
+title_html: "Home Video - General Della Rovere."
+permalink: "/articles/upfiperiod_002741.html"
+objectid: "upfiperiod_002741"
+article_identifier: "UPFI-TCC-PER-00070.018"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "O'Donoghue, Darragh", "first_last": "Darragh O'Donoghue", "last": "O'Donoghue", "first": "Darragh", "initials": "D."}]
+pages: "pp. 54-55 (2 p)"
+page_range: "54–55"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cineaste"
+magazine_slug: "cineaste"
+issue_id: "UPFI-TCC-PER-00070"
+issue_label: "Vol. 39, no. 2 (Spring 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cineaste%20Covers/UPFI-PER-2025-00070.jpg?raw=true"
+issue_publisher: "Cineaste Publishers"
+issue_year: "2014"
+link_external: ""
+position: 18
+issue_total: 36
+nearby: [{"id": "upfiperiod_002738", "title": "Home Video - The Uninvited.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002739", "title": "Home Video - I Married a Witch / The Beauty of the Devil.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002740", "title": "Home Video - Far From Vietnam.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002741", "title": "Home Video - General Della Rovere.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_002742", "title": "Home Video - The Devil's Backbone.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_002743", "title": "Home Video - La notte.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002744", "title": "Staff Recommendations - Autum Sonata.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002740", "title": "Home Video - Far From Vietnam."}
+next: {"id": "upfiperiod_002742", "title": "Home Video - The Devil's Backbone."}
+citations: {"chicago": "Darragh O'Donoghue, “Home Video - General Della Rovere,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 54–55.", "mla": "O'Donoghue, Darragh. “Home Video - General Della Rovere.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 54–55.", "apa": "O'Donoghue, D. (2014, Spring). Home Video - General Della Rovere. <em>Cineaste</em>, <em>39</em>(2), 54–55."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-29 (Entry Created; K.C. Rodrin); 2026-08-17 (Entry Checked; A. Mendizabal)"
+---

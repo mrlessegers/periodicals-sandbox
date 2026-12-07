@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Festivals - Leipzig."
+title_html: "Festivals - Leipzig."
+permalink: "/articles/upfiperiod_001968.html"
+objectid: "upfiperiod_001968"
+article_identifier: "UPFI-TCC-PER-00046.018"
+nature: "Festival Report"
+nature_code: "FR Festival Report"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Holloway, Ron", "first_last": "Ron Holloway", "last": "Holloway", "first": "Ron", "initials": "R."}]
+pages: "pp. 39-40 (2 p)"
+page_range: "39–40"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinemaya: The Asian Film Quarterly"
+magazine_slug: "cinemaya-the-asian-film-quarterly"
+issue_id: "UPFI-TCC-PER-00046"
+issue_label: "Vol. 35, no. 1 (Winter 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Covers/UPFI-PER-2025-00049.jpg?raw=true"
+issue_publisher: "Network for the Promotion of Asian Cinema (NETPAC)"
+issue_year: "1997"
+link_external: ""
+position: 18
+issue_total: 30
+nearby: [{"id": "upfiperiod_001965", "title": "Festivals - Brussels.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_001966", "title": "Festivals - Hawaii.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_001967", "title": "Festivals - Iffi Trivandrum.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_001968", "title": "Festivals - Leipzig.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_001969", "title": "Festivals - Nantes.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_001970", "title": "Festivals - Rotterdam.", "pages": "pp. 41-43 (3 p)", "here": false}, {"id": "upfiperiod_001971", "title": "Festivals - Thessaloniki.", "pages": "pp. 43-44 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001967", "title": "Festivals - Iffi Trivandrum."}
+next: {"id": "upfiperiod_001969", "title": "Festivals - Nantes."}
+citations: {"chicago": "Ron Holloway, “Festivals - Leipzig,” <em>Cinemaya: The Asian Film Quarterly</em> 35, no. 1 (Winter 1997): 39–40.", "mla": "Holloway, Ron. “Festivals - Leipzig.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 35, no. 1, Winter 1997, pp. 39–40.", "apa": "Holloway, R. (1997, Winter). Festivals - Leipzig. <em>Cinemaya: The Asian Film Quarterly</em>, <em>35</em>(1), 39–40."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-02-26 (Entry Created; A. Mendizabal)"
+---

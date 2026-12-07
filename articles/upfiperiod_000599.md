@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Groundhog Day."
+title_html: "<em>Groundhog Day</em>."
+permalink: "/articles/upfiperiod_000599.html"
+objectid: "upfiperiod_000599"
+article_identifier: "UPFI-TCC-PER-00013.030"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Doherty, Thomas", "first_last": "Thomas Doherty", "last": "Doherty", "first": "Thomas", "initials": "T."}]
+pages: "p. 57 (1 p)"
+page_range: "57"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00013%20Articles/CFQ.24.2.(Aug1993).057.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00013"
+issue_label: "Vol. 24, no. 2 (Aug 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00020.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1993"
+link_external: ""
+position: 30
+issue_total: 38
+nearby: [{"id": "upfiperiod_000596", "title": "Jason's 13th - Man Behind the Mask.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_000597", "title": "Jason's 13th - KNB Makeup Effects.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_000598", "title": "A New Effects High: <em>Body Snatchers</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000599", "title": "<em>Groundhog Day</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_000600", "title": "<em>Army of Darkness</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000601", "title": "<em>The Abyss: Special Edition</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000602", "title": "<em>Hearstopper</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_000598", "title": "A New Effects High: <em>Body Snatchers</em>."}
+next: {"id": "upfiperiod_000600", "title": "<em>Army of Darkness</em>."}
+citations: {"chicago": "Thomas Doherty, “<em>Groundhog Day</em>,” <em>Cinefantastique</em> 24, no. 2 (Aug 1993): 57.", "mla": "Doherty, Thomas. “<em>Groundhog Day</em>.” <em>Cinefantastique</em>, vol. 24, no. 2, Aug 1993, p. 57.", "apa": "Doherty, T. (1993, Aug). Groundhog Day. <em>Cinefantastique</em>, <em>24</em>(2), 57."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-01-13 (Entry Created; A. Mendizabal)"
+---

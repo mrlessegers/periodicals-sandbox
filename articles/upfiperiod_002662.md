@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Utopian Festivals and Cinephilic Dreams: An Interview wiht Peter von Bagh."
+title_html: "Utopian Festivals and Cinephilic Dreams: An Interview wiht Peter von Bagh."
+permalink: "/articles/upfiperiod_002662.html"
+objectid: "upfiperiod_002662"
+article_identifier: "UPFI-TCC-PER-00068.009"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Porton, Richard", "first_last": "Richard Porton", "last": "Porton", "first": "Richard", "initials": "R."}]
+pages: "pp. 40-43 (4 p)"
+page_range: "40–43"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cineaste"
+magazine_slug: "cineaste"
+issue_id: "UPFI-TCC-PER-00068"
+issue_label: "Vol. 37, no. 2 (Spring 2012)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cineaste%20Covers/UPFI-PER-2025-00068.jpg?raw=true"
+issue_publisher: "Cineaste Publishers"
+issue_year: "2012"
+link_external: ""
+position: 9
+issue_total: 34
+nearby: [{"id": "upfiperiod_002659", "title": "Haneke, Ink: The Auteur in the Academy.", "pages": "pp. 24-29 (6 p)", "here": false}, {"id": "upfiperiod_002660", "title": "The Actor as Iconoclast: An Interview with Johnny Depp.", "pages": "pp. 30-35 (6 p)", "here": false}, {"id": "upfiperiod_002661", "title": "The Return of the Emperor: A Special Screening of Newly Restored Version of Abel Gance's Napoleon.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_002662", "title": "Utopian Festivals and Cinephilic Dreams: An Interview wiht Peter von Bagh.", "pages": "pp. 40-43 (4 p)", "here": true}, {"id": "upfiperiod_002663", "title": "Film Reviews - Once Upon a Time in Anatolia.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002664", "title": "Film Reviews - Corpo Celeste.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_002665", "title": "Film Reviews -  The Turin Horse.", "pages": "pp. 48-50 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002661", "title": "The Return of the Emperor: A Special Screening of Newly Restored Version of Abel Gance's Napoleon."}
+next: {"id": "upfiperiod_002663", "title": "Film Reviews - Once Upon a Time in Anatolia."}
+citations: {"chicago": "Richard Porton, “Utopian Festivals and Cinephilic Dreams: An Interview wiht Peter von Bagh,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 40–43.", "mla": "Porton, Richard. “Utopian Festivals and Cinephilic Dreams: An Interview wiht Peter von Bagh.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, pp. 40–43.", "apa": "Porton, R. (2012, Spring). Utopian Festivals and Cinephilic Dreams: An Interview wiht Peter von Bagh. <em>Cineaste</em>, <em>37</em>(2), 40–43."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-05-25 (Entry Created; K.C. Rodrin); 2026-08-17 (Entry Checked; A. Mendizabal)"
+---

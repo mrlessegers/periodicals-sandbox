@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "A Death in the Family: An Interview with Mia Hansen-Love."
+title_html: "A Death in the Family: An Interview with Mia Hansen-Love."
+permalink: "/articles/upfiperiod_002534.html"
+objectid: "upfiperiod_002534"
+article_identifier: "UPFI-TCC-PER-00065.003"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Porton, Richard", "first_last": "Richard Porton", "last": "Porton", "first": "Richard", "initials": "R."}]
+pages: "pp. 10-14 (5 p)"
+page_range: "10–14"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cineaste"
+magazine_slug: "cineaste"
+issue_id: "UPFI-TCC-PER-00065"
+issue_label: "Vol. 35, no. 3 (Summer 2010)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cineaste%20Covers/UPFI-PER-2025-00065.jpg?raw=true"
+issue_publisher: "Cineaste Publishers"
+issue_year: "2010"
+link_external: ""
+position: 3
+issue_total: 35
+nearby: [{"id": "upfiperiod_002532", "title": "Editorial - A Special Focus on the DVD.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_002533", "title": "An Auteur in Spite of Himself: An Interview with Alain Resnais.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_002534", "title": "A Death in the Family: An Interview with Mia Hansen-Love.", "pages": "pp. 10-14 (5 p)", "here": true}, {"id": "upfiperiod_002535", "title": "DVDs: A New form of Collective Cinephilia.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_002536", "title": "The Best DVD Audio Commentaries.", "pages": "pp. 17-21 (5 p)", "here": false}, {"id": "upfiperiod_002537", "title": "New Lives on DVD for Nontheatrical Films.", "pages": "pp. 22-27 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_002533", "title": "An Auteur in Spite of Himself: An Interview with Alain Resnais."}
+next: {"id": "upfiperiod_002535", "title": "DVDs: A New form of Collective Cinephilia."}
+citations: {"chicago": "Richard Porton, “A Death in the Family: An Interview with Mia Hansen-Love,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 10–14.", "mla": "Porton, Richard. “A Death in the Family: An Interview with Mia Hansen-Love.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, pp. 10–14.", "apa": "Porton, R. (2010, Summer). A Death in the Family: An Interview with Mia Hansen-Love. <em>Cineaste</em>, <em>35</em>(3), 10–14."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-04-16 (Entry Created; K.C. Rodrin); 2026-08-14 (Entry Checked; A. Mendizabal)"
+---

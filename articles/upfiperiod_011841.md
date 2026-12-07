@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Blood chiller review-o-rama!"
+title_html: "Blood chiller review-o-rama!"
+permalink: "/articles/upfiperiod_011841.html"
+objectid: "upfiperiod_011841"
+article_identifier: "UPFI-TCC-PER-00165.017"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Dallmann, Shane M.", "first_last": "Shane M. Dallmann", "last": "Dallmann", "first": "Shane M.", "initials": "S. M."}]
+pages: "pp. 26-41 (16 p)"
+page_range: "26–41"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Video Watchdog"
+magazine_slug: "video-watchdog"
+issue_id: "UPFI-TCC-PER-00165"
+issue_label: "Vol. 1, no. 95 (May 2003)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Video%20Watchdog%20Covers/UPFI-PER-2025-00165.jpg?raw=true"
+issue_publisher: "Tim and Donna Lucas"
+issue_year: "2003"
+link_external: ""
+position: 17
+issue_total: 30
+nearby: [{"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks - Mad doctor on blood island.", "pages": "pp. 23-24 (3 p)", "here": false}, {"id": "upfiperiod_011839", "title": "Joe Dante's Fleapit flashbacks - Night of blood horror.", "pages": "pp. 24 (1 p)", "here": false}, {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks - Twitch of the death nerve.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_011841", "title": "Blood chiller review-o-rama!", "pages": "pp. 26-41 (16 p)", "here": true}, {"id": "upfiperiod_011842", "title": "DVD spotlight - UFO.", "pages": "pp. 42-47 (6 p)", "here": false}, {"id": "upfiperiod_011843", "title": "DVDs - Cat people.", "pages": "pp. 48-52 (5 p)", "here": false}, {"id": "upfiperiod_011844", "title": "DVDs - Confessions of a psycho cat.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks - Twitch of the death nerve."}
+next: {"id": "upfiperiod_011842", "title": "DVD spotlight - UFO."}
+citations: {"chicago": "Shane M. Dallmann, “Blood chiller review-o-rama!,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 26–41.", "mla": "Dallmann, Shane M.. “Blood chiller review-o-rama!.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 26–41.", "apa": "Dallmann, S. M. (2003, May). Blood chiller review-o-rama!. <em>Video Watchdog</em>, <em>1</em>(95), 26–41."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-09 (Entry Created; A. Mendizabal)"
+---

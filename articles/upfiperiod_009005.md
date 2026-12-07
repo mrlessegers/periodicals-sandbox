@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Up for love."
+title_html: "Reviews - Up for love."
+permalink: "/articles/upfiperiod_009005.html"
+objectid: "upfiperiod_009005"
+article_identifier: "UPFI-TCC-PER-00129.073"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Harris, Sue", "first_last": "Sue Harris", "last": "Harris", "first": "Sue", "initials": "S."}]
+pages: "p. 92 (1 p)"
+page_range: "92"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00129"
+issue_label: "Vol. 26, no. 8 (Aug 2016)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00129.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2016"
+link_external: ""
+position: 73
+issue_total: 95
+nearby: [{"id": "upfiperiod_009002", "title": "Reviews - Sweet bean.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_009003", "title": "Reviews - Teenage mutant ninja turtles out of the shadows.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009004", "title": "Reviews - Top cat begins.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009005", "title": "Reviews - Up for love.", "pages": "p. 92 (1 p)", "here": true}, {"id": "upfiperiod_009006", "title": "Reviews - Warcraft the beginning.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_009007", "title": "Reviews - Weiner.", "pages": "pp. 93-94 (2 p)", "here": false}, {"id": "upfiperiod_009008", "title": "Reviews - Where you're meant to be.", "pages": "p. 94 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009004", "title": "Reviews - Top cat begins."}
+next: {"id": "upfiperiod_009006", "title": "Reviews - Warcraft the beginning."}
+citations: {"chicago": "Sue Harris, “Reviews - Up for love,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 92.", "mla": "Harris, Sue. “Reviews - Up for love.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 92.", "apa": "Harris, S. (2016, Aug). Reviews - Up for love. <em>Sight and Sound</em>, <em>26</em>(8), 92."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-17 (Entry Created; K. Rodrin); 2026-10-27 (Entry Checked; A. Mendizabal)"
+---

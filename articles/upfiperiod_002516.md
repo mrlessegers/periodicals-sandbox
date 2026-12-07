@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Staff Recommendations - Guard Dog and Guide Dog."
+title_html: "Staff Recommendations - Guard Dog and Guide Dog."
+permalink: "/articles/upfiperiod_002516.html"
+objectid: "upfiperiod_002516"
+article_identifier: "UPFI-TCC-PER-00064.042"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Hamid, Rahul", "first_last": "Rahul Hamid", "last": "Hamid", "first": "Rahul", "initials": "R."}]
+pages: "p. 86 (1 p)"
+page_range: "86"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cineaste"
+magazine_slug: "cineaste"
+issue_id: "UPFI-TCC-PER-00064"
+issue_label: "Vol. 32, no. 3 (Summer 2007)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cineaste%20Covers/UPFI-PER-2025-00064.jpg?raw=true"
+issue_publisher: "Cineaste Publishers"
+issue_year: "2007"
+link_external: ""
+position: 42
+issue_total: 56
+nearby: [{"id": "upfiperiod_002513", "title": "Staff Recommendations - The Films of Kenneth Anger, Volume One.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002514", "title": "Staff Recommendations - Intimate Lighting.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002515", "title": "Staff Recommendations - Un chant d'amour.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002516", "title": "Staff Recommendations - Guard Dog and Guide Dog.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_002517", "title": "Staff Recommendations - The Jackal of Nauheltoro.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002518", "title": "Book Reviews - F Is for Phony: Fake Documentary and Truth's Undoing.", "pages": "pp. 87-89 (3 p)", "here": false}, {"id": "upfiperiod_002519", "title": "Book Reviews - From My Cold, Dead Hands: Charlton Heston and American Politics.", "pages": "pp. 89-90 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002515", "title": "Staff Recommendations - Un chant d'amour."}
+next: {"id": "upfiperiod_002517", "title": "Staff Recommendations - The Jackal of Nauheltoro."}
+citations: {"chicago": "Rahul Hamid, “Staff Recommendations - Guard Dog and Guide Dog,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 86.", "mla": "Hamid, Rahul. “Staff Recommendations - Guard Dog and Guide Dog.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 86.", "apa": "Hamid, R. (2007, Summer). Staff Recommendations - Guard Dog and Guide Dog. <em>Cineaste</em>, <em>32</em>(3), 86."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-04-07 (Entry Created; K.C. Rodrin); 2026-08-12 (Entry Checked; A. Mendizabal)"
+---

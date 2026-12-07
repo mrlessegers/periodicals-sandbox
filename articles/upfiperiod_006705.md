@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - King Lear/Korol Lir."
+title_html: "Video - <em>King Lear/Korol Lir</em>."
+permalink: "/articles/upfiperiod_006705.html"
+objectid: "upfiperiod_006705"
+article_identifier: "UPFI-TCC-PER-00107.077"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 62 (1 p)"
+page_range: "62"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00107"
+issue_label: "Vol. 7, no. 4 (Apr 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00107.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1997"
+link_external: ""
+position: 77
+issue_total: 97
+nearby: [{"id": "upfiperiod_006702", "title": "Video - <em>The Hunchback of Notre Dame</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006703", "title": "Video - <em>The Indian in the Cupboard</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006704", "title": "Video - <em>Indiscreet</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006705", "title": "Video - <em>King Lear/Korol Lir</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006706", "title": "Video - <em>Kiss Me Deadly</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006707", "title": "Video - <em>The March Of The Wooden Soldiers (aka Babes in Toyland)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006708", "title": "Video - <em>Metropolis</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006704", "title": "Video - <em>Indiscreet</em>."}
+next: {"id": "upfiperiod_006706", "title": "Video - <em>Kiss Me Deadly</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>King Lear/Korol Lir</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>King Lear/Korol Lir</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - King Lear/Korol Lir. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-03-19 (Entry Created; A. Mendizabal)"
+---

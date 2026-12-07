@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reivews - Altman on Altman."
+title_html: "Reivews - Altman on Altman."
+permalink: "/articles/upfiperiod_008547.html"
+objectid: "upfiperiod_008547"
+article_identifier: "UPFI-TCC-PER-00124.109"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Kemp, Philip", "first_last": "Philip Kemp", "last": "Kemp", "first": "Philip", "initials": "P."}]
+pages: "p. 94 (1 p)"
+page_range: "94"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00124"
+issue_label: "Vol. 16, no. 3 (Mar 2005)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00124.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2005"
+link_external: ""
+position: 109
+issue_total: 109
+nearby: [{"id": "upfiperiod_008544", "title": "Reviews - Wolf creek.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008545", "title": "Reviews - Yes.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008546", "title": "Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_008547", "title": "Reivews - Altman on Altman.", "pages": "p. 94 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_008546", "title": "Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north."}
+next: null
+citations: {"chicago": "Philip Kemp, “Reivews - Altman on Altman,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 94.", "mla": "Kemp, Philip. “Reivews - Altman on Altman.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 94.", "apa": "Kemp, P. (2005, Mar). Reivews - Altman on Altman. <em>Sight and Sound</em>, <em>16</em>(3), 94."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-06-29 (Entry Created; K. Rodrin); 2026-10-14 (Entry Checked; A. Mendizabal)"
+---

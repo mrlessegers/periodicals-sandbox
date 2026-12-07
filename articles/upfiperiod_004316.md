@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - White Men Can't Jump."
+title_html: "Video - <em>White Men Can't Jump</em>."
+permalink: "/articles/upfiperiod_004316.html"
+objectid: "upfiperiod_004316"
+article_identifier: "UPFI-TCC-PER-00086.109"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Kermode, Mark", "first_last": "Mark Kermode", "last": "Kermode", "first": "Mark", "initials": "M."}, {"name": "Dean, Peter", "first_last": "Peter Dean", "last": "Dean", "first": "Peter", "initials": "P."}]
+pages: "p. 63 (1 p)"
+page_range: "63"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00086"
+issue_label: "Vol. 4, no. 3 (Mar 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00086.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1994"
+link_external: ""
+position: 109
+issue_total: 116
+nearby: [{"id": "upfiperiod_004313", "title": "Video - <em>Triumph of the Will (Triumph des Willens)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004314", "title": "Video - <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004315", "title": "Video - <em>The Voyage (El Viaje)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004316", "title": "Video - <em>White Men Can't Jump</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004317", "title": "Video - <em>White Sands</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004318", "title": "Video - <em>Who Done It?</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004319", "title": "Video - <em>The Wicker Man</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004315", "title": "Video - <em>The Voyage (El Viaje)</em>."}
+next: {"id": "upfiperiod_004317", "title": "Video - <em>White Sands</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>White Men Can't Jump</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>White Men Can't Jump</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - White Men Can't Jump. <em>Sight and Sound</em>, <em>4</em>(3), 63."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-06-01 (Entry Created; A. Mendizabal)"
+---

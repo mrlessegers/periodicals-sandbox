@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "End Notes."
+title_html: "End Notes."
+permalink: "/articles/upfiperiod_005768.html"
+objectid: "upfiperiod_005768"
+article_identifier: "UPFI-TCC-PER-00099.098"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Kermode, Mark", "first_last": "Mark Kermode", "last": "Kermode", "first": "Mark", "initials": "M."}]
+pages: "p. 71 (1 p)"
+page_range: "71"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00099"
+issue_label: "Vol. 5, no. 9 (Sept 1995)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00099.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1995"
+link_external: ""
+position: 98
+issue_total: 109
+nearby: [{"id": "upfiperiod_005765", "title": "Video - La Rupture.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005766", "title": "Video - The Sandlot Kids.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005767", "title": "Video - The Sexual Life of the Belgians 1950-1978.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005768", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_005769", "title": "Video - Some Will, Some Won't.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005770", "title": "Video - Solyent Green.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005771", "title": "Video - A Study in Terror.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005767", "title": "Video - The Sexual Life of the Belgians 1950-1978."}
+next: {"id": "upfiperiod_005769", "title": "Video - Some Will, Some Won't."}
+citations: {"chicago": "Mark Kermode, “End Notes,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 71.", "mla": "Kermode, Mark. “End Notes.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 71.", "apa": "Kermode, M. (1995, Sept). End Notes. <em>Sight and Sound</em>, <em>5</em>(9), 71."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-11 (Entry Created; A. Mendizabal)"
+---

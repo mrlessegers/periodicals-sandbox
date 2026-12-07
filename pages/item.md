@@ -1,8 +1,6 @@
 ---
-title: Collection Item
-layout: item
+title: Record
+layout: item-redirect
 permalink: /item.html
-# see _data/config-metadata.csv for display options
-# do not add content to this file
+# Old record links (item.html?id=...) forward to the article or issue page.
 ---
-

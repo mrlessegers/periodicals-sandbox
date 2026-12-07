@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Critic's choice - Eight film critics rate recent and upcoming releases."
+title_html: "Critic's choice - Eight film critics rate recent and upcoming releases. "
+permalink: "/articles/upfiperiod_009950.html"
+objectid: "upfiperiod_009950"
+article_identifier: "UPFI-TCC-PER-00149.017"
+nature: "List"
+nature_code: "L List"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: []
+pages: "p. 19 (1 p)"
+page_range: "19"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00149"
+issue_label: "Vol. 47, no. 6 (Nov-Dec 2011)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00149.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2011"
+link_external: ""
+position: 17
+issue_total: 66
+nearby: [{"id": "upfiperiod_009947", "title": "Fade out - Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. ", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009948", "title": "Sound - Over the edge: Tristan Patterson versus the dragonslayer.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009949", "title": "Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009950", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_009951", "title": "Futher research - Shadow world: from the studio system to poverty row, the relentlessly cruel films of Edward L. Cahn were made at a breakneck speed.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009952", "title": "Small is beautiful.", "pages": "pp. 22-27 (6 p)", "here": false}, {"id": "upfiperiod_009953", "title": "The center of the world.", "pages": "pp. 28-31 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_009949", "title": "Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix."}
+next: {"id": "upfiperiod_009951", "title": "Futher research - Shadow world: from the studio system to poverty row, the relentlessly cruel films of Edward L. Cahn were made at a breakneck speed."}
+citations: {"chicago": "“Critic's choice - Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 19.", "mla": "“Critic's choice - Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 19.", "apa": "(2011, Nov-Dec). Critic's choice - Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>47</em>(6), 19."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-23 (Entry Created; A. Mendizabal)"
+---

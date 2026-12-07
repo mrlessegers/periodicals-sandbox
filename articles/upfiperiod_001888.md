@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "- In China -"
+title_html: "- In China - "
+permalink: "/articles/upfiperiod_001888.html"
+objectid: "upfiperiod_001888"
+article_identifier: "UPFI-TCC-PER-00043.036"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Berry, Chris", "first_last": "Chris Berry", "last": "Berry", "first": "Chris", "initials": "C."}]
+pages: "p. 62 (1 p)"
+page_range: "62"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinemaya: The Asian Film Quarterly"
+magazine_slug: "cinemaya-the-asian-film-quarterly"
+issue_id: "UPFI-TCC-PER-00043"
+issue_label: "Vol. 31, no. 1 (Winter 1995-1996)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Covers/UPFI-PER-2025-00046.jpg?raw=true"
+issue_publisher: "Network for the Promotion of Asian Cinema (NETPAC)"
+issue_year: "1995-1996"
+link_external: ""
+position: 36
+issue_total: 38
+nearby: [{"id": "upfiperiod_001885", "title": "Award for Xiao Feng.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001886", "title": "Mira Nair.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001887", "title": "Zhang Yimou.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001888", "title": "- In China - ", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_001889", "title": "New Films From India.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_001890", "title": "A Note on Turkmenistan.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001887", "title": "Zhang Yimou."}
+next: {"id": "upfiperiod_001889", "title": "New Films From India."}
+citations: {"chicago": "Chris Berry, “- In China -,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 62.", "mla": "Berry, Chris. “- In China -.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, p. 62.", "apa": "Berry, C. (1995-1996, Winter). - In China -. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 62."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-02-12 (Entry Created; A. Mendizabal)"
+---

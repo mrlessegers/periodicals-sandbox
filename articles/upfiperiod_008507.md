@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Force of evil."
+title_html: "Reviews - Force of evil."
+permalink: "/articles/upfiperiod_008507.html"
+objectid: "upfiperiod_008507"
+article_identifier: "UPFI-TCC-PER-00124.069"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 86 (1 p)"
+page_range: "86"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00124"
+issue_label: "Vol. 16, no. 3 (Mar 2005)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00124.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2005"
+link_external: ""
+position: 69
+issue_total: 109
+nearby: [{"id": "upfiperiod_008504", "title": "Reviews - Wild country.", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008505", "title": "Reviews - The world's fastest Indian.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008506", "title": "Reviews - Zathura a space adventure.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008507", "title": "Reviews - Force of evil.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_008508", "title": "Reviews - Baadasssss!", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008509", "title": "Reviews - Body and soul.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008510", "title": "Reviews - The business.", "pages": "p. 86 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008506", "title": "Reviews - Zathura a space adventure."}
+next: {"id": "upfiperiod_008508", "title": "Reviews - Baadasssss!"}
+citations: {"chicago": "Geoffrey Macnab, “Reviews - Force of evil,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 86.", "mla": "Macnab, Geoffrey. “Reviews - Force of evil.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 86.", "apa": "Macnab, G. (2005, Mar). Reviews - Force of evil. <em>Sight and Sound</em>, <em>16</em>(3), 86."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-06-29 (Entry Created; K. Rodrin); 2026-10-14 (Entry Checked; A. Mendizabal)"
+---

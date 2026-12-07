@@ -16,6 +16,9 @@ pages: ""
 cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Femme%20Fatales%20Covers/UPFI-PER-2025-00504.jpg?raw=true"
 link_external: ""
 availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 prev: {"id": "UPFI-TCC-PER-00503", "label": "Vol. 3, no. 1 (Summer 1994)"}
 next: {"id": "UPFI-TCC-PER-00505", "label": "Vol. 11, no. 2 (Feb 2002)"}
 articles: []

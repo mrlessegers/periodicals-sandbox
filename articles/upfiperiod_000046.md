@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "The Makeup of Star Trek."
+title_html: "The Makeup of <em>Star Trek</em>."
+permalink: "/articles/upfiperiod_000046.html"
+objectid: "upfiperiod_000046"
+article_identifier: "UPFI-TCC-PER-00002.025"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Herndon, Ben", "first_last": "Ben Herndon", "last": "Herndon", "first": "Ben", "initials": "B."}]
+pages: "p. 38 (1 p)"
+page_range: "38"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.020.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00002"
+issue_label: "Vol. 17, no. 2 (Mar 1987)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00010.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1987"
+link_external: ""
+position: 25
+issue_total: 60
+nearby: [{"id": "upfiperiod_000043", "title": "Photographing <em>Star Trek</em>.", "pages": "pp. 27, 55 (2 p)", "here": false}, {"id": "upfiperiod_000044", "title": "<em>Star Trek IV: The Voyage Home</em>.", "pages": "pp. 31, 58 (2 p)", "here": false}, {"id": "upfiperiod_000045", "title": "The Music of <em>Star Trek</em>.", "pages": "pp. 35, 54 (2 p)", "here": false}, {"id": "upfiperiod_000046", "title": "The Makeup of <em>Star Trek</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_000047", "title": "<em>Trick or Treat.</em>", "pages": "pp. 40, 59 (2 p)", "here": false}, {"id": "upfiperiod_000048", "title": "Kevin Yagher on the makeup for <em>Trick or Treat.</em>", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_000049", "title": "<em>Deadly Friend.</em>", "pages": "pp. 41, 59 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_000045", "title": "The Music of <em>Star Trek</em>."}
+next: {"id": "upfiperiod_000047", "title": "<em>Trick or Treat.</em>"}
+citations: {"chicago": "Ben Herndon, “The Makeup of <em>Star Trek</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 38.", "mla": "Herndon, Ben. “The Makeup of <em>Star Trek</em>.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 38.", "apa": "Herndon, B. (1987, Mar). The Makeup of Star Trek. <em>Cinefantastique</em>, <em>17</em>(2), 38."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2025-10-17 (Entry Created; A. Mendizabal)"
+---

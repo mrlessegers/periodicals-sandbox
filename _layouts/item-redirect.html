@@ -1,0 +1,15 @@
+---
+# Forwards item.html?id=<objectid> to articles/<id>.html, or to the issue page for issue records.
+layout: page
+---
+{%- assign issues = site.data[site.metadata] | where: "record_level", "Issue Record" -%}
+<p id="redirectMsg" class="lead">Opening the record…</p>
+<script>
+(function () {
+  var issues = { {% for i in issues %}{{ i.objectid | jsonify }}: {{ i.identifier | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %} };
+  var id = new URLSearchParams(location.search).get('id');
+  if (!id) { document.getElementById('redirectMsg').innerHTML = 'No record was named. <a href="{{ '/browse.html' | relative_url }}">Browse the index</a>.'; return; }
+  id = id.split('#')[0];
+  location.replace(issues[id] ? '{{ '/issues/' | relative_url }}' + issues[id] + '.html' : '{{ '/articles/' | relative_url }}' + encodeURIComponent(id) + '.html');
+})();
+</script>

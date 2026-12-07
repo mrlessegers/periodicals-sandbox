@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Contact."
+title_html: "Reviews - Contact."
+permalink: "/articles/upfiperiod_007286.html"
+objectid: "upfiperiod_007286"
+article_identifier: "UPFI-TCC-PER-00113.017"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Strick, Philip", "first_last": "Philip Strick", "last": "Strick", "first": "Philip", "initials": "P."}]
+pages: "pp. 44-46 (3 p)"
+page_range: "44–46"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00113"
+issue_label: "Vol. 7, no. 10 (Oct 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00113.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1997"
+link_external: ""
+position: 17
+issue_total: 93
+nearby: [{"id": "upfiperiod_007283", "title": "Cybernotes - Jurassic pondlife..", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007284", "title": "Reviews - Air force one.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007285", "title": "Reviews - L'Appartment.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007286", "title": "Reviews - Contact.", "pages": "pp. 44-46 (3 p)", "here": true}, {"id": "upfiperiod_007287", "title": "Reviews - Event horizon.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007288", "title": "Reviews - Face.", "pages": "pp. 467-48 (2 p)", "here": false}, {"id": "upfiperiod_007289", "title": "Reviews - Father's day.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007285", "title": "Reviews - L'Appartment."}
+next: {"id": "upfiperiod_007287", "title": "Reviews - Event horizon."}
+citations: {"chicago": "Philip Strick, “Reviews - Contact,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 44–46.", "mla": "Strick, Philip. “Reviews - Contact.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 44–46.", "apa": "Strick, P. (1997, Oct). Reviews - Contact. <em>Sight and Sound</em>, <em>7</em>(10), 44–46."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-15 (Entry Created; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - Quicksilver highway."
+title_html: "Video - Quicksilver highway."
+permalink: "/articles/upfiperiod_007893.html"
+objectid: "upfiperiod_007893"
+article_identifier: "UPFI-TCC-PER-00118.079"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 60 (1 p)"
+page_range: "60"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00118"
+issue_label: "Vol. 8, no. 3 (Mar 1998)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00118.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1998"
+link_external: ""
+position: 79
+issue_total: 119
+nearby: [{"id": "upfiperiod_007890", "title": "Video - Kounterfeit.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007891", "title": "Video - Mandela and de klerk.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007892", "title": "Video - The pallbearer.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007893", "title": "Video - Quicksilver highway.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007894", "title": "Video - Shiloh.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007895", "title": "Video - The ticket.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007896", "title": "Video - The trigger effect.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007892", "title": "Video - The pallbearer."}
+next: {"id": "upfiperiod_007894", "title": "Video - Shiloh."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Quicksilver highway,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Quicksilver highway.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Quicksilver highway. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-17 (Entry Created; A. Mendizabal)"
+---

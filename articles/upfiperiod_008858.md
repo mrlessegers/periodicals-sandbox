@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "The beauty myth."
+title_html: "The beauty myth."
+permalink: "/articles/upfiperiod_008858.html"
+objectid: "upfiperiod_008858"
+article_identifier: "UPFI-TCC-PER-00128.018"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Newland, Christina", "first_last": "Christina Newland", "last": "Newland", "first": "Christina", "initials": "C."}]
+pages: "pp. 26-30 (5 p)"
+page_range: "26–30"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00128"
+issue_label: "Vol. 26, no. 7 (July 2016)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00128.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2016"
+link_external: ""
+position: 18
+issue_total: 91
+nearby: [{"id": "upfiperiod_008855", "title": "The industry - The numbers: Mustang.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008856", "title": "Festivals - Cannes: hall of mirror.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_008857", "title": "Festivals - Cannes: high times.", "pages": "pp. 23-25 (3 p)", "here": false}, {"id": "upfiperiod_008858", "title": "The beauty myth.", "pages": "pp. 26-30 (5 p)", "here": true}, {"id": "upfiperiod_008859", "title": "House of the spirits.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008860", "title": "Cast away.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_008861", "title": "Steel and silk: The life of Olivia De Havilland.", "pages": "pp. 36-40 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_008857", "title": "Festivals - Cannes: high times."}
+next: {"id": "upfiperiod_008859", "title": "House of the spirits."}
+citations: {"chicago": "Christina Newland, “The beauty myth,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 26–30.", "mla": "Newland, Christina. “The beauty myth.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 26–30.", "apa": "Newland, C. (2016, July). The beauty myth. <em>Sight and Sound</em>, <em>26</em>(7), 26–30."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-09 (Entry Created; K. Rodrin); 2026-10-22 (Entry Checked; A. Mendizabal)"
+---

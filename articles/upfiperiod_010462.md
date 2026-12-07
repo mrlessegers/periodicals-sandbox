@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Opening shots - Floating casino."
+title_html: "Opening shots - Floating casino."
+permalink: "/articles/upfiperiod_010462.html"
+objectid: "upfiperiod_010462"
+article_identifier: "UPFI-TCC-PER-00155.006"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: []
+pages: "p. 8 (1 p)"
+page_range: "8"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00155"
+issue_label: "Vol. 50, no. 3 (Mar-Apr 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00155.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2014"
+link_external: ""
+position: 6
+issue_total: 71
+nearby: [{"id": "upfiperiod_010459", "title": "Opening shots - Hot property - Divine intervention.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010460", "title": "Opening shots - Swan song.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010461", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010462", "title": "Opening shots - Floating casino.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010463", "title": "Opening shots - On the brink.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010464", "title": "Opening shots - Alex Cox's 10,000 ways to die - According to plan.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010465", "title": "Opening shots - The last 10 films I've seen: Tilda Swinton.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010461", "title": "Opening shots - Short ends."}
+next: {"id": "upfiperiod_010463", "title": "Opening shots - On the brink."}
+citations: {"chicago": "“Opening shots - Floating casino,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 8.", "mla": "“Opening shots - Floating casino.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 8.", "apa": "(2014, Mar-Apr). Opening shots - Floating casino. <em>Film Comment</em>, <em>50</em>(3), 8."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-10-06 (Entry Created; A. Mendizabal)"
+---

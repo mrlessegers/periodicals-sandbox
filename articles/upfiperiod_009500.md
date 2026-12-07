@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Top 10 New Titles."
+title_html: "Top 10 New Titles. "
+permalink: "/articles/upfiperiod_009500.html"
+objectid: "upfiperiod_009500"
+article_identifier: "UPFI-TCC-PER-00141.048"
+nature: "List"
+nature_code: "L List"
+nature2: []
+nature2_raw: []
+authors: []
+pages: "p. 78 (1 p)"
+page_range: "78"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00141"
+issue_label: "Vol. 40, no. 4 (July-Aug 2004)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00141.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2004"
+link_external: ""
+position: 48
+issue_total: 57
+nearby: [{"id": "upfiperiod_009497", "title": "Off the Shel - In Brief: Cuban Cinema. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009498", "title": "Off the Shelf - In Brief: Dark Lover: The Life and Death of Rudolph Valentino. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009499", "title": "Pick. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009500", "title": "Top 10 New Titles. ", "pages": "p. 78 (1 p)", "here": true}, {"id": "upfiperiod_009501", "title": "Recommended.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009502", "title": "Straight to Video. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009503", "title": "Hot Docs. ", "pages": "pp. 78-79 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009499", "title": "Pick. "}
+next: {"id": "upfiperiod_009501", "title": "Recommended."}
+citations: {"chicago": "“Top 10 New Titles,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 78.", "mla": "“Top 10 New Titles.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 78.", "apa": "(2004, July-Aug). Top 10 New Titles. <em>Film Comment</em>, <em>40</em>(4), 78."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-09 (Entry Created; A. Aquino); 2026-09-07 (Entry Checked; A. Mendizabal)"
+---

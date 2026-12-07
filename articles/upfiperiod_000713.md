@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Comic Book Vision."
+title_html: "Comic Book Vision."
+permalink: "/articles/upfiperiod_000713.html"
+objectid: "upfiperiod_000713"
+article_identifier: "UPFI-TCC-PER-00016.022"
+nature: "Preview"
+nature_code: "P Preview"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "White, Taylor", "first_last": "Taylor White", "last": "White", "first": "Taylor", "initials": "T."}]
+pages: "pp. 67 (1 p)"
+page_range: "67"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["SUPERHEROES IN FILMS", "COMIC STRIP CHARACTERS IN FILMS", "HOLLYWOOD"]}
+image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)_p067.jpg?raw=true"
+magazine: "Cinefantastique"
+magazine_slug: "cinefantastique"
+issue_id: "UPFI-TCC-PER-00016"
+issue_label: "Vol. 24;25, no. 6 & 1 (Feb 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)_p001.jpg?raw=true"
+issue_publisher: "Mindfire Entertainment"
+issue_year: "1994"
+link_external: "https://archive.org/details/cinefantastique_1970-2002/Cinefantastique%20Vol%2024%20No%206-Vol%2025%20No%201%20%28Feb%201994%29/"
+position: 22
+issue_total: 47
+nearby: [{"id": "upfiperiod_000710", "title": "Batman, From Comics to TV.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_000711", "title": "Batman, The Batcycle.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_000712", "title": "Batman III Preview.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_000713", "title": "Comic Book Vision.", "pages": "pp. 67 (1 p)", "here": true}, {"id": "upfiperiod_000714", "title": "Batman, The Animated Adventures.", "pages": "pp. 68-75 (8 p)", "here": false}, {"id": "upfiperiod_000715", "title": "Batman, Eric Radomski Series Co-Creator.", "pages": "pp. 76-78 (3 p)", "here": false}, {"id": "upfiperiod_000716", "title": "Batman, Bruce Timm, Series Co-Creator.", "pages": "pp. 79-83 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_000712", "title": "Batman III Preview."}
+next: {"id": "upfiperiod_000714", "title": "Batman, The Animated Adventures."}
+citations: {"chicago": "Taylor White, “Comic Book Vision,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 67.", "mla": "White, Taylor. “Comic Book Vision.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, p. 67.", "apa": "White, T. (1994, Feb). Comic Book Vision. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 67."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2025-06-19 (Created; A. Mendizabal)"
+---

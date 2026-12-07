@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Critics Choice."
+title_html: "Critics Choice."
+permalink: "/articles/upfiperiod_009358.html"
+objectid: "upfiperiod_009358"
+article_identifier: "UPFI-TCC-PER-00139.023"
+nature: "List"
+nature_code: "L List"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: []
+pages: "p. 19 (1 p)"
+page_range: "19"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00139"
+issue_label: "Vol. 39, no. 4 (July-Aug 2003)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00139.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2003"
+link_external: ""
+position: 23
+issue_total: 64
+nearby: [{"id": "upfiperiod_009355", "title": "Discovery - Robert Parigi.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009356", "title": "Sound and Vision - The Death of Klinghoffer. ", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009357", "title": "Sound and Vision - Omer Fast. ", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009358", "title": "Critics Choice.", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_009359", "title": "Clean, Well-Lighted Places. ", "pages": "pp. 20 (1 p)", "here": false}, {"id": "upfiperiod_009360", "title": "Best in Show.", "pages": "pp. 22-24 (3 p)", "here": false}, {"id": "upfiperiod_009361", "title": "Instant Authenticity.", "pages": "pp. 25-27 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_009357", "title": "Sound and Vision - Omer Fast. "}
+next: {"id": "upfiperiod_009359", "title": "Clean, Well-Lighted Places. "}
+citations: {"chicago": "“Critics Choice,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 19.", "mla": "“Critics Choice.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 19.", "apa": "(2003, July-Aug). Critics Choice. <em>Film Comment</em>, <em>39</em>(4), 19."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-06 (Entry Created; A. Aquino); 2026-09-02 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Books - Carry On Laughing: A Celebration."
+title_html: "Books - <em>Carry On Laughing: A Celebration</em>."
+permalink: "/articles/upfiperiod_006250.html"
+objectid: "upfiperiod_006250"
+article_identifier: "UPFI-TCC-PER-00104.021"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Christie, Ian", "first_last": "Ian Christie", "last": "Christie", "first": "Ian", "initials": "I."}, {"name": "Felperin, Leslie", "first_last": "Leslie Felperin", "last": "Felperin", "first": "Leslie", "initials": "L."}, {"name": "Roddick, Nick", "first_last": "Nick Roddick", "last": "Roddick", "first": "Nick", "initials": "N."}]
+pages: "p. 42 (1 p)"
+page_range: "42"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00104"
+issue_label: "Vol. 6, no. 5 (May 1996)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00104.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1996"
+link_external: ""
+position: 21
+issue_total: 162
+nearby: [{"id": "upfiperiod_006247", "title": "Books - <em>Silent Film</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006248", "title": "Books - <em>Talking Films</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006249", "title": "Books - <em>Bad Women: Regulating Sexuality in Early American Cinema</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006250", "title": "Books - <em>Carry On Laughing: A Celebration</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_006251", "title": "Books - <em>Clint Eastwood: Actor and Director</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006252", "title": "Books - <em>Cinemas of the Black Diaspora: Diversity, Dependence, and Oppositionality</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006253", "title": "Books - <em>Condrad and Cinema: The Art of Adaptation</em>.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006249", "title": "Books - <em>Bad Women: Regulating Sexuality in Early American Cinema</em>."}
+next: {"id": "upfiperiod_006251", "title": "Books - <em>Clint Eastwood: Actor and Director</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Carry On Laughing: A Celebration</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 42.", "mla": "Christie, Ian, et al. “Books - <em>Carry On Laughing: A Celebration</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 42.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Carry On Laughing: A Celebration. <em>Sight and Sound</em>, <em>6</em>(5), 42."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-03-05 (Entry Created; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Opening shots - Time on My Side."
+title_html: "Opening shots - Time on My Side. "
+permalink: "/articles/upfiperiod_009811.html"
+objectid: "upfiperiod_009811"
+article_identifier: "UPFI-TCC-PER-00147.009"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: []
+pages: "p. 8 (1 p)"
+page_range: "8"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Film Comment"
+magazine_slug: "film-comment"
+issue_id: "UPFI-TCC-PER-00147"
+issue_label: "Vol. 43, no. 3 (May-June 2007)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Comment%20Covers/UPFI-PER-2025-00147.jpg?raw=true"
+issue_publisher: "Film at Lincoln Center"
+issue_year: "2007"
+link_external: ""
+position: 9
+issue_total: 58
+nearby: [{"id": "upfiperiod_009808", "title": "Opening shots - Flashback: Alex Cox on The War Game. ", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009809", "title": "Opening shots - 3hr33som3.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009810", "title": "Opening shots - Funny Farm. ", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009811", "title": "Opening shots - Time on My Side. ", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009812", "title": "Opening shots - Rake's Progress.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009813", "title": "Opening shots - Guy Maddin's Jolly Corner: Blood Money.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009814", "title": "Opening shots - Site Specifics: E-Cashiers Du Cinéma. ", "pages": "p. 9 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009810", "title": "Opening shots - Funny Farm. "}
+next: {"id": "upfiperiod_009812", "title": "Opening shots - Rake's Progress."}
+citations: {"chicago": "“Opening shots - Time on My Side,” <em>Film Comment</em> 43, no. 3 (May-June 2007): 8.", "mla": "“Opening shots - Time on My Side.” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, p. 8.", "apa": "(2007, May-June). Opening shots - Time on My Side. <em>Film Comment</em>, <em>43</em>(3), 8."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-07-29 (Entry Created; A. Aquino); 2026-09-08 (Entry Checked; A. Mendizabal)"
+---

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Park life."
+title_html: "Park life."
+permalink: "/articles/upfiperiod_009129.html"
+objectid: "upfiperiod_009129"
+article_identifier: "UPFI-TCC-PER-00131.011"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Bradshaw, Nick", "first_last": "Nick Bradshaw", "last": "Bradshaw", "first": "Nick", "initials": "N."}]
+pages: "pp. 27-30 (4 p)"
+page_range: "27–30"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00131"
+issue_label: "Vol. 28, no. 2 (Feb 2018)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00131.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2018"
+link_external: ""
+position: 11
+issue_total: 72
+nearby: [{"id": "upfiperiod_009126", "title": "Paradise remade.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009127", "title": "Powers of observation.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009128", "title": "The needle and the damage done.", "pages": "pp. 21-25 (5 p)", "here": false}, {"id": "upfiperiod_009129", "title": "Park life.", "pages": "pp. 27-30 (4 p)", "here": true}, {"id": "upfiperiod_009130", "title": "Small wonder.", "pages": "pp. 33-35 (3 p)", "here": false}, {"id": "upfiperiod_009131", "title": "Bergman keeping the faith.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_009132", "title": "It can never be more fun'.", "pages": "pp. 40-41 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_009128", "title": "The needle and the damage done."}
+next: {"id": "upfiperiod_009130", "title": "Small wonder."}
+citations: {"chicago": "Nick Bradshaw, “Park life,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 27–30.", "mla": "Bradshaw, Nick. “Park life.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 27–30.", "apa": "Bradshaw, N. (2018, Feb). Park life. <em>Sight and Sound</em>, <em>28</em>(2), 27–30."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-23 (Entry Created; K. Rodrin); 2026-10-27 (Entry Checked; A. Mendizabal)"
+---

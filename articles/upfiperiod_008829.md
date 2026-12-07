@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Reviews - Colonel March investigates."
+title_html: "Reviews - Colonel March investigates."
+permalink: "/articles/upfiperiod_008829.html"
+objectid: "upfiperiod_008829"
+article_identifier: "UPFI-TCC-PER-00127.094"
+nature: "Review"
+nature_code: "R Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Angelini, Sergio", "first_last": "Sergio Angelini", "last": "Angelini", "first": "Sergio", "initials": "S."}]
+pages: "p. 100 (1 p)"
+page_range: "100"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00127"
+issue_label: "Vol. 24, no. 4 (Apr 2014)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00127.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "2014"
+link_external: ""
+position: 94
+issue_total: 104
+nearby: [{"id": "upfiperiod_008826", "title": "Reviews - The poirot collection.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008827", "title": "Reviews - The Agatha Christine collection.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008828", "title": "Reviews - Bates Motel - season 1.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_008829", "title": "Reviews - Colonel March investigates.", "pages": "p. 100 (1 p)", "here": true}, {"id": "upfiperiod_008830", "title": "Reviews - Parks and recreation - series 1-4.", "pages": "pp. 100-101 (2 p)", "here": false}, {"id": "upfiperiod_008831", "title": "Reviews - Transport from paradise.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_008832", "title": "Reviews - The umbrellas of Cherbourg: 50th anniversary edition.", "pages": "p. 101 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008828", "title": "Reviews - Bates Motel - season 1."}
+next: {"id": "upfiperiod_008830", "title": "Reviews - Parks and recreation - series 1-4."}
+citations: {"chicago": "Sergio Angelini, “Reviews - Colonel March investigates,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 100.", "mla": "Angelini, Sergio. “Reviews - Colonel March investigates.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 100.", "apa": "Angelini, S. (2014, Apr). Reviews - Colonel March investigates. <em>Sight and Sound</em>, <em>24</em>(4), 100."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-08-27 (Entry Created; K. Rodrin); 2026-10-21 (Entry Checked; A. Mendizabal)"
+---

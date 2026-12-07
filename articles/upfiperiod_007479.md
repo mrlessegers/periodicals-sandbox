@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Video - How the west was won."
+title_html: "Video - How the west was won."
+permalink: "/articles/upfiperiod_007479.html"
+objectid: "upfiperiod_007479"
+article_identifier: "UPFI-TCC-PER-00114.116"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Tunney, Tom", "first_last": "Tom Tunney", "last": "Tunney", "first": "Tom", "initials": "T."}, {"name": "Macnab, Geoffrey", "first_last": "Geoffrey Macnab", "last": "Macnab", "first": "Geoffrey", "initials": "G."}]
+pages: "p. 61 (1 p)"
+page_range: "61"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Sight and Sound"
+magazine_slug: "sight-and-sound"
+issue_id: "UPFI-TCC-PER-00114"
+issue_label: "Vol. 7, no. 11 (Nov 1997)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Sight%20and%20Sound%20Covers/UPFI-PER-2025-00114.jpg?raw=true"
+issue_publisher: "British Film Institute"
+issue_year: "1997"
+link_external: ""
+position: 116
+issue_total: 134
+nearby: [{"id": "upfiperiod_007476", "title": "Video - Gabbeh.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007477", "title": "Video - The glimmer man.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007478", "title": "Video - The godfather.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007479", "title": "Video - How the west was won.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007480", "title": "Video - I confess.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007481", "title": "Video - The Kentuckian.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007482", "title": "Video - Mars Attack!", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007478", "title": "Video - The godfather."}
+next: {"id": "upfiperiod_007480", "title": "Video - I confess."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - How the west was won,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - How the west was won.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - How the west was won. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-09-15 (Entry Created; A. Mendizabal)"
+---
