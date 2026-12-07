@@ -1,0 +1,28 @@
+name: Validate index
+
+# Runs on every change to the sheet tabs or scripts. Errors fail the check; warnings are
+# listed in the run summary for indexers to work through.
+on:
+  push:
+    paths: ["sheets/**", "scripts/**", ".github/workflows/validate-index.yml"]
+  pull_request:
+    paths: ["sheets/**", "scripts/**", ".github/workflows/validate-index.yml"]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check sheets against FIAF and UPFI rules
+        run: python3 scripts/validate.py --summary "$GITHUB_STEP_SUMMARY"
+      - name: Check the site data is up to date with the sheets
+        run: |
+          python3 scripts/build_site_data.py
+          git diff --exit-code -- _data/upfifilmperiodical-index.csv || {
+            echo "::error::_data/upfifilmperiodical-index.csv is out of date. Run python3 scripts/build_site_data.py and commit the result."
+            exit 1
+          }

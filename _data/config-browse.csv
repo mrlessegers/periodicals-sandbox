@@ -1,5 +1,26 @@
 field,display_name,btn,hidden,sort_name
-date,Date,,,Date
-creator,Creator,,,
-subject,,true
-location,,true
+creator,Author,,,
+date,Year Published,,,Year
+identifier,Issue ID,,,Accession Number
+article_identifier,Article ID,,,Article Identifier
+source_heading,,true,,
+record_level,,true,,
+source,,true
+title,,,true,Title
+creator,,,true,Author
+publisher,,,true,
+abstract,,,true,
+subject,,,true,Subject
+location,,,true,
+periodical_name,,true,,
+periodical_type,,,true,
+indexing_history,,,true,
+creator,,,true,
+nature1_heading,,,true,
+nature2_heading,,,true,
+biographical_heading,,,true,
+corporate_name_heading,,,true,
+film_description_heading,,,true,
+TV_description_heading,,,true,
+article_identifier,,,true,Article Number
+contents,,,true,
