@@ -63,7 +63,7 @@ noindex: true
 # (Deploy > New deployment > Web app). Leave empty to keep the page disconnected.
 cataloguer-api: "https://script.google.com/macros/s/AKfycbyeO8Cvj0OgLrUKRbVjO3rloGiMIWvaEszOLJ9Al3kXtGDXlM15u1rq6fabjc4HEDI-2Q/exec"
 
-exclude: [vendor, docs/, sheets/, scripts/, apps-script/, data/fiaf/, migration-report.md, SANDBOX.md, Gemfile, Gemfile.lock, Rakefile, README.md, LICENSE, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md]
+exclude: [vendor, docs/, sheets/, scripts/, apps-script/, data/fiaf/, drafts/, migration-report.md, SANDBOX.md, Gemfile, Gemfile.lock, Rakefile, README.md, LICENSE, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md]
 # compress CSS output
 sass:
   style: compressed

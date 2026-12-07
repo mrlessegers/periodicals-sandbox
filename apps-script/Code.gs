@@ -6,6 +6,7 @@
  *   New issue…     adds a row to Issues, under a chosen magazine
  *   New article…   adds a row to Articles, under a chosen issue, with searchable heading pickers
  *   Import FIAF authority lists  merges the FIAF subject and corporate-name lists into the authority tabs
+ *   Import draft articles / Add ticked drafts  article lists found in Crossref, checked in a Draft articles tab
  *   Add a cataloguer key… / Cataloguer keys…  give indexers access to the forms on the website
  *
  * Deployed as a web app, the same functions also serve the Catalogue page on the website
@@ -37,6 +38,9 @@ function onOpen() {
     .addItem('Edit a record…', 'openEditForm')
     .addSeparator()
     .addItem('Import FIAF authority lists', 'importFiafAuthorities')
+    .addSeparator()
+    .addItem('Import draft articles (Crossref)', 'importDraftArticles')
+    .addItem('Add ticked drafts to Articles…', 'addTickedDrafts')
     .addSeparator()
     .addItem('Add a cataloguer key…', 'addCataloguerKey')
     .addItem('Cataloguer keys (list or revoke)…', 'manageCataloguerKeys')
@@ -254,6 +258,127 @@ function saveArticle(a) {
     });
     return { article_identifier: articleId, objectid: oid.id, added: added };
   } finally { lock.releaseLock(); }
+}
+
+/* ---------------- draft articles (from Crossref) ---------------- */
+/* drafts/crossref-articles.csv is written by the "Draft articles from Crossref" GitHub Action.
+ * Import loads new drafts into the Draft articles tab (ticks and edits already there are kept).
+ * A cataloguer checks each row, chooses its Nature 1 heading, ticks "add", and then
+ * "Add ticked drafts to Articles" turns the ticked rows into article records. */
+var DRAFT_TAB = 'Draft articles';
+var DRAFT_URL = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/drafts/crossref-articles.csv';
+var DRAFT_COLS = ['add', 'nature1_heading', 'issue_id', 'source_heading', 'pages', 'title', 'creator', 'abstract', 'link_external', 'doi', 'source'];
+
+function draftSheet_() {
+  var ss = SpreadsheetApp.getActive(), sh = ss.getSheetByName(DRAFT_TAB);
+  if (!sh) {
+    sh = ss.insertSheet(DRAFT_TAB);
+    sh.getRange(1, 1, 1, DRAFT_COLS.length).setValues([DRAFT_COLS]).setFontWeight('bold');
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+
+function importDraftArticles() {
+  var ui = SpreadsheetApp.getUi();
+  var res = UrlFetchApp.fetch(DRAFT_URL, { muteHttpExceptions: true });
+  if (res.getResponseCode() !== 200) {
+    ui.alert('No drafts yet', 'Run the "Draft articles from Crossref" action on GitHub first (Actions tab → Run workflow).', ui.ButtonSet.OK);
+    return;
+  }
+  var csv = Utilities.parseCsv(res.getContentText('UTF-8'));
+  var head = csv.shift();
+  var inArticles = {}, issuesWithArticles = {};
+  readTab_('articles').rows.forEach(function (r) {
+    issuesWithArticles[r.issue_id] = 1;
+    var m = String(r.link_external || '').match(/doi\.org\/(.+)$/); if (m) inArticles[m[1].toLowerCase()] = 1;
+  });
+  var sh = draftSheet_();
+  var values = sh.getDataRange().getValues(), headers = values.shift().map(String);
+  var have = {};
+  values.forEach(function (r) { have[String(r[headers.indexOf('doi')]).toLowerCase()] = 1; });
+  var add = [], skipped = 0;
+  csv.forEach(function (row) {
+    var o = {}; head.forEach(function (h, i) { o[h] = row[i]; });
+    var doi = String(o.doi || '').toLowerCase();
+    if (!doi || have[doi] || inArticles[doi]) return;
+    if (issuesWithArticles[o.issue_id]) { skipped++; return; }
+    have[doi] = 1;
+    add.push(headers.map(function (h) { return h === 'add' ? false : (o[h] === undefined ? '' : o[h]); }));
+  });
+  if (add.length) {
+    var start = sh.getLastRow() + 1;
+    sh.getRange(start, 2, add.length, headers.length - 1).setNumberFormat('@'); // keep "05", "1-2" as typed
+    sh.getRange(start, 1, add.length, headers.length).setValues(add);
+    sh.getRange(start, headers.indexOf('add') + 1, add.length, 1).insertCheckboxes();
+    var types = readTab_('nature1').rows.map(function (r) { return r.code + ' ' + r.label; });
+    sh.getRange(start, headers.indexOf('nature1_heading') + 1, add.length, 1)
+      .setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(types, true).setAllowInvalid(false).build());
+  }
+  ui.alert('Draft articles', add.length + ' new draft article' + (add.length === 1 ? '' : 's') + ' added to the "' + DRAFT_TAB + '" tab.' +
+    (skipped ? '\n' + skipped + ' skipped because their issue now has articles.' : '') +
+    '\n\nCheck each row against the magazine, choose its Nature 1 heading, tick "add", then use UPFI Index → Add ticked drafts to Articles.', ui.ButtonSet.OK);
+}
+
+function addTickedDrafts() {
+  var ui = SpreadsheetApp.getUi();
+  var sh = SpreadsheetApp.getActive().getSheetByName(DRAFT_TAB);
+  if (!sh) { ui.alert('There is no "' + DRAFT_TAB + '" tab yet. Use Import draft articles first.'); return; }
+  var values = sh.getDataRange().getDisplayValues(), headers = values.shift().map(String);
+  var col = function (r, h) { return String(r[headers.indexOf(h)] || '').trim(); };
+  var ticked = [], missing = 0;
+  values.forEach(function (r, i) {
+    if (col(r, 'add').toUpperCase() !== 'TRUE') return;
+    if (!col(r, 'nature1_heading') || !col(r, 'title')) { missing++; return; }
+    ticked.push({ row: i + 2, r: r });
+  });
+  if (!ticked.length) { ui.alert('No ticked drafts' + (missing ? ' with a Nature 1 heading and a title (' + missing + ' ticked rows need them)' : '') + '.'); return; }
+  var who = ui.prompt('Add ' + ticked.length + ' article' + (ticked.length === 1 ? '' : 's'), 'Indexer name for the record history (e.g. A. Mendizabal):', ui.ButtonSet.OK_CANCEL);
+  if (who.getSelectedButton() !== ui.Button.OK) return;
+  var indexer = who.getResponseText().trim();
+
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    var issues = {}; readTab_('issues').rows.forEach(function (r) { issues[r.identifier] = r; });
+    var arts = readTab_('articles'), nextNo = {}, maxObj = 0;
+    arts.rows.forEach(function (r) {
+      var m = String(r.article_identifier).match(/\.(\d+)$/); if (m) nextNo[r.issue_id] = Math.max(nextNo[r.issue_id] || 0, parseInt(m[1], 10));
+    });
+    var first = nextObjectId_(); maxObj = parseInt(first.order, 10) - 1;
+    ensureColumn_('articles', 'lcsh_subject');
+    var ash = sheet_('articles'), aheaders = ash.getRange(1, 1, 1, ash.getLastColumn()).getValues()[0].map(String);
+    var out = [], done = [], noIssue = 0;
+    ticked.forEach(function (t) {
+      var r = t.r, issue = issues[col(r, 'issue_id')];
+      if (!issue) { noIssue++; return; }
+      var n = (nextNo[issue.identifier] || 0) + 1; nextNo[issue.identifier] = n;
+      maxObj++;
+      var authors = col(r, 'creator') ? col(r, 'creator').split(/\s*;\s*/) : [];
+      var fp = (authors[0] || '').split(/\s*,\s*/);
+      var o = {
+        objectid: OBJECT_PREFIX + pad_(maxObj, 6), issue_id: issue.identifier, article_identifier: issue.identifier + '.' + pad_(n, 3),
+        source_heading: issue.source_heading, pages: col(r, 'pages'), title: col(r, 'title'), creator: authors.join('; '),
+        'creator_last name': fp[0] || '', 'creator_first name': fp.slice(1).join(', '),
+        creator_combined: fp[1] ? fp.slice(1).join(', ') + ' ' + fp[0] : (fp[0] || ''), '2nd name': authors[1] || '',
+        nature1_heading: col(r, 'nature1_heading'), abstract: col(r, 'abstract'), language: issue.language || 'eng',
+        link_external: col(r, 'link_external'), availability: issue.availability || '', copies: issue.copies || '', location: issue.location || '',
+        source: issue.source || '', type: issue.type || 'Image;StillImage', format: issue.format || 'image/jpg',
+        access_conditions: issue.access_conditions || '', rightsstatement: issue.rightsstatement || '',
+        indexing_history: today_() + ' (Created from Crossref' + (indexer ? '; ' + indexer : '') + ')', originalorder: pad_(maxObj, 7)
+      };
+      out.push(aheaders.map(function (h) { return o[h] === undefined ? '' : o[h]; }));
+      done.push(t.row);
+    });
+    if (out.length) {
+      var range = ash.getRange(ash.getLastRow() + 1, 1, out.length, aheaders.length);
+      range.setNumberFormat('@'); range.setValues(out);
+      done.sort(function (a, b) { return b - a; }).forEach(function (row) { sh.deleteRow(row); });
+    }
+  } finally { lock.releaseLock(); }
+  ui.alert('Added ' + out.length + ' article record' + (out.length === 1 ? '' : 's') + ' to Articles.' +
+    (missing ? '\n' + missing + ' ticked rows were left: they need a Nature 1 heading and a title.' : '') +
+    (noIssue ? '\n' + noIssue + ' rows were left: their issue is no longer on the Issues tab.' : '') +
+    '\nThey appear on the website after the next hourly sync.');
 }
 
 /* ---------------- FIAF authority import ---------------- */
