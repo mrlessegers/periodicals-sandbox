@@ -8,6 +8,7 @@ Called by build_site_data.py after it writes the site CSV. Writes:
 The pages only hold front matter; the layouts in _layouts/ (magazines, magazine, issue) draw them.
 """
 import collections
+import csv
 import json
 import re
 import shutil
@@ -19,6 +20,40 @@ ISSUE_DIR = ROOT / "issues"
 JSON_DIR = ROOT / "assets" / "data" / "magazines"
 HEADING_FIELDS = ["subject", "biographical_heading", "corporate_name_heading",
                   "film_description_heading", "TV_description_heading"]
+AUTHORITY_FILES = ["persons", "corporate_bodies", "films", "tv_titles", "subjects"]
+
+
+def split_multi(value):
+    return [p.strip() for p in re.split(r"\s*;\s*", value or "") if p.strip()]
+
+
+def load_use_for():
+    """heading -> non-preferred forms listed on the authority tabs, so searches find either form."""
+    out = {}
+    for name in AUTHORITY_FILES:
+        path = ROOT / "sheets" / "authorities" / f"{name}.csv"
+        if not path.exists():
+            continue
+        with open(path, encoding="utf-8-sig", newline="") as fh:
+            for row in csv.DictReader(fh):
+                forms = split_multi(row.get("use_for", ""))
+                if forms:
+                    out[row["heading"]] = forms
+    return out
+
+
+def display_heading(h):
+    return re.sub(r"\s*\((F|T) (Film|TV)\)\s*$", "", h)
+
+
+def article_terms(a, use_for):
+    """(headings to show, extra search text) for one article."""
+    shown, extra = [], []
+    for f in HEADING_FIELDS:
+        for h in split_multi(a.get(f)):
+            shown.append(display_heading(h))
+            extra.extend(use_for.get(h, []))
+    return shown, extra
 
 
 def slugify(name):
@@ -61,6 +96,7 @@ def reset(path):
 
 
 def build(periodicals, issues, articles):
+    use_for = load_use_for()
     reset(MAG_DIR)
     reset(ISSUE_DIR)
     reset(JSON_DIR)
@@ -118,17 +154,20 @@ def build(periodicals, issues, articles):
                 "availability": i.get("availability", ""),
                 "prev": {"id": prev_i["identifier"], "label": issue_label(prev_i)} if prev_i else None,
                 "next": {"id": next_i["identifier"], "label": issue_label(next_i)} if next_i else None,
-                "articles": [{"id": a["objectid"], "title": a["title"], "creator": a.get("creator", ""),
-                              "pages": a.get("pages", ""), "nature": a.get("nature1_heading", "")}
+                "articles": [dict(zip(("headings", "find"), (lambda t: (t[0], " ".join(t[1]).strip()))(article_terms(a, use_for))),
+                                  id=a["objectid"], title=a["title"], creator=a.get("creator", ""),
+                                  pages=a.get("pages", ""), nature=a.get("nature1_heading", ""),
+                                  abstract=strip_tags(a.get("abstract", "")))
                              for a in arts],
             }
             (ISSUE_DIR / f"{i['identifier']}.md").write_text(front_matter(page), encoding="utf-8")
             for a in arts:
+                shown, extra = article_terms(a, use_for)
                 search.append({
                     "id": a["objectid"], "t": strip_tags(a["title"]), "a": a.get("creator", ""),
                     "p": a.get("pages", ""), "n": a.get("nature1_heading", ""),
                     "i": i["identifier"], "l": label,
-                    "h": "; ".join(a[f] for f in HEADING_FIELDS if a.get(f)),
+                    "h": shown, "x": " ".join(extra),
                     "ab": strip_tags(a.get("abstract", "")),
                 })
         yrs = sorted({int(y) for k in years for y in re.findall(r"\d{4}", k)})

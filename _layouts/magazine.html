@@ -11,44 +11,57 @@ layout: page
 
 <form class="mb-4" role="search" onsubmit="return false;">
   <label for="magSearch" class="form-label">Search articles in {{ page.title | escape }}</label>
-  <input id="magSearch" class="form-control" type="search" placeholder="Title, author, film, person or subject" autocomplete="off">
-  <div class="form-text">All words must match. Searches titles, authors, headings and abstracts.</div>
+  <input id="magSearch" class="form-control" type="search" placeholder="Title, author, film, person, organisation or subject heading" autocomplete="off">
+  <div class="form-text">All words must match. Searches titles, authors, abstracts and the index headings (films, people, organisations, subjects). Click a heading to see every article indexed under it.</div>
 </form>
 <div id="magResults" class="mb-4"></div>
 
 <h2 class="h3">Issues</h2>
-{%- for y in page.years %}
-<h3 class="h5 mt-4">{{ y.year }}</h3>
-<div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 g-3">
-  {%- for i in y.issues %}
-  <div class="col"><a class="card h-100 text-decoration-none" href="{{ '/issues/' | append: i.id | append: '.html' | relative_url }}">
-    {%- if i.cover != "" %}<img class="card-img-top lazyload" data-src="{{ i.cover }}" alt="Cover of {{ i.label | escape }}">{% endif %}
-    <div class="card-body p-2"><div class="small fw-bold">{{ i.label | escape }}</div><div class="small text-muted">{{ i.articles }} article{% if i.articles != 1 %}s{% endif %}</div></div>
-  </a></div>
-  {%- endfor %}
+<div class="mb-3" id="yearFilter" role="group" aria-label="Filter issues by year">
+  <button type="button" class="btn btn-sm btn-primary me-1 mb-1" data-year="">All years</button>
+  {%- for y in page.years %}<button type="button" class="btn btn-sm btn-outline-primary me-1 mb-1" data-year="{{ y.year | escape }}">{{ y.year | escape }}</button>{% endfor %}
 </div>
-{%- endfor %}
+<div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 g-3 mb-4" id="issueGrid">
+  {%- for y in page.years %}{% for i in y.issues %}
+  <div class="col" data-year="{{ y.year | escape }}"><a class="card h-100 text-decoration-none" href="{{ '/issues/' | append: i.id | append: '.html' | relative_url }}">
+    {%- if i.cover != "" %}<img class="card-img-top lazyload" data-src="{{ i.cover }}" alt="Cover of {{ i.label | escape }}">{% else %}<div class="card-img-top bg-light d-flex align-items-center justify-content-center text-muted small" style="aspect-ratio:3/4">No cover</div>{% endif %}
+    <div class="card-body p-2"><span class="badge bg-secondary mb-1">{{ y.year | escape }}</span><div class="small fw-bold">{{ i.label | escape }}</div><div class="small text-muted">{{ i.articles }} article{% if i.articles != 1 %}s{% endif %}</div></div>
+  </a></div>
+  {%- endfor %}{% endfor %}
+</div>
 
 <script>
+document.querySelectorAll('#yearFilter button').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var y = btn.dataset.year;
+    document.querySelectorAll('#issueGrid > .col').forEach(function (c) { c.style.display = (!y || c.dataset.year === y) ? '' : 'none'; });
+    document.querySelectorAll('#yearFilter button').forEach(function (b) {
+      b.classList.toggle('btn-primary', b === btn); b.classList.toggle('btn-outline-primary', b !== btn);
+    });
+  });
+});
 (function () {
   var data = null, box = document.getElementById('magSearch'), out = document.getElementById('magResults');
-  var itemUrl = "{{ '/item.html' | relative_url }}?id=", issueUrl = "{{ '/issues/' | relative_url }}";
+  var itemUrl = "{{ '/item.html' | relative_url }}?id=", browseUrl = "{{ '/browse.html' | relative_url }}#", issueUrl = "{{ '/issues/' | relative_url }}";
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function run() {
     var terms = box.value.toLowerCase().split(/\s+/).filter(Boolean);
     if (!terms.length) { out.innerHTML = ''; return; }
     var hits = data.filter(function (a) {
-      var hay = (a.t + ' ' + a.a + ' ' + a.h + ' ' + a.ab + ' ' + a.n).toLowerCase();
+      var hay = (a.t + ' ' + a.a + ' ' + a.h.join(' ') + ' ' + a.x + ' ' + a.ab + ' ' + a.n).toLowerCase();
       return terms.every(function (t) { return hay.indexOf(t) > -1; });
     });
     var rows = hits.slice(0, 200).map(function (a) {
-      return '<tr><td><a href="' + itemUrl + a.id + '">' + esc(a.t) + '</a><div class="small text-muted">' + esc(a.a) + '</div></td>' +
+      var tags = a.h.map(function (h) { return '<a class="badge rounded-pill bg-light text-dark border fw-normal text-decoration-none me-1" href="' + browseUrl + encodeURIComponent(h) + '">' + esc(h) + '</a>'; }).join('');
+      return '<tr><td><a href="' + itemUrl + a.id + '">' + esc(a.t) + '</a><div class="small text-muted">' + esc(a.a) + '</div>' + (a.ab ? '<p class="small text-muted mb-1">' + esc(a.ab.length > 300 ? a.ab.slice(0, 300) + '\u2026' : a.ab) + '</p>' : '') + (tags ? '<div class="mt-1">' + tags + '</div>' : '') + '</td>' +
              '<td><a href="' + issueUrl + a.i + '.html">' + esc(a.l) + '</a></td><td>' + esc(a.p) + '</td><td>' + esc(a.n) + '</td></tr>';
     }).join('');
     out.innerHTML = '<p>' + hits.length + ' article' + (hits.length === 1 ? '' : 's') + ' found' + (hits.length > 200 ? ', showing the first 200' : '') + '.</p>' +
       (hits.length ? '<table class="table table-sm"><thead><tr><th>Article</th><th>Issue</th><th>Pages</th><th>Type</th></tr></thead><tbody>' + rows + '</tbody></table>' : '');
   }
   var timer;
+  var q0 = new URLSearchParams(location.search).get('q');
+  if (q0) { box.value = q0; setTimeout(function () { box.dispatchEvent(new Event('input')); }, 0); }
   box.addEventListener('input', function () {
     clearTimeout(timer);
     timer = setTimeout(function () {

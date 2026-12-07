@@ -27,12 +27,14 @@ layout: page
 </div>
 
 <h2 class="h4 mt-4">Articles</h2>
-<input id="issueFilter" class="form-control mb-3" type="search" placeholder="Search this issue by title, author, pages or type" aria-label="Search this issue">
+<input id="issueFilter" class="form-control mb-3" type="search" placeholder="Search this issue by title, author, heading (film, person, subject) or abstract" aria-label="Search this issue">
 <table class="table table-hover" id="issueTable">
   <thead><tr><th scope="col">Pages</th><th scope="col">Article</th><th scope="col">Author</th><th scope="col">Type</th></tr></thead>
   <tbody>
   {%- for a in page.articles %}
-    <tr><td class="text-nowrap">{{ a.pages | escape }}</td><td><a href="{{ '/item.html' | relative_url }}?id={{ a.id }}">{{ a.title }}</a></td><td>{{ a.creator | escape }}</td><td>{{ a.nature | escape }}</td></tr>
+    <tr data-find="{{ a.find | escape }}"><td class="text-nowrap">{{ a.pages | escape }}</td><td><a href="{{ '/item.html' | relative_url }}?id={{ a.id }}">{{ a.title }}</a>
+      {%- if a.abstract != "" %}<p class="small text-muted mb-1 mt-1">{{ a.abstract | escape }}</p>{% endif %}
+      {%- if a.headings.size > 0 %}<div class="mt-1">{% for h in a.headings %}<a class="badge rounded-pill bg-light text-dark border fw-normal text-decoration-none me-1" title="All articles indexed under this heading" href="{{ '/browse.html' | relative_url }}#{{ h | uri_escape }}">{{ h | escape }}</a>{% endfor %}</div>{% endif %}</td><td>{{ a.creator | escape }}</td><td>{{ a.nature | escape }}</td></tr>
   {%- endfor %}
   </tbody>
 </table>
@@ -43,14 +45,17 @@ layout: page
   <span>{% if page.next %}<a href="{{ '/issues/' | append: page.next.id | append: '.html' | relative_url }}">{{ page.next.label | escape }} &raquo;</a>{% endif %}</span>
 </nav>
 <script>
-document.getElementById('issueFilter').addEventListener('input', function () {
+var issueFilter = document.getElementById('issueFilter');
+issueFilter.addEventListener('input', function () {
   var terms = this.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
   document.querySelectorAll('#issueTable tbody tr').forEach(function (tr) {
-    var t = tr.textContent.toLowerCase();
+    var t = (tr.textContent + ' ' + (tr.dataset.find || '')).toLowerCase();
     var ok = terms.every(function (w) { return t.indexOf(w) > -1; });
     tr.style.display = ok ? '' : 'none';
     if (ok) shown++;
   });
   document.getElementById('issueNone').style.display = shown ? 'none' : '';
 });
+var q0 = new URLSearchParams(location.search).get('q');
+if (q0) { issueFilter.value = q0; issueFilter.dispatchEvent(new Event('input')); }
 </script>
