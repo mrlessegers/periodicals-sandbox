@@ -1,0 +1,15 @@
+{
+  "magazines": 166,
+  "issues": 792,
+  "articles": 11181,
+  "articles_with_headings": 311,
+  "articles_with_abstracts": 257,
+  "issues_with_covers": 792,
+  "year_from": 1975,
+  "year_to": 2023,
+  "magazines_fmt": "166",
+  "issues_fmt": "792",
+  "articles_fmt": "11,181",
+  "articles_with_headings_fmt": "311",
+  "articles_with_abstracts_fmt": "257"
+}
