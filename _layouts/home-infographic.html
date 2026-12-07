@@ -1,30 +1,95 @@
 ---
-# Default home page with boxes providing collection stats
-layout: page
+# Home page: cover-wall hero with search, collection figures, a strip of covers, and ways in.
+layout: default
 ---
-<div class="row">
-
-  <div class="col-md-8">
-
-    {% include index/description.html %}
-    {% include index/carousel.html title="Sample Items" height="300" %}
-  
+{%- assign magpage = site.pages | where: "layout", "magazines" | first -%}
+{%- assign mags = magpage.magazines -%}
+{%- assign n_issues = 0 -%}{%- assign n_articles = 0 -%}{%- assign y_min = 9999 -%}{%- assign y_max = 0 -%}{%- assign all_covers = "" | split: "" -%}
+{%- for m in mags -%}
+  {%- assign n_issues = n_issues | plus: m.issues -%}{%- assign n_articles = n_articles | plus: m.articles -%}
+  {%- if m.span != "" -%}{%- assign a = m.span | slice: 0, 4 | plus: 0 -%}{%- assign b = m.span | slice: -4, 4 | plus: 0 -%}
+    {%- if a < y_min -%}{%- assign y_min = a -%}{%- endif -%}{%- if b > y_max -%}{%- assign y_max = b -%}{%- endif -%}{%- endif -%}
+{%- endfor -%}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-wall" id="heroWall" aria-hidden="true"></div>
+  <div class="hero-shade"></div>
+  <div class="container position-relative py-5">
+    <div class="row py-lg-5">
+      <div class="col-lg-8">
+        <p class="eyebrow mb-2">{{ site.organization-name }}</p>
+        <h1 id="hero-title" class="hero-title">{{ site.title | remove: ' (SANDBOX)' }}</h1>
+        <p class="hero-lead">Reviews, interviews, essays and festival reports from the film magazines in the UP Film Institute collection, indexed article by article to FIAF standards.</p>
+        <form class="hero-search mt-4" role="search" onsubmit="window.location='{{ '/search/index.html' | relative_url }}?q='+encodeURIComponent(document.getElementById('heroQ').value);return false;">
+          <div class="input-group input-group-lg">
+            <input id="heroQ" class="form-control" type="search" placeholder="Search by film, director, critic or subject" aria-label="Search the index">
+            <button class="btn btn-warning px-4" type="submit">Search</button>
+          </div>
+        </form>
+        <div class="mt-3 d-flex flex-wrap gap-2">
+          <a class="btn btn-outline-light" href="{{ '/magazines/' | relative_url }}">Browse magazines</a>
+          <a class="btn btn-outline-light" href="{{ '/browse.html' | relative_url }}">Filter all articles</a>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="col-md-4">  
+</section>
 
-    {% include index/time.html %}
-
-    {% include index/featured-terms.html field="subject" title="Top Subjects" btn-color="primary" %}
-
-    {% include index/featured-terms.html field="location" title="Locations" btn-color="outline-secondary" %}
-
-    {% include index/objects.html %}
-
+<section class="stats-bar">
+  <div class="container">
+    <div class="row text-center g-0">
+      <div class="col-6 col-md-3 stat"><span class="stat-n">{{ mags | size }}</span><span class="stat-l">magazines</span></div>
+      <div class="col-6 col-md-3 stat"><span class="stat-n">{{ n_issues }}</span><span class="stat-l">issues</span></div>
+      <div class="col-6 col-md-3 stat"><span class="stat-n">{% assign th = n_articles | divided_by: 1000 %}{% assign rest = n_articles | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% if th > 0 %}{{ th }},{{ rest }}{% else %}{{ n_articles }}{% endif %}</span><span class="stat-l">articles indexed</span></div>
+      <div class="col-6 col-md-3 stat"><span class="stat-n">{% if y_max > 0 %}{{ y_min }}–{{ y_max }}{% endif %}</span><span class="stat-l">years covered</span></div>
+    </div>
   </div>
-  <div class="col-md-12">
+</section>
 
-    {% include index/data-download.html %}
-
+<section class="container my-5">
+  <div class="d-flex justify-content-between align-items-end mb-3">
+    <div><p class="eyebrow eyebrow-dark mb-1">From the stacks</p><h2 class="section-title mb-0">On the shelf</h2></div>
+    <a class="small fw-semibold" href="{{ '/magazines/' | relative_url }}">All {{ mags | size }} magazines &rarr;</a>
   </div>
-  
-</div>
+  <div class="cover-reel" id="coverReel"></div>
+</section>
+
+<section class="paper-band py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <p class="eyebrow eyebrow-dark mb-1">About the index</p>
+        <h2 class="section-title">A finding aid for film writing</h2>
+        <p>{{ site.description }}</p>
+        {%- assign about = site.data.config-nav | where: "stub","/about.html" | size -%}{% if about > 0 %}
+        <a class="btn btn-primary" href="{{ '/about.html' | relative_url }}">About the project</a>{% endif %}
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-sm-6"><a class="way-in" href="{{ '/magazines/' | relative_url }}"><span class="way-k">Magazines</span><span class="way-d">Every title, issue by issue, with covers and contents.</span></a></div>
+          <div class="col-sm-6"><a class="way-in" href="{{ '/browse.html' | relative_url }}"><span class="way-k">Browse &amp; filter</span><span class="way-d">Narrow by magazine, year, author, article type or heading.</span></a></div>
+          <div class="col-sm-6"><a class="way-in" href="{{ '/biographical.html' | relative_url }}"><span class="way-k">Film personalities</span><span class="way-d">Directors, actors and crew written about in the articles.</span></a></div>
+          <div class="col-sm-6"><a class="way-in" href="{{ '/titles.html' | relative_url }}"><span class="way-k">Film titles</span><span class="way-d">Films reviewed or discussed, with country, director and year.</span></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  {% include index/featured-terms.html field="subject" title="Frequent subjects" btn-color="outline-primary" %}
+</section>
+
+<script>
+(function () {
+  var mags = [{% for m in mags %}{% if m.covers.size > 0 %}{"n":{{ m.name | jsonify }},"s":{{ m.slug | jsonify }},"c":{{ m.covers | jsonify }}},{% endif %}{% endfor %}null].filter(Boolean);
+  var base = {{ '/magazines/' | relative_url | jsonify }};
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function pick(m) { return m.c[Math.floor(Math.random() * m.c.length)]; }
+  var wall = document.getElementById('heroWall'), reel = document.getElementById('coverReel');
+  shuffle(mags);
+  wall.innerHTML = mags.slice(0, 28).map(function (m) { return '<img src="' + pick(m) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'; }).join('');
+  reel.innerHTML = mags.slice(28, 40).map(function (m) {
+    return '<a class="reel-item" href="' + base + m.s + '.html"><img src="' + pick(m) + '" alt="Cover of ' + m.n.replace(/"/g, '&quot;') + '" loading="lazy" onerror="this.parentNode.style.display=\'none\'"><span>' + m.n.replace(/</g, '&lt;') + '</span></a>';
+  }).join('');
+})();
+</script>

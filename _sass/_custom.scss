@@ -1,9 +1,179 @@
-/* 
-    Put your custom SCSS here! 
-    This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
+/*
+    Film-archive theme for the UPFI Film Periodical Index.
+    Ink-black masthead with a film-strip edge, warm paper pages, crimson links,
+    Playfair Display for headings and Inter for text (both self-hosted in assets/fonts, SIL OFL).
 */
-#item-metadata dl {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 0 0.1em;
+
+/* ---------- fonts ---------- */
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/playfair-display-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/playfair-display-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/playfair-display-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 900; font-display: swap; src: url("../fonts/playfair-display-latin-900-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/inter-latin-700-normal.woff2") format("woff2"); }
+
+/* ---------- palette ---------- */
+$ink: #141210;
+$ink-2: #1f1b18;
+$paper: #faf7f1;
+$paper-2: #f1ebe0;
+$rule: #e2d9ca;
+$crimson: #8e1b1b;
+$crimson-dark: #6b1212;
+$amber: #d9a21b;
+$muted: #6d655c;
+$serif: "Playfair Display", Georgia, "Times New Roman", serif;
+
+:root {
+    --bs-body-bg: #{$paper};
+    --bs-border-color: #{$rule};
 }
+body { background: $paper; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .h1, .h2, .h3, .display-4, .card-title.h4 { font-family: $serif; font-weight: 700; letter-spacing: -.01em; color: $ink; }
+h1, .h1 { font-weight: 900; }
+h4, h5, h6, .h4, .h5, .h6 { font-weight: 700; color: $ink; }
+.lead { color: $muted; font-size: 1.1rem; }
+a { color: $crimson; transition: color .15s; }
+a:hover { color: $crimson-dark; }
+.text-muted { color: $muted !important; }
+::selection { background: rgba($amber, .35); }
+main > .container, main > .container-fluid { padding-top: .5rem; }
+
+/* ---------- film strip (sprocket holes) ---------- */
+.filmstrip {
+    flex-shrink: 0;
+    height: 18px;
+    background-color: $ink;
+    background-image: radial-gradient(ellipse 5px 3.5px at center, $paper-2 98%, transparent 100%);
+    background-size: 22px 18px;
+    background-repeat: repeat-x;
+    background-position: 4px center;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+}
+
+/* ---------- masthead + nav ---------- */
+.masthead { background: $ink; color: #fff; }
+.masthead-mark { color: $amber; display: inline-flex; transition: transform .6s; }
+.masthead-mark:hover { color: $amber; transform: rotate(60deg); }
+.masthead-org { text-transform: uppercase; letter-spacing: .18em; font-size: .7rem; color: rgba(#fff, .6); font-weight: 600; }
+.masthead-title { font-family: $serif; font-weight: 900; font-size: clamp(1.35rem, 2.6vw, 2.1rem); color: #fff; line-height: 1.15; }
+.masthead-title:hover { color: $amber; }
+.sandbox-badge { background: transparent; border: 1px solid $amber; color: $amber; font-family: "Inter", sans-serif; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; font-size: .6rem; }
+.masthead-logo { max-height: 56px; }
+
+.site-nav { background: $ink-2; border-top: 1px solid rgba(#fff, .08); padding-top: .25rem; padding-bottom: .25rem; }
+.site-nav .nav-link { color: rgba(#fff, .78) !important; font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; padding: .6rem .9rem !important; position: relative; }
+.site-nav .nav-link:hover, .site-nav .nav-link:focus { color: #fff !important; }
+.site-nav .nav-link.active { color: #fff !important; }
+.site-nav .nav-link.active::after { content: ""; position: absolute; left: .9rem; right: .9rem; bottom: .2rem; height: 2px; background: $amber; }
+.site-nav .dropdown-menu { background: $ink-2; border: 1px solid rgba(#fff, .1); border-radius: 0; }
+.site-nav .dropdown-item { color: rgba(#fff, .85); font-size: .9rem; }
+.site-nav .dropdown-item:hover, .site-nav .dropdown-item.active { background: $crimson; color: #fff; }
+.site-nav #site-search { background: rgba(#fff, .08); border-color: rgba(#fff, .15); color: #fff; font-size: .9rem; min-width: 14rem; }
+.site-nav #site-search::placeholder { color: rgba(#fff, .5); }
+.site-nav #site-search:focus { background: rgba(#fff, .14); box-shadow: none; border-color: $amber; }
+
+/* ---------- buttons, badges, cards, forms ---------- */
+.btn { border-radius: 2px; font-weight: 600; }
+.btn-warning { color: $ink; }
+.btn-warning:hover { color: $ink; }
+.btn-outline-light:hover { color: $ink; }
+.btn-outline-secondary { color: #4a443e; border-color: #cfc5b5; }
+.btn-outline-secondary:hover { background: $ink; border-color: $ink; color: #fff; }
+.btn-secondary { background: $ink-2; border-color: $ink-2; }
+.btn-light { background: $paper-2; border-color: $rule; }
+.badge.bg-primary { background: $crimson !important; }
+.badge.bg-secondary { background: #5c554d !important; }
+.badge.bg-dark { background: $ink !important; }
+.badge.bg-light { background: $paper-2 !important; color: $ink !important; border: 1px solid $rule; }
+.card { border-color: $rule; border-radius: 2px; background: #fff; }
+.card-header { background: $paper-2; border-color: $rule; }
+.form-control, .form-select, .input-group-text { border-radius: 2px; border-color: #d6ccbc; }
+.form-control:focus, .form-select:focus { border-color: $crimson; box-shadow: 0 0 0 .2rem rgba($crimson, .15); }
+.form-check-input:checked { background-color: $crimson; border-color: $crimson; }
+.pagination .page-link { color: $crimson; border-color: $rule; border-radius: 0 !important; }
+.pagination .page-item.active .page-link { background: $crimson; border-color: $crimson; color: #fff; }
+.table { --bs-table-bg: transparent; }
+.table > thead { border-bottom: 2px solid $ink; }
+.table-hover > tbody > tr:hover > * { background: rgba($amber, .08); }
+.breadcrumb { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
+.breadcrumb-item.active { color: $muted; }
+hr { border-color: $rule; opacity: 1; }
+#scroll-to-top { background: $crimson; }
+
+/* ---------- home ---------- */
+.eyebrow { text-transform: uppercase; letter-spacing: .2em; font-size: .72rem; font-weight: 700; color: $amber; }
+.eyebrow-dark { color: $crimson; }
+.section-title { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.hero { position: relative; background: $ink; color: #fff; overflow: hidden; min-height: 30rem; }
+.hero-wall { position: absolute; inset: -2rem; display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; transform: rotate(-4deg) scale(1.08); opacity: .55; filter: grayscale(.35) contrast(1.05); }
+.hero-wall img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba($ink, .97) 0%, rgba($ink, .88) 45%, rgba($ink, .35) 100%); }
+.hero-title { color: #fff; font-size: clamp(2.2rem, 5vw, 3.9rem); line-height: 1.05; font-weight: 900; }
+.hero-lead { color: rgba(#fff, .82); font-size: 1.15rem; max-width: 40rem; margin-top: 1rem; }
+.hero-search .form-control { border: 0; }
+@media (max-width: 767px) { .hero-wall { grid-template-columns: repeat(4, 1fr); } .hero-shade { background: rgba($ink, .88); } }
+
+.stats-bar { background: $crimson; color: #fff; }
+.stats-bar .stat { padding: 1.4rem .5rem; border-left: 1px solid rgba(#fff, .18); }
+.stats-bar .stat:first-child { border-left: 0; }
+.stat-n { display: block; font-family: $serif; font-weight: 900; font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1; }
+.stat-l { display: block; text-transform: uppercase; letter-spacing: .14em; font-size: .7rem; font-weight: 600; color: rgba(#fff, .8); margin-top: .4rem; }
+
+.cover-reel { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(150px, 1fr); gap: 1rem; overflow-x: auto; padding: 1rem; background: $ink; scroll-snap-type: x mandatory;
+    border-top: 18px solid transparent; border-bottom: 18px solid transparent;
+    border-image: radial-gradient(ellipse 5px 3.5px at center, $paper-2 98%, $ink 100%) 18 0 / 18px 0 round; }
+.reel-item { scroll-snap-align: start; color: rgba(#fff, .85); font-size: .8rem; font-weight: 600; text-decoration: none; }
+.reel-item img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; margin-bottom: .45rem; transition: transform .2s, box-shadow .2s; }
+.reel-item:hover { color: $amber; }
+.reel-item:hover img { transform: translateY(-4px); box-shadow: 0 .6rem 1.2rem rgba(0, 0, 0, .5); }
+
+.paper-band { background: $paper-2; border-top: 1px solid $rule; border-bottom: 1px solid $rule; }
+.way-in { display: block; height: 100%; background: #fff; border: 1px solid $rule; border-left: 4px solid $crimson; padding: 1.1rem 1.2rem; color: $ink; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.way-in:hover { color: $ink; transform: translateY(-2px); box-shadow: 0 .5rem 1rem rgba($ink, .08); }
+.way-k { display: block; font-family: $serif; font-weight: 700; font-size: 1.25rem; }
+.way-d { display: block; color: $muted; font-size: .92rem; margin-top: .2rem; }
+
+/* ---------- magazines, magazine, issue, browse pages ---------- */
+.mag-card { border: 0; background: transparent; }
+.mag-card .cover-wrap { box-shadow: 0 .25rem .6rem rgba($ink, .18); }
+.mag-card:hover { box-shadow: none !important; }
+.mag-card:hover .cover-wrap { box-shadow: 0 .8rem 1.4rem rgba($ink, .28); transform: translateY(-3px); }
+.mag-card .cover-wrap { transition: transform .2s, box-shadow .2s; }
+.mag-card .card-body { padding-left: 0 !important; padding-right: 0 !important; }
+.mag-card .fw-bold { font-family: $serif; font-size: 1rem; }
+#issueGrid .card, .issue-card { border: 0; background: transparent; }
+#issueGrid .card-img-top { box-shadow: 0 .25rem .6rem rgba($ink, .18); }
+#facetSidebar { background: #fff; border: 1px solid $rule; padding: 1rem; }
+#facetSidebar .facet-head { font-family: $serif; font-size: 1.05rem; }
+.result-thumb { box-shadow: 0 .15rem .4rem rgba($ink, .2); }
+.result .fw-bold { font-family: $serif; font-size: 1.15rem; }
+.result .tag { border-color: #d6ccbc; color: #4a443e; }
+.result .tag:hover { background: $crimson; border-color: $crimson; color: #fff; }
+#activeFilters .btn { background: $ink; border-color: $ink; }
+
+/* ---------- item page ---------- */
+#item-metadata dl { display: grid; grid-template-columns: 1fr 2fr; gap: 0 0.1em; }
+#item-metadata dt { color: $muted; font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; padding-top: .55rem; border-top: 1px solid $rule; }
+#item-metadata dd { padding-top: .5rem; border-top: 1px solid $rule; margin-bottom: 0; padding-bottom: .5rem; }
+
+/* ---------- footer ---------- */
+.site-footer { background: $ink; color: rgba(#fff, .72); }
+.site-footer a { color: #fff; }
+.site-footer a:hover { color: $amber; }
+.footer-title { font-size: 1.5rem; }
+.footer-title a { color: #fff; }
+.footer-head { font-family: "Inter", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; font-weight: 700; color: $amber; margin-bottom: .9rem; }
+.footer-text { font-size: .9rem; color: rgba(#fff, .7); }
+.footer-links li { margin-bottom: .35rem; font-size: .92rem; }
+.footer-links a { color: rgba(#fff, .85); }
+.footer-base { border-top: 1px solid rgba(#fff, .1); font-size: .8rem; color: rgba(#fff, .55); }
+.footer-base a { color: rgba(#fff, .8); }
+
+/* ---------- small overrides ---------- */
+.btn-link { color: $crimson; }
+.btn-link:hover { color: $crimson-dark; }
+.bg-light { background-color: $paper-2 !important; }
+.breadcrumb.bg-light, nav .breadcrumb { background-color: transparent !important; padding-left: 0 !important; }

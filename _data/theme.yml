@@ -91,13 +91,13 @@ navbar-background: bg-dark
 # BOOTSWATCH THEMES
 # You can replace the standard Bootstrap theme with a Bootswatch (https://github.com/thomaspark/bootswatch) option
 # Enter one of the following options below: cerulean; cosmo; cyborg; darkly; flatly; journal; litera; lumen; lux; materia; minty; pulse; sandstone; simplex; sketchy; slate; solar; spacelab; superhero; united; yeti 
-bootswatch: journal # leave blank or comment out for plain bootstrap
+bootswatch: # none: the site uses its own film-archive theme (_sass/_custom.scss) on plain Bootstrap
 
 # THEME FONTS
-base-font-size: 1.2em
-text-color: "#191919"
-link-color: "#0d6efd"
-base-font-family: # comment out for bootstrap defaults. e.g. Roboto
+base-font-size: 1.05em
+text-color: "#1f1c19"
+link-color: "#8e1b1b"
+base-font-family: '"Inter", system-ui, -apple-system, "Segoe UI", sans-serif'
 font-cdn: # add font stylesheet, e.g. <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
 
 # THEME ICONS [optional!]
