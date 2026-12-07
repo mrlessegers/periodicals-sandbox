@@ -60,6 +60,20 @@
   .preview td { padding: 4px 8px; border-bottom: 1px solid var(--rule); }
   .preview td div + div { margin-top: 2px; }
   .loading { padding: 40px; text-align: center; color: var(--muted); }
+  /* outside lookups (Library of Congress, Wikidata) */
+  .opt.ext { color: var(--blue); font-weight: 600; }
+  .extpanel { display: none; margin-top: 6px; border: 1px solid #c9d6df; background: #f6f9fb; }
+  .extpanel.open { display: block; }
+  .extpanel .xh { display: flex; align-items: center; gap: 8px; padding: 6px 10px; font-size: 12px; color: var(--blue); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; border-bottom: 1px solid #dde6ec; }
+  .extpanel .xh button { margin-left: auto; border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 16px; }
+  .extpanel .xr { padding: 7px 10px; border-bottom: 1px solid #e6edf1; cursor: pointer; }
+  .extpanel .xr:hover { background: #fff; }
+  .extpanel .xr .h { font-weight: 600; }
+  .extpanel .xr .src { color: var(--muted); font-size: 12px; }
+  .extpanel .xr .src a { color: var(--blue); }
+  .extpanel .xr.flag .h::after { content: " check country code"; font-size: 10px; text-transform: uppercase; background: var(--amber); color: var(--ink); padding: 0 4px; margin-left: 6px; font-weight: 700; }
+  .extpanel .xmsg { padding: 8px 10px; color: var(--muted); font-size: 12.5px; }
+  .newform .src { font-size: 12px; color: var(--blue); margin-bottom: 6px; }
   /* edit mode */
   .editbar { display: flex; align-items: center; gap: 10px; background: #fff8e6; border: 1px solid #ecd9a6; padding: 8px 12px; margin-bottom: 12px; font-size: 13px; }
   .editbar b { color: var(--ink); }
@@ -98,6 +112,7 @@
 <script>
 var MODE = '<?= mode ?>';
 var EDIT = null;        // key of the record being edited (null when adding)
+var PENDING = {};       // source notes for headings taken from LoC / Wikidata
 var D = null;           // data from the sheet
 var STATE = { authors: [], persons: [], corporate: [], films: [], tv: [], subjects: [], nature2: [], newHeadings: [] };
 var LABELS = { persons: 'Biographical heading', corporate: 'Corporate name heading', films: 'Film description heading', tv: 'TV description heading', subjects: 'Subject heading' };
@@ -188,7 +203,7 @@ function row(label, body, cls, help) { return '<tr' + (cls ? ' class="' + cls + 
 function pickerHtml(kind, placeholder) {
   return '<div class="picker" data-kind="' + kind + '"><div class="chips" id="chips_' + kind + '"></div>' +
     '<input type="search" id="q_' + kind + '" placeholder="' + esc(placeholder) + '" autocomplete="off"><div class="drop" id="drop_' + kind + '"></div>' +
-    '<div class="newform" id="new_' + kind + '"></div></div>';
+    '<div class="extpanel" id="ext_' + kind + '"></div><div class="newform" id="new_' + kind + '"></div></div>';
 }
 function renderArticle() {
   var mags = D.periodicals.filter(function (p) { return D.issues.some(function (i) { return i.mag === p.name; }); }).map(function (p) { return p.name; });
@@ -233,6 +248,7 @@ function renderArticle() {
     this.value = ''; drawChips('nature2'); preview();
   });
   ['a_pages', 'a_title', 'a_abstract', 'a_n1'].forEach(function (id) { $(id).addEventListener('input', preview); $(id).addEventListener('change', preview); });
+  if (!$('fiafCountries')) { var dl = document.createElement('datalist'); dl.id = 'fiafCountries'; dl.innerHTML = D.countries.map(function (c) { return '<option value="' + esc(c[0]) + '">' + esc(c[1]) + '</option>'; }).join(''); document.body.appendChild(dl); }
   ['authors', 'persons', 'corporate', 'films', 'tv', 'subjects'].forEach(setupPicker);
   preview();
 }
@@ -280,6 +296,8 @@ function setupPicker(kind) {
         (x.e.note ? '<div class="bt">' + esc(x.e.note) + '</div>' : '') + '</div>';
     }).join('');
     if (!items.length) html = '<div class="opt bt" style="cursor:default">No heading matches “' + esc(q) + '”.</div>';
+    if (kind === 'persons' || kind === 'corporate') html += '<div class="opt ext" data-ext="1">Search the Library of Congress name authorities for “' + esc(q) + '”</div>';
+    if (kind === 'films' || kind === 'tv') html += '<div class="opt ext" data-ext="1">Search Wikidata for the ' + (kind === 'tv' ? 'TV title' : 'film') + ' “' + esc(q) + '”</div>';
     html += '<div class="opt add" data-add="1">+ ' + (kind === 'subjects' || kind === 'corporate' ? 'Propose a new heading' : 'Add a new ' + { authors: 'author', persons: 'person', films: 'film', tv: 'TV title' }[kind]) + ' “' + esc(q) + '”</div>';
     drop.innerHTML = html; drop.classList.add('open'); active = -1;
   }
@@ -287,7 +305,7 @@ function setupPicker(kind) {
   input.addEventListener('focus', draw);
   input.addEventListener('blur', function () { setTimeout(close, 180); });
   input.addEventListener('keydown', function (ev) {
-    var opts = drop.querySelectorAll('.opt[data-i], .opt[data-add]');
+    var opts = drop.querySelectorAll('.opt[data-i], .opt[data-ext], .opt[data-add]');
     if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
       ev.preventDefault(); active = Math.max(0, Math.min(opts.length - 1, active + (ev.key === 'ArrowDown' ? 1 : -1)));
       opts.forEach(function (o, i) { o.classList.toggle('active', i === active); }); if (opts[active]) opts[active].scrollIntoView({ block: 'nearest' });
@@ -296,6 +314,7 @@ function setupPicker(kind) {
   });
   drop.addEventListener('mousedown', function (ev) { var o = ev.target.closest('.opt'); if (o) { ev.preventDefault(); choose(o); } });
   function choose(o) {
+    if (o.dataset.ext) { lookupExternal(kind, input.value.trim()); close(); return; }
     if (o.dataset.add) { openNew(kind, input.value.trim()); close(); return; }
     var x = items[+o.dataset.i]; if (!x) return;
     addHeading(kind, x.e.h, false);
@@ -329,25 +348,28 @@ document.addEventListener('click', function (ev) {
 });
 
 /* forms for headings that are not on the authority lists yet */
-function openNew(kind, q) {
+function openNew(kind, q, pre) {
   var box = $('new_' + kind), html;
+  pre = pre || {}; if (!pre.note) delete PENDING[kind];
   if (kind === 'authors' || kind === 'persons') {
     var p = q.split(/\s*,\s*/);
-    var guessLast = p.length > 1 ? p[0] : q.split(' ').slice(-1)[0], guessFirst = p.length > 1 ? p[1] : q.split(' ').slice(0, -1).join(' ');
+    var guessLast = pre.last || (p.length > 1 ? p[0] : q.split(' ').slice(-1)[0]), guessFirst = pre.last ? (pre.first || '') : (p.length > 1 ? p[1] : q.split(' ').slice(0, -1).join(' '));
     html = '<div class="row"><input type="text" id="nl_' + kind + '" placeholder="Surname" value="' + esc(guessLast) + '"><input type="text" id="nf_' + kind + '" placeholder="Forename(s)" value="' + esc(guessFirst) + '"></div>' +
       '<div class="hint">' + (kind === 'persons' ? 'Saved as SURNAME, FORENAME (F Film) and added to Persons for checking.' : 'Saved as Surname, Forename.') + '</div>';
   } else if (kind === 'films' || kind === 'tv') {
-    html = '<div class="row"><input type="text" id="nt_' + kind + '" placeholder="Original or English title" value="' + esc(q) + '"></div>' +
-      '<div class="row"><select id="nc_' + kind + '">' + opts(countryOpts(), '', 'Country…') + '</select><input type="text" id="nd_' + kind + '" placeholder="Director"><input type="text" id="ny_' + kind + '" class="narrow" placeholder="Year" maxlength="9"></div>' +
+    html = '<div class="row"><input type="text" id="nt_' + kind + '" placeholder="Original or English title" value="' + esc(pre.title || q) + '"></div>' +
+      '<div class="row"><input type="text" id="nc_' + kind + '" class="narrow" list="fiafCountries" placeholder="Country, e.g. PH or AG/SP" value="' + esc(pre.country || '') + '"><input type="text" id="nd_' + kind + '" placeholder="Director(s)" value="' + esc(pre.director || '') + '"><input type="text" id="ny_' + kind + '" class="narrow" placeholder="Year" maxlength="9" value="' + esc(pre.year || '') + '"></div>' +
+      (pre.countryHint ? '<div class="hint">' + pre.countryHint + '</div>' : '') +
       '<div class="hint">Saved as TITLE (CC, Director, Year), e.g. CAPE FEAR (US, Martin Scorsese, 1991), and added to ' + (kind === 'tv' ? 'TV titles' : 'Films') + ' for checking.</div>';
   } else {
-    html = '<div class="row"><input type="text" id="nh_' + kind + '" value="' + esc(q.toUpperCase()) + '"></div><div class="hint">Not on the FIAF list. It will be added to ' + (kind === 'subjects' ? 'Subjects' : 'Corporate bodies') + ' marked “to be checked”. Check spelling and form against the FIAF list first.</div>';
+    html = '<div class="row"><input type="text" id="nh_' + kind + '" value="' + esc(pre.heading || q.toUpperCase()) + '"></div><div class="hint">Not on the FIAF list. It will be added to ' + (kind === 'subjects' ? 'Subjects' : 'Corporate bodies') + ' marked “to be checked”. Check spelling and form against the FIAF list first.</div>';
   }
+  if (pre.note) html = '<div class="src">From ' + esc(pre.note) + '. Check the form against FIAF practice before adding.</div>' + html;
   box.innerHTML = html + '<div class="row" style="margin-top:6px"><span></span><button type="button" class="btn ghost" onclick="cancelNew(\'' + kind + '\')">Cancel</button><button type="button" class="btn" onclick="confirmNew(\'' + kind + '\')">Add heading</button></div>';
   box.classList.add('open');
   var first = box.querySelector('input'); if (first) first.focus();
 }
-function cancelNew(kind) { $('new_' + kind).classList.remove('open'); }
+function cancelNew(kind) { $('new_' + kind).classList.remove('open'); delete PENDING[kind]; }
 function confirmNew(kind) {
   var h;
   if (kind === 'authors' || kind === 'persons') {
@@ -355,13 +377,16 @@ function confirmNew(kind) {
     if (!l) { msg('Enter a surname.', 'err'); return; }
     h = kind === 'persons' ? (l + (f ? ', ' + f : '')).toUpperCase() + ' (F Film)' : l + (f ? ', ' + f : '');
   } else if (kind === 'films' || kind === 'tv') {
-    var t = $('nt_' + kind).value.trim().toUpperCase(), c = $('nc_' + kind).value, d = $('nd_' + kind).value.trim(), y = $('ny_' + kind).value.trim();
+    var t = $('nt_' + kind).value.trim().toUpperCase(), c = $('nc_' + kind).value.trim().toUpperCase().replace(/\s+/g, ''), d = $('nd_' + kind).value.trim(), y = $('ny_' + kind).value.trim();
     if (!t || !c || !y) { msg('A film heading needs a title, a country and a year.', 'err'); return; }
+    var bad = c.split('/').filter(function (x) { return !D.countries.some(function (k) { return k[0] === x; }); });
+    if (bad.length) { msg('Not a FIAF country code: ' + bad.join(', ') + '. Pick from the list (e.g. US, JA, HK); join several with /.', 'err'); return; }
     h = t + ' (' + [c, d, y].filter(Boolean).join(', ') + ')';
   } else {
     h = $('nh_' + kind).value.trim().toUpperCase() + (kind === 'corporate' ? ' (F Film)' : '');
   }
   addHeading(kind, h, kind !== 'authors');
+  if (PENDING[kind]) STATE.newHeadings.forEach(function (n) { if (n.tab === kind && n.heading === h) n.note = PENDING[kind]; });
   $('q_' + kind).value = ''; cancelNew(kind); msg('');
 }
 
@@ -385,6 +410,76 @@ function preview() {
     ['Subject heading', lines(STATE.subjects)]
   ];
   $('a_preview').innerHTML = rows.map(function (r) { return '<tr><th>' + r[0] + '</th><td>' + r[1] + '</td></tr>'; }).join('');
+}
+
+/* ---------------- outside lookups: Library of Congress names, Wikidata films ---------------- */
+/* LoC "Brocka, Lino, 1939-1991" -> { last: "Brocka", first: "Lino" } (dates and fuller forms dropped) */
+function locPerson(label) {
+  var parts = label.replace(/\s*\([^)]*\)/g, '').split(/\s*,\s*/).filter(function (x) { return x && !/\d/.test(x) && !/^(active|approximately|ca\.?)$/i.test(x); });
+  return { last: parts[0] || label, first: parts.slice(1).join(', ') };
+}
+/* LoC "Regal Films (Firm)" -> "REGAL FILMS" */
+function locCorporate(label) { return label.replace(/\s*\((Firm|Organization|Company)\)\s*$/i, '').replace(/\s+/g, ' ').trim().toUpperCase(); }
+var COUNTRY_ALIASES = { 'united states': 'US', 'united states of america': 'US', 'south korea': 'KO', 'north korea': 'KN', 'soviet union': 'UR',
+  'myanmar': 'BR', 'west germany': 'GW', 'east germany': 'GE', 'czechia': 'CZ', 'kingdom of the netherlands': 'NE' };
+function fiafCountry(name, year) {
+  var n = String(name || '').toLowerCase().trim();
+  if (n === 'germany') { var g = D.countries.filter(function (c) { return c[0] === (year && +year < 1990 ? 'GW' : 'GG'); })[0]; if (g) return g[0]; }
+  if (COUNTRY_ALIASES[n] && D.countries.some(function (c) { return c[0] === COUNTRY_ALIASES[n]; })) return COUNTRY_ALIASES[n];
+  var hit = D.countries.filter(function (c) { return c[1].toLowerCase() === n; })[0];
+  return hit ? hit[0] : '';
+}
+function joinNames(list) { return list.length < 3 ? list.join(' and ') : list.slice(0, -1).join(', ') + ' and ' + list[list.length - 1]; }
+function lookupExternal(kind, q) {
+  var panel = $('ext_' + kind), isLoc = kind === 'persons' || kind === 'corporate';
+  var title = isLoc ? 'Library of Congress name authorities' : 'Wikidata';
+  function head() { return '<div class="xh">' + title + ' · “' + esc(q) + '”<button type="button" title="Close" onclick="$(\'ext_' + kind + '\').classList.remove(\'open\')">&times;</button></div>'; }
+  panel.innerHTML = head() + '<div class="xmsg">Searching…</div>'; panel.classList.add('open');
+  var fail = function (e) { panel.innerHTML = head() + '<div class="xmsg">' + esc(e.message) + '</div>'; };
+  if (isLoc) {
+    google.script.run.withSuccessHandler(function (hits) {
+      if (!hits.length) { panel.innerHTML = head() + '<div class="xmsg">No Library of Congress name matches. Try the surname only, or add the heading by hand.</div>'; return; }
+      panel.innerHTML = head() + hits.map(function (h, i) {
+        var f = kind === 'persons' ? locPerson(h.label) : null;
+        var fiaf = kind === 'persons' ? (f.last + (f.first ? ', ' + f.first : '')).toUpperCase() + ' (F Film)' : locCorporate(h.label) + ' (F Film)';
+        return '<div class="xr" data-i="' + i + '"><div class="h">' + esc(fiaf) + '</div><div class="src">LoC: ' + esc(h.label) +
+          (h.uri ? ' · <a href="' + esc(h.uri) + '" target="_blank" rel="noopener">view record</a>' : '') + '</div></div>';
+      }).join('');
+      panel.querySelectorAll('.xr').forEach(function (r) {
+        r.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') return;
+          var h = hits[+r.dataset.i], note = 'Library of Congress: ' + h.label + (h.uri ? ' <' + h.uri + '>' : '');
+          PENDING[kind] = note; panel.classList.remove('open');
+          openNew(kind, q, kind === 'persons' ? Object.assign({ note: 'Library of Congress “' + h.label + '”' }, locPerson(h.label)) : { note: 'Library of Congress “' + h.label + '”', heading: locCorporate(h.label) });
+          PENDING[kind] = note;
+        });
+      });
+    }).withFailureHandler(fail).lookupLoc({ q: q, type: kind });
+  } else {
+    google.script.run.withSuccessHandler(function (hits) {
+      if (!hits.length) { panel.innerHTML = head() + '<div class="xmsg">No film of that title on Wikidata. Check the spelling, try the original title, or add the heading by hand.</div>'; return; }
+      var rows = hits.map(function (h) {
+        var codes = h.countries.map(function (c) { return fiafCountry(c, h.year); });
+        var ok = codes.length && codes.every(Boolean);
+        return { h: h, codes: codes, ok: ok, heading: (h.label || h.orig || '').toUpperCase() + ' (' + [codes.filter(Boolean).join('/') || '??', joinNames(h.directors), h.year].filter(Boolean).join(', ') + ')' };
+      });
+      panel.innerHTML = head() + rows.map(function (r, i) {
+        return '<div class="xr' + (r.ok ? '' : ' flag') + '" data-i="' + i + '"><div class="h">' + esc(r.heading) + '</div><div class="src">Wikidata ' + esc(r.h.qid) +
+          (r.h.orig && r.h.orig !== r.h.label ? ' · original title: ' + esc(r.h.orig) : '') + (r.h.countries.length ? ' · ' + esc(r.h.countries.join(', ')) : '') +
+          ' · <a href="https://www.wikidata.org/wiki/' + esc(r.h.qid) + '" target="_blank" rel="noopener">view</a></div></div>';
+      }).join('');
+      panel.querySelectorAll('.xr').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') return;
+          var r = rows[+el.dataset.i], h = r.h;
+          var hint = r.ok ? '' : 'Wikidata lists ' + esc(h.countries.join(', ') || 'no country') + '. Enter the FIAF code(s) yourself.';
+          panel.classList.remove('open');
+          openNew(kind, q, { note: 'Wikidata ' + h.qid, title: (h.label || h.orig || '').toUpperCase(), country: r.codes.filter(Boolean).join('/'), director: joinNames(h.directors), year: h.year || '', countryHint: hint });
+          PENDING[kind] = 'Wikidata ' + h.qid + ' <https://www.wikidata.org/wiki/' + h.qid + '>';
+        });
+      });
+    }).withFailureHandler(fail).lookupFilms({ q: q, tv: kind === 'tv' });
+  }
 }
 
 /* ---------------- covers ---------------- */
