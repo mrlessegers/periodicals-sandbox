@@ -1,0 +1,69 @@
+"""Build the site's metadata CSV from the sheet tabs.
+
+Reads sheets/periodicals.csv, sheets/issues.csv and sheets/articles.csv (the tabs indexers
+edit, exported from Google Sheets) and writes _data/upfifilmperiodical-index.csv, the single
+file CollectionBuilder reads. Issue-level facts (periodical, publisher, year, volume, number,
+month) are copied onto each article so articles can be browsed and filtered by them.
+
+Usage:  python3 scripts/build_site_data.py
+"""
+import csv
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SHEETS = ROOT / "sheets"
+OUT = ROOT / "_data" / "upfifilmperiodical-index.csv"
+
+SITE_COLS = [
+    "objectid", "originalorder", "filename", "youtubeid", "vimeoid", "identifier", "record_level",
+    "source", "periodical_name", "periodical_type", "volume", "month", "issue_number", "date",
+    "contents", "article_identifier", "source_heading", "title", "creator", "creator_last name",
+    "creator_first name", "creator_combined", "2nd name", "publisher", "pages", "nature1_heading",
+    "nature2_heading", "abstract", "language", "biographical_heading", "corporate_name_heading",
+    "film_description_heading", "TV_description_heading", "subject", "indexing_history", "link",
+    "type", "format", "availability", "copies", "link_external", "access_conditions",
+    "rightsstatement", "location", "citation",
+]
+INHERITED = ["periodical_name", "periodical_type", "publisher", "volume", "issue_number", "month", "date"]
+
+
+def read(name):
+    with open(SHEETS / name, encoding="utf-8-sig", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def main():
+    periodicals = {p["periodical_name"]: p for p in read("periodicals.csv")}
+    issues = read("issues.csv")
+    articles = read("articles.csv")
+    by_id = {}
+    for i in issues:
+        p = periodicals.get(i["periodical_name"], {})
+        i["record_level"] = "Issue Record"
+        i["periodical_type"] = p.get("periodical_type", "")
+        i["publisher"] = i.get("publisher") or p.get("publisher", "")
+        by_id[i["identifier"]] = i
+
+    out = []
+    for i in issues:
+        out.append(i)
+        kids = [a for a in articles if a["issue_id"] == i["identifier"]]
+        for a in kids:
+            a["record_level"] = "Article Record"
+            for f in INHERITED:
+                if not a.get(f):
+                    a[f] = i.get(f, "")
+            out.append(a)
+    orphans = [a for a in articles if a["issue_id"] not in by_id]
+    if orphans:
+        raise SystemExit(f"{len(orphans)} articles point at an issue that does not exist, e.g. {orphans[0]['objectid']}")
+
+    with open(OUT, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=SITE_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(out)
+    print(f"wrote {len(out)} records ({len(issues)} issues, {len(articles)} articles) to {OUT.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

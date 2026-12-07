@@ -1,0 +1,34 @@
+# UPFI Periodical Index – sandbox
+
+Test bed for the redesign of the [UPFI Film Periodical Index](https://github.com/upfifilmarchives/periodicals).
+Nothing here touches the live site.
+
+## How the data is organised
+
+The index is kept as separate tabs, one CSV per tab. These mirror the Google Sheets workbook indexers will use:
+
+| Tab | File | One row per |
+| --- | --- | --- |
+| Periodicals | `sheets/periodicals.csv` | journal title |
+| Issues | `sheets/issues.csv` | issue (links to a periodical by name) |
+| Articles | `sheets/articles.csv` | article (links to its issue by `issue_id`) |
+| Countries, Nature 1, Nature 2 | `sheets/authorities/` | FIAF code |
+| Persons, corporate bodies, films, TV titles, subjects | `sheets/authorities/` | approved heading (`use_for` holds non-preferred forms) |
+
+Year, periodical, publisher, volume, number and month are entered once on the issue and copied onto every article when the site is built.
+
+## Scripts
+
+- `python3 scripts/build_site_data.py` builds `_data/upfifilmperiodical-index.csv`, the file the site reads.
+- `python3 scripts/validate.py` checks the tabs against the FIAF P.I.P. rules. Errors block publishing; warnings are a to-do list.
+- `python3 scripts/migrate_legacy.py LEGACY_CSV FIAF_COUNTRIES_CSV` was the one-time conversion from the live site's single CSV. What it changed, and what still needs a person, is in `migration-report.md`.
+
+The **Validate index** GitHub Action runs the check on every change to `sheets/` or `scripts/`.
+
+## UPFI local rules (deliberate departures from FIAF)
+
+- Each short review (Nature 1 `S`) is indexed as its own entry, rather than grouping up to six.
+
+## Images
+
+Cover scans are not copied here; image links point at the live site's copies so this repository stays small.
