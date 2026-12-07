@@ -14,6 +14,7 @@ In both places the records are written to the Google Sheet, and the hourly *Sync
 | New magazine… | Adds a row to **Periodicals**. Warns when a similar title is already there. |
 | New issue… | Adds a row to **Issues** under a chosen magazine. Fills the next `UPFI-TCC-PER-NNNNN` identifier and `objectid`, builds the source heading (e.g. *Asian Trash Cinema, Vol. 2, no. 3 (March 1995)*), and copies holdings (collection, location, access, rights) from the magazine's latest issue. |
 | New article… | Adds a row to **Articles** under a chosen issue, laid out like the FIAF/iScientia record: Source, Page, Author, Title, Nature 1 and 2, Abstract, Biographical, Corporate name, Film, TV and Subject headings. Each heading field is a search box over its authority tab. It also finds *use for* terms ("fifties" → 1950s IN FILMS) and shows broader terms, related terms and scope notes. A heading that is not on the list can be proposed in the correct form. It is added to the authority tab marked *to be checked*. |
+| Change an issue cover… | Pick a magazine and issue, then upload a photo or scan of the cover (or paste a web address). The New issue form has the same upload button. Uploads go to a Google Drive folder, *UPFI Periodical Index - issue covers*, in the script owner's Drive. Each file is shared as *anyone with the link can view* so the website can show it. |
 | Add a cataloguer key… / Cataloguer keys… | Make a key for an indexer, or list and revoke keys. Keys are stored hashed in the script's properties, not in the Sheet, because the Sheet is shared for viewing. |
 | Import FIAF authority lists | Merges the FIAF General Subjects list (1,770 headings) and FIAF Corporate Names list (997 headings) from `data/fiaf/` into the **Subjects** and **Corporate bodies** tabs. Headings already in the tabs are kept. Run it once after this branch is merged. |
 
@@ -38,7 +39,7 @@ In both places the records are written to the Google Sheet, and the hourly *Sync
 
 *Who has access: Anyone* is needed so the website can reach the script. Anyone can read the form data, which is the same public index. Every save is refused without a valid key, and each record's indexing history shows whose key saved it.
 
-After you change `Code.gs`, publish the change with **Deploy → Manage deployments → Edit (pencil) → Version: New version → Deploy**. This keeps the same URL.
+After you change `Code.gs`, re-authorize when asked (the cover upload needs Google Drive access), then publish the change with **Deploy → Manage deployments → Edit (pencil) → Version: New version → Deploy**. This keeps the same URL.
 
 After you change `Form.html`, run `python3 scripts/build_catalogue_page.py` to regenerate the website's copy.
 

@@ -28,7 +28,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle'].forEach(function (n) {
+    ['getFormData', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'uploadCover', 'setIssueCover'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
@@ -95,6 +95,15 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
   .preview td { padding: 4px 8px; border-bottom: 1px solid var(--rule); }
   .preview td div + div { margin-top: 2px; }
   .loading { padding: 40px; text-align: center; color: var(--muted); }
+  /* cover upload */
+  .cover-edit { display: flex; gap: 14px; align-items: flex-start; }
+  .cover-edit.drag { outline: 2px dashed var(--amber); outline-offset: 4px; }
+  .cprev { width: 120px; min-height: 160px; object-fit: cover; background: var(--paper2) repeating-linear-gradient(45deg, transparent 0 8px, rgba(0,0,0,.03) 8px 16px); border: 1px solid var(--rule); box-shadow: 0 2px 8px rgba(0,0,0,.12); flex: 0 0 120px; }
+  .cprev.big { width: 200px; flex-basis: 200px; min-height: 260px; }
+  .cover-ctl { flex: 1; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .cover-ctl input[type=url] { width: 100%; }
+  .upl { display: inline-block; }
+  .upl input { display: none; }
 </style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
@@ -132,6 +141,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
   <a class="tab" data-mode="magazine" href="?mode=magazine">New magazine</a>
   <a class="tab" data-mode="issue" href="?mode=issue">New issue</a>
   <a class="tab" data-mode="article" href="?mode=article">New article</a>
+  <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <div class="key" id="keybox"></div>
 </nav>
 
@@ -144,7 +154,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
 
 <script>
 var MODE = new URLSearchParams(location.search).get('mode');
-if (['magazine', 'issue', 'article'].indexOf(MODE) < 0) MODE = 'article';
+if (['magazine', 'issue', 'article', 'cover'].indexOf(MODE) < 0) MODE = 'article';
 var D = null;           // data from the sheet
 var STATE = { authors: [], persons: [], corporate: [], films: [], tv: [], subjects: [], nature2: [], newHeadings: [] };
 var LABELS = { persons: 'Biographical heading', corporate: 'Corporate name heading', films: 'Film description heading', tv: 'TV description heading', subjects: 'Subject heading' };
@@ -159,10 +169,11 @@ function countryOpts() { return D.countries.map(function (c) { return [c[0], c[1
 google.script.run.withSuccessHandler(function (d) { D = d; render(); }).withFailureHandler(function (e) { $('app').innerHTML = '<p class="loading">Could not read the sheet: ' + esc(e.message) + '</p>'; }).getFormData(MODE);
 
 function render() {
-  $('formKind').textContent = { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record' }[MODE];
+  $('formKind').textContent = { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', cover: 'Issue cover' }[MODE];
   if (MODE === 'magazine') renderMagazine();
   if (MODE === 'issue') renderIssue();
   if (MODE === 'article') renderArticle();
+  if (MODE === 'cover') renderCover();
   $('btnSave').onclick = save;
 }
 
@@ -192,7 +203,7 @@ function renderIssue() {
     '<tr class="req"><th>Month / Year <span class="rq">*</span></th><td><div class="row"><select id="i_month" class="narrow">' + opts(MONTHS, '', '—') + '</select><input type="text" id="i_year" placeholder="Year, e.g. 1994" maxlength="4"></div></td></tr>' +
     '<tr><th>Pages</th><td><input type="text" id="i_pages" placeholder="pp. 1-64 (64 p)"></td></tr>' +
     '<tr><th>Publisher<small>Leave blank to use the magazine’s</small></th><td><input type="text" id="i_pub"></td></tr>' +
-    '<tr><th>Cover image URL</th><td><input type="url" id="i_file" placeholder="https://raw.githubusercontent.com/…/cover.jpg"></td></tr>' +
+    '<tr><th>Cover image<small>Upload a photo or scan of the cover, or paste a web address</small></th><td>' + coverField('i', false) + '</td></tr>' +
     '<tr><th>Online copy URL</th><td><input type="url" id="i_ext" placeholder="https://archive.org/details/…"></td></tr>' +
     '<tr class="group"><th colspan="2">Holdings</th></tr>' +
     '<tr><th>Collection</th><td><input type="text" id="i_source"></td></tr>' +
@@ -214,6 +225,7 @@ function renderIssue() {
     issuePreview();
   });
   ['i_vol', 'i_no', 'i_month', 'i_year'].forEach(function (id) { $(id).addEventListener('input', issuePreview); $(id).addEventListener('change', issuePreview); });
+  setupCover('i', function () { return ''; });
 }
 function issuePreview() {
   var full = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', Jun: 'June', Jul: 'July', Aug: 'August', Sept: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
@@ -428,10 +440,79 @@ function preview() {
   $('a_preview').innerHTML = rows.map(function (r) { return '<tr><th>' + r[0] + '</th><td>' + r[1] + '</td></tr>'; }).join('');
 }
 
+/* ---------------- covers ---------------- */
+function coverField(p, big) {
+  return '<div class="cover-edit" id="' + p + '_cbox"><img id="' + p + '_cprev" class="cprev' + (big ? ' big' : '') + '" alt="">' +
+    '<div class="cover-ctl"><label class="btn ghost upl">Upload image…<input type="file" id="' + p + '_cfile" accept="image/jpeg,image/png,image/webp,image/*"></label>' +
+    '<input type="url" id="' + p + '_file" placeholder="…or paste a web address: https://…">' +
+    '<div class="hint" id="' + p + '_cstat">JPEG, PNG or WebP. You can also drag an image onto this box. Large scans are reduced to 1600 px before upload.</div></div></div>';
+}
+function showCover(p) { var u = $(p + '_file').value.trim(); var img = $(p + '_cprev'); if (u) img.src = u; else img.removeAttribute('src'); }
+function readImage(file, done) {
+  var fr = new FileReader();
+  fr.onload = function () {
+    var img = new Image();
+    img.onload = function () {
+      var max = 1600, k = Math.min(1, max / Math.max(img.width, img.height));
+      var c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+      done(c.toDataURL('image/jpeg', 0.86));
+    };
+    img.onerror = function () { done(null); };
+    img.src = fr.result;
+  };
+  fr.readAsDataURL(file);
+}
+function setupCover(p, issueId) {
+  var stat = $(p + '_cstat'), box = $(p + '_cbox');
+  function upload(file) {
+    if (!file) return;
+    stat.textContent = 'Preparing ' + file.name + '…'; stat.style.color = '';
+    readImage(file, function (data) {
+      if (!data) { stat.textContent = 'The browser cannot read that file. Save it as JPEG or PNG and try again.'; stat.style.color = 'var(--crimson)'; return; }
+      $(p + '_cprev').src = data;
+      stat.textContent = 'Uploading to Google Drive…';
+      google.script.run.withSuccessHandler(function (r) {
+        $(p + '_file').value = r.url;
+        stat.textContent = 'Uploaded. Click Save record to ' + (MODE === 'cover' ? 'put it on this issue.' : 'keep it with the issue.'); stat.style.color = '#2f6b4f';
+      }).withFailureHandler(function (e) { stat.textContent = e.message; stat.style.color = 'var(--crimson)'; showCover(p); })
+        .uploadCover({ data: data, issue_id: issueId() });
+    });
+  }
+  $(p + '_cfile').addEventListener('change', function () { upload(this.files[0]); this.value = ''; });
+  $(p + '_file').addEventListener('input', function () { showCover(p); });
+  box.addEventListener('dragover', function (e) { e.preventDefault(); box.classList.add('drag'); });
+  box.addEventListener('dragleave', function () { box.classList.remove('drag'); });
+  box.addEventListener('drop', function (e) { e.preventDefault(); box.classList.remove('drag'); upload(e.dataTransfer.files[0]); });
+}
+function renderCover() {
+  var mags = D.periodicals.filter(function (p) { return D.issues.some(function (i) { return i.mag === p.name; }); }).map(function (p) { return p.name; });
+  $('app').innerHTML = '<table class="rec">' +
+    row('Magazine', '<select id="c_mag">' + opts(mags, '', 'Choose a magazine…') + '</select>', 'req') +
+    row('Issue', '<select id="c_issue" disabled><option value="">Choose the magazine first</option></select><div class="hint" id="c_info"></div>', 'req') +
+    row('Cover image', coverField('c', true), '', 'Upload a photo or scan, or paste a web address') +
+    '</table>';
+  $('c_mag').addEventListener('change', function () {
+    var name = this.value, sel = $('c_issue');
+    var its = D.issues.filter(function (i) { return i.mag === name; });
+    sel.innerHTML = opts(its.map(function (i) { return [i.id, i.heading.replace(name + ', ', '') + (i.cover ? '' : '   (no cover yet)')]; }), '', 'Choose the issue…');
+    sel.disabled = !name; $('c_file').value = ''; showCover('c'); $('c_info').textContent = name ? its.filter(function (i) { return !i.cover; }).length + ' of ' + its.length + ' issues have no cover yet.' : '';
+  });
+  $('c_issue').addEventListener('change', function () {
+    var i = D.issues.filter(function (x) { return x.id === $('c_issue').value; })[0];
+    $('c_file').value = i ? (i.cover || '') : ''; showCover('c');
+    $('c_info').textContent = i ? i.id + (i.cover ? ' · has a cover. Upload a new image to replace it.' : ' · no cover yet.') : '';
+  });
+  setupCover('c', function () { return $('c_issue').value; });
+}
+
 /* ---------------- save ---------------- */
 function save() {
   var btn = $('btnSave'), payload, fn;
-  if (MODE === 'magazine') {
+  if (MODE === 'cover') {
+    fn = 'setIssueCover';
+    payload = { issue_id: $('c_issue').value, url: $('c_file').value.trim() };
+  } else if (MODE === 'magazine') {
     fn = 'saveMagazine';
     payload = { periodical_name: $('m_name').value, periodical_type: $('m_type').value, publisher: $('m_pub').value, country: $('m_country').value, language: $('m_lang').value };
   } else if (MODE === 'issue') {
@@ -449,6 +530,7 @@ function save() {
   btn.disabled = true; msg('Saving…');
   google.script.run.withSuccessHandler(function (r) {
     btn.disabled = false;
+    if (MODE === 'cover') { msg('Cover saved for ' + r.heading + '. It shows on the site after the next hourly sync.', 'ok'); var it = D.issues.filter(function (x) { return x.id === r.issue_id; })[0]; if (it) it.cover = r.url; }
     if (MODE === 'magazine') msg('Saved “' + r.name + '”. You can now add its issues.', 'ok');
     if (MODE === 'issue') msg('Saved ' + r.identifier + ': ' + r.heading, 'ok');
     if (MODE === 'article') {
