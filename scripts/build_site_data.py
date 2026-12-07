@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages  # noqa: E402
+import build_browse  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
@@ -67,6 +68,8 @@ def main():
         iid = r["identifier"] if r["record_level"] == "Issue Record" else r["issue_id"]
         r["issue_page"] = f"issues/{iid}.html"
         r["magazine_page"] = f"magazines/{slugs.get(r['periodical_name'], build_pages.slugify(r['periodical_name']))}.html"
+
+    build_browse.build(out, slugs)
 
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=SITE_COLS, extrasaction="ignore")

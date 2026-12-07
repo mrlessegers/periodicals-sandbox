@@ -1,0 +1,130 @@
+"""Write assets/data/browse.json, the data the Browse page filters.
+
+Called by build_site_data.py with the site rows (issues and their articles, in order).
+Every repeated value (magazine, author, heading, ...) is stored once in a facet list and
+items point at it by number, which keeps the file small enough to load in one go.
+"""
+import csv
+import json
+import re
+from pathlib import Path
+
+import build_pages
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "assets" / "data" / "browse.json"
+ABSTRACT_CHARS = 400
+IMG_PREFIX = "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/"
+IMG_SUFFIX = "?raw=true"
+
+
+def short_img(url):
+    """image URLs share one prefix and suffix; store them once (the page adds them back)."""
+    if url.startswith(IMG_PREFIX) and url.endswith(IMG_SUFFIX):
+        return url[len(IMG_PREFIX):-len(IMG_SUFFIX)]
+    return url
+
+# key in browse.json -> (label shown in the sidebar, source field)
+FACETS = {
+    "lvl": ("Record level", None),
+    "mag": ("Magazine", "periodical_name"),
+    "iss": ("Issue", None),
+    "yr": ("Year", "date"),
+    "au": ("Author", "creator"),
+    "n1": ("Article type", "nature1_heading"),
+    "n2": ("Article contents", "nature2_heading"),
+    "per": ("Person", "biographical_heading"),
+    "org": ("Corporate body", "corporate_name_heading"),
+    "film": ("Film", "film_description_heading"),
+    "tv": ("TV title", "TV_description_heading"),
+    "sub": ("Subject", "subject"),
+    "cty": ("Film country", None),
+    "lang": ("Language", "language"),
+}
+FILM_COUNTRY = re.compile(r"\(([A-Z]{2,3})(?:/[A-Z]{2,3})*,")
+
+
+def load_countries():
+    path = ROOT / "sheets" / "authorities" / "countries.csv"
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8-sig", newline="") as fh:
+        return {r["code"].strip(): r["country"].strip() for r in csv.DictReader(fh) if r.get("code")}
+
+
+def build(rows, slugs):
+    use_for = build_pages.load_use_for()
+    countries = load_countries()
+    values = {k: [] for k in FACETS}
+    index = {k: {} for k in FACETS}
+
+    def ref(key, value):
+        if value not in index[key]:
+            index[key][value] = len(values[key])
+            values[key].append(value)
+        return index[key][value]
+
+    issue_info = {}
+    for r in rows:
+        if r["record_level"] == "Issue Record":
+            issue_info[r["identifier"]] = {
+                "label": build_pages.issue_label(r),
+                "cover": r.get("filename", ""),
+            }
+
+    items = []
+    for pos, r in enumerate(rows):
+        is_issue = r["record_level"] == "Issue Record"
+        iid = r["identifier"] if is_issue else r["issue_id"]
+        mag = r["periodical_name"]
+        info = issue_info.get(iid, {"label": iid, "cover": ""})
+        it = {
+            "id": r["objectid"],
+            "o": pos,
+            "t": build_pages.strip_tags(r.get("title") or r.get("source_heading") or ""),
+            "lvl": [ref("lvl", "Issue" if is_issue else "Article")],
+            "mag": [ref("mag", mag)],
+            "iss": [ref("iss", f"{mag} — {info['label']}")],
+            "ms": slugs.get(mag, build_pages.slugify(mag)),
+            "ii": iid,
+            "img": short_img(info["cover"] if is_issue else (r.get("filename") or info["cover"])),
+        }
+        year = re.search(r"\d{4}", r.get("date") or "")
+        if year:
+            it["yr"] = [ref("yr", year.group())]
+        if not is_issue and r.get("pages"):
+            it["pg"] = r["pages"]
+        extra = []
+        for key, (_, field) in FACETS.items():
+            if not field or key in ("mag", "yr"):
+                continue
+            vals = build_pages.split_multi(r.get(field))
+            if not vals:
+                continue
+            for v in vals:
+                extra.extend(use_for.get(v, []))
+            it[key] = [ref(key, build_pages.display_heading(v)) for v in vals]
+        codes = []
+        for film in build_pages.split_multi(r.get("film_description_heading")):
+            m = FILM_COUNTRY.search(film)
+            if m:
+                codes += re.findall(r"[A-Z]{2,3}", film[m.start():m.end()])
+        names = sorted({countries.get(c, c) for c in codes})
+        if names:
+            it["cty"] = [ref("cty", n) for n in names]
+        ab = build_pages.strip_tags(r.get("abstract", ""))
+        if ab:
+            it["ab"] = ab if len(ab) <= ABSTRACT_CHARS else ab[:ABSTRACT_CHARS].rsplit(" ", 1)[0] + "…"
+        if extra:
+            it["x"] = " ".join(sorted(set(extra)))
+        items.append(it)
+
+    data = {
+        "img": [IMG_PREFIX, IMG_SUFFIX],
+        "facets": [{"key": k, "label": label, "values": values[k]} for k, (label, _) in FACETS.items() if values[k]],
+        "issues": {k: v["label"] for k, v in issue_info.items()},
+        "items": items,
+    }
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB, {len(items)} records)")
