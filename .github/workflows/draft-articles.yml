@@ -1,0 +1,38 @@
+name: Draft articles from Crossref
+
+# Run by hand (Actions → Draft articles from Crossref → Run workflow). Looks up the issues that have
+# no article records yet in Crossref and commits drafts/crossref-articles.csv and crossref-report.md.
+# Nothing goes into the index until a cataloguer imports the drafts in the Sheet
+# (UPFI Index → Import draft articles), checks them and adds them to Articles.
+on:
+  workflow_dispatch:
+    inputs:
+      magazine:
+        description: "Only this magazine (exact name as on the Periodicals tab). Leave blank for all."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Look up uncatalogued issues in Crossref
+        env:
+          MAGAZINE: ${{ github.event.inputs.magazine }}
+        run: |
+          if [ -n "$MAGAZINE" ]; then python3 scripts/fetch_crossref_drafts.py --magazine "$MAGAZINE"; else python3 scripts/fetch_crossref_drafts.py; fi
+          cat drafts/crossref-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit the drafts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add drafts
+          if git diff --cached --quiet; then echo "No change in the drafts."; else git commit -m "Draft articles from Crossref" && git push; fi
