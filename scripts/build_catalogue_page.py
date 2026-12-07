@@ -72,7 +72,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'uploadCover', 'setIssueCover'].forEach(function (n) {
+    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'uploadCover', 'setIssueCover'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
@@ -89,13 +89,14 @@ NAV = """<div class="filmstrip"></div>
   <a class="tab" data-mode="issue" href="?mode=issue">New issue</a>
   <a class="tab" data-mode="article" href="?mode=article">New article</a>
   <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
+  <a class="tab" data-mode="edit" href="?mode=edit">Edit a record</a>
   <div class="key" id="keybox"></div>
 </nav>
 """
 
 KEY_UI = """<script>
 (function () {
-  document.querySelectorAll('.catbar a.tab').forEach(function (a) { a.classList.toggle('on', a.dataset.mode === MODE); });
+  document.querySelectorAll('.catbar a.tab').forEach(function (a) { a.classList.toggle('on', a.dataset.mode === (EDIT ? 'edit' : MODE)); });
   var box = document.getElementById('keybox');
   function draw(state, name) {
     var key = localStorage.getItem('upfiCataloguerKey');
@@ -134,7 +135,11 @@ out = out.replace(">Close</button>", ">Back to the index</button>")
 out = out.replace('placeholder="e.g. A. Mendizabal"', 'placeholder="Leave blank to use the name on your cataloguer key"')
 out = out.replace("var MODE = '<?= mode ?>';",
                   "var MODE = new URLSearchParams(location.search).get('mode');\n"
-                  "if (['magazine', 'issue', 'article', 'cover'].indexOf(MODE) < 0) MODE = 'article';")
+                  "if (['magazine', 'issue', 'article', 'cover', 'edit'].indexOf(MODE) < 0) MODE = 'article';\n"
+                  "var EDIT_FROM_URL = new URLSearchParams(location.search).get('edit');\n"
+                  "if (EDIT_FROM_URL && ['magazine', 'issue', 'article'].indexOf(MODE) < 0) EDIT_FROM_URL = null;")
+out = out.replace("var EDIT = null;        // key of the record being edited (null when adding)",
+                  "var EDIT = EDIT_FROM_URL || null;")
 out = out.replace("</body>", KEY_UI + "</body>")
 
 for marker in ("<?=", "{%"):

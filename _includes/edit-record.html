@@ -1,0 +1,3 @@
+{%- comment -%} "Edit this record" link for cataloguers: shown only in a browser that holds a cataloguer key (set on the Catalogue page). include.kind = magazine | issue | article, include.id = record key {%- endcomment -%}
+<a class="edit-record" hidden href="{{ '/catalogue.html' | relative_url }}?mode={{ include.kind }}&amp;edit={{ include.id | uri_escape }}"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M12.1 1.3a1 1 0 0 1 1.4 0l1.2 1.2a1 1 0 0 1 0 1.4L6 12.6l-3.3.8.8-3.3 8.6-8.8z"/></svg> Edit this record</a>
+<script>try { if (localStorage.getItem('upfiCataloguerKey')) document.currentScript.previousElementSibling.hidden = false; } catch (e) {}</script>

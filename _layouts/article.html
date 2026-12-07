@@ -23,6 +23,7 @@ layout: default
           {%- for n in page.nature2 %} <span class="sep">·</span> <a href="{{ browse }}#n2={{ page.nature2_raw[forloop.index0] | url_encode }}">{{ n | escape }}</a>{% endfor -%}
         </p>
         <h1 class="article-title" itemprop="headline">{{ page.title_html }}</h1>
+{% include edit-record.html kind="article" id=page.article_identifier %}
         {%- if page.authors.size > 0 %}
         <p class="article-byline">by {% for p in page.authors %}<a href="{{ browse }}#au={{ p.name | url_encode }}" itemprop="author">{{ p.first_last | escape }}</a>{% unless forloop.last %}{% if forloop.rindex == 2 %} and {% else %}, {% endif %}{% endunless %}{% endfor %}</p>
         {%- endif %}

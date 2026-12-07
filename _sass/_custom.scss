@@ -318,3 +318,12 @@ hr { border-color: $rule; opacity: 1; }
     .about-cols, .about-defs { grid-template-columns: 1fr; }
     .about-defs dt { border-bottom: 0; padding-bottom: 0; }
 }
+
+/* ---------- "Edit this record" (cataloguers only) ---------- */
+.edit-record {
+    display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; font-weight: 600;
+    color: $crimson; border: 1px solid rgba($crimson, .35); background: #fff; padding: .2rem .6rem; border-radius: 2px;
+    text-decoration: none; margin: .25rem 0 .5rem;
+    &:hover { background: $crimson; color: #fff; }
+    &[hidden] { display: none; }
+}

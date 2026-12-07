@@ -7,6 +7,7 @@ layout: page
   <li class="breadcrumb-item active" aria-current="page">{{ page.title | escape }}</li>
 </ol></nav>
 <h1>{{ page.title | escape }}</h1>
+{% include edit-record.html kind="magazine" id=page.title %}
 <p class="lead">{% if page.publisher != "" %}{{ page.publisher | escape }} · {% endif %}{{ page.issue_count }} issue{% if page.issue_count != 1 %}s{% endif %}{% if page.span != "" %}, {{ page.span }}{% endif %} · {{ page.article_count }} articles indexed</p>
 
 <form class="mb-4" role="search" onsubmit="return false;">

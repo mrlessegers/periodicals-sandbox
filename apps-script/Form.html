@@ -60,6 +60,21 @@
   .preview td { padding: 4px 8px; border-bottom: 1px solid var(--rule); }
   .preview td div + div { margin-top: 2px; }
   .loading { padding: 40px; text-align: center; color: var(--muted); }
+  /* edit mode */
+  .editbar { display: flex; align-items: center; gap: 10px; background: #fff8e6; border: 1px solid #ecd9a6; padding: 8px 12px; margin-bottom: 12px; font-size: 13px; }
+  .editbar b { color: var(--ink); }
+  .editbar .hist { color: var(--muted); margin-left: auto; font-size: 12px; text-align: right; }
+  .finder .kinds { display: flex; gap: 6px; }
+  .finder .kinds label { flex: 1; border: 1px solid #d6ccbc; background: #fff; padding: 10px 12px; cursor: pointer; font-weight: 600; border-radius: 2px; }
+  .finder .kinds input { margin-right: 6px; }
+  .finder .kinds label.on { border-color: var(--crimson); background: rgba(142,27,27,.05); color: var(--crimson); }
+  .alist { max-height: 340px; overflow-y: auto; border: 1px solid var(--rule); background: #fff; }
+  .alist .it { display: flex; gap: 10px; padding: 7px 10px; border-bottom: 1px solid #f0ebe2; cursor: pointer; }
+  .alist .it:hover { background: #fbf3e1; }
+  .alist .it .pg { color: var(--muted); font-size: 12px; flex: 0 0 120px; }
+  .alist .it .by { color: var(--muted); font-size: 12px; }
+  .alist .it.on { background: rgba(142,27,27,.07); outline: 1px solid rgba(142,27,27,.35); }
+  input:disabled, select:disabled { background: #f4f0e8; color: #555; }
   /* cover upload */
   .cover-edit { display: flex; gap: 14px; align-items: flex-start; }
   .cover-edit.drag { outline: 2px dashed var(--amber); outline-offset: 4px; }
@@ -82,6 +97,7 @@
 
 <script>
 var MODE = '<?= mode ?>';
+var EDIT = null;        // key of the record being edited (null when adding)
 var D = null;           // data from the sheet
 var STATE = { authors: [], persons: [], corporate: [], films: [], tv: [], subjects: [], nature2: [], newHeadings: [] };
 var LABELS = { persons: 'Biographical heading', corporate: 'Corporate name heading', films: 'Film description heading', tv: 'TV description heading', subjects: 'Subject heading' };
@@ -96,12 +112,16 @@ function countryOpts() { return D.countries.map(function (c) { return [c[0], c[1
 google.script.run.withSuccessHandler(function (d) { D = d; render(); }).withFailureHandler(function (e) { $('app').innerHTML = '<p class="loading">Could not read the sheet: ' + esc(e.message) + '</p>'; }).getFormData(MODE);
 
 function render() {
-  $('formKind').textContent = { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', cover: 'Issue cover' }[MODE];
+  $('formKind').textContent = EDIT ? 'Edit ' + MODE + ' record' : { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', cover: 'Issue cover', edit: 'Edit a record' }[MODE];
+  $('btnSave').textContent = EDIT ? 'Save changes' : 'Save record';
+  $('btnSave').style.display = MODE === 'edit' ? 'none' : '';
+  if (MODE === 'edit') { renderFinder(); return; }
   if (MODE === 'magazine') renderMagazine();
   if (MODE === 'issue') renderIssue();
   if (MODE === 'article') renderArticle();
   if (MODE === 'cover') renderCover();
   $('btnSave').onclick = save;
+  if (EDIT) loadRecord();
 }
 
 /* ---------------- magazine ---------------- */
@@ -116,7 +136,7 @@ function renderMagazine() {
     '</table><p class="hint">' + D.periodicals.length + ' magazines already in the index.</p><div id="dupWarn" class="hint"></div>';
   $('m_name').addEventListener('input', function () {
     var v = this.value.trim().toLowerCase();
-    var close = v.length > 2 ? D.periodicals.filter(function (p) { return p.name.toLowerCase().indexOf(v) > -1; }).slice(0, 5) : [];
+    var close = v.length > 2 ? D.periodicals.filter(function (p) { return p.name !== EDIT && p.name.toLowerCase().indexOf(v) > -1; }).slice(0, 5) : [];
     $('dupWarn').innerHTML = close.length ? 'Already in the index: ' + close.map(function (p) { return '<b>' + esc(p.name) + '</b>'; }).join(', ') : '';
   });
 }
@@ -433,6 +453,98 @@ function renderCover() {
   setupCover('c', function () { return $('c_issue').value; });
 }
 
+/* ---------------- editing existing records ---------------- */
+function renderFinder() {
+  var kind = 'article';
+  var mags = D.periodicals.map(function (p) { return p.name; });
+  $('app').innerHTML = '<div class="finder"><table class="rec">' +
+    row('Record type', '<div class="kinds">' + ['magazine', 'issue', 'article'].map(function (k) {
+      return '<label class="' + (k === kind ? 'on' : '') + '"><input type="radio" name="fkind" value="' + k + '"' + (k === kind ? ' checked' : '') + '>' + k.charAt(0).toUpperCase() + k.slice(1) + '</label>'; }).join('') + '</div>') +
+    row('Magazine', '<select id="f_mag">' + opts(mags, '', 'Choose a magazine…') + '</select>', 'req') +
+    '<tr id="f_issue_row">' + '<th>Issue <span class="rq">*</span></th><td><select id="f_issue" disabled><option value="">Choose the magazine first</option></select></td></tr>' +
+    '<tr id="f_art_row"><th>Article <span class="rq">*</span><small>Click an article to open it</small></th><td><input type="search" id="f_q" placeholder="Filter by title or author" disabled><div class="alist" id="f_list"></div></td></tr>' +
+    '</table><p style="margin-top:12px"><button type="button" class="btn" id="f_open" disabled>Open record</button></p></div>';
+  var arts = [];
+  function kindNow() { return document.querySelector('input[name=fkind]:checked').value; }
+  function sync() {
+    var k = kindNow();
+    document.querySelectorAll('.finder .kinds label').forEach(function (l) { l.classList.toggle('on', l.querySelector('input').checked); });
+    $('f_issue_row').style.display = k === 'magazine' ? 'none' : '';
+    $('f_art_row').style.display = k === 'article' ? '' : 'none';
+    $('f_open').style.display = k === 'article' ? 'none' : '';
+    $('f_open').disabled = !(k === 'magazine' ? $('f_mag').value : $('f_issue').value);
+  }
+  function drawList() {
+    var q = norm($('f_q').value.trim());
+    var hits = arts.filter(function (a) { return !q || norm(a.title + ' ' + a.creator).indexOf(q) > -1; });
+    $('f_list').innerHTML = hits.length ? hits.map(function (a) {
+      return '<div class="it" data-id="' + esc(a.id) + '"><span class="pg">' + esc(a.pages || a.id.split('.').pop()) + '</span><span>' + a.title + (a.creator ? ' <span class="by">— ' + esc(a.creator) + '</span>' : '') + '</span></div>';
+    }).join('') : '<div class="it" style="cursor:default;color:var(--muted)">' + ($('f_issue').value ? 'No articles match.' : 'Choose an issue to list its articles.') + '</div>';
+  }
+  document.querySelectorAll('input[name=fkind]').forEach(function (r) { r.addEventListener('change', sync); });
+  $('f_mag').addEventListener('change', function () {
+    var name = this.value, its = D.issues.filter(function (i) { return i.mag === name; });
+    $('f_issue').innerHTML = opts(its.map(function (i) { return [i.id, i.heading.replace(name + ', ', '') + '  (' + i.articles + ' articles)']; }), '', its.length ? 'Choose the issue…' : 'No issues catalogued');
+    $('f_issue').disabled = !its.length; arts = []; $('f_q').disabled = true; drawList(); sync();
+  });
+  $('f_issue').addEventListener('change', function () {
+    sync(); arts = []; drawList();
+    if (!this.value || kindNow() !== 'article') return;
+    $('f_list').innerHTML = '<div class="it" style="cursor:default;color:var(--muted)">Loading articles…</div>';
+    google.script.run.withSuccessHandler(function (list) { arts = list; $('f_q').disabled = false; drawList(); })
+      .withFailureHandler(function (e) { msg(e.message, 'err'); }).getIssueArticles({ issue_id: this.value });
+  });
+  $('f_q').addEventListener('input', drawList);
+  $('f_list').addEventListener('click', function (e) { var it = e.target.closest('.it[data-id]'); if (it) startEdit('article', it.dataset.id); });
+  $('f_open').addEventListener('click', function () { var k = kindNow(); startEdit(k, k === 'magazine' ? $('f_mag').value : $('f_issue').value); });
+  sync(); drawList();
+}
+function startEdit(kind, id) {
+  MODE = kind; EDIT = id; msg('');
+  if (window.history && history.replaceState && /^https?:/.test(location.protocol) && location.search.indexOf('mode=') > -1)
+    history.replaceState(null, '', '?mode=' + kind + '&edit=' + encodeURIComponent(id));
+  render();
+}
+function loadRecord() {
+  msg('Loading the record…');
+  google.script.run.withSuccessHandler(function (r) { EDIT = r.id; fillRecord(r.record); msg(''); })
+    .withFailureHandler(function (e) { msg(e.message, 'err'); $('btnSave').disabled = true; }).getRecord({ kind: MODE, id: EDIT });
+}
+function splitList(v) { return String(v || '').split(/\s*;\s*/).filter(Boolean); }
+function setVal(id, v) { var el = $(id); if (!el) return; if (el.tagName === 'SELECT' && v && !Array.prototype.some.call(el.options, function (o) { return o.value === v; })) { var o = document.createElement('option'); o.value = o.textContent = v; el.appendChild(o); } el.value = v == null ? '' : v; }
+function editBar(label, rec) {
+  var bar = document.createElement('div'); bar.className = 'editbar';
+  bar.innerHTML = '<span>Editing <b>' + label + '</b></span><span class="hist">' + esc(rec.indexing_history || '') + '</span>';
+  $('app').insertBefore(bar, $('app').firstChild);
+}
+function fillRecord(r) {
+  if (MODE === 'magazine') {
+    setVal('m_name', r.periodical_name); setVal('m_type', r.periodical_type || 'Magazine'); setVal('m_pub', r.publisher); setVal('m_country', r.country); setVal('m_lang', r.language);
+    $('dupWarn').innerHTML = ''; $('dupWarn').previousElementSibling.textContent = 'Renaming the magazine also updates the source heading of all its issues and articles.';
+    editBar(esc(r.periodical_name), r);
+  } else if (MODE === 'issue') {
+    setVal('i_mag', r.periodical_name); $('i_mag').disabled = true;
+    $('i_last').textContent = r.identifier + ' · the magazine cannot be changed here';
+    setVal('i_vol', r.volume); setVal('i_no', r.issue_number); setVal('i_month', r.month); setVal('i_year', r.date);
+    setVal('i_pages', r.pages); setVal('i_pub', r.publisher); setVal('i_file', r.filename); setVal('i_ext', r.link_external);
+    setVal('i_source', r.source); setVal('i_loc', r.location); setVal('i_avail', r.availability); setVal('i_access', r.access_conditions); setVal('i_rights', r.rightsstatement);
+    showCover('i'); issuePreview();
+    editBar(esc(r.source_heading) + ' <span style="color:var(--muted)">(' + esc(r.identifier) + ')</span>', r);
+  } else if (MODE === 'article') {
+    var iss = D.issues.filter(function (x) { return x.id === r.issue_id; })[0] || {};
+    setVal('a_mag', iss.mag); $('a_mag').dispatchEvent(new Event('change')); setVal('a_issue', r.issue_id);
+    $('a_mag').disabled = true; $('a_issue').disabled = true;
+    $('a_issueinfo').textContent = r.article_identifier + ' · ' + (iss.heading || r.source_heading);
+    setVal('a_pages', r.pages); setVal('a_title', r.title); setVal('a_n1', r.nature1_heading); setVal('a_abstract', r.abstract); setVal('a_file', r.filename);
+    STATE = { authors: [], persons: splitList(r.biographical_heading), corporate: splitList(r.corporate_name_heading), films: splitList(r.film_description_heading),
+      tv: splitList(r.TV_description_heading), subjects: splitList(r.subject), nature2: splitList(r.nature2_heading), newHeadings: [] };
+    splitList(r.creator).forEach(function (h) { var p = h.split(/\s*,\s*/); STATE.authors.push({ heading: h, last: p[0], first: p.slice(1).join(', ') }); });
+    ['authors', 'persons', 'corporate', 'films', 'tv', 'subjects', 'nature2'].forEach(drawChips);
+    preview();
+    editBar(esc(r.article_identifier) + ' · ' + r.title, r);
+  }
+}
+
 /* ---------------- save ---------------- */
 function save() {
   var btn = $('btnSave'), payload, fn;
@@ -454,10 +566,17 @@ function save() {
       abstract: $('a_abstract').value.trim(), authors: STATE.authors, persons: STATE.persons, corporate: STATE.corporate, films: STATE.films, tv: STATE.tv,
       subjects: STATE.subjects, newHeadings: STATE.newHeadings, filename: $('a_file').value.trim(), indexer: $('a_indexer').value.trim() };
   }
+  if (EDIT && MODE !== 'cover') payload.edit_id = EDIT;
   btn.disabled = true; msg('Saving…');
   google.script.run.withSuccessHandler(function (r) {
     btn.disabled = false;
     if (MODE === 'cover') { msg('Cover saved for ' + r.heading + '. It shows on the site after the next hourly sync.', 'ok'); var it = D.issues.filter(function (x) { return x.id === r.issue_id; })[0]; if (it) it.cover = r.url; }
+    if (EDIT) {
+      if (MODE === 'magazine') { msg('Saved changes to “' + r.name + '”' + (r.renamed ? ' and updated ' + r.articles + ' article headings' : '') + '.', 'ok'); EDIT = r.name; }
+      if (MODE === 'issue') msg('Saved changes to ' + r.identifier + ': ' + r.heading + '.', 'ok');
+      if (MODE === 'article') { msg('Saved changes to ' + r.article_identifier + (r.added.length ? '. New headings to check: ' + r.added.join('; ') : '') + '.', 'ok'); STATE.newHeadings = []; ['persons', 'corporate', 'films', 'tv', 'subjects'].forEach(drawChips); }
+      return;
+    }
     if (MODE === 'magazine') msg('Saved “' + r.name + '”. You can now add its issues.', 'ok');
     if (MODE === 'issue') msg('Saved ' + r.identifier + ': ' + r.heading, 'ok');
     if (MODE === 'article') {
