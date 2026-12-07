@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
 AUTH = SHEETS / "authorities"
-LIVE_OBJECTS = "https://upfifilmarchives.github.io/periodicals"
+LIVE_OBJECTS = "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main"
 
 ISSUE_COLS = [
     "objectid", "identifier", "periodical_name", "volume", "issue_number", "month", "date",

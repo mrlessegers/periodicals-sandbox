@@ -31,4 +31,4 @@ The **Validate index** GitHub Action runs the check on every change to `sheets/`
 
 ## Images
 
-Cover scans are not copied here; image links point at the live site's copies so this repository stays small.
+Cover scans are not copied here; image links point at the files in the live repository (raw.githubusercontent.com), because the live repository has no GitHub Pages site so this repository stays small.
