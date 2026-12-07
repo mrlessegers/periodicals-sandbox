@@ -129,6 +129,8 @@ def build(rows, slugs):
         ab = build_pages.strip_tags(r.get("abstract", ""))
         if ab:
             it["ab"] = ab if len(ab) <= ABSTRACT_CHARS else ab[:ABSTRACT_CHARS].rsplit(" ", 1)[0] + "…"
+            if len(ab) > ABSTRACT_CHARS:
+                it["abf"] = ab  # full text, for the search page
         if extra:
             it["x"] = " ".join(sorted(set(extra)))
         items.append(it)

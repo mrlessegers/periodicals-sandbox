@@ -1,47 +1,78 @@
 ---
-# Lunr search page
-layout: page 
-custom-foot: js/lunr-js.html
+# Search page: fielded search with phrases, OR and NOT over every issue and article.
+# Data: assets/data/browse.json (scripts/build_browse.py); script: _includes/js/search-js.html
+layout: page-full-width
+custom-foot: js/search-js.html
 ---
-{%- assign fields = site.data.config-search | where: 'index',true | map: 'field' -%}
-<!-- Button trigger modal -->
-<button type="button" class="btn btn-outline-primary float-end" data-bs-toggle="modal" data-bs-target="#operators">Search Options</button>
-<!-- Modal -->
-<div class="modal fade" id="operators" tabindex="-1" role="dialog" aria-labelledby="modalLabel" aria-hidden="true">
-    <div class="modal-dialog" role="document">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title" id="modalLabel">Lunr Search Options</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                <p>These advanced options can be added to your query in the search box to refine your results:</p> 
-                <ul>
-                    <li>Search a specific field: use the field name, colon, then your query, e.g. <code>title:foo</code>, <code>date:1911</code>, <code>subject:tree</code>. In this collection you can use {{ fields | join: ", " }}.</li>
-                    <li>Wildcards: add <code>*</code> to match any character(s), e.g. <code>foo*</code>, <code>*oo</code>. This is helpful for using a root to find words with all related endings.</li>
-                    <li>Fuzzy match: add <code>~</code> plus a number at the end of your query to specify a higher level of fuzziness in search, e.g. <code>foo~1</code>. This can help with misspellings.</li>
-                    <li>Boost term: add <code>^</code> plus a number to boost the relevance of a term in your query, e.g. <code>foo^10</code>. This can help reduce clutter of unrelated results if one of your terms is most important.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</div>
-
+<div class="px-lg-2 search-page">
 {{ content }}
+<form id="searchForm" role="search" class="mb-2" autocomplete="off">
+  <div class="input-group input-group-lg">
+    <input type="search" class="form-control" id="q" name="q" placeholder='e.g. brocka "third cinema"  ·  author:christie  ·  subject:censorship -hollywood' aria-label="Search the index">
+    <button class="btn btn-primary px-4" type="submit">Search</button>
+  </div>
+  <div class="d-flex flex-wrap gap-3 align-items-center mt-2 small">
+    <button type="button" class="btn btn-link btn-sm p-0" id="advToggle" aria-expanded="false" aria-controls="advPanel">Advanced search</button>
+    <button type="button" class="btn btn-link btn-sm p-0" id="tipsToggle" aria-expanded="false" aria-controls="tipsPanel">Search tips</button>
+    <span class="text-muted" id="loadNote">Loading the index…</span>
+  </div>
 
-<div class="ms-3 mt-3">
-    <form class="" role="search" id="lunrSearch" onsubmit="lunr_search(); return false;">
-        <div class="input-group input-group-lg">
-            <input id="lunrSearchBox" class="form-control " type="text" placeholder="Enter your search term..." >
-            <button class="btn btn-success" type="submit">
-                Search
-            </button>
+  <div id="tipsPanel" class="search-tips mt-2" hidden>
+    <dl>
+      <dt>Words</dt><dd>All words must match. A word matches the beginning of words: <code>film</code> finds <em>films</em> and <em>filmmaker</em>. Accents are ignored.</dd>
+      <dt>Phrases</dt><dd>Put an exact phrase in double quotes: <code>"third cinema"</code>.</dd>
+      <dt>Either word</dt><dd>Join alternatives with OR (in capitals): <code>brocka OR bernal</code>.</dd>
+      <dt>Leave out</dt><dd>Put a minus sign or NOT before a word: <code>-hollywood</code>, <code>NOT review</code>.</dd>
+      <dt>One field</dt><dd>Put the field name and a colon before a word or phrase: <code>title:</code> <code>author:</code> <code>abstract:</code> <code>heading:</code> (any index heading) <code>subject:</code> (FIAF) <code>lc:</code> (LC subjects) <code>person:</code> <code>org:</code> <code>film:</code> <code>tv:</code> <code>magazine:</code> <code>type:</code> (article type) <code>year:1994</code> or <code>year:1990-1999</code>.</dd>
+      <dt>Example</dt><dd><code>film:"insiang" OR person:brocka year:1975-1985 -type:"short review"</code></dd>
+    </dl>
+  </div>
+
+  <div id="advPanel" class="adv-panel mt-2" hidden>
+    <div id="advRows"></div>
+    <button type="button" class="btn btn-link btn-sm p-0 mb-3" id="addRow">+ Add a line</button>
+    <div class="row g-3">
+      <div class="col-md-5"><label class="form-label" for="advMag">Magazine</label><input class="form-control" id="advMag" list="magList" placeholder="Any magazine"><datalist id="magList"></datalist></div>
+      <div class="col-md-3"><label class="form-label" for="advFrom">Years</label><div class="d-flex gap-2 align-items-center"><input class="form-control" id="advFrom" inputmode="numeric" maxlength="4" placeholder="from"><span>–</span><input class="form-control" id="advTo" inputmode="numeric" maxlength="4" placeholder="to"></div></div>
+      <div class="col-md-4"><label class="form-label" for="advType">Article type</label><select class="form-select" id="advType"><option value="">Any type</option></select></div>
+      <div class="col-md-5"><span class="form-label d-block">Records</span>
+        <div class="btn-group btn-group-sm" role="group" aria-label="Records">
+          <input type="radio" class="btn-check" name="rec" id="recAll" value="" checked><label class="btn btn-outline-primary" for="recAll">Articles and issues</label>
+          <input type="radio" class="btn-check" name="rec" id="recArt" value="article"><label class="btn btn-outline-primary" for="recArt">Articles</label>
+          <input type="radio" class="btn-check" name="rec" id="recIss" value="issue"><label class="btn btn-outline-primary" for="recIss">Issues</label>
+        </div></div>
+      <div class="col-md-7 d-flex gap-2 align-items-end justify-content-md-end">
+        <button type="button" class="btn btn-outline-secondary" id="advClear">Clear</button>
+        <button type="submit" class="btn btn-primary px-4">Search</button>
+      </div>
+    </div>
+  </div>
+</form>
+
+<div id="searchOut" hidden>
+  <div class="row mt-3">
+    <aside class="col-lg-3 mb-3" aria-label="Refine">
+      <div id="refine" class="refine"></div>
+    </aside>
+    <div class="col-lg-9">
+      <div id="activeQuery" class="active-query"></div>
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+        <h2 class="h5 mb-0" id="numberOf" aria-live="polite"></h2>
+        <div class="d-flex align-items-center gap-2">
+          <label class="small text-muted" for="sortSelect">Sort</label>
+          <select class="form-select form-select-sm w-auto" id="sortSelect">
+            <option value="rel">Best match</option>
+            <option value="new">Newest first</option>
+            <option value="old">Oldest first</option>
+            <option value="mag">Magazine order</option>
+            <option value="title">Title A–Z</option>
+          </select>
         </div>
-    </form>
-    
-    <table id="lunrResults" class="table table-responsive"></table>
+      </div>
+      <div id="results"></div>
+      <nav aria-label="Result pages"><ul class="pagination flex-wrap mt-3" id="pager"></ul></nav>
+    </div>
+  </div>
 </div>
-
-<div class="mt-3">
-    <p class="text-muted">Fuzzy search powered by <a href="https://lunrjs.com/">Lunr.js</a>. <em>May take a second to load large collections!</em></p>
+<div id="searchEmpty" class="search-empty" hidden></div>
 </div>
