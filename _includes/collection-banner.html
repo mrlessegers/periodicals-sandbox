@@ -1,51 +1,17 @@
-{% if page.layout == "home-infographic" and site.data.theme.featured-image %}
-<style>
-#home-banner {
-    background-image: url('{% include image/featured-image.html %}');
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: {{ site.data.theme.home-banner-image-position | default: 'center' }};
-}
-#home-title-box {
-    padding-top: {{ site.data.theme.home-title-y-padding | default: '5em' }};
-    padding-bottom: {{ site.data.theme.home-title-y-padding | default: '5em' }};
-}
-@media screen and (max-width: 576px) {
-    #home-title-box {
-        max-height: 500px;
-    }
-}
-</style>
-<div id="home-banner" class="container-fluid mb-0 p-0">
-    <div id="home-title-box" class="position-relative" >
-        <div class="p-2 text-center text-white bg-dark bg-opacity-75">
-            {% if site.organization-logo-nav %}
-            <a class="d-none d-md-block" href="{{ site.organization-link }}">
-                <img id="home-banner-logo" src="{{ site.organization-logo-nav | relative_url }}" alt="{{ site.organization-name | escape }} home" >
-            </a>{% endif %}
-            <h1 class="display-4">{{ site.title }}</h1>
-            {% if site.tagline %}<p class="mb-0">{{ site.tagline }}</p>{% endif %}
-        </div>
-        {% unless site.data.theme.featured-image contains '/' %}
-        <div class="position-absolute bottom-0 end-0 px-2 bg-dark bg-opacity-75">
-            <a class="text-white fs-6" href="{% if featuredItem.parentid %}{{ site.data.theme.featured-image | prepend: '#' | prepend: featuredItem.parentid | prepend: '/item.html?id=' | relative_url }}{% else %}{{ site.data.theme.featured-image | prepend: '/item.html?id=' | relative_url }}{% endif %}" title="{{ featuredItem.title | escape }}">Featured Image</a>
-        </div>{% endunless %}
+{%- comment -%} Masthead on every page: film-reel mark, title and tagline. Styles in _sass/_custom.scss (.masthead). {%- endcomment -%}
+{%- assign is_sandbox = site.title contains '(SANDBOX)' -%}
+{%- assign short_title = site.title | remove: ' (SANDBOX)' -%}
+<header class="masthead">
+  <div class="container d-flex align-items-center gap-3 py-3">
+    <a class="masthead-mark" href="{{ '/' | relative_url }}" aria-hidden="true" tabindex="-1">
+      <svg viewBox="0 0 64 64" width="52" height="52" focusable="false"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="currentColor"/><circle cx="32" cy="15" r="7" fill="currentColor"/><circle cx="32" cy="49" r="7" fill="currentColor"/><circle cx="17.3" cy="23.5" r="7" fill="currentColor"/><circle cx="46.7" cy="23.5" r="7" fill="currentColor"/><circle cx="17.3" cy="40.5" r="7" fill="currentColor"/><circle cx="46.7" cy="40.5" r="7" fill="currentColor"/></svg>
+    </a>
+    <div class="flex-grow-1">
+      <div class="masthead-org">{{ site.organization-name }}</div>
+      <a class="masthead-title" href="{{ '/' | relative_url }}">{{ short_title }}</a>{% if is_sandbox %} <span class="badge sandbox-badge align-middle">Sandbox</span>{% endif %}
     </div>
-</div>
-{%- else -%}
-<div class="container">
-    <div class="row align-items-center">
-        <div id="title" class="{% if site.organization-logo-banner %}col-md-9{% else %}col-12{% endif %}">
-            <h1 class="mt-2"><a class="text-dark" href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>	 
-            {% if site.tagline %}<p>{{ site.tagline }}</p>{% endif %}
-        </div>
-        {% if site.organization-logo-banner %}
-        <div class="col-md-3 d-none d-lg-block text-end">
-            <a class="btn btn-outline-light" href="{{ site.organization-link }}">
-                <img class="img-fluid" src="{{ site.organization-logo-banner | relative_url }}" title="{{ site.organization-name }}" alt="{{ site.organization-name | escape }} home" >
-            </a>
-        </div>
-        {% endif %}
-    </div>
-</div>
-{%- endif -%}
+    {% if site.organization-logo-banner %}
+    <a class="d-none d-lg-block" href="{{ site.organization-link }}"><img class="img-fluid masthead-logo" src="{{ site.organization-logo-banner | relative_url }}" alt="{{ site.organization-name | escape }} home"></a>
+    {% endif %}
+  </div>
+</header>
