@@ -72,7 +72,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle'].forEach(function (n) {
+    ['getFormData', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'uploadCover', 'setIssueCover'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
@@ -88,6 +88,7 @@ NAV = """<div class="filmstrip"></div>
   <a class="tab" data-mode="magazine" href="?mode=magazine">New magazine</a>
   <a class="tab" data-mode="issue" href="?mode=issue">New issue</a>
   <a class="tab" data-mode="article" href="?mode=article">New article</a>
+  <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <div class="key" id="keybox"></div>
 </nav>
 """
@@ -133,7 +134,7 @@ out = out.replace(">Close</button>", ">Back to the index</button>")
 out = out.replace('placeholder="e.g. A. Mendizabal"', 'placeholder="Leave blank to use the name on your cataloguer key"')
 out = out.replace("var MODE = '<?= mode ?>';",
                   "var MODE = new URLSearchParams(location.search).get('mode');\n"
-                  "if (['magazine', 'issue', 'article'].indexOf(MODE) < 0) MODE = 'article';")
+                  "if (['magazine', 'issue', 'article', 'cover'].indexOf(MODE) < 0) MODE = 'article';")
 out = out.replace("</body>", KEY_UI + "</body>")
 
 for marker in ("<?=", "{%"):

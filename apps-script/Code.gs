@@ -33,6 +33,7 @@ function onOpen() {
     .addItem('New magazine…', 'openMagazineForm')
     .addItem('New issue…', 'openIssueForm')
     .addItem('New article…', 'openArticleForm')
+    .addItem('Change an issue cover…', 'openCoverForm')
     .addSeparator()
     .addItem('Import FIAF authority lists', 'importFiafAuthorities')
     .addSeparator()
@@ -43,6 +44,7 @@ function onOpen() {
 function openMagazineForm() { openForm_('magazine', 'New magazine record', 720, 560); }
 function openIssueForm() { openForm_('issue', 'New issue record', 820, 720); }
 function openArticleForm() { openForm_('article', 'New article record', 1100, 820); }
+function openCoverForm() { openForm_('cover', 'Issue cover', 820, 720); }
 
 function openForm_(mode, title, w, h) {
   var t = HtmlService.createTemplateFromFile('Form');
@@ -102,14 +104,14 @@ function getFormData(mode) {
     return { name: r.periodical_name, publisher: r.publisher, country: r.country, language: r.language, type: r.periodical_type };
   }).sort(function (a, b) { return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1; });
   out.countries = readTab_('countries').rows.map(function (r) { return [r.code, r.country]; });
-  if (mode === 'issue' || mode === 'article') {
+  if (mode === 'issue' || mode === 'article' || mode === 'cover') {
     var issues = readTab_('issues').rows;
     var counts = {};
     if (mode === 'article') readTab_('articles').rows.forEach(function (a) { counts[a.issue_id] = (counts[a.issue_id] || 0) + 1; });
     out.issues = issues.map(function (r) {
       return { id: r.identifier, mag: r.periodical_name, vol: r.volume, no: r.issue_number, month: r.month, year: r.date,
         heading: r.source_heading, publisher: r.publisher, link_external: r.link_external, articles: counts[r.identifier] || 0,
-        location: r.location, source: r.source, access_conditions: r.access_conditions, rightsstatement: r.rightsstatement, pages: r.pages };
+        location: r.location, source: r.source, access_conditions: r.access_conditions, rightsstatement: r.rightsstatement, pages: r.pages, cover: r.filename };
     });
   }
   if (mode === 'article') {
@@ -301,9 +303,9 @@ function doPost(e) {
 function api_(p) {
   var out;
   try {
-    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle };
+    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, uploadCover: uploadCover, setIssueCover: setIssueCover };
     if (p.fn === 'getFormData') {
-      out = getFormData(['magazine', 'issue', 'article'].indexOf(p.mode) > -1 ? p.mode : 'article');
+      out = getFormData(['magazine', 'issue', 'article', 'cover'].indexOf(p.mode) > -1 ? p.mode : 'article');
     } else if (p.fn === 'whoami') {
       out = { name: checkKey_(p.key) };
     } else if (saves[p.fn]) {
@@ -367,4 +369,54 @@ function manageCataloguerKeys() {
   delete store[hashes[n - 1]];
   saveKeyStore_(store);
   ui.alert('Revoked the key for ' + who + '.');
+}
+
+/* ---------------- issue covers ---------------- */
+/* Uploaded covers go to a Drive folder of the script owner, shared "anyone with the link can view",
+ * and the issue's filename column gets a direct image link to the file. */
+
+function coverFolder_() {
+  var props = PropertiesService.getScriptProperties(), id = props.getProperty('coverFolderId');
+  if (id) { try { return DriveApp.getFolderById(id); } catch (e) { /* folder deleted: make a new one */ } }
+  var folder = DriveApp.createFolder('UPFI Periodical Index - issue covers');
+  props.setProperty('coverFolderId', folder.getId());
+  return folder;
+}
+
+function uploadCover(u) {
+  var m = String(u.data || '').match(/^data:(image\/(jpeg|png|webp));base64,(.+)$/);
+  if (!m) throw new Error('Choose a JPEG, PNG or WebP image.');
+  var bytes = Utilities.base64Decode(m[3]);
+  if (bytes.length > 10 * 1024 * 1024) throw new Error('That image is over 10 MB. Use a smaller scan.');
+  var base = String(u.issue_id || 'cover').replace(/[^A-Za-z0-9._-]/g, '');
+  var name = base + '_' + Utilities.formatDate(new Date(), Session.getScriptTimeZone(), 'yyyyMMdd-HHmmss') + '.' + (m[2] === 'jpeg' ? 'jpg' : m[2]);
+  var file = coverFolder_().createFile(Utilities.newBlob(bytes, m[1], name));
+  try {
+    file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+  } catch (e) {
+    throw new Error('The image was saved to Drive, but Drive would not share it publicly, so the website could not show it. Check your Google account\'s sharing settings.');
+  }
+  return { url: 'https://lh3.googleusercontent.com/d/' + file.getId(), name: name };
+}
+
+function setIssueCover(c) {
+  var id = String(c.issue_id || '').trim(), url = String(c.url || '').trim();
+  if (!id) throw new Error('Choose the issue.');
+  if (url && !/^https:\/\//.test(url)) throw new Error('The cover must be an https:// web address.');
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    var sh = sheet_('issues'), values = sh.getDataRange().getDisplayValues(), headers = values[0];
+    var idCol = headers.indexOf('identifier'), fileCol = headers.indexOf('filename');
+    if (idCol < 0 || fileCol < 0) throw new Error('The Issues tab needs identifier and filename columns.');
+    for (var r = 1; r < values.length; r++) {
+      if (values[r][idCol] === id) {
+        sh.getRange(r + 1, fileCol + 1).setNumberFormat('@').setValue(url);
+        return { issue_id: id, url: url, heading: values[r][headers.indexOf('source_heading')] };
+      }
+    }
+    throw new Error('Issue ' + id + ' is not in the Issues tab.');
+  } finally {
+    lock.releaseLock();
+  }
 }
