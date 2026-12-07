@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Studio Magazine, Vol. 1, no. 91 (Octobre 1994)"
+permalink: "/issues/UPFI-TCC-PER-00511.html"
+issue_id: "UPFI-TCC-PER-00511"
+objectid: "upfiperiod_011356"
+magazine: "Studio Magazine"
+magazine_slug: "studio-magazine"
+label: "Vol. 1, no. 91 (Oct 1994)"
+volume: "1"
+issue_number: "91"
+month: "Oct"
+year: "1994"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Studio%20Magazine%20Covers/UPFI-PER-2025-00511.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00510", "label": "Vol. 1, no. 77 (Sept 1993)"}
+next: null
+articles: []
+---

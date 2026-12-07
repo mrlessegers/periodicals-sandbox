@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Martial Arts Movies, Vol. 1, no. 5 (November 1981)"
+permalink: "/issues/UPFI-TCC-PER-00203.html"
+issue_id: "UPFI-TCC-PER-00203"
+objectid: "upfiperiod_011026"
+magazine: "Martial Arts Movies"
+magazine_slug: "martial-arts-movies"
+label: "Vol. 1, no. 5 (Nov 1981)"
+volume: "1"
+issue_number: "5"
+month: "Nov"
+year: "1981"
+publisher: "CFW Enterprises"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Martial%20Arts%20Movies%20Covers/UPFI-PER-2025-00203.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: {"id": "UPFI-TCC-PER-00204", "label": "Vol. 2, no. 1 (Jan 1982)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 16, no. 1 (January 1991)"
+permalink: "/issues/UPFI-TCC-PER-00492.html"
+issue_id: "UPFI-TCC-PER-00492"
+objectid: "upfiperiod_011337"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 16, no. 1 (Jan 1991)"
+volume: "16"
+issue_number: "1"
+month: "Jan"
+year: "1991"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00492.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00491", "label": "Vol. 15, no. 14 (Nov 1990)"}
+next: {"id": "UPFI-TCC-PER-00493", "label": "Vol. 16, no. 4 (Apr 1991)"}
+articles: []
+---

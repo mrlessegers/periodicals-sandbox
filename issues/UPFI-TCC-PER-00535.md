@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie Maker, Vol. 22, no. 114 (Summer 2015)"
+permalink: "/issues/UPFI-TCC-PER-00535.html"
+issue_id: "UPFI-TCC-PER-00535"
+objectid: "upfiperiod_011380"
+magazine: "Movie Maker"
+magazine_slug: "movie-maker"
+label: "Vol. 22, no. 114 (Summer 2015)"
+volume: "22"
+issue_number: "114"
+month: "Summer"
+year: "2015"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00535.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00534", "label": "Vol. 21, no. 110 (Guide to Filmmaking 2015)"}
+next: {"id": "UPFI-TCC-PER-00536", "label": "Vol. 22, no. 115 (Fall 2015)"}
+articles: []
+---

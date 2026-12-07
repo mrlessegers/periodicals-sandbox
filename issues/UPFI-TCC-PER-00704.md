@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Scandinavian Film News, Vol. 1, no. 1 (November 1981)"
+permalink: "/issues/UPFI-TCC-PER-00704.html"
+issue_id: "UPFI-TCC-PER-00704"
+objectid: "upfiperiod_011549"
+magazine: "Scandinavian Film News"
+magazine_slug: "scandinavian-film-news"
+label: "Vol. 1, no. 1 (Nov 1981)"
+volume: "1"
+issue_number: "1"
+month: "Nov"
+year: "1981"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00704.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

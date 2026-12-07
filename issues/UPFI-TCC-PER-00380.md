@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Super 8 Filmaker, Vol. 7, no. 3 (May 1979)"
+permalink: "/issues/UPFI-TCC-PER-00380.html"
+issue_id: "UPFI-TCC-PER-00380"
+objectid: "upfiperiod_011225"
+magazine: "Super 8 Filmaker"
+magazine_slug: "super-8-filmaker"
+label: "Vol. 7, no. 3 (May 1979)"
+volume: "7"
+issue_number: "3"
+month: "May"
+year: "1979"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Super8%20Filmmaker%20Covers/UPFI-PER-2025-00380.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00379", "label": "Vol. 7, no. 1 (Jan-Feb 1979)"}
+next: {"id": "UPFI-TCC-PER-00381", "label": "Vol. 7, no. 5 (July-Aug 1979)"}
+articles: []
+---

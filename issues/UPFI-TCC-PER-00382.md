@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Super 8 Filmaker, Vol. 7, no. 6 (September / October 1979)"
+permalink: "/issues/UPFI-TCC-PER-00382.html"
+issue_id: "UPFI-TCC-PER-00382"
+objectid: "upfiperiod_011227"
+magazine: "Super 8 Filmaker"
+magazine_slug: "super-8-filmaker"
+label: "Vol. 7, no. 6 (Sept-Oct 1979)"
+volume: "7"
+issue_number: "6"
+month: "Sept-Oct"
+year: "1979"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Super8%20Filmmaker%20Covers/UPFI-PER-2025-00382.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00381", "label": "Vol. 7, no. 5 (July-Aug 1979)"}
+next: {"id": "UPFI-TCC-PER-00383", "label": "Vol. 7, no. 8 (Dec 1979)"}
+articles: []
+---

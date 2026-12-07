@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Starlog The Magazine of the Future no. 44 (March 1981)"
+permalink: "/issues/UPFI-TCC-PER-00574.html"
+issue_id: "UPFI-TCC-PER-00574"
+objectid: "upfiperiod_011419"
+magazine: "Starlog The Magazine of the Future"
+magazine_slug: "starlog-the-magazine-of-the-future"
+label: "no. 44 (Mar 1981)"
+volume: ""
+issue_number: "44"
+month: "Mar"
+year: "1981"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Starlog%20Covers/UPFI-PER-2025-00574.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00573", "label": "no. 38 (Sept 1980)"}
+next: {"id": "UPFI-TCC-PER-00575", "label": "no. 45 (Apr 1981)"}
+articles: []
+---

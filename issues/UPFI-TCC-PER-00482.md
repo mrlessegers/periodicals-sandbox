@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 11, no. 10 (September 1986)"
+permalink: "/issues/UPFI-TCC-PER-00482.html"
+issue_id: "UPFI-TCC-PER-00482"
+objectid: "upfiperiod_011327"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 11, no. 10 (Sept 1986)"
+volume: "11"
+issue_number: "10"
+month: "Sept"
+year: "1986"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00482.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00481", "label": "Vol. 11, no. 7 (May 1986)"}
+next: {"id": "UPFI-TCC-PER-00483", "label": "Vol. 12, no. 4 (Jan-Feb 1987)"}
+articles: []
+---

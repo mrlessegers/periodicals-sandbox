@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Film Threat: The Other Movie Magazine no. 20 (February 1995)"
+permalink: "/issues/UPFI-TCC-PER-00405.html"
+issue_id: "UPFI-TCC-PER-00405"
+objectid: "upfiperiod_011250"
+magazine: "Film Threat: The Other Movie Magazine"
+magazine_slug: "film-threat-the-other-movie-magazine"
+label: "no. 20 (Feb 1995)"
+volume: ""
+issue_number: "20"
+month: "Feb"
+year: "1995"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Threat%20Covers/upfi-per-2025-00405.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00404", "label": "no. 18 (Oct 1994)"}
+next: {"id": "UPFI-TCC-PER-00406", "label": "no. 22 (June 1995)"}
+articles: []
+---

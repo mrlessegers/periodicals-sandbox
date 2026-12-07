@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Bomb no. 43 (Spring 1993)"
+permalink: "/issues/UPFI-TCC-PER-00541.html"
+issue_id: "UPFI-TCC-PER-00541"
+objectid: "upfiperiod_011386"
+magazine: "Bomb"
+magazine_slug: "bomb"
+label: "no. 43 (Spring 1993)"
+volume: ""
+issue_number: "43"
+month: "Spring"
+year: "1993"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00541.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00540", "label": "no. 41 (Fall 1992)"}
+next: {"id": "UPFI-TCC-PER-00542", "label": "no. 45 (Fall 1993)"}
+articles: []
+---

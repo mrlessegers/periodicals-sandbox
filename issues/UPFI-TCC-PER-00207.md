@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Martial Arts Movies, Vol. 2, no. 5 (May 1982)"
+permalink: "/issues/UPFI-TCC-PER-00207.html"
+issue_id: "UPFI-TCC-PER-00207"
+objectid: "upfiperiod_011030"
+magazine: "Martial Arts Movies"
+magazine_slug: "martial-arts-movies"
+label: "Vol. 2, no. 5 (May 1982)"
+volume: "2"
+issue_number: "5"
+month: "May"
+year: "1982"
+publisher: "CFW Enterprises"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Martial%20Arts%20Movies%20Covers/UPFI-PER-2025-00207.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00206", "label": "Vol. 2, no. 4 (Apr 1982)"}
+next: {"id": "UPFI-TCC-PER-00208", "label": "Vol. 2, no. 6 (June 1982)"}
+articles: []
+---

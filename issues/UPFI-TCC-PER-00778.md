@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie (Chinese) no. 106 (March 1983)"
+permalink: "/issues/UPFI-TCC-PER-00778.html"
+issue_id: "UPFI-TCC-PER-00778"
+objectid: "upfiperiod_011623"
+magazine: "Movie (Chinese)"
+magazine_slug: "movie-chinese"
+label: "no. 106 (Mar 1983)"
+volume: ""
+issue_number: "106"
+month: "Mar"
+year: "1983"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00778.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00777", "label": "no. 100 (Dec 1982)"}
+next: null
+articles: []
+---

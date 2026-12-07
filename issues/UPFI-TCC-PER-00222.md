@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Film International: A Cross-Cultural Review, Vol. 1, no. 3 (Summer 1993)"
+permalink: "/issues/UPFI-TCC-PER-00222.html"
+issue_id: "UPFI-TCC-PER-00222"
+objectid: "upfiperiod_011045"
+magazine: "Film International: A Cross-Cultural Review"
+magazine_slug: "film-international-a-cross-cultural-review"
+label: "Vol. 1, no. 3 (Summer 1993)"
+volume: "1"
+issue_number: "3"
+month: "Summer"
+year: "1993"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20International%20A%20Cross%20Cultural%20Covers/UPFI-PER-2025-00222.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00221", "label": "Vol. 1, no. 2 (Spring 1993)"}
+next: null
+articles: []
+---

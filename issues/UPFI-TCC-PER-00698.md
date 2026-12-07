@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "The Saturday Evening Post, Vol. 250, no. 5 (July/August 1978)"
+permalink: "/issues/UPFI-TCC-PER-00698.html"
+issue_id: "UPFI-TCC-PER-00698"
+objectid: "upfiperiod_011543"
+magazine: "The Saturday Evening Post"
+magazine_slug: "the-saturday-evening-post"
+label: "Vol. 250, no. 5 (July-Aug 1978)"
+volume: "250"
+issue_number: "5"
+month: "July-Aug"
+year: "1978"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00698.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

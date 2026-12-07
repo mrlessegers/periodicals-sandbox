@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Video Business no.  (March 12,  1993)"
+permalink: "/issues/UPFI-TCC-PER-00773.html"
+issue_id: "UPFI-TCC-PER-00773"
+objectid: "upfiperiod_011618"
+magazine: "Video Business"
+magazine_slug: "video-business"
+label: "March 12, 1993"
+volume: ""
+issue_number: ""
+month: "March 12,"
+year: "1993"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00773.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00772", "label": "February 28, 1992"}
+next: null
+articles: []
+---

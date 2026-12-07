@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "VideoGraphy, Vol. 32, no. 8 (August 2007)"
+permalink: "/issues/UPFI-TCC-PER-00613.html"
+issue_id: "UPFI-TCC-PER-00613"
+objectid: "upfiperiod_011458"
+magazine: "VideoGraphy"
+magazine_slug: "videography"
+label: "Vol. 32, no. 8 (Aug 2007)"
+volume: "32"
+issue_number: "8"
+month: "Aug"
+year: "2007"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00613.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00612", "label": "Vol. 31, no. 11 (Nov 2006)"}
+next: null
+articles: []
+---

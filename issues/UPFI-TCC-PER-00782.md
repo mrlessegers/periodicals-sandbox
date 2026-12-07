@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Martial Arts Legends, Vol. Bruce Lee Special, no. 2 (September 1994)"
+permalink: "/issues/UPFI-TCC-PER-00782.html"
+issue_id: "UPFI-TCC-PER-00782"
+objectid: "upfiperiod_011627"
+magazine: "Martial Arts Legends"
+magazine_slug: "martial-arts-legends"
+label: "Vol. Bruce Lee Special, no. 2 (Sept 1994)"
+volume: "Bruce Lee Special"
+issue_number: "2"
+month: "Sept"
+year: "1994"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00782.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

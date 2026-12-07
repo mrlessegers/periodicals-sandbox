@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Cahiers du Cinema no. 475 (Janvier 1994)"
+permalink: "/issues/UPFI-TCC-PER-00212.html"
+issue_id: "UPFI-TCC-PER-00212"
+objectid: "upfiperiod_011035"
+magazine: "Cahiers du Cinema"
+magazine_slug: "cahiers-du-cinema"
+label: "no. 475 (Jan 1994)"
+volume: ""
+issue_number: "475"
+month: "Jan"
+year: "1994"
+publisher: "Le Monde"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cahiers%20du%20Cinema%20Covers/UPFI-PER-2025-00212.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: {"id": "UPFI-TCC-PER-00213", "label": "no. 479/80 (May 1994)"}
+articles: []
+---

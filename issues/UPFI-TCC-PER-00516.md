@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie Maker, Vol. 11, no. 53 (Winter 2004)"
+permalink: "/issues/UPFI-TCC-PER-00516.html"
+issue_id: "UPFI-TCC-PER-00516"
+objectid: "upfiperiod_011361"
+magazine: "Movie Maker"
+magazine_slug: "movie-maker"
+label: "Vol. 11, no. 53 (Winter 2004)"
+volume: "11"
+issue_number: "53"
+month: "Winter"
+year: "2004"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00516.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00515", "label": "Vol. 10, no. 50 (Spring 2003)"}
+next: {"id": "UPFI-TCC-PER-00517", "label": "Vol. 11, no. 54 (Spring 2004)"}
+articles: []
+---

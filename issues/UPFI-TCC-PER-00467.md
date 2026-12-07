@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 5, no. 6 (April 1980)"
+permalink: "/issues/UPFI-TCC-PER-00467.html"
+issue_id: "UPFI-TCC-PER-00467"
+objectid: "upfiperiod_011312"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 5, no. 6 (Apr 1980)"
+volume: "5"
+issue_number: "6"
+month: "Apr"
+year: "1980"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00467.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00466", "label": "Vol. 5, no. 4 (Mar 1980)"}
+next: {"id": "UPFI-TCC-PER-00468", "label": "Vol. 5, no. 9 (July-Aug 1980)"}
+articles: []
+---

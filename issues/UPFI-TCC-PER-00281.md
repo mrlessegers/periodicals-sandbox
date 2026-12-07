@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Fangoria no. 220 (March 2003)"
+permalink: "/issues/UPFI-TCC-PER-00281.html"
+issue_id: "UPFI-TCC-PER-00281"
+objectid: "upfiperiod_011126"
+magazine: "Fangoria"
+magazine_slug: "fangoria"
+label: "no. 220 (Mar 2003)"
+volume: ""
+issue_number: "220"
+month: "Mar"
+year: "2003"
+publisher: "Fangoria Publishing, LLC"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Fangoria%20Covers/UPFI-PER-2025-00281.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00280", "label": "no. 219 (Jan 2002)"}
+next: {"id": "UPFI-TCC-PER-00282", "label": "no. 221 (Apr 2003)"}
+articles: []
+---

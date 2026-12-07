@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Cinema Scope no. 70 (Spring 2017)"
+permalink: "/issues/UPFI-TCC-PER-00061.html"
+issue_id: "UPFI-TCC-PER-00061"
+objectid: "upfiperiod_002388"
+magazine: "Cinema Scope"
+magazine_slug: "cinema-scope"
+label: "no. 70 (Spring 2017)"
+volume: ""
+issue_number: "70"
+month: "Spring"
+year: "2017"
+publisher: "Mark Peranson"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%20Covers/UPFI-PER-2025-00061.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00060", "label": "no. 67 (Summer 2016)"}
+next: {"id": "UPFI-TCC-PER-00062", "label": "no. 72 (Fall 2017)"}
+articles: [{"id": "upfiperiod_002389", "title": "Editor's Note.", "creator": "Peranson, Mark", "pages": "p. 5 (1 p)", "nature": "ED Editorial"}, {"id": "upfiperiod_002390", "title": "The Quest for Beauty: James Gray and <em>The Lost City of Z</em>.", "creator": "Kasman, Daniel", "pages": "pp. 6-13 (8 p)", "nature": "I Interview"}, {"id": "upfiperiod_002391", "title": "Orchestrating the Apocalypse: The Survival Horror of Paul W.S. Anderson's <em>Resident Evils</em>.", "creator": "Huber, Christoph", "pages": "pp.14-18 (5 p)", "nature": "A Article"}, {"id": "upfiperiod_002392", "title": "Small Things and Big Things: Feng Xiaogang's <em>I Am Not Madame Bovary.</em>", "creator": "Kraicer, Shelly", "pages": "pp. 19-22 (4 p)", "nature": "A Article"}, {"id": "upfiperiod_002393", "title": "Cinema Concrete: Dane Komljen's <em>All the Cities of the North</em>.", "creator": "Koehler, Robert", "pages": "pp. 23-28 (6 p)", "nature": "I Interview"}, {"id": "upfiperiod_002394", "title": "The Land of Sound, the Land of Images: On Recent Works by Sky Hopinka.", "creator": "Cumming, Jesse", "pages": "pp. 29-31 (3 p)", "nature": "A Article"}, {"id": "upfiperiod_002395", "title": "Common Boston: Dennis Lahane on Screen.", "creator": "Rogers, Sean", "pages": "pp. 32-35 (3 p)", "nature": "A Article"}, {"id": "upfiperiod_002396", "title": "First Do No Harm: Hugh Gibson on <em>The Stairs</em>.", "creator": "Muredda, Angelo", "pages": "pp. 36-39 (3 p)", "nature": "I Interview"}, {"id": "upfiperiod_002397", "title": "Unseen Forces: Joshua Bonnetta in Sound and Image.", "creator": "Sicinski, Michael", "pages": "pp. 40-43 (4 p)", "nature": "A Article"}, {"id": "upfiperiod_002398", "title": "A Workingman's Life: Michael Glawogger, Monika Willi, and Untitled.", "creator": "Picard, Andrea", "pages": "pp. 44-47 (4 p)", "nature": "I Interview"}, {"id": "upfiperiod_002399", "title": "Agitate Everywhere: On Sergei Eisenstein's Drawings.", "creator": "Coldiron, Phil", "pages": "pp. 48-51 (4 p)", "nature": "A Article"}, {"id": "upfiperiod_002400", "title": "Indeed, We Know: On the Video Art of Elizabeth Price.", "creator": "Williams, Blake", "pages": "pp. 52-55 (4 p)", "nature": "A Article"}, {"id": "upfiperiod_002401", "title": "Sundance (I) - I Don't Feel At Home in This Festival Any More.", "creator": "Fletcher, Alicia", "pages": "pp. 56-58 (3 p)", "nature": "R Review"}, {"id": "upfiperiod_002402", "title": "Sundance (II) - A Few Useful Details.", "creator": "Kuehner, Jay", "pages": "pp. 59-61 (3 p)", "nature": "R Review"}, {"id": "upfiperiod_002403", "title": "Berlin - <em>Bright Nights</em> and Non-Events.", "creator": "Cronk, Jordan", "pages": "pp. 62-64 (3 p)", "nature": "R Review"}, {"id": "upfiperiod_002404", "title": "Nothing Will Die: John Hurt, 1940-2017.", "creator": "Nayman, Adam", "pages": "pp. 65-67 (3 p)", "nature": "O Obituary"}, {"id": "upfiperiod_002405", "title": "Too Much Johnson?: <em>Nirvanna the Band the Show</em>.", "creator": "Anderson, Jason", "pages": "pp. 68-69 (2 p)", "nature": "R Review"}, {"id": "upfiperiod_002406", "title": "Clarifications and Spring Cleaning.", "creator": "Rosenbaum, Jonathan", "pages": "pp. 70-73 (4 p)", "nature": "A Article"}, {"id": "upfiperiod_002407", "title": "<em>Silence</em>.", "creator": "Tracy, Andrew", "pages": "pp. 74-75 (2 p)", "nature": "R Review"}, {"id": "upfiperiod_002408", "title": "<em>Get Out</em>.", "creator": "Nayman, Adam", "pages": "pp. 76-77 (2 p)", "nature": "R Review"}, {"id": "upfiperiod_002409", "title": "<em>Maliglutit (Searchers)</em>.", "creator": "La France, Samuel", "pages": "pp. 78-79 (2 p)", "nature": "R Review"}, {"id": "upfiperiod_002410", "title": "Will Hindle's <em>Billabong</em>.", "creator": "Stephens, Chuck", "pages": "p. 80 (1 p)", "nature": "R Review"}]
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Creative Screenwriting, Vol. 6, no. 2 (March/April 1999)"
+permalink: "/issues/UPFI-TCC-PER-00629.html"
+issue_id: "UPFI-TCC-PER-00629"
+objectid: "upfiperiod_011474"
+magazine: "Creative Screenwriting"
+magazine_slug: "creative-screenwriting"
+label: "Vol. 6, no. 2 (Mar-Apr 1999)"
+volume: "6"
+issue_number: "2"
+month: "Mar-Apr"
+year: "1999"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00629.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00730", "label": "Summer 1994"}
+next: {"id": "UPFI-TCC-PER-00631", "label": "Vol. 9, no. 2 (Mar-Apr 2002)"}
+articles: []
+---

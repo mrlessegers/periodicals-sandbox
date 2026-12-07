@@ -1,0 +1,56 @@
+---
+# one issue: details and its articles, with a filter box
+layout: page
+---
+<nav aria-label="breadcrumb"><ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="{{ '/magazines/' | relative_url }}">Magazines</a></li>
+  <li class="breadcrumb-item"><a href="{{ '/magazines/' | append: page.magazine_slug | append: '.html' | relative_url }}">{{ page.magazine | escape }}</a></li>
+  <li class="breadcrumb-item active" aria-current="page">{{ page.label | escape }}</li>
+</ol></nav>
+<div class="row">
+  {%- if page.cover != "" %}
+  <div class="col-md-3 mb-3"><img class="img-fluid border lazyload" data-src="{{ page.cover }}" alt="Cover of {{ page.title | escape }}"></div>
+  {%- endif %}
+  <div class="col">
+    <h1 class="h2">{{ page.title | escape }}</h1>
+    <dl class="row">
+      {%- if page.publisher != "" %}<dt class="col-sm-3">Publisher</dt><dd class="col-sm-9">{{ page.publisher | escape }}</dd>{% endif %}
+      {%- if page.volume != "" %}<dt class="col-sm-3">Volume</dt><dd class="col-sm-9">{{ page.volume | escape }}</dd>{% endif %}
+      {%- if page.issue_number != "" %}<dt class="col-sm-3">Issue</dt><dd class="col-sm-9">{{ page.issue_number | escape }}</dd>{% endif %}
+      {%- if page.month != "" or page.year != "" %}<dt class="col-sm-3">Date</dt><dd class="col-sm-9">{{ page.month | escape }} {{ page.year | escape }}</dd>{% endif %}
+      {%- if page.pages != "" %}<dt class="col-sm-3">Pages</dt><dd class="col-sm-9">{{ page.pages | escape }}</dd>{% endif %}
+      {%- if page.availability != "" %}<dt class="col-sm-3">Online copy</dt><dd class="col-sm-9">{% if page.link_external != "" %}<a href="{{ page.link_external }}" target="_blank" rel="noopener">View online</a>{% else %}{{ page.availability | escape }}{% endif %}</dd>{% endif %}
+      <dt class="col-sm-3">Articles indexed</dt><dd class="col-sm-9">{{ page.articles | size }}</dd>
+    </dl>
+    <a class="btn btn-outline-primary btn-sm" href="{{ '/item.html' | relative_url }}?id={{ page.objectid }}">Full issue record</a>
+  </div>
+</div>
+
+<h2 class="h4 mt-4">Articles</h2>
+<input id="issueFilter" class="form-control mb-3" type="search" placeholder="Search this issue by title, author, pages or type" aria-label="Search this issue">
+<table class="table table-hover" id="issueTable">
+  <thead><tr><th scope="col">Pages</th><th scope="col">Article</th><th scope="col">Author</th><th scope="col">Type</th></tr></thead>
+  <tbody>
+  {%- for a in page.articles %}
+    <tr><td class="text-nowrap">{{ a.pages | escape }}</td><td><a href="{{ '/item.html' | relative_url }}?id={{ a.id }}">{{ a.title }}</a></td><td>{{ a.creator | escape }}</td><td>{{ a.nature | escape }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+<p id="issueNone" class="text-muted" style="display:none">No articles in this issue match.</p>
+
+<nav class="d-flex justify-content-between my-4" aria-label="Other issues">
+  <span>{% if page.prev %}<a href="{{ '/issues/' | append: page.prev.id | append: '.html' | relative_url }}">&laquo; {{ page.prev.label | escape }}</a>{% endif %}</span>
+  <span>{% if page.next %}<a href="{{ '/issues/' | append: page.next.id | append: '.html' | relative_url }}">{{ page.next.label | escape }} &raquo;</a>{% endif %}</span>
+</nav>
+<script>
+document.getElementById('issueFilter').addEventListener('input', function () {
+  var terms = this.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
+  document.querySelectorAll('#issueTable tbody tr').forEach(function (tr) {
+    var t = tr.textContent.toLowerCase();
+    var ok = terms.every(function (w) { return t.indexOf(w) > -1; });
+    tr.style.display = ok ? '' : 'none';
+    if (ok) shown++;
+  });
+  document.getElementById('issueNone').style.display = shown ? 'none' : '';
+});
+</script>

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Newsweek no.  (October 1976)"
+permalink: "/issues/UPFI-TCC-PER-00688.html"
+issue_id: "UPFI-TCC-PER-00688"
+objectid: "upfiperiod_011533"
+magazine: "Newsweek"
+magazine_slug: "newsweek"
+label: "Oct 1976"
+volume: ""
+issue_number: ""
+month: "Oct"
+year: "1976"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00688.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00687", "label": "Feb 1976"}
+next: {"id": "UPFI-TCC-PER-00689", "label": "Apr 1978"}
+articles: []
+---

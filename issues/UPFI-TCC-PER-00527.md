@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie Maker, Vol. 19, no. 99 (The Future of Filmmaking 2012)"
+permalink: "/issues/UPFI-TCC-PER-00527.html"
+issue_id: "UPFI-TCC-PER-00527"
+objectid: "upfiperiod_011372"
+magazine: "Movie Maker"
+magazine_slug: "movie-maker"
+label: "Vol. 19, no. 99 (The Future of Filmmaking 2012)"
+volume: "19"
+issue_number: "99"
+month: "The Future of Filmmaking"
+year: "2012"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00527.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00526", "label": "Vol. 18, no. 94 (Summer 2011)"}
+next: {"id": "UPFI-TCC-PER-00528", "label": "Vol. 19, no. 100 (Summer/Early Fall 2012)"}
+articles: []
+---

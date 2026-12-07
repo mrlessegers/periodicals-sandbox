@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Scarlet Street: The Magazine of Mystery and Horror no. 22 (Winter 1996)"
+permalink: "/issues/UPFI-TCC-PER-00231.html"
+issue_id: "UPFI-TCC-PER-00231"
+objectid: "upfiperiod_011054"
+magazine: "Scarlet Street: The Magazine of Mystery and Horror"
+magazine_slug: "scarlet-street-the-magazine-of-mystery-and-horror"
+label: "no. 22 (Winter 1996)"
+volume: ""
+issue_number: "22"
+month: "Winter"
+year: "1996"
+publisher: "Scarlet Street, Inc."
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Scarlet%20Street%20Covers/UPFI-PER-2025-00231.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00230", "label": "no. 18 (Spring 1995)"}
+next: {"id": "UPFI-TCC-PER-00232", "label": "no. 23 (1997)"}
+articles: []
+---

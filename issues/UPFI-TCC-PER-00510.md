@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Studio Magazine, Vol. 1, no. 77 (Septembre 1993)"
+permalink: "/issues/UPFI-TCC-PER-00510.html"
+issue_id: "UPFI-TCC-PER-00510"
+objectid: "upfiperiod_011355"
+magazine: "Studio Magazine"
+magazine_slug: "studio-magazine"
+label: "Vol. 1, no. 77 (Sept 1993)"
+volume: "1"
+issue_number: "77"
+month: "Sept"
+year: "1993"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Studio%20Magazine%20Covers/UPFI-PER-2025-00510.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00509", "label": "Vol. 1, no. 73 (May 1993)"}
+next: {"id": "UPFI-TCC-PER-00511", "label": "Vol. 1, no. 91 (Oct 1994)"}
+articles: []
+---

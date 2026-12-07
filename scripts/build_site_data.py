@@ -8,7 +8,11 @@ month) are copied onto each article so articles can be browsed and filtered by t
 Usage:  python3 scripts/build_site_data.py
 """
 import csv
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_pages  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
@@ -22,7 +26,7 @@ SITE_COLS = [
     "nature2_heading", "abstract", "language", "biographical_heading", "corporate_name_heading",
     "film_description_heading", "TV_description_heading", "subject", "indexing_history", "link",
     "type", "format", "availability", "copies", "link_external", "access_conditions",
-    "rightsstatement", "location", "citation",
+    "rightsstatement", "location", "citation", "issue_page", "magazine_page",
 ]
 INHERITED = ["periodical_name", "periodical_type", "publisher", "volume", "issue_number", "month", "date"]
 
@@ -57,6 +61,12 @@ def main():
     orphans = [a for a in articles if a["issue_id"] not in by_id]
     if orphans:
         raise SystemExit(f"{len(orphans)} articles point at an issue that does not exist, e.g. {orphans[0]['objectid']}")
+
+    slugs = build_pages.build(periodicals, issues, articles)
+    for r in out:
+        iid = r["identifier"] if r["record_level"] == "Issue Record" else r["issue_id"]
+        r["issue_page"] = f"issues/{iid}.html"
+        r["magazine_page"] = f"magazines/{slugs.get(r['periodical_name'], build_pages.slugify(r['periodical_name']))}.html"
 
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=SITE_COLS, extrasaction="ignore")

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Action Film, Vol. 2, no. 3 (March 1983)"
+permalink: "/issues/UPFI-TCC-PER-00708.html"
+issue_id: "UPFI-TCC-PER-00708"
+objectid: "upfiperiod_011553"
+magazine: "Action Film"
+magazine_slug: "action-film"
+label: "Vol. 2, no. 3 (Mar 1983)"
+volume: "2"
+issue_number: "3"
+month: "Mar"
+year: "1983"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00708.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

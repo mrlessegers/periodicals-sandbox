@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Fighting Stars, Vol. 10, no. 1 (February 1983)"
+permalink: "/issues/UPFI-TCC-PER-00710.html"
+issue_id: "UPFI-TCC-PER-00710"
+objectid: "upfiperiod_011555"
+magazine: "Fighting Stars"
+magazine_slug: "fighting-stars"
+label: "Vol. 10, no. 1 (Feb 1983)"
+volume: "10"
+issue_number: "1"
+month: "Feb"
+year: "1983"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00710.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

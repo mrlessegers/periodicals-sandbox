@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Super 8 Filmaker, Vol. 5, no. 7 (November 1977)"
+permalink: "/issues/UPFI-TCC-PER-00376.html"
+issue_id: "UPFI-TCC-PER-00376"
+objectid: "upfiperiod_011221"
+magazine: "Super 8 Filmaker"
+magazine_slug: "super-8-filmaker"
+label: "Vol. 5, no. 7 (Nov 1977)"
+volume: "5"
+issue_number: "7"
+month: "Nov"
+year: "1977"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Super8%20Filmmaker%20Covers/UPFI-PER-2025-00376.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00375", "label": "Vol. 5, no. 4 (June 1977)"}
+next: {"id": "UPFI-TCC-PER-00377", "label": "Vol. 6, no. 1 (Jan-Feb 1978)"}
+articles: []
+---

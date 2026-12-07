@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Res, Vol. 6, no. 2 (March/April 2003)"
+permalink: "/issues/UPFI-TCC-PER-00330.html"
+issue_id: "UPFI-TCC-PER-00330"
+objectid: "upfiperiod_011175"
+magazine: "Res"
+magazine_slug: "res"
+label: "Vol. 6, no. 2 (Mar-Apr 2003)"
+volume: "6"
+issue_number: "2"
+month: "Mar-Apr"
+year: "2003"
+publisher: "RES Media Group"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Res%20Covers/UPFI-PER-2025-00330.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00329", "label": "Vol. 6, no. 5 (Nov-Dec 2002)"}
+next: {"id": "UPFI-TCC-PER-00331", "label": "Vol. 6, no. 4 (July-Aug 2003)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Cinematographer, Vol. 84, no. 10 (October 2003)"
+permalink: "/issues/UPFI-TCC-PER-00323.html"
+issue_id: "UPFI-TCC-PER-00323"
+objectid: "upfiperiod_011168"
+magazine: "American Cinematographer"
+magazine_slug: "american-cinematographer"
+label: "Vol. 84, no. 10 (Oct 2003)"
+volume: "84"
+issue_number: "10"
+month: "Oct"
+year: "2003"
+publisher: "A. S. C. Holding Corporation"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Cinematographer%20Covers/UPFI-PER-2025-00323.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00322", "label": "Vol. 84, no. 9 (Sept 2003)"}
+next: {"id": "UPFI-TCC-PER-00324", "label": "Vol. 94, no. 4 (Apr 2013)"}
+articles: []
+---

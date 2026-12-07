@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Videoscope, Vol. 1, no. 20 (Fall 1996)"
+permalink: "/issues/UPFI-TCC-PER-00616.html"
+issue_id: "UPFI-TCC-PER-00616"
+objectid: "upfiperiod_011461"
+magazine: "Videoscope"
+magazine_slug: "videoscope"
+label: "Vol. 1, no. 20 (Fall 1996)"
+volume: "1"
+issue_number: "20"
+month: "Fall"
+year: "1996"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00616.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00614", "label": "Vol. 1, no. 19 (Summer 1996)"}
+next: null
+articles: []
+---

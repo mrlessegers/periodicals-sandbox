@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Hong Kong Film Archive Newsletter no. 86 (November 2018)"
+permalink: "/issues/UPFI-TCC-PER-00442.html"
+issue_id: "UPFI-TCC-PER-00442"
+objectid: "upfiperiod_011287"
+magazine: "Hong Kong Film Archive Newsletter"
+magazine_slug: "hong-kong-film-archive-newsletter"
+label: "no. 86 (Nov 2018)"
+volume: ""
+issue_number: "86"
+month: "Nov"
+year: "2018"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Hong%20Kong%20Film%20Archive%20Covers/UPFI-PER-2025-00442.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00441", "label": "no. 85 (Aug 2018)"}
+next: {"id": "UPFI-TCC-PER-00443", "label": "no. 87 (Feb 2019)"}
+articles: []
+---

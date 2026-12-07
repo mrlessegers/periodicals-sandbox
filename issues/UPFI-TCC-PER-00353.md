@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Filmmaker: The Magazine of Independent Film, Vol. 11, no. 1 (Fall 2002)"
+permalink: "/issues/UPFI-TCC-PER-00353.html"
+issue_id: "UPFI-TCC-PER-00353"
+objectid: "upfiperiod_011198"
+magazine: "Filmmaker: The Magazine of Independent Film"
+magazine_slug: "filmmaker-the-magazine-of-independent-film"
+label: "Vol. 11, no. 1 (Fall 2002)"
+volume: "11"
+issue_number: "1"
+month: "Fall"
+year: "2002"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmmaker%20Covers/UPFI-PER-2025-00353.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00352", "label": "Vol. 10, no. 2 (Winter 2002)"}
+next: {"id": "UPFI-TCC-PER-00354", "label": "Vol. 11, no. 3 (Spring 2003)"}
+articles: []
+---

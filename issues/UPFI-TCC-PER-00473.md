@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 7, no. 8 (June 1982)"
+permalink: "/issues/UPFI-TCC-PER-00473.html"
+issue_id: "UPFI-TCC-PER-00473"
+objectid: "upfiperiod_011318"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 7, no. 8 (June 1982)"
+volume: "7"
+issue_number: "8"
+month: "June"
+year: "1982"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00473.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00472", "label": "Vol. 6, no. 3 (Dec 1980)"}
+next: {"id": "UPFI-TCC-PER-00474", "label": "Vol. 8, no. 6 (Apr 1983)"}
+articles: []
+---

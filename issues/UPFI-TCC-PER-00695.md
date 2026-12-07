@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "The Hollywood Reporter, Vol. 329, no. 43 (1993)"
+permalink: "/issues/UPFI-TCC-PER-00695.html"
+issue_id: "UPFI-TCC-PER-00695"
+objectid: "upfiperiod_011540"
+magazine: "The Hollywood Reporter"
+magazine_slug: "the-hollywood-reporter"
+label: "Vol. 329, no. 43 (1993)"
+volume: "329"
+issue_number: "43"
+month: ""
+year: "1993"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00695.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00694", "label": "Vol. 270, no. 270 (Jan 1982)"}
+next: {"id": "UPFI-TCC-PER-00696", "label": "Sept 2018"}
+articles: []
+---

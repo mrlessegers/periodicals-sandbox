@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Asia Image no.  (November 1997)"
+permalink: "/issues/UPFI-TCC-PER-00596.html"
+issue_id: "UPFI-TCC-PER-00596"
+objectid: "upfiperiod_011441"
+magazine: "Asia Image"
+magazine_slug: "asia-image"
+label: "Nov 1997"
+volume: ""
+issue_number: ""
+month: "Nov"
+year: "1997"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asia%20Image%20Covers/UPFI-PER-2025-00596.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00595", "label": "Aug 1997"}
+next: null
+articles: []
+---

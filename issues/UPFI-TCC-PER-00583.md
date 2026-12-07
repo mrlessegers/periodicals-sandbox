@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Asia Image no.  (February 1996)"
+permalink: "/issues/UPFI-TCC-PER-00583.html"
+issue_id: "UPFI-TCC-PER-00583"
+objectid: "upfiperiod_011428"
+magazine: "Asia Image"
+magazine_slug: "asia-image"
+label: "Feb 1996"
+volume: ""
+issue_number: ""
+month: "Feb"
+year: "1996"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asia%20Image%20Covers/UPFI-PER-2025-00583.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00582", "label": "Oct 1995"}
+next: {"id": "UPFI-TCC-PER-00584", "label": "Apr 1996"}
+articles: []
+---

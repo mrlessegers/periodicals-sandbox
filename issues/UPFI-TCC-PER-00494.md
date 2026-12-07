@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 16, no. 5 (May 1991)"
+permalink: "/issues/UPFI-TCC-PER-00494.html"
+issue_id: "UPFI-TCC-PER-00494"
+objectid: "upfiperiod_011339"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 16, no. 5 (May 1991)"
+volume: "16"
+issue_number: "5"
+month: "May"
+year: "1991"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00494.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00493", "label": "Vol. 16, no. 4 (Apr 1991)"}
+next: {"id": "UPFI-TCC-PER-00495", "label": "Vol. 16, no. 7 (July 1991)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Introducing Southeast Asian Cinema no. 2 (September 1990)"
+permalink: "/issues/UPFI-TCC-PER-00788.html"
+issue_id: "UPFI-TCC-PER-00788"
+objectid: "upfiperiod_011633"
+magazine: "Introducing Southeast Asian Cinema"
+magazine_slug: "introducing-southeast-asian-cinema"
+label: "no. 2 (Sept 1990)"
+volume: ""
+issue_number: "2"
+month: "Sept"
+year: "1990"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00788.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00787", "label": "no. 1 (Mar 1990)"}
+next: {"id": "UPFI-TCC-PER-00789", "label": "no. 3 (July 1991)"}
+articles: []
+---

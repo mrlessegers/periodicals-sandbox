@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Script, Vol. 17, no. 1 (January/February 2011)"
+permalink: "/issues/UPFI-TCC-PER-00634.html"
+issue_id: "UPFI-TCC-PER-00634"
+objectid: "upfiperiod_011479"
+magazine: "Script"
+magazine_slug: "script"
+label: "Vol. 17, no. 1 (Jan-Feb 2011)"
+volume: "17"
+issue_number: "1"
+month: "Jan-Feb"
+year: "2011"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00634.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00633", "label": "Vol. 2, no. 3 (May-June 1996)"}
+next: null
+articles: []
+---

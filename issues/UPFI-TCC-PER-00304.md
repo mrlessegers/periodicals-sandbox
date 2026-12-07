@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Cinematographer, Vol. 72, no. 6 (June 1991)"
+permalink: "/issues/UPFI-TCC-PER-00304.html"
+issue_id: "UPFI-TCC-PER-00304"
+objectid: "upfiperiod_011149"
+magazine: "American Cinematographer"
+magazine_slug: "american-cinematographer"
+label: "Vol. 72, no. 6 (June 1991)"
+volume: "72"
+issue_number: "6"
+month: "June"
+year: "1991"
+publisher: "A. S. C. Holding Corporation"
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Cinematographer%20Covers/UPFI-PER-2025-00304.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00303", "label": "Vol. 72, no. 5 (May 1991)"}
+next: {"id": "UPFI-TCC-PER-00305", "label": "Vol. 72, no. 7 (July 1991)"}
+articles: []
+---

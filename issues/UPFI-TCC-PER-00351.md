@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Filmmaker: The Magazine of Independent Film, Vol. 10, no. 1 (Fall 2001)"
+permalink: "/issues/UPFI-TCC-PER-00351.html"
+issue_id: "UPFI-TCC-PER-00351"
+objectid: "upfiperiod_011196"
+magazine: "Filmmaker: The Magazine of Independent Film"
+magazine_slug: "filmmaker-the-magazine-of-independent-film"
+label: "Vol. 10, no. 1 (Fall 2001)"
+volume: "10"
+issue_number: "1"
+month: "Fall"
+year: "2001"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmmaker%20Covers/UPFI-PER-2025-00351.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00350", "label": "Vol. 7, no. 2 (Feb-Apr 1999)"}
+next: {"id": "UPFI-TCC-PER-00352", "label": "Vol. 10, no. 2 (Winter 2002)"}
+articles: []
+---

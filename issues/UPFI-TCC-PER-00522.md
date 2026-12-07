@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Movie Maker, Vol. 15, no. 75 (The Future of Filmmaking 2008)"
+permalink: "/issues/UPFI-TCC-PER-00522.html"
+issue_id: "UPFI-TCC-PER-00522"
+objectid: "upfiperiod_011367"
+magazine: "Movie Maker"
+magazine_slug: "movie-maker"
+label: "Vol. 15, no. 75 (The Future of Filmmaking 2008)"
+volume: "15"
+issue_number: "75"
+month: "The Future of Filmmaking"
+year: "2008"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Movie%20Maker%20Covers/UPFI-PER-2025-00522.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00521", "label": "Vol. 15, no. 74 (Spring 2008)"}
+next: {"id": "UPFI-TCC-PER-00523", "label": "Vol. 17, no. 90 (Fall 2011)"}
+articles: []
+---

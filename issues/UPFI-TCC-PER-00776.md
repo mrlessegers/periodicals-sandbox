@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "City Entertainment no. 418 (April 1995)"
+permalink: "/issues/UPFI-TCC-PER-00776.html"
+issue_id: "UPFI-TCC-PER-00776"
+objectid: "upfiperiod_011621"
+magazine: "City Entertainment"
+magazine_slug: "city-entertainment"
+label: "no. 418 (Apr 1995)"
+volume: ""
+issue_number: "418"
+month: "Apr"
+year: "1995"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00776.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00775", "label": "no. 366 (Apr 1993)"}
+next: null
+articles: []
+---

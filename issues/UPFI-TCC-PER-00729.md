@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Giant Robot, Vol. , no. 1 (1994)"
+permalink: "/issues/UPFI-TCC-PER-00729.html"
+issue_id: "UPFI-TCC-PER-00729"
+objectid: "upfiperiod_011574"
+magazine: "Giant Robot"
+magazine_slug: "giant-robot"
+label: "no. 1 (1994)"
+volume: ""
+issue_number: "1"
+month: ""
+year: "1994"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00729.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: null
+next: null
+articles: []
+---

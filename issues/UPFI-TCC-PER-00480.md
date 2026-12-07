@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "American Film: Magazine of the Film and Television Arts, Vol. 11, no. 6 (April 1986)"
+permalink: "/issues/UPFI-TCC-PER-00480.html"
+issue_id: "UPFI-TCC-PER-00480"
+objectid: "upfiperiod_011325"
+magazine: "American Film: Magazine of the Film and Television Arts"
+magazine_slug: "american-film-magazine-of-the-film-and-television-arts"
+label: "Vol. 11, no. 6 (Apr 1986)"
+volume: "11"
+issue_number: "6"
+month: "Apr"
+year: "1986"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Film%20Covers/UPFI-PER-2025-00480.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00479", "label": "Vol. 9, no. 5 (Mar 1984)"}
+next: {"id": "UPFI-TCC-PER-00481", "label": "Vol. 11, no. 7 (May 1986)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Screen International no. 826 (Sept / Oct 1991)"
+permalink: "/issues/UPFI-TCC-PER-00681.html"
+issue_id: "UPFI-TCC-PER-00681"
+objectid: "upfiperiod_011526"
+magazine: "Screen International"
+magazine_slug: "screen-international"
+label: "no. 826 (Sept-Oct 1991)"
+volume: ""
+issue_number: "826"
+month: "Sept-Oct"
+year: "1991"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00681.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00679", "label": "no. 690 (Feb 1989)"}
+next: {"id": "UPFI-TCC-PER-00680", "label": "no. 876 (Sept-Oct 1992)"}
+articles: []
+---

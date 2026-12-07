@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Filmmaker: The Magazine of Independent Film, Vol. 5, no. 2 (Winter 1997)"
+permalink: "/issues/UPFI-TCC-PER-00346.html"
+issue_id: "UPFI-TCC-PER-00346"
+objectid: "upfiperiod_011191"
+magazine: "Filmmaker: The Magazine of Independent Film"
+magazine_slug: "filmmaker-the-magazine-of-independent-film"
+label: "Vol. 5, no. 2 (Winter 1997)"
+volume: "5"
+issue_number: "2"
+month: "Winter"
+year: "1997"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmmaker%20Covers/UPFI-PER-2025-00346.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00344", "label": "Vol. 5, no. 1 (Fall 1996)"}
+next: {"id": "UPFI-TCC-PER-00345", "label": "Vol. 5, no. 3 (Spring 1997)"}
+articles: []
+---

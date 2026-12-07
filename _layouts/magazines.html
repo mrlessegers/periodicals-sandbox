@@ -1,0 +1,23 @@
+---
+# list of all magazines; data written by scripts/build_pages.py
+layout: page
+---
+<h1>Magazines</h1>
+<p class="lead">{{ page.magazines | size }} magazines indexed. Choose one to see its issues and search its articles.</p>
+<input id="magFilter" class="form-control mb-3" type="search" placeholder="Filter magazines by name or publisher" aria-label="Filter magazines">
+<table class="table table-hover" id="magTable">
+  <thead><tr><th scope="col">Magazine</th><th scope="col">Publisher</th><th scope="col">Years</th><th scope="col" class="text-end">Issues</th><th scope="col" class="text-end">Articles</th></tr></thead>
+  <tbody>
+  {%- for m in page.magazines %}
+    <tr><td><a href="{{ '/magazines/' | append: m.slug | append: '.html' | relative_url }}">{{ m.name | escape }}</a></td><td>{{ m.publisher | escape }}</td><td>{{ m.span }}</td><td class="text-end">{{ m.issues }}</td><td class="text-end">{{ m.articles }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+<script>
+document.getElementById('magFilter').addEventListener('input', function () {
+  var q = this.value.toLowerCase();
+  document.querySelectorAll('#magTable tbody tr').forEach(function (tr) {
+    tr.style.display = tr.textContent.toLowerCase().indexOf(q) > -1 ? '' : 'none';
+  });
+});
+</script>

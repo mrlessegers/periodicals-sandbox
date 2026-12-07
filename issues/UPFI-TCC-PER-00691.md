@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Time no.  (August 1992)"
+permalink: "/issues/UPFI-TCC-PER-00691.html"
+issue_id: "UPFI-TCC-PER-00691"
+objectid: "upfiperiod_011536"
+magazine: "Time"
+magazine_slug: "time"
+label: "Aug 1992"
+volume: ""
+issue_number: ""
+month: "Aug"
+year: "1992"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00691.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00690", "label": "Aug 1977"}
+next: {"id": "UPFI-TCC-PER-00692", "label": "Jan 1998"}
+articles: []
+---

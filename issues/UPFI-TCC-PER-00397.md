@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Film Threat: The Other Movie Magazine no. 10 (June 1993)"
+permalink: "/issues/UPFI-TCC-PER-00397.html"
+issue_id: "UPFI-TCC-PER-00397"
+objectid: "upfiperiod_011242"
+magazine: "Film Threat: The Other Movie Magazine"
+magazine_slug: "film-threat-the-other-movie-magazine"
+label: "no. 10 (June 1993)"
+volume: ""
+issue_number: "10"
+month: "June"
+year: "1993"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Threat%20Covers/upfi-per-2025-00397.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00396", "label": "no. 9 (Apr 1993)"}
+next: {"id": "UPFI-TCC-PER-00398", "label": "no. 11 (Aug 1993)"}
+articles: []
+---

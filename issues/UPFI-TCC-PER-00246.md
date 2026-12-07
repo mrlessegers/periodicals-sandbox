@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Outré, Vol. 1, no. 2 (May 1995)"
+permalink: "/issues/UPFI-TCC-PER-00246.html"
+issue_id: "UPFI-TCC-PER-00246"
+objectid: "upfiperiod_011069"
+magazine: "Outré"
+magazine_slug: "outr"
+label: "Vol. 1, no. 2 (May 1995)"
+volume: "1"
+issue_number: "2"
+month: "May"
+year: "1995"
+publisher: "Filmfax, Inc."
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Outre%20Covers/UPFI-PER-2025-00246.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00245", "label": "Vol. 1, no. 1 (Dec 1994)"}
+next: {"id": "UPFI-TCC-PER-00247", "label": "Vol. 1, no. 3 (Sept 1995)"}
+articles: []
+---

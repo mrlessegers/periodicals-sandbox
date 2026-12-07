@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Outré, Vol. 1, no. 6 (September 1996)"
+permalink: "/issues/UPFI-TCC-PER-00250.html"
+issue_id: "UPFI-TCC-PER-00250"
+objectid: "upfiperiod_011073"
+magazine: "Outré"
+magazine_slug: "outr"
+label: "Vol. 1, no. 6 (Sept 1996)"
+volume: "1"
+issue_number: "6"
+month: "Sept"
+year: "1996"
+publisher: "Filmfax, Inc."
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Outre%20Covers/UPFI-PER-2025-00250.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00249", "label": "Vol. 1, no. 5 (May 1996)"}
+next: null
+articles: []
+---

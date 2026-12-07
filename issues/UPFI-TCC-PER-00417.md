@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Hong Kong Film Archive Newsletter no. 49 (August 2009)"
+permalink: "/issues/UPFI-TCC-PER-00417.html"
+issue_id: "UPFI-TCC-PER-00417"
+objectid: "upfiperiod_011262"
+magazine: "Hong Kong Film Archive Newsletter"
+magazine_slug: "hong-kong-film-archive-newsletter"
+label: "no. 49 (Aug 2009)"
+volume: ""
+issue_number: "49"
+month: "Aug"
+year: "2009"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Hong%20Kong%20Film%20Archive%20Covers/UPFI-PER-2025-00417.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00416", "label": "no. 47 (Feb 2009)"}
+next: {"id": "UPFI-TCC-PER-00418", "label": "no. 50 (Nov 2009)"}
+articles: []
+---

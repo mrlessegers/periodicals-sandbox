@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Films in Review, Vol. 48, no. 1/2 (January/February 1997)"
+permalink: "/issues/UPFI-TCC-PER-00464.html"
+issue_id: "UPFI-TCC-PER-00464"
+objectid: "upfiperiod_011309"
+magazine: "Films in Review"
+magazine_slug: "films-in-review"
+label: "Vol. 48, no. 1/2 (Jan-Feb 1997)"
+volume: "48"
+issue_number: "1/2"
+month: "Jan-Feb"
+year: "1997"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Films%20in%20Review%20Covers/UPFI-PER-2025-00464.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00463", "label": "Vol. 47, no. 5/6 (Sept-Oct 1996)"}
+next: null
+articles: []
+---

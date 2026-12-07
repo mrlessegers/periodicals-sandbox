@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Cinescape no. 69 (March 2003)"
+permalink: "/issues/UPFI-TCC-PER-00651.html"
+issue_id: "UPFI-TCC-PER-00651"
+objectid: "upfiperiod_011496"
+magazine: "Cinescape"
+magazine_slug: "cinescape"
+label: "no. 69 (Mar 2003)"
+volume: ""
+issue_number: "69"
+month: "Mar"
+year: "2003"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00651.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00650", "label": "Vol. 3, no. 2 (Nov-Dec 1996)"}
+next: null
+articles: []
+---

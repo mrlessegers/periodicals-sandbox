@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Super 8 Filmaker, Vol. 8, no. 1 (January / February 1980)"
+permalink: "/issues/UPFI-TCC-PER-00384.html"
+issue_id: "UPFI-TCC-PER-00384"
+objectid: "upfiperiod_011229"
+magazine: "Super 8 Filmaker"
+magazine_slug: "super-8-filmaker"
+label: "Vol. 8, no. 1 (Jan-Feb 1980)"
+volume: "8"
+issue_number: "1"
+month: "Jan-Feb"
+year: "1980"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Super8%20Filmmaker%20Covers/UPFI-PER-2025-00384.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00383", "label": "Vol. 7, no. 8 (Dec 1979)"}
+next: {"id": "UPFI-TCC-PER-00385", "label": "Vol. 8, no. 2 (Mar-Apr 1980)"}
+articles: []
+---

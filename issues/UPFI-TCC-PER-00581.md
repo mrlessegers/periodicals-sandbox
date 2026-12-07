@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Asia Image no.  (April 1995)"
+permalink: "/issues/UPFI-TCC-PER-00581.html"
+issue_id: "UPFI-TCC-PER-00581"
+objectid: "upfiperiod_011426"
+magazine: "Asia Image"
+magazine_slug: "asia-image"
+label: "Apr 1995"
+volume: ""
+issue_number: ""
+month: "Apr"
+year: "1995"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asia%20Image%20Covers/UPFI-PER-2025-00581.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00580", "label": "Feb 1995"}
+next: {"id": "UPFI-TCC-PER-00582", "label": "Oct 1995"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Film Threat: The Other Movie Magazine no. 16 (June 1994)"
+permalink: "/issues/UPFI-TCC-PER-00402.html"
+issue_id: "UPFI-TCC-PER-00402"
+objectid: "upfiperiod_011247"
+magazine: "Film Threat: The Other Movie Magazine"
+magazine_slug: "film-threat-the-other-movie-magazine"
+label: "no. 16 (June 1994)"
+volume: ""
+issue_number: "16"
+month: "June"
+year: "1994"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Film%20Threat%20Covers/upfi-per-2025-00402.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00401", "label": "no. 15 (Apr 1994)"}
+next: {"id": "UPFI-TCC-PER-00403", "label": "no. 17 (Aug 1994)"}
+articles: []
+---

@@ -1,0 +1,22 @@
+---
+layout: "issue"
+title: "Asia Image no.  (December 1996)"
+permalink: "/issues/UPFI-TCC-PER-00589.html"
+issue_id: "UPFI-TCC-PER-00589"
+objectid: "upfiperiod_011434"
+magazine: "Asia Image"
+magazine_slug: "asia-image"
+label: "Dec 1996"
+volume: ""
+issue_number: ""
+month: "Dec"
+year: "1996"
+publisher: ""
+pages: ""
+cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asia%20Image%20Covers/UPFI-PER-2025-00589.jpg?raw=true"
+link_external: ""
+availability: "No. Physical magazine available at the UPFI Film Archives and Library."
+prev: {"id": "UPFI-TCC-PER-00588", "label": "Oct 1996"}
+next: {"id": "UPFI-TCC-PER-00590", "label": "Jan 1997"}
+articles: []
+---
