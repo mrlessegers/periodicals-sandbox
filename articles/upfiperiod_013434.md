@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Horrorcade: Missions of Mayhem"
+title_html: "Horrorcade: Missions of Mayhem"
+permalink: "/articles/upfiperiod_013434.html"
+objectid: "upfiperiod_013434"
+article_identifier: "UPFI-TCC-PER-00257.012"
+nature: "Review"
+nature_code: "R Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Ceccola, Russ", "first_last": "Russ Ceccola", "last": "Ceccola", "first": "Russ", "initials": "R."}]
+pages: "p. 48 (1 p)"
+page_range: "48"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Fangoria"
+magazine_slug: "fangoria"
+issue_id: "UPFI-TCC-PER-00257"
+issue_label: "no. 137 (Oct 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Fangoria%20Covers/UPFI-PER-2025-00257.jpg?raw=true"
+issue_publisher: "Fangoria Publishing, LLC"
+issue_year: "1994"
+link_external: ""
+position: 12
+issue_total: 21
+nearby: [{"id": "upfiperiod_013431", "title": "The Video Eye of Dr. Cyclops - <em>The Leech Woman</em> (MCA).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013432", "title": "Ed Wood: For Better or Worst", "pages": "pp. 34-38 (5 p)", "here": false}, {"id": "upfiperiod_013433", "title": "Wake Up to a New Nightmare", "pages": "pp. 40-47 (8 p)", "here": false}, {"id": "upfiperiod_013434", "title": "Horrorcade: Missions of Mayhem", "pages": "p. 48 (1 p)", "here": true}, {"id": "upfiperiod_013435", "title": "Nightmare Library - <em>The Butcher Boy</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_013436", "title": "Nightmare Library - <em>The Secret Life of Laszlo, Count Dracula</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_013437", "title": "Nightmare Library - <em>The Overlook Film Encyclopedia: Science Fiction</em>.", "pages": "pp. 50-51 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_013433", "title": "Wake Up to a New Nightmare"}
+next: {"id": "upfiperiod_013435", "title": "Nightmare Library - <em>The Butcher Boy</em>."}
+citations: {"chicago": "Russ Ceccola, “Horrorcade: Missions of Mayhem,” <em>Fangoria</em> no. 137 (Oct 1994): 48.", "mla": "Ceccola, Russ. “Horrorcade: Missions of Mayhem.” <em>Fangoria</em>, no. 137, Oct 1994, p. 48.", "apa": "Ceccola, R. (1994, Oct). Horrorcade: Missions of Mayhem. <em>Fangoria</em>(137), 48."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from UPFI scan; A. Mendizabal)"
+---
