@@ -262,7 +262,7 @@ function saveArticle(a) {
 
 /* ---------------- draft articles (from Crossref and the web) ---------------- */
 /* drafts/crossref-articles.csv and drafts/web-articles.csv are written by the GitHub Actions
- * "Draft articles from Crossref" and "Draft articles from the web" (BOMB's website, Internet Archive scans).
+ * "Draft articles from Crossref" and "Draft articles from the web" (HKFA Newsletter pages, BOMB's website, Internet Archive scans).
  * Import loads new drafts into the Draft articles tab (ticks and edits already there are kept).
  * A cataloguer checks each row (check_url opens the page to compare with), chooses its Nature 1
  * heading, ticks "add", and then "Add ticked drafts to Articles" turns the ticked rows into article records. */
