@@ -5,8 +5,9 @@
 2. Internet Archive scans. For the magazine runs listed in IA_SERIES the script matches openly
    readable scans to our issues (by year and month or number, checked against the date printed on
    the contents page), rebuilds the contents page from the OCR word positions, and reads each
-   entry's start page and title. It then opens the article's first page in the same scan to look
-   for a "by ..." byline. Lending-only scans (Serials in Microfilm) cannot be read and are skipped.
+   entry's start page and title (and author, where the contents page gives "Title by Author").
+   check_url opens the article's first page in the scan. Lending-only scans (Serials in Microfilm)
+   cannot be read and are skipped.
 
 Nothing is written to the Sheet: the result is drafts/web-articles.csv, which the Sheet's
 "Import draft articles" menu loads into the Draft articles tab together with the Crossref drafts.
@@ -39,14 +40,14 @@ COLS = ["issue_id", "source_heading", "pages", "title", "creator", "nature1_head
 # Magazine (as on the Periodicals tab) -> (Internet Archive search title, identifier pattern of the scans to trust).
 # Only runs checked by hand are listed: one-word titles and look-alikes (the Spanish edition of
 # Fangoria, festival catalogues called Filmmaker, reports about bombs) would otherwise match.
+# Left out after checking: Starlog and Realms of Fantasy (their contents pages do not OCR into
+# page-number rows), Fangoria (the open scans are the Spanish edition, numbered differently).
 IA_SERIES = {
     "American Cinematographer": ("american cinematographer", r"^ac_ac\d{6}$"),
-    "Starlog The Magazine of the Future": ("starlog", r"^starlog[-_]"),
     "American Film: Magazine of the Film and Television Arts": ("american film", r"^(AmericanFilm\d{6}|americanfilmmagazine)"),
     "Femme Fatales": ("femme fatales", r"^Femme_Fatales_v"),
     "Imagi-Movies": ("imagi-movies", r"^Imagi"),
     "Little White Lies": ("little white lies", r"^little-white-lies-\d+$"),
-    "Realms of Fantasy": ("realms of fantasy", r"^realms-of-fantasy"),
     "Fantastic Films: The Magazine of Visual Fantasy & Science Fiction": ("fantastic films", r"^Fantastic_Films"),
     "Psychotronic": ("psychotronic", r"^Psychotronic_Video"),
     "Sci -Fi Universe": ("sci-fi universe", r"^scifiuniverse"),
@@ -296,7 +297,7 @@ def parse_contents(lines):
     entries = []
     for i, line in enumerate(lines):
         first = line.split(" | ")[0].strip()
-        m = re.match(r"^(\d{1,3})[.,]?\s+([A-Za-z\"'¡¿].{3,})$", first)
+        m = re.match(r"^(\d{1,3})[.,]?\s+([A-Z0-9\"'¡¿].{3,})$", first)
         if not m:
             continue
         page, title = int(m.group(1)), tidy(m.group(2))
@@ -319,15 +320,6 @@ def parse_contents(lines):
     return sorted(out, key=lambda e: e["page"])
 
 
-def byline(page_lines):
-    for line in page_lines[:80]:
-        for part in line.split(" | "):
-            m = re.match(r"^\s*(?:story |text |interview )?by\s+([A-Z][\w.'’-]+(?:\s+(?:[A-Z][\w.'’-]+|de|van|von|and|&)){1,5})", part.strip())
-            if m:
-                return people(re.split(r"\s+(?:with|photos?|illustrations?)\b", m.group(1))[0])
-    return ""
-
-
 def ia_issue(issue, cands):
     scored = sorted(((match_score(issue, d), d["identifier"]) for d in cands), reverse=True)
     for score, ident in [s for s in scored if s[0] > 0][:3]:
@@ -347,11 +339,14 @@ def ia_issue(issue, cands):
         rows = []
         for e in entries:
             leaf = leaves.get(str(e["page"]))
-            author = byline(rows_from_hocr(pages[leaf])) if leaf is not None and leaf < len(pages) else ""
+            title, author = e["title"], ""
+            m = re.match(r"^(.+?)\s+by\s+([A-Z][\w.'-]+(?:\s+[A-Z][\w.'-]+){1,3}(?:\s+(?:and|&)\s+[A-Z][\w.'-]+(?:\s+[A-Z][\w.'-]+){1,3})?)$", title)
+            if m:
+                title, author = m.group(1), people(m.group(2))
             check = f"https://archive.org/details/{ident}/page/n{leaf if leaf is not None else best[1]}/mode/2up"
             rows.append({
                 "issue_id": issue["identifier"], "source_heading": issue["source_heading"], "pages": f"p. {e['page']}",
-                "title": e["title"], "creator": author, "nature1_heading": "",
+                "title": title, "creator": author, "nature1_heading": "",
                 "note": "Start page from the contents page; add the last page." + (f" Contents note: {e['dek']}" if e["dek"] else ""),
                 "check_url": check, "link_external": "", "doi": "", "source": "Internet Archive scan",
             })
