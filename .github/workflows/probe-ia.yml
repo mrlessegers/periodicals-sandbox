@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/probe_sites.py https://filmmakermagazine.com/fall1994 https://filmmakermagazine.com/winter1995 https://bombmagazine.org/issues/41/ https://bombmagazine.org/issues/ https://www.moviemaker.com/issues/ https://www.moviemaker.com/archives/ https://www.filmarchive.gov.hk/en/web/hkfa/newsletter.html | tee drafts-sites.txt; mkdir -p drafts/ia; cp drafts-sites.txt drafts/ia/
+      - run: mkdir -p drafts/ia && curl -sL -A 'Mozilla/5.0 (UPFI-periodical-index-drafts/1.0)' https://bombmagazine.org/issues/41/ -o drafts/ia/bomb41.html && curl -sL -A 'Mozilla/5.0 (UPFI-periodical-index-drafts/1.0)' https://bombmagazine.org/articles/1992/10/01/gregg-araki/ -o drafts/ia/bomb-araki.html
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
