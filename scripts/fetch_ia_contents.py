@@ -72,6 +72,8 @@ def search_title(mag):
 
 
 def words(s):
+    if isinstance(s, list):
+        s = " ".join(map(str, s))
     return re.findall(r"[a-z0-9]+", (s or "").lower())
 
 
@@ -82,15 +84,17 @@ def candidates(mag):
         {"q": q, "fl[]": ["identifier", "title", "date", "volume", "issue", "collection", "access-restricted-item"],
          "rows": 2000, "output": "json"}, doseq=True)
     docs = ((get(url) or {}).get("response") or {}).get("docs") or []
-    tw = [w for w in words(t) if w not in ("the", "of", "and")]
     out = []
     for d in docs:
         cols = d.get("collection") or []
         cols = [cols] if isinstance(cols, str) else cols
         if str(d.get("access-restricted-item")).lower() == "true" or SKIP_COLLECTIONS & set(cols):
             continue
-        hay = " ".join(words(d.get("identifier")) + words(d.get("title")))
-        if not all(w in hay for w in tw):
+        # The item's title or identifier must begin with the magazine's title ("Fangoria #103",
+        # "fangoria-1991-06"), so that one-word titles such as Eye do not match every book about eyes.
+        want = " ".join(words(t))
+        if not any(" ".join(words(x)).startswith(want) for x in (d.get("title"), d.get("identifier"))) and \
+                not re.sub(r"[^a-z0-9]", "", str(d.get("identifier")).lower()).startswith(re.sub(r"[^a-z0-9]", "", t.lower())):
             continue
         out.append(d)
     return out
@@ -111,7 +115,7 @@ def issue_years(issue):
 
 def item_facts(d):
     """Year, months and numbers that an item's identifier, title, date and volume/issue fields mention."""
-    text = " ".join(str(d.get(k) or "") for k in ("identifier", "title"))
+    text = " ".join(" ".join(map(str, v)) if isinstance(v, list) else str(v or "") for v in (d.get("identifier"), d.get("title")))
     low = text.lower()
     years = {int(y) for y in re.findall(r"(?<!\d)(19\d\d|20\d\d)(?!\d)", text + " " + str(d.get("date") or "")[:4])}
     months = set()
@@ -129,7 +133,7 @@ def item_facts(d):
     ident = re.sub(r"(19\d\d|20\d\d)[-_ .]?(0[1-9]|1[0-2])(?!\d)", "", str(d.get("identifier") or ""))
     for m in re.finditer(r"[-_](\d{1,3})(?=[-_]|$)", ident):
         nums.add(int(m.group(1)))
-    title_wo_vol = re.sub(r"\bv(?:ol)?\.?\s*\d+", "", str(d.get("title") or "").lower())
+    title_wo_vol = re.sub(r"\bv(?:ol)?\.?\s*\d+", "", text.split(" ", 1)[-1].lower())
     nums |= {int(x) for x in re.findall(r"(?<![\d.])(\d{1,3})(?![\d.])", title_wo_vol)}
     if d.get("issue"):
         nums |= {int(x) for x in re.findall(r"\d+", str(d["issue"]))}
