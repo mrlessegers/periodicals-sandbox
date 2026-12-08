@@ -1,0 +1,19 @@
+name: Probe ASC
+on:
+  push:
+    branches: [probe/asc]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p out; UA='Mozilla/5.0 (compatible; UPFI-periodical-index-drafts/1.0)'
+          for u in "magazine_issue/?issues=2025" "magazine_issue/?issues=2008" "magazine_issue/?issues=1996" "robots.txt"; do
+            f=out/p_$(echo "$u" | tr '/?=' '___').html; curl -sL -A "$UA" -o "$f" -w "%{http_code} $u\n" "https://theasc.com/$u"; done
+          L=$(grep -o 'https://theasc.com/magazine_issue/[a-z0-9-]*' out/p_magazine_issue__issues_2008.html | sort -u | head -2)
+          for l in $L; do curl -sL -A "$UA" -o "out/i_$(basename $l).html" -w "%{http_code} $l\n" "$l"; done
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b probe/asc-out && git add -f out && git commit -qm "probe [skip ci]" && git push -f origin probe/asc-out
