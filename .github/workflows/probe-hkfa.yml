@@ -1,0 +1,21 @@
+name: Probe HKFA
+on:
+  push:
+    branches: [probe/hkfa]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p out
+          B=https://www.lcsd.gov.hk/CE/CulturalService/HKFA
+          UA='Mozilla/5.0 (compatible; UPFI-periodical-index-drafts/1.0)'
+          for u in en_US/web/hkfa/rp-newsletter-60.html en_US/web/hkfa/rp-newsletter-41.html en_US/web/hkfa/rp.html documents/18995340/19057014/newsletter43.pdf documents/18995340/19057014/newsletter74_e.pdf; do
+            f=out/$(echo $u | tr '/' '_'); curl -sL -A "$UA" -o "$f" -w "%{http_code} $u\n" "$B/$u"; done
+          sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1
+          for p in out/*.pdf; do pdftotext -layout -l 3 "$p" "$p.txt"; pdfinfo "$p" | head -5 > "$p.info"; rm "$p"; done
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b probe/hkfa-out && git add -f out && git commit -qm "probe [skip ci]" && git push -f origin probe/hkfa-out
