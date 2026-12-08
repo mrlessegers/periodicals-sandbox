@@ -6,8 +6,6 @@ name: Draft articles from the web
 # Nothing goes into the index until a cataloguer imports the drafts in the Sheet
 # (UPFI Index → Import draft articles), checks them and adds them to Articles.
 on:
-  push:
-    branches: [feature/hkfa-drafts]
   workflow_dispatch:
     inputs:
       magazine:
