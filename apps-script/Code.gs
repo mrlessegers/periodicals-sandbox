@@ -6,7 +6,7 @@
  *   New issue…     adds a row to Issues, under a chosen magazine
  *   New article…   adds a row to Articles, under a chosen issue, with searchable heading pickers
  *   Import FIAF authority lists  merges the FIAF subject and corporate-name lists into the authority tabs
- *   Import draft articles / Add ticked drafts  article lists found in Crossref, checked in a Draft articles tab
+ *   Import draft articles / Add ticked drafts  article lists found in Crossref, BOMB's site and Internet Archive scans, checked in a Draft articles tab
  *   Add a cataloguer key… / Cataloguer keys…  give indexers access to the forms on the website
  *
  * Deployed as a web app, the same functions also serve the Catalogue page on the website
@@ -39,7 +39,7 @@ function onOpen() {
     .addSeparator()
     .addItem('Import FIAF authority lists', 'importFiafAuthorities')
     .addSeparator()
-    .addItem('Import draft articles (Crossref)', 'importDraftArticles')
+    .addItem('Import draft articles (Crossref, web)', 'importDraftArticles')
     .addItem('Add ticked drafts to Articles…', 'addTickedDrafts')
     .addSeparator()
     .addItem('Add a cataloguer key…', 'addCataloguerKey')
@@ -260,14 +260,17 @@ function saveArticle(a) {
   } finally { lock.releaseLock(); }
 }
 
-/* ---------------- draft articles (from Crossref) ---------------- */
-/* drafts/crossref-articles.csv is written by the "Draft articles from Crossref" GitHub Action.
+/* ---------------- draft articles (from Crossref and the web) ---------------- */
+/* drafts/crossref-articles.csv and drafts/web-articles.csv are written by the GitHub Actions
+ * "Draft articles from Crossref" and "Draft articles from the web" (BOMB's website, Internet Archive scans).
  * Import loads new drafts into the Draft articles tab (ticks and edits already there are kept).
- * A cataloguer checks each row, chooses its Nature 1 heading, ticks "add", and then
- * "Add ticked drafts to Articles" turns the ticked rows into article records. */
+ * A cataloguer checks each row (check_url opens the page to compare with), chooses its Nature 1
+ * heading, ticks "add", and then "Add ticked drafts to Articles" turns the ticked rows into article records. */
 var DRAFT_TAB = 'Draft articles';
-var DRAFT_URL = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/drafts/crossref-articles.csv';
-var DRAFT_COLS = ['add', 'nature1_heading', 'issue_id', 'source_heading', 'pages', 'title', 'creator', 'abstract', 'link_external', 'doi', 'source'];
+var DRAFT_BASE = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/drafts/';
+var DRAFT_FILES = ['crossref-articles.csv', 'web-articles.csv'];
+var DRAFT_COLS = ['add', 'nature1_heading', 'issue_id', 'source_heading', 'pages', 'title', 'creator', 'note', 'check_url',
+  'abstract', 'link_external', 'doi', 'source'];
 
 function draftSheet_() {
   var ss = SpreadsheetApp.getActive(), sh = ss.getSheetByName(DRAFT_TAB);
@@ -276,34 +279,50 @@ function draftSheet_() {
     sh.getRange(1, 1, 1, DRAFT_COLS.length).setValues([DRAFT_COLS]).setFontWeight('bold');
     sh.setFrozenRows(1);
   }
+  var head = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String);
+  var missing = DRAFT_COLS.filter(function (c) { return head.indexOf(c) < 0; });
+  if (missing.length) { // a tab made by an earlier version of this script
+    if (sh.getMaxColumns() < head.length + missing.length) sh.insertColumnsAfter(sh.getMaxColumns(), head.length + missing.length - sh.getMaxColumns());
+    sh.getRange(1, head.length + 1, 1, missing.length).setValues([missing]).setFontWeight('bold');
+  }
   return sh;
+}
+
+function draftKey_(o) {
+  var doi = String(o.doi || '').toLowerCase();
+  return doi ? 'doi:' + doi : String(o.issue_id || '') + '|' + String(o.check_url || '') + '|' + String(o.title || '').toLowerCase();
 }
 
 function importDraftArticles() {
   var ui = SpreadsheetApp.getUi();
-  var res = UrlFetchApp.fetch(DRAFT_URL, { muteHttpExceptions: true });
-  if (res.getResponseCode() !== 200) {
-    ui.alert('No drafts yet', 'Run the "Draft articles from Crossref" action on GitHub first (Actions tab → Run workflow).', ui.ButtonSet.OK);
+  var csvRows = [];
+  DRAFT_FILES.forEach(function (f) {
+    var res = UrlFetchApp.fetch(DRAFT_BASE + f, { muteHttpExceptions: true });
+    if (res.getResponseCode() !== 200) return;
+    var csv = Utilities.parseCsv(res.getContentText('UTF-8')), head = csv.shift();
+    csv.forEach(function (row) { var o = {}; head.forEach(function (h, i) { o[h] = row[i]; }); csvRows.push(o); });
+  });
+  if (!csvRows.length) {
+    ui.alert('No drafts yet', 'Run the "Draft articles from Crossref" or "Draft articles from the web" action on GitHub first (Actions tab → Run workflow).', ui.ButtonSet.OK);
     return;
   }
-  var csv = Utilities.parseCsv(res.getContentText('UTF-8'));
-  var head = csv.shift();
   var inArticles = {}, issuesWithArticles = {};
   readTab_('articles').rows.forEach(function (r) {
     issuesWithArticles[r.issue_id] = 1;
-    var m = String(r.link_external || '').match(/doi\.org\/(.+)$/); if (m) inArticles[m[1].toLowerCase()] = 1;
+    var m = String(r.link_external || '').match(/doi\.org\/(.+)$/); if (m) inArticles['doi:' + m[1].toLowerCase()] = 1;
   });
   var sh = draftSheet_();
   var values = sh.getDataRange().getValues(), headers = values.shift().map(String);
   var have = {};
-  values.forEach(function (r) { have[String(r[headers.indexOf('doi')]).toLowerCase()] = 1; });
+  values.forEach(function (r) { var o = {}; headers.forEach(function (h, i) { o[h] = r[i]; }); have[draftKey_(o)] = 1; });
+  var types = readTab_('nature1').rows.map(function (r) { return r.code + ' ' + r.label; });
   var add = [], skipped = 0;
-  csv.forEach(function (row) {
-    var o = {}; head.forEach(function (h, i) { o[h] = row[i]; });
-    var doi = String(o.doi || '').toLowerCase();
-    if (!doi || have[doi] || inArticles[doi]) return;
+  csvRows.forEach(function (o) {
+    var key = draftKey_(o);
+    if (have[key] || inArticles[key]) return;
     if (issuesWithArticles[o.issue_id]) { skipped++; return; }
-    have[doi] = 1;
+    have[key] = 1;
+    if (o.nature1_heading && types.indexOf(o.nature1_heading) < 0) o.nature1_heading = '';
     add.push(headers.map(function (h) { return h === 'add' ? false : (o[h] === undefined ? '' : o[h]); }));
   });
   if (add.length) {
@@ -311,13 +330,12 @@ function importDraftArticles() {
     sh.getRange(start, 2, add.length, headers.length - 1).setNumberFormat('@'); // keep "05", "1-2" as typed
     sh.getRange(start, 1, add.length, headers.length).setValues(add);
     sh.getRange(start, headers.indexOf('add') + 1, add.length, 1).insertCheckboxes();
-    var types = readTab_('nature1').rows.map(function (r) { return r.code + ' ' + r.label; });
     sh.getRange(start, headers.indexOf('nature1_heading') + 1, add.length, 1)
       .setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(types, true).setAllowInvalid(false).build());
   }
   ui.alert('Draft articles', add.length + ' new draft article' + (add.length === 1 ? '' : 's') + ' added to the "' + DRAFT_TAB + '" tab.' +
     (skipped ? '\n' + skipped + ' skipped because their issue now has articles.' : '') +
-    '\n\nCheck each row against the magazine, choose its Nature 1 heading, tick "add", then use UPFI Index → Add ticked drafts to Articles.', ui.ButtonSet.OK);
+    '\n\nCheck each row against the magazine (check_url opens the page), fill in what is missing (pages, authors), choose its Nature 1 heading, tick "add", then use UPFI Index → Add ticked drafts to Articles.', ui.ButtonSet.OK);
 }
 
 function addTickedDrafts() {
@@ -364,7 +382,7 @@ function addTickedDrafts() {
         link_external: col(r, 'link_external'), availability: issue.availability || '', copies: issue.copies || '', location: issue.location || '',
         source: issue.source || '', type: issue.type || 'Image;StillImage', format: issue.format || 'image/jpg',
         access_conditions: issue.access_conditions || '', rightsstatement: issue.rightsstatement || '',
-        indexing_history: today_() + ' (Created from Crossref' + (indexer ? '; ' + indexer : '') + ')', originalorder: pad_(maxObj, 7)
+        indexing_history: today_() + ' (Created from ' + (col(r, 'source') || 'draft') + (indexer ? '; ' + indexer : '') + ')', originalorder: pad_(maxObj, 7)
       };
       out.push(aheaders.map(function (h) { return o[h] === undefined ? '' : o[h]; }));
       done.push(t.row);
