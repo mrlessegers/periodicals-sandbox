@@ -39,7 +39,7 @@ layout: default
     <div class="row text-center g-0">
       <div class="col-6 col-md-3 stat"><span class="stat-n">{{ mags | size }}</span><span class="stat-l">magazines</span></div>
       <div class="col-6 col-md-3 stat"><span class="stat-n">{{ n_issues }}</span><span class="stat-l">issues</span></div>
-      <div class="col-6 col-md-3 stat"><span class="stat-n">{% assign th = n_articles | divided_by: 1000 %}{% assign rest = n_articles | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% if th > 0 %}{{ th }},{{ rest }}{% else %}{{ n_articles }}{% endif %}</span><span class="stat-l">articles indexed</span></div>
+      <div class="col-6 col-md-3 stat"><span class="stat-n">{% assign th = n_articles | divided_by: 1000 %}{% assign rest = n_articles | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% if th > 0 %}{{ th }},{{ rest }}{% else %}{{ n_articles }}{% endif %}</span><span class="stat-l">articles catalogued</span></div>
       <div class="col-6 col-md-3 stat"><span class="stat-n">{% if y_max > 0 %}{{ y_min }}–{{ y_max }}{% endif %}</span><span class="stat-l">years covered</span></div>
     </div>
   </div>

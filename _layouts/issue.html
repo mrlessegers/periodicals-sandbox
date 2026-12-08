@@ -21,7 +21,7 @@ layout: page
       {%- if page.month != "" or page.year != "" %}<dt class="col-sm-3">Date</dt><dd class="col-sm-9">{{ page.month | escape }} {{ page.year | escape }}</dd>{% endif %}
       {%- if page.pages != "" %}<dt class="col-sm-3">Pages</dt><dd class="col-sm-9">{{ page.pages | escape }}</dd>{% endif %}
       {%- if page.availability != "" %}<dt class="col-sm-3">Online copy</dt><dd class="col-sm-9">{% if page.link_external != "" %}<a href="{{ page.link_external }}" target="_blank" rel="noopener">View online</a>{% else %}{{ page.availability | escape }}{% endif %}</dd>{% endif %}
-      <dt class="col-sm-3">Articles indexed</dt><dd class="col-sm-9">{{ page.articles | size }}</dd>
+      <dt class="col-sm-3">Articles catalogued</dt><dd class="col-sm-9">{{ page.articles | size }}</dd>
       {%- if page.location != "" %}<dt class="col-sm-3">Shelf location</dt><dd class="col-sm-9">{{ page.location | escape }}</dd>{% endif %}
       {%- if page.access_conditions != "" %}<dt class="col-sm-3">Access</dt><dd class="col-sm-9">{{ page.access_conditions | escape }}</dd>{% endif %}
       {%- if page.indexing_history != "" %}<dt class="col-sm-3">Indexing history</dt><dd class="col-sm-9 small">{{ page.indexing_history | escape }}</dd>{% endif %}
