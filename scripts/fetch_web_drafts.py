@@ -1,5 +1,8 @@
 """Draft article records (title, authors, pages) for issues that have none yet, from two web sources.
 
+0. The Hong Kong Film Archive's page for each Newsletter issue lists its articles under section
+   headings, with the issue as a PDF. Each title is looked up in the PDF's text for its start page.
+   Authors are not in the list: the cataloguer adds them from the PDF (check_url opens that page).
 1. BOMB's own website lists every piece in each back issue with its author and kind
    (bombmagazine.org/issues/<number>/). No page numbers.
 2. Internet Archive scans. For the magazine runs listed in IA_SERIES the script matches openly
@@ -18,6 +21,8 @@ machine). Locally:  python3 scripts/fetch_web_drafts.py [--magazine Bomb]
 """
 import argparse
 import csv
+import subprocess
+import tempfile
 import html
 import json
 import re
@@ -55,6 +60,11 @@ IA_SERIES = {
     "Science Fantasy Film Classics": ("science fantasy film classics", r"^ScienceFantasyFilmClassics"),
 }
 BOMB = "Bomb"
+HKFA = "Hong Kong Film Archive Newsletter"
+HKFA_PAGES = ["https://www.lcsd.gov.hk/CE/CulturalService/HKFA/en_US/web/hkfa/rp-newsletter-{n}.html",
+              "https://www.filmarchive.gov.hk/en/web/hkfa/rp-newsletter-{n}.html"]
+HKFA_NATURE = {"editorial@chatroom": "ED Editorial", "editorial": "ED Editorial"}
+HKFA_SKIP = re.compile(r"^(donors?|acknowledgements?)$", re.I)
 BOMB_NATURE = {"interview": "I Interview", "nonfiction": "A Article", "essay": "A Article", "criticism": "A Article",
                "review": "R Review", "book review": "BR Book Review", "film": "A Article"}
 
@@ -121,6 +131,80 @@ def fiaf_person(name):
 
 def people(s):
     return "; ".join(fiaf_person(p) for p in re.split(r"\s*(?:,\s*and\s+|&|\band\b|,)\s*", s or "") if p.strip())
+
+
+# ---------------------------------------------------------------- Hong Kong Film Archive Newsletter
+
+def hkfa_list(page):
+    """[(section, title)] from the issue page's nested lists (a list item holding a list is a section)."""
+    i = page.find("06-03_newsletter")
+    block = page[i:page.find("You will need Adobe", i)] if i >= 0 else ""
+    out, stack = [], []
+    for m in re.finditer(r"<(/?)(ul|li)\b[^>]*>([^<]*)", block):
+        close, tag, text = m.group(1), m.group(2), tidy(m.group(3))
+        if tag == "li" and not close:
+            stack.append(text)
+        elif tag == "li" and close:
+            t = stack.pop() if stack else ""
+            if t and not HKFA_SKIP.match(t) and t not in [x for x, _ in out]:
+                out.append((t, " / ".join(x for x in stack if x)))
+    sections = {sec.split(" / ")[-1] for _, sec in out if sec}
+    return [(sec, t) for t, sec in out if t not in sections]
+
+
+def pdf_pages(url):
+    raw = get(url, raw=True)
+    if not raw:
+        return []
+    with tempfile.TemporaryDirectory() as d:
+        pdf = Path(d) / "n.pdf"
+        pdf.write_bytes(raw)
+        r = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True)
+        return r.stdout.decode("utf-8", "replace").split("\f")
+
+
+def norm_text(s):
+    return re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("’", "'")).strip()
+
+
+def find_page(title, pages):
+    t = norm_text(title).split()
+    keys = list(dict.fromkeys(" ".join(t[:n]) for n in (len(t), 6, 4) if n <= len(t) and (n >= 3 or n == len(t))))
+    texts = [norm_text(p) for p in pages]
+    for key in keys:
+        for i, p in enumerate(texts[1:], 2):  # page 1 is the cover, which repeats the main features
+            if key in p:
+                return i
+    return None
+
+
+def hkfa_issue(issue):
+    num = re.search(r"\d+", issue.get("issue_number") or "")
+    if not num:
+        return [], ""
+    page, url = None, ""
+    for pat in HKFA_PAGES:
+        url = pat.format(n=int(num.group()))
+        raw = get(url, raw=True)
+        if raw and b"06-03_newsletter" in raw:
+            page = raw.decode("utf-8", "replace")
+            break
+    if not page:
+        return [], url
+    base = re.match(r"https://[^/]+(?:/CE/CulturalService/HKFA)?", url).group(0)
+    m = re.search(r'href="([^"]*06-03_newsletter/newsletter[^"]*\.pdf)"', page)
+    pdf_url = urllib.parse.urljoin(base + "/", m.group(1).lstrip("/")) if m else ""
+    pages = pdf_pages(pdf_url) if pdf_url else []
+    rows = []
+    for section, title in hkfa_list(page):
+        p = find_page(title, pages) if pages else None
+        rows.append({
+            "issue_id": issue["identifier"], "source_heading": issue["source_heading"], "pages": f"p. {p}" if p else "",
+            "title": title, "creator": "", "nature1_heading": HKFA_NATURE.get(title.lower(), ""),
+            "note": (f"Section: {section}. " if section else "") + ("Start page found in the PDF; add the last page and the author." if p else "Page not found in the PDF; add pages and the author."),
+            "check_url": (pdf_url + (f"#page={p}" if p else "")) or url, "link_external": "", "doi": "", "source": "Hong Kong Film Archive website",
+        })
+    return rows, url
 
 
 # ---------------------------------------------------------------- BOMB
@@ -369,7 +453,18 @@ def main():
     rows, report = [], []
     for mag in sorted(empty):
         its = empty[mag]
-        if mag == BOMB:
+        if mag == HKFA:
+            source, found = "HKFA website", 0
+            for i in its:
+                try:
+                    new, _ = hkfa_issue(i)
+                except Exception as e:  # noqa: BLE001
+                    print(f"  {i['source_heading']}: failed ({e})", flush=True)
+                    new = []
+                rows += new
+                found += bool(new)
+                time.sleep(1)
+        elif mag == BOMB:
             source, found = "BOMB website", 0
             for i in its:
                 new, _ = bomb_issue(i)

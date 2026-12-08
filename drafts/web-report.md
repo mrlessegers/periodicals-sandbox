@@ -1,9 +1,10 @@
 # Draft articles from the web
 
-720 draft article records for 32 of the issues that had none.
+1187 draft article records for 75 of the issues that had none.
 
 | Magazine | Issues without articles | Source | Issues found | Draft articles |
 |---|---:|---|---:|---:|
+| Hong Kong Film Archive Newsletter | 44 | HKFA website | 43 | 467 |
 | Bomb | 20 | BOMB website | 20 | 563 |
 | American Cinematographer | 32 | Internet Archive | 10 | 132 |
 | American Film: Magazine of the Film and Television Arts | 32 | Internet Archive | 1 | 15 |

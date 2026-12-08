@@ -1,7 +1,7 @@
 name: Draft articles from the web
 
 # Run by hand (Actions → Draft articles from the web → Run workflow). Looks up the issues that have
-# no article records yet on BOMB's website and in Internet Archive scans
+# no article records yet on the Hong Kong Film Archive's and BOMB's websites and in Internet Archive scans
 # (scripts/fetch_web_drafts.py) and commits drafts/web-articles.csv and web-report.md.
 # Nothing goes into the index until a cataloguer imports the drafts in the Sheet
 # (UPFI Index → Import draft articles), checks them and adds them to Articles.
@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pdftotext
+        run: sudo apt-get install -y -qq poppler-utils
       - name: Look up uncatalogued issues on the web
         env:
           MAGAZINE: ${{ github.event.inputs.magazine }}
