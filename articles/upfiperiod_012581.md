@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Undertow"
+title_html: "Undertow"
+permalink: "/articles/upfiperiod_012581.html"
+objectid: "upfiperiod_012581"
+article_identifier: "UPFI-TCC-PER-00546.012"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Klein, Adam", "first_last": "Adam Klein", "last": "Klein", "first": "Adam", "initials": "A."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00546"
+issue_label: "no. 52 (Summer 1995)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00546.jpg?raw=true"
+issue_publisher: ""
+issue_year: "1995"
+link_external: "https://bombmagazine.org/articles/1995/07/01/undertow/"
+position: 12
+issue_total: 20
+nearby: [{"id": "upfiperiod_012051", "title": "Todd Haynes", "pages": "", "here": false}, {"id": "upfiperiod_012052", "title": "A Visit With God: Luis Barragan's Chapel at the Convent in Tlalplan Mexico", "pages": "", "here": false}, {"id": "upfiperiod_012580", "title": "Amadera ni makase", "pages": "", "here": false}, {"id": "upfiperiod_012581", "title": "Undertow", "pages": "", "here": true}, {"id": "upfiperiod_012582", "title": "Life of a Liar", "pages": "", "here": false}, {"id": "upfiperiod_012583", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012584", "title": "The Bump (I–VIII)", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_012580", "title": "Amadera ni makase"}
+next: {"id": "upfiperiod_012582", "title": "Life of a Liar"}
+citations: {"chicago": "Adam Klein, “Undertow,” <em>Bomb</em> no. 52 (Summer 1995).", "mla": "Klein, Adam. “Undertow.” <em>Bomb</em>, no. 52, Summer 1995.", "apa": "Klein, A. (1995, Summer). Undertow. <em>Bomb</em>(52)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

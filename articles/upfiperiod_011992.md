@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Andres Serrano"
+title_html: "Andres Serrano"
+permalink: "/articles/upfiperiod_011992.html"
+objectid: "upfiperiod_011992"
+article_identifier: "UPFI-TCC-PER-00541.007"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Blume, Anna", "first_last": "Anna Blume", "last": "Blume", "first": "Anna", "initials": "A."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00541"
+issue_label: "no. 43 (Spring 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00541.jpg?raw=true"
+issue_publisher: ""
+issue_year: "1993"
+link_external: "https://bombmagazine.org/articles/1993/04/01/andres-serrano/"
+position: 7
+issue_total: 27
+nearby: [{"id": "upfiperiod_011989", "title": "Laurie Carlos", "pages": "", "here": false}, {"id": "upfiperiod_011990", "title": "Barbara Hammer", "pages": "", "here": false}, {"id": "upfiperiod_011991", "title": "Tony Kushner", "pages": "", "here": false}, {"id": "upfiperiod_011992", "title": "Andres Serrano", "pages": "", "here": true}, {"id": "upfiperiod_011993", "title": "Vernon Reid", "pages": "", "here": false}, {"id": "upfiperiod_011994", "title": "Gillian Armstrong", "pages": "", "here": false}, {"id": "upfiperiod_011995", "title": "Jeanette Winterson", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_011991", "title": "Tony Kushner"}
+next: {"id": "upfiperiod_011993", "title": "Vernon Reid"}
+citations: {"chicago": "Anna Blume, “Andres Serrano,” <em>Bomb</em> no. 43 (Spring 1993).", "mla": "Blume, Anna. “Andres Serrano.” <em>Bomb</em>, no. 43, Spring 1993.", "apa": "Blume, A. (1993, Spring). Andres Serrano. <em>Bomb</em>(43)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

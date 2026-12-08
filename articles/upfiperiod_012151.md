@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "César Aira"
+title_html: "César Aira"
+permalink: "/articles/upfiperiod_012151.html"
+objectid: "upfiperiod_012151"
+article_identifier: "UPFI-TCC-PER-00558.005"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Moreno, María", "first_last": "María Moreno", "last": "Moreno", "first": "María", "initials": "M."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00558"
+issue_label: "no. 106 (Winter 2009)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00558.jpg?raw=true"
+issue_publisher: ""
+issue_year: "2009"
+link_external: "https://bombmagazine.org/articles/2009/01/01/césar-aira/"
+position: 5
+issue_total: 20
+nearby: [{"id": "upfiperiod_012148", "title": "Lucrecia Martel", "pages": "", "here": false}, {"id": "upfiperiod_012149", "title": "Guillermo Kuitca", "pages": "", "here": false}, {"id": "upfiperiod_012150", "title": "Josefina Guilisasti", "pages": "", "here": false}, {"id": "upfiperiod_012151", "title": "César Aira", "pages": "", "here": true}, {"id": "upfiperiod_012152", "title": "Cristina Peri Rossi", "pages": "", "here": false}, {"id": "upfiperiod_012153", "title": "Babasónicos", "pages": "", "here": false}, {"id": "upfiperiod_012154", "title": "Jorge Macchi", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_012150", "title": "Josefina Guilisasti"}
+next: {"id": "upfiperiod_012152", "title": "Cristina Peri Rossi"}
+citations: {"chicago": "María Moreno, “César Aira,” <em>Bomb</em> no. 106 (Winter 2009).", "mla": "Moreno, María. “César Aira.” <em>Bomb</em>, no. 106, Winter 2009.", "apa": "Moreno, M. (2009, Winter). César Aira. <em>Bomb</em>(106)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

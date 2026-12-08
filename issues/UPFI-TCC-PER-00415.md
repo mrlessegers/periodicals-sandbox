@@ -21,5 +21,5 @@ access_conditions: "Open for research access (on-site basis only) at the UPFI Fi
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 prev: {"id": "UPFI-TCC-PER-00414", "label": "no. 45 (Aug 2008)"}
 next: {"id": "UPFI-TCC-PER-00416", "label": "no. 47 (Feb 2009)"}
-articles: []
+articles: [{"headings": {}, "find": "", "id": "upfiperiod_012168", "title": "Editorial@ChatRoom", "creator": "", "pages": "", "nature": "ED Editorial", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012902", "title": "Rediscovering Tai Ping Theatre", "creator": "", "pages": "p. 2", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012903", "title": "Beryl Yuen on Tai Ping Theatre", "creator": "", "pages": "p. 4", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012904", "title": "Oral History Interview with Bai Chen", "creator": "", "pages": "", "nature": "I Interview", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012905", "title": "A Dialogue with Patrick Tam", "creator": "", "pages": "p. 13", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012906", "title": "Movies on the Mind", "creator": "", "pages": "p. 14", "nature": "A Article", "abstract": ""}]
 ---

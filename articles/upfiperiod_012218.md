@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Sound Design &amp; Science Fiction (review)"
+title_html: "Sound Design &amp; Science Fiction (review)"
+permalink: "/articles/upfiperiod_012218.html"
+objectid: "upfiperiod_012218"
+article_identifier: "UPFI-TCC-PER-00762.014"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Beck, Jay", "first_last": "Jay Beck", "last": "Beck", "first": "Jay", "initials": "J."}]
+pages: "pp. 150-153 (4 p)"
+page_range: "150–153"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Cinema Journal"
+magazine_slug: "cinema-journal"
+issue_id: "UPFI-TCC-PER-00762"
+issue_label: "Vol. 48, no. 1 (Fall 2008)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/2-4%20Vol%20Magazine%20Covers/UPFI-PER-2025-00762.jpg?raw=true"
+issue_publisher: ""
+issue_year: "2008"
+link_external: "https://doi.org/10.1353/cj.0.0063"
+position: 14
+issue_total: 18
+nearby: [{"id": "upfiperiod_012215", "title": "Re-Enchanting Radio", "pages": "pp. 138-145 (8 p)", "here": false}, {"id": "upfiperiod_012216", "title": "Contributors", "pages": "pp. 145-146 (2 p)", "here": false}, {"id": "upfiperiod_012217", "title": "Electric Sounds: Technological Change and the Rise of Corporate Mass Media (review)", "pages": "pp. 147-149 (3 p)", "here": false}, {"id": "upfiperiod_012218", "title": "Sound Design &amp; Science Fiction (review)", "pages": "pp. 150-153 (4 p)", "here": true}, {"id": "upfiperiod_012219", "title": "Making Beats: The Art of Sample-Based Hip-Hop (review)", "pages": "pp. 154-156 (3 p)", "here": false}, {"id": "upfiperiod_012220", "title": "Contributors", "pages": "pp. 156-156 (1 p)", "here": false}, {"id": "upfiperiod_012221", "title": "Errata", "pages": "pp. 157-157 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_012217", "title": "Electric Sounds: Technological Change and the Rise of Corporate Mass Media (review)"}
+next: {"id": "upfiperiod_012219", "title": "Making Beats: The Art of Sample-Based Hip-Hop (review)"}
+citations: {"chicago": "Jay Beck, “Sound Design &amp; Science Fiction (review),” <em>Cinema Journal</em> 48, no. 1 (Fall 2008): 150–153.", "mla": "Beck, Jay. “Sound Design &amp; Science Fiction (review).” <em>Cinema Journal</em>, vol. 48, no. 1, Fall 2008, pp. 150–153.", "apa": "Beck, J. (2008, Fall). Sound Design &amp; Science Fiction (review). <em>Cinema Journal</em>, <em>48</em>(1), 150–153."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from Crossref; A. Mendizabal)"
+---

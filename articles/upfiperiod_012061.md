@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Marina Abramović"
+title_html: "Marina Abramović"
+permalink: "/articles/upfiperiod_012061.html"
+objectid: "upfiperiod_012061"
+article_identifier: "UPFI-TCC-PER-00548.001"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Anderson, Laurie", "first_last": "Laurie Anderson", "last": "Anderson", "first": "Laurie", "initials": "L."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00548"
+issue_label: "no. 84 (Summer 2003)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00548.jpg?raw=true"
+issue_publisher: ""
+issue_year: "2003"
+link_external: "https://bombmagazine.org/articles/2003/07/01/marina-abramović/"
+position: 1
+issue_total: 29
+nearby: [{"id": "upfiperiod_012061", "title": "Marina Abramović", "pages": "", "here": true}, {"id": "upfiperiod_012062", "title": "Paul McCarthy", "pages": "", "here": false}, {"id": "upfiperiod_012063", "title": "Christian Marclay", "pages": "", "here": false}, {"id": "upfiperiod_012064", "title": "Shari Springer Berman and Robert Pulcini", "pages": "", "here": false}]
+prev: null
+next: {"id": "upfiperiod_012062", "title": "Paul McCarthy"}
+citations: {"chicago": "Laurie Anderson, “Marina Abramović,” <em>Bomb</em> no. 84 (Summer 2003).", "mla": "Anderson, Laurie. “Marina Abramović.” <em>Bomb</em>, no. 84, Summer 2003.", "apa": "Anderson, L. (2003, Summer). Marina Abramović. <em>Bomb</em>(84)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

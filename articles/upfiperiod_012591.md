@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Ivelisse Jiménez"
+title_html: "Ivelisse Jiménez"
+permalink: "/articles/upfiperiod_012591.html"
+objectid: "upfiperiod_012591"
+article_identifier: "UPFI-TCC-PER-00547.010"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Ostrow, Saul", "first_last": "Saul Ostrow", "last": "Ostrow", "first": "Saul", "initials": "S."}, {"name": "Kaneda, Shirley", "first_last": "Shirley Kaneda", "last": "Kaneda", "first": "Shirley", "initials": "S."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00547"
+issue_label: "no. 79 (Spring 2002)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00547.jpg?raw=true"
+issue_publisher: ""
+issue_year: "2002"
+link_external: "https://bombmagazine.org/articles/2002/04/01/ivelisse-jiménez/"
+position: 10
+issue_total: 32
+nearby: [{"id": "upfiperiod_012059", "title": "Mohsen Makhmalbaf", "pages": "", "here": false}, {"id": "upfiperiod_012060", "title": "Bill Frisell", "pages": "", "here": false}, {"id": "upfiperiod_012590", "title": "Liz Larner", "pages": "", "here": false}, {"id": "upfiperiod_012591", "title": "Ivelisse Jiménez", "pages": "", "here": true}, {"id": "upfiperiod_012592", "title": "Laura Newman", "pages": "", "here": false}, {"id": "upfiperiod_012593", "title": "Jim Hodges", "pages": "", "here": false}, {"id": "upfiperiod_012594", "title": "Goodbye, Oscar", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_012590", "title": "Liz Larner"}
+next: {"id": "upfiperiod_012592", "title": "Laura Newman"}
+citations: {"chicago": "Saul Ostrow and Shirley Kaneda, “Ivelisse Jiménez,” <em>Bomb</em> no. 79 (Spring 2002).", "mla": "Ostrow, Saul, and Shirley Kaneda. “Ivelisse Jiménez.” <em>Bomb</em>, no. 79, Spring 2002.", "apa": "Ostrow, S. & Kaneda, S. (2002, Spring). Ivelisse Jiménez. <em>Bomb</em>(79)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

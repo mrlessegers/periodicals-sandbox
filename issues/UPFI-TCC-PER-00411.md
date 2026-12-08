@@ -21,5 +21,5 @@ access_conditions: "Open for research access (on-site basis only) at the UPFI Fi
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 prev: null
 next: {"id": "UPFI-TCC-PER-00412", "label": "no. 43 (Feb 2008)"}
-articles: []
+articles: [{"headings": {}, "find": "", "id": "upfiperiod_012164", "title": "Editorial@ChatRoom", "creator": "", "pages": "", "nature": "ED Editorial", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012873", "title": "Australia Bound!", "creator": "", "pages": "p. 3", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012874", "title": "Patrick Tam in Udine", "creator": "", "pages": "p. 5", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012875", "title": "Film Conservation Jargons (15)", "creator": "", "pages": "p. 11", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012876", "title": "Touring Exhibitions", "creator": "", "pages": "p. 4", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012877", "title": "Visit of Archive Staff", "creator": "", "pages": "p. 4", "nature": "A Article", "abstract": ""}]
 ---

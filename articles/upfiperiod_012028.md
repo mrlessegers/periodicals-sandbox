@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Pedro Almodóvar"
+title_html: "Pedro Almodóvar"
+permalink: "/articles/upfiperiod_012028.html"
+objectid: "upfiperiod_012028"
+article_identifier: "UPFI-TCC-PER-00544.010"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Troyano, Ela", "first_last": "Ela Troyano", "last": "Troyano", "first": "Ela", "initials": "E."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00544"
+issue_label: "no. 47 (Spring 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00544.jpg?raw=true"
+issue_publisher: ""
+issue_year: "1994"
+link_external: "https://bombmagazine.org/articles/1994/04/01/pedro-almodóvar/"
+position: 10
+issue_total: 23
+nearby: [{"id": "upfiperiod_012025", "title": "Robert Barry, Martha Rosler, and Nancy Spero", "pages": "", "here": false}, {"id": "upfiperiod_012026", "title": "Suzan-Lori Parks", "pages": "", "here": false}, {"id": "upfiperiod_012027", "title": "Saint Clair Cemin", "pages": "", "here": false}, {"id": "upfiperiod_012028", "title": "Pedro Almodóvar", "pages": "", "here": true}, {"id": "upfiperiod_012029", "title": "Footnotes", "pages": "", "here": false}, {"id": "upfiperiod_012562", "title": "Almenrausch", "pages": "", "here": false}, {"id": "upfiperiod_012563", "title": "Three Poems", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_012027", "title": "Saint Clair Cemin"}
+next: {"id": "upfiperiod_012029", "title": "Footnotes"}
+citations: {"chicago": "Ela Troyano, “Pedro Almodóvar,” <em>Bomb</em> no. 47 (Spring 1994).", "mla": "Troyano, Ela. “Pedro Almodóvar.” <em>Bomb</em>, no. 47, Spring 1994.", "apa": "Troyano, E. (1994, Spring). Pedro Almodóvar. <em>Bomb</em>(47)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

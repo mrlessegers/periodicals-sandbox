@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Rodney Graham"
+title_html: "Rodney Graham"
+permalink: "/articles/upfiperiod_012087.html"
+objectid: "upfiperiod_012087"
+article_identifier: "UPFI-TCC-PER-00551.001"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Gordon, Kim", "first_last": "Kim Gordon", "last": "Gordon", "first": "Kim", "initials": "K."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00551"
+issue_label: "no. 89 (Fall 2004)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00551.jpg?raw=true"
+issue_publisher: ""
+issue_year: "2004"
+link_external: "https://bombmagazine.org/articles/2004/10/01/rodney-graham/"
+position: 1
+issue_total: 29
+nearby: [{"id": "upfiperiod_012087", "title": "Rodney Graham", "pages": "", "here": true}, {"id": "upfiperiod_012088", "title": "Jonathan Caouette", "pages": "", "here": false}, {"id": "upfiperiod_012089", "title": "Pierre Huyghe", "pages": "", "here": false}, {"id": "upfiperiod_012090", "title": "Laura Linney", "pages": "", "here": false}]
+prev: null
+next: {"id": "upfiperiod_012088", "title": "Jonathan Caouette"}
+citations: {"chicago": "Kim Gordon, “Rodney Graham,” <em>Bomb</em> no. 89 (Fall 2004).", "mla": "Gordon, Kim. “Rodney Graham.” <em>Bomb</em>, no. 89, Fall 2004.", "apa": "Gordon, K. (2004, Fall). Rodney Graham. <em>Bomb</em>(89)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

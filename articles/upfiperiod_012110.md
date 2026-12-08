@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "John Turturro"
+title_html: "John Turturro"
+permalink: "/articles/upfiperiod_012110.html"
+objectid: "upfiperiod_012110"
+article_identifier: "UPFI-TCC-PER-00553.007"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Stein, June", "first_last": "June Stein", "last": "Stein", "first": "June", "initials": "J."}]
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Bomb"
+magazine_slug: "bomb"
+issue_id: "UPFI-TCC-PER-00553"
+issue_label: "no. 99 (Spring 2007)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/BOMB%20Covers/UPFI-PER-2025-00553.jpg?raw=true"
+issue_publisher: ""
+issue_year: "2007"
+link_external: "https://bombmagazine.org/articles/2007/04/01/john-turturro/"
+position: 7
+issue_total: 35
+nearby: [{"id": "upfiperiod_012107", "title": "Reinhold Friedl", "pages": "", "here": false}, {"id": "upfiperiod_012108", "title": "Sarah Ruhl", "pages": "", "here": false}, {"id": "upfiperiod_012109", "title": "Robert Polidori", "pages": "", "here": false}, {"id": "upfiperiod_012110", "title": "John Turturro", "pages": "", "here": true}, {"id": "upfiperiod_012111", "title": "Lore Segal", "pages": "", "here": false}, {"id": "upfiperiod_012724", "title": "Ellen Berkenblit", "pages": "", "here": false}, {"id": "upfiperiod_012725", "title": "Jessica Craig-Martin", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_012109", "title": "Robert Polidori"}
+next: {"id": "upfiperiod_012111", "title": "Lore Segal"}
+citations: {"chicago": "June Stein, “John Turturro,” <em>Bomb</em> no. 99 (Spring 2007).", "mla": "Stein, June. “John Turturro.” <em>Bomb</em>, no. 99, Spring 2007.", "apa": "Stein, J. (2007, Spring). John Turturro. <em>Bomb</em>(99)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from BOMB website; A. Mendizabal)"
+---

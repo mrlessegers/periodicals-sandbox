@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Parade: Invisibles in Japanese Media Arts"
+title_html: "Parade: Invisibles in Japanese Media Arts"
+permalink: "/articles/upfiperiod_013029.html"
+objectid: "upfiperiod_013029"
+article_identifier: "UPFI-TCC-PER-00429.014"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: []
+pages: ""
+page_range: ""
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Hong Kong Film Archive Newsletter"
+magazine_slug: "hong-kong-film-archive-newsletter"
+issue_id: "UPFI-TCC-PER-00429"
+issue_label: "no. 63 (Feb 2013)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Hong%20Kong%20Film%20Archive%20Covers/UPFI-PER-2025-00429.jpg?raw=true"
+issue_publisher: ""
+issue_year: "2013"
+link_external: ""
+position: 14
+issue_total: 15
+nearby: [{"id": "upfiperiod_013026", "title": "All about King Hu", "pages": "", "here": false}, {"id": "upfiperiod_013027", "title": "G.W. Pabst: An Underrated Auteur", "pages": "", "here": false}, {"id": "upfiperiod_013028", "title": "When Girls are Boys", "pages": "", "here": false}, {"id": "upfiperiod_013029", "title": "Parade: Invisibles in Japanese Media Arts", "pages": "", "here": true}, {"id": "upfiperiod_013030", "title": "Thanks to Starbucks", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_013028", "title": "When Girls are Boys"}
+next: {"id": "upfiperiod_013030", "title": "Thanks to Starbucks"}
+citations: {"chicago": "“Parade: Invisibles in Japanese Media Arts,” <em>Hong Kong Film Archive Newsletter</em> no. 63 (Feb 2013).", "mla": "“Parade: Invisibles in Japanese Media Arts.” <em>Hong Kong Film Archive Newsletter</em>, no. 63, Feb 2013.", "apa": "(2013, Feb). Parade: Invisibles in Japanese Media Arts. <em>Hong Kong Film Archive Newsletter</em>(63)."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-08 (Created from Hong Kong Film Archive website; A. Mendizabal)"
+---
