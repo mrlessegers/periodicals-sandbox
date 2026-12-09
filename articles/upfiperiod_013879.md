@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Many Horror Returns, Part One"
+title_html: "Many Horror Returns, Part One"
+permalink: "/articles/upfiperiod_013879.html"
+objectid: "upfiperiod_013879"
+article_identifier: "UPFI-TCC-PER-00277.017"
+nature: "Interview"
+nature_code: "I Interview"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Weaver, Tom", "first_last": "Tom Weaver", "last": "Weaver", "first": "Tom", "initials": "T."}]
+pages: "pp. 68-72 (5 p)"
+page_range: "68–72"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Fangoria"
+magazine_slug: "fangoria"
+issue_id: "UPFI-TCC-PER-00277"
+issue_label: "no. 215 (Aug 2002)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Fangoria%20Covers/UPFI-PER-2025-00277.jpg?raw=true"
+issue_publisher: "Fangoria Publishing, LLC"
+issue_year: "2002"
+link_external: ""
+position: 17
+issue_total: 22
+nearby: [{"id": "upfiperiod_013876", "title": "Dragonwriter", "pages": "pp. 56-59, 82 (5 p)", "here": false}, {"id": "upfiperiod_013877", "title": "Notes from the Underground: To Become Horrified", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_013878", "title": "DVD Dungeon", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_013879", "title": "Many Horror Returns, Part One", "pages": "pp. 68-72 (5 p)", "here": true}, {"id": "upfiperiod_013880", "title": "Nightmare Library - <em>Hunted Past Reason</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013881", "title": "Nightmare Library - <em>Dead Roses for a Blue Lady</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013882", "title": "Nightmare Library - <em>Wounds</em>.", "pages": "pp. 74-75 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_013878", "title": "DVD Dungeon"}
+next: {"id": "upfiperiod_013880", "title": "Nightmare Library - <em>Hunted Past Reason</em>."}
+citations: {"chicago": "Tom Weaver, “Many Horror Returns, Part One,” <em>Fangoria</em> no. 215 (Aug 2002): 68–72.", "mla": "Weaver, Tom. “Many Horror Returns, Part One.” <em>Fangoria</em>, no. 215, Aug 2002, pp. 68–72.", "apa": "Weaver, T. (2002, Aug). Many Horror Returns, Part One. <em>Fangoria</em>(215), 68–72."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-09 (Created from UPFI scan; A. Mendizabal)"
+---

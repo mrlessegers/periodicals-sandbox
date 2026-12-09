@@ -1,7 +1,7 @@
 {
   "magazines": 166,
   "issues": 792,
-  "articles": 13060,
+  "articles": 13123,
   "articles_with_headings": 311,
   "articles_with_abstracts": 257,
   "issues_with_covers": 792,
@@ -9,7 +9,7 @@
   "year_to": 2023,
   "magazines_fmt": "166",
   "issues_fmt": "792",
-  "articles_fmt": "13,060",
+  "articles_fmt": "13,123",
   "articles_with_headings_fmt": "311",
   "articles_with_abstracts_fmt": "257"
 }
