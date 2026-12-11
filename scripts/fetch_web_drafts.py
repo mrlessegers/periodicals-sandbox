@@ -39,7 +39,7 @@ import build_pages  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
 OUT = ROOT / "drafts"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; UPFI-periodical-index-drafts/1.0; +https://github.com/mrlessegers/periodicals-sandbox)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; UPFI-periodical-index-drafts/1.0; +https://github.com/upfifilmarchives/periodicals-index)"}
 COLS = ["issue_id", "source_heading", "pages", "title", "creator", "nature1_heading", "note", "check_url", "link_external", "doi", "source"]
 
 # Magazine (as on the Periodicals tab) -> (Internet Archive search title, identifier pattern of the scans to trust).

@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
 OUT = ROOT / "drafts"
 API = "https://api.crossref.org"
-HEADERS = {"User-Agent": "UPFI-periodical-index-drafts/1.0 (https://github.com/mrlessegers/periodicals-sandbox)"}
+HEADERS = {"User-Agent": "UPFI-periodical-index-drafts/1.0 (https://github.com/upfifilmarchives/periodicals-index)"}
 
 # Magazine name (as on the Periodicals tab) -> ISSNs, when the title search does not find it
 # or finds the wrong journal. An empty list switches the magazine off.

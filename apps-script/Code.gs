@@ -28,7 +28,10 @@ var TABS = {
   persons: 'Persons', corporate: 'Corporate bodies', films: 'Films', tv: 'TV titles', subjects: 'Subjects'
 };
 var AUTHORITY_TABS = ['persons', 'corporate', 'films', 'tv', 'subjects'];
-var FIAF_BASE = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/data/fiaf/';
+/* The GitHub repository this index lives in. Change this one line if the repository moves again;
+   the FIAF lists and the drafts are read from it. */
+var REPO_RAW = 'https://raw.githubusercontent.com/upfifilmarchives/periodicals-index/main/';
+var FIAF_BASE = REPO_RAW + 'data/fiaf/';
 var OBJECT_PREFIX = 'upfiperiod_';
 var ISSUE_PREFIX = 'UPFI-TCC-PER-';
 /* Names offered in the Checked by and Indexer fields. Names on cataloguer keys are added to this list.
@@ -285,7 +288,7 @@ function saveArticle(a) {
  * A cataloguer checks each row (check_url opens the page to compare with), chooses its Nature 1
  * heading, ticks "add", and then "Add ticked drafts to Articles" turns the ticked rows into article records. */
 var DRAFT_TAB = 'Draft articles';
-var DRAFT_BASE = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/drafts/';
+var DRAFT_BASE = REPO_RAW + 'drafts/';
 var DRAFT_FILES = ['crossref-articles.csv', 'web-articles.csv'];
 var DRAFT_COLS = ['add', 'nature1_heading', 'issue_id', 'source_heading', 'pages', 'title', 'creator', 'note', 'check_url',
   'abstract', 'link_external', 'doi', 'source'];

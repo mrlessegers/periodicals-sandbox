@@ -3,6 +3,8 @@
 Test bed for the redesign of the [UPFI Film Periodical Index](https://github.com/upfifilmarchives/periodicals).
 Nothing here touches the live site.
 
+This repository lives at [upfifilmarchives/periodicals-index](https://github.com/upfifilmarchives/periodicals-index) (moved from mrlessegers/periodicals-sandbox) and its site at <https://upfifilmarchives.github.io/periodicals-index/>. If it is renamed or moved again, change `REPO_RAW` in `apps-script/Code.gs` (then re-paste it in the Sheet and deploy a new version), `source-code` in `_config.yml`, and the User-Agent lines in `scripts/fetch_*_drafts.py`. Cover images keep loading from `raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/`.
+
 ## How the data is organised
 
 The index is kept as separate tabs, one CSV per tab. These mirror the Google Sheets workbook indexers will use:
