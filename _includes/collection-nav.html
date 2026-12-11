@@ -33,9 +33,11 @@
                 {%- endfor -%}
             </ul>
             
+            <a class="reqlist-nav" data-reqlist-nav hidden href="{{ '/request-access.html' | relative_url }}" title="Periodicals you have picked to consult in the reading room">Request list <span class="reqlist-count" data-reqlist-count>0</span></a>
             {% include nav-search-lunr.html %}
             
         </div>
     </div>
 </nav>
 <div class="filmstrip" aria-hidden="true"></div>
+<script src="{{ '/assets/js/request-list.js' | relative_url }}"></script>

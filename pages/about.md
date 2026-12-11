@@ -88,8 +88,8 @@ The periodicals are for reading-room use only and cannot be borrowed.
 
 ### Requesting a visit
 
-1. **Find the issue.** Note the title, issue and collection shown in the index.
-2. **Send an access request** at least two working days ahead, with the periodical details and your research purpose. <span class="todo">To add: link to the access request form</span>
+1. **Find the issues.** Add each one to your request list from its issue or article page, or note the title, issue and collection shown in the index.
+2. **[Send an access request]({{ '/request-access.html' | relative_url }})** at least two working days ahead, with your request list and research purpose.
 3. **Visit the reading room.** Bring a UP ID or a government-issued ID and check in with the staff.
 
 ### Where and when

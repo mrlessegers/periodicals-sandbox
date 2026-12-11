@@ -31,6 +31,8 @@ layout: default
       </div>
       <div class="col-lg-3 text-lg-end">
         <a class="btn btn-warning" href="#cite">Cite this article</a>
+        <div class="article-request mt-2"><button type="button" class="btn btn-sm btn-outline-secondary" data-reqlist-add data-text="Add issue to request list" data-id="{{ page.issue_id | escape }}" data-label="{{ page.magazine | append: ', ' | append: page.issue_label | escape }}" data-url="{{ issue_url }}" data-article="{{ page.title | strip_html | truncate: 120 }}{% if page.page_range != "" %}, {% if page.page_range contains '–' %}pp.{% else %}p.{% endif %} {{ page.page_range }}{% endif %}">Add issue to request list</button>
+          <div><a data-reqlist-after hidden class="small" href="{{ '/request-access.html' | relative_url }}">View list and send request &rarr;</a></div></div>
       </div>
     </div>
   </div>

@@ -24,6 +24,7 @@ In both places the records are written to the Google Sheet, and the hourly *Sync
 | Import FIAF authority lists | Merges the FIAF General Subjects list (1,770 headings) and FIAF Corporate Names list (997 headings) from `data/fiaf/` into the **Subjects** and **Corporate bodies** tabs. Headings already in the tabs are kept. Run it once after this branch is merged. |
 | Import draft articles (Crossref, web) / Add ticked drafts to Articles… | For issues with no article records yet. Two GitHub Actions (Actions tab → Run workflow) write the drafts: **Draft articles from Crossref** looks each issue up in Crossref and writes `drafts/crossref-articles.csv` (title, authors as "Surname, Forename", pages in FIAF form, DOI); **Draft articles from the web** writes `drafts/web-articles.csv` from the Hong Kong Film Archive's Newsletter pages (titles under their section, start page found in the issue PDF; add authors), BOMB's website (every piece with its author and kind, no pages) and from Internet Archive scans of American Cinematographer, American Film and a few others (title and start page from the contents page; `check_url` opens the article in the scan; add the last page and the author). **Import draft articles** loads new drafts into a **Draft articles** tab, keeping rows already there. Check each row against the magazine, choose its Nature 1 heading, tick **add**, then **Add ticked drafts to Articles…** creates the article records (next article numbers in each issue, history "Created from <source>; name", DOI link as the online copy) and removes them from the drafts tab. Crossref only has magazines whose publisher (or JSTOR) registers DOIs, mostly scholarly journals; the Action's summary lists what it found for each magazine. |
 
+| Set up access requests (private sheet, emails) / Access request staff… | For reading-room requests sent from the website's **Request access** page. *Set up* makes a separate, private spreadsheet, *UPFI Periodical Index - access requests (private)*, in the script owner's Drive, and asks for permission to send email. *Access request staff…* limits which cataloguer keys may open the **Access requests** page (blank = every key). See [Access requests](#access-requests) below. |
 
 ## Install (once, about 3 minutes)
 
@@ -57,3 +58,29 @@ The workbook must stay shared as *Anyone with the link: Viewer* so the sync Acti
 - Persons and corporate bodies are stored as `HEADING (F Film)`, and films as `TITLE (CC, Director, Year)` with FIAF country codes. This matches the existing data.
 - New headings carry the note "Added from the article form … to be checked" and `source = UPFI local`, so a checker can filter for them.
 - `data/fiaf/*.csv` is generated from the FIAF .docx lists (preferred terms, UF/BT/RT, scope notes).
+
+## Access requests
+
+Visitors ask to consult periodicals in the reading room from **Request access** (`/request-access.html`). The About page links to it, and each issue page has a *Request access to this issue* button that fills in the issue. No sign-in or key is needed to send a request.
+
+When a request comes in, the script:
+
+1. saves it as a row in the private **Requests** spreadsheet (not in the cataloguing workbook, which is shared for viewing), with a number such as `AR-20261215-001`;
+2. emails **upfi.research.upd@up.edu.ph** and **upfi.archives.upd@up.edu.ph** (`REQUEST_INBOXES` in Code.gs). The email's Reply-to is the requester, so staff can answer by replying.
+
+Staff open **Access requests** (`/requests.html`, also a tab on the Catalogue page) with their cataloguer key. It lists requests (New, Approved, Scheduled, Done, Declined), shows each one in full, and lets staff set a status, visit date, time and a note. **Save and email requester** sends the requester a short message for that status from *UPFI Film Archives & Library*, with Reply-to set to both UPFI inboxes. Each change is written to the request's log with the staff member's name.
+
+Requesters choose who they are (UPFI student, faculty or staff; Other UP System; UP alumni; Outside researcher; Member of the public). UPFI and other UP System users must give a **UP student number or employee number**; alumni may.
+
+To turn it on, after pasting this version of Code.gs:
+
+1. Run **UPFI Index → Set up access requests** and allow the new permissions (send email, create a spreadsheet).
+2. Publish a new version: **Deploy → Manage deployments → Edit → Version: New version → Deploy**.
+3. Optional: **UPFI Index → Access request staff…** to let only some keys see requests.
+
+Notes:
+
+- Emails go out from the Google account that deployed the script. Google allows about 100 recipients a day from a gmail.com account and 1,500 from Google Workspace; each request uses 2 (the two inboxes) and each reply 1.
+- Requests are refused for weekends and for dates less than two working days ahead (Manila time). The form has a hidden field that only bots fill, and the script accepts one request a minute per email address and 40 an hour in all.
+- The Requests spreadsheet holds names, emails, phone and ID numbers: share it only with reading-room staff. The website reads it only through the script, and only with a key.
+- `SITE_URL` in Code.gs is the website address used in the staff email's *Open in Access requests* link. Change it if the site moves.

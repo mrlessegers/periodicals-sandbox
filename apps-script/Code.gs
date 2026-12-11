@@ -9,6 +9,7 @@
  *   Import draft articles / Add ticked drafts  article lists found in Crossref, BOMB's site and Internet Archive scans, checked in a Draft articles tab
  *   Add a cataloguer key… / Cataloguer keys…  give indexers access to the forms on the website
  *   Set up checking…  adds the Checked by / Date checked columns to Articles, with a dropdown of indexers
+ *   Set up access requests / Access request staff…  reading-room requests from the website (private sheet + emails)
  *   My name for Sheet edits…  the name written in the indexing history when you type in the Sheet itself
  *
  * Indexing history: every record keeps "YYYY-MM-DD (Action; Name)" entries, joined with "; ".
@@ -61,6 +62,9 @@ function onOpen() {
     .addSeparator()
     .addItem('Set up checking (columns, dropdown, past checks)', 'setupChecking')
     .addItem('My name for Sheet edits…', 'setMyIndexerName')
+    .addSeparator()
+    .addItem('Set up access requests (private sheet, emails)', 'setupAccessRequests')
+    .addItem('Access request staff…', 'manageRequestStaff')
     .addToUi();
 }
 function openMagazineForm() { openForm_('magazine', 'New magazine record', 720, 560); }
@@ -493,6 +497,11 @@ function api_(p) {
     } else if (p.fn === 'lookupLoc' || p.fn === 'lookupFilms' || p.fn === 'lookupLcsh') {
       checkKey_(p.key);
       out = ({ lookupLoc: lookupLoc, lookupFilms: lookupFilms, lookupLcsh: lookupLcsh })[p.fn](p.payload || {});
+    } else if (p.fn === 'submitAccessRequest') {
+      out = submitAccessRequest(p.payload || {});
+    } else if (p.fn === 'listAccessRequests' || p.fn === 'updateAccessRequest') {
+      var staff = checkRequestStaff_(checkKey_(p.key));
+      out = (p.fn === 'listAccessRequests' ? listAccessRequests : updateAccessRequest)(p.payload || {}, staff);
     } else if (p.fn === 'whoami') {
       out = { name: checkKey_(p.key) };
     } else if (saves[p.fn]) {
@@ -1034,5 +1043,244 @@ function lookupFilms(q) {
       qid: v('film').replace(/^.*\//, ''), label: v('label'), orig: v('orig'), year: v('year'),
       directors: v('dirs') ? v('dirs').split('|') : [], countries: v('countries') ? v('countries').split('|') : []
     };
+  });
+}
+
+/* ---------------- reading-room access requests ----------------
+ * The "Request access" page on the website sends a request here (no key needed). It is saved in a
+ * SEPARATE, private spreadsheet (the cataloguing workbook is shared for viewing, and requests hold
+ * personal details), and both UPFI inboxes get an email whose Reply-to is the requester.
+ * Staff list and answer requests on the website's Access requests page (needs a cataloguer key;
+ * limit which keys with UPFI Index > Access request staff…).
+ * Emails are sent from the Google account that deploys this script (MailApp quota: about 100
+ * recipients a day for a gmail.com account, 1,500 for Google Workspace).
+ */
+var REQUEST_INBOXES = ['upfi.research.upd@up.edu.ph', 'upfi.archives.upd@up.edu.ph'];
+var SITE_URL = 'https://mrlessegers.github.io/periodicals-sandbox/';
+var REQUEST_TZ = 'Asia/Manila';
+var REQUEST_COLS = ['request_id', 'received', 'status', 'name', 'email', 'phone', 'affiliation', 'up_id_number',
+  'organization', 'periodicals', 'issue_ids', 'purpose', 'preferred_date', 'second_date', 'copies',
+  'visit_date', 'visit_time', 'note_to_requester', 'handled_by', 'log'];
+var REQUEST_STATUSES = ['New', 'Approved', 'Scheduled', 'Done', 'Declined'];
+var REQUEST_AFFILIATIONS = ['UPFI student, faculty or staff', 'Other UP System', 'UP alumni', 'Outside researcher', 'Member of the public'];
+var UP_AFFILIATIONS = ['UPFI student, faculty or staff', 'Other UP System'];
+
+function requestsSheet_() {
+  var id = PropertiesService.getScriptProperties().getProperty('requestsSheetId');
+  if (!id) throw new Error('Access requests are not set up yet. In the cataloguing workbook, run UPFI Index > Set up access requests.');
+  var sh = SpreadsheetApp.openById(id).getSheetByName('Requests');
+  if (!sh) throw new Error('The access requests spreadsheet has no "Requests" tab. Run UPFI Index > Set up access requests again.');
+  return sh;
+}
+
+function setupAccessRequests() {
+  var ui = SpreadsheetApp.getUi(), props = PropertiesService.getScriptProperties();
+  var id = props.getProperty('requestsSheetId'), ss = null;
+  if (id) { try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; } }
+  if (!ss) {
+    ss = SpreadsheetApp.create('UPFI Periodical Index - access requests (private)');
+    props.setProperty('requestsSheetId', ss.getId());
+  }
+  var sh = ss.getSheetByName('Requests') || ss.getSheets()[0].setName('Requests');
+  sh.getRange(1, 1, 1, REQUEST_COLS.length).setValues([REQUEST_COLS]).setFontWeight('bold');
+  sh.setFrozenRows(1);
+  sh.getRange(2, 3, Math.max(sh.getMaxRows() - 1, 1), 1).setDataValidation(
+    SpreadsheetApp.newDataValidation().requireValueInList(REQUEST_STATUSES, true).setAllowInvalid(false).build());
+  sh.getRange('A:Z').setNumberFormat('@');
+  MailApp.getRemainingDailyQuota(); // asks for the "send email as you" permission now, not on the first request
+  ui.alert('Access requests are set up',
+    'Requests are saved in this private spreadsheet:\n\n' + ss.getUrl() +
+    '\n\nKeep it shared only with reading-room staff: it holds requesters\' names, emails and ID numbers.' +
+    '\n\nEach new request is emailed to ' + REQUEST_INBOXES.join(' and ') + '.' +
+    '\n\nIf this is a new version of the script, publish it: Deploy > Manage deployments > Edit > Version: New version > Deploy.',
+    ui.ButtonSet.OK);
+}
+
+function manageRequestStaff() {
+  var ui = SpreadsheetApp.getUi(), props = PropertiesService.getScriptProperties();
+  var cur = JSON.parse(props.getProperty('requestStaff') || '[]');
+  var r = ui.prompt('Access request staff',
+    'Names (as on their cataloguer keys) who may open Access requests on the website, separated by commas.\n' +
+    'Leave blank to let every cataloguer key open them.\n\nNow: ' + (cur.length ? cur.join(', ') : 'every cataloguer key'),
+    ui.ButtonSet.OK_CANCEL);
+  if (r.getSelectedButton() !== ui.Button.OK) return;
+  var names = r.getResponseText().split(',').map(function (s) { return s.trim(); }).filter(String);
+  props.setProperty('requestStaff', JSON.stringify(names));
+  ui.alert(names.length ? 'Only these keys can open access requests: ' + names.join(', ') : 'Every cataloguer key can open access requests.');
+}
+
+function checkRequestStaff_(who) {
+  var staff = JSON.parse(PropertiesService.getScriptProperties().getProperty('requestStaff') || '[]');
+  if (staff.length && staff.indexOf(who) < 0) throw new Error('Your cataloguer key cannot open access requests. Ask the index administrator to add you under UPFI Index > Access request staff.');
+  return who;
+}
+
+function reqClean_(v, max) { return String(v == null ? '' : v).replace(/\s+$/g, '').replace(/^\s+/g, '').slice(0, max || 300); }
+function reqEsc_(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+function reqDay_(iso) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return '';
+  var d = new Date(iso + 'T12:00:00Z');
+  return Utilities.formatDate(d, 'UTC', 'EEE d MMM yyyy');
+}
+
+/* First date a visitor may pick: two working days after today (Manila time), weekends skipped. */
+function earliestVisit_() {
+  var d = new Date(Utilities.formatDate(new Date(), REQUEST_TZ, 'yyyy-MM-dd') + 'T12:00:00Z'), n = 0;
+  while (n < 2) { d.setUTCDate(d.getUTCDate() + 1); if (d.getUTCDay() % 6) n++; }
+  while (!(d.getUTCDay() % 6)) d.setUTCDate(d.getUTCDate() + 1);
+  return Utilities.formatDate(d, 'UTC', 'yyyy-MM-dd');
+}
+
+function submitAccessRequest(p) {
+  p = p || {};
+  if (reqClean_(p.website)) return { request_id: 'AR-0' }; // honeypot field: only bots fill it
+  var r = {
+    name: reqClean_(p.name, 120), email: reqClean_(p.email, 160).toLowerCase(), phone: reqClean_(p.phone, 40),
+    affiliation: reqClean_(p.affiliation, 60), up_id_number: reqClean_(p.up_id_number, 30), organization: reqClean_(p.organization, 160),
+    periodicals: reqClean_(p.periodicals, 4000), issue_ids: reqClean_(p.issue_ids, 400), purpose: reqClean_(p.purpose, 2000),
+    preferred_date: reqClean_(p.preferred_date, 10), second_date: reqClean_(p.second_date, 10), copies: reqClean_(p.copies, 10)
+  };
+  if (!r.name) throw new Error('Please enter your full name.');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(r.email)) throw new Error('Please enter a valid email address.');
+  if (REQUEST_AFFILIATIONS.indexOf(r.affiliation) < 0) throw new Error('Please choose who you are (UPFI, other UP System, alumni, researcher or public).');
+  if (UP_AFFILIATIONS.indexOf(r.affiliation) > -1 && !r.up_id_number) throw new Error('Please enter your UP student number or employee number.');
+  if (UP_AFFILIATIONS.indexOf(r.affiliation) < 0 && r.affiliation !== 'UP alumni') r.up_id_number = '';
+  if (!r.periodicals) throw new Error('Please list the periodicals you want to consult.');
+  if (!r.purpose) throw new Error('Please describe your research purpose.');
+  if (p.consent !== true) throw new Error('Please tick the data privacy consent box.');
+  var first = earliestVisit_();
+  [['preferred_date', true], ['second_date', false]].forEach(function (f) {
+    var v = r[f[0]];
+    if (!v) { if (f[1]) throw new Error('Please choose a preferred visit date.'); return; }
+    if (!reqDay_(v)) throw new Error('Visit dates must be real dates.');
+    var wd = new Date(v + 'T12:00:00Z').getUTCDay();
+    if (!(wd % 6)) throw new Error('The reading room is open Monday to Friday. Please pick a weekday.');
+    if (v < first) throw new Error('Please pick a visit date from ' + reqDay_(first) + ' onward (two working days\' notice).');
+  });
+  if (['Yes', 'No', 'Not sure'].indexOf(r.copies) < 0) r.copies = '';
+
+  // simple flood guard: one request a minute per email address, 40 an hour overall
+  var cache = CacheService.getScriptCache(), ek = 'ar:' + hash_(r.email).slice(0, 24);
+  if (cache.get(ek)) throw new Error('We just received a request from this email address. Please wait a minute before sending another.');
+  var hour = Number(cache.get('ar:hour') || 0);
+  if (hour >= 40) throw new Error('Too many requests right now. Please try again in an hour, or email ' + REQUEST_INBOXES[1] + '.');
+
+  var sh = requestsSheet_();
+  var lock = LockService.getScriptLock(); lock.waitLock(20000);
+  try {
+    var now = new Date(), day = Utilities.formatDate(now, REQUEST_TZ, 'yyyyMMdd');
+    var ids = sh.getLastRow() > 1 ? sh.getRange(2, 1, sh.getLastRow() - 1, 1).getValues() : [];
+    var seq = ids.filter(function (x) { return String(x[0]).indexOf('AR-' + day + '-') === 0; }).length + 1;
+    r.request_id = 'AR-' + day + '-' + ('00' + seq).slice(-3);
+    r.received = Utilities.formatDate(now, REQUEST_TZ, 'yyyy-MM-dd HH:mm');
+    r.status = 'New';
+    r.log = r.received + ' Request received';
+    sh.appendRow(REQUEST_COLS.map(function (c) { return r[c] || ''; }));
+  } finally { lock.releaseLock(); }
+  cache.put(ek, '1', 60); cache.put('ar:hour', String(hour + 1), 3600);
+
+  var sent = true;
+  try { notifyInboxes_(r); } catch (e) { sent = false; }
+  appendRequestLog_(r.request_id, sent ? 'emailed ' + REQUEST_INBOXES.join(' and ') : 'EMAIL TO UPFI INBOXES FAILED');
+  return { request_id: r.request_id };
+}
+
+function requestRows_(r) {
+  return [['Request', r.request_id], ['Name', r.name + ' (' + r.affiliation + ')'],
+    ['UP student or employee no.', r.up_id_number], ['School or organization', r.organization],
+    ['Email', r.email], ['Phone', r.phone], ['Periodicals', r.periodicals], ['Purpose', r.purpose],
+    ['Preferred visit', reqDay_(r.preferred_date) + (r.second_date ? ', or ' + reqDay_(r.second_date) : '')],
+    ['Copies or scans', r.copies]].filter(function (x) { return x[1]; });
+}
+
+function notifyInboxes_(r) {
+  var rows = requestRows_(r);
+  var first = r.periodicals.split(/\n/)[0].slice(0, 70);
+  var html = '<p>A new reading-room request came in through the UPFI Film Periodical Index.</p><table cellpadding="4" style="border-collapse:collapse;font-size:14px">' +
+    rows.map(function (x) { return '<tr><td style="color:#666;vertical-align:top;white-space:nowrap">' + reqEsc_(x[0]) + '</td><td>' + reqEsc_(x[1]).replace(/\n/g, '<br>') + '</td></tr>'; }).join('') +
+    '</table><p><a href="' + SITE_URL + 'requests.html#' + r.request_id + '" style="background:#8e1b1b;color:#fff;padding:8px 14px;text-decoration:none;font-weight:bold">Open in Access requests</a></p>' +
+    '<p style="color:#666;font-size:13px">Reply to this email to write to the requester directly, or set the status on the Access requests page.</p>';
+  MailApp.sendEmail({
+    to: REQUEST_INBOXES.join(','), replyTo: r.email, name: 'UPFI Periodical Index',
+    subject: 'Access request: ' + first + ', visit ' + reqDay_(r.preferred_date) + ' (' + r.name + ')',
+    body: rows.map(function (x) { return x[0] + ': ' + x[1]; }).join('\n') + '\n\nOpen: ' + SITE_URL + 'requests.html#' + r.request_id,
+    htmlBody: html
+  });
+}
+
+function appendRequestLog_(id, text) {
+  var sh = requestsSheet_(), row = findRequestRow_(sh, id), c = REQUEST_COLS.indexOf('log') + 1;
+  if (!row) return;
+  var cell = sh.getRange(row, c), old = String(cell.getValue() || '');
+  cell.setValue((old ? old + '\n' : '') + Utilities.formatDate(new Date(), REQUEST_TZ, 'yyyy-MM-dd HH:mm') + ' ' + text);
+}
+function findRequestRow_(sh, id) {
+  if (sh.getLastRow() < 2) return 0;
+  var ids = sh.getRange(2, 1, sh.getLastRow() - 1, 1).getValues();
+  for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === id) return i + 2;
+  return 0;
+}
+function readRequest_(sh, row) {
+  var v = sh.getRange(row, 1, 1, REQUEST_COLS.length).getDisplayValues()[0], o = {};
+  REQUEST_COLS.forEach(function (c, i) { o[c] = v[i]; });
+  return o;
+}
+
+function listAccessRequests(p, who) {
+  var sh = requestsSheet_(), n = sh.getLastRow() - 1;
+  var rows = n > 0 ? sh.getRange(2, 1, n, REQUEST_COLS.length).getDisplayValues() : [];
+  var out = rows.map(function (v) { var o = {}; REQUEST_COLS.forEach(function (c, i) { o[c] = v[i]; }); return o; })
+    .filter(function (o) { return o.request_id; });
+  out.reverse();
+  return { requests: out.slice(0, 500), statuses: REQUEST_STATUSES, you: who };
+}
+
+function updateAccessRequest(p, who) {
+  p = p || {};
+  var status = reqClean_(p.status, 20);
+  if (REQUEST_STATUSES.indexOf(status) < 0) throw new Error('Choose a status.');
+  var visit = reqClean_(p.visit_date, 10);
+  if (visit && !reqDay_(visit)) throw new Error('The visit date is not a real date.');
+  if (status === 'Scheduled' && !visit) throw new Error('Set the visit date before marking the request as scheduled.');
+  if (p.email_requester === true && status === 'New') throw new Error('Set a status other than New before emailing the requester.');
+  var sh = requestsSheet_();
+  var lock = LockService.getScriptLock(); lock.waitLock(20000);
+  var r, row, changes = [];
+  try {
+    row = findRequestRow_(sh, reqClean_(p.request_id, 30));
+    if (!row) throw new Error('That request is no longer in the requests spreadsheet.');
+    r = readRequest_(sh, row);
+    var upd = { status: status, visit_date: visit, visit_time: reqClean_(p.visit_time, 20), note_to_requester: reqClean_(p.note_to_requester, 2000) };
+    Object.keys(upd).forEach(function (k) {
+      if (upd[k] !== r[k]) { sh.getRange(row, REQUEST_COLS.indexOf(k) + 1).setValue(upd[k]); changes.push(k); r[k] = upd[k]; }
+    });
+    sh.getRange(row, REQUEST_COLS.indexOf('handled_by') + 1).setValue(who); r.handled_by = who;
+  } finally { lock.releaseLock(); }
+  var logText = (changes.indexOf('status') > -1 ? 'Status set to ' + status : 'Updated') + ' by ' + who;
+  if (p.email_requester === true) {
+    try { emailRequester_(r); logText += '; emailed requester'; }
+    catch (e) { appendRequestLog_(r.request_id, logText + '; EMAIL TO REQUESTER FAILED'); throw new Error('Saved, but the email to the requester could not be sent (' + e.message + ').'); }
+  }
+  appendRequestLog_(r.request_id, logText);
+  return readRequest_(sh, row);
+}
+
+function emailRequester_(r) {
+  var when = r.visit_date ? reqDay_(r.visit_date) + (r.visit_time ? ', ' + r.visit_time : '') : '';
+  var lead = {
+    Approved: 'Your request to consult periodicals at the UPFI Film Archives & Library has been approved.' + (when ? ' Please come on ' + when + '.' : ' We will confirm the date of your visit.'),
+    Scheduled: 'Your visit to the UPFI Film Archives & Library reading room is scheduled for ' + when + '.',
+    Done: 'Thank you for visiting the UPFI Film Archives & Library.',
+    Declined: 'We are sorry, but we cannot accommodate your request to consult periodicals at this time.'
+  }[r.status];
+  var visitInfo = (r.status === 'Approved' || r.status === 'Scheduled')
+    ? '\n\nPlease bring a UP ID or a government-issued ID and check in with the staff.\nUPFI Film Archives & Library, 2F Ishmael Bernal Gallery, UPFI Film Center, Osmeña Road, UP Diliman, Quezon City (Monday to Friday, 8 AM to 5 PM).'
+    : '';
+  var body = 'Dear ' + r.name + ',\n\n' + lead + (r.note_to_requester ? '\n\n' + r.note_to_requester : '') + visitInfo +
+    '\n\nYour request (' + r.request_id + '):\n' + r.periodicals +
+    '\n\nTo reply, just answer this email.\n\nUPFI Film Archives & Library';
+  MailApp.sendEmail({
+    to: r.email, replyTo: REQUEST_INBOXES.join(','), name: 'UPFI Film Archives & Library',
+    subject: 'Your access request ' + r.request_id + ': ' + r.status.toLowerCase(), body: body
   });
 }

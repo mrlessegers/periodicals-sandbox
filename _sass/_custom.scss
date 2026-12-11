@@ -426,3 +426,39 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
 .search-page .result-tags .tag:hover { border-color: $crimson; color: $crimson; }
 .search-page mark { background: rgba(217, 162, 27, .38); color: inherit; padding: 0 .05em; }
 .search-none { background: #fff; border: 1px solid $rule; padding: 1rem 1.25rem; max-width: 40rem; }
+
+/* ---------- Request access page ---------- */
+.req-wrap { display: grid; grid-template-columns: minmax(0, 44rem) 18rem; gap: 2.5rem; padding-top: 2rem; padding-bottom: 3rem; }
+.req-form, .req-done { grid-column: 1; }
+.req-side { grid-column: 2; grid-row: 1; align-self: start; background: $paper-2; padding: 1.1rem 1.3rem; border-radius: 3px; font-size: .93rem;
+    h2 { font-size: 1.25rem; margin-bottom: .5rem; } ul { padding-left: 1.1rem; } }
+.req-f { margin-bottom: 1.1rem; border: 0; padding: 0;
+    label, legend { display: block; font-weight: 700; font-size: .95rem; margin-bottom: .3rem; }
+    input[type=text], input[type=email], input[type=tel], input[type=date], textarea { width: 100%; font: inherit; padding: .45rem .6rem; border: 1px solid #d6ccbc; border-radius: 3px; background: #fff; }
+    input:focus, textarea:focus { outline: 2px solid rgba($crimson, .25); border-color: $crimson; } }
+.req-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.rq { color: $crimson; }
+.req-hint { color: $muted; font-size: .82rem; margin-top: .2rem; }
+.req-chips { display: flex; flex-wrap: wrap; gap: .4rem;
+    label { margin: 0; font-weight: 400; cursor: pointer; }
+    input { position: absolute; opacity: 0; pointer-events: none; }
+    span { display: inline-block; border: 1px solid #d6ccbc; background: #fff; border-radius: 1rem; padding: .25rem .8rem; font-size: .92rem; }
+    input:checked + span { background: $ink; color: #fff; border-color: $ink; }
+    input:focus-visible + span { outline: 2px solid $crimson; outline-offset: 1px; } }
+.req-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.req-consent { display: flex; gap: .55rem; align-items: flex-start; font-size: .92rem; margin: .4rem 0 .8rem; input { margin-top: .3rem; } }
+.req-msg { min-height: 1.3em; font-weight: 600; color: $muted; &.bad { color: $crimson; } }
+.btn-req { background: $crimson; color: #fff; padding: .55rem 1.3rem; &:hover { background: $crimson-dark; color: #fff; } &:disabled { opacity: .6; } }
+.req-done { background: #fff; border: 1px solid $rule; border-top: 3px solid $crimson; padding: 1.3rem 1.5rem; align-self: start; }
+.issue-request { margin: .25rem 0 .1rem; font-size: .9rem; }
+@media (max-width: 900px) { .req-wrap { grid-template-columns: 1fr; } .req-side { grid-column: 1; grid-row: auto; } .req-two { grid-template-columns: 1fr; } }
+.reqlist-nav { color: #fff; background: $crimson; border-radius: 2px; padding: .35rem .7rem; margin-right: .75rem; font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; white-space: nowrap;
+    &:hover { color: #fff; background: $crimson-dark; } }
+.reqlist-count { display: inline-block; background: #fff; color: $crimson; border-radius: 9px; min-width: 1.3em; text-align: center; padding: 0 .35em; margin-left: .25rem; font-size: .78rem; }
+[data-reqlist-add].in-list { background: #e1efe2; border-color: #b9d6bd; color: #2f6b3a; cursor: default; }
+.req-list { list-style: none; padding: 0; margin: 0 0 .5rem; border: 1px solid $rule; background: #fff; border-radius: 3px;
+    li { display: flex; gap: .75rem; align-items: flex-start; padding: .55rem .8rem; border-top: 1px solid $rule; } li:first-child { border-top: 0; }
+    .t { flex: 1; } .t a { color: $ink; font-weight: 600; } .t small { display: block; color: $muted; }
+    button { border: 0; background: none; color: $crimson; font-size: .85rem; padding: 0; } }
+.req-empty { border: 1px dashed #d6ccbc; border-radius: 3px; padding: .8rem 1rem; color: $muted; font-size: .92rem; background: #fff; margin-bottom: .5rem; }
+@media (max-width: 991px) { .reqlist-nav { display: inline-block; margin: .25rem 0 .7rem; } .reqlist-nav[hidden] { display: none; } }
