@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Cinema sourcebook - A separate cinema: fifty years of black cast posters."
+title_html: "Cinema sourcebook - A separate cinema: fifty years of black cast posters."
+permalink: "/articles/upfiperiod_014831.html"
+objectid: "upfiperiod_014831"
+article_identifier: "UPFI-TCC-PER-00185.001"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Hogan, David J.", "first_last": "David J. Hogan", "last": "Hogan", "first": "David J.", "initials": "D. J."}]
+pages: "p. 12 (1 p)"
+page_range: "12"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Filmfax"
+magazine_slug: "filmfax"
+issue_id: "UPFI-TCC-PER-00185"
+issue_label: "no. 38 (Apr-May 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmfax%20Covers/UPFI-PER-2025-00185.jpg?raw=true"
+issue_publisher: "Filmfax, Inc."
+issue_year: "1993"
+link_external: ""
+position: 1
+issue_total: 15
+nearby: [{"id": "upfiperiod_014831", "title": "Cinema sourcebook - A separate cinema: fifty years of black cast posters.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014832", "title": "Cinema sourcebook - American picture places: the architecture of fantasy.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014833", "title": "Videoscan - Quicksand.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014834", "title": "Videoscan - The adventures of Dr. Fu Manchu.", "pages": "pp. 18 & 20 (2 p)", "here": false}]
+prev: null
+next: {"id": "upfiperiod_014832", "title": "Cinema sourcebook - American picture places: the architecture of fantasy."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook - A separate cinema: fifty years of black cast posters,” <em>Filmfax</em> no. 38 (Apr-May 1993): 12.", "mla": "Hogan, David J.. “Cinema sourcebook - A separate cinema: fifty years of black cast posters.” <em>Filmfax</em>, no. 38, Apr-May 1993, p. 12.", "apa": "Hogan, D. J. (1993, Apr-May). Cinema sourcebook - A separate cinema: fifty years of black cast posters. <em>Filmfax</em>(38), 12."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-26 (Entry Created; A. Mendizabal)"
+---

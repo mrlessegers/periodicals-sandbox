@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Cinema sourcebook - Ghostmasters."
+title_html: "Cinema sourcebook - Ghostmasters."
+permalink: "/articles/upfiperiod_014905.html"
+objectid: "upfiperiod_014905"
+article_identifier: "UPFI-TCC-PER-00190.001"
+nature: "Book Review"
+nature_code: "BR Book Review"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Hogan, David J.", "first_last": "David J. Hogan", "last": "Hogan", "first": "David J.", "initials": "D. J."}]
+pages: "pp. 12 & 14 (2 p)"
+page_range: "12 & 14"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Filmfax"
+magazine_slug: "filmfax"
+issue_id: "UPFI-TCC-PER-00190"
+issue_label: "no. 44 (Apr-May 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmfax%20Covers/UPFI-PER-2025-00190.jpg?raw=true"
+issue_publisher: "Filmfax, Inc."
+issue_year: "1994"
+link_external: ""
+position: 1
+issue_total: 14
+nearby: [{"id": "upfiperiod_014905", "title": "Cinema sourcebook - Ghostmasters.", "pages": "pp. 12 & 14 (2 p)", "here": true}, {"id": "upfiperiod_014906", "title": "Cinema sourcebook - Japanese science fiction, fantasy and horror films.", "pages": "pp. 14 & 30 (2 p)", "here": false}, {"id": "upfiperiod_014907", "title": "Videoscan - Beast from haunted cave.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014908", "title": "Videoscan - Astroboy vol 1.", "pages": "pp. 18 & 20 (2 p)", "here": false}]
+prev: null
+next: {"id": "upfiperiod_014906", "title": "Cinema sourcebook - Japanese science fiction, fantasy and horror films."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook - Ghostmasters,” <em>Filmfax</em> no. 44 (Apr-May 1994): 12 & 14.", "mla": "Hogan, David J.. “Cinema sourcebook - Ghostmasters.” <em>Filmfax</em>, no. 44, Apr-May 1994, p. 12 & 14.", "apa": "Hogan, D. J. (1994, Apr-May). Cinema sourcebook - Ghostmasters. <em>Filmfax</em>(44), 12 & 14."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-01 (Entry Created; A. Mendizabal)"
+---

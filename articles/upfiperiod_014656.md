@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Software reviews - Hong Kong cinema: the dragon awakes - a journey of discovery from egg rolls to Wong Fei Hong."
+title_html: "Software reviews - Hong Kong cinema: the dragon awakes - a journey of discovery from egg rolls to Wong Fei Hong."
+permalink: "/articles/upfiperiod_014656.html"
+objectid: "upfiperiod_014656"
+article_identifier: "UPFI-TCC-PER-00176.029"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Summer, Edward", "first_last": "Edward Summer", "last": "Summer", "first": "Edward", "initials": "E."}]
+pages: "pp. 119-125 (7 p)"
+page_range: "119–125"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "The Perfect Vision"
+magazine_slug: "the-perfect-vision"
+issue_id: "UPFI-TCC-PER-00176"
+issue_label: "Vol. 6, no. 21 (Spring 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Perfect%20Vision%20Covers/UPFI-PER-2025-00176.jpg?raw=true"
+issue_publisher: "Harry Pearson"
+issue_year: "1994"
+link_external: ""
+position: 29
+issue_total: 41
+nearby: [{"id": "upfiperiod_014653", "title": "Hardware reviews - The McIntosh home theater system or how an audiophile learned to stop worrying and? home theater.", "pages": "pp. 107-111 (5 p)", "here": false}, {"id": "upfiperiod_014654", "title": "Hardware reviews - Star wars trilogy, the definitive collection THX laser disc program hits home.", "pages": "pp. 112-114 (3 p)", "here": false}, {"id": "upfiperiod_014655", "title": "Hardware reviews - Flash! a home theater system an audiophile can live with (and it's not even THX approved).", "pages": "pp. 115-118 (4 p)", "here": false}, {"id": "upfiperiod_014656", "title": "Software reviews - Hong Kong cinema: the dragon awakes - a journey of discovery from egg rolls to Wong Fei Hong.", "pages": "pp. 119-125 (7 p)", "here": true}, {"id": "upfiperiod_014657", "title": "Software reviews - John Woo on filmmaking in Hong Kong.", "pages": "pp. 126-127 (2 p)", "here": false}, {"id": "upfiperiod_014658", "title": "Software reviews - Hoffa & Cliffhanger.", "pages": "pp. 128-130 (3 p)", "here": false}, {"id": "upfiperiod_014659", "title": "Software reviews - The African queen-special edition.", "pages": "p. 131 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014655", "title": "Hardware reviews - Flash! a home theater system an audiophile can live with (and it's not even THX approved)."}
+next: {"id": "upfiperiod_014657", "title": "Software reviews - John Woo on filmmaking in Hong Kong."}
+citations: {"chicago": "Edward Summer, “Software reviews - Hong Kong cinema: the dragon awakes - a journey of discovery from egg rolls to Wong Fei Hong,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 119–125.", "mla": "Summer, Edward. “Software reviews - Hong Kong cinema: the dragon awakes - a journey of discovery from egg rolls to Wong Fei Hong.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 119–125.", "apa": "Summer, E. (1994, Spring). Software reviews - Hong Kong cinema: the dragon awakes - a journey of discovery from egg rolls to Wong Fei Hong. <em>The Perfect Vision</em>, <em>6</em>(21), 119–125."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-24 (Entry Created; A. Mendizabal)"
+---

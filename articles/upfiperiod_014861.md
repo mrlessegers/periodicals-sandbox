@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "The weekly TV saga of bridges under trouble water."
+title_html: "The weekly TV saga of bridges under trouble water."
+permalink: "/articles/upfiperiod_014861.html"
+objectid: "upfiperiod_014861"
+article_identifier: "UPFI-TCC-PER-00186.016"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Lucanio, Patrick", "first_last": "Patrick Lucanio", "last": "Lucanio", "first": "Patrick", "initials": "P."}, {"name": "Coville, Gary", "first_last": "Gary Coville", "last": "Coville", "first": "Gary", "initials": "G."}]
+pages: "pp. 77-82, 94-95 (8 p)"
+page_range: "77–82, 94–95"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Filmfax"
+magazine_slug: "filmfax"
+issue_id: "UPFI-TCC-PER-00186"
+issue_label: "no. 39 (June-July 1993)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmfax%20Covers/UPFI-PER-2025-00186.jpg?raw=true"
+issue_publisher: "Filmfax, Inc."
+issue_year: "1993"
+link_external: ""
+position: 16
+issue_total: 16
+nearby: [{"id": "upfiperiod_014858", "title": "Master of early movie makeup.", "pages": "pp. 58-63, 98 (7 p)", "here": false}, {"id": "upfiperiod_014859", "title": "The Butler who did it for decades: an interview with character actor Ian Wolfe.", "pages": "pp. 64-69, 96-97 (8 p)", "here": false}, {"id": "upfiperiod_014860", "title": "Sea & the cinema: mapping the currents of sub-marine moviemaking.", "pages": "pp. 70-76, 95 (8 p)", "here": false}, {"id": "upfiperiod_014861", "title": "The weekly TV saga of bridges under trouble water.", "pages": "pp. 77-82, 94-95 (8 p)", "here": true}]
+prev: {"id": "upfiperiod_014860", "title": "Sea & the cinema: mapping the currents of sub-marine moviemaking."}
+next: null
+citations: {"chicago": "Patrick Lucanio and Gary Coville, “The weekly TV saga of bridges under trouble water,” <em>Filmfax</em> no. 39 (June-July 1993): 77–82, 94–95.", "mla": "Lucanio, Patrick, and Gary Coville. “The weekly TV saga of bridges under trouble water.” <em>Filmfax</em>, no. 39, June-July 1993, pp. 77–82, 94–95.", "apa": "Lucanio, P. & Coville, G. (1993, June-July). The weekly TV saga of bridges under trouble water. <em>Filmfax</em>(39), 77–82, 94–95."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-26 (Entry Created; A. Mendizabal)"
+---

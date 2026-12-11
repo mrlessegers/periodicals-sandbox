@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Software reviews - Rossini: La Gazza Ladra (1987)."
+title_html: "Software reviews - Rossini: La Gazza Ladra (1987)."
+permalink: "/articles/upfiperiod_014399.html"
+objectid: "upfiperiod_014399"
+article_identifier: "UPFI-TCC-PER-00170.061"
+nature: "Short Review"
+nature_code: "S Short Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Bennett, Rad", "first_last": "Rad Bennett", "last": "Bennett", "first": "Rad", "initials": "R."}]
+pages: "p. 139 (1 p)"
+page_range: "139"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "The Perfect Vision"
+magazine_slug: "the-perfect-vision"
+issue_id: "UPFI-TCC-PER-00170"
+issue_label: "Vol. 3, no. 11 (Fall 1991)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Perfect%20Vision%20Covers/UPFI-PER-2025-00170.jpg?raw=true"
+issue_publisher: "Harry Pearson"
+issue_year: "1991"
+link_external: ""
+position: 61
+issue_total: 66
+nearby: [{"id": "upfiperiod_014396", "title": "Software reviews - Teenage mutant ninja turtles, the movie (1990).", "pages": "pp. 137-138 (2 p)", "here": false}, {"id": "upfiperiod_014397", "title": "Software reviews - Willie Wonka and the chocolate factory (1971).", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014398", "title": "Software reviews - Carmen McRae: live (1986).", "pages": "pp. 138-139 (2 p)", "here": false}, {"id": "upfiperiod_014399", "title": "Software reviews - Rossini: La Gazza Ladra (1987).", "pages": "p. 139 (1 p)", "here": true}, {"id": "upfiperiod_014400", "title": "Software reviews - Rossini: La Cenerentola (1988).", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014401", "title": "Software reviews - Destination universe (1989).", "pages": "pp. 140-141 (2 p)", "here": false}, {"id": "upfiperiod_014402", "title": "Software reviews - The floating world (1989).", "pages": "p. 141 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014398", "title": "Software reviews - Carmen McRae: live (1986)."}
+next: {"id": "upfiperiod_014400", "title": "Software reviews - Rossini: La Cenerentola (1988)."}
+citations: {"chicago": "Rad Bennett, “Software reviews - Rossini: La Gazza Ladra (1987),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 139.", "mla": "Bennett, Rad. “Software reviews - Rossini: La Gazza Ladra (1987).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 139.", "apa": "Bennett, R. (1991, Fall). Software reviews - Rossini: La Gazza Ladra (1987). <em>The Perfect Vision</em>, <em>3</em>(11), 139."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-12 (Entry Created; A. Mendizabal)"
+---

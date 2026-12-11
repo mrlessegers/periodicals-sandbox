@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Software reviews - Blade runner (1982)."
+title_html: "Software reviews - Blade runner (1982)."
+permalink: "/articles/upfiperiod_014367.html"
+objectid: "upfiperiod_014367"
+article_identifier: "UPFI-TCC-PER-00170.029"
+nature: "Review"
+nature_code: "R Review"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Millick, Jim", "first_last": "Jim Millick", "last": "Millick", "first": "Jim", "initials": "J."}]
+pages: "p. 121 (1 p)"
+page_range: "121"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "The Perfect Vision"
+magazine_slug: "the-perfect-vision"
+issue_id: "UPFI-TCC-PER-00170"
+issue_label: "Vol. 3, no. 11 (Fall 1991)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Perfect%20Vision%20Covers/UPFI-PER-2025-00170.jpg?raw=true"
+issue_publisher: "Harry Pearson"
+issue_year: "1991"
+link_external: ""
+position: 29
+issue_total: 66
+nearby: [{"id": "upfiperiod_014364", "title": "Software reviews - Dr. Cyclops.", "pages": "p. 119 (1 p)", "here": false}, {"id": "upfiperiod_014365", "title": "Software reviews - 2001: a space odyssey (1968).", "pages": "p. 120 (1 p)", "here": false}, {"id": "upfiperiod_014366", "title": "Software reviews - Alien (1979).", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_014367", "title": "Software reviews - Blade runner (1982).", "pages": "p. 121 (1 p)", "here": true}, {"id": "upfiperiod_014368", "title": "Software reviews - Brainstorm (1982).", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_014369", "title": "Software reviews - THX 1138 (1971).", "pages": "pp. 121-122 (2 p)", "here": false}, {"id": "upfiperiod_014370", "title": "Software reviews - Star wars (1977); The empire strikes back (1980); Return of the Jedi (1983).", "pages": "p. 122 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014366", "title": "Software reviews - Alien (1979)."}
+next: {"id": "upfiperiod_014368", "title": "Software reviews - Brainstorm (1982)."}
+citations: {"chicago": "Jim Millick, “Software reviews - Blade runner (1982),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 121.", "mla": "Millick, Jim. “Software reviews - Blade runner (1982).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 121.", "apa": "Millick, J. (1991, Fall). Software reviews - Blade runner (1982). <em>The Perfect Vision</em>, <em>3</em>(11), 121."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-12 (Entry Created; A. Mendizabal)"
+---

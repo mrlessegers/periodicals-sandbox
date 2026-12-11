@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Creating the metaluna mutant."
+title_html: "Creating the metaluna mutant."
+permalink: "/articles/upfiperiod_014768.html"
+objectid: "upfiperiod_014768"
+article_identifier: "UPFI-TCC-PER-00180.014"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Skotak, Robert", "first_last": "Robert Skotak", "last": "Skotak", "first": "Robert", "initials": "R."}]
+pages: "pp. 56-59 (4 p)"
+page_range: "56–59"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Filmfax"
+magazine_slug: "filmfax"
+issue_id: "UPFI-TCC-PER-00180"
+issue_label: "no. 33 (June-July 1992)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Filmfax%20Covers/UPFI-PER-2025-00180.jpg?raw=true"
+issue_publisher: "Filmfax, Inc."
+issue_year: "1992"
+link_external: ""
+position: 14
+issue_total: 18
+nearby: [{"id": "upfiperiod_014765", "title": "The second stringers.", "pages": "pp. 38-42 (5 p)", "here": false}, {"id": "upfiperiod_014766", "title": "The dark charisma of Turham Bey.", "pages": "pp. 45-49 (5 p)", "here": false}, {"id": "upfiperiod_014767", "title": "This island earth.", "pages": "pp. 50-57, 60-61 (10 p)", "here": false}, {"id": "upfiperiod_014768", "title": "Creating the metaluna mutant.", "pages": "pp. 56-59 (4 p)", "here": true}, {"id": "upfiperiod_014769", "title": "An interview with Russell \"the professor\" Johnson.", "pages": "pp. 62-67, 77 (6 p)", "here": false}, {"id": "upfiperiod_014770", "title": "Horror with Spanish twist Paul Naschy.", "pages": "pp. 68-71, 98 (5 p)", "here": false}, {"id": "upfiperiod_014771", "title": "That hot-headed hero from \"lost in space\" Mark Goddard.", "pages": "pp. 72-76 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014767", "title": "This island earth."}
+next: {"id": "upfiperiod_014769", "title": "An interview with Russell \"the professor\" Johnson."}
+citations: {"chicago": "Robert Skotak, “Creating the metaluna mutant,” <em>Filmfax</em> no. 33 (June-July 1992): 56–59.", "mla": "Skotak, Robert. “Creating the metaluna mutant.” <em>Filmfax</em>, no. 33, June-July 1992, pp. 56–59.", "apa": "Skotak, R. (1992, June-July). Creating the metaluna mutant. <em>Filmfax</em>(33), 56–59."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-25 (Entry Created; A. Mendizabal)"
+---

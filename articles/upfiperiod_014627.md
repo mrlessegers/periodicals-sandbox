@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Collector's corner part II - disappointments."
+title_html: "Collector's corner part II - disappointments."
+permalink: "/articles/upfiperiod_014627.html"
+objectid: "upfiperiod_014627"
+article_identifier: "UPFI-TCC-PER-00175.039"
+nature: "Article"
+nature_code: "A Article"
+nature2: ["Illustration(s)"]
+nature2_raw: ["IL Illustration(s)"]
+authors: [{"name": "Pearson, Harry", "first_last": "Harry Pearson", "last": "Pearson", "first": "Harry", "initials": "H."}]
+pages: "pp. 148-156 (8 p)"
+page_range: "148–156"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "The Perfect Vision"
+magazine_slug: "the-perfect-vision"
+issue_id: "UPFI-TCC-PER-00175"
+issue_label: "Vol. 5, no. 20 (Winter 1994)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Perfect%20Vision%20Covers/UPFI-PER-2025-00175.jpg?raw=true"
+issue_publisher: "Harry Pearson"
+issue_year: "1994"
+link_external: ""
+position: 39
+issue_total: 39
+nearby: [{"id": "upfiperiod_014624", "title": "Software reviews - He walked by night.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014625", "title": "Software reviews - Mad dog and glory.", "pages": "pp. 142-144 (3 p)", "here": false}, {"id": "upfiperiod_014626", "title": "David Caruso has suddenly achieved long-deserved recognition.", "pages": "p. 146 (1 p)", "here": false}, {"id": "upfiperiod_014627", "title": "Collector's corner part II - disappointments.", "pages": "pp. 148-156 (8 p)", "here": true}]
+prev: {"id": "upfiperiod_014626", "title": "David Caruso has suddenly achieved long-deserved recognition."}
+next: null
+citations: {"chicago": "Harry Pearson, “Collector's corner part II - disappointments,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 148–156.", "mla": "Pearson, Harry. “Collector's corner part II - disappointments.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, pp. 148–156.", "apa": "Pearson, H. (1994, Winter). Collector's corner part II - disappointments. <em>The Perfect Vision</em>, <em>5</em>(20), 148–156."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-11-24 (Entry Created; A. Mendizabal)"
+---
