@@ -17,6 +17,7 @@ import build_browse  # noqa: E402
 import build_heading_index
 import build_articles  # noqa: E402
 import checking  # noqa: E402
+from make_web_images import web_image  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
@@ -45,6 +46,9 @@ def main():
     periodicals = {p["periodical_name"]: p for p in read("periodicals.csv")}
     issues = read("issues.csv")
     articles = read("articles.csv")
+    # use the small WebP copies in objects/web/ instead of the full scans in the live repository
+    for r in issues + articles:
+        r["filename"] = web_image(r.get("filename", ""))
     by_id = {}
     for i in issues:
         p = periodicals.get(i["periodical_name"], {})

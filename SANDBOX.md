@@ -40,4 +40,6 @@ The **Validate index** GitHub Action runs the check on every change to `sheets/`
 
 ## Images
 
-Cover scans are not copied here; image links point at the files in the live repository (raw.githubusercontent.com), because the live repository has no GitHub Pages site so this repository stays small.
+Covers are served from small WebP copies in `objects/web/` (fitted inside 600 x 850 px, about 50 KB each; 787 covers come to about 41 MB, against about 328 MB for the original scans). `scripts/make_web_images.py` makes them from the scans in the live repository, mirroring its folder names, and the hourly sync runs it so a cover added later gets a web copy too. `build_site_data.py` swaps in the web copy wherever one exists; anything without one (article page scans, Drive uploads, the few covers missing from the live repository) keeps its original link. The Sheet itself keeps the original links.
+
+Full-resolution master scans are not kept in this repository. Run `python3 scripts/make_web_images.py --pages` to also make web copies of the article page scans (about 150 KB each).
