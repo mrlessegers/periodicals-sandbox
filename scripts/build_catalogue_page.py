@@ -88,6 +88,7 @@ NAV = """<div class="filmstrip"></div>
   <a class="tab" data-mode="magazine" href="?mode=magazine">New magazine</a>
   <a class="tab" data-mode="issue" href="?mode=issue">New issue</a>
   <a class="tab" data-mode="article" href="?mode=article">New article</a>
+  <a class="tab" data-mode="bulk" href="?mode=bulk">Article table</a>
   <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <a class="tab" data-mode="edit" href="?mode=edit">Edit a record</a>
   <div class="key" id="keybox"></div>
@@ -135,7 +136,7 @@ out = out.replace(">Close</button>", ">Back to the index</button>")
 out = out.replace('placeholder="e.g. A. Mendizabal"', 'placeholder="Leave blank to use the name on your cataloguer key"')
 out = out.replace("var MODE = '<?= mode ?>';",
                   "var MODE = new URLSearchParams(location.search).get('mode');\n"
-                  "if (['magazine', 'issue', 'article', 'cover', 'edit'].indexOf(MODE) < 0) MODE = 'article';\n"
+                  "if (['magazine', 'issue', 'article', 'bulk', 'cover', 'edit'].indexOf(MODE) < 0) MODE = 'article';\n"
                   "var EDIT_FROM_URL = new URLSearchParams(location.search).get('edit');\n"
                   "if (EDIT_FROM_URL && ['magazine', 'issue', 'article'].indexOf(MODE) < 0) EDIT_FROM_URL = null;")
 out = out.replace("var EDIT = null;        // key of the record being edited (null when adding)",

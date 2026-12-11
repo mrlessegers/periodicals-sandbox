@@ -45,6 +45,7 @@ function onOpen() {
     .addItem('New magazine…', 'openMagazineForm')
     .addItem('New issue…', 'openIssueForm')
     .addItem('New article…', 'openArticleForm')
+    .addItem('Several articles (table)…', 'openBulkForm')
     .addItem('Change an issue cover…', 'openCoverForm')
     .addItem('Edit a record…', 'openEditForm')
     .addSeparator()
@@ -63,6 +64,7 @@ function onOpen() {
 function openMagazineForm() { openForm_('magazine', 'New magazine record', 720, 560); }
 function openIssueForm() { openForm_('issue', 'New issue record', 820, 720); }
 function openArticleForm() { openForm_('article', 'New article record', 1100, 820); }
+function openBulkForm() { openForm_('bulk', 'Article table', 1200, 820); }
 function openEditForm() { openForm_('edit', 'Edit a record', 1100, 820); }
 function openCoverForm() { openForm_('cover', 'Issue cover', 820, 720); }
 

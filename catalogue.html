@@ -158,6 +158,32 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
   .cover-ctl input[type=url] { width: 100%; }
   .upl { display: inline-block; }
   .upl input { display: none; }
+  /* article table (several articles at once) */
+  .bulkwrap { overflow-x: auto; border: 1px solid var(--rule); background: #fff; margin-top: 14px; }
+  table.bulk { border-collapse: collapse; width: 100%; min-width: 1080px; font-size: 13px; }
+  table.bulk th { position: sticky; top: 0; background: var(--ink); color: #fff; text-align: left; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; padding: 7px 6px; white-space: nowrap; font-weight: 700; }
+  table.bulk th .rq { color: var(--amber); }
+  table.bulk td { border-bottom: 1px solid var(--rule); border-right: 1px solid #f0ebe2; padding: 0; vertical-align: top; }
+  table.bulk td.n { width: 34px; text-align: right; padding: 7px 6px; color: var(--muted); font-size: 12px; background: var(--paper2); }
+  table.bulk td input, table.bulk td select, table.bulk td textarea { border: 0; border-radius: 0; padding: 7px 6px; background: transparent; min-height: 34px; font-size: 13px; }
+  table.bulk td textarea { min-height: 34px; height: 34px; resize: none; overflow: hidden; display: block; }
+  table.bulk td input:focus, table.bulk td select:focus, table.bulk td textarea:focus { outline: 2px solid var(--crimson); outline-offset: -2px; background: #fffdf8; }
+  table.bulk td.bad { background: rgba(142,27,27,.07); box-shadow: inset 0 0 0 1px rgba(142,27,27,.55); }
+  table.bulk td.x { width: 30px; text-align: center; }
+  table.bulk td.x button { border: 0; background: none; color: var(--muted); font-size: 17px; cursor: pointer; padding: 6px; }
+  table.bulk td.x button:hover { color: var(--crimson); }
+  table.bulk td.st { width: 72px; padding: 7px 6px; font-size: 11.5px; color: var(--muted); }
+  table.bulk tr.err td.st { color: var(--crimson); font-weight: 600; }
+  table.bulk tr.saved td { background: #f1f7f3; }
+  table.bulk tr.saved td.st { color: #2f6b4f; font-weight: 700; }
+  table.bulk tr.saved input, table.bulk tr.saved select, table.bulk tr.saved textarea { color: #44594c; }
+  table.bulk tr.busy td.st { color: var(--gold); font-weight: 600; }
+  .bulkbar { display: flex; gap: 8px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+  .bulkbar .btn { padding: 5px 12px; font-size: 12.5px; }
+  .bulkbar .tip { color: var(--muted); font-size: 12px; margin-left: auto; }
+  .bulkcount { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+  .bulkcount b { color: var(--ink); }
+  @media (max-width: 700px) { .rec th { width: 110px; } }
 </style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
@@ -195,6 +221,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
   <a class="tab" data-mode="magazine" href="?mode=magazine">New magazine</a>
   <a class="tab" data-mode="issue" href="?mode=issue">New issue</a>
   <a class="tab" data-mode="article" href="?mode=article">New article</a>
+  <a class="tab" data-mode="bulk" href="?mode=bulk">Article table</a>
   <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <a class="tab" data-mode="edit" href="?mode=edit">Edit a record</a>
   <div class="key" id="keybox"></div>
@@ -209,7 +236,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
 
 <script>
 var MODE = new URLSearchParams(location.search).get('mode');
-if (['magazine', 'issue', 'article', 'cover', 'edit'].indexOf(MODE) < 0) MODE = 'article';
+if (['magazine', 'issue', 'article', 'bulk', 'cover', 'edit'].indexOf(MODE) < 0) MODE = 'article';
 var EDIT_FROM_URL = new URLSearchParams(location.search).get('edit');
 if (EDIT_FROM_URL && ['magazine', 'issue', 'article'].indexOf(MODE) < 0) EDIT_FROM_URL = null;
 var EDIT = EDIT_FROM_URL || null;
@@ -244,16 +271,17 @@ function wireCheck(p) {
 }
 function countryOpts() { return D.countries.map(function (c) { return [c[0], c[1] + ' (' + c[0] + ')']; }); }
 
-google.script.run.withSuccessHandler(function (d) { D = d; render(); }).withFailureHandler(function (e) { $('app').innerHTML = '<p class="loading">Could not read the sheet: ' + esc(e.message) + '</p>'; }).getFormData(MODE);
+google.script.run.withSuccessHandler(function (d) { D = d; render(); }).withFailureHandler(function (e) { $('app').innerHTML = '<p class="loading">Could not read the sheet: ' + esc(e.message) + '</p>'; }).getFormData(MODE === 'bulk' ? 'article' : MODE);
 
 function render() {
-  $('formKind').textContent = EDIT ? 'Edit ' + MODE + ' record' : { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', cover: 'Issue cover', edit: 'Edit a record' }[MODE];
+  $('formKind').textContent = EDIT ? 'Edit ' + MODE + ' record' : { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', bulk: 'Article table', cover: 'Issue cover', edit: 'Edit a record' }[MODE];
   $('btnSave').textContent = EDIT ? 'Save changes' : 'Save record';
   $('btnSave').style.display = MODE === 'edit' ? 'none' : '';
   if (MODE === 'edit') { renderFinder(); return; }
   if (MODE === 'magazine') renderMagazine();
   if (MODE === 'issue') renderIssue();
   if (MODE === 'article') renderArticle();
+  if (MODE === 'bulk') { renderBulk(); $('btnSave').onclick = saveBulk; $('btnSave').textContent = 'Save all rows'; return; }
   if (MODE === 'cover') renderCover();
   $('btnSave').onclick = save;
   if (EDIT) loadRecord();
@@ -820,6 +848,183 @@ function renderCover() {
     $('c_info').textContent = i ? i.id + (i.cover ? ' · has a cover. Upload a new image to replace it.' : ' · no cover yet.') : '';
   });
   setupCover('c', function () { return $('c_issue').value; });
+}
+
+/* ---------------- article table: several articles of one issue at once ---------------- */
+var BULK_COLS = [
+  { k: 'title', label: 'Title', req: true, w: '22%' },
+  { k: 'creator', label: 'Creator', w: '17%' },
+  { k: 'pages', label: 'Pages', req: true, w: '10%' },
+  { k: 'nature1', label: 'Nature 1 heading', req: true, w: '13%' },
+  { k: 'nature2', label: 'Nature 2 heading', w: '12%' },
+  { k: 'abstract', label: 'Abstract', w: '26%' },
+  { k: 'language', label: 'Language', w: '66px' }
+];
+var LANGS = [['eng', 'eng  English'], ['fil', 'fil  Filipino'], ['tgl', 'tgl  Tagalog'], ['spa', 'spa  Spanish'], ['fre', 'fre  French'], ['ger', 'ger  German'],
+  ['ita', 'ita  Italian'], ['por', 'por  Portuguese'], ['jpn', 'jpn  Japanese'], ['chi', 'chi  Chinese'], ['kor', 'kor  Korean'], ['rus', 'rus  Russian'], ['mul', 'mul  Several languages']];
+var BULK_LANG = 'eng';
+function bulkCell(c, v) {
+  v = v || '';
+  if (c.k === 'nature1') return '<select data-k="nature1">' + opts(D.nature1.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), v, '') + '</select>';
+  if (c.k === 'nature2') return '<select data-k="nature2">' + opts(D.nature2.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), v, '') + '</select>';
+  if (c.k === 'language') return '<select data-k="language" title="MARC language code">' + opts(LANGS.map(function (l) { return [l[0], l[0]]; }), v || BULK_LANG) + '</select>';
+  if (c.k === 'abstract' || c.k === 'title' || c.k === 'pages') return '<textarea data-k="' + c.k + '" rows="1">' + esc(v) + '</textarea>';
+  return '<input type="text" data-k="' + c.k + '" value="' + esc(v) + '"' + (c.k === 'creator' ? ' list="bulkCreators" placeholder=""' : '') + (c.k === 'pages' ? ' placeholder=""' : '') + '>';
+}
+function bulkRowHtml(vals) {
+  vals = vals || {};
+  return '<tr><td class="n"></td>' + BULK_COLS.map(function (c) { return '<td data-c="' + c.k + '">' + bulkCell(c, vals[c.k]) + '</td>'; }).join('') +
+    '<td class="st"></td><td class="x"><button type="button" title="Remove this row" tabindex="-1">&times;</button></td></tr>';
+}
+function bulkRows() { return Array.prototype.slice.call($('bulkBody').rows); }
+function bulkVal(tr, k) { var el = tr.querySelector('[data-k="' + k + '"]'); return el ? el.value.trim() : ''; }
+function bulkEmpty(tr) { return !['title', 'creator', 'pages', 'nature1', 'nature2', 'abstract'].some(function (k) { return bulkVal(tr, k); }); }
+function bulkNumber() {
+  var i = D.issues.filter(function (x) { return x.id === $('b_issue').value; })[0], next = i ? i.articles : 0, filled = 0, saved = 0;
+  bulkRows().forEach(function (tr, k) {
+    tr.cells[0].textContent = k + 1;
+    if (tr.classList.contains('saved')) { saved++; return; }
+    if (!bulkEmpty(tr)) filled++;
+  });
+  $('bulkCount').innerHTML = '<b>' + filled + '</b> row' + (filled === 1 ? '' : 's') + ' to save' + (saved ? ' · <b>' + saved + '</b> saved' : '') +
+    (i && filled ? ' · they will be articles ' + i.id + '.' + pad3(next + 1) + (filled > 1 ? ' to .' + pad3(next + filled) : '') : '');
+}
+function pad3(n) { n = String(n); while (n.length < 3) n = '0' + n; return n; }
+function bulkAdd(n, vals) { var b = $('bulkBody'); for (var k = 0; k < n; k++) b.insertAdjacentHTML('beforeend', bulkRowHtml(vals && vals[k])); bulkNumber(); }
+function growArea(t) { t.style.height = '34px'; t.style.height = Math.max(34, t.scrollHeight) + 'px'; }
+/* "117-135" -> "pp. 117-135 (19 p)", "12" -> "p. 12 (1 p)"; anything else is left as typed */
+function normPages(v) {
+  v = v.trim(); var m;
+  if ((m = v.match(/^(?:pp?\.?\s*)?(\d+)$/))) return 'p. ' + m[1] + ' (1 p)';
+  if ((m = v.match(/^(?:pp?\.?\s*)?(\d+)\s*[-–]\s*(\d+)$/)) && +m[2] > +m[1]) return 'pp. ' + m[1] + '-' + m[2] + ' (' + (m[2] - m[1] + 1) + ' p)';
+  return v;
+}
+function matchOption(list, v) {
+  v = norm(v.trim()); if (!v) return '';
+  var hit = list.filter(function (n) { var full = norm(n[0] + ' ' + n[1]); return full === v || norm(n[0]) === v || norm(n[1]) === v; })[0];
+  return hit ? hit[0] + ' ' + hit[1] : '';
+}
+function renderBulk() {
+  var mags = D.periodicals.filter(function (p) { return D.issues.some(function (i) { return i.mag === p.name; }); }).map(function (p) { return p.name; });
+  $('app').innerHTML =
+    '<table class="rec">' +
+    '<tr class="group"><th colspan="2">Issue (applies to every row)</th></tr>' +
+    row('Magazine', '<select id="b_mag">' + opts(mags, '', 'Choose a magazine…') + '</select>', 'req') +
+    row('Issue', '<select id="b_issue" disabled><option value="">Choose the magazine first</option></select><div class="hint" id="b_issueinfo"></div>', 'req') +
+    row('Indexer', '<input type="text" id="b_indexer" list="indexerList" placeholder="Leave blank to use the name on your cataloguer key">' + indexerList()) +
+    '</table>' +
+    '<datalist id="bulkCreators">' + (D.creators || []).map(function (c) { return '<option value="' + esc(c) + '">'; }).join('') + '</datalist>' +
+    '<div class="bulkwrap"><table class="bulk"><colgroup><col style="width:34px">' + BULK_COLS.map(function (c) { return '<col style="width:' + c.w + '">'; }).join('') + '<col style="width:72px"><col style="width:30px"></colgroup>' +
+    '<thead><tr><th>#</th>' + BULK_COLS.map(function (c) { return '<th>' + c.label + (c.req ? ' <span class="rq">*</span>' : '') + '</th>'; }).join('') + '<th>Status</th><th></th></tr></thead>' +
+    '<tbody id="bulkBody"></tbody></table></div>' +
+    '<div class="bulkbar"><button type="button" class="btn ghost" id="bulkAdd1">+ Add row</button><button type="button" class="btn ghost" id="bulkAdd5">+ Add 5 rows</button>' +
+    '<button type="button" class="btn ghost" id="bulkClear" style="display:none">Clear saved rows</button>' +
+    '<span class="tip">Creator: Surname, Forename; separate several with “;”. Pages: type 117-135 and it becomes pp. 117-135 (19 p). You can paste cells copied from a spreadsheet.</span></div>' +
+    '<div class="bulkcount" id="bulkCount"></div>';
+  bulkAdd(5);
+  $('b_mag').addEventListener('change', function () {
+    var name = this.value, sel = $('b_issue'), its = D.issues.filter(function (i) { return i.mag === name; });
+    var mag = D.periodicals.filter(function (p) { return p.name === name; })[0] || {};
+    BULK_LANG = LANGS.some(function (l) { return l[0] === mag.language; }) ? mag.language : 'eng';
+    sel.disabled = !its.length;
+    sel.innerHTML = opts(its.map(function (i) { return [i.id, i.heading.replace(name + ', ', '') + '  (' + i.articles + ' articles)']; }), '', 'Choose the issue…');
+    $('b_issueinfo').textContent = ''; bulkNumber();
+  });
+  $('b_issue').addEventListener('change', function () {
+    var i = D.issues.filter(function (x) { return x.id === $('b_issue').value; })[0];
+    $('b_issueinfo').textContent = i ? i.id + ' · ' + i.heading + ' · ' + i.articles + ' articles already indexed' : '';
+    bulkNumber();
+  });
+  $('bulkAdd1').onclick = function () { bulkAdd(1); var r = bulkRows(); r[r.length - 1].querySelector('[data-k=title]').focus(); };
+  $('bulkAdd5').onclick = function () { bulkAdd(5); };
+  $('bulkClear').onclick = function () { bulkRows().forEach(function (tr) { if (tr.classList.contains('saved')) tr.remove(); }); if (!bulkRows().length) bulkAdd(5); this.style.display = 'none'; bulkNumber(); };
+  var body = $('bulkBody');
+  body.addEventListener('click', function (e) { var b = e.target.closest('td.x button'); if (b) { b.closest('tr').remove(); if (!bulkRows().length) bulkAdd(1); bulkNumber(); } });
+  body.addEventListener('input', function (e) {
+    if (e.target.tagName === 'TEXTAREA') growArea(e.target);
+    var td = e.target.closest('td'); if (td) td.classList.remove('bad');
+    var tr = e.target.closest('tr'); tr.classList.remove('err'); if (!tr.classList.contains('saved')) tr.querySelector('td.st').textContent = '';
+    /* typing in the last row opens a new empty one below it */
+    var rows = bulkRows(); if (tr === rows[rows.length - 1] && !bulkEmpty(tr)) bulkAdd(1); else bulkNumber();
+  });
+  body.addEventListener('change', function (e) { if (e.target.dataset.k === 'pages') { e.target.value = normPages(e.target.value); growArea(e.target); } var td = e.target.closest('td'); if (td) td.classList.remove('bad'); bulkNumber(); });
+  /* paste a block of cells (tab-separated, from Excel or Google Sheets) starting at the cell you paste into */
+  body.addEventListener('paste', function (e) {
+    var text = (e.clipboardData || window.clipboardData).getData('text');
+    if (!text || (text.indexOf('\t') < 0 && text.replace(/\r?\n$/, '').indexOf('\n') < 0)) return;
+    e.preventDefault();
+    var lines = text.replace(/\r/g, '').replace(/\n$/, '').split('\n').map(function (l) { return l.split('\t'); });
+    var tr0 = e.target.closest('tr'), startRow = bulkRows().indexOf(tr0), startCol = BULK_COLS.map(function (c) { return c.k; }).indexOf(e.target.dataset.k);
+    var need = startRow + lines.length - bulkRows().length; if (need > 0) bulkAdd(need);
+    var rows = bulkRows(), unknown = 0;
+    lines.forEach(function (cells, r) {
+      cells.forEach(function (v, c) {
+        var col = BULK_COLS[startCol + c]; if (!col) return;
+        var el = rows[startRow + r].querySelector('[data-k="' + col.k + '"]'); v = v.trim();
+        if (col.k === 'nature1' || col.k === 'nature2') { var m = matchOption(col.k === 'nature1' ? D.nature1 : D.nature2, v); if (v && !m) { unknown++; el.closest('td').classList.add('bad'); } el.value = m; }
+        else if (col.k === 'language') { if (LANGS.some(function (l) { return l[0] === v.toLowerCase(); })) el.value = v.toLowerCase(); }
+        else if (col.k === 'pages') { el.value = normPages(v); growArea(el); }
+        else { el.value = v; if (el.tagName === 'TEXTAREA') growArea(el); }
+      });
+    });
+    var last = bulkRows(); if (!bulkEmpty(last[last.length - 1])) bulkAdd(1);
+    bulkNumber();
+    msg('Pasted ' + lines.length + ' row' + (lines.length === 1 ? '' : 's') + (unknown ? '. ' + unknown + ' Nature heading' + (unknown === 1 ? '' : 's') + ' did not match the list: choose them in the red cells.' : '.'), unknown ? 'err' : 'ok');
+  });
+}
+function bulkCheck() {
+  var problems = 0, todo = [];
+  if (!$('b_issue').value) { msg('Choose the magazine and issue first.', 'err'); return null; }
+  bulkRows().forEach(function (tr, k) {
+    if (tr.classList.contains('saved') || bulkEmpty(tr)) return;
+    var why = [];
+    tr.querySelectorAll('td.bad').forEach(function (td) { td.classList.remove('bad'); });
+    function bad(key, text) { tr.querySelector('td[data-c="' + key + '"]').classList.add('bad'); why.push(text); }
+    if (!bulkVal(tr, 'title')) bad('title', 'no title');
+    if (!bulkVal(tr, 'pages')) bad('pages', 'no pages');
+    else if (!/\d/.test(bulkVal(tr, 'pages'))) bad('pages', 'pages need a number');
+    if (!bulkVal(tr, 'nature1')) bad('nature1', 'no Nature 1');
+    var cr = bulkVal(tr, 'creator');
+    if (cr && cr.split(/\s*;\s*/).some(function (c) { return c && c.indexOf(',') < 0 && !/^anon/i.test(c) && !/\(/.test(c); })) bad('creator', 'creator: Surname, Forename');
+    tr.classList.toggle('err', why.length > 0);
+    tr.querySelector('td.st').textContent = why.join('; ');
+    if (why.length) problems++; else todo.push(tr);
+  });
+  if (problems) { msg(problems + ' row' + (problems === 1 ? ' needs' : 's need') + ' fixing (marked in red). Nothing was saved.', 'err'); return null; }
+  if (!todo.length) { msg('Type at least one article into the table.', 'err'); return null; }
+  return todo;
+}
+function saveBulk() {
+  var todo = bulkCheck(); if (!todo) return;
+  var btn = $('btnSave'), issueId = $('b_issue').value, done = 0, ids = [], newNames = [];
+  var it = D.issues.filter(function (x) { return x.id === issueId; })[0];
+  btn.disabled = true; $('b_mag').disabled = $('b_issue').disabled = true;
+  function next() {
+    if (done === todo.length) {
+      btn.disabled = false; $('b_mag').disabled = false; $('b_issue').disabled = false;
+      $('bulkClear').style.display = '';
+      msg('Saved ' + ids.length + ' article' + (ids.length === 1 ? '' : 's') + ' (' + ids[0] + (ids.length > 1 ? ' to ' + ids[ids.length - 1] : '') + '). They show on the site after the next sync.', 'ok');
+      bulkNumber(); return;
+    }
+    var tr = todo[done];
+    tr.classList.add('busy'); tr.querySelector('td.st').textContent = 'Saving…';
+    msg('Saving ' + (done + 1) + ' of ' + todo.length + '…');
+    var authors = bulkVal(tr, 'creator').split(/\s*;\s*/).filter(Boolean).map(function (h) { var p = h.split(/\s*,\s*/); return { heading: h, last: p[0], first: p.slice(1).join(', ') }; });
+    var payload = { issue_id: issueId, title: bulkVal(tr, 'title'), pages: bulkVal(tr, 'pages'), nature1: bulkVal(tr, 'nature1'),
+      nature2: bulkVal(tr, 'nature2') ? [bulkVal(tr, 'nature2')] : [], abstract: bulkVal(tr, 'abstract'), language: bulkVal(tr, 'language'),
+      authors: authors, persons: [], corporate: [], films: [], tv: [], subjects: [], lcsh: [], newHeadings: [], filename: '', indexer: $('b_indexer').value.trim() };
+    google.script.run.withSuccessHandler(function (r) {
+      tr.classList.remove('busy'); tr.classList.add('saved'); var st = tr.querySelector('td.st'); st.textContent = '✓ .' + String(r.article_identifier).split('.').pop(); st.title = 'Saved as ' + r.article_identifier;
+      tr.querySelectorAll('input,select,textarea').forEach(function (el) { el.disabled = true; });
+      ids.push(r.article_identifier); if (it) it.articles++; done++; next();
+    }).withFailureHandler(function (e) {
+      tr.classList.remove('busy'); tr.classList.add('err'); tr.querySelector('td.st').textContent = e.message;
+      btn.disabled = false; $('b_mag').disabled = false; $('b_issue').disabled = false;
+      msg((ids.length ? 'Saved ' + ids.length + ', then stopped: ' : 'Stopped: ') + e.message + ' Fix the row and press Save all rows again.', 'err');
+      bulkNumber();
+    }).saveArticle(payload);
+  }
+  next();
 }
 
 /* ---------------- editing existing records ---------------- */
