@@ -28,7 +28,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
+    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'updateArticleFields', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
@@ -181,9 +181,12 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
   .bulkbar { display: flex; gap: 8px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
   .bulkbar .btn { padding: 5px 12px; font-size: 12.5px; }
   .bulkbar .tip { color: var(--muted); font-size: 12px; margin-left: auto; }
-  table.bulk tbody.existing td { padding: 7px 6px; color: #4a443d; background: #faf8f3; font-size: 12.5px; }
-  table.bulk tbody.existing td.n { color: var(--muted); }
-  table.bulk tbody.existing td.st a { color: var(--crimson); font-weight: 600; text-decoration: none; }
+  table.bulk tr.old td { background: #faf8f3; }
+  table.bulk tr.old td.n { font-size: 11.5px; }
+  table.bulk tr.old td.x a { display: block; padding: 7px 4px; text-align: center; color: var(--crimson); font-weight: 700; text-decoration: none; }
+  table.bulk tr.old.edited td { background: #fff8e6; }
+  table.bulk tr.old.edited td.st { color: var(--gold); font-weight: 700; }
+  table.bulk tr.old .ck { color: #2f6b4f; font-weight: 600; }
   table.bulk tbody.existing tr.cap td { background: var(--paper2); color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; padding: 5px 8px; }
   table.bulk tbody.existing tr.cap.new td { background: #fff8e6; color: var(--gold); }
   .bulkcount { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
@@ -891,7 +894,8 @@ function bulkNumber() {
     if (tr.classList.contains('saved')) { saved++; return; }
     if (!bulkEmpty(tr)) filled++;
   });
-  $('bulkCount').innerHTML = '<b>' + filled + '</b> row' + (filled === 1 ? '' : 's') + ' to save' + (saved ? ' · <b>' + saved + '</b> saved' : '') +
+  var edited = $('bulkExisting') ? $('bulkExisting').querySelectorAll('tr.old.edited').length : 0;
+  $('bulkCount').innerHTML = '<b>' + filled + '</b> new row' + (filled === 1 ? '' : 's') + ' to save' + (edited ? ' · <b>' + edited + '</b> edited article' + (edited === 1 ? '' : 's') + ' to update' : '') + (saved ? ' · <b>' + saved + '</b> saved' : '') +
     (i && filled ? ' · they will be articles ' + i.id + '.' + pad3(next + 1) + (filled > 1 ? ' to .' + pad3(next + filled) : '') : '');
 }
 function pad3(n) { n = String(n); while (n.length < 3) n = '0' + n; return n; }
@@ -943,6 +947,7 @@ function renderBulk() {
   $('bulkAdd1').onclick = function () { bulkAdd(1); var r = bulkRows(); r[r.length - 1].querySelector('[data-k=title]').focus(); };
   $('bulkAdd5').onclick = function () { bulkAdd(5); };
   $('bulkClear').onclick = function () { bulkRows().forEach(function (tr) { if (tr.classList.contains('saved')) tr.remove(); }); if (!bulkRows().length) bulkAdd(5); this.style.display = 'none'; bulkNumber(); };
+  bulkWireOld();
   var body = $('bulkBody');
   body.addEventListener('click', function (e) { var b = e.target.closest('td.x button'); if (b) { b.closest('tr').remove(); if (!bulkRows().length) bulkAdd(1); bulkNumber(); } });
   body.addEventListener('input', function (e) {
@@ -977,7 +982,13 @@ function renderBulk() {
     msg('Pasted ' + lines.length + ' row' + (lines.length === 1 ? '' : 's') + (unknown ? '. ' + unknown + ' Nature heading' + (unknown === 1 ? '' : 's') + ' did not match the list: choose them in the red cells.' : '.'), unknown ? 'err' : 'ok');
   });
 }
-/* the articles already catalogued in the chosen issue, shown above the new rows (read-only; "Edit" opens the full record) */
+/* the articles already catalogued in the chosen issue load above the new rows, as editable rows.
+ * Only the table's columns are changed when they are saved; index headings, LCSH, page image and checks stay as they are. */
+var BULK_EDITABLE = true;
+function bulkFixOption(sel, v) { if (v && !Array.prototype.some.call(sel.options, function (o) { return o.value === v; })) { var o = document.createElement('option'); o.value = o.textContent = v; sel.appendChild(o); } sel.value = v || ''; }
+function bulkOldRows() { return Array.prototype.slice.call($('bulkExisting').querySelectorAll('tr.old')); }
+function bulkOldVals(tr) { var o = {}; BULK_COLS.forEach(function (c) { o[c.k] = bulkVal(tr, c.k); }); return o; }
+function bulkOldChanged(tr) { var o = JSON.parse(tr.dataset.orig), now = bulkOldVals(tr); return BULK_COLS.some(function (c) { return (o[c.k] || '') !== now[c.k]; }); }
 function bulkExisting(i) {
   var box = $('bulkExisting'), span = BULK_COLS.length + 3;
   if (!i) { box.innerHTML = ''; return; }
@@ -987,68 +998,108 @@ function bulkExisting(i) {
   google.script.run.withSuccessHandler(function (list) {
     if ($('b_issue').value !== want) return;
     list.sort(function (a, b) { return a.id < b.id ? -1 : 1; });
+    /* an older Code.gs sends no Nature / abstract / language: then the rows are shown but cannot be edited here */
+    BULK_EDITABLE = !list.length || 'nature1' in list[0];
     var href = (/^https?:/.test(location.protocol) && location.search.indexOf('mode=') > -1) ? '?mode=article&edit=' : null;
-    box.innerHTML = '<tr class="cap"><td colspan="' + span + '">Already in this issue: ' + list.length + ' article' + (list.length === 1 ? '' : 's') + '</td></tr>' +
+    box.innerHTML = '<tr class="cap"><td colspan="' + span + '">Already in this issue: ' + list.length + ' article' + (list.length === 1 ? '' : 's') +
+      (BULK_EDITABLE ? ' · edit any cell; changed rows are saved with the new ones' : ' · to edit them here, update Code.gs in the Sheet and deploy a new version') + '</td></tr>' +
       list.map(function (a) {
-        return '<tr><td class="n">.' + esc(a.id.split('.').pop()) + '</td><td>' + (a.title || '') + '</td><td>' + esc(a.creator) + '</td><td>' + esc(a.pages) + '</td>' +
-          '<td>' + esc(a.nature1 || '') + '</td><td>' + esc(a.nature2 || '') + '</td><td>' + esc(String(a.abstract || '').slice(0, 140)) + (String(a.abstract || '').length > 140 ? '…' : '') + '</td><td>' + esc(a.language || '') + '</td>' +
-          '<td class="st">' + (href ? '<a href="' + href + encodeURIComponent(a.id) + '" target="_blank" title="Open the full record in a new tab">Edit ↗</a>' : '') + '</td><td></td></tr>';
+        var v = { title: a.title || '', creator: a.creator || '', pages: a.pages || '', nature1: a.nature1 || '', nature2: a.nature2 || '', abstract: a.abstract || '', language: a.language || '' };
+        return '<tr class="old" data-id="' + esc(a.id) + '"><td class="n" title="' + esc(a.id) + '">.' + esc(a.id.split('.').pop()) + '</td>' +
+          BULK_COLS.map(function (c) { return '<td data-c="' + c.k + '">' + bulkCell(c, v[c.k]) + '</td>'; }).join('') +
+          '<td class="st">' + (a.checked_by ? '<span class="ck" title="Checked by ' + esc(a.checked_by) + '">✓ checked</span>' : '') + '</td>' +
+          '<td class="x">' + (href ? '<a href="' + href + encodeURIComponent(a.id) + '" target="_blank" title="Open the full record (headings, LCSH…) in a new tab">↗</a>' : '') + '</td></tr>';
       }).join('') +
       '<tr class="cap new"><td colspan="' + span + '">New articles</td></tr>';
+    bulkOldRows().forEach(function (tr, k) {
+      var a = list[k];
+      bulkFixOption(tr.querySelector('[data-k=nature1]'), a.nature1 || '');
+      bulkFixOption(tr.querySelector('[data-k=nature2]'), a.nature2 || '');
+      bulkFixOption(tr.querySelector('[data-k=language]'), a.language || '');
+      tr.querySelector('[data-k=title]').value = a.title || '';
+      tr.dataset.orig = JSON.stringify(bulkOldVals(tr));
+      tr.querySelectorAll('textarea').forEach(growArea);
+      if (!BULK_EDITABLE) tr.querySelectorAll('input,select,textarea').forEach(function (el) { el.disabled = true; });
+    });
+    bulkNumber();
   }).withFailureHandler(function (e) { box.innerHTML = '<tr class="cap"><td colspan="' + span + '">Could not load the articles already in this issue: ' + esc(e.message) + '</td></tr>'; })
     .getIssueArticles({ issue_id: want });
+}
+function bulkWireOld() {
+  var box = $('bulkExisting');
+  function mark(e) {
+    var tr = e.target.closest('tr.old'); if (!tr) return;
+    if (e.type === 'change' && e.target.dataset.k === 'pages') e.target.value = normPages(e.target.value);
+    if (e.target.tagName === 'TEXTAREA') growArea(e.target);
+    var td = e.target.closest('td'); if (td) td.classList.remove('bad');
+    tr.classList.remove('err', 'saved');
+    var ch = bulkOldChanged(tr); tr.classList.toggle('edited', ch);
+    var st = tr.querySelector('td.st'); if (!st.querySelector('.ck')) st.textContent = ch ? 'edited' : '';
+    bulkNumber();
+  }
+  box.addEventListener('input', mark); box.addEventListener('change', mark);
+}
+function bulkProblems(tr) {
+  var why = [];
+  tr.querySelectorAll('td.bad').forEach(function (td) { td.classList.remove('bad'); });
+  function bad(key, text) { tr.querySelector('td[data-c="' + key + '"]').classList.add('bad'); why.push(text); }
+  if (!bulkVal(tr, 'title')) bad('title', 'no title');
+  if (!bulkVal(tr, 'pages')) bad('pages', 'no pages');
+  else if (!/\d/.test(bulkVal(tr, 'pages'))) bad('pages', 'pages need a number');
+  if (!bulkVal(tr, 'nature1')) bad('nature1', 'no Nature 1');
+  var cr = bulkVal(tr, 'creator');
+  if (cr && cr.split(/\s*;\s*/).some(function (c) { return c && c.indexOf(',') < 0 && !/^anon/i.test(c) && !/\(/.test(c); })) bad('creator', 'creator: Surname, Forename');
+  tr.classList.toggle('err', why.length > 0);
+  return why;
 }
 function bulkCheck() {
   var problems = 0, todo = [];
   if (!$('b_issue').value) { msg('Choose the magazine and issue first.', 'err'); return null; }
-  bulkRows().forEach(function (tr, k) {
-    if (tr.classList.contains('saved') || bulkEmpty(tr)) return;
-    var why = [];
-    tr.querySelectorAll('td.bad').forEach(function (td) { td.classList.remove('bad'); });
-    function bad(key, text) { tr.querySelector('td[data-c="' + key + '"]').classList.add('bad'); why.push(text); }
-    if (!bulkVal(tr, 'title')) bad('title', 'no title');
-    if (!bulkVal(tr, 'pages')) bad('pages', 'no pages');
-    else if (!/\d/.test(bulkVal(tr, 'pages'))) bad('pages', 'pages need a number');
-    if (!bulkVal(tr, 'nature1')) bad('nature1', 'no Nature 1');
-    var cr = bulkVal(tr, 'creator');
-    if (cr && cr.split(/\s*;\s*/).some(function (c) { return c && c.indexOf(',') < 0 && !/^anon/i.test(c) && !/\(/.test(c); })) bad('creator', 'creator: Surname, Forename');
-    tr.classList.toggle('err', why.length > 0);
-    tr.querySelector('td.st').textContent = why.join('; ');
-    if (why.length) problems++; else todo.push(tr);
+  var edited = bulkOldRows().filter(function (tr) { return tr.classList.contains('edited'); });
+  var fresh = bulkRows().filter(function (tr) { return !tr.classList.contains('saved') && !bulkEmpty(tr); });
+  edited.concat(fresh).forEach(function (tr) {
+    var why = bulkProblems(tr);
+    if (why.length) { tr.querySelector('td.st').textContent = why.join('; '); problems++; } else todo.push(tr);
   });
   if (problems) { msg(problems + ' row' + (problems === 1 ? ' needs' : 's need') + ' fixing (marked in red). Nothing was saved.', 'err'); return null; }
-  if (!todo.length) { msg('Type at least one article into the table.', 'err'); return null; }
+  if (!todo.length) { msg('Nothing to save: type new articles below, or change a cell in an existing one.', 'err'); return null; }
   return todo;
 }
+function bulkAuthors(tr) { return bulkVal(tr, 'creator').split(/\s*;\s*/).filter(Boolean).map(function (h) { var p = h.split(/\s*,\s*/); return { heading: h, last: p[0], first: p.slice(1).join(', ') }; }); }
 function saveBulk() {
   var todo = bulkCheck(); if (!todo) return;
-  var btn = $('btnSave'), issueId = $('b_issue').value, done = 0, ids = [], newNames = [];
+  var btn = $('btnSave'), issueId = $('b_issue').value, done = 0, ids = [], upd = [];
   var it = D.issues.filter(function (x) { return x.id === issueId; })[0];
   btn.disabled = true; $('b_mag').disabled = $('b_issue').disabled = true;
+  function finish() {
+    btn.disabled = false; $('b_mag').disabled = false; $('b_issue').disabled = false;
+    if (ids.length) $('bulkClear').style.display = '';
+    msg((upd.length ? 'Updated ' + upd.length + ' article' + (upd.length === 1 ? '' : 's') + (ids.length ? '; ' : '') : '') +
+      (ids.length ? 'added ' + ids.length + ' new (' + ids[0] + (ids.length > 1 ? ' to ' + ids[ids.length - 1] : '') + ')' : '') + '. Changes show on the site after the next sync.', 'ok');
+    bulkNumber();
+  }
   function next() {
-    if (done === todo.length) {
-      btn.disabled = false; $('b_mag').disabled = false; $('b_issue').disabled = false;
-      $('bulkClear').style.display = '';
-      msg('Saved ' + ids.length + ' article' + (ids.length === 1 ? '' : 's') + ' (' + ids[0] + (ids.length > 1 ? ' to ' + ids[ids.length - 1] : '') + '). They show on the site after the next sync.', 'ok');
-      bulkNumber(); return;
-    }
-    var tr = todo[done];
-    tr.classList.add('busy'); tr.querySelector('td.st').textContent = 'Saving…';
+    if (done === todo.length) { finish(); return; }
+    var tr = todo[done], old = tr.classList.contains('old'), st = tr.querySelector('td.st');
+    tr.classList.add('busy'); st.textContent = 'Saving…';
     msg('Saving ' + (done + 1) + ' of ' + todo.length + '…');
-    var authors = bulkVal(tr, 'creator').split(/\s*;\s*/).filter(Boolean).map(function (h) { var p = h.split(/\s*,\s*/); return { heading: h, last: p[0], first: p.slice(1).join(', ') }; });
-    var payload = { issue_id: issueId, title: bulkVal(tr, 'title'), pages: bulkVal(tr, 'pages'), nature1: bulkVal(tr, 'nature1'),
-      nature2: bulkVal(tr, 'nature2') ? [bulkVal(tr, 'nature2')] : [], abstract: bulkVal(tr, 'abstract'), language: bulkVal(tr, 'language'),
-      authors: authors, persons: [], corporate: [], films: [], tv: [], subjects: [], lcsh: [], newHeadings: [], filename: '', indexer: $('b_indexer').value.trim() };
+    var payload = { title: bulkVal(tr, 'title'), pages: bulkVal(tr, 'pages'), nature1: bulkVal(tr, 'nature1'), abstract: bulkVal(tr, 'abstract'), language: bulkVal(tr, 'language'),
+      authors: bulkAuthors(tr), indexer: $('b_indexer').value.trim() };
+    if (old) { payload.id = tr.dataset.id; payload.nature2 = bulkVal(tr, 'nature2'); }
+    else { payload.issue_id = issueId; payload.nature2 = bulkVal(tr, 'nature2') ? [bulkVal(tr, 'nature2')] : [];
+      payload.persons = []; payload.corporate = []; payload.films = []; payload.tv = []; payload.subjects = []; payload.lcsh = []; payload.newHeadings = []; payload.filename = ''; }
     google.script.run.withSuccessHandler(function (r) {
-      tr.classList.remove('busy'); tr.classList.add('saved'); var st = tr.querySelector('td.st'); st.textContent = '✓ .' + String(r.article_identifier).split('.').pop(); st.title = 'Saved as ' + r.article_identifier;
-      tr.querySelectorAll('input,select,textarea').forEach(function (el) { el.disabled = true; });
-      ids.push(r.article_identifier); if (it) it.articles++; done++; next();
+      tr.classList.remove('busy', 'edited'); tr.classList.add('saved');
+      if (old) { tr.dataset.orig = JSON.stringify(bulkOldVals(tr)); st.textContent = '✓ updated'; upd.push(r.article_identifier); }
+      else { st.textContent = '✓ .' + String(r.article_identifier).split('.').pop(); st.title = 'Saved as ' + r.article_identifier;
+        tr.querySelectorAll('input,select,textarea').forEach(function (el) { el.disabled = true; }); ids.push(r.article_identifier); if (it) it.articles++; }
+      done++; next();
     }).withFailureHandler(function (e) {
-      tr.classList.remove('busy'); tr.classList.add('err'); tr.querySelector('td.st').textContent = e.message;
+      tr.classList.remove('busy'); tr.classList.add('err'); st.textContent = e.message;
       btn.disabled = false; $('b_mag').disabled = false; $('b_issue').disabled = false;
-      msg((ids.length ? 'Saved ' + ids.length + ', then stopped: ' : 'Stopped: ') + e.message + ' Fix the row and press Save all rows again.', 'err');
+      msg((done ? 'Saved ' + done + ', then stopped: ' : 'Stopped: ') + e.message + ' Fix the row and press Save all rows again.', 'err');
       bulkNumber();
-    }).saveArticle(payload);
+    })[old ? 'updateArticleFields' : 'saveArticle'](payload);
   }
   next();
 }
