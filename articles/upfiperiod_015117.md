@@ -4,7 +4,7 @@ title: "Mark Nelson: doomed officer!"
 title_html: "Mark Nelson: doomed officer!"
 permalink: "/articles/upfiperiod_015117.html"
 objectid: "upfiperiod_015117"
-article_identifier: "UPFI-TCC-PER-00202.023"
+article_identifier: "UPFI-TCC-PER-00202.025"
 nature: "Interview"
 nature_code: "I Interview"
 nature2: ["Illustration(s)"]
