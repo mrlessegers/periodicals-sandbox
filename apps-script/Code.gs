@@ -483,7 +483,7 @@ function doPost(e) {
 function api_(p) {
   var out;
   try {
-    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
+    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, updateArticleFields: updateArticleFields, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
     if (p.fn === 'getFormData') {
       out = getFormData(['magazine', 'issue', 'article', 'cover', 'edit'].indexOf(p.mode) > -1 ? p.mode : 'article');
     } else if (p.fn === 'getRecord') {
@@ -633,10 +633,40 @@ function getRecord(q) {
   throw new Error('Unknown record type.');
 }
 
+/* Add batch articles: update only the table's columns of an existing article
+ * (title, creator, pages, Nature 1/2, abstract, language). Headings, LCSH, page image and checks are kept. */
+function updateArticleFields(a) {
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    var id = a.id;
+    if (!String(a.title || '').trim()) throw new Error('Enter the article title.');
+    if (!a.nature1) throw new Error('Choose a Nature 1 heading (article type).');
+    var authors = a.authors || [], first = authors[0] || {}, found = false;
+    editRows_('articles', function (r) { return r.article_identifier === id; }, function (r) {
+      found = true;
+      var upd = {
+        title: String(a.title).trim(), pages: a.pages || '',
+        creator: authors.map(function (p) { return p.heading; }).join('; '),
+        nature1_heading: a.nature1, nature2_heading: a.nature2 || '', abstract: a.abstract || '', language: a.language || r.language || 'eng'
+      };
+      if (upd.creator !== r.creator) {
+        upd['creator_last name'] = first.last || ''; upd['creator_first name'] = first.first || '';
+        upd.creator_combined = first.first ? first.first + ' ' + first.last : (first.last || '');
+        upd['2nd name'] = authors[1] ? authors[1].heading : '';
+      }
+      if (changes_(r, upd)) upd.indexing_history = history_(r.indexing_history, a.indexer);
+      return upd;
+    });
+    if (!found) throw new Error('Article ' + id + ' not found.');
+    return { article_identifier: id };
+  } finally { lock.releaseLock(); }
+}
+
 function getIssueArticles(q) {
   return readTab_('articles').rows.filter(function (r) { return r.issue_id === q.issue_id; }).map(function (r) {
     var ck = checkOf_(r);
-    return { id: r.article_identifier, pages: r.pages, title: r.title, creator: r.creator, checked_by: ck.by, date_checked: ck.date };
+    return { id: r.article_identifier, pages: r.pages, title: r.title, creator: r.creator, checked_by: ck.by, date_checked: ck.date,
+      nature1: r.nature1_heading, nature2: r.nature2_heading, abstract: r.abstract, language: r.language };
   });
 }
 
