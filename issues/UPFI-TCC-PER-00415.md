@@ -19,6 +19,8 @@ availability: "No. Physical magazine available at the UPFI Film Archives and Lib
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
+checking: {"state": "no", "checked": 0, "total": 6, "by": [], "last": ""}
+history: [{"date": "2025-09-17", "date_display": "17 Sept 2025", "action": "Created", "who": "A. Mendizabal", "note": ""}]
 prev: {"id": "UPFI-TCC-PER-00414", "label": "no. 45 (Aug 2008)"}
 next: {"id": "UPFI-TCC-PER-00416", "label": "no. 47 (Feb 2009)"}
 articles: [{"headings": {}, "find": "", "id": "upfiperiod_012168", "title": "Editorial@ChatRoom", "creator": "", "pages": "", "nature": "ED Editorial", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012902", "title": "Rediscovering Tai Ping Theatre", "creator": "", "pages": "p. 2", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012903", "title": "Beryl Yuen on Tai Ping Theatre", "creator": "", "pages": "p. 4", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012904", "title": "Oral History Interview with Bai Chen", "creator": "", "pages": "", "nature": "I Interview", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012905", "title": "A Dialogue with Patrick Tam", "creator": "", "pages": "p. 13", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012906", "title": "Movies on the Mind", "creator": "", "pages": "p. 14", "nature": "A Article", "abstract": ""}]

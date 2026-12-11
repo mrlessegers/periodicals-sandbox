@@ -29,7 +29,7 @@ The UPFI Film Archives & Library holds three periodical collections.
 
 The periodical holdings number around 1,200 volumes. Cataloguing began with the Teddy Co Collection. The index now covers {{ st.issues_fmt }} issues of {{ st.magazines_fmt }} titles, published between {{ st.year_from }} and {{ st.year_to }}, and {{ st.articles_fmt }} article records.
 
-Indexing is done in two passes. First every article in an issue is catalogued with its source, pages, author, title and type. Index headings and abstracts are then added issue by issue, and an article counts as indexed once it has subject headings. So far {{ st.articles_fmt }} articles are catalogued, of which {{ st.articles_with_headings_fmt }} are indexed and {{ st.articles_with_abstracts_fmt }} have abstracts. Search and browse by heading will grow as this work continues.
+Indexing is done in two passes. First every article in an issue is catalogued with its source, pages, author, title and type. Index headings and abstracts are then added issue by issue, and an article counts as indexed once it has subject headings. So far {{ st.articles_fmt }} articles are catalogued, of which {{ st.articles_with_headings_fmt }} are indexed and {{ st.articles_with_abstracts_fmt }} have abstracts. Records are then checked, and each article page names who checked it and when. {{ st.articles_checked_fmt }} articles have been checked so far. Search and browse by heading will grow as this work continues.
 
 ## Indexing standards
 

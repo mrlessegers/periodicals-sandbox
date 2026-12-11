@@ -19,6 +19,8 @@ availability: "No. Physical magazine available at the UPFI Film Archives and Lib
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
+checking: {"state": "no", "checked": 0, "total": 6, "by": [], "last": ""}
+history: [{"date": "2025-09-17", "date_display": "17 Sept 2025", "action": "Created", "who": "A. Mendizabal", "note": ""}]
 prev: {"id": "UPFI-TCC-PER-00433", "label": "no. 73 (Aug 2015)"}
 next: {"id": "UPFI-TCC-PER-00435", "label": "no. 75 (Feb 2016)"}
 articles: [{"headings": {}, "find": "", "id": "upfiperiod_012186", "title": "Editorial@ChatRoom", "creator": "", "pages": "p. 2", "nature": "ED Editorial", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013080", "title": "Hsia Moon – Princess of an Era", "creator": "", "pages": "p. 3", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013081", "title": "Lore of the Fishery: From", "creator": "", "pages": "p. 9", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013082", "title": "Yeung Kung-leong's World of Imagination", "creator": "", "pages": "p. 14", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013083", "title": "Saving Film: Road to Film Conservation", "creator": "", "pages": "p. 19", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013084", "title": "Movie Talk Series ① The Dream of a Lost Traveller: The Films & Photography of Peter Yung", "creator": "", "pages": "p. 20", "nature": "A Article", "abstract": ""}]

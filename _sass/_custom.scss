@@ -210,6 +210,14 @@ hr { border-color: $rule; opacity: 1; }
 .record-dl { display: grid; grid-template-columns: minmax(9rem, 1fr) 3fr; margin: 0; }
 .record-dl dt, .record-dl dd { padding: .55rem 0; border-top: 1px solid $rule; margin: 0; }
 .record-dl dt { color: $muted; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding-top: .7rem; }
+.history-list { list-style: none; padding: 0; margin: 0; font-size: .88rem; }
+.history-list li { padding: .1rem 0; }
+.history-list time { display: inline-block; min-width: 7.5rem; color: $muted; font-variant-numeric: tabular-nums; }
+.history-list .hist-who::before { content: "\00B7  "; color: $muted; }
+.history-list .hist-note { color: $muted; }
+.check-state { font-size: .8rem; font-weight: 600; }
+.check-state.yes { color: #2f6b4f; }
+.check-state.partly { color: #8a5a00; }
 .issue-panel { background: $ink; color: rgba(#fff, .85); padding: 1.2rem; }
 .issue-panel .section-label { color: $amber; }
 .issue-panel-cover { width: 96px; box-shadow: 0 .4rem .8rem rgba(0, 0, 0, .5); }

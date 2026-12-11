@@ -9,8 +9,12 @@ Writes a Markdown report to FILE (GitHub Actions passes $GITHUB_STEP_SUMMARY) an
 import collections
 import csv
 import re
+import datetime
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import checking  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
@@ -57,6 +61,9 @@ def main():
     for field, name in AUTHORITY_FILES.items():
         rows = read(AUTH / f"{name}.csv")
         authorities[field] = {r["heading"] for r in rows} | {u.strip() for r in rows for u in split_multi(r["use_for"])}
+
+    indexer_names, indexer_variants = checking.indexers()
+    today = datetime.date.today().isoformat()
 
     seen = collections.Counter(r["objectid"] for r in issues + articles)
     for oid, n in seen.items():
@@ -114,13 +121,22 @@ def main():
                 warnings["Author not in form 'Last, First'"].append(f"{ref}: {au}")
         if a["pages"] and not PAGES_RE.match(a["pages"]):
             warnings["Page field in an unexpected form"].append(f'{ref}: {a["pages"]}')
+        check_articles(a, ref, indexer_names, indexer_variants, today)
         plain_title = re.sub(r"<[^>]+>", "", a["title"]).strip()
         if plain_title and not re.search(r"[.?!]$", plain_title):
             warnings["Title without final punctuation"].append(f"{ref}: {plain_title}")
 
+    by_issue = collections.defaultdict(list)
+    for a in articles:
+        by_issue[a["issue_id"]].append(a)
+    states = collections.Counter(checking.issue_status(by_issue[i["identifier"]])["state"]
+                                 for i in issues if by_issue[i["identifier"]])
+    n_checked = sum(1 for a in articles if checking.check_status(a)[0])
     lines = ["# Index validation", "",
              f"{len(issues)} issues and {len(articles)} articles checked. "
-             f"{sum(map(len, errors.values()))} errors, {sum(map(len, warnings.values()))} warnings.", ""]
+             f"{sum(map(len, errors.values()))} errors, {sum(map(len, warnings.values()))} warnings.", "",
+             f"Checking: {n_checked:,} of {len(articles):,} articles marked as checked. Issues with articles: "
+             f"{states['yes']} fully checked, {states['partly']} partly checked, {states['no']} not yet checked.", ""]
     for title, group in (("Errors (block publishing)", errors), ("Warnings", warnings)):
         lines += [f"## {title}", ""]
         if not group:
@@ -139,6 +155,31 @@ def main():
         for k, items in sorted(group.items(), key=lambda kv: -len(kv[1])):
             print(f"{title}: {k}: {len(items)}")
     sys.exit(1 if errors else 0)
+
+
+def check_articles(a, ref, names, variants, today):
+    """Checked by / Date checked, and the indexing history's names and dates."""
+    by, date = (a.get("checked_by") or "").strip(), (a.get("date_checked") or "").strip()
+    if by and names and by not in names:
+        hint = f" (use {variants[by]})" if by in variants else ""
+        warnings["Checked by is not on the indexer list (data/indexers.csv)"].append(f"{ref}: {by}{hint}")
+    if date and not checking.DATE_RE.match(date):
+        warnings["Date checked not in the form YYYY-MM-DD"].append(f"{ref}: {date}")
+    elif date and date > today:
+        warnings["Date checked is in the future"].append(f"{ref}: {date}")
+    if by and not date:
+        warnings["Checked by without a date checked"].append(ref)
+    if date and not by:
+        warnings["Date checked without a Checked by name"].append(ref)
+    history = a.get("indexing_history") or ""
+    if history.strip() and not checking.parse_history(history):
+        warnings["Indexing history not in the form 'YYYY-MM-DD (Action; Name)'"].append(f"{ref}: {history[:80]}")
+    for e in checking.parse_history(history):
+        if names and e["who"] in variants:
+            warnings["Indexer's name spelled differently from data/indexers.csv"].append(f"{ref}: {e['who']} (use {variants[e['who']]})")
+    edited = checking.edited_after_check(a)
+    if edited:
+        warnings["Edited after it was checked (check again)"].append(f"{ref}: edited {edited}")
 
 
 if __name__ == "__main__":

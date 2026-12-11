@@ -4,6 +4,7 @@
   "articles": 14362,
   "articles_with_headings": 311,
   "articles_with_abstracts": 257,
+  "articles_checked": 1874,
   "issues_with_covers": 792,
   "year_from": 1975,
   "year_to": 2023,
@@ -11,5 +12,6 @@
   "issues_fmt": "792",
   "articles_fmt": "14,362",
   "articles_with_headings_fmt": "311",
-  "articles_with_abstracts_fmt": "257"
+  "articles_with_abstracts_fmt": "257",
+  "articles_checked_fmt": "1,874"
 }

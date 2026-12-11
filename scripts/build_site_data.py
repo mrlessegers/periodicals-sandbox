@@ -16,6 +16,7 @@ import build_pages  # noqa: E402
 import build_browse  # noqa: E402
 import build_heading_index
 import build_articles  # noqa: E402
+import checking  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
@@ -27,7 +28,8 @@ SITE_COLS = [
     "contents", "article_identifier", "source_heading", "title", "creator", "creator_last name",
     "creator_first name", "creator_combined", "2nd name", "publisher", "pages", "nature1_heading",
     "nature2_heading", "abstract", "language", "biographical_heading", "corporate_name_heading",
-    "film_description_heading", "TV_description_heading", "subject", "lcsh_subject", "indexing_history", "link",
+    "film_description_heading", "TV_description_heading", "subject", "lcsh_subject", "indexing_history",
+    "checked_by", "date_checked", "link",
     "type", "format", "availability", "copies", "link_external", "access_conditions",
     "rightsstatement", "location", "citation", "issue_page", "magazine_page",
 ]
@@ -96,11 +98,12 @@ def write_stats(issues, articles):
         "articles": len(articles),
         "articles_with_headings": len(headed),
         "articles_with_abstracts": sum(1 for a in articles if a.get("abstract")),
+        "articles_checked": sum(1 for a in articles if checking.check_status(a)[0]),
         "issues_with_covers": sum(1 for i in issues if i.get("filename")),
         "year_from": min(years) if years else None,
         "year_to": max(years) if years else None,
     }
-    for k in ("magazines", "issues", "articles", "articles_with_headings", "articles_with_abstracts"):
+    for k in ("magazines", "issues", "articles", "articles_with_headings", "articles_with_abstracts", "articles_checked"):
         stats[k + "_fmt"] = f"{stats[k]:,}"
     (ROOT / "_data" / "index-stats.json").write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
 
