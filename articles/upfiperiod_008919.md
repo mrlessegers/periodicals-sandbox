@@ -35,4 +35,6 @@ access_conditions: "Open for research access (on-site basis only) at the UPFI Fi
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
 source: "Teddy Co Collection"
 indexing_history: "2026-09-14 (Entry Created; K. Rodrin); 2026-10-22 (Entry Checked; A. Mendizabal)"
+history: [{"date": "2026-09-14", "date_display": "14 Sept 2026", "action": "Created", "who": "K. Rodrin", "note": ""}, {"date": "2026-10-22", "date_display": "22 Oct 2026", "action": "Checked", "who": "A. Mendizabal", "note": ""}]
+checked: {"by": "A. Mendizabal", "date": "2026-10-22", "date_display": "22 Oct 2026"}
 ---

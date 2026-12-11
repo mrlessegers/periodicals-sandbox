@@ -8,6 +8,13 @@
  *   Import FIAF authority lists  merges the FIAF subject and corporate-name lists into the authority tabs
  *   Import draft articles / Add ticked drafts  article lists found in Crossref, BOMB's site and Internet Archive scans, checked in a Draft articles tab
  *   Add a cataloguer key… / Cataloguer keys…  give indexers access to the forms on the website
+ *   Set up checking…  adds the Checked by / Date checked columns to Articles, with a dropdown of indexers
+ *   My name for Sheet edits…  the name written in the indexing history when you type in the Sheet itself
+ *
+ * Indexing history: every record keeps "YYYY-MM-DD (Action; Name)" entries, joined with "; ".
+ * The forms add "(Edited; name)" when a save changes a record and "(Checked; name)" when an article is
+ * marked as checked. Typing in the Sheet does the same (onEdit below): picking a name in Checked by
+ * fills Date checked and adds "(Checked; name)"; any other change adds "(Edited in the Sheet; name)".
  *
  * Deployed as a web app, the same functions also serve the Catalogue page on the website
  * (doGet/doPost below). Saving from the website needs a cataloguer key.
@@ -24,6 +31,10 @@ var AUTHORITY_TABS = ['persons', 'corporate', 'films', 'tv', 'subjects'];
 var FIAF_BASE = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/data/fiaf/';
 var OBJECT_PREFIX = 'upfiperiod_';
 var ISSUE_PREFIX = 'UPFI-TCC-PER-';
+/* Names offered in the Checked by and Indexer fields. Names on cataloguer keys are added to this list.
+ * Keep in step with data/indexers.csv in the repo (validate.py warns about names not on it). */
+var INDEXERS = ['A. Mendizabal', 'A. Aquino', 'K.C. Rodrin'];
+var CHECK_COLS = ['checked_by', 'date_checked'];
 var MONTHS = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July',
   Aug: 'August', Sep: 'September', Sept: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
 
@@ -44,6 +55,9 @@ function onOpen() {
     .addSeparator()
     .addItem('Add a cataloguer key…', 'addCataloguerKey')
     .addItem('Cataloguer keys (list or revoke)…', 'manageCataloguerKeys')
+    .addSeparator()
+    .addItem('Set up checking (columns, dropdown, past checks)', 'setupChecking')
+    .addItem('My name for Sheet edits…', 'setMyIndexerName')
     .addToUi();
 }
 function openMagazineForm() { openForm_('magazine', 'New magazine record', 720, 560); }
@@ -120,7 +134,7 @@ function nextObjectId_() {
 /* ---------------- data for the forms ---------------- */
 
 function getFormData(mode) {
-  var out = { mode: mode, today: today_() };
+  var out = { mode: mode, today: today_(), indexers: indexerNames_() };
   out.periodicals = readTab_('periodicals').rows.map(function (r) {
     return { name: r.periodical_name, publisher: r.publisher, country: r.country, language: r.language, type: r.periodical_type };
   }).sort(function (a, b) { return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1; });
@@ -465,7 +479,7 @@ function doPost(e) {
 function api_(p) {
   var out;
   try {
-    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, uploadCover: uploadCover, setIssueCover: setIssueCover };
+    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
     if (p.fn === 'getFormData') {
       out = getFormData(['magazine', 'issue', 'article', 'cover', 'edit'].indexOf(p.mode) > -1 ? p.mode : 'article');
     } else if (p.fn === 'getRecord') {
@@ -617,13 +631,156 @@ function getRecord(q) {
 
 function getIssueArticles(q) {
   return readTab_('articles').rows.filter(function (r) { return r.issue_id === q.issue_id; }).map(function (r) {
-    return { id: r.article_identifier, pages: r.pages, title: r.title, creator: r.creator };
+    var ck = checkOf_(r);
+    return { id: r.article_identifier, pages: r.pages, title: r.title, creator: r.creator, checked_by: ck.by, date_checked: ck.date };
   });
 }
 
-function history_(old, who) {
-  var entry = today_() + ' (Edited' + (who ? '; ' + who : '') + ')';
+function history_(old, who) { return addHistory_(old, 'Edited', who); }
+
+/* Adds "DATE (Action; who)" to a history. The same entry twice on the same day is written once. */
+function addHistory_(old, action, who, date) {
+  var entry = (date || today_()) + ' (' + action + (who ? '; ' + who : '') + ')';
+  old = String(old || '').trim();
+  if (old === entry || old.slice(-entry.length - 2) === '; ' + entry) return old;
   return old ? old + '; ' + entry : entry;
+}
+
+/* True when the update would change any field of the row (indexing_history aside). */
+function changes_(row, upd) {
+  return Object.keys(upd).some(function (k) {
+    return k !== 'indexing_history' && row[k] !== undefined && String(row[k]) !== String(upd[k] == null ? '' : upd[k]);
+  });
+}
+
+/* ---------------- checking ---------------- */
+
+function indexerNames_() {
+  var names = INDEXERS.slice();
+  try {
+    var store = keyStore_();
+    Object.keys(store).forEach(function (h) { if (names.indexOf(store[h].name) < 0) names.push(store[h].name); });
+  } catch (e) { /* key store unreadable in a simple trigger: use the fixed list */ }
+  return names;
+}
+
+/* Checked by / Date checked, or the last "Checked" entry in the history for records checked before the columns existed. */
+function checkOf_(r) {
+  if (String(r.checked_by || '').trim()) return { by: String(r.checked_by).trim(), date: String(r.date_checked || '').trim() };
+  var last = null, re = /(\d{4}-\d{2}-\d{2})\s*\(([^;()]*?)(?:;\s*([^()]*))?\)/g, m;
+  while ((m = re.exec(String(r.indexing_history || '')))) {
+    if (/check removed/i.test(m[2])) last = null;
+    else if (/\bchecked\b/i.test(m[2])) last = { by: String(m[3] || '').trim(), date: m[1] };
+  }
+  return last || { by: '', date: '' };
+}
+
+/* Fields to write when an article's Checked by / Date checked change (from the forms). */
+function checkUpdate_(r, by, date, who) {
+  by = String(by || '').trim(); date = String(date || '').trim();
+  if (date && !/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error('Enter the date checked as YYYY-MM-DD.');
+  if (by && !date) date = today_();
+  if (!by) date = '';
+  var cur = checkOf_(r);
+  if (by === cur.by && date === cur.date) return null;
+  var hist = by ? addHistory_(r.indexing_history, 'Checked', by, date)
+                : addHistory_(r.indexing_history, 'Check removed', who);
+  return { checked_by: by, date_checked: date, indexing_history: hist };
+}
+
+/* Marks every article of an issue that is not yet checked (the issue-level "Checked?" tick). */
+function checkIssue(q) {
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    var by = String(q.checked_by || '').trim();
+    if (!by) throw new Error('Choose who checked the issue.');
+    CHECK_COLS.forEach(function (c) { ensureColumn_('articles', c); });
+    var date = String(q.date_checked || '').trim() || today_();
+    var n = editRows_('articles', function (r) { return r.issue_id === q.issue_id && !checkOf_(r).by; }, function (r) {
+      return checkUpdate_(r, by, date, q.indexer);
+    });
+    var all = readTab_('articles').rows.filter(function (r) { return r.issue_id === q.issue_id; });
+    return { issue_id: q.issue_id, marked: n, checked: all.filter(function (r) { return checkOf_(r).by; }).length, total: all.length };
+  } finally { lock.releaseLock(); }
+}
+
+/* Menu: add the two columns, a dropdown of indexers on Checked by, and fill both from past "Entry Checked" history entries. */
+function setupChecking() {
+  CHECK_COLS.forEach(function (c) { ensureColumn_('articles', c); });
+  var sh = sheet_('articles');
+  var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(function (h) { return String(h).trim(); });
+  var rows = Math.max(sh.getMaxRows() - 1, 1);
+  var byCol = headers.indexOf('checked_by') + 1, dateCol = headers.indexOf('date_checked') + 1;
+  sh.getRange(2, byCol, rows, 1).setDataValidation(SpreadsheetApp.newDataValidation()
+    .requireValueInList(indexerNames_(), true).setAllowInvalid(true)
+    .setHelpText('Pick who checked this article. Date checked and the indexing history are filled in for you.').build());
+  sh.getRange(2, dateCol, rows, 1).setNumberFormat('@');
+  var filled = editRows_('articles', function (r) { return !String(r.checked_by || '').trim(); }, function (r) {
+    var ck = checkOf_(r);
+    return ck.by ? { checked_by: ck.by, date_checked: ck.date } : null;
+  });
+  SpreadsheetApp.getUi().alert('Checking is set up', 'Articles now has Checked by (a dropdown of indexers) and Date checked. ' +
+    filled + ' articles were filled in from "Checked" entries already in their indexing history.\n\n' +
+    'Pick a name in Checked by to mark an article as checked: Date checked and the indexing history are filled in for you.', SpreadsheetApp.getUi().ButtonSet.OK);
+}
+
+/* Menu: the name written into the history when this person types in the Sheet (stored for them only). */
+function setMyIndexerName() {
+  var ui = SpreadsheetApp.getUi(), props = PropertiesService.getUserProperties();
+  var r = ui.prompt('My name for Sheet edits', 'Your name as it should appear in the indexing history (e.g. ' + INDEXERS[0] + ').\nNow: ' +
+    (props.getProperty('indexerName') || 'not set'), ui.ButtonSet.OK_CANCEL);
+  if (r.getSelectedButton() !== ui.Button.OK) return;
+  var name = r.getResponseText().trim();
+  if (name) props.setProperty('indexerName', name); else props.deleteProperty('indexerName');
+}
+
+/* Simple trigger: runs whenever someone types or pastes in the Sheet (not for script or form saves).
+ * Google only tells the script who is editing when everyone is in the same Google Workspace,
+ * so the name comes from "My name for Sheet edits…" instead. */
+function onEdit(e) {
+  try {
+    var sh = e.range.getSheet(), tab = sh.getName();
+    if (tab !== TABS.articles && tab !== TABS.issues) return;
+    var r0 = e.range.getRow(), nRows = e.range.getNumRows(), c0 = e.range.getColumn(), nCols = e.range.getNumColumns();
+    if (r0 === 1 && nRows === 1) return; // header row
+    if (r0 === 1) { r0 = 2; nRows--; }
+    if (nRows > 2000) return;
+    var last = sh.getLastColumn();
+    var headers = sh.getRange(1, 1, 1, last).getValues()[0].map(function (h) { return String(h).trim(); });
+    var hCol = headers.indexOf('indexing_history') + 1;
+    if (!hCol) return;
+    var byCol = headers.indexOf('checked_by') + 1, dateCol = headers.indexOf('date_checked') + 1;
+    var touched = headers.slice(c0 - 1, c0 - 1 + nCols);
+    var editedOther = touched.some(function (h) { return h && h !== 'indexing_history' && h !== 'checked_by' && h !== 'date_checked'; });
+    var editedCheck = tab === TABS.articles && byCol && byCol >= c0 && byCol < c0 + nCols;
+    if (!editedOther && !editedCheck) return;
+    var who = '';
+    try { who = PropertiesService.getUserProperties().getProperty('indexerName') || ''; } catch (x) { who = ''; }
+    var today = today_();
+    var hist = sh.getRange(r0, hCol, nRows, 1).getDisplayValues();
+    var by = editedCheck ? sh.getRange(r0, byCol, nRows, 1).getDisplayValues() : null;
+    var dates = editedCheck && dateCol ? sh.getRange(r0, dateCol, nRows, 1).getDisplayValues() : null;
+    var oldBy = (e.oldValue !== undefined && nRows === 1 && nCols === 1) ? String(e.oldValue) : null;
+    for (var i = 0; i < nRows; i++) {
+      var h = hist[i][0], name;
+      if (editedOther) h = addHistory_(h, 'Edited in the Sheet', who, today);
+      if (editedCheck) {
+        name = String(by[i][0] || '').trim();
+        if (name) {
+          if (dates && (!dates[i][0] || (oldBy && oldBy !== name))) dates[i][0] = today;
+          h = addHistory_(h, 'Checked', name, today);
+        } else if (oldBy || (dates && dates[i][0])) {
+          if (dates) dates[i][0] = '';
+          h = addHistory_(h, 'Check removed', who, today);
+        }
+      }
+      hist[i][0] = h;
+    }
+    var hr = sh.getRange(r0, hCol, nRows, 1); hr.setNumberFormat('@'); hr.setValues(hist);
+    if (dates) { var dr = sh.getRange(r0, dateCol, nRows, 1); dr.setNumberFormat('@'); dr.setValues(dates); }
+  } catch (err) {
+    console.error('onEdit history: ' + err);
+  }
 }
 
 /* Rewrite only the rows that match, in contiguous blocks, keeping every other column as it is. */
@@ -687,13 +844,15 @@ function updateIssue_(x) {
     var heading = issueHeading_(cur.periodical_name, x.volume, x.issue_number, x.month, x.date);
     if (issues.some(function (r) { return r.identifier !== id && r.source_heading === heading; })) throw new Error('Another issue already has this heading: ' + heading);
     editRows_('issues', function (r) { return r.identifier === id; }, function (r) {
-      return {
+      var upd = {
         volume: x.volume || '', issue_number: x.issue_number || '', month: x.month || '', date: x.date,
         source_heading: heading, title: heading, publisher: x.publisher || '', pages: x.pages || '',
         filename: x.filename || '', link_external: x.link_external || '', availability: x.availability || '',
         location: x.location || '', source: x.source || '', access_conditions: x.access_conditions || '',
-        rightsstatement: x.rightsstatement || '', indexing_history: history_(r.indexing_history, x.indexer)
+        rightsstatement: x.rightsstatement || ''
       };
+      if (changes_(r, upd)) upd.indexing_history = history_(r.indexing_history, x.indexer);
+      return upd;
     });
     var n = editRows_('articles', function (r) { return r.issue_id === id; }, function () {
       return { source_heading: heading, link_external: x.link_external || '', location: x.location || '', source: x.source || '',
@@ -711,9 +870,10 @@ function updateArticle_(a) {
     if (!a.nature1) throw new Error('Choose a Nature 1 heading (article type).');
     var added = addNewHeadings_(a);
     ensureColumn_('articles', 'lcsh_subject');
-    var authors = a.authors || [], first = authors[0] || {};
+    if (a.checked_by !== undefined) CHECK_COLS.forEach(function (c) { ensureColumn_('articles', c); });
+    var authors = a.authors || [], first = authors[0] || {}, checkedNow = null;
     var n = editRows_('articles', function (r) { return r.article_identifier === id; }, function (r) {
-      return {
+      var upd = {
         pages: a.pages || '', title: a.title.trim(),
         creator: authors.map(function (p) { return p.heading; }).join('; '),
         'creator_last name': first.last || '', 'creator_first name': first.first || '',
@@ -722,12 +882,18 @@ function updateArticle_(a) {
         nature1_heading: a.nature1, nature2_heading: (a.nature2 || []).join('; '), abstract: a.abstract || '',
         biographical_heading: (a.persons || []).join('; '), corporate_name_heading: (a.corporate || []).join('; '),
         film_description_heading: (a.films || []).join('; '), TV_description_heading: (a.tv || []).join('; '),
-        subject: (a.subjects || []).join('; '), lcsh_subject: lcshList_(a.lcsh), filename: a.filename || '',
-        indexing_history: history_(r.indexing_history, a.indexer)
+        subject: (a.subjects || []).join('; '), lcsh_subject: lcshList_(a.lcsh), filename: a.filename || ''
       };
+      if (changes_(r, upd)) upd.indexing_history = history_(r.indexing_history, a.indexer);
+      if (a.checked_by !== undefined) {
+        var ck = checkUpdate_({ checked_by: r.checked_by, date_checked: r.date_checked, indexing_history: upd.indexing_history || r.indexing_history },
+          a.checked_by, a.date_checked, a.indexer);
+        if (ck) { Object.keys(ck).forEach(function (k) { upd[k] = ck[k]; }); checkedNow = ck; }
+      }
+      return upd;
     });
     if (!n && !readTab_('articles').rows.some(function (r) { return r.article_identifier === id; })) throw new Error('Article ' + id + ' not found.');
-    return { article_identifier: id, added: added, edited: true };
+    return { article_identifier: id, added: added, edited: true, checked: checkedNow };
   } finally { lock.releaseLock(); }
 }
 

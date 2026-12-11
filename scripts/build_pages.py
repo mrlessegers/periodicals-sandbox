@@ -14,6 +14,8 @@ import re
 import shutil
 from pathlib import Path
 
+import checking
+
 ROOT = Path(__file__).resolve().parent.parent
 MAG_DIR = ROOT / "magazines"
 ISSUE_DIR = ROOT / "issues"
@@ -211,6 +213,8 @@ def build(periodicals, issues, articles):
                 "location": i.get("location", ""),
                 "access_conditions": i.get("access_conditions", ""),
                 "indexing_history": i.get("indexing_history", ""),
+                "checking": checking.issue_status(arts),
+                "history": checking.history_entries(i.get("indexing_history")),
                 "prev": {"id": prev_i["identifier"], "label": issue_label(prev_i)} if prev_i else None,
                 "next": {"id": next_i["identifier"], "label": issue_label(next_i)} if next_i else None,
                 "articles": [dict(headings=grouped_headings(a), find=" ".join(article_terms(a, use_for)[1]).strip(),

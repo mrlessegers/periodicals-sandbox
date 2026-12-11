@@ -113,7 +113,11 @@ layout: default
           {%- if page.location != "" %}<dt>Shelf location</dt><dd>{{ page.location | escape }}</dd>{% endif %}
           {%- if page.access_conditions != "" %}<dt>Access</dt><dd>{{ page.access_conditions | escape }}</dd>{% endif %}
           {%- if page.rightsstatement != "" %}<dt>Rights</dt><dd><a href="{{ page.rightsstatement }}" target="_blank" rel="noopener">{% if page.rightsstatement contains 'InC-EDU' %}In Copyright – Educational Use Permitted{% elsif page.rightsstatement contains 'InC' %}In Copyright{% elsif page.rightsstatement contains 'NoC' %}No Copyright{% else %}Rights statement{% endif %}</a></dd>{% endif %}
-          {%- if page.indexing_history != "" %}<dt>Indexing history</dt><dd class="small">{{ page.indexing_history | escape }}</dd>{% endif %}
+          <dt>Checked</dt><dd>{% if page.checked.by != "" %}{{ page.checked.by | escape }}{% if page.checked.date != "" %}, <time datetime="{{ page.checked.date }}">{{ page.checked.date_display }}</time>{% endif %}{% else %}<span class="text-muted">Not yet checked</span>{% endif %}</dd>
+          {%- if page.history.size > 0 %}<dt>Indexing history</dt><dd><ol class="history-list">
+            {%- for e in page.history %}<li><time datetime="{{ e.date }}">{{ e.date_display }}</time> <span class="hist-action">{{ e.action | escape }}</span>{% if e.who != "" %} <span class="hist-who">{{ e.who | escape }}</span>{% endif %}{% if e.note != "" %} <span class="hist-note">({{ e.note | escape }})</span>{% endif %}</li>{% endfor %}
+          </ol></dd>
+          {%- elsif page.indexing_history != "" %}<dt>Indexing history</dt><dd class="small">{{ page.indexing_history | escape }}</dd>{% endif %}
         </dl>
       </section>
     </div>

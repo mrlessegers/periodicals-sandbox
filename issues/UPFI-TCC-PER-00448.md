@@ -19,6 +19,8 @@ availability: "No. Physical magazine available at the UPFI Film Archives and Lib
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
+checking: {"state": "no", "checked": 0, "total": 6, "by": [], "last": ""}
+history: [{"date": "2025-09-17", "date_display": "17 Sept 2025", "action": "Created", "who": "A. Mendizabal", "note": ""}]
 prev: {"id": "UPFI-TCC-PER-00447", "label": "no. 91 (Feb 2020)"}
 next: {"id": "UPFI-TCC-PER-00449", "label": "no. 94 (Nov 2020)"}
 articles: [{"headings": {}, "find": "", "id": "upfiperiod_012200", "title": "Editorial@ChatRoom", "creator": "", "pages": "p. 2", "nature": "ED Editorial", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013243", "title": "Critics' Dialogue: Shu Kei and Sam Ho on", "creator": "", "pages": "p. 3", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013244", "title": "From Film to Digital: 'Archival Gems—Time After Time' to Celebrate Work of Preservation", "creator": "", "pages": "p. 9", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013245", "title": "Digitised Films in 'Time After Time'", "creator": "", "pages": "p. 13", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013246", "title": "Reminiscing Past Romances—The Depoliticisation of", "creator": "", "pages": "p. 18", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_013247", "title": "A Rare Meeting of Like-Minded Souls—D & B's Origins", "creator": "", "pages": "p. 23", "nature": "A Article", "abstract": ""}]

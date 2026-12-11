@@ -19,6 +19,8 @@ availability: "No. Physical magazine available at the UPFI Film Archives and Lib
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
+checking: {"state": "no", "checked": 0, "total": 0, "by": [], "last": ""}
+history: [{"date": "2025-09-17", "date_display": "17 Sept 2025", "action": "Created", "who": "A. Mendizabal", "note": ""}]
 prev: {"id": "UPFI-TCC-PER-00517", "label": "Vol. 11, no. 54 (Spring 2004)"}
 next: {"id": "UPFI-TCC-PER-00519", "label": "Vol. 11, no. 56 (Fall 2004)"}
 articles: []

@@ -8,6 +8,7 @@ import re
 from pathlib import Path
 
 import build_pages
+import checking
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "articles"
@@ -22,6 +23,11 @@ def load_countries():
         return {}
     with open(path, encoding="utf-8-sig", newline="") as fh:
         return {r["code"].strip(): r["country"].strip() for r in csv.DictReader(fh) if r.get("code")}
+
+
+def check_info(a):
+    by, date, _ = checking.check_status(a)
+    return {"by": by, "date": date, "date_display": checking.long_date(date)}
 
 
 def page_range(pages):
@@ -183,6 +189,8 @@ def build(periodicals, issues, articles, slugs):
                 "rightsstatement": a.get("rightsstatement") or issue.get("rightsstatement", ""),
                 "source": a.get("source") or issue.get("source", ""),
                 "indexing_history": a.get("indexing_history", ""),
+                "history": checking.history_entries(a.get("indexing_history")),
+                "checked": check_info(a),
             }
             (OUT_DIR / f"{a['objectid']}.md").write_text(build_pages.front_matter(page), encoding="utf-8")
             count += 1

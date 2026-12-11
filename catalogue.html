@@ -28,7 +28,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'uploadCover', 'setIssueCover', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
+    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
@@ -130,6 +130,10 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
   .lcact .btn.ghost { white-space: nowrap; }
   .opt .cnt { float: right; color: var(--muted); font-size: 11px; font-weight: 400; }
   .newform .src { font-size: 12px; color: var(--blue); margin-bottom: 6px; }
+  /* checking */
+  .ckstate { font-size: 12.5px; margin-top: 4px; color: var(--muted); }
+  .ckstate b.yes { color: #2f6b4f; } .ckstate b.partly { color: #8a5a00; }
+  .alist .it .ck { color: #2f6b4f; font-weight: 700; margin-left: auto; white-space: nowrap; font-size: 12px; }
   /* edit mode */
   .editbar { display: flex; align-items: center; gap: 10px; background: #fff8e6; border: 1px solid #ecd9a6; padding: 8px 12px; margin-bottom: 12px; font-size: 13px; }
   .editbar b { color: var(--ink); }
@@ -219,6 +223,25 @@ function $(id) { return document.getElementById(id); }
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 function msg(text, cls) { var m = $('msg'); m.textContent = text || ''; m.className = cls || ''; }
 function opts(list, sel, blank) { return (blank !== undefined ? '<option value="">' + esc(blank) + '</option>' : '') + list.map(function (o) { var v = Array.isArray(o) ? o[0] : o, l = Array.isArray(o) ? o[1] : o; return '<option value="' + esc(v) + '"' + (v === sel ? ' selected' : '') + '>' + esc(l) + '</option>'; }).join(''); }
+function indexerList() { return '<datalist id="indexerList">' + (D.indexers || []).map(function (n) { return '<option value="' + esc(n) + '">'; }).join('') + '</datalist>'; }
+/* Checked by / Date checked, or the last "Checked" entry in the history (records checked before the columns existed). Same rule as Code.gs checkOf_. */
+function checkOf(r) {
+  if (String(r.checked_by || '').trim()) return { by: String(r.checked_by).trim(), date: String(r.date_checked || '').trim() };
+  var last = null, re = /(\d{4}-\d{2}-\d{2})\s*\(([^;()]*?)(?:;\s*([^()]*))?\)/g, m;
+  while ((m = re.exec(String(r.indexing_history || '')))) {
+    if (/check removed/i.test(m[2])) last = null;
+    else if (/\bchecked\b/i.test(m[2])) last = { by: String(m[3] || '').trim(), date: m[1] };
+  }
+  return last || { by: '', date: '' };
+}
+function checkRows(p) {
+  return '<tr class="group"><th colspan="2">Checking</th></tr>' +
+    row('Checked by', '<select id="' + p + '_ckby">' + opts(D.indexers || [], '', 'Not yet checked') + '</select>', '', 'Who checked this record against the magazine') +
+    row('Date checked', '<input type="date" id="' + p + '_ckdate" class="narrow">', '', 'Filled with today’s date when you pick a name');
+}
+function wireCheck(p) {
+  $(p + '_ckby').addEventListener('change', function () { if (this.value && !$(p + '_ckdate').value) $(p + '_ckdate').value = D.today; if (!this.value) $(p + '_ckdate').value = ''; });
+}
 function countryOpts() { return D.countries.map(function (c) { return [c[0], c[1] + ' (' + c[0] + ')']; }); }
 
 google.script.run.withSuccessHandler(function (d) { D = d; render(); }).withFailureHandler(function (e) { $('app').innerHTML = '<p class="loading">Could not read the sheet: ' + esc(e.message) + '</p>'; }).getFormData(MODE);
@@ -270,7 +293,10 @@ function renderIssue() {
     '<tr><th>Availability</th><td><input type="text" id="i_avail"></td></tr>' +
     '<tr><th>Access conditions</th><td><input type="text" id="i_access"></td></tr>' +
     '<tr><th>Rights statement URL</th><td><input type="url" id="i_rights"></td></tr>' +
-    '<tr><th>Indexer</th><td><input type="text" id="i_indexer" placeholder="Leave blank to use the name on your cataloguer key"></td></tr>' +
+    '<tr><th>Indexer</th><td><input type="text" id="i_indexer" list="indexerList" placeholder="Leave blank to use the name on your cataloguer key">' + indexerList() + '</td></tr>' +
+    (EDIT ? '<tr class="group"><th colspan="2">Checking</th></tr>' +
+      row('Articles checked', '<div id="i_ckstate" class="ckstate">Counting…</div>') +
+      row('Mark the issue as checked', '<div class="row"><select id="i_ckby">' + opts(D.indexers || [], '', 'Checked by…') + '</select><input type="date" id="i_ckdate" class="narrow" value="' + esc(D.today) + '"><button type="button" class="btn ghost" id="i_ckgo">Mark unchecked articles as checked</button></div>', '', 'Ticks every article in this issue that is not yet checked') : '') +
     '</table><div class="preview"><h3>Source heading</h3><table><tr><th>Source heading</th><td id="i_preview">—</td></tr></table></div>';
   $('i_mag').addEventListener('change', function () {
     var name = this.value, mag = D.periodicals.filter(function (p) { return p.name === name; })[0] || {};
@@ -325,10 +351,12 @@ function renderArticle() {
     row('LC subject heading', lcshHtml(), '', 'Library of Congress Subject Headings. Build heading -- subdivision -- subdivision.') +
     '<tr class="group"><th colspan="2">Other</th></tr>' +
     row('Page image URL', '<input type="url" id="a_file" placeholder="https://raw.githubusercontent.com/…/page.jpg">') +
-    row('Indexer', '<input type="text" id="a_indexer" placeholder="Leave blank to use the name on your cataloguer key">') +
+    row('Indexer', '<input type="text" id="a_indexer" list="indexerList" placeholder="Leave blank to use the name on your cataloguer key">' + indexerList()) +
+    (EDIT ? checkRows('a') : '') +
     '</table>' +
     '<div class="preview"><h3>Record preview</h3><table id="a_preview"></table></div>';
 
+  if (EDIT) wireCheck('a');
   $('a_mag').addEventListener('change', function () {
     var name = this.value, sel = $('a_issue');
     var its = D.issues.filter(function (i) { return i.mag === name; });
@@ -819,7 +847,8 @@ function renderFinder() {
     var q = norm($('f_q').value.trim());
     var hits = arts.filter(function (a) { return !q || norm(a.title + ' ' + a.creator).indexOf(q) > -1; });
     $('f_list').innerHTML = hits.length ? hits.map(function (a) {
-      return '<div class="it" data-id="' + esc(a.id) + '"><span class="pg">' + esc(a.pages || a.id.split('.').pop()) + '</span><span>' + a.title + (a.creator ? ' <span class="by">— ' + esc(a.creator) + '</span>' : '') + '</span></div>';
+      return '<div class="it" data-id="' + esc(a.id) + '"><span class="pg">' + esc(a.pages || a.id.split('.').pop()) + '</span><span>' + a.title + (a.creator ? ' <span class="by">— ' + esc(a.creator) + '</span>' : '') + '</span>' +
+        (a.checked_by ? '<span class="ck" title="Checked by ' + esc(a.checked_by) + (a.date_checked ? ', ' + esc(a.date_checked) : '') + '">✓ ' + esc(a.checked_by) + '</span>' : '') + '</div>';
     }).join('') : '<div class="it" style="cursor:default;color:var(--muted)">' + ($('f_issue').value ? 'No articles match.' : 'Choose an issue to list its articles.') + '</div>';
   }
   document.querySelectorAll('input[name=fkind]').forEach(function (r) { r.addEventListener('change', sync); });
@@ -858,6 +887,25 @@ function editBar(label, rec) {
   bar.innerHTML = '<span>Editing <b>' + label + '</b></span><span class="hist">' + esc(rec.indexing_history || '') + '</span>';
   $('app').insertBefore(bar, $('app').firstChild);
 }
+function issueChecking(id) {
+  function show(list) {
+    var n = list.length, done = list.filter(function (a) { return a.checked_by; }).length;
+    $('i_ckstate').innerHTML = !n ? 'No articles catalogued in this issue yet.' : done === n ? '<b class="yes">All ' + n + ' articles checked</b>'
+      : done ? '<b class="partly">' + done + ' of ' + n + ' articles checked</b>' : 'None of the ' + n + ' articles checked yet.';
+    $('i_ckgo').disabled = !n || done === n;
+  }
+  google.script.run.withSuccessHandler(show).withFailureHandler(function (e) { $('i_ckstate').textContent = e.message; }).getIssueArticles({ issue_id: id });
+  $('i_ckgo').onclick = function () {
+    var btn = this;
+    if (!$('i_ckby').value) { msg('Choose who checked the issue.', 'err'); return; }
+    btn.disabled = true; msg('Marking articles as checked…');
+    google.script.run.withSuccessHandler(function (r) {
+      msg('Marked ' + r.marked + ' article' + (r.marked === 1 ? '' : 's') + ' as checked by ' + $('i_ckby').value + '.', 'ok');
+      show(new Array(r.total).fill(0).map(function (_, k) { return { checked_by: k < r.checked ? 'x' : '' }; }));
+    }).withFailureHandler(function (e) { btn.disabled = false; msg(e.message, 'err'); })
+      .checkIssue({ issue_id: id, checked_by: $('i_ckby').value, date_checked: $('i_ckdate').value, indexer: $('i_indexer').value.trim() });
+  };
+}
 function fillRecord(r) {
   if (MODE === 'magazine') {
     setVal('m_name', r.periodical_name); setVal('m_type', r.periodical_type || 'Magazine'); setVal('m_pub', r.publisher); setVal('m_country', r.country); setVal('m_lang', r.language);
@@ -869,7 +917,7 @@ function fillRecord(r) {
     setVal('i_vol', r.volume); setVal('i_no', r.issue_number); setVal('i_month', r.month); setVal('i_year', r.date);
     setVal('i_pages', r.pages); setVal('i_pub', r.publisher); setVal('i_file', r.filename); setVal('i_ext', r.link_external);
     setVal('i_source', r.source); setVal('i_loc', r.location); setVal('i_avail', r.availability); setVal('i_access', r.access_conditions); setVal('i_rights', r.rightsstatement);
-    showCover('i'); issuePreview();
+    showCover('i'); issuePreview(); issueChecking(r.identifier);
     editBar(esc(r.source_heading) + ' <span style="color:var(--muted)">(' + esc(r.identifier) + ')</span>', r);
   } else if (MODE === 'article') {
     var iss = D.issues.filter(function (x) { return x.id === r.issue_id; })[0] || {};
@@ -882,6 +930,7 @@ function fillRecord(r) {
     splitList(r.creator).forEach(function (h) { var p = h.split(/\s*,\s*/); STATE.authors.push({ heading: h, last: p[0], first: p.slice(1).join(', ') }); });
     ['authors', 'persons', 'corporate', 'films', 'tv', 'subjects', 'lcsh', 'nature2'].forEach(drawChips);
     LC.chain = []; drawChain();
+    var ck = checkOf(r); setVal('a_ckby', ck.by); $('a_ckdate').value = ck.date;
     preview();
     editBar(esc(r.article_identifier) + ' · ' + r.title, r);
   }
@@ -910,6 +959,7 @@ function save() {
       subjects: STATE.subjects, lcsh: STATE.lcsh, newHeadings: STATE.newHeadings, filename: $('a_file').value.trim(), indexer: $('a_indexer').value.trim() };
   }
   if (EDIT && MODE !== 'cover') payload.edit_id = EDIT;
+  if (EDIT && MODE === 'article') { payload.checked_by = $('a_ckby').value; payload.date_checked = $('a_ckdate').value; }
   btn.disabled = true; msg('Saving…');
   google.script.run.withSuccessHandler(function (r) {
     btn.disabled = false;
@@ -917,7 +967,7 @@ function save() {
     if (EDIT) {
       if (MODE === 'magazine') { msg('Saved changes to “' + r.name + '”' + (r.renamed ? ' and updated ' + r.articles + ' article headings' : '') + '.', 'ok'); EDIT = r.name; }
       if (MODE === 'issue') msg('Saved changes to ' + r.identifier + ': ' + r.heading + '.', 'ok');
-      if (MODE === 'article') { msg('Saved changes to ' + r.article_identifier + (r.added.length ? '. New headings to check: ' + r.added.join('; ') : '') + '.', 'ok'); STATE.newHeadings = []; ['persons', 'corporate', 'films', 'tv', 'subjects'].forEach(drawChips); }
+      if (MODE === 'article') { msg('Saved changes to ' + r.article_identifier + (r.checked ? (r.checked.checked_by ? '. Marked as checked by ' + r.checked.checked_by + ', ' + r.checked.date_checked : '. Check removed') : '') + (r.added.length ? '. New headings to check: ' + r.added.join('; ') : '') + '.', 'ok'); STATE.newHeadings = []; ['persons', 'corporate', 'films', 'tv', 'subjects'].forEach(drawChips); }
       return;
     }
     if (MODE === 'magazine') msg('Saved “' + r.name + '”. You can now add its issues.', 'ok');

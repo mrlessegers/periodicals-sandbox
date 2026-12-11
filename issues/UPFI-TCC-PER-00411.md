@@ -19,6 +19,8 @@ availability: "No. Physical magazine available at the UPFI Film Archives and Lib
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
+checking: {"state": "no", "checked": 0, "total": 6, "by": [], "last": ""}
+history: [{"date": "2025-09-17", "date_display": "17 Sept 2025", "action": "Created", "who": "A. Mendizabal", "note": ""}]
 prev: null
 next: {"id": "UPFI-TCC-PER-00412", "label": "no. 43 (Feb 2008)"}
 articles: [{"headings": {}, "find": "", "id": "upfiperiod_012164", "title": "Editorial@ChatRoom", "creator": "", "pages": "", "nature": "ED Editorial", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012873", "title": "Australia Bound!", "creator": "", "pages": "p. 3", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012874", "title": "Patrick Tam in Udine", "creator": "", "pages": "p. 5", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012875", "title": "Film Conservation Jargons (15)", "creator": "", "pages": "p. 11", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012876", "title": "Touring Exhibitions", "creator": "", "pages": "p. 4", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_012877", "title": "Visit of Archive Staff", "creator": "", "pages": "p. 4", "nature": "A Article", "abstract": ""}]
