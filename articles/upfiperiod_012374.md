@@ -25,10 +25,10 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 8
-issue_total: 8
-nearby: [{"id": "upfiperiod_012371", "title": "On the Spot", "pages": "p. 81", "here": false}, {"id": "upfiperiod_012372", "title": "Points East", "pages": "p. 92", "here": false}, {"id": "upfiperiod_012373", "title": "Books in Review", "pages": "p. 94", "here": false}, {"id": "upfiperiod_012374", "title": "Filmmakers' Forum", "pages": "p. 104", "here": true}]
+issue_total: 16
+nearby: [{"id": "upfiperiod_012371", "title": "On the Spot", "pages": "p. 81", "here": false}, {"id": "upfiperiod_012372", "title": "Points East", "pages": "p. 92", "here": false}, {"id": "upfiperiod_012373", "title": "Books in Review", "pages": "p. 94", "here": false}, {"id": "upfiperiod_012374", "title": "Filmmakers' Forum", "pages": "p. 104", "here": true}, {"id": "upfiperiod_014168", "title": "Wielding the Double-Edged Sword: Digital Post and Effects", "pages": "pp. 26-32 (7 p)", "here": false}, {"id": "upfiperiod_014169", "title": "Murder in the First Probes Humanity's Dark Side", "pages": "pp. 36-44 (9 p)", "here": false}, {"id": "upfiperiod_014170", "title": "Filmmakers Plant Flag Atop Federal Hill", "pages": "pp. 46-54 (9 p)", "here": false}]
 prev: {"id": "upfiperiod_012373", "title": "Books in Review"}
-next: null
+next: {"id": "upfiperiod_014168", "title": "Wielding the Double-Edged Sword: Digital Post and Effects"}
 citations: {"chicago": "“Filmmakers' Forum,” <em>American Cinematographer</em> 76, no. 5 (May 1995): 104.", "mla": "“Filmmakers' Forum.” <em>American Cinematographer</em>, vol. 76, no. 5, May 1995, p. 104.", "apa": "(1995, May). Filmmakers' Forum. <em>American Cinematographer</em>, <em>76</em>(5), 104."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

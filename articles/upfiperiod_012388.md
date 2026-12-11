@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 1
-issue_total: 12
+issue_total: 16
 nearby: [{"id": "upfiperiod_012388", "title": "Production Slate", "pages": "p. 14", "here": true}, {"id": "upfiperiod_012389", "title": "Cutthroat Island: A New Adventure in On-Set Editing", "pages": "p. 24", "here": false}, {"id": "upfiperiod_012390", "title": "Hollywood Dials into Distance Networking", "pages": "p. 30", "here": false}, {"id": "upfiperiod_012391", "title": "Between \"Rock\" and a Hard Place", "pages": "p. 36", "here": false}]
 prev: null
 next: {"id": "upfiperiod_012389", "title": "Cutthroat Island: A New Adventure in On-Set Editing"}

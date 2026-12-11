@@ -25,7 +25,7 @@ issue_publisher: "Fangoria Publishing, LLC"
 issue_year: "2002"
 link_external: ""
 position: 12
-issue_total: 22
+issue_total: 23
 nearby: [{"id": "upfiperiod_013871", "title": "Bugging Out", "pages": "pp. 34-37 (4 p)", "here": false}, {"id": "upfiperiod_013872", "title": "Forgotten Horrors: Tourist Trap", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_013873", "title": "Slashers: Reality Slices", "pages": "pp. 41-44, 80 (5 p)", "here": false}, {"id": "upfiperiod_013874", "title": "One Hour Photo: Picture Robin Scary", "pages": "pp. 46-49 (4 p)", "here": true}, {"id": "upfiperiod_013875", "title": "Rick Rosenthal's Halloween Days", "pages": "pp. 50-54, 82 (6 p)", "here": false}, {"id": "upfiperiod_013876", "title": "Dragonwriter", "pages": "pp. 56-59, 82 (5 p)", "here": false}, {"id": "upfiperiod_013877", "title": "Notes from the Underground: To Become Horrified", "pages": "pp. 61-64 (4 p)", "here": false}]
 prev: {"id": "upfiperiod_013873", "title": "Slashers: Reality Slices"}
 next: {"id": "upfiperiod_013875", "title": "Rick Rosenthal's Halloween Days"}

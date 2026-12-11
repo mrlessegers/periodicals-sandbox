@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "New Products"
+title_html: "New Products"
+permalink: "/articles/upfiperiod_014301.html"
+objectid: "upfiperiod_014301"
+article_identifier: "UPFI-TCC-PER-00296.019"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: []
+pages: "pp. 26-36 (11 p)"
+page_range: "26–36"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "American Cinematographer"
+magazine_slug: "american-cinematographer"
+issue_id: "UPFI-TCC-PER-00296"
+issue_label: "Vol. 65, no. 10 (Nov 1984)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/American%20Cinematographer%20Covers/UPFI-PER-2025-00296.jpg?raw=true"
+issue_publisher: "A. S. C. Holding Corporation"
+issue_year: "1984"
+link_external: ""
+position: 19
+issue_total: 29
+nearby: [{"id": "upfiperiod_014298", "title": "The Bookshelf - <em>Grace of Monaco</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014299", "title": "The Bookshelf - <em>Natalie</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014300", "title": "The Bookshelf - <em>Sisters</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014301", "title": "New Products", "pages": "pp. 26-36 (11 p)", "here": true}, {"id": "upfiperiod_014302", "title": "Coping With Disaster: Byron Haskin on Survival", "pages": "pp. 46-53 (8 p)", "here": false}, {"id": "upfiperiod_014303", "title": "Shooting a Documentary in Mexico", "pages": "pp. 56-62 (7 p)", "here": false}, {"id": "upfiperiod_014304", "title": "Vilmos Zsigmond, ASC, and The River", "pages": "pp. 64-72 (9 p)", "here": false}]
+prev: {"id": "upfiperiod_014300", "title": "The Bookshelf - <em>Sisters</em>."}
+next: {"id": "upfiperiod_014302", "title": "Coping With Disaster: Byron Haskin on Survival"}
+citations: {"chicago": "“New Products,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 26–36.", "mla": "“New Products.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, pp. 26–36.", "apa": "(1984, Nov). New Products. <em>American Cinematographer</em>, <em>65</em>(10), 26–36."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-11 (Created from UPFI scan; A. Mendizabal)"
+---

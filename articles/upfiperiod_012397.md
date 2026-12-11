@@ -25,8 +25,8 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 10
-issue_total: 12
-nearby: [{"id": "upfiperiod_012394", "title": "A Nightmare Shoot, Played for Laughs", "pages": "p. 68", "here": false}, {"id": "upfiperiod_012395", "title": "Living Life by the Laws of the Jungle", "pages": "p. 78", "here": false}, {"id": "upfiperiod_012396", "title": "On the Spot", "pages": "p. 87", "here": false}, {"id": "upfiperiod_012397", "title": "Points East", "pages": "p. 99", "here": true}, {"id": "upfiperiod_012398", "title": "Books in Review", "pages": "p. 101", "here": false}, {"id": "upfiperiod_012399", "title": "Filmmakers' Forum", "pages": "p. 112", "here": false}]
+issue_total: 16
+nearby: [{"id": "upfiperiod_012394", "title": "A Nightmare Shoot, Played for Laughs", "pages": "p. 68", "here": false}, {"id": "upfiperiod_012395", "title": "Living Life by the Laws of the Jungle", "pages": "p. 78", "here": false}, {"id": "upfiperiod_012396", "title": "On the Spot", "pages": "p. 87", "here": false}, {"id": "upfiperiod_012397", "title": "Points East", "pages": "p. 99", "here": true}, {"id": "upfiperiod_012398", "title": "Books in Review", "pages": "p. 101", "here": false}, {"id": "upfiperiod_012399", "title": "Filmmakers' Forum", "pages": "p. 112", "here": false}, {"id": "upfiperiod_014180", "title": "New Products", "pages": "pp. 89-98 (10 p)", "here": false}]
 prev: {"id": "upfiperiod_012396", "title": "On the Spot"}
 next: {"id": "upfiperiod_012398", "title": "Books in Review"}
 citations: {"chicago": "“Points East,” <em>American Cinematographer</em> 76, no. 9 (Sept 1995): 99.", "mla": "“Points East.” <em>American Cinematographer</em>, vol. 76, no. 9, Sept 1995, p. 99.", "apa": "(1995, Sept). Points East. <em>American Cinematographer</em>, <em>76</em>(9), 99."}

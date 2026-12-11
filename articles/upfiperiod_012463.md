@@ -25,10 +25,10 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 15
-issue_total: 15
-nearby: [{"id": "upfiperiod_012460", "title": "On the Spot", "pages": "p. 89", "here": false}, {"id": "upfiperiod_012461", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012462", "title": "Books in Review", "pages": "p. 101", "here": false}, {"id": "upfiperiod_012463", "title": "Wrap Shot", "pages": "p. 112", "here": true}]
+issue_total: 24
+nearby: [{"id": "upfiperiod_012460", "title": "On the Spot", "pages": "p. 89", "here": false}, {"id": "upfiperiod_012461", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012462", "title": "Books in Review", "pages": "p. 101", "here": false}, {"id": "upfiperiod_012463", "title": "Wrap Shot", "pages": "p. 112", "here": true}, {"id": "upfiperiod_014184", "title": "New Federal Classification and What it Means", "pages": "pp. 16, 18 (2 p)", "here": false}, {"id": "upfiperiod_014185", "title": "Hype! Documents the Grunge Aesthetic", "pages": "pp. 20-22 (3 p)", "here": false}, {"id": "upfiperiod_014186", "title": "Bringing Technology to Bear on Project Grizzly", "pages": "pp. 22-24 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_012462", "title": "Books in Review"}
-next: null
+next: {"id": "upfiperiod_014184", "title": "New Federal Classification and What it Means"}
 citations: {"chicago": "“Wrap Shot,” <em>American Cinematographer</em> 78, no. 1 (Jan 1997): 112.", "mla": "“Wrap Shot.” <em>American Cinematographer</em>, vol. 78, no. 1, Jan 1997, p. 112.", "apa": "(1997, Jan). Wrap Shot. <em>American Cinematographer</em>, <em>78</em>(1), 112."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

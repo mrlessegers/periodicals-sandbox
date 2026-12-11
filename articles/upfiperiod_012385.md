@@ -25,8 +25,8 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 11
-issue_total: 13
-nearby: [{"id": "upfiperiod_012382", "title": "Diving Deep in Crimson Tide", "pages": "p. 70", "here": false}, {"id": "upfiperiod_012383", "title": "The Astonishing Images of / Am Cuba", "pages": "p. 77", "here": false}, {"id": "upfiperiod_012384", "title": "Points East", "pages": "p. 91", "here": false}, {"id": "upfiperiod_012385", "title": "Books in Review", "pages": "p. 93", "here": true}, {"id": "upfiperiod_012386", "title": "In Memoriam", "pages": "p. 102", "here": false}, {"id": "upfiperiod_012387", "title": "Filmmakers' Forum", "pages": "p. 104", "here": false}]
+issue_total: 17
+nearby: [{"id": "upfiperiod_012382", "title": "Diving Deep in Crimson Tide", "pages": "p. 70", "here": false}, {"id": "upfiperiod_012383", "title": "The Astonishing Images of / Am Cuba", "pages": "p. 77", "here": false}, {"id": "upfiperiod_012384", "title": "Points East", "pages": "p. 91", "here": false}, {"id": "upfiperiod_012385", "title": "Books in Review", "pages": "p. 93", "here": true}, {"id": "upfiperiod_012386", "title": "In Memoriam", "pages": "p. 102", "here": false}, {"id": "upfiperiod_012387", "title": "Filmmakers' Forum", "pages": "p. 104", "here": false}, {"id": "upfiperiod_014176", "title": "New Products", "pages": "pp. 83-90 (8 p)", "here": false}]
 prev: {"id": "upfiperiod_012384", "title": "Points East"}
 next: {"id": "upfiperiod_012386", "title": "In Memoriam"}
 citations: {"chicago": "“Books in Review,” <em>American Cinematographer</em> 76, no. 7 (July 1995): 93.", "mla": "“Books in Review.” <em>American Cinematographer</em>, vol. 76, no. 7, July 1995, p. 93.", "apa": "(1995, July). Books in Review. <em>American Cinematographer</em>, <em>76</em>(7), 93."}

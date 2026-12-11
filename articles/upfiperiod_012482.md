@@ -25,8 +25,8 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1999"
 link_external: ""
 position: 6
-issue_total: 8
-nearby: [{"id": "upfiperiod_012479", "title": "Friends, Romans and Countrymen", "pages": "p. 62", "here": false}, {"id": "upfiperiod_012480", "title": "British Resolve", "pages": "p. 72", "here": false}, {"id": "upfiperiod_012481", "title": "European Snapshots", "pages": "p. 80", "here": false}, {"id": "upfiperiod_012482", "title": "Tuned-In Talents", "pages": "p. 88", "here": true}, {"id": "upfiperiod_012483", "title": "From Film to Tape", "pages": "p. 108", "here": false}, {"id": "upfiperiod_012484", "title": "Wrap Shot", "pages": "p. 152", "here": false}]
+issue_total: 22
+nearby: [{"id": "upfiperiod_012479", "title": "Friends, Romans and Countrymen", "pages": "p. 62", "here": false}, {"id": "upfiperiod_012480", "title": "British Resolve", "pages": "p. 72", "here": false}, {"id": "upfiperiod_012481", "title": "European Snapshots", "pages": "p. 80", "here": false}, {"id": "upfiperiod_012482", "title": "Tuned-In Talents", "pages": "p. 88", "here": true}, {"id": "upfiperiod_012483", "title": "From Film to Tape", "pages": "p. 108", "here": false}, {"id": "upfiperiod_012484", "title": "Wrap Shot", "pages": "p. 152", "here": false}, {"id": "upfiperiod_014054", "title": "Digital Human Catalogue", "pages": "pp. 14, 16 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_012481", "title": "European Snapshots"}
 next: {"id": "upfiperiod_012483", "title": "From Film to Tape"}
 citations: {"chicago": "“Tuned-In Talents,” <em>American Cinematographer</em> 80, no. 5 (May 1999): 88.", "mla": "“Tuned-In Talents.” <em>American Cinematographer</em>, vol. 80, no. 5, May 1999, p. 88.", "apa": "(1999, May). Tuned-In Talents. <em>American Cinematographer</em>, <em>80</em>(5), 88."}

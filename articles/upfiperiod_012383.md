@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 9
-issue_total: 13
+issue_total: 17
 nearby: [{"id": "upfiperiod_012380", "title": "Camelot in Shadows", "pages": "p. 56", "here": false}, {"id": "upfiperiod_012381", "title": "In the Outback with Napoleon", "pages": "p. 65", "here": false}, {"id": "upfiperiod_012382", "title": "Diving Deep in Crimson Tide", "pages": "p. 70", "here": false}, {"id": "upfiperiod_012383", "title": "The Astonishing Images of / Am Cuba", "pages": "p. 77", "here": true}, {"id": "upfiperiod_012384", "title": "Points East", "pages": "p. 91", "here": false}, {"id": "upfiperiod_012385", "title": "Books in Review", "pages": "p. 93", "here": false}, {"id": "upfiperiod_012386", "title": "In Memoriam", "pages": "p. 102", "here": false}]
 prev: {"id": "upfiperiod_012382", "title": "Diving Deep in Crimson Tide"}
 next: {"id": "upfiperiod_012384", "title": "Points East"}

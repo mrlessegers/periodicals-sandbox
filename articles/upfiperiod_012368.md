@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 2
-issue_total: 8
+issue_total: 16
 nearby: [{"id": "upfiperiod_012367", "title": "Production Slate", "pages": "p. 14", "here": false}, {"id": "upfiperiod_012368", "title": "ASC Applauds Television's Top Imagemakers", "pages": "p. 56", "here": true}, {"id": "upfiperiod_012369", "title": "Heartbreak Presages The Last Good Time", "pages": "p. 70", "here": false}, {"id": "upfiperiod_012370", "title": "Asking the Right Questions: An Interview With Nicholas Negroponte", "pages": "p. 78", "here": false}, {"id": "upfiperiod_012371", "title": "On the Spot", "pages": "p. 81", "here": false}]
 prev: {"id": "upfiperiod_012367", "title": "Production Slate"}
 next: {"id": "upfiperiod_012369", "title": "Heartbreak Presages The Last Good Time"}

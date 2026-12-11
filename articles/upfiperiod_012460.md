@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 12
-issue_total: 15
+issue_total: 24
 nearby: [{"id": "upfiperiod_012457", "title": "Finding Truth Within a Gruesome Reality", "pages": "p. 73", "here": false}, {"id": "upfiperiod_012458", "title": "Thomas Jefferson Evokes Era of Enlightenment", "pages": "p. 81", "here": false}, {"id": "upfiperiod_012459", "title": "Frosty Felines", "pages": "p. 85", "here": false}, {"id": "upfiperiod_012460", "title": "On the Spot", "pages": "p. 89", "here": true}, {"id": "upfiperiod_012461", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012462", "title": "Books in Review", "pages": "p. 101", "here": false}, {"id": "upfiperiod_012463", "title": "Wrap Shot", "pages": "p. 112", "here": false}]
 prev: {"id": "upfiperiod_012459", "title": "Frosty Felines"}
 next: {"id": "upfiperiod_012461", "title": "Points East"}

@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 6
-issue_total: 13
+issue_total: 17
 nearby: [{"id": "upfiperiod_012377", "title": "Peeking Through Crumb's Keyhole", "pages": "p. 24", "here": false}, {"id": "upfiperiod_012378", "title": "Batman Forever Mines Comic-Book Origins", "pages": "p. 34", "here": false}, {"id": "upfiperiod_012379", "title": "Effects Help to Expand Batman's World", "pages": "p. 45", "here": false}, {"id": "upfiperiod_012380", "title": "Camelot in Shadows", "pages": "p. 56", "here": true}, {"id": "upfiperiod_012381", "title": "In the Outback with Napoleon", "pages": "p. 65", "here": false}, {"id": "upfiperiod_012382", "title": "Diving Deep in Crimson Tide", "pages": "p. 70", "here": false}, {"id": "upfiperiod_012383", "title": "The Astonishing Images of / Am Cuba", "pages": "p. 77", "here": false}]
 prev: {"id": "upfiperiod_012379", "title": "Effects Help to Expand Batman's World"}
 next: {"id": "upfiperiod_012381", "title": "In the Outback with Napoleon"}

@@ -25,10 +25,10 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 12
-issue_total: 12
-nearby: [{"id": "upfiperiod_012396", "title": "On the Spot", "pages": "p. 87", "here": false}, {"id": "upfiperiod_012397", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012398", "title": "Books in Review", "pages": "p. 101", "here": false}, {"id": "upfiperiod_012399", "title": "Filmmakers' Forum", "pages": "p. 112", "here": true}]
+issue_total: 16
+nearby: [{"id": "upfiperiod_012396", "title": "On the Spot", "pages": "p. 87", "here": false}, {"id": "upfiperiod_012397", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012398", "title": "Books in Review", "pages": "p. 101", "here": false}, {"id": "upfiperiod_012399", "title": "Filmmakers' Forum", "pages": "p. 112", "here": true}, {"id": "upfiperiod_014180", "title": "New Products", "pages": "pp. 89-98 (10 p)", "here": false}, {"id": "upfiperiod_014181", "title": "Books in Review - <em>Mists of Regret</em>.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_014182", "title": "Books in Review - <em>Psycho</em>.", "pages": "pp. 101-102 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_012398", "title": "Books in Review"}
-next: null
+next: {"id": "upfiperiod_014180", "title": "New Products"}
 citations: {"chicago": "“Filmmakers' Forum,” <em>American Cinematographer</em> 76, no. 9 (Sept 1995): 112.", "mla": "“Filmmakers' Forum.” <em>American Cinematographer</em>, vol. 76, no. 9, Sept 1995, p. 112.", "apa": "(1995, Sept). Filmmakers' Forum. <em>American Cinematographer</em>, <em>76</em>(9), 112."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

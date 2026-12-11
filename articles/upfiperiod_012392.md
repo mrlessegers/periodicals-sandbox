@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 5
-issue_total: 12
+issue_total: 16
 nearby: [{"id": "upfiperiod_012389", "title": "Cutthroat Island: A New Adventure in On-Set Editing", "pages": "p. 24", "here": false}, {"id": "upfiperiod_012390", "title": "Hollywood Dials into Distance Networking", "pages": "p. 30", "here": false}, {"id": "upfiperiod_012391", "title": "Between \"Rock\" and a Hard Place", "pages": "p. 36", "here": false}, {"id": "upfiperiod_012392", "title": "The Sky's the Limit", "pages": "p. 48", "here": true}, {"id": "upfiperiod_012393", "title": "Three Moods Prevail in Dead Presidents", "pages": "p. 58", "here": false}, {"id": "upfiperiod_012394", "title": "A Nightmare Shoot, Played for Laughs", "pages": "p. 68", "here": false}, {"id": "upfiperiod_012395", "title": "Living Life by the Laws of the Jungle", "pages": "p. 78", "here": false}]
 prev: {"id": "upfiperiod_012391", "title": "Between \"Rock\" and a Hard Place"}
 next: {"id": "upfiperiod_012393", "title": "Three Moods Prevail in Dead Presidents"}

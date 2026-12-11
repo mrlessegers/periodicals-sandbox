@@ -25,7 +25,7 @@ issue_publisher: "Fangoria Publishing, LLC"
 issue_year: "2002"
 link_external: ""
 position: 9
-issue_total: 22
+issue_total: 23
 nearby: [{"id": "upfiperiod_013868", "title": "The Video Eye of Dr. Cyclops - <em>Cryptz</em> (BIG CITY/FULL MOON).", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_013869", "title": "The Video Eye of Dr. Cyclops - <em>Beneath Loch Ness</em> (DIMENSION).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013870", "title": "The Video Eye of Dr. Cyclops - <em>Voodoo Nightmare</em> (VANGUARD).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013871", "title": "Bugging Out", "pages": "pp. 34-37 (4 p)", "here": true}, {"id": "upfiperiod_013872", "title": "Forgotten Horrors: Tourist Trap", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_013873", "title": "Slashers: Reality Slices", "pages": "pp. 41-44, 80 (5 p)", "here": false}, {"id": "upfiperiod_013874", "title": "One Hour Photo: Picture Robin Scary", "pages": "pp. 46-49 (4 p)", "here": false}]
 prev: {"id": "upfiperiod_013870", "title": "The Video Eye of Dr. Cyclops - <em>Voodoo Nightmare</em> (VANGUARD)."}
 next: {"id": "upfiperiod_013872", "title": "Forgotten Horrors: Tourist Trap"}

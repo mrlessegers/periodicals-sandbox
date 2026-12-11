@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 1
-issue_total: 13
+issue_total: 17
 nearby: [{"id": "upfiperiod_012375", "title": "Bringing It All Back Home", "pages": "p. 5", "here": true}, {"id": "upfiperiod_012376", "title": "Production Slate", "pages": "p. 12", "here": false}, {"id": "upfiperiod_012377", "title": "Peeking Through Crumb's Keyhole", "pages": "p. 24", "here": false}, {"id": "upfiperiod_012378", "title": "Batman Forever Mines Comic-Book Origins", "pages": "p. 34", "here": false}]
 prev: null
 next: {"id": "upfiperiod_012376", "title": "Production Slate"}

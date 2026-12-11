@@ -25,8 +25,8 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 12
-issue_total: 13
-nearby: [{"id": "upfiperiod_012472", "title": "School of Hard Knocks", "pages": "p. 82", "here": false}, {"id": "upfiperiod_012473", "title": "Life and Death on the Berlin Express", "pages": "p. 92", "here": false}, {"id": "upfiperiod_012474", "title": "On the Spot", "pages": "p. 97", "here": false}, {"id": "upfiperiod_012475", "title": "Books in Review", "pages": "p. 110", "here": true}, {"id": "upfiperiod_012476", "title": "Wrap Shot", "pages": "p. 120", "here": false}]
+issue_total: 22
+nearby: [{"id": "upfiperiod_012472", "title": "School of Hard Knocks", "pages": "p. 82", "here": false}, {"id": "upfiperiod_012473", "title": "Life and Death on the Berlin Express", "pages": "p. 92", "here": false}, {"id": "upfiperiod_012474", "title": "On the Spot", "pages": "p. 97", "here": false}, {"id": "upfiperiod_012475", "title": "Books in Review", "pages": "p. 110", "here": true}, {"id": "upfiperiod_012476", "title": "Wrap Shot", "pages": "p. 120", "here": false}, {"id": "upfiperiod_014212", "title": "The Ultimate Thrill Ride", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_014213", "title": "A Chronicle of Mars", "pages": "pp. 20-24 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_012474", "title": "On the Spot"}
 next: {"id": "upfiperiod_012476", "title": "Wrap Shot"}
 citations: {"chicago": "“Books in Review,” <em>American Cinematographer</em> 78, no. 8 (Aug 1997): 110.", "mla": "“Books in Review.” <em>American Cinematographer</em>, vol. 78, no. 8, Aug 1997, p. 110.", "apa": "(1997, Aug). Books in Review. <em>American Cinematographer</em>, <em>78</em>(8), 110."}

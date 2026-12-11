@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "Old Blood in New Bottles"
+title_html: "Old Blood in New Bottles"
+permalink: "/articles/upfiperiod_014024.html"
+objectid: "upfiperiod_014024"
+article_identifier: "UPFI-TCC-PER-00284.013"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Van Buskirk, Dayna", "first_last": "Dayna Van Buskirk", "last": "Van Buskirk", "first": "Dayna", "initials": "D."}]
+pages: "pp. 60-64 (5 p)"
+page_range: "60–64"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Fangoria"
+magazine_slug: "fangoria"
+issue_id: "UPFI-TCC-PER-00284"
+issue_label: "no. 227 (Oct 2003)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Fangoria%20Covers/UPFI-PER-2025-00284.jpg?raw=true"
+issue_publisher: "Fangoria Publishing, LLC"
+issue_year: "2003"
+link_external: ""
+position: 13
+issue_total: 22
+nearby: [{"id": "upfiperiod_014021", "title": "Undead and Unconventional", "pages": "pp. 42-49 (8 p)", "here": false}, {"id": "upfiperiod_014022", "title": "Exposing Flesh for the Beast", "pages": "pp. 50-54, 88 (6 p)", "here": false}, {"id": "upfiperiod_014023", "title": "Notes from the Underground: Eating Flesh and Getting Naked", "pages": "pp. 56-59 (4 p)", "here": false}, {"id": "upfiperiod_014024", "title": "Old Blood in New Bottles", "pages": "pp. 60-64 (5 p)", "here": true}, {"id": "upfiperiod_014025", "title": "Slicing Toward Completion, Part Two", "pages": "pp. 66-70, 90 (6 p)", "here": false}, {"id": "upfiperiod_014026", "title": "DVD Dungeon", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_014027", "title": "Christopher Lee: The Last Horror Star, Part One", "pages": "pp. 74-80 (7 p)", "here": false}]
+prev: {"id": "upfiperiod_014023", "title": "Notes from the Underground: Eating Flesh and Getting Naked"}
+next: {"id": "upfiperiod_014025", "title": "Slicing Toward Completion, Part Two"}
+citations: {"chicago": "Dayna Van Buskirk, “Old Blood in New Bottles,” <em>Fangoria</em> no. 227 (Oct 2003): 60–64.", "mla": "Van Buskirk, Dayna. “Old Blood in New Bottles.” <em>Fangoria</em>, no. 227, Oct 2003, pp. 60–64.", "apa": "Van Buskirk, D. (2003, Oct). Old Blood in New Bottles. <em>Fangoria</em>(227), 60–64."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-11 (Created from UPFI scan; A. Mendizabal)"
+---

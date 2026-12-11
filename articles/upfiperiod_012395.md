@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 8
-issue_total: 12
+issue_total: 16
 nearby: [{"id": "upfiperiod_012392", "title": "The Sky's the Limit", "pages": "p. 48", "here": false}, {"id": "upfiperiod_012393", "title": "Three Moods Prevail in Dead Presidents", "pages": "p. 58", "here": false}, {"id": "upfiperiod_012394", "title": "A Nightmare Shoot, Played for Laughs", "pages": "p. 68", "here": false}, {"id": "upfiperiod_012395", "title": "Living Life by the Laws of the Jungle", "pages": "p. 78", "here": true}, {"id": "upfiperiod_012396", "title": "On the Spot", "pages": "p. 87", "here": false}, {"id": "upfiperiod_012397", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012398", "title": "Books in Review", "pages": "p. 101", "here": false}]
 prev: {"id": "upfiperiod_012394", "title": "A Nightmare Shoot, Played for Laughs"}
 next: {"id": "upfiperiod_012396", "title": "On the Spot"}

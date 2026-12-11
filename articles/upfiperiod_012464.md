@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 1
-issue_total: 13
+issue_total: 22
 nearby: [{"id": "upfiperiod_012464", "title": "Digital Perspectives", "pages": "p. 14", "here": true}, {"id": "upfiperiod_012465", "title": "Production Slate", "pages": "p. 18", "here": false}, {"id": "upfiperiod_012466", "title": "The Great White North on a Great Big Screen", "pages": "p. 30", "here": false}, {"id": "upfiperiod_012467", "title": "Unearthly Terrors", "pages": "p. 38", "here": false}]
 prev: null
 next: {"id": "upfiperiod_012465", "title": "Production Slate"}

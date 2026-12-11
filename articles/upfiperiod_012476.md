@@ -25,10 +25,10 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 13
-issue_total: 13
-nearby: [{"id": "upfiperiod_012473", "title": "Life and Death on the Berlin Express", "pages": "p. 92", "here": false}, {"id": "upfiperiod_012474", "title": "On the Spot", "pages": "p. 97", "here": false}, {"id": "upfiperiod_012475", "title": "Books in Review", "pages": "p. 110", "here": false}, {"id": "upfiperiod_012476", "title": "Wrap Shot", "pages": "p. 120", "here": true}]
+issue_total: 22
+nearby: [{"id": "upfiperiod_012473", "title": "Life and Death on the Berlin Express", "pages": "p. 92", "here": false}, {"id": "upfiperiod_012474", "title": "On the Spot", "pages": "p. 97", "here": false}, {"id": "upfiperiod_012475", "title": "Books in Review", "pages": "p. 110", "here": false}, {"id": "upfiperiod_012476", "title": "Wrap Shot", "pages": "p. 120", "here": true}, {"id": "upfiperiod_014212", "title": "The Ultimate Thrill Ride", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_014213", "title": "A Chronicle of Mars", "pages": "pp. 20-24 (5 p)", "here": false}, {"id": "upfiperiod_014214", "title": "U2's Own \"Wonderwall\"", "pages": "pp. 24-26 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_012475", "title": "Books in Review"}
-next: null
+next: {"id": "upfiperiod_014212", "title": "The Ultimate Thrill Ride"}
 citations: {"chicago": "“Wrap Shot,” <em>American Cinematographer</em> 78, no. 8 (Aug 1997): 120.", "mla": "“Wrap Shot.” <em>American Cinematographer</em>, vol. 78, no. 8, Aug 1997, p. 120.", "apa": "(1997, Aug). Wrap Shot. <em>American Cinematographer</em>, <em>78</em>(8), 120."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

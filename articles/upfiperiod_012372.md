@@ -25,8 +25,8 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 6
-issue_total: 8
-nearby: [{"id": "upfiperiod_012369", "title": "Heartbreak Presages The Last Good Time", "pages": "p. 70", "here": false}, {"id": "upfiperiod_012370", "title": "Asking the Right Questions: An Interview With Nicholas Negroponte", "pages": "p. 78", "here": false}, {"id": "upfiperiod_012371", "title": "On the Spot", "pages": "p. 81", "here": false}, {"id": "upfiperiod_012372", "title": "Points East", "pages": "p. 92", "here": true}, {"id": "upfiperiod_012373", "title": "Books in Review", "pages": "p. 94", "here": false}, {"id": "upfiperiod_012374", "title": "Filmmakers' Forum", "pages": "p. 104", "here": false}]
+issue_total: 16
+nearby: [{"id": "upfiperiod_012369", "title": "Heartbreak Presages The Last Good Time", "pages": "p. 70", "here": false}, {"id": "upfiperiod_012370", "title": "Asking the Right Questions: An Interview With Nicholas Negroponte", "pages": "p. 78", "here": false}, {"id": "upfiperiod_012371", "title": "On the Spot", "pages": "p. 81", "here": false}, {"id": "upfiperiod_012372", "title": "Points East", "pages": "p. 92", "here": true}, {"id": "upfiperiod_012373", "title": "Books in Review", "pages": "p. 94", "here": false}, {"id": "upfiperiod_012374", "title": "Filmmakers' Forum", "pages": "p. 104", "here": false}, {"id": "upfiperiod_014168", "title": "Wielding the Double-Edged Sword: Digital Post and Effects", "pages": "pp. 26-32 (7 p)", "here": false}]
 prev: {"id": "upfiperiod_012371", "title": "On the Spot"}
 next: {"id": "upfiperiod_012373", "title": "Books in Review"}
 citations: {"chicago": "“Points East,” <em>American Cinematographer</em> 76, no. 5 (May 1995): 92.", "mla": "“Points East.” <em>American Cinematographer</em>, vol. 76, no. 5, May 1995, p. 92.", "apa": "(1995, May). Points East. <em>American Cinematographer</em>, <em>76</em>(5), 92."}

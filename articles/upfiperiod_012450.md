@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 2
-issue_total: 15
+issue_total: 24
 nearby: [{"id": "upfiperiod_012449", "title": "The Post Process", "pages": "p. 16", "here": false}, {"id": "upfiperiod_012450", "title": "Production Slate", "pages": "p. 20", "here": true}, {"id": "upfiperiod_012451", "title": "Ministering to The English Patient", "pages": "p. 30", "here": false}, {"id": "upfiperiod_012452", "title": "An Iconic Evita", "pages": "p. 38", "here": false}, {"id": "upfiperiod_012453", "title": "Painterly Touches", "pages": "p. 50", "here": false}]
 prev: {"id": "upfiperiod_012449", "title": "The Post Process"}
 next: {"id": "upfiperiod_012451", "title": "Ministering to The English Patient"}

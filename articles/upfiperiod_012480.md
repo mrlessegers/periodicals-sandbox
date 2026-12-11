@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1999"
 link_external: ""
 position: 4
-issue_total: 8
+issue_total: 22
 nearby: [{"id": "upfiperiod_012477", "title": "Flesh for Fantasy", "pages": "p. 48", "here": false}, {"id": "upfiperiod_012478", "title": "Shooting in Europe", "pages": "p. 61", "here": false}, {"id": "upfiperiod_012479", "title": "Friends, Romans and Countrymen", "pages": "p. 62", "here": false}, {"id": "upfiperiod_012480", "title": "British Resolve", "pages": "p. 72", "here": true}, {"id": "upfiperiod_012481", "title": "European Snapshots", "pages": "p. 80", "here": false}, {"id": "upfiperiod_012482", "title": "Tuned-In Talents", "pages": "p. 88", "here": false}, {"id": "upfiperiod_012483", "title": "From Film to Tape", "pages": "p. 108", "here": false}]
 prev: {"id": "upfiperiod_012479", "title": "Friends, Romans and Countrymen"}
 next: {"id": "upfiperiod_012481", "title": "European Snapshots"}

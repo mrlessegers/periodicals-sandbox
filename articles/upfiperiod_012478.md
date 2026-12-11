@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1999"
 link_external: ""
 position: 2
-issue_total: 8
+issue_total: 22
 nearby: [{"id": "upfiperiod_012477", "title": "Flesh for Fantasy", "pages": "p. 48", "here": false}, {"id": "upfiperiod_012478", "title": "Shooting in Europe", "pages": "p. 61", "here": true}, {"id": "upfiperiod_012479", "title": "Friends, Romans and Countrymen", "pages": "p. 62", "here": false}, {"id": "upfiperiod_012480", "title": "British Resolve", "pages": "p. 72", "here": false}, {"id": "upfiperiod_012481", "title": "European Snapshots", "pages": "p. 80", "here": false}]
 prev: {"id": "upfiperiod_012477", "title": "Flesh for Fantasy"}
 next: {"id": "upfiperiod_012479", "title": "Friends, Romans and Countrymen"}

@@ -1,0 +1,38 @@
+---
+layout: "article"
+title: "The Heat's on Cookers"
+title_html: "The Heat's on Cookers"
+permalink: "/articles/upfiperiod_013961.html"
+objectid: "upfiperiod_013961"
+article_identifier: "UPFI-TCC-PER-00281.014"
+nature: "Article"
+nature_code: "A Article"
+nature2: []
+nature2_raw: []
+authors: [{"name": "Puchalski, Steven", "first_last": "Steven Puchalski", "last": "Puchalski", "first": "Steven", "initials": "S."}]
+pages: "pp. 50-53 (4 p)"
+page_range: "50–53"
+abstract: ""
+language: "eng"
+headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
+image: ""
+magazine: "Fangoria"
+magazine_slug: "fangoria"
+issue_id: "UPFI-TCC-PER-00281"
+issue_label: "no. 220 (Mar 2003)"
+issue_cover: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Fangoria%20Covers/UPFI-PER-2025-00281.jpg?raw=true"
+issue_publisher: "Fangoria Publishing, LLC"
+issue_year: "2003"
+link_external: ""
+position: 14
+issue_total: 23
+nearby: [{"id": "upfiperiod_013958", "title": "May: Not Another Teen Horror Movie", "pages": "pp. 36-40 (5 p)", "here": false}, {"id": "upfiperiod_013959", "title": "Bloody Mallory Kicks Demon Butt", "pages": "pp. 42-46 (5 p)", "here": false}, {"id": "upfiperiod_013960", "title": "DVD Dungeon", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_013961", "title": "The Heat's on Cookers", "pages": "pp. 50-53 (4 p)", "here": true}, {"id": "upfiperiod_013962", "title": "Subterano: Toyz n the Blood", "pages": "pp. 54-57, 82 (5 p)", "here": false}, {"id": "upfiperiod_013963", "title": "Luigi Cozzi's Weird Science", "pages": "pp. 58-62 (5 p)", "here": false}, {"id": "upfiperiod_013964", "title": "Nightmare Library - <em>The Night Class</em>.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013960", "title": "DVD Dungeon"}
+next: {"id": "upfiperiod_013962", "title": "Subterano: Toyz n the Blood"}
+citations: {"chicago": "Steven Puchalski, “The Heat's on Cookers,” <em>Fangoria</em> no. 220 (Mar 2003): 50–53.", "mla": "Puchalski, Steven. “The Heat's on Cookers.” <em>Fangoria</em>, no. 220, Mar 2003, pp. 50–53.", "apa": "Puchalski, S. (2003, Mar). The Heat's on Cookers. <em>Fangoria</em>(220), 50–53."}
+location: "Teddy Co Periodical Collection Section"
+access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
+rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
+source: "Teddy Co Collection"
+indexing_history: "2026-12-11 (Created from UPFI scan; A. Mendizabal)"
+---

@@ -25,10 +25,10 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1988"
 link_external: ""
 position: 14
-issue_total: 14
-nearby: [{"id": "upfiperiod_012363", "title": "Unique Technique for Cine-Robotique", "pages": "p. 105", "here": false}, {"id": "upfiperiod_012364", "title": "New, Improved 16mm Sound", "pages": "p. 109", "here": false}, {"id": "upfiperiod_012365", "title": "VideoGram", "pages": "p. 115", "here": false}, {"id": "upfiperiod_012366", "title": "The Last Page", "pages": "p. 128", "here": true}]
+issue_total: 48
+nearby: [{"id": "upfiperiod_012363", "title": "Unique Technique for Cine-Robotique", "pages": "p. 105", "here": false}, {"id": "upfiperiod_012364", "title": "New, Improved 16mm Sound", "pages": "p. 109", "here": false}, {"id": "upfiperiod_012365", "title": "VideoGram", "pages": "p. 115", "here": false}, {"id": "upfiperiod_012366", "title": "The Last Page", "pages": "p. 128", "here": true}, {"id": "upfiperiod_014134", "title": "Imagine: John Lennon - Life, Music, Death", "pages": "pp. 50-58 (9 p)", "here": false}, {"id": "upfiperiod_014135", "title": "The Bookshelf - <em>The 1988 Motion Picture Guide Annual</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014136", "title": "The Bookshelf - <em>Chinese Cinema</em>.", "pages": "p. 30 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_012365", "title": "VideoGram"}
-next: null
+next: {"id": "upfiperiod_014134", "title": "Imagine: John Lennon - Life, Music, Death"}
 citations: {"chicago": "“The Last Page,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 128.", "mla": "“The Last Page.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 128.", "apa": "(1988, Oct). The Last Page. <em>American Cinematographer</em>, <em>69</em>(10), 128."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

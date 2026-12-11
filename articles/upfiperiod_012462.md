@@ -25,8 +25,8 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 14
-issue_total: 15
-nearby: [{"id": "upfiperiod_012459", "title": "Frosty Felines", "pages": "p. 85", "here": false}, {"id": "upfiperiod_012460", "title": "On the Spot", "pages": "p. 89", "here": false}, {"id": "upfiperiod_012461", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012462", "title": "Books in Review", "pages": "p. 101", "here": true}, {"id": "upfiperiod_012463", "title": "Wrap Shot", "pages": "p. 112", "here": false}]
+issue_total: 24
+nearby: [{"id": "upfiperiod_012459", "title": "Frosty Felines", "pages": "p. 85", "here": false}, {"id": "upfiperiod_012460", "title": "On the Spot", "pages": "p. 89", "here": false}, {"id": "upfiperiod_012461", "title": "Points East", "pages": "p. 99", "here": false}, {"id": "upfiperiod_012462", "title": "Books in Review", "pages": "p. 101", "here": true}, {"id": "upfiperiod_012463", "title": "Wrap Shot", "pages": "p. 112", "here": false}, {"id": "upfiperiod_014184", "title": "New Federal Classification and What it Means", "pages": "pp. 16, 18 (2 p)", "here": false}, {"id": "upfiperiod_014185", "title": "Hype! Documents the Grunge Aesthetic", "pages": "pp. 20-22 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_012461", "title": "Points East"}
 next: {"id": "upfiperiod_012463", "title": "Wrap Shot"}
 citations: {"chicago": "“Books in Review,” <em>American Cinematographer</em> 78, no. 1 (Jan 1997): 101.", "mla": "“Books in Review.” <em>American Cinematographer</em>, vol. 78, no. 1, Jan 1997, p. 101.", "apa": "(1997, Jan). Books in Review. <em>American Cinematographer</em>, <em>78</em>(1), 101."}

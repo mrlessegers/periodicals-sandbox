@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1995"
 link_external: ""
 position: 3
-issue_total: 13
+issue_total: 17
 nearby: [{"id": "upfiperiod_012375", "title": "Bringing It All Back Home", "pages": "p. 5", "here": false}, {"id": "upfiperiod_012376", "title": "Production Slate", "pages": "p. 12", "here": false}, {"id": "upfiperiod_012377", "title": "Peeking Through Crumb's Keyhole", "pages": "p. 24", "here": true}, {"id": "upfiperiod_012378", "title": "Batman Forever Mines Comic-Book Origins", "pages": "p. 34", "here": false}, {"id": "upfiperiod_012379", "title": "Effects Help to Expand Batman's World", "pages": "p. 45", "here": false}, {"id": "upfiperiod_012380", "title": "Camelot in Shadows", "pages": "p. 56", "here": false}]
 prev: {"id": "upfiperiod_012376", "title": "Production Slate"}
 next: {"id": "upfiperiod_012378", "title": "Batman Forever Mines Comic-Book Origins"}

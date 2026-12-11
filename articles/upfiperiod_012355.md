@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1988"
 link_external: ""
 position: 3
-issue_total: 14
+issue_total: 48
 nearby: [{"id": "upfiperiod_012353", "title": "Whats New", "pages": "p. 16", "here": false}, {"id": "upfiperiod_012354", "title": "The Bookshelf", "pages": "p. 30", "here": false}, {"id": "upfiperiod_012355", "title": "Full Moon in Blue Water", "pages": "p. 34", "here": true}, {"id": "upfiperiod_012356", "title": "The Old Dark House - Elegant Gothic Comedy", "pages": "p. 42", "here": false}, {"id": "upfiperiod_012357", "title": "Almendros Records /magine Interviews", "pages": "p. 60", "here": false}, {"id": "upfiperiod_012358", "title": "The Games Afoot... Again!", "pages": "p. 66", "here": false}]
 prev: {"id": "upfiperiod_012354", "title": "The Bookshelf"}
 next: {"id": "upfiperiod_012356", "title": "The Old Dark House - Elegant Gothic Comedy"}

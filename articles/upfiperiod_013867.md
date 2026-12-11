@@ -25,7 +25,7 @@ issue_publisher: "Fangoria Publishing, LLC"
 issue_year: "2002"
 link_external: ""
 position: 5
-issue_total: 22
+issue_total: 23
 nearby: [{"id": "upfiperiod_013864", "title": "Who Are They?", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_013865", "title": "Signs of (Alien) Life", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_013866", "title": "The Video Eye of Dr. Cyclops - <em>The Attic Expeditions</em> (FIRST LOOK).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013867", "title": "The Video Eye of Dr. Cyclops - <em>How to Make a Monster</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_013868", "title": "The Video Eye of Dr. Cyclops - <em>Cryptz</em> (BIG CITY/FULL MOON).", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_013869", "title": "The Video Eye of Dr. Cyclops - <em>Beneath Loch Ness</em> (DIMENSION).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013870", "title": "The Video Eye of Dr. Cyclops - <em>Voodoo Nightmare</em> (VANGUARD).", "pages": "p. 33 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013866", "title": "The Video Eye of Dr. Cyclops - <em>The Attic Expeditions</em> (FIRST LOOK)."}
 next: {"id": "upfiperiod_013868", "title": "The Video Eye of Dr. Cyclops - <em>Cryptz</em> (BIG CITY/FULL MOON)."}

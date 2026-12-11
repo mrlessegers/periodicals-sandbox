@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1988"
 link_external: ""
 position: 10
-issue_total: 14
+issue_total: 48
 nearby: [{"id": "upfiperiod_012359", "title": "Dancing Bottles Take New York", "pages": "p. 76", "here": false}, {"id": "upfiperiod_012360", "title": "Camera Adventures With Magnum, PI", "pages": "p. 80", "here": false}, {"id": "upfiperiod_012361", "title": "Live Sports Broadcasts Require Quick Eyes", "pages": "p. 86", "here": false}, {"id": "upfiperiod_012362", "title": "Elastic Effects - New Optical Wrinkle", "pages": "p. 97", "here": true}, {"id": "upfiperiod_012363", "title": "Unique Technique for Cine-Robotique", "pages": "p. 105", "here": false}, {"id": "upfiperiod_012364", "title": "New, Improved 16mm Sound", "pages": "p. 109", "here": false}, {"id": "upfiperiod_012365", "title": "VideoGram", "pages": "p. 115", "here": false}]
 prev: {"id": "upfiperiod_012361", "title": "Live Sports Broadcasts Require Quick Eyes"}
 next: {"id": "upfiperiod_012363", "title": "Unique Technique for Cine-Robotique"}

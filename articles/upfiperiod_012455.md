@@ -25,7 +25,7 @@ issue_publisher: "A. S. C. Holding Corporation"
 issue_year: "1997"
 link_external: ""
 position: 7
-issue_total: 15
+issue_total: 24
 nearby: [{"id": "upfiperiod_012452", "title": "An Iconic Evita", "pages": "p. 38", "here": false}, {"id": "upfiperiod_012453", "title": "Painterly Touches", "pages": "p. 50", "here": false}, {"id": "upfiperiod_012454", "title": "Tragedy of Epic Proportions", "pages": "p. 58", "here": false}, {"id": "upfiperiod_012455", "title": "A Document in Motion", "pages": "p. 67", "here": true}, {"id": "upfiperiod_012456", "title": "Angles on Insects", "pages": "p. 71", "here": false}, {"id": "upfiperiod_012457", "title": "Finding Truth Within a Gruesome Reality", "pages": "p. 73", "here": false}, {"id": "upfiperiod_012458", "title": "Thomas Jefferson Evokes Era of Enlightenment", "pages": "p. 81", "here": false}]
 prev: {"id": "upfiperiod_012454", "title": "Tragedy of Epic Proportions"}
 next: {"id": "upfiperiod_012456", "title": "Angles on Insects"}

@@ -25,7 +25,7 @@ issue_publisher: "Fangoria Publishing, LLC"
 issue_year: "2002"
 link_external: ""
 position: 16
-issue_total: 22
+issue_total: 23
 nearby: [{"id": "upfiperiod_013875", "title": "Rick Rosenthal's Halloween Days", "pages": "pp. 50-54, 82 (6 p)", "here": false}, {"id": "upfiperiod_013876", "title": "Dragonwriter", "pages": "pp. 56-59, 82 (5 p)", "here": false}, {"id": "upfiperiod_013877", "title": "Notes from the Underground: To Become Horrified", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_013878", "title": "DVD Dungeon", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_013879", "title": "Many Horror Returns, Part One", "pages": "pp. 68-72 (5 p)", "here": false}, {"id": "upfiperiod_013880", "title": "Nightmare Library - <em>Hunted Past Reason</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013881", "title": "Nightmare Library - <em>Dead Roses for a Blue Lady</em>.", "pages": "p. 74 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013877", "title": "Notes from the Underground: To Become Horrified"}
 next: {"id": "upfiperiod_013879", "title": "Many Horror Returns, Part One"}
