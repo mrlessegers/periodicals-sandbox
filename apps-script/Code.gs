@@ -35,6 +35,8 @@ var ISSUE_PREFIX = 'UPFI-TCC-PER-';
  * Keep in step with data/indexers.csv in the repo (validate.py warns about names not on it). */
 var INDEXERS = ['A. Mendizabal', 'A. Aquino', 'K.C. Rodrin'];
 var CHECK_COLS = ['checked_by', 'date_checked'];
+/* Other spellings of indexers' names in older histories, standardised by "Set up checking" (confirmed by ADRIAN 2026-12-11). */
+var NAME_VARIANTS = { 'K. Rodrin': 'K.C. Rodrin' };
 var MONTHS = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July',
   Aug: 'August', Sep: 'September', Sept: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
 
@@ -715,12 +717,23 @@ function setupChecking() {
     .requireValueInList(indexerNames_(), true).setAllowInvalid(true)
     .setHelpText('Pick who checked this article. Date checked and the indexing history are filled in for you.').build());
   sh.getRange(2, dateCol, rows, 1).setNumberFormat('@');
+  var renamed = 0;
+  ['articles', 'issues'].forEach(function (k) {
+    renamed += editRows_(k, function (r) { return true; }, function (r) {
+      var h = String(r.indexing_history || ''), out = h;
+      Object.keys(NAME_VARIANTS).forEach(function (v) {
+        out = out.replace(new RegExp(';\\s*' + v.replace(/\./g, '\\.') + '\\)', 'g'), '; ' + NAME_VARIANTS[v] + ')');
+      });
+      return out !== h ? { indexing_history: out } : null;
+    });
+  });
   var filled = editRows_('articles', function (r) { return !String(r.checked_by || '').trim(); }, function (r) {
     var ck = checkOf_(r);
     return ck.by ? { checked_by: ck.by, date_checked: ck.date } : null;
   });
   SpreadsheetApp.getUi().alert('Checking is set up', 'Articles now has Checked by (a dropdown of indexers) and Date checked. ' +
-    filled + ' articles were filled in from "Checked" entries already in their indexing history.\n\n' +
+    filled + ' articles were filled in from "Checked" entries already in their indexing history, and ' +
+    renamed + ' histories had an indexer\'s name standardised (e.g. K. Rodrin to K.C. Rodrin).\n\n' +
     'Pick a name in Checked by to mark an article as checked: Date checked and the indexing history are filled in for you.', SpreadsheetApp.getUi().ButtonSet.OK);
 }
 
