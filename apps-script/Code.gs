@@ -636,7 +636,8 @@ function getRecord(q) {
 function getIssueArticles(q) {
   return readTab_('articles').rows.filter(function (r) { return r.issue_id === q.issue_id; }).map(function (r) {
     var ck = checkOf_(r);
-    return { id: r.article_identifier, pages: r.pages, title: r.title, creator: r.creator, checked_by: ck.by, date_checked: ck.date };
+    return { id: r.article_identifier, pages: r.pages, title: r.title, creator: r.creator, checked_by: ck.by, date_checked: ck.date,
+      nature1: r.nature1_heading, nature2: r.nature2_heading, abstract: r.abstract, language: r.language };
   });
 }
 

@@ -146,6 +146,11 @@
   .bulkbar { display: flex; gap: 8px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
   .bulkbar .btn { padding: 5px 12px; font-size: 12.5px; }
   .bulkbar .tip { color: var(--muted); font-size: 12px; margin-left: auto; }
+  table.bulk tbody.existing td { padding: 7px 6px; color: #4a443d; background: #faf8f3; font-size: 12.5px; }
+  table.bulk tbody.existing td.n { color: var(--muted); }
+  table.bulk tbody.existing td.st a { color: var(--crimson); font-weight: 600; text-decoration: none; }
+  table.bulk tbody.existing tr.cap td { background: var(--paper2); color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; padding: 5px 8px; }
+  table.bulk tbody.existing tr.cap.new td { background: #fff8e6; color: var(--gold); }
   .bulkcount { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
   .bulkcount b { color: var(--ink); }
   @media (max-width: 700px) { .rec th { width: 110px; } }
@@ -839,7 +844,7 @@ function renderBulk() {
     '<datalist id="bulkCreators">' + (D.creators || []).map(function (c) { return '<option value="' + esc(c) + '">'; }).join('') + '</datalist>' +
     '<div class="bulkwrap"><table class="bulk"><colgroup><col style="width:34px">' + BULK_COLS.map(function (c) { return '<col style="width:' + c.w + '">'; }).join('') + '<col style="width:72px"><col style="width:30px"></colgroup>' +
     '<thead><tr><th>#</th>' + BULK_COLS.map(function (c) { return '<th>' + c.label + (c.req ? ' <span class="rq">*</span>' : '') + '</th>'; }).join('') + '<th>Status</th><th></th></tr></thead>' +
-    '<tbody id="bulkBody"></tbody></table></div>' +
+    '<tbody class="existing" id="bulkExisting"></tbody><tbody id="bulkBody"></tbody></table></div>' +
     '<div class="bulkbar"><button type="button" class="btn ghost" id="bulkAdd1">+ Add row</button><button type="button" class="btn ghost" id="bulkAdd5">+ Add 5 rows</button>' +
     '<button type="button" class="btn ghost" id="bulkClear" style="display:none">Clear saved rows</button>' +
     '<span class="tip">Creator: Surname, Forename; separate several with “;”. Pages: type 117-135 and it becomes pp. 117-135 (19 p). You can paste cells copied from a spreadsheet.</span></div>' +
@@ -851,12 +856,12 @@ function renderBulk() {
     BULK_LANG = LANGS.some(function (l) { return l[0] === mag.language; }) ? mag.language : 'eng';
     sel.disabled = !its.length;
     sel.innerHTML = opts(its.map(function (i) { return [i.id, i.heading.replace(name + ', ', '') + '  (' + i.articles + ' articles)']; }), '', 'Choose the issue…');
-    $('b_issueinfo').textContent = ''; bulkNumber();
+    $('b_issueinfo').textContent = ''; $('bulkExisting').innerHTML = ''; bulkNumber();
   });
   $('b_issue').addEventListener('change', function () {
     var i = D.issues.filter(function (x) { return x.id === $('b_issue').value; })[0];
     $('b_issueinfo').textContent = i ? i.id + ' · ' + i.heading + ' · ' + i.articles + ' articles already indexed' : '';
-    bulkNumber();
+    bulkExisting(i); bulkNumber();
   });
   $('bulkAdd1').onclick = function () { bulkAdd(1); var r = bulkRows(); r[r.length - 1].querySelector('[data-k=title]').focus(); };
   $('bulkAdd5').onclick = function () { bulkAdd(5); };
@@ -894,6 +899,27 @@ function renderBulk() {
     bulkNumber();
     msg('Pasted ' + lines.length + ' row' + (lines.length === 1 ? '' : 's') + (unknown ? '. ' + unknown + ' Nature heading' + (unknown === 1 ? '' : 's') + ' did not match the list: choose them in the red cells.' : '.'), unknown ? 'err' : 'ok');
   });
+}
+/* the articles already catalogued in the chosen issue, shown above the new rows (read-only; "Edit" opens the full record) */
+function bulkExisting(i) {
+  var box = $('bulkExisting'), span = BULK_COLS.length + 3;
+  if (!i) { box.innerHTML = ''; return; }
+  if (!i.articles) { box.innerHTML = '<tr class="cap new"><td colspan="' + span + '">No articles in this issue yet. Type the new ones below.</td></tr>'; return; }
+  box.innerHTML = '<tr class="cap"><td colspan="' + span + '">Loading the ' + i.articles + ' articles already in this issue…</td></tr>';
+  var want = i.id;
+  google.script.run.withSuccessHandler(function (list) {
+    if ($('b_issue').value !== want) return;
+    list.sort(function (a, b) { return a.id < b.id ? -1 : 1; });
+    var href = (/^https?:/.test(location.protocol) && location.search.indexOf('mode=') > -1) ? '?mode=article&edit=' : null;
+    box.innerHTML = '<tr class="cap"><td colspan="' + span + '">Already in this issue: ' + list.length + ' article' + (list.length === 1 ? '' : 's') + '</td></tr>' +
+      list.map(function (a) {
+        return '<tr><td class="n">.' + esc(a.id.split('.').pop()) + '</td><td>' + (a.title || '') + '</td><td>' + esc(a.creator) + '</td><td>' + esc(a.pages) + '</td>' +
+          '<td>' + esc(a.nature1 || '') + '</td><td>' + esc(a.nature2 || '') + '</td><td>' + esc(String(a.abstract || '').slice(0, 140)) + (String(a.abstract || '').length > 140 ? '…' : '') + '</td><td>' + esc(a.language || '') + '</td>' +
+          '<td class="st">' + (href ? '<a href="' + href + encodeURIComponent(a.id) + '" target="_blank" title="Open the full record in a new tab">Edit ↗</a>' : '') + '</td><td></td></tr>';
+      }).join('') +
+      '<tr class="cap new"><td colspan="' + span + '">New articles</td></tr>';
+  }).withFailureHandler(function (e) { box.innerHTML = '<tr class="cap"><td colspan="' + span + '">Could not load the articles already in this issue: ' + esc(e.message) + '</td></tr>'; })
+    .getIssueArticles({ issue_id: want });
 }
 function bulkCheck() {
   var problems = 0, todo = [];
