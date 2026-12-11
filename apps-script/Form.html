@@ -197,7 +197,7 @@ function countryOpts() { return D.countries.map(function (c) { return [c[0], c[1
 google.script.run.withSuccessHandler(function (d) { D = d; render(); }).withFailureHandler(function (e) { $('app').innerHTML = '<p class="loading">Could not read the sheet: ' + esc(e.message) + '</p>'; }).getFormData(MODE === 'bulk' ? 'article' : MODE);
 
 function render() {
-  $('formKind').textContent = EDIT ? 'Edit ' + MODE + ' record' : { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', bulk: 'Article table', cover: 'Issue cover', edit: 'Edit a record' }[MODE];
+  $('formKind').textContent = EDIT ? 'Edit ' + MODE + ' record' : { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', bulk: 'Add batch articles', cover: 'Issue cover', edit: 'Edit a record' }[MODE];
   $('btnSave').textContent = EDIT ? 'Save changes' : 'Save record';
   $('btnSave').style.display = MODE === 'edit' ? 'none' : '';
   if (MODE === 'edit') { renderFinder(); return; }

@@ -88,7 +88,7 @@ NAV = """<div class="filmstrip"></div>
   <a class="tab" data-mode="magazine" href="?mode=magazine">New magazine</a>
   <a class="tab" data-mode="issue" href="?mode=issue">New issue</a>
   <a class="tab" data-mode="article" href="?mode=article">New article</a>
-  <a class="tab" data-mode="bulk" href="?mode=bulk">Article table</a>
+  <a class="tab" data-mode="bulk" href="?mode=bulk">Add batch articles</a>
   <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <a class="tab" data-mode="edit" href="?mode=edit">Edit a record</a>
   <div class="key" id="keybox"></div>
