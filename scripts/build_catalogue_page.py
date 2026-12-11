@@ -91,6 +91,7 @@ NAV = """<div class="filmstrip"></div>
   <a class="tab" data-mode="bulk" href="?mode=bulk">Add batch articles</a>
   <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <a class="tab" data-mode="edit" href="?mode=edit">Edit a record</a>
+  <a class="tab" href="{{ '/requests.html' | relative_url }}">Access requests</a>
   <div class="key" id="keybox"></div>
 </nav>
 """

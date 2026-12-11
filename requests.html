@@ -1,0 +1,179 @@
+---
+title: Access requests
+permalink: /requests.html
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Access requests | {{ site.title }}</title>
+<style>
+  @font-face { font-family: "Playfair Display"; font-weight: 700; font-display: swap; src: url("{{ '/assets/fonts/playfair-display-latin-700-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-400-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-600-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-700-normal.woff2' | relative_url }}") format("woff2"); }
+  :root { --ink:#141210; --paper:#faf7f1; --paper2:#f1ebe0; --rule:#e2d9ca; --crimson:#8e1b1b; --amber:#d9a21b; --muted:#6d655c; --blue:#2c5d7c; --green:#2f6b3a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
+  header { background: var(--ink); color: #fff; padding: 14px max(18px, calc((100vw - 1100px) / 2)); display: flex; align-items: baseline; gap: 12px; }
+  header b { font-family: "Playfair Display", Georgia, serif; font-size: 22px; } header a.home { color: #fff; text-decoration: none; }
+  header span { color: var(--amber); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+  header .back { margin-left: auto; color: #cfc6b8; font-size: 13px; text-decoration: none; }
+  .filmstrip { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, #3a332c 10px 18px); }
+  .catbar { padding: 0 max(18px, calc((100vw - 1100px) / 2)); background: var(--paper2); border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+  .catbar a.tab { padding: 12px 14px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
+  .catbar a.tab:hover { color: var(--crimson); } .catbar a.tab.on { border-bottom-color: var(--crimson); color: var(--crimson); }
+  .catbar .key { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
+  .catbar .key input { width: 190px; padding: 5px 8px; } .catbar .key .who { color: #2f6b4f; font-weight: 600; }
+  .count { background: var(--crimson); color: #fff; border-radius: 9px; font-size: 11px; padding: 1px 6px; margin-left: 3px; }
+  main { max-width: 1136px; margin: 0 auto; padding: 16px 18px 60px; }
+  input, select, textarea { font: inherit; padding: 6px 8px; border: 1px solid #d6ccbc; border-radius: 2px; background: #fff; }
+  textarea { width: 100%; min-height: 70px; resize: vertical; }
+  button { font: inherit; cursor: pointer; border-radius: 2px; }
+  .b2 { border: 1px solid #cfc4b2; background: #fff; padding: 6px 12px; font-weight: 600; font-size: 13px; }
+  .b2.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .b1 { background: var(--crimson); color: #fff; border: 0; padding: 8px 14px; font-weight: 700; }
+  .b1:disabled, .b2:disabled { opacity: .55; cursor: default; }
+  .filters { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+  .filters input { margin-left: auto; width: 260px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--rule); }
+  th { background: var(--paper2); text-align: left; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; padding: 8px 10px; color: #4a443d; }
+  td { padding: 9px 10px; border-top: 1px solid var(--rule); vertical-align: top; }
+  tbody tr { cursor: pointer; } tbody tr:hover td { background: #fffdf7; } tr.sel td { background: #fff6e0 !important; }
+  td small { color: var(--muted); display: block; }
+  .pill { display: inline-block; border-radius: 10px; padding: 1px 9px; font-size: 12px; font-weight: 700; }
+  .p-New { background: #fbe9c4; color: #7a5508; } .p-Approved { background: #dcebf5; color: var(--blue); } .p-Scheduled { background: #e1efe2; color: var(--green); }
+  .p-Done { background: #eee; color: #666; } .p-Declined { background: #f5dede; color: var(--crimson); }
+  .det { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--crimson); margin-top: 14px; padding: 16px 18px; }
+  .det h4 { margin: 0 0 8px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .kv { display: grid; grid-template-columns: 150px 1fr; gap: 4px 10px; font-size: 13.5px; } .kv b { font-weight: 600; color: #4a443d; } .kv span { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .f { margin-bottom: 12px; } .f label { display: block; font-weight: 700; margin-bottom: 3px; } .f select, .f input { width: 100%; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .log { font-size: 12.5px; color: var(--muted); margin-top: 12px; border-top: 1px solid var(--rule); padding-top: 8px; white-space: pre-wrap; }
+  .msg { min-height: 1.2em; font-weight: 600; margin: 8px 0 0; } .msg.err { color: var(--crimson); } .msg.ok { color: #2f6b4f; }
+  .empty { color: var(--muted); padding: 24px 0; text-align: center; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 3px; }
+  @media (max-width: 800px) { .det { grid-template-columns: 1fr; } .hide-sm { display: none; } .kv { grid-template-columns: 110px 1fr; } }
+</style>
+</head>
+<body>
+<header><b><a class="home" href="{{ '/' | relative_url }}">UPFI Film Periodical Index</a></b><span>Access requests</span><a class="back" href="{{ '/' | relative_url }}">← Back to the index</a></header>
+<div class="filmstrip"></div>
+<nav class="catbar">
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=magazine">New magazine</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=issue">New issue</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=article">New article</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=bulk">Add batch articles</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=cover">Issue covers</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=edit">Edit a record</a>
+  <a class="tab on" href="{{ '/requests.html' | relative_url }}">Access requests<span class="count" id="newCount" hidden></span></a>
+  <div class="key" id="keybox"></div>
+</nav>
+<main>
+  <div class="filters" id="filters"></div>
+  <div id="list"><p class="empty">Loading requests…</p></div>
+  <div id="detail"></div>
+</main>
+<script>
+(function () {
+  var API = '{{ site.cataloguer-api }}';
+  var REQ = [], STATUSES = ['New', 'Approved', 'Scheduled', 'Done', 'Declined'], FILTER = 'Open', SEL = location.hash.slice(1) || null;
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function key() { return localStorage.getItem('upfiCataloguerKey') || ''; }
+  function call(fn, payload) {
+    if (!API) return Promise.reject(new Error('This page is not connected to the Google Sheet yet: set cataloguer-api in _config.yml.'));
+    return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: fn, key: key(), payload: payload || {} }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (!j.ok) throw new Error(j.error || 'The Sheet refused the request.'); return j.result; });
+  }
+  function day(iso) {
+    if (!/^\d{4}-\d{2}-\d{2}/.test(iso || '')) return iso || '';
+    return new Date(iso.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+  }
+  function received(s) { var m = /^(\d{4}-\d{2}-\d{2}) (\d{2}):(\d{2})/.exec(s || ''); if (!m) return esc(s); var h = +m[2]; return esc(new Date(m[1] + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }) + ', ' + ((h % 12) || 12) + ':' + m[3] + (h < 12 ? ' AM' : ' PM')); }
+
+  function drawKey(name) {
+    var box = $('keybox');
+    if (key()) {
+      box.innerHTML = 'Cataloguer: <span class="who">' + esc(name || 'checking…') + '</span><button type="button" class="b2" id="kOut">Sign out</button>';
+      $('kOut').onclick = function () { localStorage.removeItem('upfiCataloguerKey'); drawKey(); load(); };
+    } else {
+      box.innerHTML = '<label for="kIn">Cataloguer key</label><input type="password" id="kIn" placeholder="Paste your key" autocomplete="off"><button type="button" class="b2" id="kUse">Use key</button>';
+      function use() { var v = $('kIn').value.trim(); if (!v) return; localStorage.setItem('upfiCataloguerKey', v); load(); }
+      $('kUse').onclick = use; $('kIn').onkeydown = function (e) { if (e.key === 'Enter') use(); };
+    }
+  }
+
+  function load() {
+    drawKey();
+    if (!key()) { $('filters').innerHTML = ''; $('detail').innerHTML = ''; $('list').innerHTML = '<p class="empty">Paste your cataloguer key above to see reading-room access requests.</p>'; return; }
+    $('list').innerHTML = '<p class="empty">Loading requests…</p>';
+    call('listAccessRequests').then(function (r) {
+      REQ = r.requests; STATUSES = r.statuses || STATUSES; drawKey(r.you); draw();
+    }).catch(function (e) { $('filters').innerHTML = ''; $('list').innerHTML = '<p class="empty msg err">' + esc(e.message) + '</p>'; });
+  }
+
+  function inFilter(r) { return FILTER === 'Open' ? ['New', 'Approved', 'Scheduled'].indexOf(r.status) > -1 : FILTER === 'Closed' ? ['Done', 'Declined'].indexOf(r.status) > -1 : r.status === FILTER; }
+  function draw() {
+    var n = function (f) { return REQ.filter(function (r) { var o = FILTER; FILTER = f; var x = inFilter(r); FILTER = o; return x; }).length; };
+    var newN = n('New'); $('newCount').hidden = !newN; $('newCount').textContent = newN;
+    $('filters').innerHTML = [['Open', 'Open'], ['New', 'New'], ['Approved', 'Approved'], ['Scheduled', 'Scheduled'], ['Closed', 'Done or declined']].map(function (f) {
+      return '<button type="button" class="b2' + (FILTER === f[0] ? ' on' : '') + '" data-f="' + f[0] + '">' + f[1] + ' (' + n(f[0]) + ')</button>';
+    }).join('') + '<input type="search" id="q" placeholder="Search name, email or periodical" value="' + esc($('q') ? $('q').value : '') + '">';
+    $('filters').querySelectorAll('button').forEach(function (b) { b.onclick = function () { FILTER = b.dataset.f; draw(); }; });
+    $('q').oninput = drawList;
+    drawList();
+  }
+  function drawList() {
+    var q = ($('q').value || '').toLowerCase().split(/\s+/).filter(Boolean);
+    var rows = REQ.filter(function (r) {
+      if (SEL === r.request_id) return true;
+      var t = [r.name, r.email, r.periodicals, r.organization, r.request_id, r.up_id_number].join(' ').toLowerCase();
+      return inFilter(r) && q.every(function (w) { return t.indexOf(w) > -1; });
+    });
+    $('list').innerHTML = rows.length ? '<table><thead><tr><th>Received</th><th>Requester</th><th>Periodicals</th><th class="hide-sm">Visit date</th><th>Status</th></tr></thead><tbody>' +
+      rows.map(function (r) {
+        var visit = r.visit_date ? day(r.visit_date) + (r.visit_time ? ', ' + r.visit_time : '') : day(r.preferred_date) + ' <small>requested</small>';
+        return '<tr data-id="' + esc(r.request_id) + '"' + (SEL === r.request_id ? ' class="sel"' : '') + '><td>' + received(r.received) + '<small>' + esc(r.request_id) + '</small></td><td><b>' + esc(r.name) + '</b><small>' + esc(r.affiliation) + '</small></td><td>' +
+          esc(r.periodicals.split('\n').slice(0, 2).join('; ')) + (r.periodicals.split('\n').length > 2 ? ' …' : '') + '</td><td class="hide-sm">' + visit + '</td><td><span class="pill p-' + esc(r.status) + '">' + esc(r.status) + '</span></td></tr>';
+      }).join('') + '</tbody></table>' : '<p class="empty">No requests here.</p>';
+    $('list').querySelectorAll('tbody tr').forEach(function (tr) { tr.onclick = function () { SEL = tr.dataset.id; history.replaceState(null, '', '#' + SEL); drawList(); }; });
+    drawDetail();
+  }
+  function drawDetail() {
+    var r = REQ.filter(function (x) { return x.request_id === SEL; })[0];
+    if (!r) { $('detail').innerHTML = ''; return; }
+    var kv = [['Request', r.request_id], ['Email', r.email ? '<a href="mailto:' + esc(r.email) + '">' + esc(r.email) + '</a>' : ''], ['Phone', esc(r.phone)], ['Affiliation', esc(r.affiliation)],
+      ['UP student or employee no.', esc(r.up_id_number)], ['School or organization', esc(r.organization)], ['Periodicals', esc(r.periodicals)], ['Purpose', esc(r.purpose)],
+      ['Requested dates', esc(day(r.preferred_date) + (r.second_date ? ', or ' + day(r.second_date) : ''))], ['Copies or scans', esc(r.copies)], ['Last handled by', esc(r.handled_by)]]
+      .filter(function (x) { return x[1]; });
+    $('detail').innerHTML = '<div class="det"><div><h4>Request from ' + esc(r.name) + '</h4><div class="kv">' + kv.map(function (x) { return '<b>' + x[0] + '</b><span>' + x[1] + '</span>'; }).join('') + '</div></div>' +
+      '<div><h4>Handle it</h4><div class="f"><label for="dStatus">Status</label><select id="dStatus">' + STATUSES.map(function (s) { return '<option' + (s === r.status ? ' selected' : '') + '>' + s + '</option>'; }).join('') + '</select></div>' +
+      '<div class="two"><div class="f"><label for="dDate">Visit date</label><input type="date" id="dDate" value="' + esc(r.visit_date || '') + '"></div><div class="f"><label for="dTime">Time</label><input type="text" id="dTime" placeholder="e.g. 10:00 AM" value="' + esc(r.visit_time) + '"></div></div>' +
+      '<div class="f"><label for="dNote">Note to requester</label><textarea id="dNote" placeholder="Included in the email, e.g. which issues are fragile or cannot be copied.">' + esc(r.note_to_requester) + '</textarea>' +
+      '<div class="hint">“Save and email requester” sends a message for the chosen status (approved, scheduled, done or declined) with this note and the reading-room details. Replies go to both UPFI inboxes.</div></div>' +
+      '<button type="button" class="b1" id="dMail">Save and email requester</button> <button type="button" class="b2" id="dSave">Save only</button><p class="msg" id="dMsg"></p>' +
+      '<div class="log">' + esc(r.log) + '</div></div></div>';
+    if (!r.visit_date && r.preferred_date) $('dDate').value = r.preferred_date;
+    function save(mail) {
+      var p = { request_id: r.request_id, status: $('dStatus').value, visit_date: $('dDate').value, visit_time: $('dTime').value.trim(), note_to_requester: $('dNote').value.trim(), email_requester: mail };
+      $('dMail').disabled = $('dSave').disabled = true; $('dMsg').className = 'msg'; $('dMsg').textContent = 'Saving…';
+      call('updateAccessRequest', p).then(function (u) {
+        REQ = REQ.map(function (x) { return x.request_id === u.request_id ? u : x; });
+        draw(); $('dMsg').className = 'msg ok'; $('dMsg').textContent = mail ? 'Saved and emailed ' + u.email + '.' : 'Saved.';
+      }).catch(function (e) { $('dMsg').className = 'msg err'; $('dMsg').textContent = e.message; $('dMail').disabled = $('dSave').disabled = false; if (/^Saved/.test(e.message)) load(); });
+    }
+    $('dMail').onclick = function () { save(true); }; $('dSave').onclick = function () { save(false); };
+    var toggle = function () { $('dMail').disabled = $('dStatus').value === 'New'; }; $('dStatus').onchange = toggle; toggle();
+  }
+  window.addEventListener('hashchange', function () { SEL = location.hash.slice(1) || null; if (REQ.length) drawList(); });
+  load();
+})();
+</script>
+</body>
+</html>

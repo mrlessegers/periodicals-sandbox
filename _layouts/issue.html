@@ -24,7 +24,8 @@ layout: page
       <dt class="col-sm-3">Articles catalogued</dt><dd class="col-sm-9">{{ page.articles | size }}</dd>
       {%- assign ck = page.checking %}{% if ck.total > 0 %}<dt class="col-sm-3">Checked</dt><dd class="col-sm-9">{% if ck.state == "yes" %}<span class="check-state yes">All {{ ck.total }} articles checked</span>{% elsif ck.state == "partly" %}<span class="check-state partly">{{ ck.checked }} of {{ ck.total }} articles checked</span>{% else %}<span class="text-muted">Not yet checked</span>{% endif %}{% if ck.by.size > 0 %} <span class="small text-muted">({{ ck.by | join: ", " | escape }}{% if ck.last != "" %}, last {{ ck.last }}{% endif %})</span>{% endif %}</dd>{% endif %}
       {%- if page.location != "" %}<dt class="col-sm-3">Shelf location</dt><dd class="col-sm-9">{{ page.location | escape }}</dd>{% endif %}
-      {%- if page.access_conditions != "" %}<dt class="col-sm-3">Access</dt><dd class="col-sm-9">{{ page.access_conditions | escape }}</dd>{% endif %}
+      <dt class="col-sm-3">Access</dt><dd class="col-sm-9">{% if page.access_conditions != "" %}{{ page.access_conditions | escape }}{% endif %}
+        <div class="issue-request"><a class="btn btn-sm btn-outline-secondary" href="{{ '/request-access.html' | relative_url }}?issue={{ page.issue_id | uri_escape }}&amp;item={{ page.title | append: ' [' | append: page.issue_id | append: ']' | url_encode }}">Request access to this issue</a></div></dd>
       {%- if page.history.size > 0 %}<dt class="col-sm-3">Indexing history</dt><dd class="col-sm-9"><ol class="history-list">
         {%- for e in page.history %}<li><time datetime="{{ e.date }}">{{ e.date_display }}</time> <span class="hist-action">{{ e.action | escape }}</span>{% if e.who != "" %} <span class="hist-who">{{ e.who | escape }}</span>{% endif %}{% if e.note != "" %} <span class="hist-note">({{ e.note | escape }})</span>{% endif %}</li>{% endfor %}
       </ol></dd>
