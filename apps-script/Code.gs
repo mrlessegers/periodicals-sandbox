@@ -1137,7 +1137,7 @@ function submitAccessRequest(p) {
   var r = {
     name: reqClean_(p.name, 120), email: reqClean_(p.email, 160).toLowerCase(), phone: reqClean_(p.phone, 40),
     affiliation: reqClean_(p.affiliation, 60), up_id_number: reqClean_(p.up_id_number, 30), organization: reqClean_(p.organization, 160),
-    periodicals: reqClean_(p.periodicals, 2000), issue_ids: reqClean_(p.issue_ids, 400), purpose: reqClean_(p.purpose, 2000),
+    periodicals: reqClean_(p.periodicals, 4000), issue_ids: reqClean_(p.issue_ids, 400), purpose: reqClean_(p.purpose, 2000),
     preferred_date: reqClean_(p.preferred_date, 10), second_date: reqClean_(p.second_date, 10), copies: reqClean_(p.copies, 10)
   };
   if (!r.name) throw new Error('Please enter your full name.');

@@ -452,3 +452,13 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
 .req-done { background: #fff; border: 1px solid $rule; border-top: 3px solid $crimson; padding: 1.3rem 1.5rem; align-self: start; }
 .issue-request { margin: .25rem 0 .1rem; font-size: .9rem; }
 @media (max-width: 900px) { .req-wrap { grid-template-columns: 1fr; } .req-side { grid-column: 1; grid-row: auto; } .req-two { grid-template-columns: 1fr; } }
+.reqlist-nav { color: #fff; background: $crimson; border-radius: 2px; padding: .35rem .7rem; margin-right: .75rem; font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; white-space: nowrap;
+    &:hover { color: #fff; background: $crimson-dark; } }
+.reqlist-count { display: inline-block; background: #fff; color: $crimson; border-radius: 9px; min-width: 1.3em; text-align: center; padding: 0 .35em; margin-left: .25rem; font-size: .78rem; }
+[data-reqlist-add].in-list { background: #e1efe2; border-color: #b9d6bd; color: #2f6b3a; cursor: default; }
+.req-list { list-style: none; padding: 0; margin: 0 0 .5rem; border: 1px solid $rule; background: #fff; border-radius: 3px;
+    li { display: flex; gap: .75rem; align-items: flex-start; padding: .55rem .8rem; border-top: 1px solid $rule; } li:first-child { border-top: 0; }
+    .t { flex: 1; } .t a { color: $ink; font-weight: 600; } .t small { display: block; color: $muted; }
+    button { border: 0; background: none; color: $crimson; font-size: .85rem; padding: 0; } }
+.req-empty { border: 1px dashed #d6ccbc; border-radius: 3px; padding: .8rem 1rem; color: $muted; font-size: .92rem; background: #fff; margin-bottom: .5rem; }
+@media (max-width: 991px) { .reqlist-nav { display: inline-block; margin: .25rem 0 .7rem; } .reqlist-nav[hidden] { display: none; } }

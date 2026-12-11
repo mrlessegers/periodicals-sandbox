@@ -3,7 +3,7 @@ title: Request access
 layout: default
 permalink: /request-access.html
 ---
-{%- comment -%} Reading-room access request. Sends to Code.gs (submitAccessRequest), which saves the request in a private sheet and emails both UPFI inboxes. Opened from the About page and from "Request access" on issue pages (?issue=<id>&item=<label>). {%- endcomment -%}
+{%- comment -%} Reading-room access request. Sends to Code.gs (submitAccessRequest), which saves the request in a private sheet and emails both UPFI inboxes. Periodicals come from the request list (assets/js/request-list.js), filled with "Add to request list" on issue and article pages. {%- endcomment -%}
 <header class="about-hero">
   <div class="container">
     <p class="kicker">Access and visits</p>
@@ -14,9 +14,12 @@ permalink: /request-access.html
 <div class="container req-wrap">
   <form id="reqForm" class="req-form" novalidate>
     <div class="req-f">
-      <label for="r_periodicals">Periodicals you want to consult <span class="rq">*</span></label>
-      <textarea id="r_periodicals" rows="3" required placeholder="Title, volume or issue number, and date, as shown in the index. One per line."></textarea>
-      <div class="req-hint" id="r_prefillNote" hidden>Filled in from the issue page you came from. Add more issues on new lines.</div>
+      <label id="r_listLabel">Periodicals you want to consult <span class="rq">*</span></label>
+      <ul class="req-list" id="r_list" aria-labelledby="r_listLabel" hidden></ul>
+      <div class="req-empty" id="r_listEmpty">Your request list is empty. Use <b>Add to request list</b> on any issue or article page while you browse, or type the periodicals below.</div>
+      <div class="req-hint" data-reqlist-note></div>
+      <label for="r_periodicals" class="mt-2" style="font-weight:600;font-size:.9rem">Other periodicals, or details for staff</label>
+      <textarea id="r_periodicals" rows="2" maxlength="1500" placeholder="Titles not in the index, or specific articles and pages. One per line."></textarea>
     </div>
     <div class="req-two">
       <div class="req-f"><label for="r_name">Full name <span class="rq">*</span></label><input id="r_name" type="text" autocomplete="name" required maxlength="120"></div>
@@ -77,9 +80,28 @@ permalink: /request-access.html
   var API = '{{ site.cataloguer-api }}';
   var UP = ['UPFI student, faculty or staff', 'Other UP System'];
   function $(id) { return document.getElementById(id); }
+  var RL = window.UPFIRequestList;
   var qs = new URLSearchParams(location.search);
-  if (qs.get('item')) { $('r_periodicals').value = qs.get('item').slice(0, 300); $('r_prefillNote').hidden = false; }
-  var issueIds = (qs.get('issue') || '').replace(/[^\w.,-]/g, '').slice(0, 200);
+  /* older links: ?issue=<id>&item=<label> add that issue to the list */
+  if (qs.get('issue') && qs.get('item') && RL) RL.add({ id: qs.get('issue').slice(0, 60), label: qs.get('item').replace(/\s*\[[^\]]*\]$/, '').slice(0, 200), url: '' });
+  function drawList() {
+    var list = RL ? RL.read() : [], ul = $('r_list');
+    ul.hidden = !list.length; $('r_listEmpty').hidden = !!list.length;
+    ul.innerHTML = '';
+    list.forEach(function (it) {
+      var li = document.createElement('li'), t = document.createElement('div'); t.className = 't';
+      var a = document.createElement(it.url ? 'a' : 'span'); if (it.url) a.href = it.url; a.textContent = it.label; t.appendChild(a);
+      (it.articles || []).forEach(function (ar) { var sm = document.createElement('small'); sm.textContent = 'Article: ' + ar; t.appendChild(sm); });
+      var rm = document.createElement('button'); rm.type = 'button'; rm.textContent = 'Remove'; rm.setAttribute('aria-label', 'Remove ' + it.label);
+      rm.onclick = function () { RL.remove(it.id); };
+      li.appendChild(t); li.appendChild(rm); ul.appendChild(li);
+    });
+  }
+  document.addEventListener('reqlist:change', drawList);
+  drawList();
+  function listText() {
+    return (RL ? RL.read() : []).map(function (it) { return it.label + ' [' + it.id + ']' + ((it.articles || []).length ? '\n   articles: ' + it.articles.join('; ') : ''); }).join('\n');
+  }
 
   /* earliest visit: two working days from today in Manila, weekends skipped */
   var manila = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Manila' }));
@@ -105,12 +127,12 @@ permalink: /request-access.html
     e.preventDefault();
     var a = aff(), c = document.querySelector('input[name=copies]:checked');
     var p = {
-      periodicals: $('r_periodicals').value.trim(), issue_ids: issueIds, name: $('r_name').value.trim(), email: $('r_email').value.trim(),
+      periodicals: [listText(), $('r_periodicals').value.trim()].filter(Boolean).join('\n'), issue_ids: (RL ? RL.read() : []).map(function (x) { return x.id; }).join(',').slice(0, 400), name: $('r_name').value.trim(), email: $('r_email').value.trim(),
       affiliation: a, up_id_number: $('r_upid').value.trim(), organization: $('r_org').value.trim(), phone: $('r_phone').value.trim(),
       purpose: $('r_purpose').value.trim(), preferred_date: $('r_date1').value, second_date: $('r_date2').value,
       copies: c ? c.value : '', consent: $('r_consent').checked, website: $('r_website').value
     };
-    var err = !p.periodicals ? 'Please list the periodicals you want to consult.' :
+    var err = !p.periodicals ? 'Add periodicals to your request list, or type them in the box.' :
       !p.name ? 'Please enter your full name.' :
       !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email) ? 'Please enter a valid email address.' :
       !a ? 'Please choose who you are.' :
@@ -129,6 +151,7 @@ permalink: /request-access.html
         if (!j.ok) throw new Error(j.error || 'The request was not accepted.');
         $('r_id').textContent = j.result.request_id; $('r_emailEcho').textContent = p.email;
         $('reqForm').hidden = true; $('reqDone').hidden = false; window.scrollTo(0, 0);
+        if (RL) RL.clear();
       })
       .catch(function (e) { msg(e.message.indexOf('Failed to fetch') > -1 ? 'Could not send the request. Check your connection and try again.' : e.message, true); $('r_send').disabled = false; });
   });
