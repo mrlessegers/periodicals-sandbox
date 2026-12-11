@@ -14,8 +14,10 @@ import build_pages
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "data" / "browse.json"
 ABSTRACT_CHARS = 400
-IMG_PREFIX = "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/"
-IMG_SUFFIX = "?raw=true"
+from make_web_images import web_prefix  # noqa: E402
+
+IMG_PREFIX = web_prefix()  # the small WebP copies in objects/web/ (see make_web_images.py)
+IMG_SUFFIX = ".webp"
 
 
 def short_img(url):
