@@ -24,6 +24,7 @@ MONTH = r"(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec|Spring|Summer|Autu
 MONTH_RE = re.compile(rf"^{MONTH}(-{MONTH})*$")
 PAGES_RE = re.compile(r"^(p\. \d+|pp\. \d+-\d+(, ?\d+(-\d+)?)*|pp\. \d+(, ?\d+(-\d+)?)+|insert .+|Web \[n\.p\.\])( \(\d+ p\))?$")
 AUTHOR_RE = re.compile(r"^[^,]+, [^,]+$")
+FILM_ONLY_RE = re.compile(r"^<em>[^<]+</em>\.?$")  # title is just an italicised film title
 FILM_RE = re.compile(r"^(?P<title>.+) \((?P<countries>[A-Z]{1,3}(/[A-Z]{1,3})*), (?P<rest>.*)\)$")
 REVIEW_NATURES = {"R", "S"}
 HEADING_FIELDS = ["biographical_heading", "corporate_name_heading", "film_description_heading",
@@ -125,6 +126,9 @@ def main():
         plain_title = re.sub(r"<[^>]+>", "", a["title"]).strip()
         if plain_title and not re.search(r"[.?!]$", plain_title):
             warnings["Title without final punctuation"].append(f"{ref}: {plain_title}")
+        # UPFI local rule on section names in titles (see README, "UPFI local rules")
+        if "S" in n1 and FILM_ONLY_RE.match(a["title"].strip()):
+            warnings["Short review titled with the film only (UPFI: 'Section name - Film title')"].append(f"{ref}: {plain_title}")
 
     by_issue = collections.defaultdict(list)
     for a in articles:
