@@ -15,7 +15,7 @@ page_range: "66"
 abstract: "\"During the week he spent in Paris and Deauville, Amitabh Bachchan who is revered in the Arab world, Russia, Central Asia as well as other Asian countries, caused a sensation even though he is still little know to the young generation in Europe. In Paris, his gentleman-actor-citizen look stunned the French guests at an opening cocktail hosted by the Indian Embassy.\""
 language: "eng"
 headings: {"films": [], "people": ["BACHCHAN, AMITABH"], "organisations": ["EMBASSY OF INDIA, FRANCE & PRINCIPALITY OF MONACO (G Generic)"], "tv": [], "subjects": ["FRANCE", "INDIA", "STAR SYSTEM", "FANS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

@@ -15,7 +15,7 @@ page_range: "6–12"
 abstract: "\"Cinema Scope: Miguel Gomes, you need no introduction to the readers of this magazine. Here you are back in Cannes with a three-part, six-hour epic inspired by the Arabian Nights. There’s general consensus among critics that it’s one of the best things here, but some people seem concerned that in today’s distribution landscape, it will be difficult to get the film seen widely, certainly not as widely as Tabu (2012). Are you losing sleep over this?\n\nMiguel Gomes: It’s Arabian Nights, it’s commercial!\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ARTHOUSE FILMS", "INDEPENDENT FILMS", "FESTIVALS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_06.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_06.webp"
 magazine: "Cinema Scope"
 magazine_slug: "cinema-scope"
 issue_id: "UPFI-TCC-PER-00059"

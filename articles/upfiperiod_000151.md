@@ -15,7 +15,7 @@ page_range: "2"
 abstract: "This year marks actors Vincent Price's fiftieth year in Hollywood. As a young Broadway star. Price turned to movie-making in 1983 and went on to become the industry's reigning crown prince of horror films. We thought it was fitting to mark the anniversary and look back on Price's prodigious body of work in the genre with this special double issue. "
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.(Jan%201989).002.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.%28Jan%201989%29.002.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00004"

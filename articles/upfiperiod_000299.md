@@ -15,7 +15,7 @@ page_range: "27, 29–30"
 abstract: "\"Art or obscenity, John McNaughton's low-budget horror film has created a sensation.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.(Mar%201990).027.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.%28Mar%201990%29.027.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00006"

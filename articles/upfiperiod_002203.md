@@ -15,7 +15,7 @@ page_range: "61–62"
 abstract: ""
 language: "eng"
 headings: {"films": [{"title": "MY BROTHER - SILK ROAD", "country": "Kyrgyzstan", "year": "2002", "director": "Marat Sarulu", "heading": "MY BROTHER - SILK ROAD (KI, Marat Sarulu, 2002)"}, {"title": "CRY WOMAN", "country": "People's Republic of China", "year": "2002", "director": "Liu Bingjian", "heading": "CRY WOMAN (CC, Liu Bingjian, 2002)"}, {"title": "BEAUTIFUL FLOWER, A", "country": "Nepal", "year": "2002", "director": "Nabin Subba", "heading": "BEAUTIFUL FLOWER, A (NP, Nabin Subba, 2002)"}], "people": ["SARULU, MARAT", "BINGJIAN, LIU", "SUBBA, NABIN"], "organisations": ["VESOUL INTERNATIONAL FILM FESTIVAL OF ASIAN CINEMA"], "tv": [], "subjects": ["FESTIVALS/VESOUL. 2003", "FRANCE", "ARTHOUSE FILMS", "AWARDS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0061-0062.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0061-0062.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

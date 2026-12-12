@@ -15,7 +15,7 @@ page_range: "12"
 abstract: "\"<em>Roxanne</em>, Stever Martin's venture into big-budget filmmaking, completed its fall shoot in and around the Canadian city of Vancouver, British Columbia, in November. The &14 million update of the Cyrano De Bergerac story co-starts Darryl Hannah in the title role. Martin play Cyano as 'C.D.', a modern-day firefighter with a prominent proboscis. Martin and director Fred Schepisi have deliberately stylize the film for a \"never-never romance\" effect.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.006.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.006.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00002"

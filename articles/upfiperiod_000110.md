@@ -15,7 +15,7 @@ page_range: "40–101"
 abstract: "\"The irresistably seedy Empire Theater sat dead-center on the main druge of my Massachusettes mill city in the '50s.\" (Rebello, 1988)"
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).040.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.040.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

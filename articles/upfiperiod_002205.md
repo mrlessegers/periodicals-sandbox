@@ -15,7 +15,7 @@ page_range: "64–65"
 abstract: "\"In the 50s, two momentous events took place in the world of Asian cinema. In 1951, Akira Kurosawa from Japan won the Grand Prix at the Venice Film Festive (and, laster, the Oscar for Best Foriegn Film) for Rashomon, and virtually introduced Asian Cinema to the West. So great was his influence, that Rashomon has enterd common parlance as a term used to denote the relative nature of truth. In 1955, Satyajit Ray from India won the 'Best Human Document' award at Cannes (and, later the Selznick Award at Venice) for Pather Panchali. Even today, after many decades, the film still remains an uplifting experience.\""
 language: "eng"
 headings: {"films": [{"title": "RASHOMON", "country": "Japan", "year": "1951", "director": "Akira Kurosawa", "heading": "RASHOMON (JA, Akira Kurosawa, 1951)"}], "people": ["KUROSAWA, AKIRA", "RAY, SATYAJIT"], "organisations": [], "tv": [], "subjects": ["JAPAN", "INDIA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0064-0065.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0064-0065.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

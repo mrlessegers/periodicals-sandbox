@@ -15,7 +15,7 @@ page_range: "19"
 abstract: "\"Screenwriter Bill Condon (<em>Strange Invaders</em>) makes his directorial debut with <em>Sister, Sister</em>, a Grand Guignol drama about strange goings-on inside a gothic mansion in the steamy South.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).019.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.019.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

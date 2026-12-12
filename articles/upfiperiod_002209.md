@@ -15,7 +15,7 @@ page_range: "66–67"
 abstract: "\"A group of Malaysian filmmakers are in the process of setting up the Malaysian Independent Film Foundation to showcase and promote new work. The primary forces behind MIFF are the producer Lina Tan (creator of a long-running, occassionally controversial TV magazine show, \"3R\", aimed at empowering young women in areas such as sexuality), and James Lee, the most prolific of the Malaysian digital-video generation. Lina Tan herself is planning to take the plunge into independent features by the end of this year. She knows the time is right to galvanise the resources available, so that MIFF can serve as a one-stop centre for researchers, programmers and the general public.\""
 language: "eng"
 headings: {"films": [], "people": ["TAN, LINA"], "organisations": ["MALAYSIAN INDEPENDENT FILM FOUNDATION"], "tv": [], "subjects": ["MALAYSIA", "INDEPENDENT DIRECTORS", "DIGITAL CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

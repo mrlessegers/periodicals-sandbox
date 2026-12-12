@@ -15,7 +15,7 @@ page_range: "60–61"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": ["UDINE FAR EAST FILM FESTIVAL"], "tv": [], "subjects": ["FESTIVALS/UDINE. 2003", "ITALY", "ARTHOUSE FILMS", "AWARDS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0060-0061.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0060-0061.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

@@ -15,7 +15,7 @@ page_range: "15, 60"
 abstract: "\"New Line tries to launch a new horror franchise on the ashes of Tope Hooper's failed sequel.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.(Jan%201990).015.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.%28Jan%201990%29.015.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00005"

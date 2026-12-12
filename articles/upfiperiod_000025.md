@@ -15,7 +15,7 @@ page_range: "6, 53"
 abstract: "\"The huge success of NIGHTMARE ON ELM STREET (1984) was a shot in the arm to the career of its director, Wes Craven, who went on to film DEADLY FRIEND, a major studio production released by Warner Bros late last year. Though Craven as absent from NIGHTMARE ON ELM STREET II (1985), he has contributed to the script of PART III, and at one time considered directing the new sequel as well.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.003.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.003.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00002"

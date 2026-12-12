@@ -15,7 +15,7 @@ page_range: "17"
 abstract: "\"Wild, stylish, bloody stuff. the kung fu equivalent of a \"Baby Cart\" film. It's a colorful Shawscope picture with lush early-Chinese restaurant decor and exterions filmed on garishly phoney studio sets (perhaps the secret aesthetic link Between Shaw and Hammer).\""
 language: "eng"
 headings: {"films": [{"title": "FIVE ELEMENT NINJA", "country": "People's Republic of China", "year": "1982", "director": "Chang Cheh", "heading": "FIVE ELEMENT NINJA (CC, Chang Cheh, 1982)"}], "people": ["CHEH, CHANG"], "organisations": [], "tv": [], "subjects": ["CHINA", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "CRIME IN FILMS", "MARTIAL ARTS FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0016-0017.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0016-0017.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

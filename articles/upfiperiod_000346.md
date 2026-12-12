@@ -15,7 +15,7 @@ page_range: "8–9"
 abstract: "\"Welcome to 2024, as rock video stylist Russel Mulcahy continues the epic saga.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00007%20Articles/CFQ.21.5.(Apr1991).008.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00007%20Articles/CFQ.21.5.%28Apr1991%29.008.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00007"

@@ -15,7 +15,7 @@ page_range: "28–29"
 abstract: "This is a film review by Atilla Dorsay of the 2002 Turkish film Distant by Nuri Bilge Ceylan."
 language: "eng"
 headings: {"films": [{"title": "DISTANT", "country": "Turkey", "year": "2002", "director": "Nuri Bilge Ceylan", "heading": "DISTANT (TU, Nuri Bilge Ceylan, 2002)"}], "people": ["CEYLAN, NURI BILGE", "ERGURSEL, AYHAN", "OZDEMIR, MUZAFFER", "TOPRAK, MEHMET EMIN", "ERKAYA, ZUHAL GENCER", "CEYLAN, NAZAN KIRMILIB EBRU", "KOC, FERIDUN", "CEYLAN, FATMA"], "organisations": ["NBC FILM"], "tv": [], "subjects": ["SLOW CINEMA", "EXISTENTIALISM AND THE CINEMA", "TURKEY", "ALIENATION IN FILMS", "PSYCHOLOGY AND THE CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0028-0029.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0028-0029.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

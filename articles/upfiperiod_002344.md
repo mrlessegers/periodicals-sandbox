@@ -15,7 +15,7 @@ page_range: "30–34"
 abstract: "\"In the decade spanning 1975 to 1985, visual artist Joseph Bernard completed more than 100 films in Super 8mm. Frustrated by a lack of funds, materials, and attention, he withdrew from filmmaking and, ultimately, public art production entirely, though he remained on the faculty at Detroit’s College for Creative Studies, retiring in 2007 as Professor Emeritus. American experimental cinema is considerably poorer for both the brevity and obscurity of his career. Happily, the latter of these issues might now be rectified thanks to the Blu-ray release of Prismatic Music, a collection of 40 of Bernard’s films.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ARTHOUSE FILMS", "INDEPENDENT FILMS", "FESTIVALS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_30.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_30.webp"
 magazine: "Cinema Scope"
 magazine_slug: "cinema-scope"
 issue_id: "UPFI-TCC-PER-00059"

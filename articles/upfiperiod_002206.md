@@ -15,7 +15,7 @@ page_range: "66"
 abstract: "\"Producers, distributors and exhibitors are under great stress after losing millions of repees at the box-office in the past three months. What with the cold spell, the rains, the World Cup Cricket and Muharram, cinemas nationwide have been put to sleep. Can the low-budget Hearless directed by Rashid Dogar with its vigorous songs brighten things up? The other recent release, Deceit, directed by Pervez Rana, is a vengence orgy and could meet (disastrous) fate of its predecessors.\""
 language: "eng"
 headings: {"films": [], "people": ["DOGAR, RASHID"], "organisations": [], "tv": [], "subjects": ["PAKISTAN", "BOX OFFICE", "DISTRIBUTION", "BUSINESS AND THE CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

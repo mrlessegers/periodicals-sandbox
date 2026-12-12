@@ -15,7 +15,7 @@ page_range: "24"
 abstract: "\"An analysis of the 50 Top Grossing films, as reported weekly by <em>Variety,</em> reveals that in the first three quarters of 1987 (39 weeks throuhg 9/30), revenue from horror, fantasy and science fictions films rose 24.1%, after a two-year fall-off, while the box-office in general rose 11.1%. Genre films captured 29.4% of the total boxoffice (compared to 40% in the early '80s).\" "
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).024.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.024.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

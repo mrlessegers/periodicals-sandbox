@@ -15,7 +15,7 @@ page_range: "32–33"
 abstract: "\"The off-the-wall comic book hgeroes comes to live-action life.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.(Mar%201990).032.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.%28Mar%201990%29.032.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00006"

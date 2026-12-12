@@ -15,7 +15,7 @@ page_range: "11, 57"
 abstract: "\"When Disney previewed its new showcase, CAPTAIN EO, on network television last autumn, it ran only a small segment of the muti-million dollar 3-D film. But in that segment appeared the seven seconds of Claymation special effects masterminded by the geniuses of invention at WIll Vinton Productions in Portland, Oregon.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.005.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.005.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00002"

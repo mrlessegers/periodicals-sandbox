@@ -15,7 +15,7 @@ page_range: "112"
 abstract: "Gore is the raison d'etre for series' nine-year longevity."
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.(Jan%201989).112.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.%28Jan%201989%29.112.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00004"

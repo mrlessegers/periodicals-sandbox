@@ -15,7 +15,7 @@ page_range: "12–13"
 abstract: "\"Following a police raid on a dope factory, undercover narc Sam Lam (the great Lo Lieh ina  guest bit) gets taken out with a Triad icepick to the brain. The cops subsequently blame Mr. Koo, elderly godfather of the powerful Hung Ling Society, forcing him to flee Hong Kong.\""
 language: "eng"
 headings: {"films": [{"title": "HONG KONG GODFATHER", "country": "Hong Kong", "year": "1900", "director": "Cheuk-Wing Ho", "heading": "HONG KONG GODFATHER (HK, Cheuk-Wing Ho, 1900)"}], "people": ["CHEUNG, ROY", "LIEH, LO", "HO, CHEUK-WING"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "CRIME FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0012-0013.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0012-0013.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

@@ -15,7 +15,7 @@ page_range: "13–15"
 abstract: "\"At one point in his new film The Pearl Button, Patricio Guzmán visits a friend’s painting studio and asks the artist to unroll one of her current projects: an immense, to-scale cutout model of Chile. The country is so long and narrow, Guzmán recalls, that it could never fit on a single poster in his elementary-school geography classes. As Guzmán examines the length of his country’s shoreline, his recollections move from the whimsical to the grim: it was a habit of Augusto Pinochet’s military dictatorship to drop its victims into the sea from helicopters, so a longer shore means a larger repository for the unclaimed dead. (Later in the film, Guzmán enlists a journalist and a writer to stage one such burial, binding a dummy to the heavy rails that Pinochet’s executioners used as weights.)\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ARTHOUSE FILMS", "INDEPENDENT FILMS", "FESTIVALS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_13.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_13.webp"
 magazine: "Cinema Scope"
 magazine_slug: "cinema-scope"
 issue_id: "UPFI-TCC-PER-00059"

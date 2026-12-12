@@ -29,8 +29,8 @@ jobs:
         run: python3 scripts/validate.py --summary "$GITHUB_STEP_SUMMARY"
       - name: Install the image library
         run: pip install --quiet Pillow
-      - name: Make small web copies of any new cover or page scans
-        run: python3 scripts/make_web_images.py
+      - name: Make small web copies of any new cover or article page scans
+        run: python3 scripts/make_web_images.py --pages
       - name: Rebuild the site data
         run: python3 scripts/build_site_data.py
       - name: Commit changes

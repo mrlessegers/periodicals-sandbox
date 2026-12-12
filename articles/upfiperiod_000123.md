@@ -15,7 +15,7 @@ page_range: "114, 122"
 abstract: "\"The proliferation of non-union film productions in Hollywood has lead to awkward work situations. <em>MASTERS OF THE UNIVERSE</em> was the kind of project that cried out for the talents of certain union personnel, particularly veteran makeup artist Michael Westmore.\" (Brunet, 1988)"
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).114.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.114.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

@@ -15,7 +15,7 @@ page_range: "19–20"
 abstract: "\"Action director Yen Kwei's (Corey Yuen) RIGHTING WRONGS impacted against this viewed like a bullet through the head. I smugly expected the film to follow routine Hong Kong crime thriller plotting. Instead, the thoughtful but relentless cruel production shoked me into respect. Its white knuckle scenario had been coupled with a large amount of violent set pieces.\""
 language: "eng"
 headings: {"films": [{"title": "STAR CHAMBER, THE", "country": "United States of America", "year": "1983", "director": "Peter  Hyams", "heading": "STAR CHAMBER, THE (US, Peter  Hyams, 1983)"}, {"title": "DEATH WISH", "country": "United States of America", "year": "1974", "director": "Michael Winner", "heading": "DEATH WISH (US, Michael Winner, 1974)"}, {"title": "MAGNUM FORCE", "country": "United States of America", "year": "1973", "director": "Ted Post", "heading": "MAGNUM FORCE (US, Ted Post, 1973)"}], "people": ["YUEN, COREY", "WINNER, MICHAEL", "POST, TED"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "CRIME IN FILMS", "MARTIAL ARTS FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0018-0019.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0018-0019.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

@@ -15,7 +15,7 @@ page_range: "64"
 abstract: "\"What am I doing here? Here in the pages of Cinema.ya, here in this festival at the end of the world where I meet Aruna Vasudev who makes me this courteous proposition which I hasten to use, perhaps to abuse, in the journal she edits. I know there is something not quite right in this expression, 'the end of the world'. The world does not have an 'end', even at the cost of displeasing Wim Wenders, one of the most talented and most sincere of the many new disciples of exoticism in the European cinema today. Wenders is talented and sincere to the same degree to which his last films have been failures; to turn them into 'successes' in the state of mind in which he finds himself in the state of affairs today would be both mediocre and disloyal.\"\n"
 language: "eng"
 headings: {"films": [], "people": ["WENDERS, WIM", "GODARD, JEAN-LUC", "TARANTINO, QUENTIN", "RESNAIS, ALAIN", "ANGELOPOULOS, THEO", "OLIVEIRA, MANOEL", "EGOYAN, ATOM", "KIAROSTAMI, ABBAS", "HOU, HSIAO-HSIEN", "KARUN, SHAJI", "CHAHINE, YOUSSEF", "WONG, KAR-WAI"], "organisations": [], "tv": [], "subjects": ["ASIAN COUNTRIES", "WORLD CINEMA", "CULTURAL DOMINANCE/FRANCE"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0064.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0064.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00048"

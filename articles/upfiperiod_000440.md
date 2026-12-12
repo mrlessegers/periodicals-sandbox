@@ -15,7 +15,7 @@ page_range: "20–22"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["HORROR FILMS", "MONSTERS IN FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Vol%2023%20with%20Watermark/Cinefantastique%20Vol%2023%20No%204%20(Dec%201992)_Page_20_Image_0001.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Vol%2023%20with%20Watermark/Cinefantastique%20Vol%2023%20No%204%20%28Dec%201992%29_Page_20_Image_0001.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00009"

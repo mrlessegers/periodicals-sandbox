@@ -15,7 +15,7 @@ page_range: "19"
 abstract: "\"During a whirldwind promotional tour late last year publicizing his new novel, <em>Weaverworld,</em> Clive Barker revealed that <em>HELLRAISER 2: HELLBOUND</em> will begin filming for New World early this year in Longdon.\" (Kimber, 1988)"
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).019.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.019.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

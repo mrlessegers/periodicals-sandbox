@@ -15,7 +15,7 @@ page_range: "15–17"
 abstract: "\"Sordid and stylish, moving and ludicrous, THE NAKED KILLER is, for me, one of the touchtones in the whole exhilirating world of the nouveau-HK cinema.\""
 language: "eng"
 headings: {"films": [{"title": "NAKED KILLER 2", "country": "Hong Kong", "year": "1993", "director": "Wai Keung Lau", "heading": "NAKED KILLER 2 (HK, Wai Keung Lau, 1993)"}, {"title": "NAKED KILLER", "country": "Hong Kong", "year": "1992", "director": "Clarence Fok", "heading": "NAKED KILLER (HK, Clarence Fok, 1992)"}, {"title": "BASIC INSTINCT", "country": "United States of America", "year": "1992", "director": "Paul Verhoeven", "heading": "BASIC INSTINCT (US, Paul Verhoeven, 1992)"}], "people": ["FOK, CLARENCE", "LAU, WAI KEUNG", "CHING, YAU SHUK"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "RAPE IN FILMS", "CRIME IN FILMS", "WOMEN IN FILMS", "MARTIAL ARTS FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0014-0015.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0014-0015.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

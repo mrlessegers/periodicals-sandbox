@@ -15,7 +15,7 @@ page_range: "26–27"
 abstract: "\"One of the delights of Japanese animation is the sheer volume of stuff out there, just waiting to be discovered. Whereas, in most other genres, there is no real unexplored territory - the chances of stumbling across an 'Evil Dead' are pretty slim - anime represents a positive Amazonia of obscure delights, nightmares, and good old-fashioned weirdness.\""
 language: "eng"
 headings: {"films": [{"title": "1+2=PARADISE", "country": "Japan", "year": "1990", "director": "Junichi Watanabe", "heading": "1+2=PARADISE (JA, Junichi Watanabe, 1990)"}], "people": ["KAMIMURA, SUMIKO (W Writer)", "YAMAGUCHI, KAPPEI", "WATANABE, JUNICHI", "HONDA, CHIEKO", "NAGAO, RIYAKO", "TOMIYAMA, TAKASHI"], "organisations": [], "tv": [], "subjects": ["JAPAN", "ANIMATED FILMS/JAPAN", "COMIC STRIPS AND THE CINEMA/JAPAN", "ANIMATION", "HUMOUR IN FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0026-0027.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0026-0027.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

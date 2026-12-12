@@ -15,7 +15,7 @@ page_range: "30"
 abstract: "An analysis of the 50 Top Grossing Films, as reported weekly by <em>Variety</em>, reveals that in the first 26 weeks of 1988 grosses from horror, fantasy, and science fiction films were down 15.5% from 1987, a year that boasted the first increase for the genre in this period since 1984."
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.(Jan%201989).030.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.%28Jan%201989%29.030.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00004"

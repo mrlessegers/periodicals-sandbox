@@ -15,7 +15,7 @@ page_range: "12"
 abstract: "\"A pre-credits prologue informs the audiece that since the events that took place in Heroic Trio, a spectacular calamity has struct the earth and nuclear war has broken out and that most of the earth has been destroyed or lays in chaos. The pre-credits sequence also informs us that a super-human being (mutated by exposure to radioactivity) has secretly built a conglomerate company that charges high prices for bootleg water that has not been taited by radioactivity.\""
 language: "eng"
 headings: {"films": [{"title": "HEROIC TRIO 2: EXECUTIONERS", "year": "1993", "heading": "HEROIC TRIO 2: EXECUTIONERS (1993)"}], "people": ["TO, JOHNNY", "TUNG, SIU CHING", "WONG, ANTHONY"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "SCIENCE-FICTION FILMS", "APOCALYPSE IN FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0012-0013.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0012-0013.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

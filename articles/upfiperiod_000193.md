@@ -15,7 +15,7 @@ page_range: "115"
 abstract: "A group of artists and authors, led by New York movie publicist Bill O'Connell, continues to protest the lack of credit given to the late Gaston Leroux. "
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.(Jan%201989).115.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.%28Jan%201989%29.115.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00004"

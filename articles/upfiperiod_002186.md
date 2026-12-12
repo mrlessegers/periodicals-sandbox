@@ -15,7 +15,7 @@ page_range: "22–24"
 abstract: "This is a film review by Shoma A. Chatterji of the 2003 Indian film Again in the Forest by Goutam Ghose."
 language: "eng"
 headings: {"films": [{"title": "AGAIN IN THE FOREST", "country": "India", "year": "2003", "director": "Goutam Ghose", "heading": "AGAIN IN THE FOREST (II, Goutam Ghose, 2003)"}, {"title": "DAYS AND NIGHTS IN THE FOREST", "country": "India", "year": "1970", "director": "Satyajit Ray", "heading": "DAYS AND NIGHTS IN THE FOREST (II, Satyajit Ray, 1970)"}, {"title": "DOLL, THE", "country": "India", "year": "1997", "director": "Goutam Ghose", "heading": "DOLL, THE (II, Goutam Ghose, 1997)"}], "people": ["GHOSE, GOUTAM", "RAY, SATYAJIT", "SUNIL, GANGOPADHYAY", "TAGORE, SHARMILA", "CHATTERJEE, SOUMITRA", "GANGULY, ROOPA", "SENGUPTA, JISHU", "MUKHOPADHYAY, SABYASACHI", "BANERJEE, MOLOY", "TABU", "CHAMPA", "CHAKRAVARTY, BIDIPTA", "BASU, KABERI", "BHANJA, SAMIT"], "organisations": ["RAINBOW - T SARKAR"], "tv": [], "subjects": ["INDIA", "SEPTEMBER 11, 2001 AND THE CINEMA", "POLITICS AND THE CINEMA", "MARRIAGE IN FILMS", "FOUND FOOTAGE, USE OF"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0022-0024.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0022-0024.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

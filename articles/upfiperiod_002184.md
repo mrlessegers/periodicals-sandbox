@@ -15,7 +15,7 @@ page_range: "12–15"
 abstract: "This article is the nature of Achnas' personal impressions of Indonesian actress Christine Hakim."
 language: "eng"
 headings: {"films": [{"title": "FIRST LOVE", "country": "Indonesia", "year": "1975", "director": "Teguh Karya", "heading": "FIRST LOVE (IO, Teguh Karya, 1975)"}, {"title": "LEAF ON A PILLOW", "country": "Indonesia", "year": "1998", "director": "Garin Nugroho", "heading": "LEAF ON A PILLOW (IO, Garin Nugroho, 1998)"}, {"title": "WHISPERING SANDS", "country": "Indonesia", "year": "2001", "director": "Nan Triveni Achnas", "heading": "WHISPERING SANDS (IO, Nan Triveni Achnas, 2001)"}, {"title": "SHARP PEBBLES", "country": "Indonesia", "year": "1984", "director": "Syumandjaya", "heading": "SHARP PEBBLES (IO, Syumandjaya, 1984)"}], "people": ["NUGROHO, GARIN", "ACHNAS, NAN TRIVENI", "RAHARDJO, SLAMET", "HAKIM, CHRISTINE", "DHIEN, TJOET NHA (G Generic)", "DJAROT, EROS", "KARYA, TEGUH", "SYUMANDJAYA"], "organisations": ["JAKARTA INSTITUTE OF THE ARTS"], "tv": [], "subjects": ["CHARACTER ACTORS", "FEMALE FILM WORKERS", "SOUTH EAST ASIAN COUNTRIES", "PRODUCERS", "POPULAR CULTURE AND THE CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0012-0015.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0012-0015.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

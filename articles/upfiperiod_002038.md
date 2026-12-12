@@ -15,7 +15,7 @@ page_range: "62"
 abstract: "\"The 24th edition of the Flanders International Film Festival in Ghent, which opened on October 7th with Wayne Wang's Chinese Box, had a reco,d attendance of over 70,000 spectators with a programme of some 150 features and 50 short films.\""
 language: "eng"
 headings: {"films": [{"title": "QUIET VILLAGE, THE", "country": "Finland", "year": "1997", "director": "Kari Vaananen", "heading": "QUIET VILLAGE, THE (FI, Kari Vaananen, 1997)"}, {"title": "AMERICAN PERFEKT", "country": "United States of America", "year": "1997", "director": "Paul Chart", "heading": "AMERICAN PERFEKT (US, Paul Chart, 1997)"}, {"title": "BRASSED OFF", "country": "United Kingdom", "year": "1996", "director": "Mark Herman", "heading": "BRASSED OFF (UK, Mark Herman, 1996)"}, {"title": "WITMAN BOYS, THE", "country": "Hungary", "year": "1997", "director": "Janosz Szasz", "heading": "WITMAN BOYS, THE (HU, Janosz Szasz, 1997)"}, {"title": "JUNK MAIL", "country": "Norway", "year": "1997", "director": "Pal Sletaune", "heading": "JUNK MAIL (NO, Pal Sletaune, 1997)"}], "people": ["VAANANEN, KARI", "CHART, PAUL", "HERMAN, MARK", "SZASZ, JANOSZ", "SLETAUNE, PAL"], "organisations": [], "tv": [], "subjects": ["ASIAN COUNTRIES", "FESTIVALS/FLANDERS INTERNATIONAL FILM FESTIVAL. 1997"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0062.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0062.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00048"

@@ -15,7 +15,7 @@ page_range: "107"
 abstract: "\"Richard Donner, the renowed director of <em>THE OMEN, SUPERMAN,</em> and <em>LADYHAWK</em> initially planned to direct <em>THE LOST BOYS</em>, but bowed out when <em>LETHAL WEAPON</em> got green light.\" (Goldman, 1988)"
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).107.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.107.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

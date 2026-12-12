@@ -10,7 +10,7 @@ shrinks it and saves it as WebP under objects/web/, mirroring the live folder na
 By default only covers (images used as an issue's cover) are made, fitted inside 600 x 850 px
 (about 50 KB each). With --pages, article page scans are made too, inside 1400 x 1400 px so the
 text stays readable (about 150 KB each). Files that already exist are skipped, so it is cheap to
-re-run; the sync Action runs it so new covers get web copies automatically.
+re-run; the sync Action runs it with --pages so new scans get web copies automatically.
 build_site_data.py then points the site at the web copy whenever one exists (see web_image()).
 
 The full-resolution masters are NOT kept here: they stay in the archive's own storage.

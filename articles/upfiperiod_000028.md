@@ -15,7 +15,7 @@ page_range: "12"
 abstract: "\"A mysterious Victorian mansion, deep in the heart of a remote forest. Secret experiments in genetics. And a most bizzarre family legacy. These are some of the elements that Jeffrey Obrow and Stephen Carpenter are using to try to terrify and entertain audiences with their science fiction thriller. THE KINDRED, which F/M Entertainment opened in January.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.006.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.006.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00002"

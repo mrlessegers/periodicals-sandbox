@@ -15,7 +15,7 @@ page_range: "68"
 abstract: "\"The Thai Film Foudation was started in 1994 by film activists as a non-profit organisation. It acts as a support group for the National Film Archive with the aim of enhancing film culture in Thailand and promoting film classics and publishes a serious film journal Nang Thai (Thai Film Quarterly) to encourage th study of film history.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": ["THAI FILM FOUDATION", "THAI FILM QUARTERLY", "THAI FILM ARCHIVE", "NATIONAL FILM ARCHIVE [THAILAND]"], "tv": [], "subjects": ["ARCHIVES & INSTITUTES, FILM"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0068.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0068.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

@@ -15,7 +15,7 @@ page_range: "17–18"
 abstract: "\"After watching so many Hong Kong films in the last couple of years, I was starting to get a little burned out on the endless stream of gun-toting gangsters. flying swordsman. hopping vampires, and lovesick ghosts. A few weeks after watching many of these films I was finding it hard to differentiate between them. Luckily, everytime my interest has started to wane, a film comes along that totally blows me away and reminds me why I started seeking out these films in the first place. VENDETTA is just such a film, a solidly directed work that will keep you glued to the screen and on the edge of your seath throughout its lean eighy-six minute running time.\""
 language: "eng"
 headings: {"films": [{"title": "VENDETTA", "country": "Hong Kong", "year": "1992", "director": "Leung Siu Hung", "heading": "VENDETTA (HK, Leung Siu Hung, 1992)"}], "people": ["HUNG, LEING SIU", "WONG, RAYMOND", "LUI, RAY", "YIP, VERONICA", "CHENG, KEN"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "CRIME FILMS", "SERIAL KILLERS IN FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0016-0017.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0016-0017.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"
