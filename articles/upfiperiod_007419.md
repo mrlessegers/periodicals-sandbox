@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Face/off."
-title_html: "Reviews - Face/off."
+title: "Reviews. Face/off."
+title_html: "Reviews. Face/off."
 permalink: "/articles/upfiperiod_007419.html"
 objectid: "upfiperiod_007419"
 article_identifier: "UPFI-TCC-PER-00114.056"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 56
 issue_total: 134
-nearby: [{"id": "upfiperiod_007416", "title": "Reviews - Chasing Amy.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007417", "title": "Reviews - Darklands.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_007418", "title": "Reviews - Excess Baggage.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007419", "title": "Reviews - Face/off.", "pages": "pp. 38-39 (2 p)", "here": true}, {"id": "upfiperiod_007420", "title": "Reviews - The gambler.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007421", "title": "Reviews - The game.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007422", "title": "Reviews - G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007418", "title": "Reviews - Excess Baggage."}
-next: {"id": "upfiperiod_007420", "title": "Reviews - The gambler."}
-citations: {"chicago": "Robin Dougherty, “Reviews - Face/off,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 38–39.", "mla": "Dougherty, Robin. “Reviews - Face/off.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 38–39.", "apa": "Dougherty, R. (1997, Nov). Reviews - Face/off. <em>Sight and Sound</em>, <em>7</em>(11), 38–39."}
+nearby: [{"id": "upfiperiod_007416", "title": "Reviews. Chasing Amy.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007417", "title": "Reviews. Darklands.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_007418", "title": "Reviews. Excess Baggage.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007419", "title": "Reviews. Face/off.", "pages": "pp. 38-39 (2 p)", "here": true}, {"id": "upfiperiod_007420", "title": "Reviews. The gambler.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007421", "title": "Reviews. The game.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007422", "title": "Reviews. G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007418", "title": "Reviews. Excess Baggage."}
+next: {"id": "upfiperiod_007420", "title": "Reviews. The gambler."}
+citations: {"chicago": "Robin Dougherty, “Reviews. Face/off,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 38–39.", "mla": "Dougherty, Robin. “Reviews. Face/off.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 38–39.", "apa": "Dougherty, R. (1997, Nov). Reviews. Face/off. <em>Sight and Sound</em>, <em>7</em>(11), 38–39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

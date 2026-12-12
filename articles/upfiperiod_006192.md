@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Retail - Dr. Who and the Daleks."
-title_html: "Retail - <em>Dr. Who and the Daleks</em>."
+title: "Retail. Dr. Who and the Daleks."
+title_html: "Retail. <em>Dr. Who and the Daleks</em>."
 permalink: "/articles/upfiperiod_006192.html"
 objectid: "upfiperiod_006192"
 article_identifier: "UPFI-TCC-PER-00103.067"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 67
 issue_total: 103
-nearby: [{"id": "upfiperiod_006189", "title": "Retail - <em>The Deer Hunter</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006190", "title": "Retail - <em>Dirty Weekend</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006191", "title": "Retail - <em>Disclosure</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006192", "title": "Retail - <em>Dr. Who and the Daleks</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006193", "title": "Retail - <em>The Elephant Man</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006194", "title": "Retail - <em>I Like it Like that.</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006195", "title": "Retail - <em>Immortal Beloved</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006191", "title": "Retail - <em>Disclosure</em>."}
-next: {"id": "upfiperiod_006193", "title": "Retail - <em>The Elephant Man</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail - <em>Dr. Who and the Daleks</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail - <em>Dr. Who and the Daleks</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 59.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail - Dr. Who and the Daleks. <em>Sight and Sound</em>, <em>6</em>(3), 59."}
+nearby: [{"id": "upfiperiod_006189", "title": "Retail. <em>The Deer Hunter</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006190", "title": "Retail. <em>Dirty Weekend</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006191", "title": "Retail. <em>Disclosure</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006192", "title": "Retail. <em>Dr. Who and the Daleks</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006193", "title": "Retail. <em>The Elephant Man</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006194", "title": "Retail. <em>I Like it Like that.</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006195", "title": "Retail. <em>Immortal Beloved</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006191", "title": "Retail. <em>Disclosure</em>."}
+next: {"id": "upfiperiod_006193", "title": "Retail. <em>The Elephant Man</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail. <em>Dr. Who and the Daleks</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail. <em>Dr. Who and the Daleks</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 59.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail. Dr. Who and the Daleks. <em>Sight and Sound</em>, <em>6</em>(3), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Boy Called Hate."
-title_html: "Video - <em>A Boy Called Hate</em>."
+title: "Video. A Boy Called Hate."
+title_html: "Video. <em>A Boy Called Hate</em>."
 permalink: "/articles/upfiperiod_006588.html"
 objectid: "upfiperiod_006588"
 article_identifier: "UPFI-TCC-PER-00106.105"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 105
 issue_total: 144
-nearby: [{"id": "upfiperiod_006585", "title": "Video - <em>Last Man Standing</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006586", "title": "Video - <em>Mary Reilly</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006587", "title": "Video - <em>The Demolitionist</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006588", "title": "Video - <em>A Boy Called Hate</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_006589", "title": "Video - <em>Les Dames du bois de Boulogne</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006590", "title": "Video - <em>Down Periscope</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006591", "title": "Video - <em>Hackers</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006587", "title": "Video - <em>The Demolitionist</em>."}
-next: {"id": "upfiperiod_006589", "title": "Video - <em>Les Dames du bois de Boulogne</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>A Boy Called Hate</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 65.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>A Boy Called Hate</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 65.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - A Boy Called Hate. <em>Sight and Sound</em>, <em>7</em>(2), 65."}
+nearby: [{"id": "upfiperiod_006585", "title": "Video. <em>Last Man Standing</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006586", "title": "Video. <em>Mary Reilly</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006587", "title": "Video. <em>The Demolitionist</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006588", "title": "Video. <em>A Boy Called Hate</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_006589", "title": "Video. <em>Les Dames du bois de Boulogne</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006590", "title": "Video. <em>Down Periscope</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006591", "title": "Video. <em>Hackers</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006587", "title": "Video. <em>The Demolitionist</em>."}
+next: {"id": "upfiperiod_006589", "title": "Video. <em>Les Dames du bois de Boulogne</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>A Boy Called Hate</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 65.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>A Boy Called Hate</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 65.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. A Boy Called Hate. <em>Sight and Sound</em>, <em>7</em>(2), 65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

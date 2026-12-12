@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Defining cinema."
-title_html: "Books - Defining cinema."
+title: "Books. Defining cinema."
+title_html: "Books. Defining cinema."
 permalink: "/articles/upfiperiod_007700.html"
 objectid: "upfiperiod_007700"
 article_identifier: "UPFI-TCC-PER-00117.016"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 16
 issue_total: 129
-nearby: [{"id": "upfiperiod_007697", "title": "Salmaan Peerzada talks to Rani Singh about real people and real bullets.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_007698", "title": "Sight and sound a-z of cinema - u : utopia.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_007699", "title": "Books - The septic isle - the British cinema book; films and British national identity: from Dickens to 'Dad's army'; liberal directions: Basil Dearden and postwar British film culture.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_007700", "title": "Books - Defining cinema.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007701", "title": "Books - Explorations in theology and film.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007702", "title": "Books - The films of Michael Powell and the archers.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007703", "title": "Books - Gilles Deleuze's time machine.", "pages": "p. 30 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007699", "title": "Books - The septic isle - the British cinema book; films and British national identity: from Dickens to 'Dad's army'; liberal directions: Basil Dearden and postwar British film culture."}
-next: {"id": "upfiperiod_007701", "title": "Books - Explorations in theology and film."}
-citations: {"chicago": "Peter Matthews, “Books - Defining cinema,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 30.", "mla": "Matthews, Peter. “Books - Defining cinema.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 30.", "apa": "Matthews, P. (1998, Feb). Books - Defining cinema. <em>Sight and Sound</em>, <em>8</em>(2), 30."}
+nearby: [{"id": "upfiperiod_007697", "title": "Salmaan Peerzada talks to Rani Singh about real people and real bullets.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_007698", "title": "Sight and sound a-z of cinema - u : utopia.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_007699", "title": "Books. The septic isle - the British cinema book; films and British national identity: from Dickens to 'Dad's army'; liberal directions: Basil Dearden and postwar British film culture.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_007700", "title": "Books. Defining cinema.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007701", "title": "Books. Explorations in theology and film.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007702", "title": "Books. The films of Michael Powell and the archers.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007703", "title": "Books. Gilles Deleuze's time machine.", "pages": "p. 30 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007699", "title": "Books. The septic isle - the British cinema book; films and British national identity: from Dickens to 'Dad's army'; liberal directions: Basil Dearden and postwar British film culture."}
+next: {"id": "upfiperiod_007701", "title": "Books. Explorations in theology and film."}
+citations: {"chicago": "Peter Matthews, “Books. Defining cinema,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 30.", "mla": "Matthews, Peter. “Books. Defining cinema.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 30.", "apa": "Matthews, P. (1998, Feb). Books. Defining cinema. <em>Sight and Sound</em>, <em>8</em>(2), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

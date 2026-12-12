@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discflix - The phantom of crestwood."
-title_html: "Discflix - The phantom of crestwood."
+title: "Discflix. The phantom of crestwood."
+title_html: "Discflix. The phantom of crestwood."
 permalink: "/articles/upfiperiod_014870.html"
 objectid: "upfiperiod_014870"
 article_identifier: "UPFI-TCC-PER-00187.009"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 9
 issue_total: 17
-nearby: [{"id": "upfiperiod_014867", "title": "Videoscan - The violent years.", "pages": "pp. 18, 20, 32 (3 p)", "here": false}, {"id": "upfiperiod_014868", "title": "Videoscan - The dummy talks.", "pages": "pp. 32 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014869", "title": "Discflix - The absent-minded professor.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014870", "title": "Discflix - The phantom of crestwood.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_014871", "title": "Discflix - Der blaue engel/the blue angel.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_014872", "title": "Prolific pragmatist the musical career of Paul Dunlap.", "pages": "pp. 36-41, 96-97 (8 p)", "here": false}, {"id": "upfiperiod_014873", "title": "The gal who knew the boys: an interview with Anita Garvin.", "pages": "pp. 42-49 (8 p)", "here": false}]
-prev: {"id": "upfiperiod_014869", "title": "Discflix - The absent-minded professor."}
-next: {"id": "upfiperiod_014871", "title": "Discflix - Der blaue engel/the blue angel."}
-citations: {"chicago": "Wesley G. Holt, “Discflix - The phantom of crestwood,” <em>Filmfax</em> no. 40 (Aug-Sept 1993): 24.", "mla": "Holt, Wesley G.. “Discflix - The phantom of crestwood.” <em>Filmfax</em>, no. 40, Aug-Sept 1993, p. 24.", "apa": "Holt, W. G. (1993, Aug-Sept). Discflix - The phantom of crestwood. <em>Filmfax</em>(40), 24."}
+nearby: [{"id": "upfiperiod_014867", "title": "Videoscan. The violent years.", "pages": "pp. 18, 20, 32 (3 p)", "here": false}, {"id": "upfiperiod_014868", "title": "Videoscan. The dummy talks.", "pages": "pp. 32 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014869", "title": "Discflix. The absent-minded professor.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014870", "title": "Discflix. The phantom of crestwood.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_014871", "title": "Discflix. Der blaue engel/the blue angel.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_014872", "title": "Prolific pragmatist the musical career of Paul Dunlap.", "pages": "pp. 36-41, 96-97 (8 p)", "here": false}, {"id": "upfiperiod_014873", "title": "The gal who knew the boys: an interview with Anita Garvin.", "pages": "pp. 42-49 (8 p)", "here": false}]
+prev: {"id": "upfiperiod_014869", "title": "Discflix. The absent-minded professor."}
+next: {"id": "upfiperiod_014871", "title": "Discflix. Der blaue engel/the blue angel."}
+citations: {"chicago": "Wesley G. Holt, “Discflix. The phantom of crestwood,” <em>Filmfax</em> no. 40 (Aug-Sept 1993): 24.", "mla": "Holt, Wesley G.. “Discflix. The phantom of crestwood.” <em>Filmfax</em>, no. 40, Aug-Sept 1993, p. 24.", "apa": "Holt, W. G. (1993, Aug-Sept). Discflix. The phantom of crestwood. <em>Filmfax</em>(40), 24."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

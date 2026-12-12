@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema."
-title_html: "Books - <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>."
+title: "Books. From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema."
+title_html: "Books. <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>."
 permalink: "/articles/upfiperiod_005899.html"
 objectid: "upfiperiod_005899"
 article_identifier: "UPFI-TCC-PER-00101.024"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 24
 issue_total: 157
-nearby: [{"id": "upfiperiod_005896", "title": "Books - <em>Engaging Characters: Fiction, Emotion, and the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005897", "title": "Books - <em>Feminisms in the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005898", "title": "Books - <em>The Film Specter: From Sign to Mind</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005899", "title": "Books - <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005900", "title": "Books - <em>Hong Kong Action Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005901", "title": "Books - <em>Incorporating Images: Films and the Rival Arts</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005902", "title": "Books - <em>The Ghost and mrs. Muir</em>.", "pages": "p. 36 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005898", "title": "Books - <em>The Film Specter: From Sign to Mind</em>."}
-next: {"id": "upfiperiod_005900", "title": "Books - <em>Hong Kong Action Cinema</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books - <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
+nearby: [{"id": "upfiperiod_005896", "title": "Books. <em>Engaging Characters: Fiction, Emotion, and the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005897", "title": "Books. <em>Feminisms in the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005898", "title": "Books. <em>The Film Specter: From Sign to Mind</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005899", "title": "Books. <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005900", "title": "Books. <em>Hong Kong Action Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005901", "title": "Books. <em>Incorporating Images: Films and the Rival Arts</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005902", "title": "Books. <em>The Ghost and mrs. Muir</em>.", "pages": "p. 36 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005898", "title": "Books. <em>The Film Specter: From Sign to Mind</em>."}
+next: {"id": "upfiperiod_005900", "title": "Books. <em>Hong Kong Action Cinema</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books. <em>From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. From the Wright Brothers to Top Gun: Aviation, Nationalism and Popular Cinema. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

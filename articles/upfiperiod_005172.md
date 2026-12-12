@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - That's Entertainment! III."
-title_html: "Reviews - That's Entertainment! III. "
+title: "Reviews. That's Entertainment! III."
+title_html: "Reviews. That's Entertainment! III."
 permalink: "/articles/upfiperiod_005172.html"
 objectid: "upfiperiod_005172"
 article_identifier: "UPFI-TCC-PER-00094.040"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 40
 issue_total: 93
-nearby: [{"id": "upfiperiod_005169", "title": "Reviews - Wes Craven's New Nightmare. ", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_005170", "title": "Reviews - Yinshi Nan Nu (Eat Drink Man Woman). ", "pages": "pp. 63-66 (2 p)", "here": false}, {"id": "upfiperiod_005171", "title": "Reviews - Dark Summer. ", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005172", "title": "Reviews - That's Entertainment! III. ", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_005173", "title": "Video - Crossing the Bridge.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005174", "title": "Video - Raging Bull.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005175", "title": "Video - The Blue Kite (Lan Fengzheng).", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005171", "title": "Reviews - Dark Summer. "}
-next: {"id": "upfiperiod_005173", "title": "Video - Crossing the Bridge."}
-citations: {"chicago": "Andy Medhurst, “Reviews - That's Entertainment! III,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 64–65.", "mla": "Medhurst, Andy. “Reviews - That's Entertainment! III.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 64–65.", "apa": "Medhurst, A. (1995, Jan). Reviews - That's Entertainment! III. <em>Sight and Sound</em>, <em>5</em>(1), 64–65."}
+nearby: [{"id": "upfiperiod_005169", "title": "Reviews. Wes Craven's New Nightmare.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_005170", "title": "Reviews. Yinshi Nan Nu (Eat Drink Man Woman).", "pages": "pp. 63-66 (2 p)", "here": false}, {"id": "upfiperiod_005171", "title": "Reviews. Dark Summer.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005172", "title": "Reviews. That's Entertainment! III.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_005173", "title": "Video. Crossing the Bridge.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005174", "title": "Video. Raging Bull.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005175", "title": "Video. The Blue Kite (Lan Fengzheng).", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005171", "title": "Reviews. Dark Summer."}
+next: {"id": "upfiperiod_005173", "title": "Video. Crossing the Bridge."}
+citations: {"chicago": "Andy Medhurst, “Reviews. That's Entertainment! III,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 64–65.", "mla": "Medhurst, Andy. “Reviews. That's Entertainment! III.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 64–65.", "apa": "Medhurst, A. (1995, Jan). Reviews. That's Entertainment! III. <em>Sight and Sound</em>, <em>5</em>(1), 64–65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

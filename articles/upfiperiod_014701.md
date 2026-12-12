@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Khartoum."
-title_html: "Software reviews - Khartoum."
+title: "Software reviews. Khartoum."
+title_html: "Software reviews. Khartoum."
 permalink: "/articles/upfiperiod_014701.html"
 objectid: "upfiperiod_014701"
 article_identifier: "UPFI-TCC-PER-00177.033"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 33
 issue_total: 37
-nearby: [{"id": "upfiperiod_014698", "title": "Software reviews - The greatest show on Earth.", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014699", "title": "Software reviews - The ten commandments 35th anniversary collector's edition.", "pages": "pp. 140-144 (5 p)", "here": false}, {"id": "upfiperiod_014700", "title": "Software reviews - The buccaneer.", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014701", "title": "Software reviews - Khartoum.", "pages": "pp. 146-148 (3 p)", "here": true}, {"id": "upfiperiod_014702", "title": "Software reviews - Solomon and Sheba.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014703", "title": "Software reviews - Those magnificent men in their flying machines.", "pages": "pp. 150-153 (4 p)", "here": false}, {"id": "upfiperiod_014704", "title": "Software reviews - Mutiny on the bounty.", "pages": "pp. 153-154 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014700", "title": "Software reviews - The buccaneer."}
-next: {"id": "upfiperiod_014702", "title": "Software reviews - Solomon and Sheba."}
-citations: {"chicago": "Gene Hurley, “Software reviews - Khartoum,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 146–148.", "mla": "Hurley, Gene. “Software reviews - Khartoum.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 146–148.", "apa": "Hurley, G. (1994, July). Software reviews - Khartoum. <em>The Perfect Vision</em>, <em>6</em>(22), 146–148."}
+nearby: [{"id": "upfiperiod_014698", "title": "Software reviews. The greatest show on Earth.", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014699", "title": "Software reviews. The ten commandments 35th anniversary collector's edition.", "pages": "pp. 140-144 (5 p)", "here": false}, {"id": "upfiperiod_014700", "title": "Software reviews. The buccaneer.", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014701", "title": "Software reviews. Khartoum.", "pages": "pp. 146-148 (3 p)", "here": true}, {"id": "upfiperiod_014702", "title": "Software reviews. Solomon and Sheba.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014703", "title": "Software reviews. Those magnificent men in their flying machines.", "pages": "pp. 150-153 (4 p)", "here": false}, {"id": "upfiperiod_014704", "title": "Software reviews. Mutiny on the bounty.", "pages": "pp. 153-154 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014700", "title": "Software reviews. The buccaneer."}
+next: {"id": "upfiperiod_014702", "title": "Software reviews. Solomon and Sheba."}
+citations: {"chicago": "Gene Hurley, “Software reviews. Khartoum,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 146–148.", "mla": "Hurley, Gene. “Software reviews. Khartoum.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 146–148.", "apa": "Hurley, G. (1994, July). Software reviews. Khartoum. <em>The Perfect Vision</em>, <em>6</em>(22), 146–148."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

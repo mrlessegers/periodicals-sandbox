@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Brassed off."
-title_html: "Video - Brassed off."
+title: "Video. Brassed off."
+title_html: "Video. Brassed off."
 permalink: "/articles/upfiperiod_007660.html"
 objectid: "upfiperiod_007660"
 article_identifier: "UPFI-TCC-PER-00116.073"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 73
 issue_total: 96
-nearby: [{"id": "upfiperiod_007657", "title": "Video - Android.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007658", "title": "Video - Batman & Robin.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007659", "title": "Video - Beavis and butt-head do America.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007660", "title": "Video - Brassed off.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007661", "title": "Video - Carousel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007662", "title": "Video - The craft.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007663", "title": "Video - Every girl should be married.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007659", "title": "Video - Beavis and butt-head do America."}
-next: {"id": "upfiperiod_007661", "title": "Video - Carousel."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Brassed off,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Brassed off.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - Brassed off. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
+nearby: [{"id": "upfiperiod_007657", "title": "Video. Android.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007658", "title": "Video. Batman & Robin.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007659", "title": "Video. Beavis and butt-head do America.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007660", "title": "Video. Brassed off.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007661", "title": "Video. Carousel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007662", "title": "Video. The craft.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007663", "title": "Video. Every girl should be married.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007659", "title": "Video. Beavis and butt-head do America."}
+next: {"id": "upfiperiod_007661", "title": "Video. Carousel."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Brassed off,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Brassed off.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. Brassed off. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

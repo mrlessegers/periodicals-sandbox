@@ -26,9 +26,9 @@ issue_year: "2003"
 link_external: ""
 position: 6
 issue_total: 64
-nearby: [{"id": "upfiperiod_009338", "title": "Opening Shots - Surreality TV.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009339", "title": "Opening Shots - News from France.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009340", "title": "Opening Shots - Police Blotter. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009341", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009342", "title": "Opening Shots - The Fast Runner.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009343", "title": "Opening Shots - I am Ironman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009344", "title": "Opening Shots - Short Ends.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009340", "title": "Opening Shots - Police Blotter. "}
-next: {"id": "upfiperiod_009342", "title": "Opening Shots - The Fast Runner."}
+nearby: [{"id": "upfiperiod_009338", "title": "Opening Shots. Surreality TV.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009339", "title": "Opening Shots. News from France.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009340", "title": "Opening Shots. Police Blotter.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009341", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009342", "title": "Opening Shots. The Fast Runner.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009343", "title": "Opening Shots. I am Ironman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009344", "title": "Opening Shots. Short Ends.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009340", "title": "Opening Shots. Police Blotter."}
+next: {"id": "upfiperiod_009342", "title": "Opening Shots. The Fast Runner."}
 citations: {"chicago": "Vincent Gallo, “Chatterbox,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 6.", "mla": "Gallo, Vincent. “Chatterbox.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 6.", "apa": "Gallo, V. (2003, July-Aug). Chatterbox. <em>Film Comment</em>, <em>39</em>(4), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

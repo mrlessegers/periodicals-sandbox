@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Crazy Love."
-title_html: "Video - <em>Crazy Love</em>."
+title: "Video. Crazy Love."
+title_html: "Video. <em>Crazy Love</em>."
 permalink: "/articles/upfiperiod_003913.html"
 objectid: "upfiperiod_003913"
 article_identifier: "UPFI-TCC-PER-00083.079"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 79
 issue_total: 143
-nearby: [{"id": "upfiperiod_003910", "title": "Video - <em>City of Joy</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003911", "title": "Video - <em>Come on, George!</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003912", "title": "Video - <em>The Cowboy and the Lady</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003913", "title": "Video - <em>Crazy Love</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003914", "title": "Video - <em>The Cutting Edge</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003915", "title": "Video - <em>Damage</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003916", "title": "Video - <em>Death Becomes Her</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003912", "title": "Video - <em>The Cowboy and the Lady</em>."}
-next: {"id": "upfiperiod_003914", "title": "Video - <em>The Cutting Edge</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Crazy Love</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Dean, Peter. “Video - <em>Crazy Love</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Dean, P. (1993, Dec). Video - Crazy Love. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
+nearby: [{"id": "upfiperiod_003910", "title": "Video. <em>City of Joy</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003911", "title": "Video. <em>Come on, George!</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003912", "title": "Video. <em>The Cowboy and the Lady</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003913", "title": "Video. <em>Crazy Love</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003914", "title": "Video. <em>The Cutting Edge</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003915", "title": "Video. <em>Damage</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003916", "title": "Video. <em>Death Becomes Her</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003912", "title": "Video. <em>The Cowboy and the Lady</em>."}
+next: {"id": "upfiperiod_003914", "title": "Video. <em>The Cutting Edge</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Crazy Love</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Dean, Peter. “Video. <em>Crazy Love</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Dean, P. (1993, Dec). Video. Crazy Love. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

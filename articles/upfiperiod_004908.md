@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sadisterotica (Rote Lippen)."
-title_html: "Video - <em>Sadisterotica (Rote Lippen)</em>."
+title: "Video. Sadisterotica (Rote Lippen)."
+title_html: "Video. <em>Sadisterotica (Rote Lippen)</em>."
 permalink: "/articles/upfiperiod_004908.html"
 objectid: "upfiperiod_004908"
 article_identifier: "UPFI-TCC-PER-00091.111"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 111
 issue_total: 111
-nearby: [{"id": "upfiperiod_004905", "title": "Video - <em>The Big Clubs</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004906", "title": "Video - <em>The Judge and the Assassin (Le Juge et l'assassin)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004907", "title": "Video - <em>Kiss Me Monster (Besame monstrue)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004908", "title": "Video - <em>Sadisterotica (Rote Lippen)</em>.", "pages": "p. 63 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_004907", "title": "Video - <em>Kiss Me Monster (Besame monstrue)</em>."}
+nearby: [{"id": "upfiperiod_004905", "title": "Video. <em>The Big Clubs</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004906", "title": "Video. <em>The Judge and the Assassin (Le Juge et l'assassin)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004907", "title": "Video. <em>Kiss Me Monster (Besame monstrue)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004908", "title": "Video. <em>Sadisterotica (Rote Lippen)</em>.", "pages": "p. 63 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_004907", "title": "Video. <em>Kiss Me Monster (Besame monstrue)</em>."}
 next: null
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Sadisterotica (Rote Lippen)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Sadisterotica (Rote Lippen)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Sadisterotica (Rote Lippen). <em>Sight and Sound</em>, <em>4</em>(9), 63."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Sadisterotica (Rote Lippen)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Sadisterotica (Rote Lippen)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Sadisterotica (Rote Lippen). <em>Sight and Sound</em>, <em>4</em>(9), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

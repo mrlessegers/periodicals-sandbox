@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editor's letter - found in translation."
-title_html: "Editor's letter - found in translation."
+title: "Editor's letter. found in translation."
+title_html: "Editor's letter. found in translation."
 permalink: "/articles/upfiperiod_009401.html"
 objectid: "upfiperiod_009401"
 article_identifier: "UPFI-TCC-PER-00140.001"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 1
 issue_total: 51
-nearby: [{"id": "upfiperiod_009401", "title": "Editor's letter - found in translation.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_009402", "title": "Readers' poll - top 20 films of 2003.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_009403", "title": "Opening shots - D-Day approaches. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009404", "title": "Opening shots - so long, Dr. Pluggy.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009401", "title": "Editor's letter. found in translation.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_009402", "title": "Readers' poll - top 20 films of 2003.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_009403", "title": "Opening shots. D-Day approaches.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009404", "title": "Opening shots. so long, Dr. Pluggy.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_009402", "title": "Readers' poll - top 20 films of 2003."}
-citations: {"chicago": "Gavin Smith, “Editor's letter - found in translation,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 2.", "mla": "Smith, Gavin. “Editor's letter - found in translation.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 2.", "apa": "Smith, G. (2004, Mar-Apr). Editor's letter - found in translation. <em>Film Comment</em>, <em>40</em>(2), 2."}
+citations: {"chicago": "Gavin Smith, “Editor's letter. found in translation,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 2.", "mla": "Smith, Gavin. “Editor's letter. found in translation.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 2.", "apa": "Smith, G. (2004, Mar-Apr). Editor's letter. found in translation. <em>Film Comment</em>, <em>40</em>(2), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1996"
 link_external: ""
 position: 1
 issue_total: 51
-nearby: [{"id": "upfiperiod_011691", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011692", "title": "Watchdog news - disque of the red death - incomplete!", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011693", "title": "Watchdog news - Franco with a bullet.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_011694", "title": "Watchdog news - Jacky Cheung on the double.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011691", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011692", "title": "Watchdog news. disque of the red death - incomplete!", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011693", "title": "Watchdog news. Franco with a bullet.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_011694", "title": "Watchdog news. Jacky Cheung on the double.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_011692", "title": "Watchdog news - disque of the red death - incomplete!"}
+next: {"id": "upfiperiod_011692", "title": "Watchdog news. disque of the red death - incomplete!"}
 citations: {"chicago": "Tim Lucas, “The watchdog barks,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 3.", "mla": "Lucas, Tim. “The watchdog barks.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 3.", "apa": "Lucas, T. (1996, Mar-Apr). The watchdog barks. <em>Video Watchdog</em>, <em>1</em>(32), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

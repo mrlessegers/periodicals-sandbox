@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial notes - 1994 summer consumer electronics show."
-title_html: "Editorial notes - 1994 summer consumer electronics show."
+title: "Editorial notes. 1994 summer consumer electronics show."
+title_html: "Editorial notes. 1994 summer consumer electronics show."
 permalink: "/articles/upfiperiod_014706.html"
 objectid: "upfiperiod_014706"
 article_identifier: "UPFI-TCC-PER-00178.001"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 36
-nearby: [{"id": "upfiperiod_014706", "title": "Editorial notes - 1994 summer consumer electronics show.", "pages": "pp. 4-6 (3 p)", "here": true}, {"id": "upfiperiod_014707", "title": "Editorial notes - SDDS resurgent - Sony sens ina ringer.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014708", "title": "Editorial notes - HDTV from the cinematographers' perspective.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_014709", "title": "Editorial notes - Say no to mondo video.", "pages": "p. 7 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014706", "title": "Editorial notes. 1994 summer consumer electronics show.", "pages": "pp. 4-6 (3 p)", "here": true}, {"id": "upfiperiod_014707", "title": "Editorial notes. SDDS resurgent - Sony sens ina ringer.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014708", "title": "Editorial notes. HDTV from the cinematographers' perspective.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_014709", "title": "Editorial notes. Say no to mondo video.", "pages": "p. 7 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014707", "title": "Editorial notes - SDDS resurgent - Sony sens ina ringer."}
-citations: {"chicago": "Jim Millick, “Editorial notes - 1994 summer consumer electronics show,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 4–6.", "mla": "Millick, Jim. “Editorial notes - 1994 summer consumer electronics show.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 4–6.", "apa": "Millick, J. (1994, Oct). Editorial notes - 1994 summer consumer electronics show. <em>The Perfect Vision</em>, <em>6</em>(23), 4–6."}
+next: {"id": "upfiperiod_014707", "title": "Editorial notes. SDDS resurgent - Sony sens ina ringer."}
+citations: {"chicago": "Jim Millick, “Editorial notes. 1994 summer consumer electronics show,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 4–6.", "mla": "Millick, Jim. “Editorial notes. 1994 summer consumer electronics show.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 4–6.", "apa": "Millick, J. (1994, Oct). Editorial notes. 1994 summer consumer electronics show. <em>The Perfect Vision</em>, <em>6</em>(23), 4–6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

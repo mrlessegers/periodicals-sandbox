@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Charlie Chaplin: Intimate Close-Ups by Georgia Hale."
-title_html: "Books - <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>."
+title: "Books. Charlie Chaplin: Intimate Close-Ups by Georgia Hale."
+title_html: "Books. <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>."
 permalink: "/articles/upfiperiod_005937.html"
 objectid: "upfiperiod_005937"
 article_identifier: "UPFI-TCC-PER-00101.062"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 62
 issue_total: 157
-nearby: [{"id": "upfiperiod_005934", "title": "Books - <em>Television Research: A Directory of Conceptual Categories, Topic Suggestions and Selected Sources</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005935", "title": "Books - <em>What Are you Looking At?: Queer Sex, Style and Cinema</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005936", "title": "Books - <em>Bette: An Intimate Biography of Bette Midler</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005937", "title": "Books - <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_005938", "title": "Books - <em>De Niro</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005939", "title": "Books - <em>Eddie Cantor: A Life in Show Business</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005940", "title": "Books - <em>Fellini on Fellini</em>.", "pages": "p. 38 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005936", "title": "Books - <em>Bette: An Intimate Biography of Bette Midler</em>."}
-next: {"id": "upfiperiod_005938", "title": "Books - <em>De Niro</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 38.", "mla": "Christie, Ian, et al. “Books - <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 38.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Charlie Chaplin: Intimate Close-Ups by Georgia Hale. <em>Sight and Sound</em>, <em>5</em>(11), 38."}
+nearby: [{"id": "upfiperiod_005934", "title": "Books. <em>Television Research: A Directory of Conceptual Categories, Topic Suggestions and Selected Sources</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005935", "title": "Books. <em>What Are you Looking At?: Queer Sex, Style and Cinema</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005936", "title": "Books. <em>Bette: An Intimate Biography of Bette Midler</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005937", "title": "Books. <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_005938", "title": "Books. <em>De Niro</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005939", "title": "Books. <em>Eddie Cantor: A Life in Show Business</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005940", "title": "Books. <em>Fellini on Fellini</em>.", "pages": "p. 38 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005936", "title": "Books. <em>Bette: An Intimate Biography of Bette Midler</em>."}
+next: {"id": "upfiperiod_005938", "title": "Books. <em>De Niro</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 38.", "mla": "Christie, Ian, et al. “Books. <em>Charlie Chaplin: Intimate Close-Ups by Georgia Hale</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 38.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Charlie Chaplin: Intimate Close-Ups by Georgia Hale. <em>Sight and Sound</em>, <em>5</em>(11), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - The Wild Blue Yonder."
-title_html: "Short Takes - The Wild Blue Yonder."
+title: "Short Takes. The Wild Blue Yonder."
+title_html: "Short Takes. The Wild Blue Yonder."
 permalink: "/articles/upfiperiod_002530.html"
 objectid: "upfiperiod_002530"
 article_identifier: "UPFI-TCC-PER-00064.056"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 56
 issue_total: 56
-nearby: [{"id": "upfiperiod_002527", "title": "Short Takes - Home Front.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002528", "title": "Short Takes - Investigation of a Flame.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002529", "title": "Short Takes - Iran: A Cinematographic Revolution.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002530", "title": "Short Takes - The Wild Blue Yonder.", "pages": "p. 104 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_002529", "title": "Short Takes - Iran: A Cinematographic Revolution."}
+nearby: [{"id": "upfiperiod_002527", "title": "Short Takes. Home Front.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002528", "title": "Short Takes. Investigation of a Flame.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002529", "title": "Short Takes. Iran: A Cinematographic Revolution.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002530", "title": "Short Takes. The Wild Blue Yonder.", "pages": "p. 104 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_002529", "title": "Short Takes. Iran: A Cinematographic Revolution."}
 next: null
-citations: {"chicago": "Chris Long, “Short Takes - The Wild Blue Yonder,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 104.", "mla": "Long, Chris. “Short Takes - The Wild Blue Yonder.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 104.", "apa": "Long, C. (2007, Summer). Short Takes - The Wild Blue Yonder. <em>Cineaste</em>, <em>32</em>(3), 104."}
+citations: {"chicago": "Chris Long, “Short Takes. The Wild Blue Yonder,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 104.", "mla": "Long, Chris. “Short Takes. The Wild Blue Yonder.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 104.", "apa": "Long, C. (2007, Summer). Short Takes. The Wild Blue Yonder. <em>Cineaste</em>, <em>32</em>(3), 104."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

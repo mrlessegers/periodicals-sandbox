@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Last Action Hero."
-title_html: "Video - <em>Last Action Hero</em>."
+title: "Video. Last Action Hero."
+title_html: "Video. <em>Last Action Hero</em>."
 permalink: "/articles/upfiperiod_004999.html"
 objectid: "upfiperiod_004999"
 article_identifier: "UPFI-TCC-PER-00092.090"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 90
 issue_total: 112
-nearby: [{"id": "upfiperiod_004996", "title": "Video - <em>In the Line of Fire</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004997", "title": "Video - <em>L'Innocente (The Innocent)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004998", "title": "Video - <em>Jennifer 8</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004999", "title": "Video - <em>Last Action Hero</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005000", "title": "Video - <em>Luck, Trust, & Ketchup: Robert Altman in Carver Country</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005001", "title": "Video - <em>La Marge</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005002", "title": "Video - <em>Monique</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004998", "title": "Video - <em>Jennifer 8</em>."}
-next: {"id": "upfiperiod_005000", "title": "Video - <em>Luck, Trust, & Ketchup: Robert Altman in Carver Country</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Last Action Hero</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Last Action Hero</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Last Action Hero. <em>Sight and Sound</em>, <em>4</em>(10), 62."}
+nearby: [{"id": "upfiperiod_004996", "title": "Video. <em>In the Line of Fire</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004997", "title": "Video. <em>L'Innocente (The Innocent)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004998", "title": "Video. <em>Jennifer 8</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004999", "title": "Video. <em>Last Action Hero</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005000", "title": "Video. <em>Luck, Trust, & Ketchup: Robert Altman in Carver Country</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005001", "title": "Video. <em>La Marge</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005002", "title": "Video. <em>Monique</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004998", "title": "Video. <em>Jennifer 8</em>."}
+next: {"id": "upfiperiod_005000", "title": "Video. <em>Luck, Trust, & Ketchup: Robert Altman in Carver Country</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Last Action Hero</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Last Action Hero</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Last Action Hero. <em>Sight and Sound</em>, <em>4</em>(10), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

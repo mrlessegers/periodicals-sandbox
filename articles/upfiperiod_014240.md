@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Opportunities in Films."
-title_html: "The Bookshelf - <em>Opportunities in Films</em>."
+title: "The Bookshelf. Opportunities in Films."
+title_html: "The Bookshelf. <em>Opportunities in Films</em>."
 permalink: "/articles/upfiperiod_014240.html"
 objectid: "upfiperiod_014240"
 article_identifier: "UPFI-TCC-PER-00294.020"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 20
 issue_total: 31
-nearby: [{"id": "upfiperiod_014237", "title": "The Bookshelf - <em>On Screen Directing</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014238", "title": "The Bookshelf - <em>Film Directors</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014239", "title": "The Bookshelf - <em>L. A. 411</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014240", "title": "The Bookshelf - <em>Opportunities in Films</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_014241", "title": "Filming Lillian Gish", "pages": "pp. 42-46 (5 p)", "here": false}, {"id": "upfiperiod_014242", "title": "Arts Express", "pages": "pp. 47-51 (5 p)", "here": false}, {"id": "upfiperiod_014243", "title": "The A-Team Behind the A-Team", "pages": "pp. 52-56 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014239", "title": "The Bookshelf - <em>L. A. 411</em>."}
+nearby: [{"id": "upfiperiod_014237", "title": "The Bookshelf. <em>On Screen Directing</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014238", "title": "The Bookshelf. <em>Film Directors</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014239", "title": "The Bookshelf. <em>L. A. 411</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014240", "title": "The Bookshelf. <em>Opportunities in Films</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_014241", "title": "Filming Lillian Gish", "pages": "pp. 42-46 (5 p)", "here": false}, {"id": "upfiperiod_014242", "title": "Arts Express", "pages": "pp. 47-51 (5 p)", "here": false}, {"id": "upfiperiod_014243", "title": "The A-Team Behind the A-Team", "pages": "pp. 52-56 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014239", "title": "The Bookshelf. <em>L. A. 411</em>."}
 next: {"id": "upfiperiod_014241", "title": "Filming Lillian Gish"}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Opportunities in Films</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 34.", "mla": "George, George L.. “The Bookshelf - <em>Opportunities in Films</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 34.", "apa": "George, G. L. (1984, June). The Bookshelf - Opportunities in Films. <em>American Cinematographer</em>, <em>65</em>(6), 34."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Opportunities in Films</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 34.", "mla": "George, George L.. “The Bookshelf. <em>Opportunities in Films</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 34.", "apa": "George, G. L. (1984, June). The Bookshelf. Opportunities in Films. <em>American Cinematographer</em>, <em>65</em>(6), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

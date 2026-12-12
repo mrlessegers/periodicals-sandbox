@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Asylum."
-title_html: "Video - Asylum."
+title: "Video. Asylum."
+title_html: "Video. Asylum."
 permalink: "/articles/upfiperiod_007456.html"
 objectid: "upfiperiod_007456"
 article_identifier: "UPFI-TCC-PER-00114.093"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 93
 issue_total: 134
-nearby: [{"id": "upfiperiod_007453", "title": "Video - Set it off.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007454", "title": "Video - Trojan Eddie.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007455", "title": "Video - Turbulence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007456", "title": "Video - Asylum.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007457", "title": "Video - Back in business.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007458", "title": "Video - Buried alive II.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007459", "title": "Video - Executive target.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007455", "title": "Video - Turbulence."}
-next: {"id": "upfiperiod_007457", "title": "Video - Back in business."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Asylum,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Asylum.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - Asylum. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
+nearby: [{"id": "upfiperiod_007453", "title": "Video. Set it off.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007454", "title": "Video. Trojan Eddie.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007455", "title": "Video. Turbulence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007456", "title": "Video. Asylum.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007457", "title": "Video. Back in business.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007458", "title": "Video. Buried alive II.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007459", "title": "Video. Executive target.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007455", "title": "Video. Turbulence."}
+next: {"id": "upfiperiod_007457", "title": "Video. Back in business."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Asylum,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Asylum.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. Asylum. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

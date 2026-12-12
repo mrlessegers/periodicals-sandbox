@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Rethinking Balkan Cinema."
-title_html: "Editorial - Rethinking Balkan Cinema."
+title: "Editorial. Rethinking Balkan Cinema."
+title_html: "Editorial. Rethinking Balkan Cinema."
 permalink: "/articles/upfiperiod_002475.html"
 objectid: "upfiperiod_002475"
 article_identifier: "UPFI-TCC-PER-00064.001"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 1
 issue_total: 56
-nearby: [{"id": "upfiperiod_002475", "title": "Editorial - Rethinking Balkan Cinema.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002476", "title": "A Night at the Movies: From Art House to \"Microcinema.\"", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_002477", "title": "\"Touchy Subjects\": Amir Muhammad's Films on Race and Power in Malaysia.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_002478", "title": "Politics and Pomeloes: An Interview with Amir Muhammad.", "pages": "pp. 11-13 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002475", "title": "Editorial. Rethinking Balkan Cinema.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002476", "title": "A Night at the Movies: From Art House to \"Microcinema.\"", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_002477", "title": "\"Touchy Subjects\": Amir Muhammad's Films on Race and Power in Malaysia.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_002478", "title": "Politics and Pomeloes: An Interview with Amir Muhammad.", "pages": "pp. 11-13 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_002476", "title": "A Night at the Movies: From Art House to \"Microcinema.\""}
-citations: {"chicago": "The Editors, “Editorial - Rethinking Balkan Cinema,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 1.", "mla": "The Editors. “Editorial - Rethinking Balkan Cinema.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 1.", "apa": "The Editors (2007, Summer). Editorial - Rethinking Balkan Cinema. <em>Cineaste</em>, <em>32</em>(3), 1."}
+citations: {"chicago": "The Editors, “Editorial. Rethinking Balkan Cinema,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 1.", "mla": "The Editors. “Editorial. Rethinking Balkan Cinema.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 1.", "apa": "The Editors (2007, Summer). Editorial. Rethinking Balkan Cinema. <em>Cineaste</em>, <em>32</em>(3), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

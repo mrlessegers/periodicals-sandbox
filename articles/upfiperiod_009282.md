@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Hurrell's Hollywood Portraits: The Chapman Collection."
-title_html: "Books - Hurrell's Hollywood Portraits: The Chapman Collection. "
+title: "Books. Hurrell's Hollywood Portraits: The Chapman Collection."
+title_html: "Books. Hurrell's Hollywood Portraits: The Chapman Collection."
 permalink: "/articles/upfiperiod_009282.html"
 objectid: "upfiperiod_009282"
 article_identifier: "UPFI-TCC-PER-00136.017"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 17
 issue_total: 19
-nearby: [{"id": "upfiperiod_009279", "title": "Plagiarizing the Plagiarist: Godard Meets the Situationists .", "pages": "pp. 66-69 (4 p)", "here": false}, {"id": "upfiperiod_009280", "title": "Enigma Variations.", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_009281", "title": "Books - The Next Tycoon.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009282", "title": "Books - Hurrell's Hollywood Portraits: The Chapman Collection. ", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_009283", "title": "Books - Film School Confidential: The Insider's Guide to Film Schools. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009284", "title": "Ribbon of Cinema: Moebius.", "pages": "pp. 79-80 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009281", "title": "Books - The Next Tycoon."}
-next: {"id": "upfiperiod_009283", "title": "Books - Film School Confidential: The Insider's Guide to Film Schools. "}
-citations: {"chicago": "Kathleen Murphy, “Books - Hurrell's Hollywood Portraits: The Chapman Collection,” <em>Film Comment</em> 33, no. 6 (Nov-Dec 1997): 76–77.", "mla": "Murphy, Kathleen. “Books - Hurrell's Hollywood Portraits: The Chapman Collection.” <em>Film Comment</em>, vol. 33, no. 6, Nov-Dec 1997, pp. 76–77.", "apa": "Murphy, K. (1997, Nov-Dec). Books - Hurrell's Hollywood Portraits: The Chapman Collection. <em>Film Comment</em>, <em>33</em>(6), 76–77."}
+nearby: [{"id": "upfiperiod_009279", "title": "Plagiarizing the Plagiarist: Godard Meets the Situationists .", "pages": "pp. 66-69 (4 p)", "here": false}, {"id": "upfiperiod_009280", "title": "Enigma Variations.", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_009281", "title": "Books. The Next Tycoon.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009282", "title": "Books. Hurrell's Hollywood Portraits: The Chapman Collection.", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_009283", "title": "Books. Film School Confidential: The Insider's Guide to Film Schools.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009284", "title": "Ribbon of Cinema: Moebius.", "pages": "pp. 79-80 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009281", "title": "Books. The Next Tycoon."}
+next: {"id": "upfiperiod_009283", "title": "Books. Film School Confidential: The Insider's Guide to Film Schools."}
+citations: {"chicago": "Kathleen Murphy, “Books. Hurrell's Hollywood Portraits: The Chapman Collection,” <em>Film Comment</em> 33, no. 6 (Nov-Dec 1997): 76–77.", "mla": "Murphy, Kathleen. “Books. Hurrell's Hollywood Portraits: The Chapman Collection.” <em>Film Comment</em>, vol. 33, no. 6, Nov-Dec 1997, pp. 76–77.", "apa": "Murphy, K. (1997, Nov-Dec). Books. Hurrell's Hollywood Portraits: The Chapman Collection. <em>Film Comment</em>, <em>33</em>(6), 76–77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Deathgrip."
-title_html: "Nightmare Library - <em>Deathgrip</em>."
+title: "Nightmare Library. Deathgrip."
+title_html: "Nightmare Library. <em>Deathgrip</em>."
 permalink: "/articles/upfiperiod_013375.html"
 objectid: "upfiperiod_013375"
 article_identifier: "UPFI-TCC-PER-00254.016"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 16
 issue_total: 19
-nearby: [{"id": "upfiperiod_013372", "title": "Fear in the Making", "pages": "pp. 50-53 (4 p)", "here": false}, {"id": "upfiperiod_013373", "title": "Raving & Drooling: Guess Who Has a Star on Hollywood Boulevard?", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_013374", "title": "Nightmare Library - <em>The Count of Eleven</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_013375", "title": "Nightmare Library - <em>Deathgrip</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_013376", "title": "Nightmare Library - <em>Hideaway</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_013377", "title": "Nightmare Library - <em>The Films of Freddie Francis</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_013378", "title": "Nightmare Library - <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013374", "title": "Nightmare Library - <em>The Count of Eleven</em>."}
-next: {"id": "upfiperiod_013376", "title": "Nightmare Library - <em>Hideaway</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>Deathgrip</em>,” <em>Fangoria</em> no. 114 (July 1992): 58.", "mla": "Marotta, Linda. “Nightmare Library - <em>Deathgrip</em>.” <em>Fangoria</em>, no. 114, July 1992, p. 58.", "apa": "Marotta, L. (1992, July). Nightmare Library - Deathgrip. <em>Fangoria</em>(114), 58."}
+nearby: [{"id": "upfiperiod_013372", "title": "Fear in the Making", "pages": "pp. 50-53 (4 p)", "here": false}, {"id": "upfiperiod_013373", "title": "Raving & Drooling: Guess Who Has a Star on Hollywood Boulevard?", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_013374", "title": "Nightmare Library. <em>The Count of Eleven</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_013375", "title": "Nightmare Library. <em>Deathgrip</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_013376", "title": "Nightmare Library. <em>Hideaway</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_013377", "title": "Nightmare Library. <em>The Films of Freddie Francis</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_013378", "title": "Nightmare Library. <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013374", "title": "Nightmare Library. <em>The Count of Eleven</em>."}
+next: {"id": "upfiperiod_013376", "title": "Nightmare Library. <em>Hideaway</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>Deathgrip</em>,” <em>Fangoria</em> no. 114 (July 1992): 58.", "mla": "Marotta, Linda. “Nightmare Library. <em>Deathgrip</em>.” <em>Fangoria</em>, no. 114, July 1992, p. 58.", "apa": "Marotta, L. (1992, July). Nightmare Library. Deathgrip. <em>Fangoria</em>(114), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fellini's Roma (Roma)."
-title_html: "Video - <em>Fellini's Roma (Roma)</em>."
+title: "Video. Fellini's Roma (Roma)."
+title_html: "Video. <em>Fellini's Roma (Roma)</em>."
 permalink: "/articles/upfiperiod_005060.html"
 objectid: "upfiperiod_005060"
 article_identifier: "UPFI-TCC-PER-00093.038"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 38
 issue_total: 109
-nearby: [{"id": "upfiperiod_005057", "title": "Reviews - <em>The Black Cat</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005058", "title": "Reviews - <em>Der schonste Busen der Welt (The Most Beautiful Breasts in the World)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005059", "title": "Reviews - <em>Super Grass</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005060", "title": "Video - <em>Fellini's Roma (Roma)</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005061", "title": "Video - <em>Dersu Uzala</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005062", "title": "Video - <em>Bicycle Thieves (Ladri di biciclette)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005063", "title": "Video - <em>Highway Patrolman (El Patrullero)</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005059", "title": "Reviews - <em>Super Grass</em>."}
-next: {"id": "upfiperiod_005061", "title": "Video - <em>Dersu Uzala</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Fellini's Roma (Roma)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Fellini's Roma (Roma)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Fellini's Roma (Roma). <em>Sight and Sound</em>, <em>4</em>(12), 58."}
+nearby: [{"id": "upfiperiod_005057", "title": "Reviews. <em>The Black Cat</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005058", "title": "Reviews. <em>Der schonste Busen der Welt (The Most Beautiful Breasts in the World)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005059", "title": "Reviews. <em>Super Grass</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005060", "title": "Video. <em>Fellini's Roma (Roma)</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005061", "title": "Video. <em>Dersu Uzala</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005062", "title": "Video. <em>Bicycle Thieves (Ladri di biciclette)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005063", "title": "Video. <em>Highway Patrolman (El Patrullero)</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005059", "title": "Reviews. <em>Super Grass</em>."}
+next: {"id": "upfiperiod_005061", "title": "Video. <em>Dersu Uzala</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Fellini's Roma (Roma)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Fellini's Roma (Roma)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Fellini's Roma (Roma). <em>Sight and Sound</em>, <em>4</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

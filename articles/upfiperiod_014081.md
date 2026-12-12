@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Mystifying Movies."
-title_html: "The Bookshelf - <em>Mystifying Movies</em>."
+title: "The Bookshelf. Mystifying Movies."
+title_html: "The Bookshelf. <em>Mystifying Movies</em>."
 permalink: "/articles/upfiperiod_014081.html"
 objectid: "upfiperiod_014081"
 article_identifier: "UPFI-TCC-PER-00299.014"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 14
 issue_total: 35
-nearby: [{"id": "upfiperiod_014078", "title": "The Bookshelf - <em>Fascism in Film</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014079", "title": "The Bookshelf - <em>Hollywood Speaks</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014080", "title": "The Bookshelf - <em>Cinema Engagé</em>.", "pages": "pp. 26, 28 (2 p)", "here": false}, {"id": "upfiperiod_014081", "title": "The Bookshelf - <em>Mystifying Movies</em>.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_014082", "title": "The Bookshelf - <em>Breaking the Glass Armor</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014083", "title": "The Bookshelf - <em>Outrageous Conduct</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014084", "title": "The Bookshelf - <em>Black Frames</em>.", "pages": "p. 28 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014080", "title": "The Bookshelf - <em>Cinema Engagé</em>."}
-next: {"id": "upfiperiod_014082", "title": "The Bookshelf - <em>Breaking the Glass Armor</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Mystifying Movies</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 28.", "mla": "George, George L.. “The Bookshelf - <em>Mystifying Movies</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 28.", "apa": "George, G. L. (1989, Jan). The Bookshelf - Mystifying Movies. <em>American Cinematographer</em>, <em>70</em>(1), 28."}
+nearby: [{"id": "upfiperiod_014078", "title": "The Bookshelf. <em>Fascism in Film</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014079", "title": "The Bookshelf. <em>Hollywood Speaks</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014080", "title": "The Bookshelf. <em>Cinema Engagé</em>.", "pages": "pp. 26, 28 (2 p)", "here": false}, {"id": "upfiperiod_014081", "title": "The Bookshelf. <em>Mystifying Movies</em>.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_014082", "title": "The Bookshelf. <em>Breaking the Glass Armor</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014083", "title": "The Bookshelf. <em>Outrageous Conduct</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014084", "title": "The Bookshelf. <em>Black Frames</em>.", "pages": "p. 28 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014080", "title": "The Bookshelf. <em>Cinema Engagé</em>."}
+next: {"id": "upfiperiod_014082", "title": "The Bookshelf. <em>Breaking the Glass Armor</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Mystifying Movies</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 28.", "mla": "George, George L.. “The Bookshelf. <em>Mystifying Movies</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 28.", "apa": "George, G. L. (1989, Jan). The Bookshelf. Mystifying Movies. <em>American Cinematographer</em>, <em>70</em>(1), 28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

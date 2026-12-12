@@ -26,9 +26,9 @@ issue_year: "2016"
 link_external: ""
 position: 28
 issue_total: 91
-nearby: [{"id": "upfiperiod_008865", "title": "Smoke signals.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008866", "title": "Primal screen: the world of silent cinema.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008867", "title": "The modern antiquarian.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008868", "title": "Peace initiative.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_008869", "title": "Reviews - Cemetery of splendour.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008870", "title": "Reviews - Fire at sea.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008871", "title": "Reviews - No home movie.", "pages": "pp. 62-63 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008865", "title": "Smoke signals.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008866", "title": "Primal screen: the world of silent cinema.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008867", "title": "The modern antiquarian.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008868", "title": "Peace initiative.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_008869", "title": "Reviews. Cemetery of splendour.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008870", "title": "Reviews. Fire at sea.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008871", "title": "Reviews. No home movie.", "pages": "pp. 62-63 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_008867", "title": "The modern antiquarian."}
-next: {"id": "upfiperiod_008869", "title": "Reviews - Cemetery of splendour."}
+next: {"id": "upfiperiod_008869", "title": "Reviews. Cemetery of splendour."}
 citations: {"chicago": "Olaf Moller, “Peace initiative,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 55.", "mla": "Moller, Olaf. “Peace initiative.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 55.", "apa": "Moller, O. (2016, July). Peace initiative. <em>Sight and Sound</em>, <em>26</em>(7), 55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

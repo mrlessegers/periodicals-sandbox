@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdiscs - Home of the brave."
-title_html: "Laserdiscs - Home of the brave."
+title: "Laserdiscs. Home of the brave."
+title_html: "Laserdiscs. Home of the brave."
 permalink: "/articles/upfiperiod_011724.html"
 objectid: "upfiperiod_011724"
 article_identifier: "UPFI-TCC-PER-00162.034"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 34
 issue_total: 51
-nearby: [{"id": "upfiperiod_011721", "title": "Olga and beyond the strange case of Joseph P. Mawra & Jose Prieto.", "pages": "pp. 46-55 (10 p)", "here": false}, {"id": "upfiperiod_011722", "title": "Laserdiscs - Baron blood / Lisa and the devil.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011723", "title": "Laserdiscs - The day the earth stood still.", "pages": "pp. 58-59 (3 p)", "here": false}, {"id": "upfiperiod_011724", "title": "Laserdiscs - Home of the brave.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_011725", "title": "Laserdiscs - Journey to the far side of the sun.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011726", "title": "Laserdiscs - The killers/criss cross; the underneath; brute force; the naked city.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011727", "title": "Laserdiscs - Maniac.", "pages": "pp. 64-65 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011723", "title": "Laserdiscs - The day the earth stood still."}
-next: {"id": "upfiperiod_011725", "title": "Laserdiscs - Journey to the far side of the sun."}
-citations: {"chicago": "Tim Lucas, “Laserdiscs - Home of the brave,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 60.", "mla": "Lucas, Tim. “Laserdiscs - Home of the brave.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 60.", "apa": "Lucas, T. (1996, Mar-Apr). Laserdiscs - Home of the brave. <em>Video Watchdog</em>, <em>1</em>(32), 60."}
+nearby: [{"id": "upfiperiod_011721", "title": "Olga and beyond the strange case of Joseph P. Mawra & Jose Prieto.", "pages": "pp. 46-55 (10 p)", "here": false}, {"id": "upfiperiod_011722", "title": "Laserdiscs. Baron blood / Lisa and the devil.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011723", "title": "Laserdiscs. The day the earth stood still.", "pages": "pp. 58-59 (3 p)", "here": false}, {"id": "upfiperiod_011724", "title": "Laserdiscs. Home of the brave.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_011725", "title": "Laserdiscs. Journey to the far side of the sun.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011726", "title": "Laserdiscs. The killers/criss cross; the underneath; brute force; the naked city.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011727", "title": "Laserdiscs. Maniac.", "pages": "pp. 64-65 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011723", "title": "Laserdiscs. The day the earth stood still."}
+next: {"id": "upfiperiod_011725", "title": "Laserdiscs. Journey to the far side of the sun."}
+citations: {"chicago": "Tim Lucas, “Laserdiscs. Home of the brave,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 60.", "mla": "Lucas, Tim. “Laserdiscs. Home of the brave.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 60.", "apa": "Lucas, T. (1996, Mar-Apr). Laserdiscs. Home of the brave. <em>Video Watchdog</em>, <em>1</em>(32), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

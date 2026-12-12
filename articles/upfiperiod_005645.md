@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Forbidden Planet."
-title_html: "Video - Forbidden Planet."
+title: "Video. Forbidden Planet."
+title_html: "Video. Forbidden Planet."
 permalink: "/articles/upfiperiod_005645.html"
 objectid: "upfiperiod_005645"
 article_identifier: "UPFI-TCC-PER-00098.123"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 123
 issue_total: 147
-nearby: [{"id": "upfiperiod_005642", "title": "Video - Eating Raoul.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005643", "title": "Video - Eyewitness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005644", "title": "Video - Flashpoint.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005645", "title": "Video - Forbidden Planet.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005646", "title": "Video - 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk....", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005647", "title": "Video - La frontera.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005648", "title": "Video - Giant.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005644", "title": "Video - Flashpoint."}
-next: {"id": "upfiperiod_005646", "title": "Video - 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk...."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Forbidden Planet,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Forbidden Planet.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Forbidden Planet. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
+nearby: [{"id": "upfiperiod_005642", "title": "Video. Eating Raoul.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005643", "title": "Video. Eyewitness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005644", "title": "Video. Flashpoint.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005645", "title": "Video. Forbidden Planet.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005646", "title": "Video. 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk....", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005647", "title": "Video. La frontera.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005648", "title": "Video. Giant.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005644", "title": "Video. Flashpoint."}
+next: {"id": "upfiperiod_005646", "title": "Video. 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk...."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Forbidden Planet,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Forbidden Planet.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Forbidden Planet. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

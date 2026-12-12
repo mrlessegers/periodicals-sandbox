@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discs - Tower of evil."
-title_html: "Discs - Tower of evil."
+title: "Discs. Tower of evil."
+title_html: "Discs. Tower of evil."
 permalink: "/articles/upfiperiod_011819.html"
 objectid: "upfiperiod_011819"
 article_identifier: "UPFI-TCC-PER-00164.038"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 38
 issue_total: 43
-nearby: [{"id": "upfiperiod_011816", "title": "Discs - Salem's lot.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_011817", "title": "Discs - The sentinel.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_011818", "title": "Discs - Shirobaru gakuen: Soshite Zenin Okasareta.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011819", "title": "Discs - Tower of evil.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_011820", "title": "Discs - The untold story; the untold story 2.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011821", "title": "Discs - Yojimbo; sanjuro.", "pages": "pp. 69-71 (3 p)", "here": false}, {"id": "upfiperiod_011822", "title": "Audio watchdog - The best and the rest of 1999.", "pages": "pp. 72-73 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011818", "title": "Discs - Shirobaru gakuen: Soshite Zenin Okasareta."}
-next: {"id": "upfiperiod_011820", "title": "Discs - The untold story; the untold story 2."}
-citations: {"chicago": "Kim Newman, “Discs - Tower of evil,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 66–67.", "mla": "Newman, Kim. “Discs - Tower of evil.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 66–67.", "apa": "Newman, K. (2000, Apr). Discs - Tower of evil. <em>Video Watchdog</em>, <em>1</em>(58), 66–67."}
+nearby: [{"id": "upfiperiod_011816", "title": "Discs. Salem's lot.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_011817", "title": "Discs. The sentinel.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_011818", "title": "Discs. Shirobaru gakuen: Soshite Zenin Okasareta.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011819", "title": "Discs. Tower of evil.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_011820", "title": "Discs. The untold story; the untold story 2.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011821", "title": "Discs. Yojimbo; sanjuro.", "pages": "pp. 69-71 (3 p)", "here": false}, {"id": "upfiperiod_011822", "title": "Audio watchdog. The best and the rest of 1999.", "pages": "pp. 72-73 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011818", "title": "Discs. Shirobaru gakuen: Soshite Zenin Okasareta."}
+next: {"id": "upfiperiod_011820", "title": "Discs. The untold story; the untold story 2."}
+citations: {"chicago": "Kim Newman, “Discs. Tower of evil,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 66–67.", "mla": "Newman, Kim. “Discs. Tower of evil.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 66–67.", "apa": "Newman, K. (2000, Apr). Discs. Tower of evil. <em>Video Watchdog</em>, <em>1</em>(58), 66–67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

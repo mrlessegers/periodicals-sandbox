@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Alex Cox's 10,000 ways to die - Hat trick."
-title_html: "Opening shots - Alex Cox's 10,000 ways to die - Hat trick."
+title: "Opening shots. Alex Cox's 10,000 ways to die - Hat trick."
+title_html: "Opening shots. Alex Cox's 10,000 ways to die - Hat trick."
 permalink: "/articles/upfiperiod_010621.html"
 objectid: "upfiperiod_010621"
 article_identifier: "UPFI-TCC-PER-00157.008"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 8
 issue_total: 67
-nearby: [{"id": "upfiperiod_010618", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010619", "title": "Opening shots - Bad seed?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010620", "title": "Opening shots - Cop shoot cop.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010621", "title": "Opening shots - Alex Cox's 10,000 ways to die - Hat trick.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010622", "title": "Opening shots - The last 10 films I've seen: Isabelle Huppert.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010623", "title": "Opening shots - Time travels.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010624", "title": "Opening shots - A conversation piece.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010620", "title": "Opening shots - Cop shoot cop."}
-next: {"id": "upfiperiod_010622", "title": "Opening shots - The last 10 films I've seen: Isabelle Huppert."}
-citations: {"chicago": "“Opening shots - Alex Cox's 10,000 ways to die - Hat trick,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 8.", "mla": "“Opening shots - Alex Cox's 10,000 ways to die - Hat trick.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 8.", "apa": "(2014, July-Aug). Opening shots - Alex Cox's 10,000 ways to die - Hat trick. <em>Film Comment</em>, <em>50</em>(4), 8."}
+nearby: [{"id": "upfiperiod_010618", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010619", "title": "Opening shots. Bad seed?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010620", "title": "Opening shots. Cop shoot cop.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010621", "title": "Opening shots. Alex Cox's 10,000 ways to die - Hat trick.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010622", "title": "Opening shots. The last 10 films I've seen: Isabelle Huppert.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010623", "title": "Opening shots. Time travels.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010624", "title": "Opening shots. A conversation piece.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010620", "title": "Opening shots. Cop shoot cop."}
+next: {"id": "upfiperiod_010622", "title": "Opening shots. The last 10 films I've seen: Isabelle Huppert."}
+citations: {"chicago": "“Opening shots. Alex Cox's 10,000 ways to die - Hat trick,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 8.", "mla": "“Opening shots. Alex Cox's 10,000 ways to die - Hat trick.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 8.", "apa": "(2014, July-Aug). Opening shots. Alex Cox's 10,000 ways to die - Hat trick. <em>Film Comment</em>, <em>50</em>(4), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

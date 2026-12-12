@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Cold Fever."
-title_html: "Reviews - <em>Cold Fever</em>."
+title: "Reviews. Cold Fever."
+title_html: "Reviews. <em>Cold Fever</em>."
 permalink: "/articles/upfiperiod_005804.html"
 objectid: "upfiperiod_005804"
 article_identifier: "UPFI-TCC-PER-00100.024"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 24
 issue_total: 94
-nearby: [{"id": "upfiperiod_005801", "title": "Reviews - <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews - <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_005803", "title": "Reviews - <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005804", "title": "Reviews - <em>Cold Fever</em>.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_005805", "title": "Reviews - <em>Forget Paris</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005806", "title": "Reviews - <em>Funny Bones</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_005807", "title": "Reviews - <em>Higher Learning</em>.", "pages": "p. 50 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005803", "title": "Reviews - <em>Clueless</em>."}
-next: {"id": "upfiperiod_005805", "title": "Reviews - <em>Forget Paris</em>."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - <em>Cold Fever</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 47.", "mla": "Macnab, Geoffrey. “Reviews - <em>Cold Fever</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 47.", "apa": "Macnab, G. (1995, Oct). Reviews - Cold Fever. <em>Sight and Sound</em>, <em>5</em>(10), 47."}
+nearby: [{"id": "upfiperiod_005801", "title": "Reviews. <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews. <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_005803", "title": "Reviews. <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005804", "title": "Reviews. <em>Cold Fever</em>.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_005805", "title": "Reviews. <em>Forget Paris</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005806", "title": "Reviews. <em>Funny Bones</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_005807", "title": "Reviews. <em>Higher Learning</em>.", "pages": "p. 50 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005803", "title": "Reviews. <em>Clueless</em>."}
+next: {"id": "upfiperiod_005805", "title": "Reviews. <em>Forget Paris</em>."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. <em>Cold Fever</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 47.", "mla": "Macnab, Geoffrey. “Reviews. <em>Cold Fever</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 47.", "apa": "Macnab, G. (1995, Oct). Reviews. Cold Fever. <em>Sight and Sound</em>, <em>5</em>(10), 47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

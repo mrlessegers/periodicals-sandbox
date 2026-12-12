@@ -26,9 +26,9 @@ issue_year: "2005"
 link_external: ""
 position: 69
 issue_total: 91
-nearby: [{"id": "upfiperiod_008614", "title": "Reviews - High and low.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008615", "title": "Reviews - Histoire de Marie et Julien.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008616", "title": "Nozone - Hamlet on poppers.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008617", "title": "Close-up - Waiting for Godard.", "pages": "p. 84 (1 p)", "here": true}, {"id": "upfiperiod_008618", "title": "Reviews - I live in fear.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008619", "title": "Reviews - I'll sleep when I'm dead.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008620", "title": "Reviews - The iron giant.", "pages": "pp. 84-85 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008616", "title": "Nozone - Hamlet on poppers."}
-next: {"id": "upfiperiod_008618", "title": "Reviews - I live in fear."}
+nearby: [{"id": "upfiperiod_008614", "title": "Reviews. High and low.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008615", "title": "Reviews. Histoire de Marie et Julien.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008616", "title": "Nozone. Hamlet on poppers.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008617", "title": "Close-up - Waiting for Godard.", "pages": "p. 84 (1 p)", "here": true}, {"id": "upfiperiod_008618", "title": "Reviews. I live in fear.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008619", "title": "Reviews. I'll sleep when I'm dead.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008620", "title": "Reviews. The iron giant.", "pages": "pp. 84-85 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008616", "title": "Nozone. Hamlet on poppers."}
+next: {"id": "upfiperiod_008618", "title": "Reviews. I live in fear."}
 citations: {"chicago": "Kim Jackson, “Close-up - Waiting for Godard,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 84.", "mla": "Jackson, Kim. “Close-up - Waiting for Godard.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 84.", "apa": "Jackson, K. (2005, June). Close-up - Waiting for Godard. <em>Sight and Sound</em>, <em>15</em>(6), 84."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Romper Stomper."
-title_html: "Video - <em>Romper Stomper</em>."
+title: "Video. Romper Stomper."
+title_html: "Video. <em>Romper Stomper</em>."
 permalink: "/articles/upfiperiod_005112.html"
 objectid: "upfiperiod_005112"
 article_identifier: "UPFI-TCC-PER-00093.090"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 90
 issue_total: 109
-nearby: [{"id": "upfiperiod_005109", "title": "Video - <em>Les Noces rouges (Blood Wedding)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005110", "title": "Video - <em>The Piano</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005111", "title": "Video - <em>Plein Soleil (Blazing Sun)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005112", "title": "Video - <em>Romper Stomper</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005113", "title": "Video - <em>La scorta</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005114", "title": "Video - <em>The Secret Adventurers of Tom Thumb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005115", "title": "Video - <em>Slaughter of the Innocents</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005111", "title": "Video - <em>Plein Soleil (Blazing Sun)</em>."}
-next: {"id": "upfiperiod_005113", "title": "Video - <em>La scorta</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Romper Stomper</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Romper Stomper</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Romper Stomper. <em>Sight and Sound</em>, <em>4</em>(12), 62."}
+nearby: [{"id": "upfiperiod_005109", "title": "Video. <em>Les Noces rouges (Blood Wedding)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005110", "title": "Video. <em>The Piano</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005111", "title": "Video. <em>Plein Soleil (Blazing Sun)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005112", "title": "Video. <em>Romper Stomper</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005113", "title": "Video. <em>La scorta</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005114", "title": "Video. <em>The Secret Adventurers of Tom Thumb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005115", "title": "Video. <em>Slaughter of the Innocents</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005111", "title": "Video. <em>Plein Soleil (Blazing Sun)</em>."}
+next: {"id": "upfiperiod_005113", "title": "Video. <em>La scorta</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Romper Stomper</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Romper Stomper</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Romper Stomper. <em>Sight and Sound</em>, <em>4</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

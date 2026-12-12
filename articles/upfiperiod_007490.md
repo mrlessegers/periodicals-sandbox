@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A time to kill."
-title_html: "Video - A time to kill."
+title: "Video. A time to kill."
+title_html: "Video. A time to kill."
 permalink: "/articles/upfiperiod_007490.html"
 objectid: "upfiperiod_007490"
 article_identifier: "UPFI-TCC-PER-00114.127"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 127
 issue_total: 134
-nearby: [{"id": "upfiperiod_007487", "title": "Video - The scalphunters.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007488", "title": "Video - The scarlet pimpernel.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007489", "title": "Video - Silent victim aka blue desert.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007490", "title": "Video - A time to kill.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007491", "title": "Video - Tin cup.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007492", "title": "Video - Tromeo & Juliet.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007493", "title": "Video - Twelfth night or what you will.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007489", "title": "Video - Silent victim aka blue desert."}
-next: {"id": "upfiperiod_007491", "title": "Video - Tin cup."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - A time to kill,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - A time to kill.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - A time to kill. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
+nearby: [{"id": "upfiperiod_007487", "title": "Video. The scalphunters.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007488", "title": "Video. The scarlet pimpernel.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007489", "title": "Video. Silent victim aka blue desert.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007490", "title": "Video. A time to kill.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007491", "title": "Video. Tin cup.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007492", "title": "Video. Tromeo & Juliet.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007493", "title": "Video. Twelfth night or what you will.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007489", "title": "Video. Silent victim aka blue desert."}
+next: {"id": "upfiperiod_007491", "title": "Video. Tin cup."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. A time to kill,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. A time to kill.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. A time to kill. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

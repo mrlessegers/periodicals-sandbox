@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Raven."
-title_html: "Video - Raven."
+title: "Video. Raven."
+title_html: "Video. Raven."
 permalink: "/articles/upfiperiod_007029.html"
 objectid: "upfiperiod_007029"
 article_identifier: "UPFI-TCC-PER-00110.068"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 68
 issue_total: 90
-nearby: [{"id": "upfiperiod_007026", "title": "Video - Public enemy #1.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007027", "title": "Video - The rage.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007028", "title": "Private view - It was grim, I was happy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007029", "title": "Video - Raven.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007030", "title": "Video - Whiskey down.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007031", "title": "Video - L'amore molesto.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007032", "title": "Video - Brothers in trouble.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007028", "title": "Private view - It was grim, I was happy."}
-next: {"id": "upfiperiod_007030", "title": "Video - Whiskey down."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Raven,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Raven.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Raven. <em>Sight and Sound</em>, <em>7</em>(7), 61."}
+nearby: [{"id": "upfiperiod_007026", "title": "Video. Public enemy #1.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007027", "title": "Video. The rage.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007028", "title": "Private view. It was grim, I was happy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007029", "title": "Video. Raven.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007030", "title": "Video. Whiskey down.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007031", "title": "Video. L'amore molesto.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007032", "title": "Video. Brothers in trouble.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007028", "title": "Private view. It was grim, I was happy."}
+next: {"id": "upfiperiod_007030", "title": "Video. Whiskey down."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Raven,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Raven.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. Raven. <em>Sight and Sound</em>, <em>7</em>(7), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pure Country."
-title_html: "Video - <em>Pure Country</em>."
+title: "Video. Pure Country."
+title_html: "Video. <em>Pure Country</em>."
 permalink: "/articles/upfiperiod_004645.html"
 objectid: "upfiperiod_004645"
 article_identifier: "UPFI-TCC-PER-00089.074"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 74
 issue_total: 112
-nearby: [{"id": "upfiperiod_004642", "title": "Private View - Chinese poetry in motion. ", "pages": "", "here": false}, {"id": "upfiperiod_004643", "title": "Video - <em>The Mummy Lives</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004644", "title": "Video - <em>Praying With Anger</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004645", "title": "Video - <em>Pure Country</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004646", "title": "Video - <em>Tobe Hooper's Night Terrors</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004647", "title": "Video - <em>Les Biches</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004648", "title": "Video - <em>Black Orpheus (Orfeu Negro)</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004644", "title": "Video - <em>Praying With Anger</em>."}
-next: {"id": "upfiperiod_004646", "title": "Video - <em>Tobe Hooper's Night Terrors</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Pure Country</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Pure Country</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Pure Country. <em>Sight and Sound</em>, <em>4</em>(7), 61."}
+nearby: [{"id": "upfiperiod_004642", "title": "Private View. Chinese poetry in motion.", "pages": "", "here": false}, {"id": "upfiperiod_004643", "title": "Video. <em>The Mummy Lives</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004644", "title": "Video. <em>Praying With Anger</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004645", "title": "Video. <em>Pure Country</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004646", "title": "Video. <em>Tobe Hooper's Night Terrors</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004647", "title": "Video. <em>Les Biches</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004648", "title": "Video. <em>Black Orpheus (Orfeu Negro)</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004644", "title": "Video. <em>Praying With Anger</em>."}
+next: {"id": "upfiperiod_004646", "title": "Video. <em>Tobe Hooper's Night Terrors</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Pure Country</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Pure Country</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Pure Country. <em>Sight and Sound</em>, <em>4</em>(7), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

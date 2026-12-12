@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - The 400 Blows."
-title_html: "DVD Reviews - The 400 Blows."
+title: "DVD Reviews. The 400 Blows."
+title_html: "DVD Reviews. The 400 Blows."
 permalink: "/articles/upfiperiod_002449.html"
 objectid: "upfiperiod_002449"
 article_identifier: "UPFI-TCC-PER-00063.015"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 15
 issue_total: 39
-nearby: [{"id": "upfiperiod_002446", "title": "Film Reviews - Half Nelson.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002447", "title": "Film Reviews - The Black Dahlia.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_002448", "title": "DVD Reviews - The Complete Mr. Arkadin.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002449", "title": "DVD Reviews - The 400 Blows.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_002450", "title": "DVD Reviews - Portrait of Jason.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_002451", "title": "DVD Reviews - La Bataille du Rail / Forbidden Games.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002452", "title": "DVD Reviews - Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002448", "title": "DVD Reviews - The Complete Mr. Arkadin."}
-next: {"id": "upfiperiod_002450", "title": "DVD Reviews - Portrait of Jason."}
-citations: {"chicago": "David Strerritt, “DVD Reviews - The 400 Blows,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 64.", "mla": "Strerritt, David. “DVD Reviews - The 400 Blows.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 64.", "apa": "Strerritt, D. (2006, Winter). DVD Reviews - The 400 Blows. <em>Cineaste</em>, <em>32</em>(1), 64."}
+nearby: [{"id": "upfiperiod_002446", "title": "Film Reviews. Half Nelson.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002447", "title": "Film Reviews. The Black Dahlia.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_002448", "title": "DVD Reviews. The Complete Mr. Arkadin.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002449", "title": "DVD Reviews. The 400 Blows.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_002450", "title": "DVD Reviews. Portrait of Jason.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_002451", "title": "DVD Reviews. La Bataille du Rail / Forbidden Games.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002452", "title": "DVD Reviews. Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002448", "title": "DVD Reviews. The Complete Mr. Arkadin."}
+next: {"id": "upfiperiod_002450", "title": "DVD Reviews. Portrait of Jason."}
+citations: {"chicago": "David Strerritt, “DVD Reviews. The 400 Blows,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 64.", "mla": "Strerritt, David. “DVD Reviews. The 400 Blows.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 64.", "apa": "Strerritt, D. (2006, Winter). DVD Reviews. The 400 Blows. <em>Cineaste</em>, <em>32</em>(1), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

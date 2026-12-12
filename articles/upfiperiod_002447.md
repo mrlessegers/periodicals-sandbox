@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - The Black Dahlia."
-title_html: "Film Reviews - The Black Dahlia."
+title: "Film Reviews. The Black Dahlia."
+title_html: "Film Reviews. The Black Dahlia."
 permalink: "/articles/upfiperiod_002447.html"
 objectid: "upfiperiod_002447"
 article_identifier: "UPFI-TCC-PER-00063.013"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 13
 issue_total: 39
-nearby: [{"id": "upfiperiod_002444", "title": "Film Reviews - Hollywoodland.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002445", "title": "Film Reviews - When the Levees Broke.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002446", "title": "Film Reviews - Half Nelson.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002447", "title": "Film Reviews - The Black Dahlia.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_002448", "title": "DVD Reviews - The Complete Mr. Arkadin.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002449", "title": "DVD Reviews - The 400 Blows.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002450", "title": "DVD Reviews - Portrait of Jason.", "pages": "p. 65 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002446", "title": "Film Reviews - Half Nelson."}
-next: {"id": "upfiperiod_002448", "title": "DVD Reviews - The Complete Mr. Arkadin."}
-citations: {"chicago": "Armond White, “Film Reviews - The Black Dahlia,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 58–60.", "mla": "White, Armond. “Film Reviews - The Black Dahlia.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 58–60.", "apa": "White, A. (2006, Winter). Film Reviews - The Black Dahlia. <em>Cineaste</em>, <em>32</em>(1), 58–60."}
+nearby: [{"id": "upfiperiod_002444", "title": "Film Reviews. Hollywoodland.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002445", "title": "Film Reviews. When the Levees Broke.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002446", "title": "Film Reviews. Half Nelson.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002447", "title": "Film Reviews. The Black Dahlia.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_002448", "title": "DVD Reviews. The Complete Mr. Arkadin.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002449", "title": "DVD Reviews. The 400 Blows.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002450", "title": "DVD Reviews. Portrait of Jason.", "pages": "p. 65 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002446", "title": "Film Reviews. Half Nelson."}
+next: {"id": "upfiperiod_002448", "title": "DVD Reviews. The Complete Mr. Arkadin."}
+citations: {"chicago": "Armond White, “Film Reviews. The Black Dahlia,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 58–60.", "mla": "White, Armond. “Film Reviews. The Black Dahlia.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 58–60.", "apa": "White, A. (2006, Winter). Film Reviews. The Black Dahlia. <em>Cineaste</em>, <em>32</em>(1), 58–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

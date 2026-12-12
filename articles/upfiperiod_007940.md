@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The deal - Hitch-hiking US-style."
-title_html: "The deal - Hitch-hiking US-style."
+title: "The deal. Hitch-hiking US-style."
+title_html: "The deal. Hitch-hiking US-style."
 permalink: "/articles/upfiperiod_007940.html"
 objectid: "upfiperiod_007940"
 article_identifier: "UPFI-TCC-PER-00119.006"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 6
 issue_total: 97
-nearby: [{"id": "upfiperiod_007937", "title": "The deal - Vive la difference!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007938", "title": "The deal - Studios for sale.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007939", "title": "The deal - Love hurts.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007940", "title": "The deal - Hitch-hiking US-style.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007941", "title": "Berline notes - Stripped to the squirming core.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007942", "title": "Absolute precision.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007943", "title": "Scuzzballs like us.", "pages": "pp. 10-13 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_007939", "title": "The deal - Love hurts."}
+nearby: [{"id": "upfiperiod_007937", "title": "The deal. Vive la difference!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007938", "title": "The deal. Studios for sale.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007939", "title": "The deal. Love hurts.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007940", "title": "The deal. Hitch-hiking US-style.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007941", "title": "Berline notes - Stripped to the squirming core.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007942", "title": "Absolute precision.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007943", "title": "Scuzzballs like us.", "pages": "pp. 10-13 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_007939", "title": "The deal. Love hurts."}
 next: {"id": "upfiperiod_007941", "title": "Berline notes - Stripped to the squirming core."}
-citations: {"chicago": "“The deal - Hitch-hiking US-style,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 5.", "mla": "“The deal - Hitch-hiking US-style.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 5.", "apa": "(1998, Apr). The deal - Hitch-hiking US-style. <em>Sight and Sound</em>, <em>8</em>(4), 5."}
+citations: {"chicago": "“The deal. Hitch-hiking US-style,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 5.", "mla": "“The deal. Hitch-hiking US-style.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 5.", "apa": "(1998, Apr). The deal. Hitch-hiking US-style. <em>Sight and Sound</em>, <em>8</em>(4), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

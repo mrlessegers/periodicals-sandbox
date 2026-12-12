@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Glimmer Man."
-title_html: "Reviews - <em>The Glimmer Man</em>."
+title: "Reviews. The Glimmer Man."
+title_html: "Reviews. <em>The Glimmer Man</em>."
 permalink: "/articles/upfiperiod_006408.html"
 objectid: "upfiperiod_006408"
 article_identifier: "UPFI-TCC-PER-00105.016"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 16
 issue_total: 90
-nearby: [{"id": "upfiperiod_006405", "title": "Reviews - <em>Acts of Love</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006406", "title": "Reviews - <em>Daylight</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_006407", "title": "Reviews - <em>Feeling Minnesota</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006408", "title": "Reviews - <em>The Glimmer Man</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006409", "title": "Reviews - <em>The Island of Dr. Moreau</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_006410", "title": "Reviews - <em>Jingle All the Way</em>.", "pages": "pp. 39-40 (1 p)", "here": false}, {"id": "upfiperiod_006411", "title": "Reviews - <em>The Last of the High Kings</em>.", "pages": "p. 40 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006407", "title": "Reviews - <em>Feeling Minnesota</em>."}
-next: {"id": "upfiperiod_006409", "title": "Reviews - <em>The Island of Dr. Moreau</em>."}
-citations: {"chicago": "David Tse, “Reviews - <em>The Glimmer Man</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 37.", "mla": "Tse, David. “Reviews - <em>The Glimmer Man</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 37.", "apa": "Tse, D. (1997, Jan). Reviews - The Glimmer Man. <em>Sight and Sound</em>, <em>7</em>(1), 37."}
+nearby: [{"id": "upfiperiod_006405", "title": "Reviews. <em>Acts of Love</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006406", "title": "Reviews. <em>Daylight</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_006407", "title": "Reviews. <em>Feeling Minnesota</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006408", "title": "Reviews. <em>The Glimmer Man</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006409", "title": "Reviews. <em>The Island of Dr. Moreau</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_006410", "title": "Reviews. <em>Jingle All the Way</em>.", "pages": "pp. 39-40 (1 p)", "here": false}, {"id": "upfiperiod_006411", "title": "Reviews. <em>The Last of the High Kings</em>.", "pages": "p. 40 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006407", "title": "Reviews. <em>Feeling Minnesota</em>."}
+next: {"id": "upfiperiod_006409", "title": "Reviews. <em>The Island of Dr. Moreau</em>."}
+citations: {"chicago": "David Tse, “Reviews. <em>The Glimmer Man</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 37.", "mla": "Tse, David. “Reviews. <em>The Glimmer Man</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 37.", "apa": "Tse, D. (1997, Jan). Reviews. The Glimmer Man. <em>Sight and Sound</em>, <em>7</em>(1), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

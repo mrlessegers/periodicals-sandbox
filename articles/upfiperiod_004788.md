@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Tampopo."
-title_html: "Video - <em>Tampopo</em>."
+title: "Video. Tampopo."
+title_html: "Video. <em>Tampopo</em>."
 permalink: "/articles/upfiperiod_004788.html"
 objectid: "upfiperiod_004788"
 article_identifier: "UPFI-TCC-PER-00090.104"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 104
 issue_total: 112
-nearby: [{"id": "upfiperiod_004785", "title": "Video - <em>Shadowhunter</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004786", "title": "Video - <em>Le Souffle au coeur</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004787", "title": "Video - <em>South Central LA</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004788", "title": "Video - <em>Tampopo</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004789", "title": "Video - <em>Trapeze</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004790", "title": "Video - <em>Twin Peaks: Fire Walk With Me</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004791", "title": "Video - <em>Up the Chastity Belt</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004787", "title": "Video - <em>South Central LA</em>."}
-next: {"id": "upfiperiod_004789", "title": "Video - <em>Trapeze</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Tampopo</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Tampopo</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Tampopo. <em>Sight and Sound</em>, <em>4</em>(8), 63."}
+nearby: [{"id": "upfiperiod_004785", "title": "Video. <em>Shadowhunter</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004786", "title": "Video. <em>Le Souffle au coeur</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004787", "title": "Video. <em>South Central LA</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004788", "title": "Video. <em>Tampopo</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004789", "title": "Video. <em>Trapeze</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004790", "title": "Video. <em>Twin Peaks: Fire Walk With Me</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004791", "title": "Video. <em>Up the Chastity Belt</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004787", "title": "Video. <em>South Central LA</em>."}
+next: {"id": "upfiperiod_004789", "title": "Video. <em>Trapeze</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Tampopo</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Tampopo</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Tampopo. <em>Sight and Sound</em>, <em>4</em>(8), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - City of Women (La Citta dela donne)."
-title_html: "Video - City of Women (La Citta dela donne)."
+title: "Video. City of Women (La Citta dela donne)."
+title_html: "Video. City of Women (La Citta dela donne)."
 permalink: "/articles/upfiperiod_005291.html"
 objectid: "upfiperiod_005291"
 article_identifier: "UPFI-TCC-PER-00095.065"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 65
 issue_total: 89
-nearby: [{"id": "upfiperiod_005288", "title": "Video - When the Bough Breaks.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005289", "title": "Video - Bhaji on the Beach.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005290", "title": "Video - Body melt.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005291", "title": "Video - City of Women (La Citta dela donne).", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005292", "title": "Video - Equinox.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005293", "title": "Video - The Good Father.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005294", "title": "Video - The House of the Spirits.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005290", "title": "Video - Body melt."}
-next: {"id": "upfiperiod_005292", "title": "Video - Equinox."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - City of Women (La Citta dela donne),” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - City of Women (La Citta dela donne).” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - City of Women (La Citta dela donne). <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005288", "title": "Video. When the Bough Breaks.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005289", "title": "Video. Bhaji on the Beach.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005290", "title": "Video. Body melt.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005291", "title": "Video. City of Women (La Citta dela donne).", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005292", "title": "Video. Equinox.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005293", "title": "Video. The Good Father.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005294", "title": "Video. The House of the Spirits.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005290", "title": "Video. Body melt."}
+next: {"id": "upfiperiod_005292", "title": "Video. Equinox."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. City of Women (La Citta dela donne),” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. City of Women (La Citta dela donne).” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. City of Women (La Citta dela donne). <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

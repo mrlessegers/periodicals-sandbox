@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The portraits of a lady."
-title_html: "Video - The portraits of a lady."
+title: "Video. The portraits of a lady."
+title_html: "Video. The portraits of a lady."
 permalink: "/articles/upfiperiod_007447.html"
 objectid: "upfiperiod_007447"
 article_identifier: "UPFI-TCC-PER-00114.084"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 84
 issue_total: 134
-nearby: [{"id": "upfiperiod_007444", "title": "Video - Les parapluies de Cherbourg/the umbrellas of Cherbourg/die regenchirme von Cherbourg.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007445", "title": "Video - A self-made hero/un heros tres discret.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007446", "title": "Video - The horse soldiers.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007447", "title": "Video - The portraits of a lady.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007448", "title": "Video - Irma vep.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007449", "title": "Video - Carla's song.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007450", "title": "Video - Hard men.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007446", "title": "Video - The horse soldiers."}
-next: {"id": "upfiperiod_007448", "title": "Video - Irma vep."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The portraits of a lady,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The portraits of a lady.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - The portraits of a lady. <em>Sight and Sound</em>, <em>7</em>(11), 59."}
+nearby: [{"id": "upfiperiod_007444", "title": "Video. Les parapluies de Cherbourg/the umbrellas of Cherbourg/die regenchirme von Cherbourg.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007445", "title": "Video. A self-made hero/un heros tres discret.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007446", "title": "Video. The horse soldiers.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007447", "title": "Video. The portraits of a lady.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007448", "title": "Video. Irma vep.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007449", "title": "Video. Carla's song.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007450", "title": "Video. Hard men.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007446", "title": "Video. The horse soldiers."}
+next: {"id": "upfiperiod_007448", "title": "Video. Irma vep."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The portraits of a lady,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The portraits of a lady.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. The portraits of a lady. <em>Sight and Sound</em>, <em>7</em>(11), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

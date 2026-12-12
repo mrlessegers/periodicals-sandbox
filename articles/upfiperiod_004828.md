@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Where Sleeping Dogs Lie."
-title_html: "Reviews - <em>Where Sleeping Dogs Lie</em>."
+title: "Reviews. Where Sleeping Dogs Lie."
+title_html: "Reviews. <em>Where Sleeping Dogs Lie</em>."
 permalink: "/articles/upfiperiod_004828.html"
 objectid: "upfiperiod_004828"
 article_identifier: "UPFI-TCC-PER-00091.031"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 31
 issue_total: 111
-nearby: [{"id": "upfiperiod_004825", "title": "Reviews - <em>Staggered</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004826", "title": "Reviews - <em>True Lies</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004827", "title": "Reviews - <em>When a Man Loves a Woman</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_004828", "title": "Reviews - <em>Where Sleeping Dogs Lie</em>.", "pages": "p. 51 (2 p)", "here": true}, {"id": "upfiperiod_004829", "title": "Reviews - <em>Wolf</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004830", "title": "Reviews - <em>Wyatt Earp</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004831", "title": "Reviews - <em>Zero Practice</em>.", "pages": "pp. 54-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004827", "title": "Reviews - <em>When a Man Loves a Woman</em>."}
-next: {"id": "upfiperiod_004829", "title": "Reviews - <em>Wolf</em>."}
-citations: {"chicago": "Nick Hasted, “Reviews - <em>Where Sleeping Dogs Lie</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 51.", "mla": "Hasted, Nick. “Reviews - <em>Where Sleeping Dogs Lie</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 51.", "apa": "Hasted, N. (1994, Sept). Reviews - Where Sleeping Dogs Lie. <em>Sight and Sound</em>, <em>4</em>(9), 51."}
+nearby: [{"id": "upfiperiod_004825", "title": "Reviews. <em>Staggered</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004826", "title": "Reviews. <em>True Lies</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004827", "title": "Reviews. <em>When a Man Loves a Woman</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_004828", "title": "Reviews. <em>Where Sleeping Dogs Lie</em>.", "pages": "p. 51 (2 p)", "here": true}, {"id": "upfiperiod_004829", "title": "Reviews. <em>Wolf</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004830", "title": "Reviews. <em>Wyatt Earp</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004831", "title": "Reviews. <em>Zero Practice</em>.", "pages": "pp. 54-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004827", "title": "Reviews. <em>When a Man Loves a Woman</em>."}
+next: {"id": "upfiperiod_004829", "title": "Reviews. <em>Wolf</em>."}
+citations: {"chicago": "Nick Hasted, “Reviews. <em>Where Sleeping Dogs Lie</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 51.", "mla": "Hasted, Nick. “Reviews. <em>Where Sleeping Dogs Lie</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 51.", "apa": "Hasted, N. (1994, Sept). Reviews. Where Sleeping Dogs Lie. <em>Sight and Sound</em>, <em>4</em>(9), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

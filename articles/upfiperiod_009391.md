@@ -26,8 +26,8 @@ issue_year: "2003"
 link_external: ""
 position: 56
 issue_total: 64
-nearby: [{"id": "upfiperiod_009388", "title": "Reviews in Brief - Cremaster 3. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009389", "title": "Reviews in Brief - The Holy Land. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009390", "title": "Reviews in Brief - Suddenly. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009391", "title": "DVD Pick. ", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_009392", "title": "Recommended. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009393", "title": "Top 10 DVD Picks. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009394", "title": "Of Interest. ", "pages": "pp. 76-77 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009390", "title": "Reviews in Brief - Suddenly. "}
+nearby: [{"id": "upfiperiod_009388", "title": "Reviews in Brief. Cremaster 3.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009389", "title": "Reviews in Brief. The Holy Land.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009390", "title": "Reviews in Brief. Suddenly.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009391", "title": "DVD Pick. ", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_009392", "title": "Recommended. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009393", "title": "Top 10 DVD Picks. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009394", "title": "Of Interest. ", "pages": "pp. 76-77 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009390", "title": "Reviews in Brief. Suddenly."}
 next: {"id": "upfiperiod_009392", "title": "Recommended. "}
 citations: {"chicago": "Gavin Smith, “DVD Pick,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 76.", "mla": "Smith, Gavin. “DVD Pick.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 76.", "apa": "Smith, G. (2003, July-Aug). DVD Pick. <em>Film Comment</em>, <em>39</em>(4), 76."}
 location: "Teddy Co Periodical Collection Section"

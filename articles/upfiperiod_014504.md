@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Carnegie Hall 1891-1991: \"a place of dreams\"."
-title_html: "Software reviews - Carnegie Hall 1891-1991: \"a place of dreams\"."
+title: "Software reviews. Carnegie Hall 1891-1991: \"a place of dreams\"."
+title_html: "Software reviews. Carnegie Hall 1891-1991: \"a place of dreams\"."
 permalink: "/articles/upfiperiod_014504.html"
 objectid: "upfiperiod_014504"
 article_identifier: "UPFI-TCC-PER-00172.049"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 49
 issue_total: 51
-nearby: [{"id": "upfiperiod_014501", "title": "Software reviews - Karajan plays Superman Beethoven.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014502", "title": "Software reviews - Handel.", "pages": "pp. 142-143 (2 p)", "here": false}, {"id": "upfiperiod_014503", "title": "Software reviews - Rossini: la cambiale di matrimonio.", "pages": "pp. 143-144 (2 p)", "here": false}, {"id": "upfiperiod_014504", "title": "Software reviews - Carnegie Hall 1891-1991: \"a place of dreams\".", "pages": "pp. 144-146 (3 p)", "here": true}, {"id": "upfiperiod_014505", "title": "Software reviews - Simply mad about the mouse.", "pages": "p. 146 (1 p)", "here": false}, {"id": "upfiperiod_014506", "title": "HP's collector's corner.", "pages": "pp. 148-156 (9 p)", "here": false}]
-prev: {"id": "upfiperiod_014503", "title": "Software reviews - Rossini: la cambiale di matrimonio."}
-next: {"id": "upfiperiod_014505", "title": "Software reviews - Simply mad about the mouse."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Carnegie Hall 1891-1991: \"a place of dreams\",” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 144–146.", "mla": "Bennett, Rad. “Software reviews - Carnegie Hall 1891-1991: \"a place of dreams\".” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 144–146.", "apa": "Bennett, R. (1992, Spring). Software reviews - Carnegie Hall 1891-1991: \"a place of dreams\". <em>The Perfect Vision</em>, <em>4</em>(13), 144–146."}
+nearby: [{"id": "upfiperiod_014501", "title": "Software reviews. Karajan plays Superman Beethoven.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014502", "title": "Software reviews. Handel.", "pages": "pp. 142-143 (2 p)", "here": false}, {"id": "upfiperiod_014503", "title": "Software reviews. Rossini: la cambiale di matrimonio.", "pages": "pp. 143-144 (2 p)", "here": false}, {"id": "upfiperiod_014504", "title": "Software reviews. Carnegie Hall 1891-1991: \"a place of dreams\".", "pages": "pp. 144-146 (3 p)", "here": true}, {"id": "upfiperiod_014505", "title": "Software reviews. Simply mad about the mouse.", "pages": "p. 146 (1 p)", "here": false}, {"id": "upfiperiod_014506", "title": "HP's collector's corner.", "pages": "pp. 148-156 (9 p)", "here": false}]
+prev: {"id": "upfiperiod_014503", "title": "Software reviews. Rossini: la cambiale di matrimonio."}
+next: {"id": "upfiperiod_014505", "title": "Software reviews. Simply mad about the mouse."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Carnegie Hall 1891-1991: \"a place of dreams\",” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 144–146.", "mla": "Bennett, Rad. “Software reviews. Carnegie Hall 1891-1991: \"a place of dreams\".” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 144–146.", "apa": "Bennett, R. (1992, Spring). Software reviews. Carnegie Hall 1891-1991: \"a place of dreams\". <em>The Perfect Vision</em>, <em>4</em>(13), 144–146."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

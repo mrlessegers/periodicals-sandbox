@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Island of Terror."
-title_html: "Video - <em>Island of Terror</em>."
+title: "Video. Island of Terror."
+title_html: "Video. <em>Island of Terror</em>."
 permalink: "/articles/upfiperiod_005858.html"
 objectid: "upfiperiod_005858"
 article_identifier: "UPFI-TCC-PER-00100.078"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 78
 issue_total: 94
-nearby: [{"id": "upfiperiod_005855", "title": "Video - <em>Color of Night</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005856", "title": "Video - <em>Curse of the Werewolf</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005857", "title": "Video - <em>The Hunger</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005858", "title": "Video - <em>Island of Terror</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005859", "title": "Video - <em>Last Tango in Paris</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005860", "title": "Video - <em>The Lion King</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005861", "title": "Video - <em>Logan's Run</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005857", "title": "Video - <em>The Hunger</em>."}
-next: {"id": "upfiperiod_005859", "title": "Video - <em>Last Tango in Paris</em>."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>Island of Terror</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 68.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>Island of Terror</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 68.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - Island of Terror. <em>Sight and Sound</em>, <em>5</em>(10), 68."}
+nearby: [{"id": "upfiperiod_005855", "title": "Video. <em>Color of Night</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005856", "title": "Video. <em>Curse of the Werewolf</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005857", "title": "Video. <em>The Hunger</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005858", "title": "Video. <em>Island of Terror</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005859", "title": "Video. <em>Last Tango in Paris</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005860", "title": "Video. <em>The Lion King</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005861", "title": "Video. <em>Logan's Run</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005857", "title": "Video. <em>The Hunger</em>."}
+next: {"id": "upfiperiod_005859", "title": "Video. <em>Last Tango in Paris</em>."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>Island of Terror</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 68.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>Island of Terror</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 68.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. Island of Terror. <em>Sight and Sound</em>, <em>5</em>(10), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

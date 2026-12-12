@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - G.I. Jane."
-title_html: "Reviews - G.I. Jane."
+title: "Reviews. G.I. Jane."
+title_html: "Reviews. G.I. Jane."
 permalink: "/articles/upfiperiod_007422.html"
 objectid: "upfiperiod_007422"
 article_identifier: "UPFI-TCC-PER-00114.059"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 59
 issue_total: 134
-nearby: [{"id": "upfiperiod_007419", "title": "Reviews - Face/off.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007420", "title": "Reviews - The gambler.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007421", "title": "Reviews - The game.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007422", "title": "Reviews - G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_007423", "title": "Reviews - Inventing the Abbotts.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007424", "title": "Reviews - Keep the Aspidistra flying.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007425", "title": "Reviews - L.A. confidential.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007421", "title": "Reviews - The game."}
-next: {"id": "upfiperiod_007423", "title": "Reviews - Inventing the Abbotts."}
-citations: {"chicago": "Robert Ashley, “Reviews - G.I. Jane,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 42–43.", "mla": "Ashley, Robert. “Reviews - G.I. Jane.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 42–43.", "apa": "Ashley, R. (1997, Nov). Reviews - G.I. Jane. <em>Sight and Sound</em>, <em>7</em>(11), 42–43."}
+nearby: [{"id": "upfiperiod_007419", "title": "Reviews. Face/off.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007420", "title": "Reviews. The gambler.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007421", "title": "Reviews. The game.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007422", "title": "Reviews. G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_007423", "title": "Reviews. Inventing the Abbotts.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007424", "title": "Reviews. Keep the Aspidistra flying.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007425", "title": "Reviews. L.A. confidential.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007421", "title": "Reviews. The game."}
+next: {"id": "upfiperiod_007423", "title": "Reviews. Inventing the Abbotts."}
+citations: {"chicago": "Robert Ashley, “Reviews. G.I. Jane,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 42–43.", "mla": "Ashley, Robert. “Reviews. G.I. Jane.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 42–43.", "apa": "Ashley, R. (1997, Nov). Reviews. G.I. Jane. <em>Sight and Sound</em>, <em>7</em>(11), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Duplicates."
-title_html: "Video - <em>Duplicates</em>."
+title: "Video. Duplicates."
+title_html: "Video. <em>Duplicates</em>."
 permalink: "/articles/upfiperiod_003513.html"
 objectid: "upfiperiod_003513"
 article_identifier: "UPFI-TCC-PER-00080.065"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 65
 issue_total: 94
-nearby: [{"id": "upfiperiod_003510", "title": "Video - <em>Class Act</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003511", "title": "Video - <em>Cool As Ice</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003512", "title": "Video - <em>Doctor Mordrid</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003513", "title": "Video - <em>Duplicates</em>.", "pages": "p. 61 (2 p)", "here": true}, {"id": "upfiperiod_003514", "title": "Video - <em>Father and Son</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003515", "title": "Video - <em>The Fear Inside</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003516", "title": "Video - <em>The Heart of the Lie</em>.", "pages": "p. 61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003512", "title": "Video - <em>Doctor Mordrid</em>."}
-next: {"id": "upfiperiod_003514", "title": "Video - <em>Father and Son</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Duplicates</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 61.", "mla": "Kermode, Mark. “Video - <em>Duplicates</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 61.", "apa": "Kermode, M. (1993, Feb). Video - Duplicates. <em>Sight and Sound</em>, <em>3</em>(2), 61."}
+nearby: [{"id": "upfiperiod_003510", "title": "Video. <em>Class Act</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003511", "title": "Video. <em>Cool As Ice</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003512", "title": "Video. <em>Doctor Mordrid</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003513", "title": "Video. <em>Duplicates</em>.", "pages": "p. 61 (2 p)", "here": true}, {"id": "upfiperiod_003514", "title": "Video. <em>Father and Son</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003515", "title": "Video. <em>The Fear Inside</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003516", "title": "Video. <em>The Heart of the Lie</em>.", "pages": "p. 61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003512", "title": "Video. <em>Doctor Mordrid</em>."}
+next: {"id": "upfiperiod_003514", "title": "Video. <em>Father and Son</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Duplicates</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 61.", "mla": "Kermode, Mark. “Video. <em>Duplicates</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 61.", "apa": "Kermode, M. (1993, Feb). Video. Duplicates. <em>Sight and Sound</em>, <em>3</em>(2), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

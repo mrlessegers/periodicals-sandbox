@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Joe Dante's Fleapit flashbacks - The blood on Satan's claw."
-title_html: "Joe Dante's Fleapit flashbacks - The blood on Satan's claw."
+title: "Joe Dante's Fleapit flashbacks. The blood on Satan's claw."
+title_html: "Joe Dante's Fleapit flashbacks. The blood on Satan's claw."
 permalink: "/articles/upfiperiod_011837.html"
 objectid: "upfiperiod_011837"
 article_identifier: "UPFI-TCC-PER-00165.013"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 13
 issue_total: 30
-nearby: [{"id": "upfiperiod_011834", "title": "Video tapevine - You've got to be smart.", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011835", "title": "Video tapevine - The zodiac killer.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks - Blood demon.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_011837", "title": "Joe Dante's Fleapit flashbacks - The blood on Satan's claw.", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks - Mad doctor on blood island.", "pages": "pp. 23-24 (3 p)", "here": false}, {"id": "upfiperiod_011839", "title": "Joe Dante's Fleapit flashbacks - Night of blood horror.", "pages": "pp. 24 (1 p)", "here": false}, {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks - Twitch of the death nerve.", "pages": "pp. 24-25 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks - Blood demon."}
-next: {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks - Mad doctor on blood island."}
-citations: {"chicago": "Joe Dante, “Joe Dante's Fleapit flashbacks - The blood on Satan's claw,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 22–23.", "mla": "Dante, Joe. “Joe Dante's Fleapit flashbacks - The blood on Satan's claw.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 22–23.", "apa": "Dante, J. (2003, May). Joe Dante's Fleapit flashbacks - The blood on Satan's claw. <em>Video Watchdog</em>, <em>1</em>(95), 22–23."}
+nearby: [{"id": "upfiperiod_011834", "title": "Video tapevine. You've got to be smart.", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011835", "title": "Video tapevine. The zodiac killer.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks. Blood demon.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_011837", "title": "Joe Dante's Fleapit flashbacks. The blood on Satan's claw.", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks. Mad doctor on blood island.", "pages": "pp. 23-24 (3 p)", "here": false}, {"id": "upfiperiod_011839", "title": "Joe Dante's Fleapit flashbacks. Night of blood horror.", "pages": "pp. 24 (1 p)", "here": false}, {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks. Twitch of the death nerve.", "pages": "pp. 24-25 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks. Blood demon."}
+next: {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks. Mad doctor on blood island."}
+citations: {"chicago": "Joe Dante, “Joe Dante's Fleapit flashbacks. The blood on Satan's claw,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 22–23.", "mla": "Dante, Joe. “Joe Dante's Fleapit flashbacks. The blood on Satan's claw.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 22–23.", "apa": "Dante, J. (2003, May). Joe Dante's Fleapit flashbacks. The blood on Satan's claw. <em>Video Watchdog</em>, <em>1</em>(95), 22–23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

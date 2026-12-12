@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - A Business Affair."
-title_html: "Reviews - <em>A Business Affair</em>."
+title: "Reviews. A Business Affair."
+title_html: "Reviews. <em>A Business Affair</em>."
 permalink: "/articles/upfiperiod_004463.html"
 objectid: "upfiperiod_004463"
 article_identifier: "UPFI-TCC-PER-00088.017"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 17
 issue_total: 124
-nearby: [{"id": "upfiperiod_004460", "title": "Books - Pixellated - <em>Atom Egoyan</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_004461", "title": "Books - Daddy's Cinema - <em>The Classic French Cinema, 1930-1960</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_004462", "title": "Reviews - <em>Blink</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004463", "title": "Reviews - <em>A Business Affair</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_004464", "title": "Reviews - <em>The Crow</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004465", "title": "Reviews - <em>Dangerous Game</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_004466", "title": "Reviews - <em>A Dangerous Woman</em>.", "pages": "p. 46 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004462", "title": "Reviews - <em>Blink</em>."}
-next: {"id": "upfiperiod_004464", "title": "Reviews - <em>The Crow</em>."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - <em>A Business Affair</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 43.", "mla": "Macnab, Geoffrey. “Reviews - <em>A Business Affair</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 43.", "apa": "Macnab, G. (1994, June). Reviews - A Business Affair. <em>Sight and Sound</em>, <em>4</em>(6), 43."}
+nearby: [{"id": "upfiperiod_004460", "title": "Books. Pixellated - <em>Atom Egoyan</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_004461", "title": "Books. Daddy's Cinema - <em>The Classic French Cinema, 1930-1960</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_004462", "title": "Reviews. <em>Blink</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004463", "title": "Reviews. <em>A Business Affair</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_004464", "title": "Reviews. <em>The Crow</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004465", "title": "Reviews. <em>Dangerous Game</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_004466", "title": "Reviews. <em>A Dangerous Woman</em>.", "pages": "p. 46 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004462", "title": "Reviews. <em>Blink</em>."}
+next: {"id": "upfiperiod_004464", "title": "Reviews. <em>The Crow</em>."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. <em>A Business Affair</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 43.", "mla": "Macnab, Geoffrey. “Reviews. <em>A Business Affair</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 43.", "apa": "Macnab, G. (1994, June). Reviews. A Business Affair. <em>Sight and Sound</em>, <em>4</em>(6), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

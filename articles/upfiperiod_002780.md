@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home Video - Le silence de la mer."
-title_html: "Home Video - Le silence de la mer."
+title: "Home Video. Le silence de la mer."
+title_html: "Home Video. Le silence de la mer."
 permalink: "/articles/upfiperiod_002780.html"
 objectid: "upfiperiod_002780"
 article_identifier: "UPFI-TCC-PER-00071.020"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 20
 issue_total: 38
-nearby: [{"id": "upfiperiod_002777", "title": "Home Video - Winter Sleep.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_002778", "title": "Home Video - The Confession.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002779", "title": "Home Video - A Tale of Winter / A Summer's Tale.", "pages": "pp. 62-64 (3 p)", "here": false}, {"id": "upfiperiod_002780", "title": "Home Video - Le silence de la mer.", "pages": "pp. 64-66 (3 p)", "here": true}, {"id": "upfiperiod_002781", "title": "Home Video - Wolf Hall.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002782", "title": "Staff Recommendations - The Friends of Eddie Coyle.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002783", "title": "Staff Recommendations - Limelight.", "pages": "pp. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002779", "title": "Home Video - A Tale of Winter / A Summer's Tale."}
-next: {"id": "upfiperiod_002781", "title": "Home Video - Wolf Hall."}
-citations: {"chicago": "Stuart Liebman, “Home Video - Le silence de la mer,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 64–66.", "mla": "Liebman, Stuart. “Home Video - Le silence de la mer.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 64–66.", "apa": "Liebman, S. (2015, Fall). Home Video - Le silence de la mer. <em>Cineaste</em>, <em>40</em>(4), 64–66."}
+nearby: [{"id": "upfiperiod_002777", "title": "Home Video. Winter Sleep.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_002778", "title": "Home Video. The Confession.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002779", "title": "Home Video. A Tale of Winter / A Summer's Tale.", "pages": "pp. 62-64 (3 p)", "here": false}, {"id": "upfiperiod_002780", "title": "Home Video. Le silence de la mer.", "pages": "pp. 64-66 (3 p)", "here": true}, {"id": "upfiperiod_002781", "title": "Home Video. Wolf Hall.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002782", "title": "Staff Recommendations. The Friends of Eddie Coyle.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002783", "title": "Staff Recommendations. Limelight.", "pages": "pp. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002779", "title": "Home Video. A Tale of Winter / A Summer's Tale."}
+next: {"id": "upfiperiod_002781", "title": "Home Video. Wolf Hall."}
+citations: {"chicago": "Stuart Liebman, “Home Video. Le silence de la mer,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 64–66.", "mla": "Liebman, Stuart. “Home Video. Le silence de la mer.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 64–66.", "apa": "Liebman, S. (2015, Fall). Home Video. Le silence de la mer. <em>Cineaste</em>, <em>40</em>(4), 64–66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

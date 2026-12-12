@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Stargate."
-title_html: "Reviews - Stargate."
+title: "Reviews. Stargate."
+title_html: "Reviews. Stargate."
 permalink: "/articles/upfiperiod_005258.html"
 objectid: "upfiperiod_005258"
 article_identifier: "UPFI-TCC-PER-00095.032"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 32
 issue_total: 89
-nearby: [{"id": "upfiperiod_005255", "title": "Reviews - Rough Diamonds.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_005256", "title": "Reviews - The Shawshank Redemption.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_005257", "title": "Reviews - Solitaire for Two.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_005258", "title": "Reviews - Stargate.", "pages": "p. 54 (1 p)", "here": true}, {"id": "upfiperiod_005259", "title": "Reviews - Suture.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_005260", "title": "Reviews - Totally F***ed Up.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005261", "title": "Reviews - Welcome II the Terrordome.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005257", "title": "Reviews - Solitaire for Two."}
-next: {"id": "upfiperiod_005259", "title": "Reviews - Suture."}
-citations: {"chicago": "Kim Newman, “Reviews - Stargate,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 54.", "mla": "Newman, Kim. “Reviews - Stargate.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 54.", "apa": "Newman, K. (1995, Feb). Reviews - Stargate. <em>Sight and Sound</em>, <em>5</em>(2), 54."}
+nearby: [{"id": "upfiperiod_005255", "title": "Reviews. Rough Diamonds.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_005256", "title": "Reviews. The Shawshank Redemption.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_005257", "title": "Reviews. Solitaire for Two.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_005258", "title": "Reviews. Stargate.", "pages": "p. 54 (1 p)", "here": true}, {"id": "upfiperiod_005259", "title": "Reviews. Suture.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_005260", "title": "Reviews. Totally F***ed Up.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005261", "title": "Reviews. Welcome II the Terrordome.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005257", "title": "Reviews. Solitaire for Two."}
+next: {"id": "upfiperiod_005259", "title": "Reviews. Suture."}
+citations: {"chicago": "Kim Newman, “Reviews. Stargate,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 54.", "mla": "Newman, Kim. “Reviews. Stargate.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 54.", "apa": "Newman, K. (1995, Feb). Reviews. Stargate. <em>Sight and Sound</em>, <em>5</em>(2), 54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

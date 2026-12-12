@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Cannes: high times."
-title_html: "Festivals - Cannes: high times."
+title: "Festivals. Cannes: high times."
+title_html: "Festivals. Cannes: high times."
 permalink: "/articles/upfiperiod_008857.html"
 objectid: "upfiperiod_008857"
 article_identifier: "UPFI-TCC-PER-00128.017"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 17
 issue_total: 91
-nearby: [{"id": "upfiperiod_008854", "title": "The industry - Ghostbusters.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008855", "title": "The industry - The numbers: Mustang.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008856", "title": "Festivals - Cannes: hall of mirror.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_008857", "title": "Festivals - Cannes: high times.", "pages": "pp. 23-25 (3 p)", "here": true}, {"id": "upfiperiod_008858", "title": "The beauty myth.", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_008859", "title": "House of the spirits.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008860", "title": "Cast away.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008856", "title": "Festivals - Cannes: hall of mirror."}
+nearby: [{"id": "upfiperiod_008854", "title": "The industry. Ghostbusters.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008855", "title": "The industry. The numbers: Mustang.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008856", "title": "Festivals. Cannes: hall of mirror.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_008857", "title": "Festivals. Cannes: high times.", "pages": "pp. 23-25 (3 p)", "here": true}, {"id": "upfiperiod_008858", "title": "The beauty myth.", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_008859", "title": "House of the spirits.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008860", "title": "Cast away.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008856", "title": "Festivals. Cannes: hall of mirror."}
 next: {"id": "upfiperiod_008858", "title": "The beauty myth."}
-citations: {"chicago": "Isabel Stevens, “Festivals - Cannes: high times,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 23–25.", "mla": "Stevens, Isabel. “Festivals - Cannes: high times.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 23–25.", "apa": "Stevens, I. (2016, July). Festivals - Cannes: high times. <em>Sight and Sound</em>, <em>26</em>(7), 23–25."}
+citations: {"chicago": "Isabel Stevens, “Festivals. Cannes: high times,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 23–25.", "mla": "Stevens, Isabel. “Festivals. Cannes: high times.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 23–25.", "apa": "Stevens, I. (2016, July). Festivals. Cannes: high times. <em>Sight and Sound</em>, <em>26</em>(7), 23–25."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

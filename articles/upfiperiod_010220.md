@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "State of the art - Running the gauntlet."
-title_html: "State of the art - Running the gauntlet."
+title: "State of the art. Running the gauntlet."
+title_html: "State of the art. Running the gauntlet."
 permalink: "/articles/upfiperiod_010220.html"
 objectid: "upfiperiod_010220"
 article_identifier: "UPFI-TCC-PER-00152.079"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 79
 issue_total: 146
-nearby: [{"id": "upfiperiod_010217", "title": "State of the art - Exeption proves rule.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010218", "title": "State of the art - (Almost) no film left behind.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_010219", "title": "State of the art - Goodbye, south, goodbye.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_010220", "title": "State of the art - Running the gauntlet.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_010221", "title": "Terra incognita: uknown pleasures from around the world - Anton's right here.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010222", "title": "Terra incognita - Ashes.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010223", "title": "Terra incognita - As the flames rose.", "pages": "p. 39 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010219", "title": "State of the art - Goodbye, south, goodbye."}
+nearby: [{"id": "upfiperiod_010217", "title": "State of the art. Exeption proves rule.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010218", "title": "State of the art. (Almost) no film left behind.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_010219", "title": "State of the art. Goodbye, south, goodbye.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_010220", "title": "State of the art. Running the gauntlet.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_010221", "title": "Terra incognita: uknown pleasures from around the world - Anton's right here.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010222", "title": "Terra incognita. Ashes.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010223", "title": "Terra incognita. As the flames rose.", "pages": "p. 39 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010219", "title": "State of the art. Goodbye, south, goodbye."}
 next: {"id": "upfiperiod_010221", "title": "Terra incognita: uknown pleasures from around the world - Anton's right here."}
-citations: {"chicago": "Scott Foundas, “State of the art - Running the gauntlet,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 38.", "mla": "Foundas, Scott. “State of the art - Running the gauntlet.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 38.", "apa": "Foundas, S. (2013, Jan-Feb). State of the art - Running the gauntlet. <em>Film Comment</em>, <em>49</em>(1), 38."}
+citations: {"chicago": "Scott Foundas, “State of the art. Running the gauntlet,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 38.", "mla": "Foundas, Scott. “State of the art. Running the gauntlet.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 38.", "apa": "Foundas, S. (2013, Jan-Feb). State of the art. Running the gauntlet. <em>Film Comment</em>, <em>49</em>(1), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Temptress moon/fengyue."
-title_html: "Reviews - Temptress moon/fengyue."
+title: "Reviews. Temptress moon/fengyue."
+title_html: "Reviews. Temptress moon/fengyue."
 permalink: "/articles/upfiperiod_007302.html"
 objectid: "upfiperiod_007302"
 article_identifier: "UPFI-TCC-PER-00113.033"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 33
 issue_total: 93
-nearby: [{"id": "upfiperiod_007299", "title": "Reviews - Spawn.", "pages": "pp. 57-59 (2 p)", "here": false}, {"id": "upfiperiod_007300", "title": "Reviews - SubUrbia.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_007301", "title": "Reviews - The sweet hereafter.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_007302", "title": "Reviews - Temptress moon/fengyue.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_007303", "title": "Reviews - Volcano.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_007304", "title": "Reviews - The watermelon woman.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_007305", "title": "Reviews - Wilde.", "pages": "p. 65 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007301", "title": "Reviews - The sweet hereafter."}
-next: {"id": "upfiperiod_007303", "title": "Reviews - Volcano."}
-citations: {"chicago": "Tony Rayns, “Reviews - Temptress moon/fengyue,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 61–62.", "mla": "Rayns, Tony. “Reviews - Temptress moon/fengyue.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 61–62.", "apa": "Rayns, T. (1997, Oct). Reviews - Temptress moon/fengyue. <em>Sight and Sound</em>, <em>7</em>(10), 61–62."}
+nearby: [{"id": "upfiperiod_007299", "title": "Reviews. Spawn.", "pages": "pp. 57-59 (2 p)", "here": false}, {"id": "upfiperiod_007300", "title": "Reviews. SubUrbia.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_007301", "title": "Reviews. The sweet hereafter.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_007302", "title": "Reviews. Temptress moon/fengyue.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_007303", "title": "Reviews. Volcano.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_007304", "title": "Reviews. The watermelon woman.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_007305", "title": "Reviews. Wilde.", "pages": "p. 65 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007301", "title": "Reviews. The sweet hereafter."}
+next: {"id": "upfiperiod_007303", "title": "Reviews. Volcano."}
+citations: {"chicago": "Tony Rayns, “Reviews. Temptress moon/fengyue,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 61–62.", "mla": "Rayns, Tony. “Reviews. Temptress moon/fengyue.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 61–62.", "apa": "Rayns, T. (1997, Oct). Reviews. Temptress moon/fengyue. <em>Sight and Sound</em>, <em>7</em>(10), 61–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

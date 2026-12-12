@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - King of the hill."
-title_html: "Reviews - King of the hill."
+title: "Reviews. King of the hill."
+title_html: "Reviews. King of the hill."
 permalink: "/articles/upfiperiod_008820.html"
 objectid: "upfiperiod_008820"
 article_identifier: "UPFI-TCC-PER-00127.085"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 85
 issue_total: 104
-nearby: [{"id": "upfiperiod_008817", "title": "Reviews - It's a Mann's man's world: thief", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_008818", "title": "Reviews - The big melt.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008819", "title": "Reviews - Classe tous riques.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008820", "title": "Reviews - King of the hill.", "pages": "p. 96 (1 p)", "here": true}, {"id": "upfiperiod_008821", "title": "Reviews - Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008822", "title": "Reviews - Appointment with death: the killers.", "pages": "p. 97 (1 p)", "here": false}, {"id": "upfiperiod_008823", "title": "Reviews - Films by Radley Metzger.", "pages": "p. 98 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008819", "title": "Reviews - Classe tous riques."}
-next: {"id": "upfiperiod_008821", "title": "Reviews - Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921."}
-citations: {"chicago": "Dan Callahan, “Reviews - King of the hill,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 96.", "mla": "Callahan, Dan. “Reviews - King of the hill.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 96.", "apa": "Callahan, D. (2014, Apr). Reviews - King of the hill. <em>Sight and Sound</em>, <em>24</em>(4), 96."}
+nearby: [{"id": "upfiperiod_008817", "title": "Reviews. It's a Mann's man's world: thief", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_008818", "title": "Reviews. The big melt.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008819", "title": "Reviews. Classe tous riques.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008820", "title": "Reviews. King of the hill.", "pages": "p. 96 (1 p)", "here": true}, {"id": "upfiperiod_008821", "title": "Reviews. Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008822", "title": "Reviews. Appointment with death: the killers.", "pages": "p. 97 (1 p)", "here": false}, {"id": "upfiperiod_008823", "title": "Reviews. Films by Radley Metzger.", "pages": "p. 98 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008819", "title": "Reviews. Classe tous riques."}
+next: {"id": "upfiperiod_008821", "title": "Reviews. Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921."}
+citations: {"chicago": "Dan Callahan, “Reviews. King of the hill,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 96.", "mla": "Callahan, Dan. “Reviews. King of the hill.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 96.", "apa": "Callahan, D. (2014, Apr). Reviews. King of the hill. <em>Sight and Sound</em>, <em>24</em>(4), 96."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

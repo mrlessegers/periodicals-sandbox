@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The man who fell to earth."
-title_html: "Video - The man who fell to earth."
+title: "Video. The man who fell to earth."
+title_html: "Video. The man who fell to earth."
 permalink: "/articles/upfiperiod_008123.html"
 objectid: "upfiperiod_008123"
 article_identifier: "UPFI-TCC-PER-00120.091"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 91
 issue_total: 105
-nearby: [{"id": "upfiperiod_008120", "title": "Video - Johns.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008121", "title": "Video - Liar liar.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008122", "title": "Video - Love on the dole.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008123", "title": "Video - The man who fell to earth.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008124", "title": "Video - Never talk to strangers.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008125", "title": "Video - The other love.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008126", "title": "Video - The people vs. Larry Flynt.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008122", "title": "Video - Love on the dole."}
-next: {"id": "upfiperiod_008124", "title": "Video - Never talk to strangers."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The man who fell to earth,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The man who fell to earth.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - The man who fell to earth. <em>Sight and Sound</em>, <em>8</em>(7), 62."}
+nearby: [{"id": "upfiperiod_008120", "title": "Video. Johns.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008121", "title": "Video. Liar liar.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008122", "title": "Video. Love on the dole.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008123", "title": "Video. The man who fell to earth.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008124", "title": "Video. Never talk to strangers.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008125", "title": "Video. The other love.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008126", "title": "Video. The people vs. Larry Flynt.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008122", "title": "Video. Love on the dole."}
+next: {"id": "upfiperiod_008124", "title": "Video. Never talk to strangers."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The man who fell to earth,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The man who fell to earth.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. The man who fell to earth. <em>Sight and Sound</em>, <em>8</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

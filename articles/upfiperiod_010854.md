@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - The book of life."
-title_html: "Opening shots - The book of life."
+title: "Opening shots. The book of life."
+title_html: "Opening shots. The book of life."
 permalink: "/articles/upfiperiod_010854.html"
 objectid: "upfiperiod_010854"
 article_identifier: "UPFI-TCC-PER-00160.003"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 3
 issue_total: 132
-nearby: [{"id": "upfiperiod_010852", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010853", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010854", "title": "Opening shots - The book of life.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010855", "title": "Opening shots - Hot property - Brain fever.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010856", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010857", "title": "Opening shots - Angst in his pants.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010853", "title": "Opening shots - Must-see movies."}
-next: {"id": "upfiperiod_010855", "title": "Opening shots - Hot property - Brain fever."}
-citations: {"chicago": "“Opening shots - The book of life,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 6.", "mla": "“Opening shots - The book of life.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 6.", "apa": "(2016, Jan-Feb). Opening shots - The book of life. <em>Film Comment</em>, <em>52</em>(1), 6."}
+nearby: [{"id": "upfiperiod_010852", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010853", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010854", "title": "Opening shots. The book of life.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010855", "title": "Opening shots. Hot property - Brain fever.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010856", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010857", "title": "Opening shots. Angst in his pants.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010853", "title": "Opening shots. Must-see movies."}
+next: {"id": "upfiperiod_010855", "title": "Opening shots. Hot property - Brain fever."}
+citations: {"chicago": "“Opening shots. The book of life,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 6.", "mla": "“Opening shots. The book of life.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 6.", "apa": "(2016, Jan-Feb). Opening shots. The book of life. <em>Film Comment</em>, <em>52</em>(1), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

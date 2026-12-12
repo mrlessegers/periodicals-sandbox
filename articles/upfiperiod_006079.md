@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Outbreak."
-title_html: "Video - <em>Outbreak</em>."
+title: "Video. Outbreak."
+title_html: "Video. <em>Outbreak</em>."
 permalink: "/articles/upfiperiod_006079.html"
 objectid: "upfiperiod_006079"
 article_identifier: "UPFI-TCC-PER-00102.046"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 46
 issue_total: 91
-nearby: [{"id": "upfiperiod_006076", "title": "Video - <em>Circle of Friends</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006077", "title": "Video - <em>The Good Son</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006078", "title": "Video - <em>Mad Dogs and Englishmen</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006079", "title": "Video - <em>Outbreak</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006080", "title": "Video - <em>Rob Roy</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006081", "title": "Video - <em>Street Fighter</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006082", "title": "Video - <em>Terminal Velocity</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006078", "title": "Video - <em>Mad Dogs and Englishmen</em>."}
-next: {"id": "upfiperiod_006080", "title": "Video - <em>Rob Roy</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Outbreak</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Outbreak</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - Outbreak. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
+nearby: [{"id": "upfiperiod_006076", "title": "Video. <em>Circle of Friends</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006077", "title": "Video. <em>The Good Son</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006078", "title": "Video. <em>Mad Dogs and Englishmen</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006079", "title": "Video. <em>Outbreak</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006080", "title": "Video. <em>Rob Roy</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006081", "title": "Video. <em>Street Fighter</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006082", "title": "Video. <em>Terminal Velocity</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006078", "title": "Video. <em>Mad Dogs and Englishmen</em>."}
+next: {"id": "upfiperiod_006080", "title": "Video. <em>Rob Roy</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Outbreak</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Outbreak</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. Outbreak. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

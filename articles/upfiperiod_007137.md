@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - In love and war."
-title_html: "Video - In love and war."
+title: "Video. In love and war."
+title_html: "Video. In love and war."
 permalink: "/articles/upfiperiod_007137.html"
 objectid: "upfiperiod_007137"
 article_identifier: "UPFI-TCC-PER-00111.085"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 85
 issue_total: 125
-nearby: [{"id": "upfiperiod_007134", "title": "Video - Letter from an unknown woman.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007135", "title": "Video - The crow: city of angels.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007136", "title": "Video - Dracula dead and loving it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007137", "title": "Video - In love and war.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007138", "title": "Video - The silence of the hams/il selenzio dei prosciutti.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007139", "title": "Video - The van.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007140", "title": "Video - Blast.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007136", "title": "Video - Dracula dead and loving it."}
-next: {"id": "upfiperiod_007138", "title": "Video - The silence of the hams/il selenzio dei prosciutti."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - In love and war,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - In love and war.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video - In love and war. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
+nearby: [{"id": "upfiperiod_007134", "title": "Video. Letter from an unknown woman.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007135", "title": "Video. The crow: city of angels.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007136", "title": "Video. Dracula dead and loving it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007137", "title": "Video. In love and war.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007138", "title": "Video. The silence of the hams/il selenzio dei prosciutti.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007139", "title": "Video. The van.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007140", "title": "Video. Blast.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007136", "title": "Video. Dracula dead and loving it."}
+next: {"id": "upfiperiod_007138", "title": "Video. The silence of the hams/il selenzio dei prosciutti."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. In love and war,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. In love and war.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video. In love and war. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

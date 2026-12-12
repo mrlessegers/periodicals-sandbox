@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Joe Dante's Fleapit flashbacks - Night of blood horror."
-title_html: "Joe Dante's Fleapit flashbacks - Night of blood horror."
+title: "Joe Dante's Fleapit flashbacks. Night of blood horror."
+title_html: "Joe Dante's Fleapit flashbacks. Night of blood horror."
 permalink: "/articles/upfiperiod_011839.html"
 objectid: "upfiperiod_011839"
 article_identifier: "UPFI-TCC-PER-00165.015"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 15
 issue_total: 30
-nearby: [{"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks - Blood demon.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_011837", "title": "Joe Dante's Fleapit flashbacks - The blood on Satan's claw.", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks - Mad doctor on blood island.", "pages": "pp. 23-24 (3 p)", "here": false}, {"id": "upfiperiod_011839", "title": "Joe Dante's Fleapit flashbacks - Night of blood horror.", "pages": "pp. 24 (1 p)", "here": true}, {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks - Twitch of the death nerve.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_011841", "title": "Blood chiller review-o-rama!", "pages": "pp. 26-41 (16 p)", "here": false}, {"id": "upfiperiod_011842", "title": "DVD spotlight - UFO.", "pages": "pp. 42-47 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks - Mad doctor on blood island."}
-next: {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks - Twitch of the death nerve."}
-citations: {"chicago": "Joe Dante, “Joe Dante's Fleapit flashbacks - Night of blood horror,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 24.", "mla": "Dante, Joe. “Joe Dante's Fleapit flashbacks - Night of blood horror.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, p. 24.", "apa": "Dante, J. (2003, May). Joe Dante's Fleapit flashbacks - Night of blood horror. <em>Video Watchdog</em>, <em>1</em>(95), 24."}
+nearby: [{"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks. Blood demon.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_011837", "title": "Joe Dante's Fleapit flashbacks. The blood on Satan's claw.", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks. Mad doctor on blood island.", "pages": "pp. 23-24 (3 p)", "here": false}, {"id": "upfiperiod_011839", "title": "Joe Dante's Fleapit flashbacks. Night of blood horror.", "pages": "pp. 24 (1 p)", "here": true}, {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks. Twitch of the death nerve.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_011841", "title": "Blood chiller review-o-rama!", "pages": "pp. 26-41 (16 p)", "here": false}, {"id": "upfiperiod_011842", "title": "DVD spotlight. UFO.", "pages": "pp. 42-47 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_011838", "title": "Joe Dante's Fleapit flashbacks. Mad doctor on blood island."}
+next: {"id": "upfiperiod_011840", "title": "Joe Dante's Fleapit flashbacks. Twitch of the death nerve."}
+citations: {"chicago": "Joe Dante, “Joe Dante's Fleapit flashbacks. Night of blood horror,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 24.", "mla": "Dante, Joe. “Joe Dante's Fleapit flashbacks. Night of blood horror.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, p. 24.", "apa": "Dante, J. (2003, May). Joe Dante's Fleapit flashbacks. Night of blood horror. <em>Video Watchdog</em>, <em>1</em>(95), 24."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Granito: How to Nail a Dictator."
-title_html: "Film Reviews - Granito: How to Nail a Dictator."
+title: "Film Reviews. Granito: How to Nail a Dictator."
+title_html: "Film Reviews. Granito: How to Nail a Dictator."
 permalink: "/articles/upfiperiod_002629.html"
 objectid: "upfiperiod_002629"
 article_identifier: "UPFI-TCC-PER-00067.027"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 27
 issue_total: 50
-nearby: [{"id": "upfiperiod_002626", "title": "Film Reviews - Shame.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_002627", "title": "Film Reviews - The Autobiography of Nicolae Ceausescu.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002628", "title": "Film Reviews - Moneyball.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002629", "title": "Film Reviews - Granito: How to Nail a Dictator.", "pages": "pp. 55-57 (3 p)", "here": true}, {"id": "upfiperiod_002630", "title": "Film Reviews - Mysteries of Lisbon.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002631", "title": "Film Reviews - Tinker Tailor Soldier Spy.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002632", "title": "DVD Reviews - Poetry.", "pages": "pp. 61-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002628", "title": "Film Reviews - Moneyball."}
-next: {"id": "upfiperiod_002630", "title": "Film Reviews - Mysteries of Lisbon."}
-citations: {"chicago": "Dennis West, “Film Reviews - Granito: How to Nail a Dictator,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 55–57.", "mla": "West, Dennis. “Film Reviews - Granito: How to Nail a Dictator.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 55–57.", "apa": "West, D. (2011, Winter). Film Reviews - Granito: How to Nail a Dictator. <em>Cineaste</em>, <em>37</em>(1), 55–57."}
+nearby: [{"id": "upfiperiod_002626", "title": "Film Reviews. Shame.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_002627", "title": "Film Reviews. The Autobiography of Nicolae Ceausescu.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002628", "title": "Film Reviews. Moneyball.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002629", "title": "Film Reviews. Granito: How to Nail a Dictator.", "pages": "pp. 55-57 (3 p)", "here": true}, {"id": "upfiperiod_002630", "title": "Film Reviews. Mysteries of Lisbon.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002631", "title": "Film Reviews. Tinker Tailor Soldier Spy.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002632", "title": "DVD Reviews. Poetry.", "pages": "pp. 61-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002628", "title": "Film Reviews. Moneyball."}
+next: {"id": "upfiperiod_002630", "title": "Film Reviews. Mysteries of Lisbon."}
+citations: {"chicago": "Dennis West, “Film Reviews. Granito: How to Nail a Dictator,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 55–57.", "mla": "West, Dennis. “Film Reviews. Granito: How to Nail a Dictator.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 55–57.", "apa": "West, D. (2011, Winter). Film Reviews. Granito: How to Nail a Dictator. <em>Cineaste</em>, <em>37</em>(1), 55–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

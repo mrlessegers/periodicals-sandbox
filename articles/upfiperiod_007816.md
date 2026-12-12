@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The deal - Millennium Mickey."
-title_html: "The deal - Millennium Mickey."
+title: "The deal. Millennium Mickey."
+title_html: "The deal. Millennium Mickey."
 permalink: "/articles/upfiperiod_007816.html"
 objectid: "upfiperiod_007816"
 article_identifier: "UPFI-TCC-PER-00118.002"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 2
 issue_total: 119
-nearby: [{"id": "upfiperiod_007815", "title": "Editorial - Patronage games.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007816", "title": "The deal - Millennium Mickey.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_007817", "title": "The deal - Britfilm: Oscar nominations.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007818", "title": "The deal - 'Blade Runner' sequel.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007819", "title": "The deal - Filming the novel.", "pages": "p. 5 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007815", "title": "Editorial - Patronage games."}
-next: {"id": "upfiperiod_007817", "title": "The deal - Britfilm: Oscar nominations."}
-citations: {"chicago": "“The deal - Millennium Mickey,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 4.", "mla": "“The deal - Millennium Mickey.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 4.", "apa": "(1998, Mar). The deal - Millennium Mickey. <em>Sight and Sound</em>, <em>8</em>(3), 4."}
+nearby: [{"id": "upfiperiod_007815", "title": "Editorial. Patronage games.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007816", "title": "The deal. Millennium Mickey.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_007817", "title": "The deal. Britfilm: Oscar nominations.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007818", "title": "The deal. 'Blade Runner' sequel.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007819", "title": "The deal. Filming the novel.", "pages": "p. 5 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007815", "title": "Editorial. Patronage games."}
+next: {"id": "upfiperiod_007817", "title": "The deal. Britfilm: Oscar nominations."}
+citations: {"chicago": "“The deal. Millennium Mickey,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 4.", "mla": "“The deal. Millennium Mickey.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 4.", "apa": "(1998, Mar). The deal. Millennium Mickey. <em>Sight and Sound</em>, <em>8</em>(3), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

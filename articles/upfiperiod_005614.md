@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Theater of Blood."
-title_html: "Video - Theater of Blood."
+title: "Video. Theater of Blood."
+title_html: "Video. Theater of Blood."
 permalink: "/articles/upfiperiod_005614.html"
 objectid: "upfiperiod_005614"
 article_identifier: "UPFI-TCC-PER-00098.092"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 92
 issue_total: 147
-nearby: [{"id": "upfiperiod_005611", "title": "Video - Stargate.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005612", "title": "Video - Shallow Grave.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005613", "title": "Video - Choose Me.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005614", "title": "Video - Theater of Blood.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_005615", "title": "Video - D.O.A.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005616", "title": "Video - Above the Rim.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005617", "title": "Video - Crooklyn.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005613", "title": "Video - Choose Me."}
-next: {"id": "upfiperiod_005615", "title": "Video - D.O.A."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Theater of Blood,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Theater of Blood.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Theater of Blood. <em>Sight and Sound</em>, <em>5</em>(8), 59."}
+nearby: [{"id": "upfiperiod_005611", "title": "Video. Stargate.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005612", "title": "Video. Shallow Grave.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005613", "title": "Video. Choose Me.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005614", "title": "Video. Theater of Blood.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_005615", "title": "Video. D.O.A.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005616", "title": "Video. Above the Rim.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005617", "title": "Video. Crooklyn.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005613", "title": "Video. Choose Me."}
+next: {"id": "upfiperiod_005615", "title": "Video. D.O.A."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Theater of Blood,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Theater of Blood.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Theater of Blood. <em>Sight and Sound</em>, <em>5</em>(8), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - To have and have not."
-title_html: "Video - To have and have not."
+title: "Video. To have and have not."
+title_html: "Video. To have and have not."
 permalink: "/articles/upfiperiod_008028.html"
 objectid: "upfiperiod_008028"
 article_identifier: "UPFI-TCC-PER-00119.094"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 94
 issue_total: 97
-nearby: [{"id": "upfiperiod_008025", "title": "Video - A star is born.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008026", "title": "Video - Stromboli/Stromboli, terra di dio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008027", "title": "Video - Tea for two.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008028", "title": "Video - To have and have not.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008029", "title": "Video - Turbulence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008030", "title": "Video - Craving desire.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008031", "title": "Video - Dragon Lord/long shaoye. ", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008027", "title": "Video - Tea for two."}
-next: {"id": "upfiperiod_008029", "title": "Video - Turbulence."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - To have and have not,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - To have and have not.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - To have and have not. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
+nearby: [{"id": "upfiperiod_008025", "title": "Video. A star is born.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008026", "title": "Video. Stromboli/Stromboli, terra di dio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008027", "title": "Video. Tea for two.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008028", "title": "Video. To have and have not.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008029", "title": "Video. Turbulence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008030", "title": "Video. Craving desire.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008031", "title": "Video. Dragon Lord/long shaoye.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008027", "title": "Video. Tea for two."}
+next: {"id": "upfiperiod_008029", "title": "Video. Turbulence."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. To have and have not,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. To have and have not.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. To have and have not. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

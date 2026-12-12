@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Maid in America."
-title_html: "Short Takes - Maid in America."
+title: "Short Takes. Maid in America."
+title_html: "Short Takes. Maid in America."
 permalink: "/articles/upfiperiod_002471.html"
 objectid: "upfiperiod_002471"
 article_identifier: "UPFI-TCC-PER-00063.037"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 37
 issue_total: 39
-nearby: [{"id": "upfiperiod_002468", "title": "Communiques - The Montreal World Film Festival.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_002469", "title": "Short Takes - Absolute Wilson.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_002470", "title": "Short Takes - Jesus Camp.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_002471", "title": "Short Takes - Maid in America.", "pages": "p. 88 (1 p)", "here": true}, {"id": "upfiperiod_002472", "title": "Short Takes - Out of Place: Memories of Edward Said.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_002473", "title": "Short Takes - The World According to Sesame Street.", "pages": "p. 88 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002470", "title": "Short Takes - Jesus Camp."}
-next: {"id": "upfiperiod_002472", "title": "Short Takes - Out of Place: Memories of Edward Said."}
-citations: {"chicago": "Mary Bowen, “Short Takes - Maid in America,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 88.", "mla": "Bowen, Mary. “Short Takes - Maid in America.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 88.", "apa": "Bowen, M. (2006, Winter). Short Takes - Maid in America. <em>Cineaste</em>, <em>32</em>(1), 88."}
+nearby: [{"id": "upfiperiod_002468", "title": "Communiques. The Montreal World Film Festival.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_002469", "title": "Short Takes. Absolute Wilson.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_002470", "title": "Short Takes. Jesus Camp.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_002471", "title": "Short Takes. Maid in America.", "pages": "p. 88 (1 p)", "here": true}, {"id": "upfiperiod_002472", "title": "Short Takes. Out of Place: Memories of Edward Said.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_002473", "title": "Short Takes. The World According to Sesame Street.", "pages": "p. 88 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002470", "title": "Short Takes. Jesus Camp."}
+next: {"id": "upfiperiod_002472", "title": "Short Takes. Out of Place: Memories of Edward Said."}
+citations: {"chicago": "Mary Bowen, “Short Takes. Maid in America,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 88.", "mla": "Bowen, Mary. “Short Takes. Maid in America.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 88.", "apa": "Bowen, M. (2006, Winter). Short Takes. Maid in America. <em>Cineaste</em>, <em>32</em>(1), 88."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

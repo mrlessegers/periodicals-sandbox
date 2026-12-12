@@ -26,8 +26,8 @@ issue_year: "1999"
 link_external: ""
 position: 21
 issue_total: 22
-nearby: [{"id": "upfiperiod_014063", "title": "Books in Review - <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>.", "pages": "p. 141 (1 p)", "here": false}, {"id": "upfiperiod_014064", "title": "Books in Review - <em>Spaghetti Westerns</em>.", "pages": "pp. 141-142 (2 p)", "here": false}, {"id": "upfiperiod_014065", "title": "Books in Review - <em>Video Editing and Postproduction</em>.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014066", "title": "Projecting the Movies", "pages": "p. 143 (1 p)", "here": true}, {"id": "upfiperiod_014067", "title": "Editor's Note", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014065", "title": "Books in Review - <em>Video Editing and Postproduction</em>."}
+nearby: [{"id": "upfiperiod_014063", "title": "Books in Review. <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>.", "pages": "p. 141 (1 p)", "here": false}, {"id": "upfiperiod_014064", "title": "Books in Review. <em>Spaghetti Westerns</em>.", "pages": "pp. 141-142 (2 p)", "here": false}, {"id": "upfiperiod_014065", "title": "Books in Review. <em>Video Editing and Postproduction</em>.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014066", "title": "Projecting the Movies", "pages": "p. 143 (1 p)", "here": true}, {"id": "upfiperiod_014067", "title": "Editor's Note", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014065", "title": "Books in Review. <em>Video Editing and Postproduction</em>."}
 next: {"id": "upfiperiod_014067", "title": "Editor's Note"}
 citations: {"chicago": "Ray Zone and Chuck Roblin, “Projecting the Movies,” <em>American Cinematographer</em> 80, no. 5 (May 1999): 143.", "mla": "Zone, Ray, and Chuck Roblin. “Projecting the Movies.” <em>American Cinematographer</em>, vol. 80, no. 5, May 1999, p. 143.", "apa": "Zone, R. & Roblin, C. (1999, May). Projecting the Movies. <em>American Cinematographer</em>, <em>80</em>(5), 143."}
 location: "Teddy Co Periodical Collection Section"

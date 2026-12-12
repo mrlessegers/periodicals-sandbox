@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Delicatessen."
-title_html: "Video - <em>Delicatessen</em>."
+title: "Video. Delicatessen."
+title_html: "Video. <em>Delicatessen</em>."
 permalink: "/articles/upfiperiod_003245.html"
 objectid: "upfiperiod_003245"
 article_identifier: "UPFI-TCC-PER-00078.095"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 95
 issue_total: 145
-nearby: [{"id": "upfiperiod_003242", "title": "Video - <em>Blue Velvet</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003243", "title": "Video - <em>Close My Eyes</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003244", "title": "Video - <em>Cry-Baby</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003245", "title": "Video - <em>Delicatessen</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003246", "title": "Video - <em>Die Hard 2</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003247", "title": "Video - <em>Easy Come, Easy Go</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003248", "title": "Video - <em>E.T. The Extra-Terrestrial</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003244", "title": "Video - <em>Cry-Baby</em>."}
-next: {"id": "upfiperiod_003246", "title": "Video - <em>Die Hard 2</em>."}
-citations: {"chicago": "William Green, “Video - <em>Delicatessen</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 68.", "mla": "Green, William. “Video - <em>Delicatessen</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 68.", "apa": "Green, W. (1992, Sept). Video - Delicatessen. <em>Sight and Sound</em>, <em>2</em>(5), 68."}
+nearby: [{"id": "upfiperiod_003242", "title": "Video. <em>Blue Velvet</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003243", "title": "Video. <em>Close My Eyes</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003244", "title": "Video. <em>Cry-Baby</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003245", "title": "Video. <em>Delicatessen</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003246", "title": "Video. <em>Die Hard 2</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003247", "title": "Video. <em>Easy Come, Easy Go</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003248", "title": "Video. <em>E.T. The Extra-Terrestrial</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003244", "title": "Video. <em>Cry-Baby</em>."}
+next: {"id": "upfiperiod_003246", "title": "Video. <em>Die Hard 2</em>."}
+citations: {"chicago": "William Green, “Video. <em>Delicatessen</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 68.", "mla": "Green, William. “Video. <em>Delicatessen</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 68.", "apa": "Green, W. (1992, Sept). Video. Delicatessen. <em>Sight and Sound</em>, <em>2</em>(5), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

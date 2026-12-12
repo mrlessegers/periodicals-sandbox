@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Men of War."
-title_html: "Video - Men of War."
+title: "Video. Men of War."
+title_html: "Video. Men of War."
 permalink: "/articles/upfiperiod_005284.html"
 objectid: "upfiperiod_005284"
 article_identifier: "UPFI-TCC-PER-00095.058"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 58
 issue_total: 89
-nearby: [{"id": "upfiperiod_005281", "title": "Video - Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video - Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005283", "title": "Video - Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005284", "title": "Video - Men of War.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005285", "title": "Video - Night Caller.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005286", "title": "Video - One Wedding and Lots of Funerals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005287", "title": "Video - Savate.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005283", "title": "Video - Harmful Intent."}
-next: {"id": "upfiperiod_005285", "title": "Video - Night Caller."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Men of War,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Men of War.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Men of War. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005281", "title": "Video. Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video. Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005283", "title": "Video. Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005284", "title": "Video. Men of War.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005285", "title": "Video. Night Caller.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005286", "title": "Video. One Wedding and Lots of Funerals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005287", "title": "Video. Savate.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005283", "title": "Video. Harmful Intent."}
+next: {"id": "upfiperiod_005285", "title": "Video. Night Caller."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Men of War,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Men of War.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Men of War. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

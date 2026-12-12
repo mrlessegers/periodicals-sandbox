@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Retail - Speechless."
-title_html: "Retail - <em>Speechless</em>."
+title: "Retail. Speechless."
+title_html: "Retail. <em>Speechless</em>."
 permalink: "/articles/upfiperiod_006217.html"
 objectid: "upfiperiod_006217"
 article_identifier: "UPFI-TCC-PER-00103.092"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 92
 issue_total: 103
-nearby: [{"id": "upfiperiod_006214", "title": "Retail - <em>The Slingshot (Kadisbellan)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006215", "title": "Retail - <em>Sleeping Beauty</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006216", "title": "Retail - <em>Solitaire for 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006217", "title": "Retail - <em>Speechless</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006218", "title": "Retail - <em>Threesome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006219", "title": "Retail - <em>War of the Buttons</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006220", "title": "Retail - <em>Weekend at Bernie's II</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006216", "title": "Retail - <em>Solitaire for 2</em>."}
-next: {"id": "upfiperiod_006218", "title": "Retail - <em>Threesome</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail - <em>Speechless</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail - <em>Speechless</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 60.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail - Speechless. <em>Sight and Sound</em>, <em>6</em>(3), 60."}
+nearby: [{"id": "upfiperiod_006214", "title": "Retail. <em>The Slingshot (Kadisbellan)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006215", "title": "Retail. <em>Sleeping Beauty</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006216", "title": "Retail. <em>Solitaire for 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006217", "title": "Retail. <em>Speechless</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006218", "title": "Retail. <em>Threesome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006219", "title": "Retail. <em>War of the Buttons</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006220", "title": "Retail. <em>Weekend at Bernie's II</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006216", "title": "Retail. <em>Solitaire for 2</em>."}
+next: {"id": "upfiperiod_006218", "title": "Retail. <em>Threesome</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail. <em>Speechless</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail. <em>Speechless</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 60.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail. Speechless. <em>Sight and Sound</em>, <em>6</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

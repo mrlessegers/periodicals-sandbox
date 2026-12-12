@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Sound - Over the edge: Tristan Patterson versus the dragonslayer."
-title_html: "Sound - Over the edge: Tristan Patterson versus the dragonslayer."
+title: "Sound. Over the edge: Tristan Patterson versus the dragonslayer."
+title_html: "Sound. Over the edge: Tristan Patterson versus the dragonslayer."
 permalink: "/articles/upfiperiod_009948.html"
 objectid: "upfiperiod_009948"
 article_identifier: "UPFI-TCC-PER-00149.015"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 15
 issue_total: 66
-nearby: [{"id": "upfiperiod_009945", "title": "Opening shots - The last 10 films I've seen: Mia Hansen-Love.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009946", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009947", "title": "Fade out - Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. ", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009948", "title": "Sound - Over the edge: Tristan Patterson versus the dragonslayer.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_009949", "title": "Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009950", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009951", "title": "Futher research - Shadow world: from the studio system to poverty row, the relentlessly cruel films of Edward L. Cahn were made at a breakneck speed.", "pages": "pp. 20-21 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009947", "title": "Fade out - Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. "}
-next: {"id": "upfiperiod_009949", "title": "Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix."}
-citations: {"chicago": "Chris Chang, “Sound - Over the edge: Tristan Patterson versus the dragonslayer,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 16.", "mla": "Chang, Chris. “Sound - Over the edge: Tristan Patterson versus the dragonslayer.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 16.", "apa": "Chang, C. (2011, Nov-Dec). Sound - Over the edge: Tristan Patterson versus the dragonslayer. <em>Film Comment</em>, <em>47</em>(6), 16."}
+nearby: [{"id": "upfiperiod_009945", "title": "Opening shots. The last 10 films I've seen: Mia Hansen-Love.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009946", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009947", "title": "Fade out. Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. ", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009948", "title": "Sound. Over the edge: Tristan Patterson versus the dragonslayer.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_009949", "title": "Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009950", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009951", "title": "Futher research - Shadow world: from the studio system to poverty row, the relentlessly cruel films of Edward L. Cahn were made at a breakneck speed.", "pages": "pp. 20-21 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009947", "title": "Fade out. Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. "}
+next: {"id": "upfiperiod_009949", "title": "Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix."}
+citations: {"chicago": "Chris Chang, “Sound. Over the edge: Tristan Patterson versus the dragonslayer,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 16.", "mla": "Chang, Chris. “Sound. Over the edge: Tristan Patterson versus the dragonslayer.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 16.", "apa": "Chang, C. (2011, Nov-Dec). Sound. Over the edge: Tristan Patterson versus the dragonslayer. <em>Film Comment</em>, <em>47</em>(6), 16."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

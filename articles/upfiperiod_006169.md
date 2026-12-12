@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rental - Free Willy 2."
-title_html: "Rental - <em>Free Willy 2</em>."
+title: "Rental. Free Willy 2."
+title_html: "Rental. <em>Free Willy 2</em>."
 permalink: "/articles/upfiperiod_006169.html"
 objectid: "upfiperiod_006169"
 article_identifier: "UPFI-TCC-PER-00103.044"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 44
 issue_total: 103
-nearby: [{"id": "upfiperiod_006166", "title": "Video - <em>Die Hard with a Vengeance</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006167", "title": "Rental - <em>Beyond Rangoon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006168", "title": "Rental - <em>Exquisite Tenderness</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006169", "title": "Rental - <em>Free Willy 2</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006170", "title": "Rental - <em>A Man of No Importance</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006171", "title": "Rental - <em>Nobody's Fool</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006172", "title": "Rental - <em>A Simple Twist of Fate</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006168", "title": "Rental - <em>Exquisite Tenderness</em>."}
-next: {"id": "upfiperiod_006170", "title": "Rental - <em>A Man of No Importance</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Rental - <em>Free Willy 2</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Rental - <em>Free Willy 2</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 58.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Rental - Free Willy 2. <em>Sight and Sound</em>, <em>6</em>(3), 58."}
+nearby: [{"id": "upfiperiod_006166", "title": "Video. <em>Die Hard with a Vengeance</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006167", "title": "Rental. <em>Beyond Rangoon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006168", "title": "Rental. <em>Exquisite Tenderness</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006169", "title": "Rental. <em>Free Willy 2</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006170", "title": "Rental. <em>A Man of No Importance</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006171", "title": "Rental. <em>Nobody's Fool</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006172", "title": "Rental. <em>A Simple Twist of Fate</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006168", "title": "Rental. <em>Exquisite Tenderness</em>."}
+next: {"id": "upfiperiod_006170", "title": "Rental. <em>A Man of No Importance</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Rental. <em>Free Willy 2</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Rental. <em>Free Willy 2</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 58.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Rental. Free Willy 2. <em>Sight and Sound</em>, <em>6</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

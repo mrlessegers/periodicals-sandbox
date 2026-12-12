@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Quiet Days in Clichy (Jours tranquilles a Clichy)."
-title_html: "Video - <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>."
+title: "Video. Quiet Days in Clichy (Jours tranquilles a Clichy)."
+title_html: "Video. <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>."
 permalink: "/articles/upfiperiod_006032.html"
 objectid: "upfiperiod_006032"
 article_identifier: "UPFI-TCC-PER-00101.157"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 157
 issue_total: 157
-nearby: [{"id": "upfiperiod_006029", "title": "Video - <em>The Unforgiven</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006030", "title": "Video - <em>La Vie de Chateau</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006031", "title": "Video - <em>Camera Afrique/Camera Arabe</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006032", "title": "Video - <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>.", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_006031", "title": "Video - <em>Camera Afrique/Camera Arabe</em>."}
+nearby: [{"id": "upfiperiod_006029", "title": "Video. <em>The Unforgiven</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006030", "title": "Video. <em>La Vie de Chateau</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006031", "title": "Video. <em>Camera Afrique/Camera Arabe</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006032", "title": "Video. <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_006031", "title": "Video. <em>Camera Afrique/Camera Arabe</em>."}
 next: null
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video - Quiet Days in Clichy (Jours tranquilles a Clichy). <em>Sight and Sound</em>, <em>5</em>(11), 62."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Quiet Days in Clichy (Jours tranquilles a Clichy)</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video. Quiet Days in Clichy (Jours tranquilles a Clichy). <em>Sight and Sound</em>, <em>5</em>(11), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

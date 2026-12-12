@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film technology - Restorations or alterations."
-title_html: "Film technology - Restorations or alterations."
+title: "Film technology. Restorations or alterations."
+title_html: "Film technology. Restorations or alterations."
 permalink: "/articles/upfiperiod_014414.html"
 objectid: "upfiperiod_014414"
 article_identifier: "UPFI-TCC-PER-00171.010"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 10
 issue_total: 51
-nearby: [{"id": "upfiperiod_014411", "title": "Viewpoints - HP comments.", "pages": "pp. 14,16 (2 p)", "here": false}, {"id": "upfiperiod_014412", "title": "Film technology - HP interviews Robert Harris on film restoration.", "pages": "pp. 29-34 (6 p)", "here": false}, {"id": "upfiperiod_014413", "title": "Film technology - Noah's ark: making and restoring an early vitaphone spectacle.", "pages": "pp. 35-45 (11 p)", "here": false}, {"id": "upfiperiod_014414", "title": "Film technology - Restorations or alterations.", "pages": "pp. 46-53 (8 p)", "here": true}, {"id": "upfiperiod_014415", "title": "Film technology - Seeing films in the theater.", "pages": "pp. 54-61 (8 p)", "here": false}, {"id": "upfiperiod_014416", "title": "Film technology - Horizon sag.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_014417", "title": "Film technology - Dimension 150.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014413", "title": "Film technology - Noah's ark: making and restoring an early vitaphone spectacle."}
-next: {"id": "upfiperiod_014415", "title": "Film technology - Seeing films in the theater."}
-citations: {"chicago": "Richard W. Haines, “Film technology - Restorations or alterations,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 46–53.", "mla": "Haines, Richard W.. “Film technology - Restorations or alterations.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 46–53.", "apa": "Haines, R. W. (1991/1992, Winter). Film technology - Restorations or alterations. <em>The Perfect Vision</em>, <em>3</em>(12), 46–53."}
+nearby: [{"id": "upfiperiod_014411", "title": "Viewpoints. HP comments.", "pages": "pp. 14,16 (2 p)", "here": false}, {"id": "upfiperiod_014412", "title": "Film technology. HP interviews Robert Harris on film restoration.", "pages": "pp. 29-34 (6 p)", "here": false}, {"id": "upfiperiod_014413", "title": "Film technology. Noah's ark: making and restoring an early vitaphone spectacle.", "pages": "pp. 35-45 (11 p)", "here": false}, {"id": "upfiperiod_014414", "title": "Film technology. Restorations or alterations.", "pages": "pp. 46-53 (8 p)", "here": true}, {"id": "upfiperiod_014415", "title": "Film technology. Seeing films in the theater.", "pages": "pp. 54-61 (8 p)", "here": false}, {"id": "upfiperiod_014416", "title": "Film technology. Horizon sag.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_014417", "title": "Film technology. Dimension 150.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014413", "title": "Film technology. Noah's ark: making and restoring an early vitaphone spectacle."}
+next: {"id": "upfiperiod_014415", "title": "Film technology. Seeing films in the theater."}
+citations: {"chicago": "Richard W. Haines, “Film technology. Restorations or alterations,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 46–53.", "mla": "Haines, Richard W.. “Film technology. Restorations or alterations.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 46–53.", "apa": "Haines, R. W. (1991/1992, Winter). Film technology. Restorations or alterations. <em>The Perfect Vision</em>, <em>3</em>(12), 46–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

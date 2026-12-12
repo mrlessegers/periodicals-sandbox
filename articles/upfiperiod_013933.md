@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - They Crawl (LIONS GATE)."
-title_html: "The Video Eye of Dr. Cyclops - <em>They Crawl</em> (LIONS GATE)."
+title: "The Video Eye of Dr. Cyclops. They Crawl (LIONS GATE)."
+title_html: "The Video Eye of Dr. Cyclops. <em>They Crawl</em> (LIONS GATE)."
 permalink: "/articles/upfiperiod_013933.html"
 objectid: "upfiperiod_013933"
 article_identifier: "UPFI-TCC-PER-00280.007"
@@ -26,10 +26,10 @@ issue_year: "2002"
 link_external: ""
 position: 7
 issue_total: 21
-nearby: [{"id": "upfiperiod_013930", "title": "The Video Eye of Dr. Cyclops - <em>Hellion: The Devil's Playground</em> (SPARTAN).", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_013931", "title": "The Video Eye of Dr. Cyclops - <em>Spiders 2</em> (LIONS GATE).", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_013932", "title": "The Video Eye of Dr. Cyclops - <em>Fangs</em> (LIONS GATE).", "pages": "p. 27 (1 p)", "here": false}, {"id": "upfiperiod_013933", "title": "The Video Eye of Dr. Cyclops - <em>They Crawl</em> (LIONS GATE).", "pages": "p. 27 (1 p)", "here": true}, {"id": "upfiperiod_013934", "title": "Darkness Falls and Fear Rises", "pages": "pp. 28-33, 80 (7 p)", "here": false}, {"id": "upfiperiod_013935", "title": "Final Destination 2: Meeting by Accident", "pages": "pp. 34-38 (5 p)", "here": false}, {"id": "upfiperiod_013936", "title": "House Creeper", "pages": "pp. 40-44 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013932", "title": "The Video Eye of Dr. Cyclops - <em>Fangs</em> (LIONS GATE)."}
+nearby: [{"id": "upfiperiod_013930", "title": "The Video Eye of Dr. Cyclops. <em>Hellion: The Devil's Playground</em> (SPARTAN).", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_013931", "title": "The Video Eye of Dr. Cyclops. <em>Spiders 2</em> (LIONS GATE).", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_013932", "title": "The Video Eye of Dr. Cyclops. <em>Fangs</em> (LIONS GATE).", "pages": "p. 27 (1 p)", "here": false}, {"id": "upfiperiod_013933", "title": "The Video Eye of Dr. Cyclops. <em>They Crawl</em> (LIONS GATE).", "pages": "p. 27 (1 p)", "here": true}, {"id": "upfiperiod_013934", "title": "Darkness Falls and Fear Rises", "pages": "pp. 28-33, 80 (7 p)", "here": false}, {"id": "upfiperiod_013935", "title": "Final Destination 2: Meeting by Accident", "pages": "pp. 34-38 (5 p)", "here": false}, {"id": "upfiperiod_013936", "title": "House Creeper", "pages": "pp. 40-44 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013932", "title": "The Video Eye of Dr. Cyclops. <em>Fangs</em> (LIONS GATE)."}
 next: {"id": "upfiperiod_013934", "title": "Darkness Falls and Fear Rises"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>They Crawl</em> (LIONS GATE),” <em>Fangoria</em> no. 219 (Jan 2002): 27.", "mla": "“The Video Eye of Dr. Cyclops - <em>They Crawl</em> (LIONS GATE).” <em>Fangoria</em>, no. 219, Jan 2002, p. 27.", "apa": "(2002, Jan). The Video Eye of Dr. Cyclops - They Crawl (LIONS GATE). <em>Fangoria</em>(219), 27."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>They Crawl</em> (LIONS GATE),” <em>Fangoria</em> no. 219 (Jan 2002): 27.", "mla": "“The Video Eye of Dr. Cyclops. <em>They Crawl</em> (LIONS GATE).” <em>Fangoria</em>, no. 219, Jan 2002, p. 27.", "apa": "(2002, Jan). The Video Eye of Dr. Cyclops. They Crawl (LIONS GATE). <em>Fangoria</em>(219), 27."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

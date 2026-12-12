@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Austin Powers internaitonal man of mystery."
-title_html: "Reviews - Austin Powers internaitonal man of mystery."
+title: "Reviews. Austin Powers internaitonal man of mystery."
+title_html: "Reviews. Austin Powers internaitonal man of mystery."
 permalink: "/articles/upfiperiod_007191.html"
 objectid: "upfiperiod_007191"
 article_identifier: "UPFI-TCC-PER-00112.013"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 13
 issue_total: 90
-nearby: [{"id": "upfiperiod_007188", "title": "The box - BBC fatcats... Ellen gets comfortable... 'ER' for Emmy?", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_007189", "title": "Soundtrack - Hearing the invisible.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007190", "title": "Reviews - Addicted to love.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007191", "title": "Reviews - Austin Powers internaitonal man of mystery.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_007192", "title": "Reviews - Career girls.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007193", "title": "Reviews - Cloud-capped star/ meghe dhaka tara.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007194", "title": "Reviews - Conspiracy theory.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007190", "title": "Reviews - Addicted to love."}
-next: {"id": "upfiperiod_007192", "title": "Reviews - Career girls."}
-citations: {"chicago": "Ben Thompson, “Reviews - Austin Powers internaitonal man of mystery,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 37–38.", "mla": "Thompson, Ben. “Reviews - Austin Powers internaitonal man of mystery.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 37–38.", "apa": "Thompson, B. (1997, Sept). Reviews - Austin Powers internaitonal man of mystery. <em>Sight and Sound</em>, <em>7</em>(9), 37–38."}
+nearby: [{"id": "upfiperiod_007188", "title": "The box. BBC fatcats... Ellen gets comfortable... 'ER' for Emmy?", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_007189", "title": "Soundtrack - Hearing the invisible.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007190", "title": "Reviews. Addicted to love.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007191", "title": "Reviews. Austin Powers internaitonal man of mystery.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_007192", "title": "Reviews. Career girls.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007193", "title": "Reviews. Cloud-capped star/ meghe dhaka tara.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007194", "title": "Reviews. Conspiracy theory.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007190", "title": "Reviews. Addicted to love."}
+next: {"id": "upfiperiod_007192", "title": "Reviews. Career girls."}
+citations: {"chicago": "Ben Thompson, “Reviews. Austin Powers internaitonal man of mystery,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 37–38.", "mla": "Thompson, Ben. “Reviews. Austin Powers internaitonal man of mystery.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 37–38.", "apa": "Thompson, B. (1997, Sept). Reviews. Austin Powers internaitonal man of mystery. <em>Sight and Sound</em>, <em>7</em>(9), 37–38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

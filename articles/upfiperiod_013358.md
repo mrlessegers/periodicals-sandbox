@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The Empire of Fear."
-title_html: "Nightmare Library - <em>The Empire of Fear</em>."
+title: "Nightmare Library. The Empire of Fear."
+title_html: "Nightmare Library. <em>The Empire of Fear</em>."
 permalink: "/articles/upfiperiod_013358.html"
 objectid: "upfiperiod_013358"
 article_identifier: "UPFI-TCC-PER-00253.019"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 19
 issue_total: 20
-nearby: [{"id": "upfiperiod_013355", "title": "Nightmare Library - <em>Black Cocktail</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_013356", "title": "Nightmare Library - <em>Under the Fang</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_013357", "title": "Nightmare Library - <em>The Eyes of Night</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_013358", "title": "Nightmare Library - <em>The Empire of Fear</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_013359", "title": "Nightmare Library - <em>Reprisal</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013357", "title": "Nightmare Library - <em>The Eyes of Night</em>."}
-next: {"id": "upfiperiod_013359", "title": "Nightmare Library - <em>Reprisal</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>The Empire of Fear</em>,” <em>Fangoria</em> no. 108 (Nov 1991): 57.", "mla": "Marotta, Linda. “Nightmare Library - <em>The Empire of Fear</em>.” <em>Fangoria</em>, no. 108, Nov 1991, p. 57.", "apa": "Marotta, L. (1991, Nov). Nightmare Library - The Empire of Fear. <em>Fangoria</em>(108), 57."}
+nearby: [{"id": "upfiperiod_013355", "title": "Nightmare Library. <em>Black Cocktail</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_013356", "title": "Nightmare Library. <em>Under the Fang</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_013357", "title": "Nightmare Library. <em>The Eyes of Night</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_013358", "title": "Nightmare Library. <em>The Empire of Fear</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_013359", "title": "Nightmare Library. <em>Reprisal</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013357", "title": "Nightmare Library. <em>The Eyes of Night</em>."}
+next: {"id": "upfiperiod_013359", "title": "Nightmare Library. <em>Reprisal</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>The Empire of Fear</em>,” <em>Fangoria</em> no. 108 (Nov 1991): 57.", "mla": "Marotta, Linda. “Nightmare Library. <em>The Empire of Fear</em>.” <em>Fangoria</em>, no. 108, Nov 1991, p. 57.", "apa": "Marotta, L. (1991, Nov). Nightmare Library. The Empire of Fear. <em>Fangoria</em>(108), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

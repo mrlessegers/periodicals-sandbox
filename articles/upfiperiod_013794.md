@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - House of Pain."
-title_html: "Nightmare Library - <em>House of Pain</em>."
+title: "Nightmare Library. House of Pain."
+title_html: "Nightmare Library. <em>House of Pain</em>."
 permalink: "/articles/upfiperiod_013794.html"
 objectid: "upfiperiod_013794"
 article_identifier: "UPFI-TCC-PER-00273.020"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 20
 issue_total: 22
-nearby: [{"id": "upfiperiod_013791", "title": "Notes from the Underground: Satan's Menagerie", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_013792", "title": "Nightmare Library - <em>Black House</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013793", "title": "Nightmare Library - <em>Dial Your Dreams</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013794", "title": "Nightmare Library - <em>House of Pain</em>.", "pages": "pp. 73-74 (2 p)", "here": true}, {"id": "upfiperiod_013795", "title": "Nightmare Library - <em>Bitten</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013796", "title": "Nightmare Library - <em>Deep Midnight</em>.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013793", "title": "Nightmare Library - <em>Dial Your Dreams</em>."}
-next: {"id": "upfiperiod_013795", "title": "Nightmare Library - <em>Bitten</em>."}
-citations: {"chicago": "Michael Rowe, “Nightmare Library - <em>House of Pain</em>,” <em>Fangoria</em> no. 208 (Nov 2001): 73–74.", "mla": "Rowe, Michael. “Nightmare Library - <em>House of Pain</em>.” <em>Fangoria</em>, no. 208, Nov 2001, pp. 73–74.", "apa": "Rowe, M. (2001, Nov). Nightmare Library - House of Pain. <em>Fangoria</em>(208), 73–74."}
+nearby: [{"id": "upfiperiod_013791", "title": "Notes from the Underground: Satan's Menagerie", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_013792", "title": "Nightmare Library. <em>Black House</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013793", "title": "Nightmare Library. <em>Dial Your Dreams</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013794", "title": "Nightmare Library. <em>House of Pain</em>.", "pages": "pp. 73-74 (2 p)", "here": true}, {"id": "upfiperiod_013795", "title": "Nightmare Library. <em>Bitten</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013796", "title": "Nightmare Library. <em>Deep Midnight</em>.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013793", "title": "Nightmare Library. <em>Dial Your Dreams</em>."}
+next: {"id": "upfiperiod_013795", "title": "Nightmare Library. <em>Bitten</em>."}
+citations: {"chicago": "Michael Rowe, “Nightmare Library. <em>House of Pain</em>,” <em>Fangoria</em> no. 208 (Nov 2001): 73–74.", "mla": "Rowe, Michael. “Nightmare Library. <em>House of Pain</em>.” <em>Fangoria</em>, no. 208, Nov 2001, pp. 73–74.", "apa": "Rowe, M. (2001, Nov). Nightmare Library. House of Pain. <em>Fangoria</em>(208), 73–74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

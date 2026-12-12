@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Gamer."
-title_html: "Reviews - Gamer."
+title: "Reviews. Gamer."
+title_html: "Reviews. Gamer."
 permalink: "/articles/upfiperiod_008688.html"
 objectid: "upfiperiod_008688"
 article_identifier: "UPFI-TCC-PER-00126.048"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 48
 issue_total: 94
-nearby: [{"id": "upfiperiod_008685", "title": "Reviews - Fantastic Mr. Fox.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008686", "title": "Reviews - The final destination.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_008687", "title": "Reviews - The first day of the rest of your life.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008688", "title": "Reviews - Gamer.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_008689", "title": "Reviews - G.I. Joe the rise of cobra.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008690", "title": "Reviews - The goods live hard sell hard.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008691", "title": "Reviews - Greek Pete.", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008687", "title": "Reviews - The first day of the rest of your life."}
-next: {"id": "upfiperiod_008689", "title": "Reviews - G.I. Joe the rise of cobra."}
-citations: {"chicago": "Kim Newman, “Reviews - Gamer,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 61–62.", "mla": "Newman, Kim. “Reviews - Gamer.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 61–62.", "apa": "Newman, K. (2009, Nov). Reviews - Gamer. <em>Sight and Sound</em>, <em>19</em>(11), 61–62."}
+nearby: [{"id": "upfiperiod_008685", "title": "Reviews. Fantastic Mr. Fox.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008686", "title": "Reviews. The final destination.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_008687", "title": "Reviews. The first day of the rest of your life.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008688", "title": "Reviews. Gamer.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_008689", "title": "Reviews. G.I. Joe the rise of cobra.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008690", "title": "Reviews. The goods live hard sell hard.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008691", "title": "Reviews. Greek Pete.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008687", "title": "Reviews. The first day of the rest of your life."}
+next: {"id": "upfiperiod_008689", "title": "Reviews. G.I. Joe the rise of cobra."}
+citations: {"chicago": "Kim Newman, “Reviews. Gamer,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 61–62.", "mla": "Newman, Kim. “Reviews. Gamer.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 61–62.", "apa": "Newman, K. (2009, Nov). Reviews. Gamer. <em>Sight and Sound</em>, <em>19</em>(11), 61–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

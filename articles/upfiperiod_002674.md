@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - Red Psalm."
-title_html: "Staff Recommendations - Red Psalm."
+title: "Staff Recommendations. Red Psalm."
+title_html: "Staff Recommendations. Red Psalm."
 permalink: "/articles/upfiperiod_002674.html"
 objectid: "upfiperiod_002674"
 article_identifier: "UPFI-TCC-PER-00068.021"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 21
 issue_total: 34
-nearby: [{"id": "upfiperiod_002671", "title": "Three Colors: Blue, White, Red.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002672", "title": "Staff Recommendations - The Complete Jean Vigo.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002673", "title": "Staff Recommendations - Island of Lost Souls.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002674", "title": "Staff Recommendations - Red Psalm.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_002675", "title": "Staff Recommendations - Romeo, Juliet and Darkness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002676", "title": "Staff Recommendations - 12 Angry Men.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002677", "title": "Book Reviews - Nicholas Ray: The Glorious Failure of an American Director.", "pages": "pp. 63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002673", "title": "Staff Recommendations - Island of Lost Souls."}
-next: {"id": "upfiperiod_002675", "title": "Staff Recommendations - Romeo, Juliet and Darkness."}
-citations: {"chicago": "Jared Rapfogel, “Staff Recommendations - Red Psalm,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 62.", "mla": "Rapfogel, Jared. “Staff Recommendations - Red Psalm.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, p. 62.", "apa": "Rapfogel, J. (2012, Spring). Staff Recommendations - Red Psalm. <em>Cineaste</em>, <em>37</em>(2), 62."}
+nearby: [{"id": "upfiperiod_002671", "title": "Three Colors: Blue, White, Red.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002672", "title": "Staff Recommendations. The Complete Jean Vigo.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002673", "title": "Staff Recommendations. Island of Lost Souls.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002674", "title": "Staff Recommendations. Red Psalm.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_002675", "title": "Staff Recommendations. Romeo, Juliet and Darkness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002676", "title": "Staff Recommendations. 12 Angry Men.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_002677", "title": "Book Reviews. Nicholas Ray: The Glorious Failure of an American Director.", "pages": "pp. 63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002673", "title": "Staff Recommendations. Island of Lost Souls."}
+next: {"id": "upfiperiod_002675", "title": "Staff Recommendations. Romeo, Juliet and Darkness."}
+citations: {"chicago": "Jared Rapfogel, “Staff Recommendations. Red Psalm,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 62.", "mla": "Rapfogel, Jared. “Staff Recommendations. Red Psalm.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, p. 62.", "apa": "Rapfogel, J. (2012, Spring). Staff Recommendations. Red Psalm. <em>Cineaste</em>, <em>37</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

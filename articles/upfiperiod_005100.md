@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Golden Balls (Huervos de Oro)."
-title_html: "Video - <em>Golden Balls (Huervos de Oro)</em>."
+title: "Video. Golden Balls (Huervos de Oro)."
+title_html: "Video. <em>Golden Balls (Huervos de Oro)</em>."
 permalink: "/articles/upfiperiod_005100.html"
 objectid: "upfiperiod_005100"
 article_identifier: "UPFI-TCC-PER-00093.078"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 78
 issue_total: 109
-nearby: [{"id": "upfiperiod_005097", "title": "Video - <em>Cria Cuervos</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005098", "title": "Video - <em>Fellini Satyricon (aka Satyricon)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005099", "title": "Video - <em>Le Femme infidele (The Unfaithful Wife)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005100", "title": "Video - <em>Golden Balls (Huervos de Oro)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005101", "title": "Video - <em>The Hawk</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005102", "title": "Video - <em>How to Be a Woman and Not Die in the Attempt (Como ser mujer y no morir en el intento)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005103", "title": "Video - <em>Ikiru (Living)</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005099", "title": "Video - <em>Le Femme infidele (The Unfaithful Wife)</em>."}
-next: {"id": "upfiperiod_005101", "title": "Video - <em>The Hawk</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Golden Balls (Huervos de Oro)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Golden Balls (Huervos de Oro)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Golden Balls (Huervos de Oro). <em>Sight and Sound</em>, <em>4</em>(12), 62."}
+nearby: [{"id": "upfiperiod_005097", "title": "Video. <em>Cria Cuervos</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005098", "title": "Video. <em>Fellini Satyricon (aka Satyricon)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005099", "title": "Video. <em>Le Femme infidele (The Unfaithful Wife)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005100", "title": "Video. <em>Golden Balls (Huervos de Oro)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005101", "title": "Video. <em>The Hawk</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005102", "title": "Video. <em>How to Be a Woman and Not Die in the Attempt (Como ser mujer y no morir en el intento)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005103", "title": "Video. <em>Ikiru (Living)</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005099", "title": "Video. <em>Le Femme infidele (The Unfaithful Wife)</em>."}
+next: {"id": "upfiperiod_005101", "title": "Video. <em>The Hawk</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Golden Balls (Huervos de Oro)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Golden Balls (Huervos de Oro)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Golden Balls (Huervos de Oro). <em>Sight and Sound</em>, <em>4</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

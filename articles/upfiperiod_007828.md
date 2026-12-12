@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obituaries - January 1997."
-title_html: "Obituaries - January 1997."
+title: "Obituaries. January 1997."
+title_html: "Obituaries. January 1997."
 permalink: "/articles/upfiperiod_007828.html"
 objectid: "upfiperiod_007828"
 article_identifier: "UPFI-TCC-PER-00118.014"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 14
 issue_total: 119
-nearby: [{"id": "upfiperiod_007825", "title": "Sam Fuller perfect pitch.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_007826", "title": "Sight and sound a-z of cinema - v : video.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_007827", "title": "Obituaries - 1996.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007828", "title": "Obituaries - January 1997.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_007829", "title": "Obituaries - February.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007830", "title": "Obituaries - March.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007831", "title": "Obituaries - April.", "pages": "p. 28 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007827", "title": "Obituaries - 1996."}
-next: {"id": "upfiperiod_007829", "title": "Obituaries - February."}
-citations: {"chicago": "Bob Baker, “Obituaries - January 1997,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 28.", "mla": "Baker, Bob. “Obituaries - January 1997.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 28.", "apa": "Baker, B. (1998, Mar). Obituaries - January 1997. <em>Sight and Sound</em>, <em>8</em>(3), 28."}
+nearby: [{"id": "upfiperiod_007825", "title": "Sam Fuller perfect pitch.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_007826", "title": "Sight and sound a-z of cinema - v : video.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_007827", "title": "Obituaries. 1996.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007828", "title": "Obituaries. January 1997.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_007829", "title": "Obituaries. February.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007830", "title": "Obituaries. March.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007831", "title": "Obituaries. April.", "pages": "p. 28 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007827", "title": "Obituaries. 1996."}
+next: {"id": "upfiperiod_007829", "title": "Obituaries. February."}
+citations: {"chicago": "Bob Baker, “Obituaries. January 1997,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 28.", "mla": "Baker, Bob. “Obituaries. January 1997.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 28.", "apa": "Baker, B. (1998, Mar). Obituaries. January 1997. <em>Sight and Sound</em>, <em>8</em>(3), 28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

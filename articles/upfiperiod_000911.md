@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema - Unlucky Number Seven!"
-title_html: "Cinema - Unlucky Number Seven!"
+title: "Cinema. Unlucky Number Seven!"
+title_html: "Cinema. Unlucky Number Seven!"
 permalink: "/articles/upfiperiod_000911.html"
 objectid: "upfiperiod_000911"
 article_identifier: "UPFI-TCC-PER-00021.023"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 23
 issue_total: 46
-nearby: [{"id": "upfiperiod_000908", "title": "<em>Sympathy for the Devil</em>.", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_000909", "title": "<em>Seven's</em> Deadly Screenwriter: Andrew Kevin Walker on his horrific masterpiece.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_000910", "title": "<em>Seven</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000911", "title": "Cinema - Unlucky Number Seven!", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000912", "title": "<em>Nadja</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000913", "title": "<em>Vampire in Brooklyn</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000914", "title": "Bibliofile - <em>Psycho:</em> Behind-the-Scenes with Janet Leigh.", "pages": "p. 52 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000908", "title": "<em>Sympathy for the Devil</em>.", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_000909", "title": "<em>Seven's</em> Deadly Screenwriter: Andrew Kevin Walker on his horrific masterpiece.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_000910", "title": "<em>Seven</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000911", "title": "Cinema. Unlucky Number Seven!", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000912", "title": "<em>Nadja</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000913", "title": "<em>Vampire in Brooklyn</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000914", "title": "Bibliofile. <em>Psycho:</em> Behind-the-Scenes with Janet Leigh.", "pages": "p. 52 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000910", "title": "<em>Seven</em>."}
 next: {"id": "upfiperiod_000912", "title": "<em>Nadja</em>."}
-citations: {"chicago": "Steve Biodrowski, “Cinema - Unlucky Number Seven!,” <em>Cinefantastique</em> 27, no. 6 (Feb 1996): 50.", "mla": "Biodrowski, Steve. “Cinema - Unlucky Number Seven!.” <em>Cinefantastique</em>, vol. 27, no. 6, Feb 1996, p. 50.", "apa": "Biodrowski, S. (1996, Feb). Cinema - Unlucky Number Seven!. <em>Cinefantastique</em>, <em>27</em>(6), 50."}
+citations: {"chicago": "Steve Biodrowski, “Cinema. Unlucky Number Seven!,” <em>Cinefantastique</em> 27, no. 6 (Feb 1996): 50.", "mla": "Biodrowski, Steve. “Cinema. Unlucky Number Seven!.” <em>Cinefantastique</em>, vol. 27, no. 6, Feb 1996, p. 50.", "apa": "Biodrowski, S. (1996, Feb). Cinema. Unlucky Number Seven!. <em>Cinefantastique</em>, <em>27</em>(6), 50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

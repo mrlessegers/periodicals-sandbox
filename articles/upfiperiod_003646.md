@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Meeting Venus."
-title_html: "Video - <em>Meeting Venus</em>."
+title: "Video. Meeting Venus."
+title_html: "Video. <em>Meeting Venus</em>."
 permalink: "/articles/upfiperiod_003646.html"
 objectid: "upfiperiod_003646"
 article_identifier: "UPFI-TCC-PER-00081.103"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 103
 issue_total: 131
-nearby: [{"id": "upfiperiod_003643", "title": "Video - <em>Mask of Satan</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003644", "title": "Video - <em>Massacre Mansion</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003645", "title": "Video - <em>Matador</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003646", "title": "Video - <em>Meeting Venus</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003647", "title": "Video - <em>The Naked Gun 2 1/2: The Smell of Fear</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003648", "title": "Video - <em>On the Black Hill</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003649", "title": "Video - <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003645", "title": "Video - <em>Matador</em>."}
-next: {"id": "upfiperiod_003647", "title": "Video - <em>The Naked Gun 2 1/2: The Smell of Fear</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Meeting Venus</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>Meeting Venus</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - Meeting Venus. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003643", "title": "Video. <em>Mask of Satan</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003644", "title": "Video. <em>Massacre Mansion</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003645", "title": "Video. <em>Matador</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003646", "title": "Video. <em>Meeting Venus</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003647", "title": "Video. <em>The Naked Gun 2 1/2: The Smell of Fear</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003648", "title": "Video. <em>On the Black Hill</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003649", "title": "Video. <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003645", "title": "Video. <em>Matador</em>."}
+next: {"id": "upfiperiod_003647", "title": "Video. <em>The Naked Gun 2 1/2: The Smell of Fear</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Meeting Venus</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>Meeting Venus</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. Meeting Venus. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Designs on the future."
-title_html: "Editorial - Designs on the future."
+title: "Editorial. Designs on the future."
+title_html: "Editorial. Designs on the future."
 permalink: "/articles/upfiperiod_007685.html"
 objectid: "upfiperiod_007685"
 article_identifier: "UPFI-TCC-PER-00117.001"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 129
-nearby: [{"id": "upfiperiod_007685", "title": "Editorial - Designs on the future.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007686", "title": "The deal - Not Italian, can't sing, looks nothing like a rat.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007687", "title": "The deal - So are they all, honourable men.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007688", "title": "The deal - Who Herzog?", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007685", "title": "Editorial. Designs on the future.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007686", "title": "The deal. Not Italian, can't sing, looks nothing like a rat.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007687", "title": "The deal. So are they all, honourable men.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007688", "title": "The deal. Who Herzog?", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_007686", "title": "The deal - Not Italian, can't sing, looks nothing like a rat."}
-citations: {"chicago": "Nick James, “Editorial - Designs on the future,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 3.", "mla": "James, Nick. “Editorial - Designs on the future.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 3.", "apa": "James, N. (1998, Feb). Editorial - Designs on the future. <em>Sight and Sound</em>, <em>8</em>(2), 3."}
+next: {"id": "upfiperiod_007686", "title": "The deal. Not Italian, can't sing, looks nothing like a rat."}
+citations: {"chicago": "Nick James, “Editorial. Designs on the future,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 3.", "mla": "James, Nick. “Editorial. Designs on the future.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 3.", "apa": "James, N. (1998, Feb). Editorial. Designs on the future. <em>Sight and Sound</em>, <em>8</em>(2), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

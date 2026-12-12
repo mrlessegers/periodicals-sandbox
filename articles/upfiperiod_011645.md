@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Watchdog news - Classic clips."
-title_html: "Watchdog news - Classic clips."
+title: "Watchdog news. Classic clips."
+title_html: "Watchdog news. Classic clips."
 permalink: "/articles/upfiperiod_011645.html"
 objectid: "upfiperiod_011645"
 article_identifier: "UPFI-TCC-PER-00161.008"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 8
 issue_total: 53
-nearby: [{"id": "upfiperiod_011642", "title": "Watchdog news - The three stooges.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011643", "title": "Watchdog news - Reefer madness.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_011644", "title": "Watchdog news - Midnight movie madness.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_011645", "title": "Watchdog news - Classic clips.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_011646", "title": "Seven more footprints.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011647", "title": "Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011648", "title": "Video tapevine - Attack of the 60 food centerfold / Bikini drive in. ", "pages": "pp. 8-9 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011644", "title": "Watchdog news - Midnight movie madness."}
+nearby: [{"id": "upfiperiod_011642", "title": "Watchdog news. The three stooges.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011643", "title": "Watchdog news. Reefer madness.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_011644", "title": "Watchdog news. Midnight movie madness.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_011645", "title": "Watchdog news. Classic clips.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_011646", "title": "Seven more footprints.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011647", "title": "Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011648", "title": "Video tapevine. Attack of the 60 food centerfold / Bikini drive in.", "pages": "pp. 8-9 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011644", "title": "Watchdog news. Midnight movie madness."}
 next: {"id": "upfiperiod_011646", "title": "Seven more footprints."}
-citations: {"chicago": "Brian Thomas, “Watchdog news - Classic clips,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 6.", "mla": "Thomas, Brian. “Watchdog news - Classic clips.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 6.", "apa": "Thomas, B. (1995, Sept-Dec). Watchdog news - Classic clips. <em>Video Watchdog</em>, <em>1</em>(30), 6."}
+citations: {"chicago": "Brian Thomas, “Watchdog news. Classic clips,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 6.", "mla": "Thomas, Brian. “Watchdog news. Classic clips.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 6.", "apa": "Thomas, B. (1995, Sept-Dec). Watchdog news. Classic clips. <em>Video Watchdog</em>, <em>1</em>(30), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

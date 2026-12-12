@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The bridge on the river Kwai."
-title_html: "Video - The bridge on the river Kwai."
+title: "Video. The bridge on the river Kwai."
+title_html: "Video. The bridge on the river Kwai."
 permalink: "/articles/upfiperiod_008333.html"
 objectid: "upfiperiod_008333"
 article_identifier: "UPFI-TCC-PER-00122.089"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 89
 issue_total: 99
-nearby: [{"id": "upfiperiod_008330", "title": "Video - With or without you.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008331", "title": "Video - Young Frankenstein.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008332", "title": "Video - Beau travail.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008333", "title": "Video - The bridge on the river Kwai.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008334", "title": "Video - Donald Cammell's wild side.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008335", "title": "Video - The Manchurian candidate.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008336", "title": "Video - Notorious.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008332", "title": "Video - Beau travail."}
-next: {"id": "upfiperiod_008334", "title": "Video - Donald Cammell's wild side."}
-citations: {"chicago": "Geoffrey Macnab, “Video - The bridge on the river Kwai,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video - The bridge on the river Kwai.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video - The bridge on the river Kwai. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
+nearby: [{"id": "upfiperiod_008330", "title": "Video. With or without you.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008331", "title": "Video. Young Frankenstein.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008332", "title": "Video. Beau travail.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008333", "title": "Video. The bridge on the river Kwai.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008334", "title": "Video. Donald Cammell's wild side.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008335", "title": "Video. The Manchurian candidate.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008336", "title": "Video. Notorious.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008332", "title": "Video. Beau travail."}
+next: {"id": "upfiperiod_008334", "title": "Video. Donald Cammell's wild side."}
+citations: {"chicago": "Geoffrey Macnab, “Video. The bridge on the river Kwai,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video. The bridge on the river Kwai.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video. The bridge on the river Kwai. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

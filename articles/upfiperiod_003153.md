@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "London - Touch of evil."
-title_html: "London - Touch of evil."
+title: "London. Touch of evil."
+title_html: "London. Touch of evil."
 permalink: "/articles/upfiperiod_003153.html"
 objectid: "upfiperiod_003153"
 article_identifier: "UPFI-TCC-PER-00078.003"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 3
 issue_total: 145
-nearby: [{"id": "upfiperiod_003151", "title": "Editorial - After the fall.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003152", "title": "Television - Hall of mirrors.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003153", "title": "London - Touch of evil.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003154", "title": "Once Upon a Time in Paris.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003155", "title": "Leos Carax.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003156", "title": "Quality time.", "pages": "pp. 12-13 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003152", "title": "Television - Hall of mirrors."}
+nearby: [{"id": "upfiperiod_003151", "title": "Editorial. After the fall.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003152", "title": "Television. Hall of mirrors.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003153", "title": "London. Touch of evil.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003154", "title": "Once Upon a Time in Paris.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003155", "title": "Leos Carax.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003156", "title": "Quality time.", "pages": "pp. 12-13 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003152", "title": "Television. Hall of mirrors."}
 next: {"id": "upfiperiod_003154", "title": "Once Upon a Time in Paris."}
-citations: {"chicago": "Michael Eaton, “London - Touch of evil,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 5.", "mla": "Eaton, Michael. “London - Touch of evil.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 5.", "apa": "Eaton, M. (1992, Sept). London - Touch of evil. <em>Sight and Sound</em>, <em>2</em>(5), 5."}
+citations: {"chicago": "Michael Eaton, “London. Touch of evil,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 5.", "mla": "Eaton, Michael. “London. Touch of evil.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 5.", "apa": "Eaton, M. (1992, Sept). London. Touch of evil. <em>Sight and Sound</em>, <em>2</em>(5), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

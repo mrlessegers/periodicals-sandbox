@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The box - Emotional McGovern... C5 crunch... Edinburgh stayaway."
-title_html: "The box - Emotional McGovern... C5 crunch... Edinburgh stayaway."
+title: "The box. Emotional McGovern... C5 crunch... Edinburgh stayaway."
+title_html: "The box. Emotional McGovern... C5 crunch... Edinburgh stayaway."
 permalink: "/articles/upfiperiod_007282.html"
 objectid: "upfiperiod_007282"
 article_identifier: "UPFI-TCC-PER-00113.013"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 13
 issue_total: 93
-nearby: [{"id": "upfiperiod_007279", "title": "The mother, the whore, and the dandy.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_007280", "title": "Licensed to cheek.", "pages": "pp. 32-35 (4 p)", "here": false}, {"id": "upfiperiod_007281", "title": "Sight and sound a-z of cinema - q : queer.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_007282", "title": "The box - Emotional McGovern... C5 crunch... Edinburgh stayaway.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_007283", "title": "Cybernotes - Jurassic pondlife..", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007284", "title": "Reviews - Air force one.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007285", "title": "Reviews - L'Appartment.", "pages": "pp. 43-44 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007279", "title": "The mother, the whore, and the dandy.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_007280", "title": "Licensed to cheek.", "pages": "pp. 32-35 (4 p)", "here": false}, {"id": "upfiperiod_007281", "title": "Sight and sound a-z of cinema - q : queer.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_007282", "title": "The box. Emotional McGovern... C5 crunch... Edinburgh stayaway.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_007283", "title": "Cybernotes. Jurassic pondlife..", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007284", "title": "Reviews. Air force one.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007285", "title": "Reviews. L'Appartment.", "pages": "pp. 43-44 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_007281", "title": "Sight and sound a-z of cinema - q : queer."}
-next: {"id": "upfiperiod_007283", "title": "Cybernotes - Jurassic pondlife.."}
-citations: {"chicago": "Ray Cathode, “The box - Emotional McGovern... C5 crunch... Edinburgh stayaway,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 40–41.", "mla": "Cathode, Ray. “The box - Emotional McGovern... C5 crunch... Edinburgh stayaway.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 40–41.", "apa": "Cathode, R. (1997, Oct). The box - Emotional McGovern... C5 crunch... Edinburgh stayaway. <em>Sight and Sound</em>, <em>7</em>(10), 40–41."}
+next: {"id": "upfiperiod_007283", "title": "Cybernotes. Jurassic pondlife.."}
+citations: {"chicago": "Ray Cathode, “The box. Emotional McGovern... C5 crunch... Edinburgh stayaway,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 40–41.", "mla": "Cathode, Ray. “The box. Emotional McGovern... C5 crunch... Edinburgh stayaway.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 40–41.", "apa": "Cathode, R. (1997, Oct). The box. Emotional McGovern... C5 crunch... Edinburgh stayaway. <em>Sight and Sound</em>, <em>7</em>(10), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

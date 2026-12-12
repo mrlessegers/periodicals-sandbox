@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Toronto."
-title_html: "Festivals - Toronto."
+title: "Festivals. Toronto."
+title_html: "Festivals. Toronto."
 permalink: "/articles/upfiperiod_001844.html"
 objectid: "upfiperiod_001844"
 article_identifier: "UPFI-TCC-PER-00042.018"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 18
 issue_total: 25
-nearby: [{"id": "upfiperiod_001841", "title": "Festivals - St. Petersburg and Moscow.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_001842", "title": "Festivals - Montreal.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_001843", "title": "Festivals - Telluride.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_001844", "title": "Festivals - Toronto.", "pages": "pp. 42-44 (3 p)", "here": true}, {"id": "upfiperiod_001845", "title": "Festivals - Venice.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_001846", "title": "Hawaii International Film Festival Salutes Zhang Yimou.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001847", "title": "Zhang Yimou, Master of Film Language.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001843", "title": "Festivals - Telluride."}
-next: {"id": "upfiperiod_001845", "title": "Festivals - Venice."}
-citations: {"chicago": "Berenice Reynaud, “Festivals - Toronto,” <em>Cinemaya: The Asian Film Quarterly</em> 30, no. 1 (Autumn 1995): 42–44.", "mla": "Reynaud, Berenice. “Festivals - Toronto.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 30, no. 1, Autumn 1995, pp. 42–44.", "apa": "Reynaud, B. (1995, Autumn). Festivals - Toronto. <em>Cinemaya: The Asian Film Quarterly</em>, <em>30</em>(1), 42–44."}
+nearby: [{"id": "upfiperiod_001841", "title": "Festivals. St. Petersburg and Moscow.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_001842", "title": "Festivals. Montreal.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_001843", "title": "Festivals. Telluride.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_001844", "title": "Festivals. Toronto.", "pages": "pp. 42-44 (3 p)", "here": true}, {"id": "upfiperiod_001845", "title": "Festivals. Venice.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_001846", "title": "Hawaii International Film Festival Salutes Zhang Yimou.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001847", "title": "Zhang Yimou, Master of Film Language.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001843", "title": "Festivals. Telluride."}
+next: {"id": "upfiperiod_001845", "title": "Festivals. Venice."}
+citations: {"chicago": "Berenice Reynaud, “Festivals. Toronto,” <em>Cinemaya: The Asian Film Quarterly</em> 30, no. 1 (Autumn 1995): 42–44.", "mla": "Reynaud, Berenice. “Festivals. Toronto.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 30, no. 1, Autumn 1995, pp. 42–44.", "apa": "Reynaud, B. (1995, Autumn). Festivals. Toronto. <em>Cinemaya: The Asian Film Quarterly</em>, <em>30</em>(1), 42–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

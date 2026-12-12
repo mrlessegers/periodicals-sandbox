@@ -26,7 +26,7 @@ issue_year: "2001"
 link_external: ""
 position: 1
 issue_total: 22
-nearby: [{"id": "upfiperiod_013797", "title": "Queen", "pages": "pp. 16-20, 82 (6 p)", "here": true}, {"id": "upfiperiod_013798", "title": "Blade 2: Fear the Reapers", "pages": "pp. 22-26, 82 (6 p)", "here": false}, {"id": "upfiperiod_013799", "title": "The Video Eye of Dr. Cyclops - <em>Chasing Sleep</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops - <em>Tremors 3: Back to Perfection</em> (UNIVERSAL).", "pages": "p. 28 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013797", "title": "Queen", "pages": "pp. 16-20, 82 (6 p)", "here": true}, {"id": "upfiperiod_013798", "title": "Blade 2: Fear the Reapers", "pages": "pp. 22-26, 82 (6 p)", "here": false}, {"id": "upfiperiod_013799", "title": "The Video Eye of Dr. Cyclops. <em>Chasing Sleep</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops. <em>Tremors 3: Back to Perfection</em> (UNIVERSAL).", "pages": "p. 28 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013798", "title": "Blade 2: Fear the Reapers"}
 citations: {"chicago": "Michael Helms, “Queen,” <em>Fangoria</em> no. 210 (Mar 2001): 16–20, 82.", "mla": "Helms, Michael. “Queen.” <em>Fangoria</em>, no. 210, Mar 2001, pp. 16–20, 82.", "apa": "Helms, M. (2001, Mar). Queen. <em>Fangoria</em>(210), 16–20, 82."}

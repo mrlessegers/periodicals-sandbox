@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Death Machine."
-title_html: "Video - Death Machine."
+title: "Video. Death Machine."
+title_html: "Video. Death Machine."
 permalink: "/articles/upfiperiod_005728.html"
 objectid: "upfiperiod_005728"
 article_identifier: "UPFI-TCC-PER-00099.058"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 58
 issue_total: 109
-nearby: [{"id": "upfiperiod_005725", "title": "Video - Priest.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005726", "title": "Video - Rudyard Kipling's Jungle Book.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005727", "title": "Video - The Babysitters.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005728", "title": "Video - Death Machine.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005729", "title": "Video - The Double O Kid.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005730", "title": "Video - Dream a Little Dream 2.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005731", "title": "Video - The Foreign Student.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005727", "title": "Video - The Babysitters."}
-next: {"id": "upfiperiod_005729", "title": "Video - The Double O Kid."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Death Machine,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Death Machine.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 68.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - Death Machine. <em>Sight and Sound</em>, <em>5</em>(9), 68."}
+nearby: [{"id": "upfiperiod_005725", "title": "Video. Priest.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005726", "title": "Video. Rudyard Kipling's Jungle Book.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005727", "title": "Video. The Babysitters.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005728", "title": "Video. Death Machine.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005729", "title": "Video. The Double O Kid.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005730", "title": "Video. Dream a Little Dream 2.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005731", "title": "Video. The Foreign Student.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005727", "title": "Video. The Babysitters."}
+next: {"id": "upfiperiod_005729", "title": "Video. The Double O Kid."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Death Machine,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Death Machine.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 68.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. Death Machine. <em>Sight and Sound</em>, <em>5</em>(9), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

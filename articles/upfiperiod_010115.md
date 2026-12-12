@@ -26,8 +26,8 @@ issue_year: "2012"
 link_external: ""
 position: 45
 issue_total: 70
-nearby: [{"id": "upfiperiod_010112", "title": "Short takes - Little white lies.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010113", "title": "Short takes - Unforgivable.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010114", "title": "Short takes - The well-digger's daughter.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010115", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010116", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010117", "title": "On demand.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010118", "title": "Top 10 blu-ray.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010114", "title": "Short takes - The well-digger's daughter."}
+nearby: [{"id": "upfiperiod_010112", "title": "Short takes. Little white lies.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010113", "title": "Short takes. Unforgivable.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010114", "title": "Short takes. The well-digger's daughter.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010115", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010116", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010117", "title": "On demand.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010118", "title": "Top 10 blu-ray.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010114", "title": "Short takes. The well-digger's daughter."}
 next: {"id": "upfiperiod_010116", "title": "Recommended."}
 citations: {"chicago": "“Top 10,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 74.", "mla": "“Top 10.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 74.", "apa": "(2012, July-Aug). Top 10. <em>Film Comment</em>, <em>48</em>(4), 74."}
 location: "Teddy Co Periodical Collection Section"

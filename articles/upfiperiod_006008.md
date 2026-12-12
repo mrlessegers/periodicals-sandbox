@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Matriarch."
-title_html: "Video - <em>The Matriarch</em>."
+title: "Video. The Matriarch."
+title_html: "Video. <em>The Matriarch</em>."
 permalink: "/articles/upfiperiod_006008.html"
 objectid: "upfiperiod_006008"
 article_identifier: "UPFI-TCC-PER-00101.133"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 133
 issue_total: 157
-nearby: [{"id": "upfiperiod_006005", "title": "Private View - Blonde ambition.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006006", "title": "Video - <em>Lilly in Winter</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006007", "title": "Video - <em>Love Affair</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006008", "title": "Video - <em>The Matriarch</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006009", "title": "Video - <em>Project Shadowchaser: Beyond the Edge of Darkness</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006010", "title": "Video - <em>Stranger by Night</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006011", "title": "Video - <em>Angi Vera</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006007", "title": "Video - <em>Love Affair</em>."}
-next: {"id": "upfiperiod_006009", "title": "Video - <em>Project Shadowchaser: Beyond the Edge of Darkness</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Matriarch</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Matriarch</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video - The Matriarch. <em>Sight and Sound</em>, <em>5</em>(11), 59."}
+nearby: [{"id": "upfiperiod_006005", "title": "Private View. Blonde ambition.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006006", "title": "Video. <em>Lilly in Winter</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006007", "title": "Video. <em>Love Affair</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006008", "title": "Video. <em>The Matriarch</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006009", "title": "Video. <em>Project Shadowchaser: Beyond the Edge of Darkness</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006010", "title": "Video. <em>Stranger by Night</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006011", "title": "Video. <em>Angi Vera</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006007", "title": "Video. <em>Love Affair</em>."}
+next: {"id": "upfiperiod_006009", "title": "Video. <em>Project Shadowchaser: Beyond the Edge of Darkness</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Matriarch</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Matriarch</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video. The Matriarch. <em>Sight and Sound</em>, <em>5</em>(11), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

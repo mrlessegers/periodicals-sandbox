@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Bhaji on the fjord."
-title_html: "Festivals - Bhaji on the fjord."
+title: "Festivals. Bhaji on the fjord."
+title_html: "Festivals. Bhaji on the fjord."
 permalink: "/articles/upfiperiod_008252.html"
 objectid: "upfiperiod_008252"
 article_identifier: "UPFI-TCC-PER-00122.008"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 8
 issue_total: 99
-nearby: [{"id": "upfiperiod_008249", "title": "Rushes - Film unlimited.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008250", "title": "Rushes - Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008252", "title": "Festivals - Bhaji on the fjord.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_008253", "title": "Festivals - Split personalities.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008254", "title": "Festivals - Silent nights.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008255", "title": "Festivals - Made in Britain.", "pages": "p. 9 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008249", "title": "Rushes. Film unlimited.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008250", "title": "Rushes. Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008252", "title": "Festivals. Bhaji on the fjord.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_008253", "title": "Festivals. Split personalities.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008254", "title": "Festivals. Silent nights.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008255", "title": "Festivals. Made in Britain.", "pages": "p. 9 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake."}
-next: {"id": "upfiperiod_008253", "title": "Festivals - Split personalities."}
-citations: {"chicago": "Rachel Dwyer, “Festivals - Bhaji on the fjord,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 8.", "mla": "Dwyer, Rachel. “Festivals - Bhaji on the fjord.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 8.", "apa": "Dwyer, R. (2000, Dec). Festivals - Bhaji on the fjord. <em>Sight and Sound</em>, <em>10</em>(12), 8."}
+next: {"id": "upfiperiod_008253", "title": "Festivals. Split personalities."}
+citations: {"chicago": "Rachel Dwyer, “Festivals. Bhaji on the fjord,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 8.", "mla": "Dwyer, Rachel. “Festivals. Bhaji on the fjord.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 8.", "apa": "Dwyer, R. (2000, Dec). Festivals. Bhaji on the fjord. <em>Sight and Sound</em>, <em>10</em>(12), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

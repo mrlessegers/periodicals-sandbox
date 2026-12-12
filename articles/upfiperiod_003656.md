@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Stepfather III."
-title_html: "Video - <em>Stepfather III</em>."
+title: "Video. Stepfather III."
+title_html: "Video. <em>Stepfather III</em>."
 permalink: "/articles/upfiperiod_003656.html"
 objectid: "upfiperiod_003656"
 article_identifier: "UPFI-TCC-PER-00081.113"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 113
 issue_total: 131
-nearby: [{"id": "upfiperiod_003653", "title": "Video - <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video - <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003655", "title": "Video - <em>State of Grade</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003656", "title": "Video - <em>Stepfather III</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003657", "title": "Video - <em>The Terminal Man</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003658", "title": "Video - <em>Time Will Tell</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003659", "title": "Video - <em>Twenty One</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003655", "title": "Video - <em>State of Grade</em>."}
-next: {"id": "upfiperiod_003657", "title": "Video - <em>The Terminal Man</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Stepfather III</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>Stepfather III</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - Stepfather III. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003653", "title": "Video. <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video. <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003655", "title": "Video. <em>State of Grade</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003656", "title": "Video. <em>Stepfather III</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003657", "title": "Video. <em>The Terminal Man</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003658", "title": "Video. <em>Time Will Tell</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003659", "title": "Video. <em>Twenty One</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003655", "title": "Video. <em>State of Grade</em>."}
+next: {"id": "upfiperiod_003657", "title": "Video. <em>The Terminal Man</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Stepfather III</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>Stepfather III</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. Stepfather III. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

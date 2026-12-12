@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema of punk - Gangs of New York."
-title_html: "Cinema of punk - Gangs of New York."
+title: "Cinema of punk. Gangs of New York."
+title_html: "Cinema of punk. Gangs of New York."
 permalink: "/articles/upfiperiod_008950.html"
 objectid: "upfiperiod_008950"
 article_identifier: "UPFI-TCC-PER-00129.018"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 18
 issue_total: 95
-nearby: [{"id": "upfiperiod_008947", "title": "The industry - The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals - The world at war.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_008949", "title": "Cinema of punk - The filth and the fury.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_008950", "title": "Cinema of punk - Gangs of New York.", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_008951", "title": "Cinema of punk - Thurston Moore's Top 10 punk rock films.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_008952", "title": "Cinema of punk - England's dreaming.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_008953", "title": "Cinema of punk - Friends in high places.", "pages": "p. 28 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008949", "title": "Cinema of punk - The filth and the fury."}
-next: {"id": "upfiperiod_008951", "title": "Cinema of punk - Thurston Moore's Top 10 punk rock films."}
-citations: {"chicago": "Thurston Moore, “Cinema of punk - Gangs of New York,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 24–25.", "mla": "Moore, Thurston. “Cinema of punk - Gangs of New York.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 24–25.", "apa": "Moore, T. (2016, Aug). Cinema of punk - Gangs of New York. <em>Sight and Sound</em>, <em>26</em>(8), 24–25."}
+nearby: [{"id": "upfiperiod_008947", "title": "The industry. The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals. The world at war.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_008949", "title": "Cinema of punk. The filth and the fury.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_008950", "title": "Cinema of punk. Gangs of New York.", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_008951", "title": "Cinema of punk. Thurston Moore's Top 10 punk rock films.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_008952", "title": "Cinema of punk. England's dreaming.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_008953", "title": "Cinema of punk. Friends in high places.", "pages": "p. 28 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008949", "title": "Cinema of punk. The filth and the fury."}
+next: {"id": "upfiperiod_008951", "title": "Cinema of punk. Thurston Moore's Top 10 punk rock films."}
+citations: {"chicago": "Thurston Moore, “Cinema of punk. Gangs of New York,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 24–25.", "mla": "Moore, Thurston. “Cinema of punk. Gangs of New York.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 24–25.", "apa": "Moore, T. (2016, Aug). Cinema of punk. Gangs of New York. <em>Sight and Sound</em>, <em>26</em>(8), 24–25."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Hostille Hostages."
-title_html: "Video - Hostille Hostages."
+title: "Video. Hostille Hostages."
+title_html: "Video. Hostille Hostages."
 permalink: "/articles/upfiperiod_005276.html"
 objectid: "upfiperiod_005276"
 article_identifier: "UPFI-TCC-PER-00095.050"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 50
 issue_total: 89
-nearby: [{"id": "upfiperiod_005273", "title": "Video - The Beverly Hillbillies.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005274", "title": "Video - Fixing the Shadow.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005275", "title": "Video - The Getaway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005276", "title": "Video - Hostille Hostages.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005277", "title": "Video - Look Who's Talking Now.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005278", "title": "Video - Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video - My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005275", "title": "Video - The Getaway."}
-next: {"id": "upfiperiod_005277", "title": "Video - Look Who's Talking Now."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Hostille Hostages,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Hostille Hostages.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Hostille Hostages. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005273", "title": "Video. The Beverly Hillbillies.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005274", "title": "Video. Fixing the Shadow.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005275", "title": "Video. The Getaway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005276", "title": "Video. Hostille Hostages.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005277", "title": "Video. Look Who's Talking Now.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005278", "title": "Video. Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video. My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005275", "title": "Video. The Getaway."}
+next: {"id": "upfiperiod_005277", "title": "Video. Look Who's Talking Now."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Hostille Hostages,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Hostille Hostages.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Hostille Hostages. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

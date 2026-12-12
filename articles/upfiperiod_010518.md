@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Documentary pick - A brief history of time (Criterion, $39.95)."
-title_html: "Home movies - Documentary pick - A brief history of time (Criterion, $39.95)."
+title: "Home movies. Documentary pick - A brief history of time (Criterion, $39.95)."
+title_html: "Home movies. Documentary pick - A brief history of time (Criterion, $39.95)."
 permalink: "/articles/upfiperiod_010518.html"
 objectid: "upfiperiod_010518"
 article_identifier: "UPFI-TCC-PER-00155.062"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 62
 issue_total: 71
-nearby: [{"id": "upfiperiod_010515", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010516", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010517", "title": "Home movies - Counter-cinema pick - The year of the cannibals (I cannibali) (Raro video, $29.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010518", "title": "Home movies - Documentary pick - A brief history of time (Criterion, $39.95).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010519", "title": "Home movies - Italian pick - Mary wars ago (Uomini contro) (Raro video, $34.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010520", "title": "Home movies - Foreign pick - The Stuart Hall project (BFI, £19.99).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010521", "title": "Home movies - Classic pick - Foreign correspondent (Criterion, $39.95).", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010517", "title": "Home movies - Counter-cinema pick - The year of the cannibals (I cannibali) (Raro video, $29.95)."}
-next: {"id": "upfiperiod_010519", "title": "Home movies - Italian pick - Mary wars ago (Uomini contro) (Raro video, $34.95)."}
-citations: {"chicago": "Morgan Wilcok, “Home movies - Documentary pick - A brief history of time (Criterion, $39.95),” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 76.", "mla": "Wilcok, Morgan. “Home movies - Documentary pick - A brief history of time (Criterion, $39.95).” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 76.", "apa": "Wilcok, M. (2014, Mar-Apr). Home movies - Documentary pick - A brief history of time (Criterion, $39.95). <em>Film Comment</em>, <em>50</em>(3), 76."}
+nearby: [{"id": "upfiperiod_010515", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010516", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010517", "title": "Home movies. Counter-cinema pick - The year of the cannibals (I cannibali) (Raro video, $29.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010518", "title": "Home movies. Documentary pick - A brief history of time (Criterion, $39.95).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010519", "title": "Home movies. Italian pick - Mary wars ago (Uomini contro) (Raro video, $34.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010520", "title": "Home movies. Foreign pick - The Stuart Hall project (BFI, £19.99).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010521", "title": "Home movies. Classic pick - Foreign correspondent (Criterion, $39.95).", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010517", "title": "Home movies. Counter-cinema pick - The year of the cannibals (I cannibali) (Raro video, $29.95)."}
+next: {"id": "upfiperiod_010519", "title": "Home movies. Italian pick - Mary wars ago (Uomini contro) (Raro video, $34.95)."}
+citations: {"chicago": "Morgan Wilcok, “Home movies. Documentary pick - A brief history of time (Criterion, $39.95),” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 76.", "mla": "Wilcok, Morgan. “Home movies. Documentary pick - A brief history of time (Criterion, $39.95).” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 76.", "apa": "Wilcok, M. (2014, Mar-Apr). Home movies. Documentary pick - A brief history of time (Criterion, $39.95). <em>Film Comment</em>, <em>50</em>(3), 76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

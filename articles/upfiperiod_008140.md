@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - New world imports."
-title_html: "Rushes - New world imports."
+title: "Rushes. New world imports."
+title_html: "Rushes. New world imports."
 permalink: "/articles/upfiperiod_008140.html"
 objectid: "upfiperiod_008140"
 article_identifier: "UPFI-TCC-PER-00121.002"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 2
 issue_total: 105
-nearby: [{"id": "upfiperiod_008139", "title": "Editorial - New worlds, old problems.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_008140", "title": "Rushes - New world imports.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_008141", "title": "Rushes - Figures of fun.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008142", "title": "Rushes - Won by a nose.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008143", "title": "Rushes - On the buses.", "pages": "p. 5 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008139", "title": "Editorial - New worlds, old problems."}
-next: {"id": "upfiperiod_008141", "title": "Rushes - Figures of fun."}
-citations: {"chicago": "“Rushes - New world imports,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 4.", "mla": "“Rushes - New world imports.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 4.", "apa": "(1998, Sept). Rushes - New world imports. <em>Sight and Sound</em>, <em>8</em>(9), 4."}
+nearby: [{"id": "upfiperiod_008139", "title": "Editorial. New worlds, old problems.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_008140", "title": "Rushes. New world imports.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_008141", "title": "Rushes. Figures of fun.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008142", "title": "Rushes. Won by a nose.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008143", "title": "Rushes. On the buses.", "pages": "p. 5 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008139", "title": "Editorial. New worlds, old problems."}
+next: {"id": "upfiperiod_008141", "title": "Rushes. Figures of fun."}
+citations: {"chicago": "“Rushes. New world imports,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 4.", "mla": "“Rushes. New world imports.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 4.", "apa": "(1998, Sept). Rushes. New world imports. <em>Sight and Sound</em>, <em>8</em>(9), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

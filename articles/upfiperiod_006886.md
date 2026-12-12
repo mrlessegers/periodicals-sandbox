@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Macbeth."
-title_html: "Reviews - Macbeth."
+title: "Reviews. Macbeth."
+title_html: "Reviews. Macbeth."
 permalink: "/articles/upfiperiod_006886.html"
 objectid: "upfiperiod_006886"
 article_identifier: "UPFI-TCC-PER-00109.026"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 26
 issue_total: 100
-nearby: [{"id": "upfiperiod_006883", "title": "Reviews - Johns.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006884", "title": "Reviews - Jungle 2 jungle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006885", "title": "Reviews - Killer a journal of murder.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006886", "title": "Reviews - Macbeth.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_006887", "title": "Reviews - Men, women: user's manual/ hommes femmes mode d'emploi.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006888", "title": "Reviews - Microcosmos/ microcosmos le peuple de l'herbe.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006889", "title": "Reviews - Moll Flanders.", "pages": "pp. 58-59 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006885", "title": "Reviews - Killer a journal of murder."}
-next: {"id": "upfiperiod_006887", "title": "Reviews - Men, women: user's manual/ hommes femmes mode d'emploi."}
-citations: {"chicago": "Colin McArthur, “Reviews - Macbeth,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 56–57.", "mla": "McArthur, Colin. “Reviews - Macbeth.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 56–57.", "apa": "McArthur, C. (1997, June). Reviews - Macbeth. <em>Sight and Sound</em>, <em>7</em>(6), 56–57."}
+nearby: [{"id": "upfiperiod_006883", "title": "Reviews. Johns.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006884", "title": "Reviews. Jungle 2 jungle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006885", "title": "Reviews. Killer a journal of murder.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006886", "title": "Reviews. Macbeth.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_006887", "title": "Reviews. Men, women: user's manual/ hommes femmes mode d'emploi.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006888", "title": "Reviews. Microcosmos/ microcosmos le peuple de l'herbe.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006889", "title": "Reviews. Moll Flanders.", "pages": "pp. 58-59 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006885", "title": "Reviews. Killer a journal of murder."}
+next: {"id": "upfiperiod_006887", "title": "Reviews. Men, women: user's manual/ hommes femmes mode d'emploi."}
+citations: {"chicago": "Colin McArthur, “Reviews. Macbeth,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 56–57.", "mla": "McArthur, Colin. “Reviews. Macbeth.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 56–57.", "apa": "McArthur, C. (1997, June). Reviews. Macbeth. <em>Sight and Sound</em>, <em>7</em>(6), 56–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

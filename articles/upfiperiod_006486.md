@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 3
 issue_total: 144
-nearby: [{"id": "upfiperiod_006484", "title": "Editorial - Tough acts.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_006485", "title": "The Business - Drugs and Love... Cinecitta... Alex Cox's Return... After Ted Turner...", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006486", "title": "Sundance Notes - All change.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_006487", "title": "Pax Americana.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006488", "title": "Hill on Hawks.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_006489", "title": "Hawks and the Angels.", "pages": "pp. 12-15 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_006485", "title": "The Business - Drugs and Love... Cinecitta... Alex Cox's Return... After Ted Turner..."}
+nearby: [{"id": "upfiperiod_006484", "title": "Editorial. Tough acts.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_006485", "title": "The Business. Drugs and Love... Cinecitta... Alex Cox's Return... After Ted Turner...", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006486", "title": "Sundance Notes - All change.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_006487", "title": "Pax Americana.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006488", "title": "Hill on Hawks.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_006489", "title": "Hawks and the Angels.", "pages": "pp. 12-15 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_006485", "title": "The Business. Drugs and Love... Cinecitta... Alex Cox's Return... After Ted Turner..."}
 next: {"id": "upfiperiod_006487", "title": "Pax Americana."}
 citations: {"chicago": "B. Ruby Rich, “Sundance Notes - All change,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 5.", "mla": "Rich, B. Ruby. “Sundance Notes - All change.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 5.", "apa": "Rich, B. R. (1997, Feb). Sundance Notes - All change. <em>Sight and Sound</em>, <em>7</em>(2), 5."}
 location: "Teddy Co Periodical Collection Section"

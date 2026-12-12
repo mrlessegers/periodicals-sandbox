@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Tender and Perverse Emmanuelle."
-title_html: "Video - <em>Tender and Perverse Emmanuelle</em>."
+title: "Video. Tender and Perverse Emmanuelle."
+title_html: "Video. <em>Tender and Perverse Emmanuelle</em>."
 permalink: "/articles/upfiperiod_004570.html"
 objectid: "upfiperiod_004570"
 article_identifier: "UPFI-TCC-PER-00088.124"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 124
 issue_total: 124
-nearby: [{"id": "upfiperiod_004567", "title": "Video - <em>90 deg South</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004568", "title": "Video - <em>Secrets</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004569", "title": "Video - <em>Tabu: A Story of the South Seas</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004570", "title": "Video - <em>Tender and Perverse Emmanuelle</em>.", "pages": "p. 71 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_004569", "title": "Video - <em>Tabu: A Story of the South Seas</em>."}
+nearby: [{"id": "upfiperiod_004567", "title": "Video. <em>90 deg South</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004568", "title": "Video. <em>Secrets</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004569", "title": "Video. <em>Tabu: A Story of the South Seas</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004570", "title": "Video. <em>Tender and Perverse Emmanuelle</em>.", "pages": "p. 71 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_004569", "title": "Video. <em>Tabu: A Story of the South Seas</em>."}
 next: null
-citations: {"chicago": "Peter Dean, “Video - <em>Tender and Perverse Emmanuelle</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video - <em>Tender and Perverse Emmanuelle</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video - Tender and Perverse Emmanuelle. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
+citations: {"chicago": "Peter Dean, “Video. <em>Tender and Perverse Emmanuelle</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video. <em>Tender and Perverse Emmanuelle</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video. Tender and Perverse Emmanuelle. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

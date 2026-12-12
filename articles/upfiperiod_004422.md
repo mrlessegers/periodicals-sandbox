@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Magic Box."
-title_html: "Video - <em>The Magic Box</em>."
+title: "Video. The Magic Box."
+title_html: "Video. <em>The Magic Box</em>."
 permalink: "/articles/upfiperiod_004422.html"
 objectid: "upfiperiod_004422"
 article_identifier: "UPFI-TCC-PER-00087.098"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 98
 issue_total: 121
-nearby: [{"id": "upfiperiod_004419", "title": "Video - <em>Life to the Scaffold (L'Ascenseur pur l'enchafaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004420", "title": "Video - <em>Like Water for Chocolate (Como agua para chocolate)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004421", "title": "Video - <em>Lonely Hearts</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004422", "title": "Video - <em>The Magic Box</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004423", "title": "Video - <em>The Man Between</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004424", "title": "Video - <em>Masculin Feminin</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004425", "title": "Video - <em>Mean Streets</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004421", "title": "Video - <em>Lonely Hearts</em>."}
-next: {"id": "upfiperiod_004423", "title": "Video - <em>The Man Between</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Magic Box</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Magic Box</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - The Magic Box. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+nearby: [{"id": "upfiperiod_004419", "title": "Video. <em>Life to the Scaffold (L'Ascenseur pur l'enchafaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004420", "title": "Video. <em>Like Water for Chocolate (Como agua para chocolate)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004421", "title": "Video. <em>Lonely Hearts</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004422", "title": "Video. <em>The Magic Box</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004423", "title": "Video. <em>The Man Between</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004424", "title": "Video. <em>Masculin Feminin</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004425", "title": "Video. <em>Mean Streets</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004421", "title": "Video. <em>Lonely Hearts</em>."}
+next: {"id": "upfiperiod_004423", "title": "Video. <em>The Man Between</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Magic Box</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Magic Box</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. The Magic Box. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

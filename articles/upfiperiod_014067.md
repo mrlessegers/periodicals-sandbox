@@ -26,7 +26,7 @@ issue_year: "1999"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_014064", "title": "Books in Review - <em>Spaghetti Westerns</em>.", "pages": "pp. 141-142 (2 p)", "here": false}, {"id": "upfiperiod_014065", "title": "Books in Review - <em>Video Editing and Postproduction</em>.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014066", "title": "Projecting the Movies", "pages": "p. 143 (1 p)", "here": false}, {"id": "upfiperiod_014067", "title": "Editor's Note", "pages": "p. 10 (1 p)", "here": true}]
+nearby: [{"id": "upfiperiod_014064", "title": "Books in Review. <em>Spaghetti Westerns</em>.", "pages": "pp. 141-142 (2 p)", "here": false}, {"id": "upfiperiod_014065", "title": "Books in Review. <em>Video Editing and Postproduction</em>.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014066", "title": "Projecting the Movies", "pages": "p. 143 (1 p)", "here": false}, {"id": "upfiperiod_014067", "title": "Editor's Note", "pages": "p. 10 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_014066", "title": "Projecting the Movies"}
 next: null
 citations: {"chicago": "Stephen Pizzello, “Editor's Note,” <em>American Cinematographer</em> 80, no. 5 (May 1999): 10.", "mla": "Pizzello, Stephen. “Editor's Note.” <em>American Cinematographer</em>, vol. 80, no. 5, May 1999, p. 10.", "apa": "Pizzello, S. (1999, May). Editor's Note. <em>American Cinematographer</em>, <em>80</em>(5), 10."}

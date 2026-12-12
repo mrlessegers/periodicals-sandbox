@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - The X-File Leading Genre Emmy Winner."
-title_html: "Hollywood Gothic - The X-File Leading Genre Emmy Winner."
+title: "Hollywood Gothic. The X-File Leading Genre Emmy Winner."
+title_html: "Hollywood Gothic. The X-File Leading Genre Emmy Winner."
 permalink: "/articles/upfiperiod_000939.html"
 objectid: "upfiperiod_000939"
 article_identifier: "UPFI-TCC-PER-00022.004"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 4
 issue_total: 49
-nearby: [{"id": "upfiperiod_000936", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_000937", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_000938", "title": "Hollywood Gothic - Star Wars Revisted. ", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_000939", "title": "Hollywood Gothic - The X-File Leading Genre Emmy Winner.", "pages": "pp. 5-6 (2 p)", "here": true}, {"id": "upfiperiod_000940", "title": "Cinefantastique News - Obituaries - Joseph Biroc.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000941", "title": "Cinefantastique News - Obituaries - Bibi Besch.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000942", "title": "<em>101 Dalmatians</em>.", "pages": "p. 7, 61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_000938", "title": "Hollywood Gothic - Star Wars Revisted. "}
+nearby: [{"id": "upfiperiod_000936", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_000937", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_000938", "title": "Hollywood Gothic. Star Wars Revisted.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_000939", "title": "Hollywood Gothic. The X-File Leading Genre Emmy Winner.", "pages": "pp. 5-6 (2 p)", "here": true}, {"id": "upfiperiod_000940", "title": "Cinefantastique News - Obituaries - Joseph Biroc.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000941", "title": "Cinefantastique News - Obituaries - Bibi Besch.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000942", "title": "<em>101 Dalmatians</em>.", "pages": "p. 7, 61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_000938", "title": "Hollywood Gothic. Star Wars Revisted."}
 next: {"id": "upfiperiod_000940", "title": "Cinefantastique News - Obituaries - Joseph Biroc."}
-citations: {"chicago": "Paula Vitaris, “Hollywood Gothic - The X-File Leading Genre Emmy Winner,” <em>Cinefantastique</em> 28, no. 6 (Dec 1996): 5–6.", "mla": "Vitaris, Paula. “Hollywood Gothic - The X-File Leading Genre Emmy Winner.” <em>Cinefantastique</em>, vol. 28, no. 6, Dec 1996, pp. 5–6.", "apa": "Vitaris, P. (1996, Dec). Hollywood Gothic - The X-File Leading Genre Emmy Winner. <em>Cinefantastique</em>, <em>28</em>(6), 5–6."}
+citations: {"chicago": "Paula Vitaris, “Hollywood Gothic. The X-File Leading Genre Emmy Winner,” <em>Cinefantastique</em> 28, no. 6 (Dec 1996): 5–6.", "mla": "Vitaris, Paula. “Hollywood Gothic. The X-File Leading Genre Emmy Winner.” <em>Cinefantastique</em>, vol. 28, no. 6, Dec 1996, pp. 5–6.", "apa": "Vitaris, P. (1996, Dec). Hollywood Gothic. The X-File Leading Genre Emmy Winner. <em>Cinefantastique</em>, <em>28</em>(6), 5–6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

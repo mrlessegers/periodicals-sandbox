@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - At sword's point."
-title_html: "Software reviews - At sword's point."
+title: "Software reviews. At sword's point."
+title_html: "Software reviews. At sword's point."
 permalink: "/articles/upfiperiod_014492.html"
 objectid: "upfiperiod_014492"
 article_identifier: "UPFI-TCC-PER-00172.037"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 37
 issue_total: 51
-nearby: [{"id": "upfiperiod_014489", "title": "Software reviews - The great race.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014490", "title": "Software reviews - Bad day at black rock.", "pages": "p. 134 (1 p)", "here": false}, {"id": "upfiperiod_014491", "title": "Software reviews - Blackbeard the pirate.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014492", "title": "Software reviews - At sword's point.", "pages": "p. 135 (1 p)", "here": true}, {"id": "upfiperiod_014493", "title": "Software reviews - Shipwrecked.", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014494", "title": "Software reviews - Spellbound.", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014495", "title": "Software reviews - Diabolique.", "pages": "pp. 136-137 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014491", "title": "Software reviews - Blackbeard the pirate."}
-next: {"id": "upfiperiod_014493", "title": "Software reviews - Shipwrecked."}
-citations: {"chicago": "Rad Bennett, “Software reviews - At sword's point,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 135.", "mla": "Bennett, Rad. “Software reviews - At sword's point.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, p. 135.", "apa": "Bennett, R. (1992, Spring). Software reviews - At sword's point. <em>The Perfect Vision</em>, <em>4</em>(13), 135."}
+nearby: [{"id": "upfiperiod_014489", "title": "Software reviews. The great race.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014490", "title": "Software reviews. Bad day at black rock.", "pages": "p. 134 (1 p)", "here": false}, {"id": "upfiperiod_014491", "title": "Software reviews. Blackbeard the pirate.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014492", "title": "Software reviews. At sword's point.", "pages": "p. 135 (1 p)", "here": true}, {"id": "upfiperiod_014493", "title": "Software reviews. Shipwrecked.", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014494", "title": "Software reviews. Spellbound.", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014495", "title": "Software reviews. Diabolique.", "pages": "pp. 136-137 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014491", "title": "Software reviews. Blackbeard the pirate."}
+next: {"id": "upfiperiod_014493", "title": "Software reviews. Shipwrecked."}
+citations: {"chicago": "Rad Bennett, “Software reviews. At sword's point,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 135.", "mla": "Bennett, Rad. “Software reviews. At sword's point.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, p. 135.", "apa": "Bennett, R. (1992, Spring). Software reviews. At sword's point. <em>The Perfect Vision</em>, <em>4</em>(13), 135."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

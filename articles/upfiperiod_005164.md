@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Shallow Grave."
-title_html: "Reviews - Shallow Grave. "
+title: "Reviews. Shallow Grave."
+title_html: "Reviews. Shallow Grave."
 permalink: "/articles/upfiperiod_005164.html"
 objectid: "upfiperiod_005164"
 article_identifier: "UPFI-TCC-PER-00094.032"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 32
 issue_total: 93
-nearby: [{"id": "upfiperiod_005161", "title": "Reviews - Le Reine Margot. ", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_005162", "title": "Reviews - The River Wild. ", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_005163", "title": "Reviews - Second Best. ", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005164", "title": "Reviews - Shallow Grave. ", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_005165", "title": "Reviews - The Specialist. ", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews - Timecop. ", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_005167", "title": "Reviews - Trial By Jury. ", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005163", "title": "Reviews - Second Best. "}
-next: {"id": "upfiperiod_005165", "title": "Reviews - The Specialist. "}
-citations: {"chicago": "Philip Kemp, “Reviews - Shallow Grave,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 57–58.", "mla": "Kemp, Philip. “Reviews - Shallow Grave.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 57–58.", "apa": "Kemp, P. (1995, Jan). Reviews - Shallow Grave. <em>Sight and Sound</em>, <em>5</em>(1), 57–58."}
+nearby: [{"id": "upfiperiod_005161", "title": "Reviews. Le Reine Margot.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_005162", "title": "Reviews. The River Wild.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_005163", "title": "Reviews. Second Best.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005164", "title": "Reviews. Shallow Grave.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_005165", "title": "Reviews. The Specialist.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews. Timecop.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_005167", "title": "Reviews. Trial By Jury.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005163", "title": "Reviews. Second Best."}
+next: {"id": "upfiperiod_005165", "title": "Reviews. The Specialist."}
+citations: {"chicago": "Philip Kemp, “Reviews. Shallow Grave,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 57–58.", "mla": "Kemp, Philip. “Reviews. Shallow Grave.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 57–58.", "apa": "Kemp, P. (1995, Jan). Reviews. Shallow Grave. <em>Sight and Sound</em>, <em>5</em>(1), 57–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

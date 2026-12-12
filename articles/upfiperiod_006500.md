@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Steven Spielberg: Father to the Man."
-title_html: "Books - <em>Steven Spielberg: Father to the Man</em>."
+title: "Books. Steven Spielberg: Father to the Man."
+title_html: "Books. <em>Steven Spielberg: Father to the Man</em>."
 permalink: "/articles/upfiperiod_006500.html"
 objectid: "upfiperiod_006500"
 article_identifier: "UPFI-TCC-PER-00106.017"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 17
 issue_total: 144
-nearby: [{"id": "upfiperiod_006497", "title": "Books - <em>Dirk Bogarde: Rank Outsider</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006498", "title": "Books - <em>Gene Kelly: A Celebration</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006499", "title": "Books - <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006500", "title": "Books - <em>Steven Spielberg: Father to the Man</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006501", "title": "Books - <em>Terrence Rattigan</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006502", "title": "Books - <em>Waiting for Bardot</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006503", "title": "Books - <em>The Art of Record: A Critical Introduction to Documentary</em>.", "pages": "p. 34 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006499", "title": "Books - <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>."}
-next: {"id": "upfiperiod_006501", "title": "Books - <em>Terrence Rattigan</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Steven Spielberg: Father to the Man</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 34.", "mla": "Christie, Ian, et al. “Books - <em>Steven Spielberg: Father to the Man</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Steven Spielberg: Father to the Man. <em>Sight and Sound</em>, <em>7</em>(2), 34."}
+nearby: [{"id": "upfiperiod_006497", "title": "Books. <em>Dirk Bogarde: Rank Outsider</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006498", "title": "Books. <em>Gene Kelly: A Celebration</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006499", "title": "Books. <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006500", "title": "Books. <em>Steven Spielberg: Father to the Man</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006501", "title": "Books. <em>Terrence Rattigan</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006502", "title": "Books. <em>Waiting for Bardot</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006503", "title": "Books. <em>The Art of Record: A Critical Introduction to Documentary</em>.", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006499", "title": "Books. <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>."}
+next: {"id": "upfiperiod_006501", "title": "Books. <em>Terrence Rattigan</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Steven Spielberg: Father to the Man</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 34.", "mla": "Christie, Ian, et al. “Books. <em>Steven Spielberg: Father to the Man</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Steven Spielberg: Father to the Man. <em>Sight and Sound</em>, <em>7</em>(2), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

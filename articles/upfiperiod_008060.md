@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Girl's night."
-title_html: "Reviews - Girl's night."
+title: "Reviews. Girl's night."
+title_html: "Reviews. Girl's night."
 permalink: "/articles/upfiperiod_008060.html"
 objectid: "upfiperiod_008060"
 article_identifier: "UPFI-TCC-PER-00120.028"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 28
 issue_total: 105
-nearby: [{"id": "upfiperiod_008057", "title": "Reviews - Dad savage.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008058", "title": "Reviews - Deep impact.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_008059", "title": "Reviews - Dreams with the fishes.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008060", "title": "Reviews - Girl's night.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_008061", "title": "Reviews - Guru in seven.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008062", "title": "Reviews - Guy.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008063", "title": "Reviews - Kiss or kill.", "pages": "p. 44 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008059", "title": "Reviews - Dreams with the fishes."}
-next: {"id": "upfiperiod_008061", "title": "Reviews - Guru in seven."}
-citations: {"chicago": "Andy Medhurst, “Reviews - Girl's night,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 41–42.", "mla": "Medhurst, Andy. “Reviews - Girl's night.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, pp. 41–42.", "apa": "Medhurst, A. (1998, July). Reviews - Girl's night. <em>Sight and Sound</em>, <em>8</em>(7), 41–42."}
+nearby: [{"id": "upfiperiod_008057", "title": "Reviews. Dad savage.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008058", "title": "Reviews. Deep impact.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_008059", "title": "Reviews. Dreams with the fishes.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008060", "title": "Reviews. Girl's night.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_008061", "title": "Reviews. Guru in seven.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008062", "title": "Reviews. Guy.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008063", "title": "Reviews. Kiss or kill.", "pages": "p. 44 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008059", "title": "Reviews. Dreams with the fishes."}
+next: {"id": "upfiperiod_008061", "title": "Reviews. Guru in seven."}
+citations: {"chicago": "Andy Medhurst, “Reviews. Girl's night,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 41–42.", "mla": "Medhurst, Andy. “Reviews. Girl's night.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, pp. 41–42.", "apa": "Medhurst, A. (1998, July). Reviews. Girl's night. <em>Sight and Sound</em>, <em>8</em>(7), 41–42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

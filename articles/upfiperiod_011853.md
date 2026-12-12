@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Biblio watchdog - Heaven & hell to play with: the filming of the night of the hunter."
-title_html: "Biblio watchdog - Heaven & hell to play with: the filming of the night of the hunter."
+title: "Biblio watchdog. Heaven & hell to play with: the filming of the night of the hunter."
+title_html: "Biblio watchdog. Heaven & hell to play with: the filming of the night of the hunter."
 permalink: "/articles/upfiperiod_011853.html"
 objectid: "upfiperiod_011853"
 article_identifier: "UPFI-TCC-PER-00165.029"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 29
 issue_total: 30
-nearby: [{"id": "upfiperiod_011850", "title": "DVDs - School killer.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011851", "title": "DVDs - The vampire; Alucarda.", "pages": "pp. 66-70 (5 p)", "here": false}, {"id": "upfiperiod_011852", "title": "Audio watchdog - The best and the rest of 2002.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_011853", "title": "Biblio watchdog - Heaven & hell to play with: the filming of the night of the hunter.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_011854", "title": "Biblio watchdog - The mummy unwrapped: scenes left on Universal's cutting room floor.", "pages": "pp. 76-77 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011852", "title": "Audio watchdog - The best and the rest of 2002."}
-next: {"id": "upfiperiod_011854", "title": "Biblio watchdog - The mummy unwrapped: scenes left on Universal's cutting room floor."}
-citations: {"chicago": "Charlie Largent, “Biblio watchdog - Heaven & hell to play with: the filming of the night of the hunter,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 74–75.", "mla": "Largent, Charlie. “Biblio watchdog - Heaven & hell to play with: the filming of the night of the hunter.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 74–75.", "apa": "Largent, C. (2003, May). Biblio watchdog - Heaven & hell to play with: the filming of the night of the hunter. <em>Video Watchdog</em>, <em>1</em>(95), 74–75."}
+nearby: [{"id": "upfiperiod_011850", "title": "DVDs. School killer.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011851", "title": "DVDs. The vampire; Alucarda.", "pages": "pp. 66-70 (5 p)", "here": false}, {"id": "upfiperiod_011852", "title": "Audio watchdog. The best and the rest of 2002.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_011853", "title": "Biblio watchdog. Heaven & hell to play with: the filming of the night of the hunter.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_011854", "title": "Biblio watchdog. The mummy unwrapped: scenes left on Universal's cutting room floor.", "pages": "pp. 76-77 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011852", "title": "Audio watchdog. The best and the rest of 2002."}
+next: {"id": "upfiperiod_011854", "title": "Biblio watchdog. The mummy unwrapped: scenes left on Universal's cutting room floor."}
+citations: {"chicago": "Charlie Largent, “Biblio watchdog. Heaven & hell to play with: the filming of the night of the hunter,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 74–75.", "mla": "Largent, Charlie. “Biblio watchdog. Heaven & hell to play with: the filming of the night of the hunter.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 74–75.", "apa": "Largent, C. (2003, May). Biblio watchdog. Heaven & hell to play with: the filming of the night of the hunter. <em>Video Watchdog</em>, <em>1</em>(95), 74–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

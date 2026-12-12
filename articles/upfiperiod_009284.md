@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 19
 issue_total: 19
-nearby: [{"id": "upfiperiod_009281", "title": "Books - The Next Tycoon.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009282", "title": "Books - Hurrell's Hollywood Portraits: The Chapman Collection. ", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_009283", "title": "Books - Film School Confidential: The Insider's Guide to Film Schools. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009284", "title": "Ribbon of Cinema: Moebius.", "pages": "pp. 79-80 (2 p)", "here": true}]
-prev: {"id": "upfiperiod_009283", "title": "Books - Film School Confidential: The Insider's Guide to Film Schools. "}
+nearby: [{"id": "upfiperiod_009281", "title": "Books. The Next Tycoon.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009282", "title": "Books. Hurrell's Hollywood Portraits: The Chapman Collection.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_009283", "title": "Books. Film School Confidential: The Insider's Guide to Film Schools.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009284", "title": "Ribbon of Cinema: Moebius.", "pages": "pp. 79-80 (2 p)", "here": true}]
+prev: {"id": "upfiperiod_009283", "title": "Books. Film School Confidential: The Insider's Guide to Film Schools."}
 next: null
 citations: {"chicago": "Nathaniel Moss, “Ribbon of Cinema: Moebius,” <em>Film Comment</em> 33, no. 6 (Nov-Dec 1997): 79–80.", "mla": "Moss, Nathaniel. “Ribbon of Cinema: Moebius.” <em>Film Comment</em>, vol. 33, no. 6, Nov-Dec 1997, pp. 79–80.", "apa": "Moss, N. (1997, Nov-Dec). Ribbon of Cinema: Moebius. <em>Film Comment</em>, <em>33</em>(6), 79–80."}
 location: "Teddy Co Periodical Collection Section"

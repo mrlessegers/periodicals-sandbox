@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Trojan Eddie."
-title_html: "Reviews - <em>Trojan Eddie</em>."
+title: "Reviews. Trojan Eddie."
+title_html: "Reviews. <em>Trojan Eddie</em>."
 permalink: "/articles/upfiperiod_006660.html"
 objectid: "upfiperiod_006660"
 article_identifier: "UPFI-TCC-PER-00107.032"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 32
 issue_total: 97
-nearby: [{"id": "upfiperiod_006657", "title": "Reviews - <em>Star Wars Episode IV A New Hope</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006658", "title": "Reviews - <em>Tokyo Fist</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_006659", "title": "Reviews - <em>Total Eclipse</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006660", "title": "Reviews - <em>Trojan Eddie</em>.", "pages": "p. 53 (1 p)", "here": true}, {"id": "upfiperiod_006661", "title": "Reviews - <em>Twin Town</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006662", "title": "Reviews - <em>William Shakespeare's Romeo + Juliet</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006663", "title": "Video - <em>Anne Frank Remembered</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006659", "title": "Reviews - <em>Total Eclipse</em>."}
-next: {"id": "upfiperiod_006661", "title": "Reviews - <em>Twin Town</em>."}
-citations: {"chicago": "Philip Kemp, “Reviews - <em>Trojan Eddie</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 53.", "mla": "Kemp, Philip. “Reviews - <em>Trojan Eddie</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 53.", "apa": "Kemp, P. (1997, Apr). Reviews - Trojan Eddie. <em>Sight and Sound</em>, <em>7</em>(4), 53."}
+nearby: [{"id": "upfiperiod_006657", "title": "Reviews. <em>Star Wars Episode IV A New Hope</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006658", "title": "Reviews. <em>Tokyo Fist</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_006659", "title": "Reviews. <em>Total Eclipse</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006660", "title": "Reviews. <em>Trojan Eddie</em>.", "pages": "p. 53 (1 p)", "here": true}, {"id": "upfiperiod_006661", "title": "Reviews. <em>Twin Town</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006662", "title": "Reviews. <em>William Shakespeare's Romeo + Juliet</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006663", "title": "Video. <em>Anne Frank Remembered</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006659", "title": "Reviews. <em>Total Eclipse</em>."}
+next: {"id": "upfiperiod_006661", "title": "Reviews. <em>Twin Town</em>."}
+citations: {"chicago": "Philip Kemp, “Reviews. <em>Trojan Eddie</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 53.", "mla": "Kemp, Philip. “Reviews. <em>Trojan Eddie</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 53.", "apa": "Kemp, P. (1997, Apr). Reviews. Trojan Eddie. <em>Sight and Sound</em>, <em>7</em>(4), 53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

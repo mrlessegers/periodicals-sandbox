@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Cannes: Unseen Epic."
-title_html: "Festivals - Cannes: Unseen Epic. "
+title: "Festivals. Cannes: Unseen Epic."
+title_html: "Festivals. Cannes: Unseen Epic."
 permalink: "/articles/upfiperiod_009484.html"
 objectid: "upfiperiod_009484"
 article_identifier: "UPFI-TCC-PER-00141.032"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 32
 issue_total: 57
-nearby: [{"id": "upfiperiod_009481", "title": "Festivals - Cannes: Fever Dream.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_009482", "title": "Festivals - Cannes: Continental Divide. ", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009483", "title": "Festivals - Cannes: Urban Monsters. ", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_009484", "title": "Festivals - Cannes: Unseen Epic. ", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_009485", "title": "Festivals - Cannes: The South Will Rise Again.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009486", "title": "Festivals - Cannes: Tough Love. ", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_009487", "title": "Festivals - Cannes: Nouvelle Vie. ", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009483", "title": "Festivals - Cannes: Urban Monsters. "}
-next: {"id": "upfiperiod_009485", "title": "Festivals - Cannes: The South Will Rise Again."}
-citations: {"chicago": "Joumane Chahine Trad, “Festivals - Cannes: Unseen Epic,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 58.", "mla": "Trad, Joumane Chahine. “Festivals - Cannes: Unseen Epic.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 58.", "apa": "Trad, J. C. (2004, July-Aug). Festivals - Cannes: Unseen Epic. <em>Film Comment</em>, <em>40</em>(4), 58."}
+nearby: [{"id": "upfiperiod_009481", "title": "Festivals. Cannes: Fever Dream.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_009482", "title": "Festivals. Cannes: Continental Divide.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009483", "title": "Festivals. Cannes: Urban Monsters.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_009484", "title": "Festivals. Cannes: Unseen Epic.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_009485", "title": "Festivals. Cannes: The South Will Rise Again.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009486", "title": "Festivals. Cannes: Tough Love.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_009487", "title": "Festivals. Cannes: Nouvelle Vie.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009483", "title": "Festivals. Cannes: Urban Monsters."}
+next: {"id": "upfiperiod_009485", "title": "Festivals. Cannes: The South Will Rise Again."}
+citations: {"chicago": "Joumane Chahine Trad, “Festivals. Cannes: Unseen Epic,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 58.", "mla": "Trad, Joumane Chahine. “Festivals. Cannes: Unseen Epic.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 58.", "apa": "Trad, J. C. (2004, July-Aug). Festivals. Cannes: Unseen Epic. <em>Film Comment</em>, <em>40</em>(4), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

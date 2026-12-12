@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - D3: the mighty ducks."
-title_html: "Video - D3: the mighty ducks."
+title: "Video. D3: the mighty ducks."
+title_html: "Video. D3: the mighty ducks."
 permalink: "/articles/upfiperiod_007146.html"
 objectid: "upfiperiod_007146"
 article_identifier: "UPFI-TCC-PER-00111.094"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 94
 issue_total: 125
-nearby: [{"id": "upfiperiod_007143", "title": "Video - Campfire tales.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007144", "title": "Video - Cayote run.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007145", "title": "Video - Don't look back.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007146", "title": "Video - D3: the mighty ducks.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007147", "title": "Video - Illegal in blue.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007148", "title": "Video - The last days of Frankie the fly.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007149", "title": "Video - Mr. Wrong.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007145", "title": "Video - Don't look back."}
-next: {"id": "upfiperiod_007147", "title": "Video - Illegal in blue."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - D3: the mighty ducks,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - D3: the mighty ducks.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video - D3: the mighty ducks. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
+nearby: [{"id": "upfiperiod_007143", "title": "Video. Campfire tales.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007144", "title": "Video. Cayote run.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007145", "title": "Video. Don't look back.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007146", "title": "Video. D3: the mighty ducks.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007147", "title": "Video. Illegal in blue.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007148", "title": "Video. The last days of Frankie the fly.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007149", "title": "Video. Mr. Wrong.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007145", "title": "Video. Don't look back."}
+next: {"id": "upfiperiod_007147", "title": "Video. Illegal in blue."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. D3: the mighty ducks,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. D3: the mighty ducks.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video. D3: the mighty ducks. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

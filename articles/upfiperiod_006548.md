@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Hamlet by William Shakespeare."
-title_html: "Books - <em>Hamlet by William Shakespeare</em>."
+title: "Books. Hamlet by William Shakespeare."
+title_html: "Books. <em>Hamlet by William Shakespeare</em>."
 permalink: "/articles/upfiperiod_006548.html"
 objectid: "upfiperiod_006548"
 article_identifier: "UPFI-TCC-PER-00106.065"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 65
 issue_total: 144
-nearby: [{"id": "upfiperiod_006545", "title": "Books - <em>Blood Simple and Raising Arizona</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006546", "title": "Books - <em>Crash</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006547", "title": "Books - <em>Flirting With Disaster and Spanking the Monkey</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006548", "title": "Books - <em>Hamlet by William Shakespeare</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006549", "title": "Books - <em>The Shawshank Redemption: The Shooting Script</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006550", "title": "Books - <em>The Usual Suspects</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006551", "title": "Books - <em>Breaking the Waves</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006547", "title": "Books - <em>Flirting With Disaster and Spanking the Monkey</em>."}
-next: {"id": "upfiperiod_006549", "title": "Books - <em>The Shawshank Redemption: The Shooting Script</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Hamlet by William Shakespeare</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 37.", "mla": "Christie, Ian, et al. “Books - <em>Hamlet by William Shakespeare</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Hamlet by William Shakespeare. <em>Sight and Sound</em>, <em>7</em>(2), 37."}
+nearby: [{"id": "upfiperiod_006545", "title": "Books. <em>Blood Simple and Raising Arizona</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006546", "title": "Books. <em>Crash</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006547", "title": "Books. <em>Flirting With Disaster and Spanking the Monkey</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006548", "title": "Books. <em>Hamlet by William Shakespeare</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006549", "title": "Books. <em>The Shawshank Redemption: The Shooting Script</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006550", "title": "Books. <em>The Usual Suspects</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006551", "title": "Books. <em>Breaking the Waves</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006547", "title": "Books. <em>Flirting With Disaster and Spanking the Monkey</em>."}
+next: {"id": "upfiperiod_006549", "title": "Books. <em>The Shawshank Redemption: The Shooting Script</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Hamlet by William Shakespeare</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 37.", "mla": "Christie, Ian, et al. “Books. <em>Hamlet by William Shakespeare</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Hamlet by William Shakespeare. <em>Sight and Sound</em>, <em>7</em>(2), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

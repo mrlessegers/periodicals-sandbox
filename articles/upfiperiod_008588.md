@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Heimat part 5 the heirs."
-title_html: "Reviews - Heimat part 5 the heirs."
+title: "Reviews. Heimat part 5 the heirs."
+title_html: "Reviews. Heimat part 5 the heirs."
 permalink: "/articles/upfiperiod_008588.html"
 objectid: "upfiperiod_008588"
 article_identifier: "UPFI-TCC-PER-00125.040"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 40
 issue_total: 91
-nearby: [{"id": "upfiperiod_008585", "title": "Reviews - Guess who.", "pages": "pp. 54 & 56 (2 p)", "here": false}, {"id": "upfiperiod_008586", "title": "Reviews - Heimat 3 a chronicle of endings and beginnings .", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008587", "title": "Reviews - Heimat part 4 everybody Is doing well.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008588", "title": "Reviews - Heimat part 5 the heirs.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_008589", "title": "Reviews - Heimat part 6 farewell to Schabbach.", "pages": "pp. 58 & 60 (1 p)", "here": false}, {"id": "upfiperiod_008590", "title": "Reviews - The hitchhiker's guide to the galaxy.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008591", "title": "Reviews - Inside deep throat.", "pages": "pp. 61-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008587", "title": "Reviews - Heimat part 4 everybody Is doing well."}
-next: {"id": "upfiperiod_008589", "title": "Reviews - Heimat part 6 farewell to Schabbach."}
-citations: {"chicago": "Martin Brady, “Reviews - Heimat part 5 the heirs,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 58.", "mla": "Brady, Martin. “Reviews - Heimat part 5 the heirs.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 58.", "apa": "Brady, M. (2005, June). Reviews - Heimat part 5 the heirs. <em>Sight and Sound</em>, <em>15</em>(6), 58."}
+nearby: [{"id": "upfiperiod_008585", "title": "Reviews. Guess who.", "pages": "pp. 54 & 56 (2 p)", "here": false}, {"id": "upfiperiod_008586", "title": "Reviews. Heimat 3 a chronicle of endings and beginnings .", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008587", "title": "Reviews. Heimat part 4 everybody Is doing well.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008588", "title": "Reviews. Heimat part 5 the heirs.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_008589", "title": "Reviews. Heimat part 6 farewell to Schabbach.", "pages": "pp. 58 & 60 (1 p)", "here": false}, {"id": "upfiperiod_008590", "title": "Reviews. The hitchhiker's guide to the galaxy.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008591", "title": "Reviews. Inside deep throat.", "pages": "pp. 61-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008587", "title": "Reviews. Heimat part 4 everybody Is doing well."}
+next: {"id": "upfiperiod_008589", "title": "Reviews. Heimat part 6 farewell to Schabbach."}
+citations: {"chicago": "Martin Brady, “Reviews. Heimat part 5 the heirs,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 58.", "mla": "Brady, Martin. “Reviews. Heimat part 5 the heirs.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 58.", "apa": "Brady, M. (2005, June). Reviews. Heimat part 5 the heirs. <em>Sight and Sound</em>, <em>15</em>(6), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Your name."
-title_html: "Reviews - Your name."
+title: "Reviews. Your name."
+title_html: "Reviews. Your name."
 permalink: "/articles/upfiperiod_009093.html"
 objectid: "upfiperiod_009093"
 article_identifier: "UPFI-TCC-PER-00130.065"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 65
 issue_total: 89
-nearby: [{"id": "upfiperiod_009090", "title": "Reviews - The unknown girl.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_009091", "title": "Reviews - The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews - We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_009093", "title": "Reviews - Your name.", "pages": "p. 92 (1 p)", "here": true}, {"id": "upfiperiod_009094", "title": "Reviews - Duke of Earl.", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_009095", "title": "Reviews - Almayer's folly.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_009096", "title": "Reviews - Assault on precint 13.", "pages": "p. 96 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009092", "title": "Reviews - We are the the flesh."}
-next: {"id": "upfiperiod_009094", "title": "Reviews - Duke of Earl."}
-citations: {"chicago": "Kate Stables, “Reviews - Your name,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 92.", "mla": "Stables, Kate. “Reviews - Your name.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 92.", "apa": "Stables, K. (2016, Dec). Reviews - Your name. <em>Sight and Sound</em>, <em>26</em>(12), 92."}
+nearby: [{"id": "upfiperiod_009090", "title": "Reviews. The unknown girl.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_009091", "title": "Reviews. The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews. We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_009093", "title": "Reviews. Your name.", "pages": "p. 92 (1 p)", "here": true}, {"id": "upfiperiod_009094", "title": "Reviews. Duke of Earl.", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_009095", "title": "Reviews. Almayer's folly.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_009096", "title": "Reviews. Assault on precint 13.", "pages": "p. 96 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009092", "title": "Reviews. We are the the flesh."}
+next: {"id": "upfiperiod_009094", "title": "Reviews. Duke of Earl."}
+citations: {"chicago": "Kate Stables, “Reviews. Your name,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 92.", "mla": "Stables, Kate. “Reviews. Your name.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 92.", "apa": "Stables, K. (2016, Dec). Reviews. Your name. <em>Sight and Sound</em>, <em>26</em>(12), 92."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

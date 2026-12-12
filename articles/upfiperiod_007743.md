@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Clubbed to death."
-title_html: "Reviews - Clubbed to death."
+title: "Reviews. Clubbed to death."
+title_html: "Reviews. Clubbed to death."
 permalink: "/articles/upfiperiod_007743.html"
 objectid: "upfiperiod_007743"
 article_identifier: "UPFI-TCC-PER-00117.059"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 59
 issue_total: 129
-nearby: [{"id": "upfiperiod_007740", "title": "Reviews - Business as useual - in the company of men.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_007741", "title": "Reviews - A toute vitesse/ full speed.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007742", "title": "Reviews - Bring me the head of Mavis Davis.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007743", "title": "Reviews - Clubbed to death.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007744", "title": "Reviews - Downtime.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007745", "title": "Reviews - The edge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007746", "title": "Reviews - The ice storm.", "pages": "p. 42 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007742", "title": "Reviews - Bring me the head of Mavis Davis."}
-next: {"id": "upfiperiod_007744", "title": "Reviews - Downtime."}
-citations: {"chicago": "Xan Brooks, “Reviews - Clubbed to death,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 39–40.", "mla": "Brooks, Xan. “Reviews - Clubbed to death.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, pp. 39–40.", "apa": "Brooks, X. (1998, Feb). Reviews - Clubbed to death. <em>Sight and Sound</em>, <em>8</em>(2), 39–40."}
+nearby: [{"id": "upfiperiod_007740", "title": "Reviews. Business as useual - in the company of men.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_007741", "title": "Reviews. A toute vitesse/ full speed.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007742", "title": "Reviews. Bring me the head of Mavis Davis.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007743", "title": "Reviews. Clubbed to death.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007744", "title": "Reviews. Downtime.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007745", "title": "Reviews. The edge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007746", "title": "Reviews. The ice storm.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007742", "title": "Reviews. Bring me the head of Mavis Davis."}
+next: {"id": "upfiperiod_007744", "title": "Reviews. Downtime."}
+citations: {"chicago": "Xan Brooks, “Reviews. Clubbed to death,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 39–40.", "mla": "Brooks, Xan. “Reviews. Clubbed to death.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, pp. 39–40.", "apa": "Brooks, X. (1998, Feb). Reviews. Clubbed to death. <em>Sight and Sound</em>, <em>8</em>(2), 39–40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

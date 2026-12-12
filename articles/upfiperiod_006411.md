@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Last of the High Kings."
-title_html: "Reviews - <em>The Last of the High Kings</em>."
+title: "Reviews. The Last of the High Kings."
+title_html: "Reviews. <em>The Last of the High Kings</em>."
 permalink: "/articles/upfiperiod_006411.html"
 objectid: "upfiperiod_006411"
 article_identifier: "UPFI-TCC-PER-00105.019"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 19
 issue_total: 90
-nearby: [{"id": "upfiperiod_006408", "title": "Reviews - <em>The Glimmer Man</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006409", "title": "Reviews - <em>The Island of Dr. Moreau</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_006410", "title": "Reviews - <em>Jingle All the Way</em>.", "pages": "pp. 39-40 (1 p)", "here": false}, {"id": "upfiperiod_006411", "title": "Reviews - <em>The Last of the High Kings</em>.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_006412", "title": "Reviews - <em>A Midsummer Night's Dream</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_006413", "title": "Reviews - <em>101 Dalmatians</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006414", "title": "Reviews - <em>Roald Dahl's Mathilda</em>.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006410", "title": "Reviews - <em>Jingle All the Way</em>."}
-next: {"id": "upfiperiod_006412", "title": "Reviews - <em>A Midsummer Night's Dream</em>."}
-citations: {"chicago": "Stella Bruzzi, “Reviews - <em>The Last of the High Kings</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 40.", "mla": "Bruzzi, Stella. “Reviews - <em>The Last of the High Kings</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 40.", "apa": "Bruzzi, S. (1997, Jan). Reviews - The Last of the High Kings. <em>Sight and Sound</em>, <em>7</em>(1), 40."}
+nearby: [{"id": "upfiperiod_006408", "title": "Reviews. <em>The Glimmer Man</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006409", "title": "Reviews. <em>The Island of Dr. Moreau</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_006410", "title": "Reviews. <em>Jingle All the Way</em>.", "pages": "pp. 39-40 (1 p)", "here": false}, {"id": "upfiperiod_006411", "title": "Reviews. <em>The Last of the High Kings</em>.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_006412", "title": "Reviews. <em>A Midsummer Night's Dream</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_006413", "title": "Reviews. <em>101 Dalmatians</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006414", "title": "Reviews. <em>Roald Dahl's Mathilda</em>.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006410", "title": "Reviews. <em>Jingle All the Way</em>."}
+next: {"id": "upfiperiod_006412", "title": "Reviews. <em>A Midsummer Night's Dream</em>."}
+citations: {"chicago": "Stella Bruzzi, “Reviews. <em>The Last of the High Kings</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 40.", "mla": "Bruzzi, Stella. “Reviews. <em>The Last of the High Kings</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 40.", "apa": "Bruzzi, S. (1997, Jan). Reviews. The Last of the High Kings. <em>Sight and Sound</em>, <em>7</em>(1), 40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

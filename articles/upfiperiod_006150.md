@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Pebble and the Penguin."
-title_html: "Reviews - <em>The Pebble and the Penguin</em>."
+title: "Reviews. The Pebble and the Penguin."
+title_html: "Reviews. <em>The Pebble and the Penguin</em>."
 permalink: "/articles/upfiperiod_006150.html"
 objectid: "upfiperiod_006150"
 article_identifier: "UPFI-TCC-PER-00103.025"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 25
 issue_total: 103
-nearby: [{"id": "upfiperiod_006147", "title": "Reviews - <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006148", "title": "Reviews - <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_006149", "title": "Reviews - <em>Nixon</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006150", "title": "Reviews - <em>The Pebble and the Penguin</em>.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_006151", "title": "Reviews - <em>Sense and Sensibility</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006152", "title": "Reviews - <em>Toy Story</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006153", "title": "Reviews - <em>Trainspotting</em>.", "pages": "pp. 52-53 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006149", "title": "Reviews - <em>Nixon</em>."}
-next: {"id": "upfiperiod_006151", "title": "Reviews - <em>Sense and Sensibility</em>."}
-citations: {"chicago": "Nick James, “Reviews - <em>The Pebble and the Penguin</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 49–50.", "mla": "James, Nick. “Reviews - <em>The Pebble and the Penguin</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 49–50.", "apa": "James, N. (1996, Mar). Reviews - The Pebble and the Penguin. <em>Sight and Sound</em>, <em>6</em>(3), 49–50."}
+nearby: [{"id": "upfiperiod_006147", "title": "Reviews. <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006148", "title": "Reviews. <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_006149", "title": "Reviews. <em>Nixon</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006150", "title": "Reviews. <em>The Pebble and the Penguin</em>.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_006151", "title": "Reviews. <em>Sense and Sensibility</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006152", "title": "Reviews. <em>Toy Story</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006153", "title": "Reviews. <em>Trainspotting</em>.", "pages": "pp. 52-53 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006149", "title": "Reviews. <em>Nixon</em>."}
+next: {"id": "upfiperiod_006151", "title": "Reviews. <em>Sense and Sensibility</em>."}
+citations: {"chicago": "Nick James, “Reviews. <em>The Pebble and the Penguin</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 49–50.", "mla": "James, Nick. “Reviews. <em>The Pebble and the Penguin</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 49–50.", "apa": "James, N. (1996, Mar). Reviews. The Pebble and the Penguin. <em>Sight and Sound</em>, <em>6</em>(3), 49–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

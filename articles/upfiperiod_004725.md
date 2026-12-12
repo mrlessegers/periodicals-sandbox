@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Baisers voles."
-title_html: "Video - <em>Baisers voles</em>."
+title: "Video. Baisers voles."
+title_html: "Video. <em>Baisers voles</em>."
 permalink: "/articles/upfiperiod_004725.html"
 objectid: "upfiperiod_004725"
 article_identifier: "UPFI-TCC-PER-00090.041"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 41
 issue_total: 112
-nearby: [{"id": "upfiperiod_004722", "title": "Reviews - <em>Sin Bin</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004723", "title": "Video - <em>Manhattan Murder Mystery</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004724", "title": "Video - <em>Le Jeune Werther</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004725", "title": "Video - <em>Baisers voles</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004726", "title": "Video - <em>Mildred Pierce/Possessed</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004727", "title": "Video - <em>Mac</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004728", "title": "Video - <em>The Killing Box</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004724", "title": "Video - <em>Le Jeune Werther</em>."}
-next: {"id": "upfiperiod_004726", "title": "Video - <em>Mildred Pierce/Possessed</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Baisers voles</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Baisers voles</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Baisers voles. <em>Sight and Sound</em>, <em>4</em>(8), 58."}
+nearby: [{"id": "upfiperiod_004722", "title": "Reviews. <em>Sin Bin</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004723", "title": "Video. <em>Manhattan Murder Mystery</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004724", "title": "Video. <em>Le Jeune Werther</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004725", "title": "Video. <em>Baisers voles</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004726", "title": "Video. <em>Mildred Pierce/Possessed</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004727", "title": "Video. <em>Mac</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004728", "title": "Video. <em>The Killing Box</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004724", "title": "Video. <em>Le Jeune Werther</em>."}
+next: {"id": "upfiperiod_004726", "title": "Video. <em>Mildred Pierce/Possessed</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Baisers voles</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Baisers voles</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Baisers voles. <em>Sight and Sound</em>, <em>4</em>(8), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

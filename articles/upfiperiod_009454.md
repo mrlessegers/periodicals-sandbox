@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - it's Valhalla Time."
-title_html: "Opening shots - it's Valhalla Time."
+title: "Opening shots. it's Valhalla Time."
+title_html: "Opening shots. it's Valhalla Time."
 permalink: "/articles/upfiperiod_009454.html"
 objectid: "upfiperiod_009454"
 article_identifier: "UPFI-TCC-PER-00141.002"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 2
 issue_total: 57
-nearby: [{"id": "upfiperiod_009453", "title": "Editor's letter - 11/2.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009454", "title": "Opening shots - it's Valhalla Time.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009455", "title": "Opening shots -  Homme Fatale.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009456", "title": "Opening shots -  Bad Sex.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009457", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009453", "title": "Editor's letter - 11/2."}
+nearby: [{"id": "upfiperiod_009453", "title": "Editor's letter. 11/2.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009454", "title": "Opening shots. it's Valhalla Time.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009455", "title": "Opening shots -  Homme Fatale.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009456", "title": "Opening shots -  Bad Sex.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009457", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009453", "title": "Editor's letter. 11/2."}
 next: {"id": "upfiperiod_009455", "title": "Opening shots -  Homme Fatale."}
-citations: {"chicago": "“Opening shots - it's Valhalla Time,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 6.", "mla": "“Opening shots - it's Valhalla Time.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 6.", "apa": "(2004, July-Aug). Opening shots - it's Valhalla Time. <em>Film Comment</em>, <em>40</em>(4), 6."}
+citations: {"chicago": "“Opening shots. it's Valhalla Time,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 6.", "mla": "“Opening shots. it's Valhalla Time.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 6.", "apa": "(2004, July-Aug). Opening shots. it's Valhalla Time. <em>Film Comment</em>, <em>40</em>(4), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Black Sunday."
-title_html: "Software reviews - Black Sunday."
+title: "Software reviews. Black Sunday."
+title_html: "Software reviews. Black Sunday."
 permalink: "/articles/upfiperiod_014733.html"
 objectid: "upfiperiod_014733"
 article_identifier: "UPFI-TCC-PER-00178.028"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 28
 issue_total: 36
-nearby: [{"id": "upfiperiod_014730", "title": "Software reviews - Dark star.", "pages": "pp. 130-131 (2 p)", "here": false}, {"id": "upfiperiod_014731", "title": "Software reviews - El topo.", "pages": "pp. 132-133 (2 p)", "here": false}, {"id": "upfiperiod_014732", "title": "Software reviews - Santa sangre (Saint blood).", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014733", "title": "Software reviews - Black Sunday.", "pages": "pp. 134-135 (2 p)", "here": true}, {"id": "upfiperiod_014734", "title": "Software reviews - More (the collected works of mimsy).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014735", "title": "Software reviews - Barbarella.", "pages": "pp. 137 & 140 (2 p)", "here": false}, {"id": "upfiperiod_014736", "title": "Software reviews - Knightriders.", "pages": "p. 140 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014732", "title": "Software reviews - Santa sangre (Saint blood)."}
-next: {"id": "upfiperiod_014734", "title": "Software reviews - More (the collected works of mimsy)."}
-citations: {"chicago": "Edward Summer, “Software reviews - Black Sunday,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 134–135.", "mla": "Summer, Edward. “Software reviews - Black Sunday.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 134–135.", "apa": "Summer, E. (1994, Oct). Software reviews - Black Sunday. <em>The Perfect Vision</em>, <em>6</em>(23), 134–135."}
+nearby: [{"id": "upfiperiod_014730", "title": "Software reviews. Dark star.", "pages": "pp. 130-131 (2 p)", "here": false}, {"id": "upfiperiod_014731", "title": "Software reviews. El topo.", "pages": "pp. 132-133 (2 p)", "here": false}, {"id": "upfiperiod_014732", "title": "Software reviews. Santa sangre (Saint blood).", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014733", "title": "Software reviews. Black Sunday.", "pages": "pp. 134-135 (2 p)", "here": true}, {"id": "upfiperiod_014734", "title": "Software reviews. More (the collected works of mimsy).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014735", "title": "Software reviews. Barbarella.", "pages": "pp. 137 & 140 (2 p)", "here": false}, {"id": "upfiperiod_014736", "title": "Software reviews. Knightriders.", "pages": "p. 140 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014732", "title": "Software reviews. Santa sangre (Saint blood)."}
+next: {"id": "upfiperiod_014734", "title": "Software reviews. More (the collected works of mimsy)."}
+citations: {"chicago": "Edward Summer, “Software reviews. Black Sunday,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 134–135.", "mla": "Summer, Edward. “Software reviews. Black Sunday.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 134–135.", "apa": "Summer, E. (1994, Oct). Software reviews. Black Sunday. <em>The Perfect Vision</em>, <em>6</em>(23), 134–135."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

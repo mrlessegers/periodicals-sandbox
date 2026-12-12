@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies - New DVD Releases - Recommended: The Pirate."
-title_html: "Homemovies - New DVD Releases - Recommended: The Pirate. "
+title: "Homemovies. New DVD Releases - Recommended: The Pirate."
+title_html: "Homemovies. New DVD Releases - Recommended: The Pirate."
 permalink: "/articles/upfiperiod_009783.html"
 objectid: "upfiperiod_009783"
 article_identifier: "UPFI-TCC-PER-00146.047"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 47
 issue_total: 65
-nearby: [{"id": "upfiperiod_009780", "title": "Recommended. ", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009781", "title": "Homemovies - New DVD Releases - Director's Cut Pick: Inland Empire.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009782", "title": "Homemovies - New DVD Releases - Editor's Pick: Malpertuis. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009783", "title": "Homemovies - New DVD Releases - Recommended: The Pirate. ", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009784", "title": "Cult Corner. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009785", "title": "Avant-Garde. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009786", "title": "Hot Docs. ", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009782", "title": "Homemovies - New DVD Releases - Editor's Pick: Malpertuis. "}
+nearby: [{"id": "upfiperiod_009780", "title": "Recommended. ", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009781", "title": "Homemovies. New DVD Releases - Director's Cut Pick: Inland Empire.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009782", "title": "Homemovies. New DVD Releases - Editor's Pick: Malpertuis.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009783", "title": "Homemovies. New DVD Releases - Recommended: The Pirate.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009784", "title": "Cult Corner. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009785", "title": "Avant-Garde. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009786", "title": "Hot Docs. ", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009782", "title": "Homemovies. New DVD Releases - Editor's Pick: Malpertuis."}
 next: {"id": "upfiperiod_009784", "title": "Cult Corner. "}
-citations: {"chicago": "Kent Jones, “Homemovies - New DVD Releases - Recommended: The Pirate,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 75.", "mla": "Jones, Kent. “Homemovies - New DVD Releases - Recommended: The Pirate.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 75.", "apa": "Jones, K. (2007, July-Aug). Homemovies - New DVD Releases - Recommended: The Pirate. <em>Film Comment</em>, <em>43</em>(4), 75."}
+citations: {"chicago": "Kent Jones, “Homemovies. New DVD Releases - Recommended: The Pirate,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 75.", "mla": "Jones, Kent. “Homemovies. New DVD Releases - Recommended: The Pirate.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 75.", "apa": "Jones, K. (2007, July-Aug). Homemovies. New DVD Releases - Recommended: The Pirate. <em>Film Comment</em>, <em>43</em>(4), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - High and low."
-title_html: "Reviews - High and low."
+title: "Reviews. High and low."
+title_html: "Reviews. High and low."
 permalink: "/articles/upfiperiod_008614.html"
 objectid: "upfiperiod_008614"
 article_identifier: "UPFI-TCC-PER-00125.066"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 66
 issue_total: 91
-nearby: [{"id": "upfiperiod_008611", "title": "Reviews - Do the right thing.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008612", "title": "Reviews - For a few dollars more.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008613", "title": "Reviews - Godard DVD collection.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008614", "title": "Reviews - High and low.", "pages": "p. 83 (1 p)", "here": true}, {"id": "upfiperiod_008615", "title": "Reviews - Histoire de Marie et Julien.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008616", "title": "Nozone - Hamlet on poppers.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008617", "title": "Close-up - Waiting for Godard.", "pages": "p. 84 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008613", "title": "Reviews - Godard DVD collection."}
-next: {"id": "upfiperiod_008615", "title": "Reviews - Histoire de Marie et Julien."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - High and low,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 83.", "mla": "Macnab, Geoffrey. “Reviews - High and low.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 83.", "apa": "Macnab, G. (2005, June). Reviews - High and low. <em>Sight and Sound</em>, <em>15</em>(6), 83."}
+nearby: [{"id": "upfiperiod_008611", "title": "Reviews. Do the right thing.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008612", "title": "Reviews. For a few dollars more.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008613", "title": "Reviews. Godard DVD collection.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008614", "title": "Reviews. High and low.", "pages": "p. 83 (1 p)", "here": true}, {"id": "upfiperiod_008615", "title": "Reviews. Histoire de Marie et Julien.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008616", "title": "Nozone. Hamlet on poppers.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008617", "title": "Close-up - Waiting for Godard.", "pages": "p. 84 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008613", "title": "Reviews. Godard DVD collection."}
+next: {"id": "upfiperiod_008615", "title": "Reviews. Histoire de Marie et Julien."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. High and low,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 83.", "mla": "Macnab, Geoffrey. “Reviews. High and low.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 83.", "apa": "Macnab, G. (2005, June). Reviews. High and low. <em>Sight and Sound</em>, <em>15</em>(6), 83."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

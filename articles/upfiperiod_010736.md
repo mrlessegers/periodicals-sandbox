@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Animation pick - The lego movie (Warners, $28.98)."
-title_html: "Home movies - Animation pick - The lego movie (Warners, $28.98)."
+title: "Home movies. Animation pick - The lego movie (Warners, $28.98)."
+title_html: "Home movies. Animation pick - The lego movie (Warners, $28.98)."
 permalink: "/articles/upfiperiod_010736.html"
 objectid: "upfiperiod_010736"
 article_identifier: "UPFI-TCC-PER-00158.055"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 55
 issue_total: 67
-nearby: [{"id": "upfiperiod_010733", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010734", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010735", "title": "Home movies - Box set pick - The essential Jacques Demy (Criterion, $124.95). ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010736", "title": "Home movies - Animation pick - The lego movie (Warners, $28.98).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_010737", "title": "Home movies - Eighties art-house pick - Favorites of the moon (Cohen media, $29.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010738", "title": "Home movies - Triptych pick - I vinti (the vanguished) (Raro video, $24.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010739", "title": "Home movies - Nonfiction pick - Modern life (First run features, $24.95).", "pages": "p. 76 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010735", "title": "Home movies - Box set pick - The essential Jacques Demy (Criterion, $124.95). "}
-next: {"id": "upfiperiod_010737", "title": "Home movies - Eighties art-house pick - Favorites of the moon (Cohen media, $29.98)."}
-citations: {"chicago": "David Filipi, “Home movies - Animation pick - The lego movie (Warners, $28.98),” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 75.", "mla": "Filipi, David. “Home movies - Animation pick - The lego movie (Warners, $28.98).” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 75.", "apa": "Filipi, D. (2014, Sept-Oct). Home movies - Animation pick - The lego movie (Warners, $28.98). <em>Film Comment</em>, <em>50</em>(5), 75."}
+nearby: [{"id": "upfiperiod_010733", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010734", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010735", "title": "Home movies. Box set pick - The essential Jacques Demy (Criterion, $124.95). ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010736", "title": "Home movies. Animation pick - The lego movie (Warners, $28.98).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_010737", "title": "Home movies. Eighties art-house pick - Favorites of the moon (Cohen media, $29.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010738", "title": "Home movies. Triptych pick - I vinti (the vanguished) (Raro video, $24.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010739", "title": "Home movies. Nonfiction pick - Modern life (First run features, $24.95).", "pages": "p. 76 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010735", "title": "Home movies. Box set pick - The essential Jacques Demy (Criterion, $124.95). "}
+next: {"id": "upfiperiod_010737", "title": "Home movies. Eighties art-house pick - Favorites of the moon (Cohen media, $29.98)."}
+citations: {"chicago": "David Filipi, “Home movies. Animation pick - The lego movie (Warners, $28.98),” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 75.", "mla": "Filipi, David. “Home movies. Animation pick - The lego movie (Warners, $28.98).” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 75.", "apa": "Filipi, D. (2014, Sept-Oct). Home movies. Animation pick - The lego movie (Warners, $28.98). <em>Film Comment</em>, <em>50</em>(5), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

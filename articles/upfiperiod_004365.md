@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Three Colours: Blue (Trois Couleurs: Bleu)."
-title_html: "Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>."
+title: "Video. Three Colours: Blue (Trois Couleurs: Bleu)."
+title_html: "Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>."
 permalink: "/articles/upfiperiod_004365.html"
 objectid: "upfiperiod_004365"
 article_identifier: "UPFI-TCC-PER-00087.041"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 41
 issue_total: 121
-nearby: [{"id": "upfiperiod_004362", "title": "Reviews - <em>Il conformista (The Conformist)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004363", "title": "Reviews - <em>The Third Man</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004364", "title": "Reviews - <em>Tokyo Nagaremono (Tokyo Drifter)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004365", "title": "Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004366", "title": "Video - <em>Return of the Living Dead 3</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004367", "title": "Video - <em>Body Melt</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004368", "title": "Video - <em>Beyond Gravity</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004364", "title": "Reviews - <em>Tokyo Nagaremono (Tokyo Drifter)</em>."}
-next: {"id": "upfiperiod_004366", "title": "Video - <em>Return of the Living Dead 3</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Three Colours: Blue (Trois Couleurs: Bleu). <em>Sight and Sound</em>, <em>4</em>(4), 58."}
+nearby: [{"id": "upfiperiod_004362", "title": "Reviews. <em>Il conformista (The Conformist)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004363", "title": "Reviews. <em>The Third Man</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004364", "title": "Reviews. <em>Tokyo Nagaremono (Tokyo Drifter)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004365", "title": "Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004366", "title": "Video. <em>Return of the Living Dead 3</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004367", "title": "Video. <em>Body Melt</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004368", "title": "Video. <em>Beyond Gravity</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004364", "title": "Reviews. <em>Tokyo Nagaremono (Tokyo Drifter)</em>."}
+next: {"id": "upfiperiod_004366", "title": "Video. <em>Return of the Living Dead 3</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Three Colours: Blue (Trois Couleurs: Bleu). <em>Sight and Sound</em>, <em>4</em>(4), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

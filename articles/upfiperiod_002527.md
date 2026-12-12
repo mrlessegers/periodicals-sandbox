@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Home Front."
-title_html: "Short Takes - Home Front."
+title: "Short Takes. Home Front."
+title_html: "Short Takes. Home Front."
 permalink: "/articles/upfiperiod_002527.html"
 objectid: "upfiperiod_002527"
 article_identifier: "UPFI-TCC-PER-00064.053"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 53
 issue_total: 56
-nearby: [{"id": "upfiperiod_002524", "title": "Book Reviews - On Strike and On Film: Mexican American Families and Blacklisted Filmmakers\nin Cold War America.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_002525", "title": "Communique - The International Film Festival Rotterdam.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_002526", "title": "Short Takes - 9/11 Dust and Deceit at the WTC.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002527", "title": "Short Takes - Home Front.", "pages": "p. 104 (1 p)", "here": true}, {"id": "upfiperiod_002528", "title": "Short Takes - Investigation of a Flame.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002529", "title": "Short Takes - Iran: A Cinematographic Revolution.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002530", "title": "Short Takes - The Wild Blue Yonder.", "pages": "p. 104 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002526", "title": "Short Takes - 9/11 Dust and Deceit at the WTC."}
-next: {"id": "upfiperiod_002528", "title": "Short Takes - Investigation of a Flame."}
-citations: {"chicago": "Mary Bowen, “Short Takes - Home Front,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 104.", "mla": "Bowen, Mary. “Short Takes - Home Front.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 104.", "apa": "Bowen, M. (2007, Summer). Short Takes - Home Front. <em>Cineaste</em>, <em>32</em>(3), 104."}
+nearby: [{"id": "upfiperiod_002524", "title": "Book Reviews. On Strike and On Film: Mexican American Families and Blacklisted Filmmakers\nin Cold War America.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_002525", "title": "Communique - The International Film Festival Rotterdam.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_002526", "title": "Short Takes. 9/11 Dust and Deceit at the WTC.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002527", "title": "Short Takes. Home Front.", "pages": "p. 104 (1 p)", "here": true}, {"id": "upfiperiod_002528", "title": "Short Takes. Investigation of a Flame.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002529", "title": "Short Takes. Iran: A Cinematographic Revolution.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002530", "title": "Short Takes. The Wild Blue Yonder.", "pages": "p. 104 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002526", "title": "Short Takes. 9/11 Dust and Deceit at the WTC."}
+next: {"id": "upfiperiod_002528", "title": "Short Takes. Investigation of a Flame."}
+citations: {"chicago": "Mary Bowen, “Short Takes. Home Front,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 104.", "mla": "Bowen, Mary. “Short Takes. Home Front.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 104.", "apa": "Bowen, M. (2007, Summer). Short Takes. Home Front. <em>Cineaste</em>, <em>32</em>(3), 104."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95)."
-title_html: "Home movies - Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95)."
+title: "Home movies. Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95)."
+title_html: "Home movies. Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95)."
 permalink: "/articles/upfiperiod_009922.html"
 objectid: "upfiperiod_009922"
 article_identifier: "UPFI-TCC-PER-00148.061"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 61
 issue_total: 71
-nearby: [{"id": "upfiperiod_009919", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009920", "title": "Reissues & special editions.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009921", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009922", "title": "Home movies - Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_009923", "title": "Home movies - Straight-to-DVD pick - Trcik 'r treat (Warners, $27.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009924", "title": "Home movies - Recommended - Orphan (Warners, $29.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009925", "title": "Home movies - Double-dutch pick - Nightwatching (E1 entertainment, $34.98).", "pages": "p. 77 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009919", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009920", "title": "Reissues & special editions.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009921", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009922", "title": "Home movies. Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_009923", "title": "Home movies. Straight-to-DVD pick - Trcik 'r treat (Warners, $27.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009924", "title": "Home movies. Recommended - Orphan (Warners, $29.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009925", "title": "Home movies. Double-dutch pick - Nightwatching (E1 entertainment, $34.98).", "pages": "p. 77 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009921", "title": "Prime-time."}
-next: {"id": "upfiperiod_009923", "title": "Home movies - Straight-to-DVD pick - Trcik 'r treat (Warners, $27.98)."}
-citations: {"chicago": "Patrick Frield, “Home movies - Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95),” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 76.", "mla": "Frield, Patrick. “Home movies - Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95).” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 76.", "apa": "Frield, P. (2009, Nov-Dec). Home movies - Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95). <em>Film Comment</em>, <em>45</em>(6), 76."}
+next: {"id": "upfiperiod_009923", "title": "Home movies. Straight-to-DVD pick - Trcik 'r treat (Warners, $27.98)."}
+citations: {"chicago": "Patrick Frield, “Home movies. Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95),” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 76.", "mla": "Frield, Patrick. “Home movies. Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95).” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 76.", "apa": "Frield, P. (2009, Nov-Dec). Home movies. Avant-garde pick - Avant-garde 3: experimental cinema 1922-1954 (Kino, $29.95). <em>Film Comment</em>, <em>45</em>(6), 76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

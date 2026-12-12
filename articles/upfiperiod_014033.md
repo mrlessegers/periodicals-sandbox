@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Monster Kid Memories."
-title_html: "Nightmare Library - <em>Monster Kid Memories</em>."
+title: "Nightmare Library. Monster Kid Memories."
+title_html: "Nightmare Library. <em>Monster Kid Memories</em>."
 permalink: "/articles/upfiperiod_014033.html"
 objectid: "upfiperiod_014033"
 article_identifier: "UPFI-TCC-PER-00284.022"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_014030", "title": "Nightmare Library - <em>The Good House</em>.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_014031", "title": "Nightmare Library - <em>To Wake the Dead</em>.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_014032", "title": "Nightmare Library - <em>The Harvest</em>.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_014033", "title": "Nightmare Library - <em>Monster Kid Memories</em>.", "pages": "p. 85 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_014032", "title": "Nightmare Library - <em>The Harvest</em>."}
+nearby: [{"id": "upfiperiod_014030", "title": "Nightmare Library. <em>The Good House</em>.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_014031", "title": "Nightmare Library. <em>To Wake the Dead</em>.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_014032", "title": "Nightmare Library. <em>The Harvest</em>.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_014033", "title": "Nightmare Library. <em>Monster Kid Memories</em>.", "pages": "p. 85 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_014032", "title": "Nightmare Library. <em>The Harvest</em>."}
 next: null
-citations: {"chicago": "Dan Scapperotti, “Nightmare Library - <em>Monster Kid Memories</em>,” <em>Fangoria</em> no. 227 (Oct 2003): 85.", "mla": "Scapperotti, Dan. “Nightmare Library - <em>Monster Kid Memories</em>.” <em>Fangoria</em>, no. 227, Oct 2003, p. 85.", "apa": "Scapperotti, D. (2003, Oct). Nightmare Library - Monster Kid Memories. <em>Fangoria</em>(227), 85."}
+citations: {"chicago": "Dan Scapperotti, “Nightmare Library. <em>Monster Kid Memories</em>,” <em>Fangoria</em> no. 227 (Oct 2003): 85.", "mla": "Scapperotti, Dan. “Nightmare Library. <em>Monster Kid Memories</em>.” <em>Fangoria</em>, no. 227, Oct 2003, p. 85.", "apa": "Scapperotti, D. (2003, Oct). Nightmare Library. Monster Kid Memories. <em>Fangoria</em>(227), 85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

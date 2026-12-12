@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Category error."
-title_html: "Editorial - Category error."
+title: "Editorial. Category error."
+title_html: "Editorial. Category error."
 permalink: "/articles/upfiperiod_009119.html"
 objectid: "upfiperiod_009119"
 article_identifier: "UPFI-TCC-PER-00131.001"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 1
 issue_total: 72
-nearby: [{"id": "upfiperiod_009119", "title": "Editorial - Category error.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_009120", "title": "Rushes - Spoilt for choice.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_009121", "title": "Rushes - Songs in the key of life.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009122", "title": "Rushes - The numbers: review of the year.", "pages": "p. 9 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009119", "title": "Editorial. Category error.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_009120", "title": "Rushes. Spoilt for choice.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_009121", "title": "Rushes. Songs in the key of life.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009122", "title": "Rushes. The numbers: review of the year.", "pages": "p. 9 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009120", "title": "Rushes - Spoilt for choice."}
-citations: {"chicago": "Nick James, “Editorial - Category error,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 5.", "mla": "James, Nick. “Editorial - Category error.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 5.", "apa": "James, N. (2018, Feb). Editorial - Category error. <em>Sight and Sound</em>, <em>28</em>(2), 5."}
+next: {"id": "upfiperiod_009120", "title": "Rushes. Spoilt for choice."}
+citations: {"chicago": "Nick James, “Editorial. Category error,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 5.", "mla": "James, Nick. “Editorial. Category error.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 5.", "apa": "James, N. (2018, Feb). Editorial. Category error. <em>Sight and Sound</em>, <em>28</em>(2), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

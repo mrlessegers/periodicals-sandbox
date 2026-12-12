@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Good Cop, Bad Cop."
-title_html: "Video - <em>Good Cop, Bad Cop</em>."
+title: "Video. Good Cop, Bad Cop."
+title_html: "Video. <em>Good Cop, Bad Cop</em>."
 permalink: "/articles/upfiperiod_004270.html"
 objectid: "upfiperiod_004270"
 article_identifier: "UPFI-TCC-PER-00086.063"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 63
 issue_total: 116
-nearby: [{"id": "upfiperiod_004267", "title": "Video - <em>Black Belt</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004268", "title": "Video - <em>Death Wish 5: The Face of Death</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004269", "title": "Video - <em>Emmanuelle Forever</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004270", "title": "Video - <em>Good Cop, Bad Cop</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004271", "title": "Video - <em>The Hidden II</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004272", "title": "Video - <em>The Hit List</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004273", "title": "Video - <em>Streetwise</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004269", "title": "Video - <em>Emmanuelle Forever</em>."}
-next: {"id": "upfiperiod_004271", "title": "Video - <em>The Hidden II</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Good Cop, Bad Cop</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Good Cop, Bad Cop</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - Good Cop, Bad Cop. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
+nearby: [{"id": "upfiperiod_004267", "title": "Video. <em>Black Belt</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004268", "title": "Video. <em>Death Wish 5: The Face of Death</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004269", "title": "Video. <em>Emmanuelle Forever</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004270", "title": "Video. <em>Good Cop, Bad Cop</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004271", "title": "Video. <em>The Hidden II</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004272", "title": "Video. <em>The Hit List</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004273", "title": "Video. <em>Streetwise</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004269", "title": "Video. <em>Emmanuelle Forever</em>."}
+next: {"id": "upfiperiod_004271", "title": "Video. <em>The Hidden II</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Good Cop, Bad Cop</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Good Cop, Bad Cop</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. Good Cop, Bad Cop. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

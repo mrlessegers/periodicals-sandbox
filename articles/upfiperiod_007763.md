@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Geoffrey Macnab admires Wajda's classic trilogy."
-title_html: "Video - Geoffrey Macnab admires Wajda's classic trilogy."
+title: "Video. Geoffrey Macnab admires Wajda's classic trilogy."
+title_html: "Video. Geoffrey Macnab admires Wajda's classic trilogy."
 permalink: "/articles/upfiperiod_007763.html"
 objectid: "upfiperiod_007763"
 article_identifier: "UPFI-TCC-PER-00117.079"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 79
 issue_total: 129
-nearby: [{"id": "upfiperiod_007760", "title": "Reviews - The woodlanders.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007761", "title": "Reviews - Written on the wind.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007762", "title": "Video - Tom Tunney checks out of the American dream.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007763", "title": "Video - Geoffrey Macnab admires Wajda's classic trilogy.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007764", "title": "Video - Big night.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007765", "title": "Video - Crying freeman.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007766", "title": "Video - Dangerous ground.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007762", "title": "Video - Tom Tunney checks out of the American dream."}
-next: {"id": "upfiperiod_007764", "title": "Video - Big night."}
-citations: {"chicago": "Geoffrey Macnab, “Video - Geoffrey Macnab admires Wajda's classic trilogy,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 59.", "mla": "Macnab, Geoffrey. “Video - Geoffrey Macnab admires Wajda's classic trilogy.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 59.", "apa": "Macnab, G. (1998, Feb). Video - Geoffrey Macnab admires Wajda's classic trilogy. <em>Sight and Sound</em>, <em>8</em>(2), 59."}
+nearby: [{"id": "upfiperiod_007760", "title": "Reviews. The woodlanders.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007761", "title": "Reviews. Written on the wind.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007762", "title": "Video. Tom Tunney checks out of the American dream.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007763", "title": "Video. Geoffrey Macnab admires Wajda's classic trilogy.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007764", "title": "Video. Big night.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007765", "title": "Video. Crying freeman.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007766", "title": "Video. Dangerous ground.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007762", "title": "Video. Tom Tunney checks out of the American dream."}
+next: {"id": "upfiperiod_007764", "title": "Video. Big night."}
+citations: {"chicago": "Geoffrey Macnab, “Video. Geoffrey Macnab admires Wajda's classic trilogy,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 59.", "mla": "Macnab, Geoffrey. “Video. Geoffrey Macnab admires Wajda's classic trilogy.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 59.", "apa": "Macnab, G. (1998, Feb). Video. Geoffrey Macnab admires Wajda's classic trilogy. <em>Sight and Sound</em>, <em>8</em>(2), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

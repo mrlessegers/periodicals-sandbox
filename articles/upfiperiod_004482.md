@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Secret Rapture."
-title_html: "Reviews - <em>The Secret Rapture</em>."
+title: "Reviews. The Secret Rapture."
+title_html: "Reviews. <em>The Secret Rapture</em>."
 permalink: "/articles/upfiperiod_004482.html"
 objectid: "upfiperiod_004482"
 article_identifier: "UPFI-TCC-PER-00088.036"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 36
 issue_total: 124
-nearby: [{"id": "upfiperiod_004479", "title": "Reviews - <em>No Escape</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004480", "title": "Reviews - <em>Rookie of the Year</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004481", "title": "Reviews - <em>The Saint of Fort Washington</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004482", "title": "Reviews - <em>The Secret Rapture</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004483", "title": "Reviews - <em>Serial Mom</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_004484", "title": "Reviews - <em>Svart Lucia (The Premonition)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_004485", "title": "Reviews - <em>That Night</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004481", "title": "Reviews - <em>The Saint of Fort Washington</em>."}
-next: {"id": "upfiperiod_004483", "title": "Reviews - <em>Serial Mom</em>."}
-citations: {"chicago": "Philip Kemp, “Reviews - <em>The Secret Rapture</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 60.", "mla": "Kemp, Philip. “Reviews - <em>The Secret Rapture</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 60.", "apa": "Kemp, P. (1994, June). Reviews - The Secret Rapture. <em>Sight and Sound</em>, <em>4</em>(6), 60."}
+nearby: [{"id": "upfiperiod_004479", "title": "Reviews. <em>No Escape</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004480", "title": "Reviews. <em>Rookie of the Year</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004481", "title": "Reviews. <em>The Saint of Fort Washington</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004482", "title": "Reviews. <em>The Secret Rapture</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004483", "title": "Reviews. <em>Serial Mom</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_004484", "title": "Reviews. <em>Svart Lucia (The Premonition)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_004485", "title": "Reviews. <em>That Night</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004481", "title": "Reviews. <em>The Saint of Fort Washington</em>."}
+next: {"id": "upfiperiod_004483", "title": "Reviews. <em>Serial Mom</em>."}
+citations: {"chicago": "Philip Kemp, “Reviews. <em>The Secret Rapture</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 60.", "mla": "Kemp, Philip. “Reviews. <em>The Secret Rapture</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 60.", "apa": "Kemp, P. (1994, June). Reviews. The Secret Rapture. <em>Sight and Sound</em>, <em>4</em>(6), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

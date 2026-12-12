@@ -26,8 +26,8 @@ issue_year: "2016"
 link_external: ""
 position: 132
 issue_total: 132
-nearby: [{"id": "upfiperiod_010980", "title": "In brief - The promise of cinema: German film theory, 1907-1933.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010981", "title": "In brief - Brakhage's childhood.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010982", "title": "In brief - Albert Capellani: pioneer of the silent screen.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010983", "title": "Graphic details - The best posters of 2015.", "pages": "p. 80 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_010982", "title": "In brief - Albert Capellani: pioneer of the silent screen."}
+nearby: [{"id": "upfiperiod_010980", "title": "In brief. The promise of cinema: German film theory, 1907-1933.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010981", "title": "In brief. Brakhage's childhood.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010982", "title": "In brief. Albert Capellani: pioneer of the silent screen.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010983", "title": "Graphic details - The best posters of 2015.", "pages": "p. 80 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_010982", "title": "In brief. Albert Capellani: pioneer of the silent screen."}
 next: null
 citations: {"chicago": "Adrian Curry, “Graphic details - The best posters of 2015,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 80.", "mla": "Curry, Adrian. “Graphic details - The best posters of 2015.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 80.", "apa": "Curry, A. (2016, Jan-Feb). Graphic details - The best posters of 2015. <em>Film Comment</em>, <em>52</em>(1), 80."}
 location: "Teddy Co Periodical Collection Section"

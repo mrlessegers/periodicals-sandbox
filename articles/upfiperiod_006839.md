@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Emma."
-title_html: "Video - <em>Emma</em>."
+title: "Video. Emma."
+title_html: "Video. <em>Emma</em>."
 permalink: "/articles/upfiperiod_006839.html"
 objectid: "upfiperiod_006839"
 article_identifier: "UPFI-TCC-PER-00108.113"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 113
 issue_total: 133
-nearby: [{"id": "upfiperiod_006836", "title": "Video - <em>Darling</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006837", "title": "Private View - The fear of being normal.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006838", "title": "Video - <em>The Day of the Triffids</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006839", "title": "Video - <em>Emma</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006840", "title": "Video - <em>The Enforcer</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006841", "title": "Video - <em>Hungry Hill</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006842", "title": "Video - <em>Kingpin</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006838", "title": "Video - <em>The Day of the Triffids</em>."}
-next: {"id": "upfiperiod_006840", "title": "Video - <em>The Enforcer</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Emma</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Emma</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - Emma. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
+nearby: [{"id": "upfiperiod_006836", "title": "Video. <em>Darling</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006837", "title": "Private View. The fear of being normal.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006838", "title": "Video. <em>The Day of the Triffids</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006839", "title": "Video. <em>Emma</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006840", "title": "Video. <em>The Enforcer</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006841", "title": "Video. <em>Hungry Hill</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006842", "title": "Video. <em>Kingpin</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006838", "title": "Video. <em>The Day of the Triffids</em>."}
+next: {"id": "upfiperiod_006840", "title": "Video. <em>The Enforcer</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Emma</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Emma</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. Emma. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

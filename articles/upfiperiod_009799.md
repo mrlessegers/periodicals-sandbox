@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Readings - In brief - Discovering Orson Welles."
-title_html: "Readings - In brief - Discovering Orson Welles. "
+title: "Readings. In brief - Discovering Orson Welles."
+title_html: "Readings. In brief - Discovering Orson Welles."
 permalink: "/articles/upfiperiod_009799.html"
 objectid: "upfiperiod_009799"
 article_identifier: "UPFI-TCC-PER-00146.063"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 63
 issue_total: 65
-nearby: [{"id": "upfiperiod_009796", "title": "Prime-Time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009797", "title": "Readings - Going for Baroque: British Cinema's erstwhile master of outrage reappraised --- or not. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009798", "title": "Readings - In brief - Words into Images: Screenwriters on the Studio System. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009799", "title": "Readings - In brief - Discovering Orson Welles. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009800", "title": "Readings - In brief - The Cinematic. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009801", "title": "Closing shots - Film Society of Lincoln Center Special Events.", "pages": "p. 80 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009798", "title": "Readings - In brief - Words into Images: Screenwriters on the Studio System. "}
-next: {"id": "upfiperiod_009800", "title": "Readings - In brief - The Cinematic. "}
-citations: {"chicago": "Andrea Hoag, “Readings - In brief - Discovering Orson Welles,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 79.", "mla": "Hoag, Andrea. “Readings - In brief - Discovering Orson Welles.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 79.", "apa": "Hoag, A. (2007, July-Aug). Readings - In brief - Discovering Orson Welles. <em>Film Comment</em>, <em>43</em>(4), 79."}
+nearby: [{"id": "upfiperiod_009796", "title": "Prime-Time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009797", "title": "Readings. Going for Baroque: British Cinema's erstwhile master of outrage reappraised --- or not.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009798", "title": "Readings. In brief - Words into Images: Screenwriters on the Studio System.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009799", "title": "Readings. In brief - Discovering Orson Welles.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009800", "title": "Readings. In brief - The Cinematic.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009801", "title": "Closing shots. Film Society of Lincoln Center Special Events.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009798", "title": "Readings. In brief - Words into Images: Screenwriters on the Studio System."}
+next: {"id": "upfiperiod_009800", "title": "Readings. In brief - The Cinematic."}
+citations: {"chicago": "Andrea Hoag, “Readings. In brief - Discovering Orson Welles,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 79.", "mla": "Hoag, Andrea. “Readings. In brief - Discovering Orson Welles.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 79.", "apa": "Hoag, A. (2007, July-Aug). Readings. In brief - Discovering Orson Welles. <em>Film Comment</em>, <em>43</em>(4), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

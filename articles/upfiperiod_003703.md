@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Crush."
-title_html: "Reviews - <em>Crush</em>."
+title: "Reviews. Crush."
+title_html: "Reviews. <em>Crush</em>."
 permalink: "/articles/upfiperiod_003703.html"
 objectid: "upfiperiod_003703"
 article_identifier: "UPFI-TCC-PER-00082.028"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 28
 issue_total: 158
-nearby: [{"id": "upfiperiod_003700", "title": "Books - <em>Etienne-Jules Marey: A Passion for the Trace</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003701", "title": "Reviews - <em>Accidental Hero</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003702", "title": "Reviews - <em>Blue Black Permanent</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003703", "title": "Reviews - <em>Crush</em>.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_003704", "title": "Reviews - <em>The Distinguished Gentleman</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_003705", "title": "Reviews - <em>Forever Young</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_003706", "title": "Reviews - <em>Guling Jie Shaonian Sha Ren Shijian (A Brighter Summer Day)</em>.", "pages": "pp. 46-47 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003702", "title": "Reviews - <em>Blue Black Permanent</em>."}
-next: {"id": "upfiperiod_003704", "title": "Reviews - <em>The Distinguished Gentleman</em>."}
-citations: {"chicago": "Verina Glaessner, “Reviews - <em>Crush</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 44.", "mla": "Glaessner, Verina. “Reviews - <em>Crush</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 44.", "apa": "Glaessner, V. (1993, Apr). Reviews - Crush. <em>Sight and Sound</em>, <em>3</em>(4), 44."}
+nearby: [{"id": "upfiperiod_003700", "title": "Books. <em>Etienne-Jules Marey: A Passion for the Trace</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003701", "title": "Reviews. <em>Accidental Hero</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003702", "title": "Reviews. <em>Blue Black Permanent</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003703", "title": "Reviews. <em>Crush</em>.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_003704", "title": "Reviews. <em>The Distinguished Gentleman</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_003705", "title": "Reviews. <em>Forever Young</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_003706", "title": "Reviews. <em>Guling Jie Shaonian Sha Ren Shijian (A Brighter Summer Day)</em>.", "pages": "pp. 46-47 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003702", "title": "Reviews. <em>Blue Black Permanent</em>."}
+next: {"id": "upfiperiod_003704", "title": "Reviews. <em>The Distinguished Gentleman</em>."}
+citations: {"chicago": "Verina Glaessner, “Reviews. <em>Crush</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 44.", "mla": "Glaessner, Verina. “Reviews. <em>Crush</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 44.", "apa": "Glaessner, V. (1993, Apr). Reviews. Crush. <em>Sight and Sound</em>, <em>3</em>(4), 44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

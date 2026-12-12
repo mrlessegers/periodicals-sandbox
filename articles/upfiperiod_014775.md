@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Videoscan - Night tide."
-title_html: "Videoscan - Night tide."
+title: "Videoscan. Night tide."
+title_html: "Videoscan. Night tide."
 permalink: "/articles/upfiperiod_014775.html"
 objectid: "upfiperiod_014775"
 article_identifier: "UPFI-TCC-PER-00181.003"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 3
 issue_total: 16
-nearby: [{"id": "upfiperiod_014773", "title": "Cinema sourcebook - Casablanca, as time goes by... 50th anniversary commemorative.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014774", "title": "Cinema sourcebook - Chuck Amuck.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014775", "title": "Videoscan - Night tide.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_014776", "title": "Videoscan - Cat women of the moon.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_014777", "title": "Videoscan - Carson's cellar; the Jack Paar show; television.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014778", "title": "Wax museum - Suspense: \"til death do us part\".", "pages": "pp. 24 & 26 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014774", "title": "Cinema sourcebook - Chuck Amuck."}
-next: {"id": "upfiperiod_014776", "title": "Videoscan - Cat women of the moon."}
-citations: {"chicago": "David J. Hogan, “Videoscan - Night tide,” <em>Filmfax</em> no. 34 (Aug-Sept 1992): 18.", "mla": "Hogan, David J.. “Videoscan - Night tide.” <em>Filmfax</em>, no. 34, Aug-Sept 1992, p. 18.", "apa": "Hogan, D. J. (1992, Aug-Sept). Videoscan - Night tide. <em>Filmfax</em>(34), 18."}
+nearby: [{"id": "upfiperiod_014773", "title": "Cinema sourcebook. Casablanca, as time goes by... 50th anniversary commemorative.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014774", "title": "Cinema sourcebook. Chuck Amuck.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014775", "title": "Videoscan. Night tide.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_014776", "title": "Videoscan. Cat women of the moon.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_014777", "title": "Videoscan. Carson's cellar; the Jack Paar show; television.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014778", "title": "Wax museum - Suspense: \"til death do us part\".", "pages": "pp. 24 & 26 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014774", "title": "Cinema sourcebook. Chuck Amuck."}
+next: {"id": "upfiperiod_014776", "title": "Videoscan. Cat women of the moon."}
+citations: {"chicago": "David J. Hogan, “Videoscan. Night tide,” <em>Filmfax</em> no. 34 (Aug-Sept 1992): 18.", "mla": "Hogan, David J.. “Videoscan. Night tide.” <em>Filmfax</em>, no. 34, Aug-Sept 1992, p. 18.", "apa": "Hogan, D. J. (1992, Aug-Sept). Videoscan. Night tide. <em>Filmfax</em>(34), 18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

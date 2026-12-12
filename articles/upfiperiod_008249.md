@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Film unlimited."
-title_html: "Rushes - Film unlimited."
+title: "Rushes. Film unlimited."
+title_html: "Rushes. Film unlimited."
 permalink: "/articles/upfiperiod_008249.html"
 objectid: "upfiperiod_008249"
 article_identifier: "UPFI-TCC-PER-00122.005"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 5
 issue_total: 99
-nearby: [{"id": "upfiperiod_008246", "title": "Rushes - Across the absent divide.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008247", "title": "Rushes - Life in the fast line.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008248", "title": "Rushes - Corporate cuddles.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008249", "title": "Rushes - Film unlimited.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_008250", "title": "Rushes - Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008252", "title": "Festivals - Bhaji on the fjord.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008248", "title": "Rushes - Corporate cuddles."}
-next: {"id": "upfiperiod_008250", "title": "Rushes - Extras - Lyndon & Sillavan."}
-citations: {"chicago": "“Rushes - Film unlimited,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 6.", "mla": "“Rushes - Film unlimited.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 6.", "apa": "(2000, Dec). Rushes - Film unlimited. <em>Sight and Sound</em>, <em>10</em>(12), 6."}
+nearby: [{"id": "upfiperiod_008246", "title": "Rushes. Across the absent divide.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008247", "title": "Rushes. Life in the fast line.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008248", "title": "Rushes. Corporate cuddles.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008249", "title": "Rushes. Film unlimited.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_008250", "title": "Rushes. Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008252", "title": "Festivals. Bhaji on the fjord.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008248", "title": "Rushes. Corporate cuddles."}
+next: {"id": "upfiperiod_008250", "title": "Rushes. Extras - Lyndon & Sillavan."}
+citations: {"chicago": "“Rushes. Film unlimited,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 6.", "mla": "“Rushes. Film unlimited.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 6.", "apa": "(2000, Dec). Rushes. Film unlimited. <em>Sight and Sound</em>, <em>10</em>(12), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

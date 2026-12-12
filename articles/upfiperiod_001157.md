@@ -26,8 +26,8 @@ issue_year: "1998"
 link_external: ""
 position: 36
 issue_total: 38
-nearby: [{"id": "upfiperiod_001154", "title": "<em>Fallen</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001155", "title": "<em>The Ugly</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001156", "title": "Soundtrax - Music to Crash to.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\"", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_001159", "title": "<em>Hideous!</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001156", "title": "Soundtrax - Music to Crash to."}
+nearby: [{"id": "upfiperiod_001154", "title": "<em>Fallen</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001155", "title": "<em>The Ugly</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001156", "title": "Soundtrax. Music to Crash to.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\"", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_001159", "title": "<em>Hideous!</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001156", "title": "Soundtrax. Music to Crash to."}
 next: {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>."}
 citations: {"chicago": "Lokke Heiss, “Reissues, Revivals, and Restorations: \"The Lost World\",” <em>Cinefantastique</em> 30, no. 1 (May 1998): 60.", "mla": "Heiss, Lokke. “Reissues, Revivals, and Restorations: \"The Lost World\".” <em>Cinefantastique</em>, vol. 30, no. 1, May 1998, p. 60.", "apa": "Heiss, L. (1998, May). Reissues, Revivals, and Restorations: \"The Lost World\". <em>Cinefantastique</em>, <em>30</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"

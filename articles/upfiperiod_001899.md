@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Floating Life."
-title_html: "On Screen - <em>Floating Life</em>."
+title: "On Screen. Floating Life."
+title_html: "On Screen. <em>Floating Life</em>."
 permalink: "/articles/upfiperiod_001899.html"
 objectid: "upfiperiod_001899"
 article_identifier: "UPFI-TCC-PER-00044.008"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 8
 issue_total: 28
-nearby: [{"id": "upfiperiod_001896", "title": "In Memoriam - Call him Ishmael.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_001897", "title": "Edward Yang - Mahjong: Urban Travails.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_001898", "title": "In Profile - Rentaro Mikuni: Outsider in a Conformist Land.", "pages": "pp. 28-34 (7 p)", "here": false}, {"id": "upfiperiod_001899", "title": "On Screen - <em>Floating Life</em>.", "pages": "pp. 35-36 (2 p)", "here": true}, {"id": "upfiperiod_001900", "title": "On Screen - <em>Ri Guang Xia Gu (Sun Valley)</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_001901", "title": "On Screen - <em>Kavkazski Plennik (The Prisoner of the Caucasus)</em>.", "pages": "pp. 37-39 (3 p)", "here": false}, {"id": "upfiperiod_001902", "title": "On Screen - <em>Segurista (Dead Sure)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001898", "title": "In Profile - Rentaro Mikuni: Outsider in a Conformist Land."}
-next: {"id": "upfiperiod_001900", "title": "On Screen - <em>Ri Guang Xia Gu (Sun Valley)</em>."}
-citations: {"chicago": "Chris Berry, “On Screen - <em>Floating Life</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 33, no. 1 (Summer 1996): 35–36.", "mla": "Berry, Chris. “On Screen - <em>Floating Life</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 33, no. 1, Summer 1996, pp. 35–36.", "apa": "Berry, C. (1996, Summer). On Screen - Floating Life. <em>Cinemaya: The Asian Film Quarterly</em>, <em>33</em>(1), 35–36."}
+nearby: [{"id": "upfiperiod_001896", "title": "In Memoriam - Call him Ishmael.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_001897", "title": "Edward Yang - Mahjong: Urban Travails.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_001898", "title": "In Profile. Rentaro Mikuni: Outsider in a Conformist Land.", "pages": "pp. 28-34 (7 p)", "here": false}, {"id": "upfiperiod_001899", "title": "On Screen. <em>Floating Life</em>.", "pages": "pp. 35-36 (2 p)", "here": true}, {"id": "upfiperiod_001900", "title": "On Screen. <em>Ri Guang Xia Gu (Sun Valley)</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_001901", "title": "On Screen. <em>Kavkazski Plennik (The Prisoner of the Caucasus)</em>.", "pages": "pp. 37-39 (3 p)", "here": false}, {"id": "upfiperiod_001902", "title": "On Screen. <em>Segurista (Dead Sure)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001898", "title": "In Profile. Rentaro Mikuni: Outsider in a Conformist Land."}
+next: {"id": "upfiperiod_001900", "title": "On Screen. <em>Ri Guang Xia Gu (Sun Valley)</em>."}
+citations: {"chicago": "Chris Berry, “On Screen. <em>Floating Life</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 33, no. 1 (Summer 1996): 35–36.", "mla": "Berry, Chris. “On Screen. <em>Floating Life</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 33, no. 1, Summer 1996, pp. 35–36.", "apa": "Berry, C. (1996, Summer). On Screen. Floating Life. <em>Cinemaya: The Asian Film Quarterly</em>, <em>33</em>(1), 35–36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

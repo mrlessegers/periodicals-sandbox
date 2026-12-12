@@ -26,8 +26,8 @@ issue_year: "2007"
 link_external: ""
 position: 58
 issue_total: 58
-nearby: [{"id": "upfiperiod_009857", "title": "Readings - in brief - digital filmmaking.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009858", "title": "Readings - in brief - freedom to offend: how New York remade movie culture.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009859", "title": "Readings - in brief - don't you forget about me: contemporary writers on the films of John Hughes.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009860", "title": "Closing shots: film society of Lincold center special events.", "pages": "p. 80 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_009859", "title": "Readings - in brief - don't you forget about me: contemporary writers on the films of John Hughes."}
+nearby: [{"id": "upfiperiod_009857", "title": "Readings. in brief - digital filmmaking.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009858", "title": "Readings. in brief - freedom to offend: how New York remade movie culture.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009859", "title": "Readings. in brief - don't you forget about me: contemporary writers on the films of John Hughes.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009860", "title": "Closing shots: film society of Lincold center special events.", "pages": "p. 80 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_009859", "title": "Readings. in brief - don't you forget about me: contemporary writers on the films of John Hughes."}
 next: null
 citations: {"chicago": "Godlis, C.J. Contino, Dave Alloca and Stephanie Berger, “Closing shots: film society of Lincold center special events,” <em>Film Comment</em> 43, no. 3 (May-June 2007): 80.", "mla": "Godlis, et al. “Closing shots: film society of Lincold center special events.” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, p. 80.", "apa": "Godlis, Contino, C., Alloca, D., & Berger, S. (2007, May-June). Closing shots: film society of Lincold center special events. <em>Film Comment</em>, <em>43</em>(3), 80."}
 location: "Teddy Co Periodical Collection Section"

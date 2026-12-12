@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The devils."
-title_html: "Video - The devils."
+title: "Video. The devils."
+title_html: "Video. The devils."
 permalink: "/articles/upfiperiod_007344.html"
 objectid: "upfiperiod_007344"
 article_identifier: "UPFI-TCC-PER-00113.075"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 75
 issue_total: 93
-nearby: [{"id": "upfiperiod_007341", "title": "Video - Close encounters of the third kind.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007342", "title": "Video - Courage under fire.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007343", "title": "Video - Cruising.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007344", "title": "Video - The devils.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007345", "title": "Video - The english patient.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007346", "title": "Video - Fantastic planet/la planete sauvage.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007347", "title": "Video - Flirt.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007343", "title": "Video - Cruising."}
-next: {"id": "upfiperiod_007345", "title": "Video - The english patient."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The devils,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The devils.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video - The devils. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
+nearby: [{"id": "upfiperiod_007341", "title": "Video. Close encounters of the third kind.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007342", "title": "Video. Courage under fire.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007343", "title": "Video. Cruising.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007344", "title": "Video. The devils.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007345", "title": "Video. The english patient.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007346", "title": "Video. Fantastic planet/la planete sauvage.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007347", "title": "Video. Flirt.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007343", "title": "Video. Cruising."}
+next: {"id": "upfiperiod_007345", "title": "Video. The english patient."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The devils,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The devils.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video. The devils. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

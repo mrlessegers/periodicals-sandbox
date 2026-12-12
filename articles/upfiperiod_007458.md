@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Buried alive II."
-title_html: "Video - Buried alive II."
+title: "Video. Buried alive II."
+title_html: "Video. Buried alive II."
 permalink: "/articles/upfiperiod_007458.html"
 objectid: "upfiperiod_007458"
 article_identifier: "UPFI-TCC-PER-00114.095"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 95
 issue_total: 134
-nearby: [{"id": "upfiperiod_007455", "title": "Video - Turbulence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007456", "title": "Video - Asylum.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007457", "title": "Video - Back in business.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007458", "title": "Video - Buried alive II.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007459", "title": "Video - Executive target.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007460", "title": "Video - Foxfire.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007461", "title": "Video - From beyond the grave.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007457", "title": "Video - Back in business."}
-next: {"id": "upfiperiod_007459", "title": "Video - Executive target."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Buried alive II,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Buried alive II.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - Buried alive II. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
+nearby: [{"id": "upfiperiod_007455", "title": "Video. Turbulence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007456", "title": "Video. Asylum.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007457", "title": "Video. Back in business.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007458", "title": "Video. Buried alive II.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007459", "title": "Video. Executive target.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007460", "title": "Video. Foxfire.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007461", "title": "Video. From beyond the grave.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007457", "title": "Video. Back in business."}
+next: {"id": "upfiperiod_007459", "title": "Video. Executive target."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Buried alive II,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Buried alive II.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. Buried alive II. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

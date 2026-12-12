@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Blu-ray pick - Scanners (Criterion, $39.95)."
-title_html: "Home movies - Blu-ray pick - Scanners (Criterion, $39.95)."
+title: "Home movies. Blu-ray pick - Scanners (Criterion, $39.95)."
+title_html: "Home movies. Blu-ray pick - Scanners (Criterion, $39.95)."
 permalink: "/articles/upfiperiod_010667.html"
 objectid: "upfiperiod_010667"
 article_identifier: "UPFI-TCC-PER-00157.054"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 54
 issue_total: 67
-nearby: [{"id": "upfiperiod_010664", "title": "Of interest.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010665", "title": "Resissues & special editions.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010666", "title": "Prime-time.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010667", "title": "Home movies - Blu-ray pick - Scanners (Criterion, $39.95).", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010668", "title": "Home movies - At last! pick - Love streams (Criterion, $29.95).", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010669", "title": "Home movies - Classic pick - Red river (Criterion, $49.95).", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010670", "title": "Home movies - Documentary pick - Altman (EPIX, August 6).", "pages": "p. 73 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010664", "title": "Of interest.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010665", "title": "Resissues & special editions.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010666", "title": "Prime-time.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010667", "title": "Home movies. Blu-ray pick - Scanners (Criterion, $39.95).", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010668", "title": "Home movies. At last! pick - Love streams (Criterion, $29.95).", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010669", "title": "Home movies. Classic pick - Red river (Criterion, $49.95).", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010670", "title": "Home movies. Documentary pick - Altman (EPIX, August 6).", "pages": "p. 73 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010666", "title": "Prime-time."}
-next: {"id": "upfiperiod_010668", "title": "Home movies - At last! pick - Love streams (Criterion, $29.95)."}
-citations: {"chicago": "Nathan Lee, “Home movies - Blu-ray pick - Scanners (Criterion, $39.95),” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 72.", "mla": "Lee, Nathan. “Home movies - Blu-ray pick - Scanners (Criterion, $39.95).” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 72.", "apa": "Lee, N. (2014, July-Aug). Home movies - Blu-ray pick - Scanners (Criterion, $39.95). <em>Film Comment</em>, <em>50</em>(4), 72."}
+next: {"id": "upfiperiod_010668", "title": "Home movies. At last! pick - Love streams (Criterion, $29.95)."}
+citations: {"chicago": "Nathan Lee, “Home movies. Blu-ray pick - Scanners (Criterion, $39.95),” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 72.", "mla": "Lee, Nathan. “Home movies. Blu-ray pick - Scanners (Criterion, $39.95).” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 72.", "apa": "Lee, N. (2014, July-Aug). Home movies. Blu-ray pick - Scanners (Criterion, $39.95). <em>Film Comment</em>, <em>50</em>(4), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

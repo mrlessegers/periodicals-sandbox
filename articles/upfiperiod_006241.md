@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Box - Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China..."
-title_html: "The Box - Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China..."
+title: "The Box. Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China..."
+title_html: "The Box. Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China..."
 permalink: "/articles/upfiperiod_006241.html"
 objectid: "upfiperiod_006241"
 article_identifier: "UPFI-TCC-PER-00104.012"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 12
 issue_total: 162
-nearby: [{"id": "upfiperiod_006238", "title": "Rebecca.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_006239", "title": "Nowhere to hide.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_006240", "title": "Picture this.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006241", "title": "The Box - Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China...", "pages": "pp. 38-39 (2 p)", "here": true}, {"id": "upfiperiod_006242", "title": "Cybernotes - Victory to V-Chip.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_006243", "title": "Books - The company among the wolves.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006244", "title": "Books - <em>Cinema and the Invention of Modern Life</em>.", "pages": "p. 42 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_006238", "title": "Rebecca.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_006239", "title": "Nowhere to hide.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_006240", "title": "Picture this.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006241", "title": "The Box. Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China...", "pages": "pp. 38-39 (2 p)", "here": true}, {"id": "upfiperiod_006242", "title": "Cybernotes. Victory to V-Chip.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_006243", "title": "Books. The company among the wolves.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006244", "title": "Books. <em>Cinema and the Invention of Modern Life</em>.", "pages": "p. 42 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_006240", "title": "Picture this."}
-next: {"id": "upfiperiod_006242", "title": "Cybernotes - Victory to V-Chip."}
-citations: {"chicago": "Ray Cathod, “The Box - Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 38–39.", "mla": "Cathod, Ray. “The Box - Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 38–39.", "apa": "Cathod, R. (1996, May). The Box - Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China. <em>Sight and Sound</em>, <em>6</em>(5), 38–39."}
+next: {"id": "upfiperiod_006242", "title": "Cybernotes. Victory to V-Chip."}
+citations: {"chicago": "Ray Cathod, “The Box. Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 38–39.", "mla": "Cathod, Ray. “The Box. Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 38–39.", "apa": "Cathod, R. (1996, May). The Box. Doubting 'Karaoke'... Upsetting the BBC... Murdoch's China. <em>Sight and Sound</em>, <em>6</em>(5), 38–39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

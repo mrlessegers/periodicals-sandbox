@@ -26,9 +26,9 @@ issue_year: "1995"
 link_external: ""
 position: 151
 issue_total: 157
-nearby: [{"id": "upfiperiod_006023", "title": "Video - <em>Mary Forever</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006024", "title": "Video - <em>Renaissance Man</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006025", "title": "Video - <em>La Route de Corinthe</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006026", "title": "End Notes.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006027", "title": "Video - <em>The Scoundrel</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006028", "title": "Video - <em>Seven Bridges for Seven Brothers/Show Boat</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006029", "title": "Video - <em>The Unforgiven</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006025", "title": "Video - <em>La Route de Corinthe</em>."}
-next: {"id": "upfiperiod_006027", "title": "Video - <em>The Scoundrel</em>."}
+nearby: [{"id": "upfiperiod_006023", "title": "Video. <em>Mary Forever</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006024", "title": "Video. <em>Renaissance Man</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006025", "title": "Video. <em>La Route de Corinthe</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006026", "title": "End Notes.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006027", "title": "Video. <em>The Scoundrel</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006028", "title": "Video. <em>Seven Bridges for Seven Brothers/Show Boat</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006029", "title": "Video. <em>The Unforgiven</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006025", "title": "Video. <em>La Route de Corinthe</em>."}
+next: {"id": "upfiperiod_006027", "title": "Video. <em>The Scoundrel</em>."}
 citations: {"chicago": "Mark Kermode, “End Notes,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 62.", "mla": "Kermode, Mark. “End Notes.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 62.", "apa": "Kermode, M. (1995, Nov). End Notes. <em>Sight and Sound</em>, <em>5</em>(11), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

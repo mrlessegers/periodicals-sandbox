@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Girl Shy."
-title_html: "Video - <em>Girl Shy</em>."
+title: "Video. Girl Shy."
+title_html: "Video. <em>Girl Shy</em>."
 permalink: "/articles/upfiperiod_005020.html"
 objectid: "upfiperiod_005020"
 article_identifier: "UPFI-TCC-PER-00092.111"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 111
 issue_total: 112
-nearby: [{"id": "upfiperiod_005017", "title": "Video - <em>The Vikings</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005018", "title": "Video - <em>American Madness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005019", "title": "Video - <em>Fort Saganne</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005020", "title": "Video - <em>Girl Shy</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005021", "title": "Video - <em>Virgin Among the Living Dead (Una Vergine tra i morti viventi)</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005019", "title": "Video - <em>Fort Saganne</em>."}
-next: {"id": "upfiperiod_005021", "title": "Video - <em>Virgin Among the Living Dead (Una Vergine tra i morti viventi)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Girl Shy</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Girl Shy</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Girl Shy. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
+nearby: [{"id": "upfiperiod_005017", "title": "Video. <em>The Vikings</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005018", "title": "Video. <em>American Madness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005019", "title": "Video. <em>Fort Saganne</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005020", "title": "Video. <em>Girl Shy</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005021", "title": "Video. <em>Virgin Among the Living Dead (Una Vergine tra i morti viventi)</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005019", "title": "Video. <em>Fort Saganne</em>."}
+next: {"id": "upfiperiod_005021", "title": "Video. <em>Virgin Among the Living Dead (Una Vergine tra i morti viventi)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Girl Shy</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Girl Shy</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Girl Shy. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

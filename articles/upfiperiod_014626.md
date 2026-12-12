@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 38
 issue_total: 39
-nearby: [{"id": "upfiperiod_014623", "title": "Software reviews - The strange love of Martha Ivers.", "pages": "pp. 140-142 (3 p)", "here": false}, {"id": "upfiperiod_014624", "title": "Software reviews - He walked by night.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014625", "title": "Software reviews - Mad dog and glory.", "pages": "pp. 142-144 (3 p)", "here": false}, {"id": "upfiperiod_014626", "title": "David Caruso has suddenly achieved long-deserved recognition.", "pages": "p. 146 (1 p)", "here": true}, {"id": "upfiperiod_014627", "title": "Collector's corner part II - disappointments.", "pages": "pp. 148-156 (8 p)", "here": false}]
-prev: {"id": "upfiperiod_014625", "title": "Software reviews - Mad dog and glory."}
+nearby: [{"id": "upfiperiod_014623", "title": "Software reviews. The strange love of Martha Ivers.", "pages": "pp. 140-142 (3 p)", "here": false}, {"id": "upfiperiod_014624", "title": "Software reviews. He walked by night.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014625", "title": "Software reviews. Mad dog and glory.", "pages": "pp. 142-144 (3 p)", "here": false}, {"id": "upfiperiod_014626", "title": "David Caruso has suddenly achieved long-deserved recognition.", "pages": "p. 146 (1 p)", "here": true}, {"id": "upfiperiod_014627", "title": "Collector's corner part II - disappointments.", "pages": "pp. 148-156 (8 p)", "here": false}]
+prev: {"id": "upfiperiod_014625", "title": "Software reviews. Mad dog and glory."}
 next: {"id": "upfiperiod_014627", "title": "Collector's corner part II - disappointments."}
 citations: {"chicago": "David Caruso, “David Caruso has suddenly achieved long-deserved recognition,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 146.", "mla": "Caruso, David. “David Caruso has suddenly achieved long-deserved recognition.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, p. 146.", "apa": "Caruso, D. (1994, Winter). David Caruso has suddenly achieved long-deserved recognition. <em>The Perfect Vision</em>, <em>5</em>(20), 146."}
 location: "Teddy Co Periodical Collection Section"

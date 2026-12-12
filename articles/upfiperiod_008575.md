@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Baadasssss!"
-title_html: "Reviews - Baadasssss!"
+title: "Reviews. Baadasssss!"
+title_html: "Reviews. Baadasssss!"
 permalink: "/articles/upfiperiod_008575.html"
 objectid: "upfiperiod_008575"
 article_identifier: "UPFI-TCC-PER-00125.027"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 27
 issue_total: 91
-nearby: [{"id": "upfiperiod_008572", "title": "Reviews - Adam & Paul.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008573", "title": "Reviews - The Amityville horror.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008574", "title": "Reviews - Around the bend.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_008575", "title": "Reviews - Baadasssss!", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_008576", "title": "Reviews - Bombon el perro.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_008577", "title": "Reviews - Cafe lumiere.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008578", "title": "Reviews - The cat returns.", "pages": "pp. 46 & 48 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008574", "title": "Reviews - Around the bend."}
-next: {"id": "upfiperiod_008576", "title": "Reviews - Bombon el perro."}
-citations: {"chicago": "Peter Shapiro, “Reviews - Baadasssss!,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 44–45.", "mla": "Shapiro, Peter. “Reviews - Baadasssss!.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 44–45.", "apa": "Shapiro, P. (2005, June). Reviews - Baadasssss!. <em>Sight and Sound</em>, <em>15</em>(6), 44–45."}
+nearby: [{"id": "upfiperiod_008572", "title": "Reviews. Adam & Paul.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008573", "title": "Reviews. The Amityville horror.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008574", "title": "Reviews. Around the bend.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_008575", "title": "Reviews. Baadasssss!", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_008576", "title": "Reviews. Bombon el perro.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_008577", "title": "Reviews. Cafe lumiere.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008578", "title": "Reviews. The cat returns.", "pages": "pp. 46 & 48 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008574", "title": "Reviews. Around the bend."}
+next: {"id": "upfiperiod_008576", "title": "Reviews. Bombon el perro."}
+citations: {"chicago": "Peter Shapiro, “Reviews. Baadasssss!,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 44–45.", "mla": "Shapiro, Peter. “Reviews. Baadasssss!.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 44–45.", "apa": "Shapiro, P. (2005, June). Reviews. Baadasssss!. <em>Sight and Sound</em>, <em>15</em>(6), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

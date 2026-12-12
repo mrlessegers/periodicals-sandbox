@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Tom Tunney praises the wordsmiths."
-title_html: "Video - Tom Tunney praises the wordsmiths."
+title: "Video. Tom Tunney praises the wordsmiths."
+title_html: "Video. Tom Tunney praises the wordsmiths."
 permalink: "/articles/upfiperiod_007633.html"
 objectid: "upfiperiod_007633"
 article_identifier: "UPFI-TCC-PER-00116.046"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 46
 issue_total: 96
-nearby: [{"id": "upfiperiod_007630", "title": "Reviews - Trial and error.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007631", "title": "Reviews - The wings of the dove.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007632", "title": "Reviews - The winter guest.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007633", "title": "Video - Tom Tunney praises the wordsmiths.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_007634", "title": "Video - Geoffrey Macnab looks at Cary Grant's darker side.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007635", "title": "Video - Absolute power.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007636", "title": "Video - Anaconda.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007632", "title": "Reviews - The winter guest."}
-next: {"id": "upfiperiod_007634", "title": "Video - Geoffrey Macnab looks at Cary Grant's darker side."}
-citations: {"chicago": "Tom Tunney, “Video - Tom Tunney praises the wordsmiths,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 58.", "mla": "Tunney, Tom. “Video - Tom Tunney praises the wordsmiths.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 58.", "apa": "Tunney, T. (1998, Jan). Video - Tom Tunney praises the wordsmiths. <em>Sight and Sound</em>, <em>8</em>(1), 58."}
+nearby: [{"id": "upfiperiod_007630", "title": "Reviews. Trial and error.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007631", "title": "Reviews. The wings of the dove.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007632", "title": "Reviews. The winter guest.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007633", "title": "Video. Tom Tunney praises the wordsmiths.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_007634", "title": "Video. Geoffrey Macnab looks at Cary Grant's darker side.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007635", "title": "Video. Absolute power.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007636", "title": "Video. Anaconda.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007632", "title": "Reviews. The winter guest."}
+next: {"id": "upfiperiod_007634", "title": "Video. Geoffrey Macnab looks at Cary Grant's darker side."}
+citations: {"chicago": "Tom Tunney, “Video. Tom Tunney praises the wordsmiths,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 58.", "mla": "Tunney, Tom. “Video. Tom Tunney praises the wordsmiths.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 58.", "apa": "Tunney, T. (1998, Jan). Video. Tom Tunney praises the wordsmiths. <em>Sight and Sound</em>, <em>8</em>(1), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

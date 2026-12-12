@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - M*A*S*H The Official 4077 Quiz Manual."
-title_html: "The Bookshelf - <em>M*A*S*H The Official 4077 Quiz Manual</em>."
+title: "The Bookshelf. M*A*S*H The Official 4077 Quiz Manual."
+title_html: "The Bookshelf. <em>M*A*S*H The Official 4077 Quiz Manual</em>."
 permalink: "/articles/upfiperiod_014270.html"
 objectid: "upfiperiod_014270"
 article_identifier: "UPFI-TCC-PER-00295.019"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 19
 issue_total: 31
-nearby: [{"id": "upfiperiod_014267", "title": "The Bookshelf - <em>Alec Guinness: A Celebration</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014268", "title": "The Bookshelf - <em>Learning Packaged to Go</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014269", "title": "The Bookshelf - <em>Computers, Education and Special Needs</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014270", "title": "The Bookshelf - <em>M*A*S*H The Official 4077 Quiz Manual</em>.", "pages": "p. 23 (1 p)", "here": true}, {"id": "upfiperiod_014271", "title": "New Products", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_014272", "title": "Edgar Ulmer and The Black Cat", "pages": "pp. 34-47 (14 p)", "here": false}, {"id": "upfiperiod_014273", "title": "The Indomitable Teddy Roosevelt", "pages": "pp. 49-54 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_014269", "title": "The Bookshelf - <em>Computers, Education and Special Needs</em>."}
+nearby: [{"id": "upfiperiod_014267", "title": "The Bookshelf. <em>Alec Guinness: A Celebration</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014268", "title": "The Bookshelf. <em>Learning Packaged to Go</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014269", "title": "The Bookshelf. <em>Computers, Education and Special Needs</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014270", "title": "The Bookshelf. <em>M*A*S*H The Official 4077 Quiz Manual</em>.", "pages": "p. 23 (1 p)", "here": true}, {"id": "upfiperiod_014271", "title": "New Products", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_014272", "title": "Edgar Ulmer and The Black Cat", "pages": "pp. 34-47 (14 p)", "here": false}, {"id": "upfiperiod_014273", "title": "The Indomitable Teddy Roosevelt", "pages": "pp. 49-54 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_014269", "title": "The Bookshelf. <em>Computers, Education and Special Needs</em>."}
 next: {"id": "upfiperiod_014271", "title": "New Products"}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>M*A*S*H The Official 4077 Quiz Manual</em>,” <em>American Cinematographer</em> 65, no. 9 (Oct 1984): 23.", "mla": "George, George L.. “The Bookshelf - <em>M*A*S*H The Official 4077 Quiz Manual</em>.” <em>American Cinematographer</em>, vol. 65, no. 9, Oct 1984, p. 23.", "apa": "George, G. L. (1984, Oct). The Bookshelf - M*A*S*H The Official 4077 Quiz Manual. <em>American Cinematographer</em>, <em>65</em>(9), 23."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>M*A*S*H The Official 4077 Quiz Manual</em>,” <em>American Cinematographer</em> 65, no. 9 (Oct 1984): 23.", "mla": "George, George L.. “The Bookshelf. <em>M*A*S*H The Official 4077 Quiz Manual</em>.” <em>American Cinematographer</em>, vol. 65, no. 9, Oct 1984, p. 23.", "apa": "George, G. L. (1984, Oct). The Bookshelf. M*A*S*H The Official 4077 Quiz Manual. <em>American Cinematographer</em>, <em>65</em>(9), 23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

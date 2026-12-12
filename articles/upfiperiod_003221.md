@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dead in the Water."
-title_html: "Video - <em>Dead in the Water</em>."
+title: "Video. Dead in the Water."
+title_html: "Video. <em>Dead in the Water</em>."
 permalink: "/articles/upfiperiod_003221.html"
 objectid: "upfiperiod_003221"
 article_identifier: "UPFI-TCC-PER-00078.071"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 71
 issue_total: 145
-nearby: [{"id": "upfiperiod_003218", "title": "Video - <em>The Burden of Proof</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003219", "title": "Video - <em>Company Business</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003220", "title": "Video - <em>Crooked Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003221", "title": "Video - <em>Dead in the Water</em>.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_003222", "title": "Video - <em>Forgotten Prisoners</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003223", "title": "Video - <em>Hurricane Smith</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003224", "title": "Video - <em>I Posed for Playboy</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003220", "title": "Video - <em>Crooked Hearts</em>."}
-next: {"id": "upfiperiod_003222", "title": "Video - <em>Forgotten Prisoners</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Dead in the Water</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66–67.", "mla": "Kermode, Mark. “Video - <em>Dead in the Water</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 66–67.", "apa": "Kermode, M. (1992, Sept). Video - Dead in the Water. <em>Sight and Sound</em>, <em>2</em>(5), 66–67."}
+nearby: [{"id": "upfiperiod_003218", "title": "Video. <em>The Burden of Proof</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003219", "title": "Video. <em>Company Business</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003220", "title": "Video. <em>Crooked Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003221", "title": "Video. <em>Dead in the Water</em>.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_003222", "title": "Video. <em>Forgotten Prisoners</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003223", "title": "Video. <em>Hurricane Smith</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003224", "title": "Video. <em>I Posed for Playboy</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003220", "title": "Video. <em>Crooked Hearts</em>."}
+next: {"id": "upfiperiod_003222", "title": "Video. <em>Forgotten Prisoners</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Dead in the Water</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66–67.", "mla": "Kermode, Mark. “Video. <em>Dead in the Water</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 66–67.", "apa": "Kermode, M. (1992, Sept). Video. Dead in the Water. <em>Sight and Sound</em>, <em>2</em>(5), 66–67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

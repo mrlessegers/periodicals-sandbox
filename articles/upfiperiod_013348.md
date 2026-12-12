@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Cold Blood."
-title_html: "Nightmare Library - <em>Cold Blood</em>."
+title: "Nightmare Library. Cold Blood."
+title_html: "Nightmare Library. <em>Cold Blood</em>."
 permalink: "/articles/upfiperiod_013348.html"
 objectid: "upfiperiod_013348"
 article_identifier: "UPFI-TCC-PER-00252.019"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 19
 issue_total: 20
-nearby: [{"id": "upfiperiod_013330", "title": "Nightmare Library - <em>Needful Things</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013346", "title": "Nightmare Library - <em>Beast</em>.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_013347", "title": "Nightmare Library - <em>Incubi</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013348", "title": "Nightmare Library - <em>Cold Blood</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_013349", "title": "Nightmare Library - <em>Mastery</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013347", "title": "Nightmare Library - <em>Incubi</em>."}
-next: {"id": "upfiperiod_013349", "title": "Nightmare Library - <em>Mastery</em>."}
-citations: {"chicago": "David Kuehls, “Nightmare Library - <em>Cold Blood</em>,” <em>Fangoria</em> no. 107 (Oct 1991): 70.", "mla": "Kuehls, David. “Nightmare Library - <em>Cold Blood</em>.” <em>Fangoria</em>, no. 107, Oct 1991, p. 70.", "apa": "Kuehls, D. (1991, Oct). Nightmare Library - Cold Blood. <em>Fangoria</em>(107), 70."}
+nearby: [{"id": "upfiperiod_013330", "title": "Nightmare Library. <em>Needful Things</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013346", "title": "Nightmare Library. <em>Beast</em>.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_013347", "title": "Nightmare Library. <em>Incubi</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013348", "title": "Nightmare Library. <em>Cold Blood</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_013349", "title": "Nightmare Library. <em>Mastery</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013347", "title": "Nightmare Library. <em>Incubi</em>."}
+next: {"id": "upfiperiod_013349", "title": "Nightmare Library. <em>Mastery</em>."}
+citations: {"chicago": "David Kuehls, “Nightmare Library. <em>Cold Blood</em>,” <em>Fangoria</em> no. 107 (Oct 1991): 70.", "mla": "Kuehls, David. “Nightmare Library. <em>Cold Blood</em>.” <em>Fangoria</em>, no. 107, Oct 1991, p. 70.", "apa": "Kuehls, D. (1991, Oct). Nightmare Library. Cold Blood. <em>Fangoria</em>(107), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

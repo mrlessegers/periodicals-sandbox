@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Adult life skills."
-title_html: "Reviews - Adult life skills."
+title: "Reviews. Adult life skills."
+title_html: "Reviews. Adult life skills."
 permalink: "/articles/upfiperiod_008873.html"
 objectid: "upfiperiod_008873"
 article_identifier: "UPFI-TCC-PER-00128.033"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 33
 issue_total: 91
-nearby: [{"id": "upfiperiod_008870", "title": "Reviews - Fire at sea.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008871", "title": "Reviews - No home movie.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008872", "title": "Reviews - Remainder.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_008873", "title": "Reviews - Adult life skills.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_008874", "title": "Reviews - Alice through the looking glass.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008875", "title": "Reviews - Angry birds.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008876", "title": "Reviews - Bad neighbours.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008872", "title": "Reviews - Remainder."}
-next: {"id": "upfiperiod_008874", "title": "Reviews - Alice through the looking glass."}
-citations: {"chicago": "Catherine Weatley, “Reviews - Adult life skills,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 66.", "mla": "Weatley, Catherine. “Reviews - Adult life skills.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 66.", "apa": "Weatley, C. (2016, July). Reviews - Adult life skills. <em>Sight and Sound</em>, <em>26</em>(7), 66."}
+nearby: [{"id": "upfiperiod_008870", "title": "Reviews. Fire at sea.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008871", "title": "Reviews. No home movie.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008872", "title": "Reviews. Remainder.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_008873", "title": "Reviews. Adult life skills.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_008874", "title": "Reviews. Alice through the looking glass.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008875", "title": "Reviews. Angry birds.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008876", "title": "Reviews. Bad neighbours.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008872", "title": "Reviews. Remainder."}
+next: {"id": "upfiperiod_008874", "title": "Reviews. Alice through the looking glass."}
+citations: {"chicago": "Catherine Weatley, “Reviews. Adult life skills,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 66.", "mla": "Weatley, Catherine. “Reviews. Adult life skills.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 66.", "apa": "Weatley, C. (2016, July). Reviews. Adult life skills. <em>Sight and Sound</em>, <em>26</em>(7), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Young Poisoner's Handbook."
-title_html: "Video - <em>The Young Poisoner's Handbook</em>."
+title: "Video. The Young Poisoner's Handbook."
+title_html: "Video. <em>The Young Poisoner's Handbook</em>."
 permalink: "/articles/upfiperiod_006163.html"
 objectid: "upfiperiod_006163"
 article_identifier: "UPFI-TCC-PER-00103.038"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 38
 issue_total: 103
-nearby: [{"id": "upfiperiod_006160", "title": "Video - <em>The Usual Suspects</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006161", "title": "Video - <em>Red Firecracker, Green Firecracker (Paoda Shuang Deng)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006162", "title": "Video - <em>Forget Paris</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006163", "title": "Video - <em>The Young Poisoner's Handbook</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006164", "title": "Video - <em>Carrington</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006165", "title": "Video - <em>Faraway, So Close (In weiter Ferne, so nah!)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006166", "title": "Video - <em>Die Hard with a Vengeance</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006162", "title": "Video - <em>Forget Paris</em>."}
-next: {"id": "upfiperiod_006164", "title": "Video - <em>Carrington</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Young Poisoner's Handbook</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 57.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Young Poisoner's Handbook</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 57.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Video - The Young Poisoner's Handbook. <em>Sight and Sound</em>, <em>6</em>(3), 57."}
+nearby: [{"id": "upfiperiod_006160", "title": "Video. <em>The Usual Suspects</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006161", "title": "Video. <em>Red Firecracker, Green Firecracker (Paoda Shuang Deng)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006162", "title": "Video. <em>Forget Paris</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006163", "title": "Video. <em>The Young Poisoner's Handbook</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006164", "title": "Video. <em>Carrington</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006165", "title": "Video. <em>Faraway, So Close (In weiter Ferne, so nah!)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006166", "title": "Video. <em>Die Hard with a Vengeance</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006162", "title": "Video. <em>Forget Paris</em>."}
+next: {"id": "upfiperiod_006164", "title": "Video. <em>Carrington</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Young Poisoner's Handbook</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 57.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Young Poisoner's Handbook</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 57.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Video. The Young Poisoner's Handbook. <em>Sight and Sound</em>, <em>6</em>(3), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

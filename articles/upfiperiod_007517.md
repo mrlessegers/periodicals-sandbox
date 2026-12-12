@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - CopLand."
-title_html: "Reviews - CopLand."
+title: "Reviews. CopLand."
+title_html: "Reviews. CopLand."
 permalink: "/articles/upfiperiod_007517.html"
 objectid: "upfiperiod_007517"
 article_identifier: "UPFI-TCC-PER-00115.019"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 19
 issue_total: 88
-nearby: [{"id": "upfiperiod_007514", "title": "Reviews - Booty call.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007515", "title": "Reviews - The borrowers.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007516", "title": "Reviews - Close-up/ namayeh nazdik.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007517", "title": "Reviews - CopLand.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_007518", "title": "Reviews - 8 heads in a duffel bag.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007519", "title": "Reviews - The grass harp.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007520", "title": "Reviews - Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007516", "title": "Reviews - Close-up/ namayeh nazdik."}
-next: {"id": "upfiperiod_007518", "title": "Reviews - 8 heads in a duffel bag."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - CopLand,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 41–42.", "mla": "Macnab, Geoffrey. “Reviews - CopLand.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 41–42.", "apa": "Macnab, G. (1997, Dec). Reviews - CopLand. <em>Sight and Sound</em>, <em>7</em>(12), 41–42."}
+nearby: [{"id": "upfiperiod_007514", "title": "Reviews. Booty call.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007515", "title": "Reviews. The borrowers.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007516", "title": "Reviews. Close-up/ namayeh nazdik.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007517", "title": "Reviews. CopLand.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_007518", "title": "Reviews. 8 heads in a duffel bag.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007519", "title": "Reviews. The grass harp.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007520", "title": "Reviews. Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007516", "title": "Reviews. Close-up/ namayeh nazdik."}
+next: {"id": "upfiperiod_007518", "title": "Reviews. 8 heads in a duffel bag."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. CopLand,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 41–42.", "mla": "Macnab, Geoffrey. “Reviews. CopLand.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 41–42.", "apa": "Macnab, G. (1997, Dec). Reviews. CopLand. <em>Sight and Sound</em>, <em>7</em>(12), 41–42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

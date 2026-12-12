@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bean."
-title_html: "Video - Bean."
+title: "Video. Bean."
+title_html: "Video. Bean."
 permalink: "/articles/upfiperiod_007982.html"
 objectid: "upfiperiod_007982"
 article_identifier: "UPFI-TCC-PER-00119.048"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 48
 issue_total: 97
-nearby: [{"id": "upfiperiod_007979", "title": "Video - Geoffrey Macnab visits two sides of planet Hollywood.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007980", "title": "Video - Addicted to love.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007981", "title": "Video - Albino alligator.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007982", "title": "Video - Bean.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007983", "title": "Video - The chamber.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007984", "title": "Video - Conspiracy theory.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007985", "title": "Video - Contact.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007981", "title": "Video - Albino alligator."}
-next: {"id": "upfiperiod_007983", "title": "Video - The chamber."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Bean,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Bean.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Bean. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
+nearby: [{"id": "upfiperiod_007979", "title": "Video. Geoffrey Macnab visits two sides of planet Hollywood.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007980", "title": "Video. Addicted to love.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007981", "title": "Video. Albino alligator.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007982", "title": "Video. Bean.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007983", "title": "Video. The chamber.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007984", "title": "Video. Conspiracy theory.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007985", "title": "Video. Contact.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007981", "title": "Video. Albino alligator."}
+next: {"id": "upfiperiod_007983", "title": "Video. The chamber."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Bean,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Bean.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Bean. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

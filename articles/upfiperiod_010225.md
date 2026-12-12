@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Terra incognita - The capsule."
-title_html: "Terra incognita - The capsule."
+title: "Terra incognita. The capsule."
+title_html: "Terra incognita. The capsule."
 permalink: "/articles/upfiperiod_010225.html"
 objectid: "upfiperiod_010225"
 article_identifier: "UPFI-TCC-PER-00152.084"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 84
 issue_total: 146
-nearby: [{"id": "upfiperiod_010222", "title": "Terra incognita - Ashes.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010223", "title": "Terra incognita - As the flames rose.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010224", "title": "Terra incognita - Cabaret crusades.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010225", "title": "Terra incognita - The capsule.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_010226", "title": "Terra incognita - Cruel summer.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010227", "title": "Terra incognita - Delhi dance.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010228", "title": "Terra incognita - Dress rehearsal for utopia.", "pages": "p. 40 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010224", "title": "Terra incognita - Cabaret crusades."}
-next: {"id": "upfiperiod_010226", "title": "Terra incognita - Cruel summer."}
-citations: {"chicago": "Olaf Moller, “Terra incognita - The capsule,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 40.", "mla": "Moller, Olaf. “Terra incognita - The capsule.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 40.", "apa": "Moller, O. (2013, Jan-Feb). Terra incognita - The capsule. <em>Film Comment</em>, <em>49</em>(1), 40."}
+nearby: [{"id": "upfiperiod_010222", "title": "Terra incognita. Ashes.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010223", "title": "Terra incognita. As the flames rose.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010224", "title": "Terra incognita. Cabaret crusades.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010225", "title": "Terra incognita. The capsule.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_010226", "title": "Terra incognita. Cruel summer.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010227", "title": "Terra incognita. Delhi dance.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010228", "title": "Terra incognita. Dress rehearsal for utopia.", "pages": "p. 40 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010224", "title": "Terra incognita. Cabaret crusades."}
+next: {"id": "upfiperiod_010226", "title": "Terra incognita. Cruel summer."}
+citations: {"chicago": "Olaf Moller, “Terra incognita. The capsule,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 40.", "mla": "Moller, Olaf. “Terra incognita. The capsule.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 40.", "apa": "Moller, O. (2013, Jan-Feb). Terra incognita. The capsule. <em>Film Comment</em>, <em>49</em>(1), 40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

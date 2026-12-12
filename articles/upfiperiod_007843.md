@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obituaries - Shirley Clarke."
-title_html: "Obituaries - Shirley Clarke."
+title: "Obituaries. Shirley Clarke."
+title_html: "Obituaries. Shirley Clarke."
 permalink: "/articles/upfiperiod_007843.html"
 objectid: "upfiperiod_007843"
 article_identifier: "UPFI-TCC-PER-00118.029"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 29
 issue_total: 119
-nearby: [{"id": "upfiperiod_007840", "title": "Obituaries - October.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007841", "title": "Obituaries - November.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007842", "title": "Obituaries - December.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007843", "title": "Obituaries - Shirley Clarke.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007844", "title": "Television - Our friend.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007845", "title": "Television - Pop science.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007846", "title": "Television - Set-top blues.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007842", "title": "Obituaries - December."}
-next: {"id": "upfiperiod_007844", "title": "Television - Our friend."}
-citations: {"chicago": "Edward Lawrenson, “Obituaries - Shirley Clarke,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 31.", "mla": "Lawrenson, Edward. “Obituaries - Shirley Clarke.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 31.", "apa": "Lawrenson, E. (1998, Mar). Obituaries - Shirley Clarke. <em>Sight and Sound</em>, <em>8</em>(3), 31."}
+nearby: [{"id": "upfiperiod_007840", "title": "Obituaries. October.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007841", "title": "Obituaries. November.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007842", "title": "Obituaries. December.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007843", "title": "Obituaries. Shirley Clarke.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007844", "title": "Television. Our friend.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007845", "title": "Television. Pop science.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007846", "title": "Television. Set-top blues.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007842", "title": "Obituaries. December."}
+next: {"id": "upfiperiod_007844", "title": "Television. Our friend."}
+citations: {"chicago": "Edward Lawrenson, “Obituaries. Shirley Clarke,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 31.", "mla": "Lawrenson, Edward. “Obituaries. Shirley Clarke.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 31.", "apa": "Lawrenson, E. (1998, Mar). Obituaries. Shirley Clarke. <em>Sight and Sound</em>, <em>8</em>(3), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

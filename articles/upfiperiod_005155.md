@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Miracle on the 34th Street."
-title_html: "Reviews - Miracle on the 34th Street."
+title: "Reviews. Miracle on the 34th Street."
+title_html: "Reviews. Miracle on the 34th Street."
 permalink: "/articles/upfiperiod_005155.html"
 objectid: "upfiperiod_005155"
 article_identifier: "UPFI-TCC-PER-00094.023"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 23
 issue_total: 93
-nearby: [{"id": "upfiperiod_005152", "title": "Reviews - Junior. ", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_005153", "title": "Reviews - Killing Zoe. ", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005154", "title": "Reviews - Love, Cheat & Steal.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_005155", "title": "Reviews - Miracle on the 34th Street.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_005156", "title": "Reviews - The Neverending Story III. ", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_005157", "title": "Reviews - Nostradamus. ", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_005158", "title": "Reviews - Only the Strong. ", "pages": "pp. 52-53 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005154", "title": "Reviews - Love, Cheat & Steal."}
-next: {"id": "upfiperiod_005156", "title": "Reviews - The Neverending Story III. "}
-citations: {"chicago": "Philip Strick, “Reviews - Miracle on the 34th Street,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 49–50.", "mla": "Strick, Philip. “Reviews - Miracle on the 34th Street.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 49–50.", "apa": "Strick, P. (1995, Jan). Reviews - Miracle on the 34th Street. <em>Sight and Sound</em>, <em>5</em>(1), 49–50."}
+nearby: [{"id": "upfiperiod_005152", "title": "Reviews. Junior.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_005153", "title": "Reviews. Killing Zoe.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005154", "title": "Reviews. Love, Cheat & Steal.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_005155", "title": "Reviews. Miracle on the 34th Street.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_005156", "title": "Reviews. The Neverending Story III.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_005157", "title": "Reviews. Nostradamus.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_005158", "title": "Reviews. Only the Strong.", "pages": "pp. 52-53 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005154", "title": "Reviews. Love, Cheat & Steal."}
+next: {"id": "upfiperiod_005156", "title": "Reviews. The Neverending Story III."}
+citations: {"chicago": "Philip Strick, “Reviews. Miracle on the 34th Street,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 49–50.", "mla": "Strick, Philip. “Reviews. Miracle on the 34th Street.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 49–50.", "apa": "Strick, P. (1995, Jan). Reviews. Miracle on the 34th Street. <em>Sight and Sound</em>, <em>5</em>(1), 49–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

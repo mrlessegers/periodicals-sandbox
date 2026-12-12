@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Way out."
-title_html: "Video tapevine - Way out."
+title: "Video tapevine. Way out."
+title_html: "Video tapevine. Way out."
 permalink: "/articles/upfiperiod_011833.html"
 objectid: "upfiperiod_011833"
 article_identifier: "UPFI-TCC-PER-00165.009"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 9
 issue_total: 30
-nearby: [{"id": "upfiperiod_011830", "title": "Video tapevine - The thirsty dead.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_011831", "title": "Video tapevine - Up your teddy bear.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011832", "title": "Video tapevine - Virgin sacrifice.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011833", "title": "Video tapevine - Way out.", "pages": "pp. 17-18 (2 p)", "here": true}, {"id": "upfiperiod_011834", "title": "Video tapevine - You've got to be smart.", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011835", "title": "Video tapevine - The zodiac killer.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks - Blood demon.", "pages": "p. 21 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011832", "title": "Video tapevine - Virgin sacrifice."}
-next: {"id": "upfiperiod_011834", "title": "Video tapevine - You've got to be smart."}
-citations: {"chicago": "John Charles, “Video tapevine - Way out,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 17–18.", "mla": "Charles, John. “Video tapevine - Way out.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 17–18.", "apa": "Charles, J. (2003, May). Video tapevine - Way out. <em>Video Watchdog</em>, <em>1</em>(95), 17–18."}
+nearby: [{"id": "upfiperiod_011830", "title": "Video tapevine. The thirsty dead.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_011831", "title": "Video tapevine. Up your teddy bear.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011832", "title": "Video tapevine. Virgin sacrifice.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011833", "title": "Video tapevine. Way out.", "pages": "pp. 17-18 (2 p)", "here": true}, {"id": "upfiperiod_011834", "title": "Video tapevine. You've got to be smart.", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011835", "title": "Video tapevine. The zodiac killer.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_011836", "title": "Joe Dante's Fleapit flashbacks. Blood demon.", "pages": "p. 21 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011832", "title": "Video tapevine. Virgin sacrifice."}
+next: {"id": "upfiperiod_011834", "title": "Video tapevine. You've got to be smart."}
+citations: {"chicago": "John Charles, “Video tapevine. Way out,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 17–18.", "mla": "Charles, John. “Video tapevine. Way out.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 17–18.", "apa": "Charles, J. (2003, May). Video tapevine. Way out. <em>Video Watchdog</em>, <em>1</em>(95), 17–18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

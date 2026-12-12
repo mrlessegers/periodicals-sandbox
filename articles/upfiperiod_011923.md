@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - Terminal island."
-title_html: "Dog bytes - Terminal island."
+title: "Dog bytes. Terminal island."
+title_html: "Dog bytes. Terminal island."
 permalink: "/articles/upfiperiod_011923.html"
 objectid: "upfiperiod_011923"
 article_identifier: "UPFI-TCC-PER-00168.009"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 9
 issue_total: 31
-nearby: [{"id": "upfiperiod_011920", "title": "Dog bytes - Return of the gladiator.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011921", "title": "Dog bytes - Scandalous Gilda.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011922", "title": "Dog bytes - Shame, shame, everybody knows your name.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011923", "title": "Dog bytes - Terminal island.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011924", "title": "Dog bytes - A town called panic.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011925", "title": "Ramsey's Rambles - Valhalla rising.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_011922", "title": "Dog bytes - Shame, shame, everybody knows your name."}
-next: {"id": "upfiperiod_011924", "title": "Dog bytes - A town called panic."}
-citations: {"chicago": "John Charles, “Dog bytes - Terminal island,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 10–11.", "mla": "Charles, John. “Dog bytes - Terminal island.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 10–11.", "apa": "Charles, J. (2011, Mar-Apr). Dog bytes - Terminal island. <em>Video Watchdog</em>, <em>1</em>(161), 10–11."}
+nearby: [{"id": "upfiperiod_011920", "title": "Dog bytes. Return of the gladiator.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011921", "title": "Dog bytes. Scandalous Gilda.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011922", "title": "Dog bytes. Shame, shame, everybody knows your name.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011923", "title": "Dog bytes. Terminal island.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011924", "title": "Dog bytes. A town called panic.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011925", "title": "Ramsey's Rambles. Valhalla rising.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_011922", "title": "Dog bytes. Shame, shame, everybody knows your name."}
+next: {"id": "upfiperiod_011924", "title": "Dog bytes. A town called panic."}
+citations: {"chicago": "John Charles, “Dog bytes. Terminal island,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 10–11.", "mla": "Charles, John. “Dog bytes. Terminal island.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 10–11.", "apa": "Charles, J. (2011, Mar-Apr). Dog bytes. Terminal island. <em>Video Watchdog</em>, <em>1</em>(161), 10–11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

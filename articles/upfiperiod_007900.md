@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di..."
-title_html: "Video - Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di..."
+title: "Video. Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di..."
+title_html: "Video. Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di..."
 permalink: "/articles/upfiperiod_007900.html"
 objectid: "upfiperiod_007900"
 article_identifier: "UPFI-TCC-PER-00118.086"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 86
 issue_total: 119
-nearby: [{"id": "upfiperiod_007897", "title": "Private view - Hidden agendas.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007898", "title": "Video - Weapons of mass distraction.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007899", "title": "Video - Wounded.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007900", "title": "Video - Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di...", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007901", "title": "Video - The barefoot contessa.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007902", "title": "Video - Beautiful girls.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007903", "title": "Video - Bio-dome.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007899", "title": "Video - Wounded."}
-next: {"id": "upfiperiod_007901", "title": "Video - The barefoot contessa."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di. <em>Sight and Sound</em>, <em>8</em>(3), 61."}
+nearby: [{"id": "upfiperiod_007897", "title": "Private view. Hidden agendas.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007898", "title": "Video. Weapons of mass distraction.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007899", "title": "Video. Wounded.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007900", "title": "Video. Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di...", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007901", "title": "Video. The barefoot contessa.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007902", "title": "Video. Beautiful girls.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007903", "title": "Video. Bio-dome.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007899", "title": "Video. Wounded."}
+next: {"id": "upfiperiod_007901", "title": "Video. The barefoot contessa."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di. <em>Sight and Sound</em>, <em>8</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

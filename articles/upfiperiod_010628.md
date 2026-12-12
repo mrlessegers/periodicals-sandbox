@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Running on empty?"
-title_html: "Opening shots - Running on empty?"
+title: "Opening shots. Running on empty?"
+title_html: "Opening shots. Running on empty?"
 permalink: "/articles/upfiperiod_010628.html"
 objectid: "upfiperiod_010628"
 article_identifier: "UPFI-TCC-PER-00157.015"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 15
 issue_total: 67
-nearby: [{"id": "upfiperiod_010625", "title": "Opening shots - Site specifics - Northern exposure.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010626", "title": "Opening shots - The last 10 films I've seen: Philippe Garrel.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010627", "title": "Opening shots - Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010628", "title": "Opening shots - Running on empty?", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010629", "title": "Restoration row - featured restoration - Dragon inn.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010630", "title": "Restoration row - featured restoration - Le tempestaire.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010631", "title": "Restoration row - new and forthcoming restorations.", "pages": "p. 11 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010627", "title": "Opening shots - Film comment's trivial top 20."}
-next: {"id": "upfiperiod_010629", "title": "Restoration row - featured restoration - Dragon inn."}
-citations: {"chicago": "“Opening shots - Running on empty?,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 11.", "mla": "“Opening shots - Running on empty?.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 11.", "apa": "(2014, July-Aug). Opening shots - Running on empty?. <em>Film Comment</em>, <em>50</em>(4), 11."}
+nearby: [{"id": "upfiperiod_010625", "title": "Opening shots. Site specifics - Northern exposure.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010626", "title": "Opening shots. The last 10 films I've seen: Philippe Garrel.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010627", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010628", "title": "Opening shots. Running on empty?", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010629", "title": "Restoration row. featured restoration - Dragon inn.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010630", "title": "Restoration row. featured restoration - Le tempestaire.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010631", "title": "Restoration row. new and forthcoming restorations.", "pages": "p. 11 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010627", "title": "Opening shots. Film comment's trivial top 20."}
+next: {"id": "upfiperiod_010629", "title": "Restoration row. featured restoration - Dragon inn."}
+citations: {"chicago": "“Opening shots. Running on empty?,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 11.", "mla": "“Opening shots. Running on empty?.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 11.", "apa": "(2014, July-Aug). Opening shots. Running on empty?. <em>Film Comment</em>, <em>50</em>(4), 11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

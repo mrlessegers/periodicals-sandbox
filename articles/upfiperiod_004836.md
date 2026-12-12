@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Blink."
-title_html: "Video - <em>Blink</em>."
+title: "Video. Blink."
+title_html: "Video. <em>Blink</em>."
 permalink: "/articles/upfiperiod_004836.html"
 objectid: "upfiperiod_004836"
 article_identifier: "UPFI-TCC-PER-00091.039"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 39
 issue_total: 111
-nearby: [{"id": "upfiperiod_004833", "title": "Video - <em>Road Flower</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004834", "title": "Video - <em>Short Cuts</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004835", "title": "Video - <em>The Hour of the Pig</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004836", "title": "Video - <em>Blink</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_004837", "title": "Video - <em>Someone's Watching</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004838", "title": "Video - <em>Summer Interlude (Sommarlek)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004839", "title": "Video - <em>Summer with Monika (Sommaren med Monika)</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004835", "title": "Video - <em>The Hour of the Pig</em>."}
-next: {"id": "upfiperiod_004837", "title": "Video - <em>Someone's Watching</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Blink</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 56.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Blink</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 56.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Blink. <em>Sight and Sound</em>, <em>4</em>(9), 56."}
+nearby: [{"id": "upfiperiod_004833", "title": "Video. <em>Road Flower</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004834", "title": "Video. <em>Short Cuts</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004835", "title": "Video. <em>The Hour of the Pig</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004836", "title": "Video. <em>Blink</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_004837", "title": "Video. <em>Someone's Watching</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004838", "title": "Video. <em>Summer Interlude (Sommarlek)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004839", "title": "Video. <em>Summer with Monika (Sommaren med Monika)</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004835", "title": "Video. <em>The Hour of the Pig</em>."}
+next: {"id": "upfiperiod_004837", "title": "Video. <em>Someone's Watching</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Blink</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 56.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Blink</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 56.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Blink. <em>Sight and Sound</em>, <em>4</em>(9), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

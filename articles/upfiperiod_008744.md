@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Quote of the month: Cecil B. Demille."
-title_html: "Rushes - Quote of the month: Cecil B. Demille."
+title: "Rushes. Quote of the month: Cecil B. Demille."
+title_html: "Rushes. Quote of the month: Cecil B. Demille."
 permalink: "/articles/upfiperiod_008744.html"
 objectid: "upfiperiod_008744"
 article_identifier: "UPFI-TCC-PER-00127.009"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 9
 issue_total: 104
-nearby: [{"id": "upfiperiod_008741", "title": "Rushes - Chris Marker.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008742", "title": "Rushes - Flatpack film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008743", "title": "Rushes - Anatomy of a movie: the lego movie.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008744", "title": "Rushes - Quote of the month: Cecil B. Demille.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_008745", "title": "Rushes - Chain reaction.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008746", "title": "Rushes - Fictional European states.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008747", "title": "Rushes - A Tale of two sisters.", "pages": "p. 11 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008743", "title": "Rushes - Anatomy of a movie: the lego movie."}
-next: {"id": "upfiperiod_008745", "title": "Rushes - Chain reaction."}
-citations: {"chicago": "“Rushes - Quote of the month: Cecil B. Demille,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 7.", "mla": "“Rushes - Quote of the month: Cecil B. Demille.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 7.", "apa": "(2014, Apr). Rushes - Quote of the month: Cecil B. Demille. <em>Sight and Sound</em>, <em>24</em>(4), 7."}
+nearby: [{"id": "upfiperiod_008741", "title": "Rushes. Chris Marker.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008742", "title": "Rushes. Flatpack film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008743", "title": "Rushes. Anatomy of a movie: the lego movie.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008744", "title": "Rushes. Quote of the month: Cecil B. Demille.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_008745", "title": "Rushes. Chain reaction.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008746", "title": "Rushes. Fictional European states.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008747", "title": "Rushes. A Tale of two sisters.", "pages": "p. 11 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008743", "title": "Rushes. Anatomy of a movie: the lego movie."}
+next: {"id": "upfiperiod_008745", "title": "Rushes. Chain reaction."}
+citations: {"chicago": "“Rushes. Quote of the month: Cecil B. Demille,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 7.", "mla": "“Rushes. Quote of the month: Cecil B. Demille.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 7.", "apa": "(2014, Apr). Rushes. Quote of the month: Cecil B. Demille. <em>Sight and Sound</em>, <em>24</em>(4), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

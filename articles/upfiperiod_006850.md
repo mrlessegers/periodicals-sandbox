@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Secret of Roan Inish."
-title_html: "Video - <em>The Secret of Roan Inish</em>."
+title: "Video. The Secret of Roan Inish."
+title_html: "Video. <em>The Secret of Roan Inish</em>."
 permalink: "/articles/upfiperiod_006850.html"
 objectid: "upfiperiod_006850"
 article_identifier: "UPFI-TCC-PER-00108.124"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 124
 issue_total: 133
-nearby: [{"id": "upfiperiod_006847", "title": "Video - <em>The Outsiders</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006848", "title": "Video - <em>Restoration</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006849", "title": "Video - <em>Secret Mission</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006850", "title": "Video - <em>The Secret of Roan Inish</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006851", "title": "Video - <em>The Servant</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006852", "title": "Video - <em>Shall We Dance</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006853", "title": "Video - <em>The Stars Look Down</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006849", "title": "Video - <em>Secret Mission</em>."}
-next: {"id": "upfiperiod_006851", "title": "Video - <em>The Servant</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Secret of Roan Inish</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Secret of Roan Inish</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - The Secret of Roan Inish. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
+nearby: [{"id": "upfiperiod_006847", "title": "Video. <em>The Outsiders</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006848", "title": "Video. <em>Restoration</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006849", "title": "Video. <em>Secret Mission</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006850", "title": "Video. <em>The Secret of Roan Inish</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006851", "title": "Video. <em>The Servant</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006852", "title": "Video. <em>Shall We Dance</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006853", "title": "Video. <em>The Stars Look Down</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006849", "title": "Video. <em>Secret Mission</em>."}
+next: {"id": "upfiperiod_006851", "title": "Video. <em>The Servant</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Secret of Roan Inish</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Secret of Roan Inish</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. The Secret of Roan Inish. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

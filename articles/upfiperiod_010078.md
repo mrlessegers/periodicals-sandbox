@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Alex Cox's 10,000 ways to die - Local flavor."
-title_html: "Opening shots - Alex Cox's 10,000 ways to die - Local flavor."
+title: "Opening shots. Alex Cox's 10,000 ways to die - Local flavor."
+title_html: "Opening shots. Alex Cox's 10,000 ways to die - Local flavor."
 permalink: "/articles/upfiperiod_010078.html"
 objectid: "upfiperiod_010078"
 article_identifier: "UPFI-TCC-PER-00151.008"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 8
 issue_total: 70
-nearby: [{"id": "upfiperiod_010075", "title": "Opening shots - Short ends.", "pages": "pp. 6-11 (6 p)", "here": false}, {"id": "upfiperiod_010076", "title": "Opening shots - Touch sensitive.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010077", "title": "Opening shots - Kick-off.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010078", "title": "Opening shots - Alex Cox's 10,000 ways to die - Local flavor.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010079", "title": "Opening shots - The last 10 films I've seen: William Friendkin.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010080", "title": "Opening shots - Group portrait.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010081", "title": "Opening shots - Ride lonesome.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010077", "title": "Opening shots - Kick-off."}
-next: {"id": "upfiperiod_010079", "title": "Opening shots - The last 10 films I've seen: William Friendkin."}
-citations: {"chicago": "“Opening shots - Alex Cox's 10,000 ways to die - Local flavor,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 8.", "mla": "“Opening shots - Alex Cox's 10,000 ways to die - Local flavor.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 8.", "apa": "(2012, July-Aug). Opening shots - Alex Cox's 10,000 ways to die - Local flavor. <em>Film Comment</em>, <em>48</em>(4), 8."}
+nearby: [{"id": "upfiperiod_010075", "title": "Opening shots. Short ends.", "pages": "pp. 6-11 (6 p)", "here": false}, {"id": "upfiperiod_010076", "title": "Opening shots. Touch sensitive.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010077", "title": "Opening shots. Kick-off.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010078", "title": "Opening shots. Alex Cox's 10,000 ways to die - Local flavor.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010079", "title": "Opening shots. The last 10 films I've seen: William Friendkin.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010080", "title": "Opening shots. Group portrait.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010081", "title": "Opening shots. Ride lonesome.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010077", "title": "Opening shots. Kick-off."}
+next: {"id": "upfiperiod_010079", "title": "Opening shots. The last 10 films I've seen: William Friendkin."}
+citations: {"chicago": "“Opening shots. Alex Cox's 10,000 ways to die - Local flavor,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 8.", "mla": "“Opening shots. Alex Cox's 10,000 ways to die - Local flavor.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 8.", "apa": "(2012, July-Aug). Opening shots. Alex Cox's 10,000 ways to die - Local flavor. <em>Film Comment</em>, <em>48</em>(4), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

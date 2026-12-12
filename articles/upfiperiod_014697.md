@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Samson and Delilah."
-title_html: "Software reviews - Samson and Delilah."
+title: "Software reviews. Samson and Delilah."
+title_html: "Software reviews. Samson and Delilah."
 permalink: "/articles/upfiperiod_014697.html"
 objectid: "upfiperiod_014697"
 article_identifier: "UPFI-TCC-PER-00177.029"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 29
 issue_total: 37
-nearby: [{"id": "upfiperiod_014694", "title": "Software reviews - The bridges on the river Kwai.", "pages": "pp. 125-127 (4 p)", "here": false}, {"id": "upfiperiod_014695", "title": "Software reviews - Remember the alamo.", "pages": "pp. 128-131 (4 p)", "here": false}, {"id": "upfiperiod_014696", "title": "Collector's corner.", "pages": "pp. 132-136 (5 p)", "here": false}, {"id": "upfiperiod_014697", "title": "Software reviews - Samson and Delilah.", "pages": "pp. 137-138 (2 p)", "here": true}, {"id": "upfiperiod_014698", "title": "Software reviews - The greatest show on Earth.", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014699", "title": "Software reviews - The ten commandments 35th anniversary collector's edition.", "pages": "pp. 140-144 (5 p)", "here": false}, {"id": "upfiperiod_014700", "title": "Software reviews - The buccaneer.", "pages": "pp. 144-146 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014694", "title": "Software reviews. The bridges on the river Kwai.", "pages": "pp. 125-127 (4 p)", "here": false}, {"id": "upfiperiod_014695", "title": "Software reviews. Remember the alamo.", "pages": "pp. 128-131 (4 p)", "here": false}, {"id": "upfiperiod_014696", "title": "Collector's corner.", "pages": "pp. 132-136 (5 p)", "here": false}, {"id": "upfiperiod_014697", "title": "Software reviews. Samson and Delilah.", "pages": "pp. 137-138 (2 p)", "here": true}, {"id": "upfiperiod_014698", "title": "Software reviews. The greatest show on Earth.", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014699", "title": "Software reviews. The ten commandments 35th anniversary collector's edition.", "pages": "pp. 140-144 (5 p)", "here": false}, {"id": "upfiperiod_014700", "title": "Software reviews. The buccaneer.", "pages": "pp. 144-146 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_014696", "title": "Collector's corner."}
-next: {"id": "upfiperiod_014698", "title": "Software reviews - The greatest show on Earth."}
-citations: {"chicago": "Steven Y. Mori, “Software reviews - Samson and Delilah,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 137–138.", "mla": "Mori, Steven Y.. “Software reviews - Samson and Delilah.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 137–138.", "apa": "Mori, S. Y. (1994, July). Software reviews - Samson and Delilah. <em>The Perfect Vision</em>, <em>6</em>(22), 137–138."}
+next: {"id": "upfiperiod_014698", "title": "Software reviews. The greatest show on Earth."}
+citations: {"chicago": "Steven Y. Mori, “Software reviews. Samson and Delilah,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 137–138.", "mla": "Mori, Steven Y.. “Software reviews. Samson and Delilah.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 137–138.", "apa": "Mori, S. Y. (1994, July). Software reviews. Samson and Delilah. <em>The Perfect Vision</em>, <em>6</em>(22), 137–138."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

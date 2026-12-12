@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Angel Baby."
-title_html: "Video - <em>Angel Baby</em>."
+title: "Video. Angel Baby."
+title_html: "Video. <em>Angel Baby</em>."
 permalink: "/articles/upfiperiod_006447.html"
 objectid: "upfiperiod_006447"
 article_identifier: "UPFI-TCC-PER-00105.055"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 55
 issue_total: 90
-nearby: [{"id": "upfiperiod_006444", "title": "Video - <em>Vampire in Brooklyn</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006445", "title": "Video - <em>Alien Within</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006446", "title": "Video - <em>American Yakuza 2 Back to back</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006447", "title": "Video - <em>Angel Baby</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006448", "title": "Video - <em>Darkman III: Die, Darkman, Die</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006449", "title": "Video - <em>The Dentist</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006450", "title": "Video - <em>Exit in Bold</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006446", "title": "Video - <em>American Yakuza 2 Back to back</em>."}
-next: {"id": "upfiperiod_006448", "title": "Video - <em>Darkman III: Die, Darkman, Die</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Angel Baby</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Angel Baby</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - Angel Baby. <em>Sight and Sound</em>, <em>7</em>(1), 60."}
+nearby: [{"id": "upfiperiod_006444", "title": "Video. <em>Vampire in Brooklyn</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006445", "title": "Video. <em>Alien Within</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006446", "title": "Video. <em>American Yakuza 2 Back to back</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006447", "title": "Video. <em>Angel Baby</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006448", "title": "Video. <em>Darkman III: Die, Darkman, Die</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006449", "title": "Video. <em>The Dentist</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006450", "title": "Video. <em>Exit in Bold</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006446", "title": "Video. <em>American Yakuza 2 Back to back</em>."}
+next: {"id": "upfiperiod_006448", "title": "Video. <em>Darkman III: Die, Darkman, Die</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Angel Baby</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Angel Baby</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. Angel Baby. <em>Sight and Sound</em>, <em>7</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Friends."
-title_html: "Video - <em>Friends</em>."
+title: "Video. Friends."
+title_html: "Video. <em>Friends</em>."
 permalink: "/articles/upfiperiod_004625.html"
 objectid: "upfiperiod_004625"
 article_identifier: "UPFI-TCC-PER-00089.054"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 54
 issue_total: 112
-nearby: [{"id": "upfiperiod_004622", "title": "Video - <em>The Killer (Diexue Shuang Xiong)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004623", "title": "Video - <em>Addams Family Values</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004624", "title": "Video - <em>Bodies, Rest, & Motion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004625", "title": "Video - <em>Friends</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004626", "title": "Video - <em>Guilty as Sin</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004627", "title": "Video - <em>Malice</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004628", "title": "Video - <em>The Meteor Man</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004624", "title": "Video - <em>Bodies, Rest, & Motion</em>."}
-next: {"id": "upfiperiod_004626", "title": "Video - <em>Guilty as Sin</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Friends</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Friends</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Friends. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
+nearby: [{"id": "upfiperiod_004622", "title": "Video. <em>The Killer (Diexue Shuang Xiong)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004623", "title": "Video. <em>Addams Family Values</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004624", "title": "Video. <em>Bodies, Rest, & Motion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004625", "title": "Video. <em>Friends</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004626", "title": "Video. <em>Guilty as Sin</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004627", "title": "Video. <em>Malice</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004628", "title": "Video. <em>The Meteor Man</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004624", "title": "Video. <em>Bodies, Rest, & Motion</em>."}
+next: {"id": "upfiperiod_004626", "title": "Video. <em>Guilty as Sin</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Friends</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Friends</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Friends. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

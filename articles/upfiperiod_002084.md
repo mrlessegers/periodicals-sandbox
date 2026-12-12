@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Sri."
-title_html: "On Screen - <em>Sri</em>."
+title: "On Screen. Sri."
+title_html: "On Screen. <em>Sri</em>."
 permalink: "/articles/upfiperiod_002084.html"
 objectid: "upfiperiod_002084"
 article_identifier: "UPFI-TCC-PER-00050.007"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 7
 issue_total: 38
-nearby: [{"id": "upfiperiod_002081", "title": "From Underground to Mainstream: <em>Seventeen Years.</em>", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002082", "title": "Soul in Flight: Bakhtiar Khudoinazarov.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_002083", "title": "On Screen - <em>Love Will Tear Us Apart (Tiang Shang Ren Jian)</em>.", "pages": "pp. 20-22 (3 p)", "here": false}, {"id": "upfiperiod_002084", "title": "On Screen - <em>Sri</em>.", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_002085", "title": "On Screen - <em>The Wind Will Carry Us (Baad Ma Ra Khahad Bord)</em>.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_002086", "title": "On Screen - <em>The Colour of Heaven (Rang-e Khoda)</em>.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_002087", "title": "On Screen - <em>Holy (Kadosh)</em>.", "pages": "pp. 26-27 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002083", "title": "On Screen - <em>Love Will Tear Us Apart (Tiang Shang Ren Jian)</em>."}
-next: {"id": "upfiperiod_002085", "title": "On Screen - <em>The Wind Will Carry Us (Baad Ma Ra Khahad Bord)</em>."}
-citations: {"chicago": "Rayya Makarim, “On Screen - <em>Sri</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 22–23.", "mla": "Makarim, Rayya. “On Screen - <em>Sri</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 22–23.", "apa": "Makarim, R. (1999, Winter). On Screen - Sri. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 22–23."}
+nearby: [{"id": "upfiperiod_002081", "title": "From Underground to Mainstream: <em>Seventeen Years.</em>", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002082", "title": "Soul in Flight: Bakhtiar Khudoinazarov.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_002083", "title": "On Screen. <em>Love Will Tear Us Apart (Tiang Shang Ren Jian)</em>.", "pages": "pp. 20-22 (3 p)", "here": false}, {"id": "upfiperiod_002084", "title": "On Screen. <em>Sri</em>.", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_002085", "title": "On Screen. <em>The Wind Will Carry Us (Baad Ma Ra Khahad Bord)</em>.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_002086", "title": "On Screen. <em>The Colour of Heaven (Rang-e Khoda)</em>.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_002087", "title": "On Screen. <em>Holy (Kadosh)</em>.", "pages": "pp. 26-27 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002083", "title": "On Screen. <em>Love Will Tear Us Apart (Tiang Shang Ren Jian)</em>."}
+next: {"id": "upfiperiod_002085", "title": "On Screen. <em>The Wind Will Carry Us (Baad Ma Ra Khahad Bord)</em>."}
+citations: {"chicago": "Rayya Makarim, “On Screen. <em>Sri</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 22–23.", "mla": "Makarim, Rayya. “On Screen. <em>Sri</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 22–23.", "apa": "Makarim, R. (1999, Winter). On Screen. Sri. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 22–23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

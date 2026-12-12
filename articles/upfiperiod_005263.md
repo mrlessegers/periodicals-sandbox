@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bad Lieutenant."
-title_html: "Video - Bad Lieutenant. "
+title: "Video. Bad Lieutenant."
+title_html: "Video. Bad Lieutenant."
 permalink: "/articles/upfiperiod_005263.html"
 objectid: "upfiperiod_005263"
 article_identifier: "UPFI-TCC-PER-00095.037"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 37
 issue_total: 89
-nearby: [{"id": "upfiperiod_005260", "title": "Reviews - Totally F***ed Up.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005261", "title": "Reviews - Welcome II the Terrordome.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005262", "title": "Reviews - Boy Meets Girl.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005263", "title": "Video - Bad Lieutenant. ", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005264", "title": "Video - The Return of Jafar. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005265", "title": "Video - London. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005266", "title": "Video - Public Access. ", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005262", "title": "Reviews - Boy Meets Girl."}
-next: {"id": "upfiperiod_005264", "title": "Video - The Return of Jafar. "}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Bad Lieutenant,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - Bad Lieutenant.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Bad Lieutenant. <em>Sight and Sound</em>, <em>5</em>(2), 58."}
+nearby: [{"id": "upfiperiod_005260", "title": "Reviews. Totally F***ed Up.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005261", "title": "Reviews. Welcome II the Terrordome.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005262", "title": "Reviews. Boy Meets Girl.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005263", "title": "Video. Bad Lieutenant.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005264", "title": "Video. The Return of Jafar.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005265", "title": "Video. London.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005266", "title": "Video. Public Access.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005262", "title": "Reviews. Boy Meets Girl."}
+next: {"id": "upfiperiod_005264", "title": "Video. The Return of Jafar."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Bad Lieutenant,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. Bad Lieutenant.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Bad Lieutenant. <em>Sight and Sound</em>, <em>5</em>(2), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

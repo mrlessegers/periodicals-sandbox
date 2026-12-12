@@ -26,7 +26,7 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 41
-nearby: [{"id": "upfiperiod_000986", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000987", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_000988", "title": "Hollywood Gothic - Contact.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000989", "title": "Hollywood Gothic - Loving the Dead.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000986", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000987", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_000988", "title": "Hollywood Gothic. Contact.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000989", "title": "Hollywood Gothic. Loving the Dead.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000987", "title": "Release Schedule."}
 citations: {"chicago": "Steve Biodrowski, “Editorial,” <em>Cinefantastique</em> 28, no. 10 (Apr 1997): 3.", "mla": "Biodrowski, Steve. “Editorial.” <em>Cinefantastique</em>, vol. 28, no. 10, Apr 1997, p. 3.", "apa": "Biodrowski, S. (1997, Apr). Editorial. <em>Cinefantastique</em>, <em>28</em>(10), 3."}

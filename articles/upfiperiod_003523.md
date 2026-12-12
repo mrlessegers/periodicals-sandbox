@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Samantha."
-title_html: "Video - <em>Samantha</em>."
+title: "Video. Samantha."
+title_html: "Video. <em>Samantha</em>."
 permalink: "/articles/upfiperiod_003523.html"
 objectid: "upfiperiod_003523"
 article_identifier: "UPFI-TCC-PER-00080.075"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 75
 issue_total: 94
-nearby: [{"id": "upfiperiod_003520", "title": "Video - <em>Project Shadowchaser</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003521", "title": "Video - <em>Pyrates</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003522", "title": "Video - <em>Rompoer Stomper</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003523", "title": "Video - <em>Samantha</em>.", "pages": "p. 61 (2 p)", "here": true}, {"id": "upfiperiod_003524", "title": "Video - <em>The Arsenal Stadium Mystery</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_003525", "title": "Video - <em>The Ballad of the Sad Cafe</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003526", "title": "Video - <em>Boys Will Be Boys</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003522", "title": "Video - <em>Rompoer Stomper</em>."}
-next: {"id": "upfiperiod_003524", "title": "Video - <em>The Arsenal Stadium Mystery</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Samantha</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 61.", "mla": "Kermode, Mark. “Video - <em>Samantha</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 61.", "apa": "Kermode, M. (1993, Feb). Video - Samantha. <em>Sight and Sound</em>, <em>3</em>(2), 61."}
+nearby: [{"id": "upfiperiod_003520", "title": "Video. <em>Project Shadowchaser</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003521", "title": "Video. <em>Pyrates</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003522", "title": "Video. <em>Rompoer Stomper</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003523", "title": "Video. <em>Samantha</em>.", "pages": "p. 61 (2 p)", "here": true}, {"id": "upfiperiod_003524", "title": "Video. <em>The Arsenal Stadium Mystery</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_003525", "title": "Video. <em>The Ballad of the Sad Cafe</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003526", "title": "Video. <em>Boys Will Be Boys</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003522", "title": "Video. <em>Rompoer Stomper</em>."}
+next: {"id": "upfiperiod_003524", "title": "Video. <em>The Arsenal Stadium Mystery</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Samantha</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 61.", "mla": "Kermode, Mark. “Video. <em>Samantha</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 61.", "apa": "Kermode, M. (1993, Feb). Video. Samantha. <em>Sight and Sound</em>, <em>3</em>(2), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

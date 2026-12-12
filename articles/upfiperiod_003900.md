@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Mr. Baseball."
-title_html: "Video - <em>Mr. Baseball</em>."
+title: "Video. Mr. Baseball."
+title_html: "Video. <em>Mr. Baseball</em>."
 permalink: "/articles/upfiperiod_003900.html"
 objectid: "upfiperiod_003900"
 article_identifier: "UPFI-TCC-PER-00083.066"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 66
 issue_total: 143
-nearby: [{"id": "upfiperiod_003897", "title": "Video - <em>In Too Deep</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003898", "title": "Video - <em>Leprechaun</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003899", "title": "Video - <em>Love Field</em>.", "pages": "pp. 59-60  (2 p)", "here": false}, {"id": "upfiperiod_003900", "title": "Video - <em>Mr. Baseball</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003901", "title": "Video - <em>The Outfit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003902", "title": "Video - <em>The Philadelpia Experiment 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003903", "title": "Video - <em>The Prisoner</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003899", "title": "Video - <em>Love Field</em>."}
-next: {"id": "upfiperiod_003901", "title": "Video - <em>The Outfit</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Mr. Baseball</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Kermode, Mark. “Video - <em>Mr. Baseball</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Kermode, M. (1993, Dec). Video - Mr. Baseball. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
+nearby: [{"id": "upfiperiod_003897", "title": "Video. <em>In Too Deep</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003898", "title": "Video. <em>Leprechaun</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003899", "title": "Video. <em>Love Field</em>.", "pages": "pp. 59-60  (2 p)", "here": false}, {"id": "upfiperiod_003900", "title": "Video. <em>Mr. Baseball</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003901", "title": "Video. <em>The Outfit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003902", "title": "Video. <em>The Philadelpia Experiment 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003903", "title": "Video. <em>The Prisoner</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003899", "title": "Video. <em>Love Field</em>."}
+next: {"id": "upfiperiod_003901", "title": "Video. <em>The Outfit</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Mr. Baseball</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Kermode, Mark. “Video. <em>Mr. Baseball</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Kermode, M. (1993, Dec). Video. Mr. Baseball. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

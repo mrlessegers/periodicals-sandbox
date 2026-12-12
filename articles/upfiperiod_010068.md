@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In brief - Camera historica: the century in cinema."
-title_html: "In brief - Camera historica: the century in cinema."
+title: "In brief. Camera historica: the century in cinema."
+title_html: "In brief. Camera historica: the century in cinema."
 permalink: "/articles/upfiperiod_010068.html"
 objectid: "upfiperiod_010068"
 article_identifier: "UPFI-TCC-PER-00150.068"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 68
 issue_total: 69
-nearby: [{"id": "upfiperiod_010065", "title": "Readings - Theoretical ecstasy: a leading French film thinker contemplates the transformation of the moving image.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010066", "title": "In brief - When Magoo flew: the rise and fall of animation studio UPA.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010067", "title": "In brief - Full service: my adventure in Hollywood and the secret sex lives of the stars.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010068", "title": "In brief - Camera historica: the century in cinema.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010069", "title": "Closing shots - The Film Society of Lincoln Center special events.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_010067", "title": "In brief - Full service: my adventure in Hollywood and the secret sex lives of the stars."}
-next: {"id": "upfiperiod_010069", "title": "Closing shots - The Film Society of Lincoln Center special events."}
-citations: {"chicago": "Jonathan Robbins, “In brief - Camera historica: the century in cinema,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 79.", "mla": "Robbins, Jonathan. “In brief - Camera historica: the century in cinema.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 79.", "apa": "Robbins, J. (2012, May-June). In brief - Camera historica: the century in cinema. <em>Film Comment</em>, <em>47</em>(3), 79."}
+nearby: [{"id": "upfiperiod_010065", "title": "Readings. Theoretical ecstasy: a leading French film thinker contemplates the transformation of the moving image.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010066", "title": "In brief. When Magoo flew: the rise and fall of animation studio UPA.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010067", "title": "In brief. Full service: my adventure in Hollywood and the secret sex lives of the stars.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010068", "title": "In brief. Camera historica: the century in cinema.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010069", "title": "Closing shots. The Film Society of Lincoln Center special events.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_010067", "title": "In brief. Full service: my adventure in Hollywood and the secret sex lives of the stars."}
+next: {"id": "upfiperiod_010069", "title": "Closing shots. The Film Society of Lincoln Center special events."}
+citations: {"chicago": "Jonathan Robbins, “In brief. Camera historica: the century in cinema,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 79.", "mla": "Robbins, Jonathan. “In brief. Camera historica: the century in cinema.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 79.", "apa": "Robbins, J. (2012, May-June). In brief. Camera historica: the century in cinema. <em>Film Comment</em>, <em>47</em>(3), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

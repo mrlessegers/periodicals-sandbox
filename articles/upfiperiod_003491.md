@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Sarafina!."
-title_html: "Reviews - <em>Sarafina!</em>."
+title: "Reviews. Sarafina!."
+title_html: "Reviews. <em>Sarafina!</em>."
 permalink: "/articles/upfiperiod_003491.html"
 objectid: "upfiperiod_003491"
 article_identifier: "UPFI-TCC-PER-00080.043"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 43
 issue_total: 94
-nearby: [{"id": "upfiperiod_003488", "title": "Reviews - <em>Olivier Olivier</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003489", "title": "Reviews - <em>The Public Eye</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003490", "title": "Reviews - <em>A River Runs Through It</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003491", "title": "Reviews - <em>Sarafina!</em>.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_003492", "title": "Reviews - <em>Schtonk!</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_003493", "title": "Reviews - <em>Singles</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_003494", "title": "Reviews - <em>Traces of Red</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003490", "title": "Reviews - <em>A River Runs Through It</em>."}
-next: {"id": "upfiperiod_003492", "title": "Reviews - <em>Schtonk!</em>."}
-citations: {"chicago": "Verina Glaessner, “Reviews - <em>Sarafina!</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 56–57.", "mla": "Glaessner, Verina. “Reviews - <em>Sarafina!</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 56–57.", "apa": "Glaessner, V. (1993, Feb). Reviews - Sarafina!. <em>Sight and Sound</em>, <em>3</em>(2), 56–57."}
+nearby: [{"id": "upfiperiod_003488", "title": "Reviews. <em>Olivier Olivier</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003489", "title": "Reviews. <em>The Public Eye</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003490", "title": "Reviews. <em>A River Runs Through It</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003491", "title": "Reviews. <em>Sarafina!</em>.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_003492", "title": "Reviews. <em>Schtonk!</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_003493", "title": "Reviews. <em>Singles</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_003494", "title": "Reviews. <em>Traces of Red</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003490", "title": "Reviews. <em>A River Runs Through It</em>."}
+next: {"id": "upfiperiod_003492", "title": "Reviews. <em>Schtonk!</em>."}
+citations: {"chicago": "Verina Glaessner, “Reviews. <em>Sarafina!</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 56–57.", "mla": "Glaessner, Verina. “Reviews. <em>Sarafina!</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 56–57.", "apa": "Glaessner, V. (1993, Feb). Reviews. Sarafina!. <em>Sight and Sound</em>, <em>3</em>(2), 56–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

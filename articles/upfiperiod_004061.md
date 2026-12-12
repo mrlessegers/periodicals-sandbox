@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Cool As Ice."
-title_html: "Video  - <em>Cool As Ice</em>."
+title: "Video . Cool As Ice."
+title_html: "Video . <em>Cool As Ice</em>."
 permalink: "/articles/upfiperiod_004061.html"
 objectid: "upfiperiod_004061"
 article_identifier: "UPFI-TCC-PER-00084.083"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 83
 issue_total: 123
-nearby: [{"id": "upfiperiod_004058", "title": "Video  - <em>Blue</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004059", "title": "Video  - <em>Brain Donors</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004060", "title": "Video  - <em>Bram Stoker's Dracula</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004061", "title": "Video  - <em>Cool As Ice</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004062", "title": "Video  - <em>Cool World</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004063", "title": "Video  - <em>Doctor Petiot</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004064", "title": "Video  - <em>Don Giovanni</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004060", "title": "Video  - <em>Bram Stoker's Dracula</em>."}
-next: {"id": "upfiperiod_004062", "title": "Video  - <em>Cool World</em>."}
-citations: {"chicago": "Peter Dean, “Video  - <em>Cool As Ice</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video  - <em>Cool As Ice</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video  - Cool As Ice. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
+nearby: [{"id": "upfiperiod_004058", "title": "Video . <em>Blue</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004059", "title": "Video . <em>Brain Donors</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004060", "title": "Video . <em>Bram Stoker's Dracula</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004061", "title": "Video . <em>Cool As Ice</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004062", "title": "Video . <em>Cool World</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004063", "title": "Video . <em>Doctor Petiot</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004064", "title": "Video . <em>Don Giovanni</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004060", "title": "Video . <em>Bram Stoker's Dracula</em>."}
+next: {"id": "upfiperiod_004062", "title": "Video . <em>Cool World</em>."}
+citations: {"chicago": "Peter Dean, “Video . <em>Cool As Ice</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video . <em>Cool As Ice</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video . Cool As Ice. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

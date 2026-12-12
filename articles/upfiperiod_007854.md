@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Bent."
-title_html: "Reviews - Bent."
+title: "Reviews. Bent."
+title_html: "Reviews. Bent."
 permalink: "/articles/upfiperiod_007854.html"
 objectid: "upfiperiod_007854"
 article_identifier: "UPFI-TCC-PER-00118.040"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 40
 issue_total: 119
-nearby: [{"id": "upfiperiod_007851", "title": "Reviews - Un air de famille.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007852", "title": "Reviews - Amistad.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007853", "title": "Reviews - As good as it gets.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007854", "title": "Reviews - Bent.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007855", "title": "Reviews - The blackout.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007856", "title": "Reviews - The boxer.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007857", "title": "Reviews - Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007853", "title": "Reviews - As good as it gets."}
-next: {"id": "upfiperiod_007855", "title": "Reviews - The blackout."}
-citations: {"chicago": "Nick Kimberley, “Reviews - Bent,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 39–40.", "mla": "Kimberley, Nick. “Reviews - Bent.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 39–40.", "apa": "Kimberley, N. (1998, Mar). Reviews - Bent. <em>Sight and Sound</em>, <em>8</em>(3), 39–40."}
+nearby: [{"id": "upfiperiod_007851", "title": "Reviews. Un air de famille.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007852", "title": "Reviews. Amistad.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007853", "title": "Reviews. As good as it gets.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007854", "title": "Reviews. Bent.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007855", "title": "Reviews. The blackout.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007856", "title": "Reviews. The boxer.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007857", "title": "Reviews. Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007853", "title": "Reviews. As good as it gets."}
+next: {"id": "upfiperiod_007855", "title": "Reviews. The blackout."}
+citations: {"chicago": "Nick Kimberley, “Reviews. Bent,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 39–40.", "mla": "Kimberley, Nick. “Reviews. Bent.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 39–40.", "apa": "Kimberley, N. (1998, Mar). Reviews. Bent. <em>Sight and Sound</em>, <em>8</em>(3), 39–40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

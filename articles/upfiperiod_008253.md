@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Split personalities."
-title_html: "Festivals - Split personalities."
+title: "Festivals. Split personalities."
+title_html: "Festivals. Split personalities."
 permalink: "/articles/upfiperiod_008253.html"
 objectid: "upfiperiod_008253"
 article_identifier: "UPFI-TCC-PER-00122.009"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 9
 issue_total: 99
-nearby: [{"id": "upfiperiod_008250", "title": "Rushes - Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008252", "title": "Festivals - Bhaji on the fjord.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008253", "title": "Festivals - Split personalities.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_008254", "title": "Festivals - Silent nights.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008255", "title": "Festivals - Made in Britain.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008256", "title": "Interface - The producers.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008252", "title": "Festivals - Bhaji on the fjord."}
-next: {"id": "upfiperiod_008254", "title": "Festivals - Silent nights."}
-citations: {"chicago": "Nick James, “Festivals - Split personalities,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 8.", "mla": "James, Nick. “Festivals - Split personalities.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 8.", "apa": "James, N. (2000, Dec). Festivals - Split personalities. <em>Sight and Sound</em>, <em>10</em>(12), 8."}
+nearby: [{"id": "upfiperiod_008250", "title": "Rushes. Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008252", "title": "Festivals. Bhaji on the fjord.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008253", "title": "Festivals. Split personalities.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_008254", "title": "Festivals. Silent nights.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008255", "title": "Festivals. Made in Britain.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008256", "title": "Interface. The producers.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008252", "title": "Festivals. Bhaji on the fjord."}
+next: {"id": "upfiperiod_008254", "title": "Festivals. Silent nights."}
+citations: {"chicago": "Nick James, “Festivals. Split personalities,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 8.", "mla": "James, Nick. “Festivals. Split personalities.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 8.", "apa": "James, N. (2000, Dec). Festivals. Split personalities. <em>Sight and Sound</em>, <em>10</em>(12), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

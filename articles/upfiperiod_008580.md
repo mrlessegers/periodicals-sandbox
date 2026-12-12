@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - A common thread."
-title_html: "Reviews - A common thread."
+title: "Reviews. A common thread."
+title_html: "Reviews. A common thread."
 permalink: "/articles/upfiperiod_008580.html"
 objectid: "upfiperiod_008580"
 article_identifier: "UPFI-TCC-PER-00125.032"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 32
 issue_total: 91
-nearby: [{"id": "upfiperiod_008577", "title": "Reviews - Cafe lumiere.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008578", "title": "Reviews - The cat returns.", "pages": "pp. 46 & 48 (2 p)", "here": false}, {"id": "upfiperiod_008579", "title": "Reviews - Clifford's really big movie.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_008580", "title": "Reviews - A common thread.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_008581", "title": "Reviews - Duma.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008582", "title": "Reviews - Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews - Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008579", "title": "Reviews - Clifford's really big movie."}
-next: {"id": "upfiperiod_008581", "title": "Reviews - Duma."}
-citations: {"chicago": "Sue Harris, “Reviews - A common thread,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 49–50.", "mla": "Harris, Sue. “Reviews - A common thread.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 49–50.", "apa": "Harris, S. (2005, June). Reviews - A common thread. <em>Sight and Sound</em>, <em>15</em>(6), 49–50."}
+nearby: [{"id": "upfiperiod_008577", "title": "Reviews. Cafe lumiere.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008578", "title": "Reviews. The cat returns.", "pages": "pp. 46 & 48 (2 p)", "here": false}, {"id": "upfiperiod_008579", "title": "Reviews. Clifford's really big movie.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_008580", "title": "Reviews. A common thread.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_008581", "title": "Reviews. Duma.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008582", "title": "Reviews. Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews. Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008579", "title": "Reviews. Clifford's really big movie."}
+next: {"id": "upfiperiod_008581", "title": "Reviews. Duma."}
+citations: {"chicago": "Sue Harris, “Reviews. A common thread,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 49–50.", "mla": "Harris, Sue. “Reviews. A common thread.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 49–50.", "apa": "Harris, S. (2005, June). Reviews. A common thread. <em>Sight and Sound</em>, <em>15</em>(6), 49–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

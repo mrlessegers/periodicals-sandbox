@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - Further thoughts: the McIntosh home THX audio system."
-title_html: "Hardware reviews - Further thoughts: the McIntosh home THX audio system."
+title: "Hardware reviews. Further thoughts: the McIntosh home THX audio system."
+title_html: "Hardware reviews. Further thoughts: the McIntosh home THX audio system."
 permalink: "/articles/upfiperiod_014725.html"
 objectid: "upfiperiod_014725"
 article_identifier: "UPFI-TCC-PER-00178.020"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 20
 issue_total: 36
-nearby: [{"id": "upfiperiod_014722", "title": "Hardware reviews - Further thoughts: the CLD-97 laserdisc player.", "pages": "pp. 89-91 (3 p)", "here": false}, {"id": "upfiperiod_014723", "title": "Hardware reviews - Dolby AC-3 - more channels, fewer bits.", "pages": "pp. 92-99 (8 p)", "here": false}, {"id": "upfiperiod_014724", "title": "Hardware reviews - The energy reference home theater system leaving competitors in the dust.", "pages": "pp. 100-102 (3 p)", "here": false}, {"id": "upfiperiod_014725", "title": "Hardware reviews - Further thoughts: the McIntosh home THX audio system.", "pages": "pp. 103-104 (2 p)", "here": true}, {"id": "upfiperiod_014726", "title": "Hardware reviews - Laserdiscs & laserdisc players.", "pages": "pp. 105-113 (9 p)", "here": false}, {"id": "upfiperiod_014727", "title": "Software reviews - David Lynch.", "pages": "pp. 114-119 (6 p)", "here": false}, {"id": "upfiperiod_014728", "title": "Software reviews - Blade runner the director's cut that nearly wasn't.", "pages": "pp. 120-125 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_014724", "title": "Hardware reviews - The energy reference home theater system leaving competitors in the dust."}
-next: {"id": "upfiperiod_014726", "title": "Hardware reviews - Laserdiscs & laserdisc players."}
-citations: {"chicago": "John W. Cooledge, “Hardware reviews - Further thoughts: the McIntosh home THX audio system,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 103–104.", "mla": "Cooledge, John W.. “Hardware reviews - Further thoughts: the McIntosh home THX audio system.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 103–104.", "apa": "Cooledge, J. W. (1994, Oct). Hardware reviews - Further thoughts: the McIntosh home THX audio system. <em>The Perfect Vision</em>, <em>6</em>(23), 103–104."}
+nearby: [{"id": "upfiperiod_014722", "title": "Hardware reviews. Further thoughts: the CLD-97 laserdisc player.", "pages": "pp. 89-91 (3 p)", "here": false}, {"id": "upfiperiod_014723", "title": "Hardware reviews. Dolby AC-3 - more channels, fewer bits.", "pages": "pp. 92-99 (8 p)", "here": false}, {"id": "upfiperiod_014724", "title": "Hardware reviews. The energy reference home theater system leaving competitors in the dust.", "pages": "pp. 100-102 (3 p)", "here": false}, {"id": "upfiperiod_014725", "title": "Hardware reviews. Further thoughts: the McIntosh home THX audio system.", "pages": "pp. 103-104 (2 p)", "here": true}, {"id": "upfiperiod_014726", "title": "Hardware reviews. Laserdiscs & laserdisc players.", "pages": "pp. 105-113 (9 p)", "here": false}, {"id": "upfiperiod_014727", "title": "Software reviews. David Lynch.", "pages": "pp. 114-119 (6 p)", "here": false}, {"id": "upfiperiod_014728", "title": "Software reviews. Blade runner the director's cut that nearly wasn't.", "pages": "pp. 120-125 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_014724", "title": "Hardware reviews. The energy reference home theater system leaving competitors in the dust."}
+next: {"id": "upfiperiod_014726", "title": "Hardware reviews. Laserdiscs & laserdisc players."}
+citations: {"chicago": "John W. Cooledge, “Hardware reviews. Further thoughts: the McIntosh home THX audio system,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 103–104.", "mla": "Cooledge, John W.. “Hardware reviews. Further thoughts: the McIntosh home THX audio system.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 103–104.", "apa": "Cooledge, J. W. (1994, Oct). Hardware reviews. Further thoughts: the McIntosh home THX audio system. <em>The Perfect Vision</em>, <em>6</em>(23), 103–104."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

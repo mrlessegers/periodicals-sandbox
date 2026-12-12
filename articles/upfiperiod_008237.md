@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The pawnbroker."
-title_html: "Video - The pawnbroker."
+title: "Video. The pawnbroker."
+title_html: "Video. The pawnbroker."
 permalink: "/articles/upfiperiod_008237.html"
 objectid: "upfiperiod_008237"
 article_identifier: "UPFI-TCC-PER-00121.099"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 99
 issue_total: 105
-nearby: [{"id": "upfiperiod_008234", "title": "Video - Mrs Brown.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008235", "title": "Video - Mr. & Mrs. Smith.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008236", "title": "Video - Out of the past/UK build my gallows high.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008237", "title": "Video - The pawnbroker.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008238", "title": "Video - The quest.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008239", "title": "Video - Select hotel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008240", "title": "Video - 2 or 3 things I know about her.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008236", "title": "Video - Out of the past/UK build my gallows high."}
-next: {"id": "upfiperiod_008238", "title": "Video - The quest."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The pawnbroker,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The pawnbroker.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - The pawnbroker. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
+nearby: [{"id": "upfiperiod_008234", "title": "Video. Mrs Brown.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008235", "title": "Video. Mr. & Mrs. Smith.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008236", "title": "Video. Out of the past/UK build my gallows high.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008237", "title": "Video. The pawnbroker.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008238", "title": "Video. The quest.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008239", "title": "Video. Select hotel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008240", "title": "Video. 2 or 3 things I know about her.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008236", "title": "Video. Out of the past/UK build my gallows high."}
+next: {"id": "upfiperiod_008238", "title": "Video. The quest."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The pawnbroker,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The pawnbroker.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. The pawnbroker. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

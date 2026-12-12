@@ -26,7 +26,7 @@ issue_year: "1998"
 link_external: ""
 position: 58
 issue_total: 59
-nearby: [{"id": "upfiperiod_001256", "title": "The Watcher - Sc-Fi TV -- Boom or Bust?", "pages": "p. 122 (1 p)", "here": false}, {"id": "upfiperiod_001257", "title": "<em>Gargantua</em>", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_001258", "title": "<em>Nick Fury</em>", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_001259", "title": "Borderland - Two Helens!", "pages": "p. 123 (1 p)", "here": true}, {"id": "upfiperiod_001260", "title": "Resurrections: \"Nosferatu.\"", "pages": "p. 126 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001256", "title": "The Watcher. Sc-Fi TV -- Boom or Bust?", "pages": "p. 122 (1 p)", "here": false}, {"id": "upfiperiod_001257", "title": "<em>Gargantua</em>", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_001258", "title": "<em>Nick Fury</em>", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_001259", "title": "Borderland - Two Helens!", "pages": "p. 123 (1 p)", "here": true}, {"id": "upfiperiod_001260", "title": "Resurrections: \"Nosferatu.\"", "pages": "p. 126 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001258", "title": "<em>Nick Fury</em>"}
 next: {"id": "upfiperiod_001260", "title": "Resurrections: \"Nosferatu.\""}
 citations: {"chicago": "Anthony P. Montesano, “Borderland - Two Helens!,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 123.", "mla": "Montesano, Anthony P.. “Borderland - Two Helens!.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 123.", "apa": "Montesano, A. P. (1998, Oct). Borderland - Two Helens!. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 123."}

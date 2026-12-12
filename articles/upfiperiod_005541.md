@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Lana: The Life and Loves of Lana Turner."
-title_html: "Books - Lana: The Life and Loves of Lana Turner."
+title: "Books. Lana: The Life and Loves of Lana Turner."
+title_html: "Books. Lana: The Life and Loves of Lana Turner."
 permalink: "/articles/upfiperiod_005541.html"
 objectid: "upfiperiod_005541"
 article_identifier: "UPFI-TCC-PER-00098.019"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 19
 issue_total: 147
-nearby: [{"id": "upfiperiod_005538", "title": "Books - Michael Redgrave: My Father.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005539", "title": "Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005540", "title": "Books - Orson Welles: The Road to Xanadu.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005541", "title": "Books - Lana: The Life and Loves of Lana Turner.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_005542", "title": "Books - River Pheonix: The Biography.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005543", "title": "Books - Sid James.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005544", "title": "Books - Celluloid Ivy: Higher Education in the Movies, 1960-1990.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005540", "title": "Books - Orson Welles: The Road to Xanadu."}
-next: {"id": "upfiperiod_005542", "title": "Books - River Pheonix: The Biography."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Lana: The Life and Loves of Lana Turner,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 32.", "mla": "Christie, Ian, et al. “Books - Lana: The Life and Loves of Lana Turner.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 32.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Lana: The Life and Loves of Lana Turner. <em>Sight and Sound</em>, <em>5</em>(8), 32."}
+nearby: [{"id": "upfiperiod_005538", "title": "Books. Michael Redgrave: My Father.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005539", "title": "Books. Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005540", "title": "Books. Orson Welles: The Road to Xanadu.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005541", "title": "Books. Lana: The Life and Loves of Lana Turner.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_005542", "title": "Books. River Pheonix: The Biography.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005543", "title": "Books. Sid James.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005544", "title": "Books. Celluloid Ivy: Higher Education in the Movies, 1960-1990.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005540", "title": "Books. Orson Welles: The Road to Xanadu."}
+next: {"id": "upfiperiod_005542", "title": "Books. River Pheonix: The Biography."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Lana: The Life and Loves of Lana Turner,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 32.", "mla": "Christie, Ian, et al. “Books. Lana: The Life and Loves of Lana Turner.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 32.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Lana: The Life and Loves of Lana Turner. <em>Sight and Sound</em>, <em>5</em>(8), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

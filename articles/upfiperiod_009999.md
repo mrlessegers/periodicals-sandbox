@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Closing shots - The Film Society of Lincoln Center special events."
-title_html: "Closing shots - The Film Society of Lincoln Center special events."
+title: "Closing shots. The Film Society of Lincoln Center special events."
+title_html: "Closing shots. The Film Society of Lincoln Center special events."
 permalink: "/articles/upfiperiod_009999.html"
 objectid: "upfiperiod_009999"
 article_identifier: "UPFI-TCC-PER-00149.066"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 66
 issue_total: 66
-nearby: [{"id": "upfiperiod_009996", "title": "Readings - Collateral damage: Just what exactly did the exalted critical Pauline Kael lose at the movies?", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009997", "title": "In brief - Believing is seeing (observations on the mysteries of photography).", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009998", "title": "In brief - Monsters in the movies: 100 years of cinematic nightmares.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009999", "title": "Closing shots - The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_009998", "title": "In brief - Monsters in the movies: 100 years of cinematic nightmares."}
+nearby: [{"id": "upfiperiod_009996", "title": "Readings. Collateral damage: Just what exactly did the exalted critical Pauline Kael lose at the movies?", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009997", "title": "In brief. Believing is seeing (observations on the mysteries of photography).", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009998", "title": "In brief. Monsters in the movies: 100 years of cinematic nightmares.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009999", "title": "Closing shots. The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_009998", "title": "In brief. Monsters in the movies: 100 years of cinematic nightmares."}
 next: null
-citations: {"chicago": "“Closing shots - The Film Society of Lincoln Center special events,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 80.", "mla": "“Closing shots - The Film Society of Lincoln Center special events.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 80.", "apa": "(2011, Nov-Dec). Closing shots - The Film Society of Lincoln Center special events. <em>Film Comment</em>, <em>47</em>(6), 80."}
+citations: {"chicago": "“Closing shots. The Film Society of Lincoln Center special events,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 80.", "mla": "“Closing shots. The Film Society of Lincoln Center special events.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 80.", "apa": "(2011, Nov-Dec). Closing shots. The Film Society of Lincoln Center special events. <em>Film Comment</em>, <em>47</em>(6), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

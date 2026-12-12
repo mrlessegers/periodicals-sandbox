@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - The Male of the Species."
-title_html: "Hollywood Gothic - The Male of the Species."
+title: "Hollywood Gothic. The Male of the Species."
+title_html: "Hollywood Gothic. The Male of the Species."
 permalink: "/articles/upfiperiod_001087.html"
 objectid: "upfiperiod_001087"
 article_identifier: "UPFI-TCC-PER-00025.003"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 3
 issue_total: 36
-nearby: [{"id": "upfiperiod_001085", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001086", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001087", "title": "Hollywood Gothic - The Male of the Species.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001088", "title": "Fantasia 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001089", "title": "Boss Busted!", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001090", "title": "The Phantom II.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001085", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001086", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001087", "title": "Hollywood Gothic. The Male of the Species.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001088", "title": "Fantasia 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001089", "title": "Boss Busted!", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001090", "title": "The Phantom II.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001086", "title": "Release Schedule."}
 next: {"id": "upfiperiod_001088", "title": "Fantasia 2000."}
-citations: {"chicago": "Dan Scapperotti, “Hollywood Gothic - The Male of the Species,” <em>Cinefantastique</em> 29, no. 9 (Jan 1998): 5.", "mla": "Scapperotti, Dan. “Hollywood Gothic - The Male of the Species.” <em>Cinefantastique</em>, vol. 29, no. 9, Jan 1998, p. 5.", "apa": "Scapperotti, D. (1998, Jan). Hollywood Gothic - The Male of the Species. <em>Cinefantastique</em>, <em>29</em>(9), 5."}
+citations: {"chicago": "Dan Scapperotti, “Hollywood Gothic. The Male of the Species,” <em>Cinefantastique</em> 29, no. 9 (Jan 1998): 5.", "mla": "Scapperotti, Dan. “Hollywood Gothic. The Male of the Species.” <em>Cinefantastique</em>, vol. 29, no. 9, Jan 1998, p. 5.", "apa": "Scapperotti, D. (1998, Jan). Hollywood Gothic. The Male of the Species. <em>Cinefantastique</em>, <em>29</em>(9), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

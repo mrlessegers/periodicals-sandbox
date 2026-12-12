@@ -26,9 +26,9 @@ issue_year: "1999"
 link_external: ""
 position: 42
 issue_total: 43
-nearby: [{"id": "upfiperiod_001469", "title": "<em>Futuresport</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_001470", "title": "<em>National Lampoon's Men in White</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_001471", "title": "Bibliofile - Hair-raising, Hellish, Humorous.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_001472", "title": "Resurrections - Universal Horror.", "pages": "pp. 56, 62 (2 p)", "here": true}, {"id": "upfiperiod_001473", "title": "The Watcher - Deja Vu.", "pages": "pp. 60, 61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001471", "title": "Bibliofile - Hair-raising, Hellish, Humorous."}
-next: {"id": "upfiperiod_001473", "title": "The Watcher - Deja Vu."}
+nearby: [{"id": "upfiperiod_001469", "title": "<em>Futuresport</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_001470", "title": "<em>National Lampoon's Men in White</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_001471", "title": "Bibliofile. Hair-raising, Hellish, Humorous.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_001472", "title": "Resurrections - Universal Horror.", "pages": "pp. 56, 62 (2 p)", "here": true}, {"id": "upfiperiod_001473", "title": "The Watcher. Deja Vu.", "pages": "pp. 60, 61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001471", "title": "Bibliofile. Hair-raising, Hellish, Humorous."}
+next: {"id": "upfiperiod_001473", "title": "The Watcher. Deja Vu."}
 citations: {"chicago": "Steve Biodrowski, “Resurrections - Universal Horror,” <em>Cinefantastique</em> 31, no. 4 (Apr 1999): 56, 62.", "mla": "Biodrowski, Steve. “Resurrections - Universal Horror.” <em>Cinefantastique</em>, vol. 31, no. 4, Apr 1999, p. 56, 62.", "apa": "Biodrowski, S. (1999, Apr). Resurrections - Universal Horror. <em>Cinefantastique</em>, <em>31</em>(4), 56, 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

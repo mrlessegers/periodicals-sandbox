@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - Immortal tales: sex & horror cinema in Europe 1956-1984."
-title_html: "Cinema sourcebook - Immortal tales: sex & horror cinema in Europe 1956-1984."
+title: "Cinema sourcebook. Immortal tales: sex & horror cinema in Europe 1956-1984."
+title_html: "Cinema sourcebook. Immortal tales: sex & horror cinema in Europe 1956-1984."
 permalink: "/articles/upfiperiod_014994.html"
 objectid: "upfiperiod_014994"
 article_identifier: "UPFI-TCC-PER-00196.001"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 1
 issue_total: 17
-nearby: [{"id": "upfiperiod_014994", "title": "Cinema sourcebook - Immortal tales: sex & horror cinema in Europe 1956-1984.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014995", "title": "Cinema sourcebook - 2001: filming the future.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014996", "title": "Videoscan - Devil girl from Mars.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014997", "title": "Videoscan - Hollywood or bust (1956).", "pages": "pp. 20-22 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014994", "title": "Cinema sourcebook. Immortal tales: sex & horror cinema in Europe 1956-1984.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014995", "title": "Cinema sourcebook. 2001: filming the future.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014996", "title": "Videoscan. Devil girl from Mars.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014997", "title": "Videoscan. Hollywood or bust (1956).", "pages": "pp. 20-22 (3 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014995", "title": "Cinema sourcebook - 2001: filming the future."}
-citations: {"chicago": "David J. Hogan, “Cinema sourcebook - Immortal tales: sex & horror cinema in Europe 1956-1984,” <em>Filmfax</em> no. 51 (July-Aug 1995): 12.", "mla": "Hogan, David J.. “Cinema sourcebook - Immortal tales: sex & horror cinema in Europe 1956-1984.” <em>Filmfax</em>, no. 51, July-Aug 1995, p. 12.", "apa": "Hogan, D. J. (1995, July-Aug). Cinema sourcebook - Immortal tales: sex & horror cinema in Europe 1956-1984. <em>Filmfax</em>(51), 12."}
+next: {"id": "upfiperiod_014995", "title": "Cinema sourcebook. 2001: filming the future."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook. Immortal tales: sex & horror cinema in Europe 1956-1984,” <em>Filmfax</em> no. 51 (July-Aug 1995): 12.", "mla": "Hogan, David J.. “Cinema sourcebook. Immortal tales: sex & horror cinema in Europe 1956-1984.” <em>Filmfax</em>, no. 51, July-Aug 1995, p. 12.", "apa": "Hogan, D. J. (1995, July-Aug). Cinema sourcebook. Immortal tales: sex & horror cinema in Europe 1956-1984. <em>Filmfax</em>(51), 12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

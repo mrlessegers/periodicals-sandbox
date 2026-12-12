@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Karaoke treatment - Tennessee Williams: Everyone Else Is an Audience."
-title_html: "Books - Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>."
+title: "Books. Karaoke treatment - Tennessee Williams: Everyone Else Is an Audience."
+title_html: "Books. Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>."
 permalink: "/articles/upfiperiod_004338.html"
 objectid: "upfiperiod_004338"
 article_identifier: "UPFI-TCC-PER-00087.014"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 14
 issue_total: 121
-nearby: [{"id": "upfiperiod_004335", "title": "Being Robin.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_004336", "title": "Obsession - Holdin on.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004337", "title": "Books - Tales from the crypt - <em>The Monster Show: A Cultural History of Horror</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_004338", "title": "Books - Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>.", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_004339", "title": "Books - Murky Waters - <em>Shades of Noir</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_004340", "title": "Reviews - <em>And the Band Played On</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_004341", "title": "Reviews - <em>Backbeat</em>.", "pages": "pp. 35-36 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004337", "title": "Books - Tales from the crypt - <em>The Monster Show: A Cultural History of Horror</em>."}
-next: {"id": "upfiperiod_004339", "title": "Books - Murky Waters - <em>Shades of Noir</em>."}
-citations: {"chicago": "Andy Medhurst, “Books - Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 32–33.", "mla": "Medhurst, Andy. “Books - Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 32–33.", "apa": "Medhurst, A. (1994, Apr). Books - Karaoke treatment - Tennessee Williams: Everyone Else Is an Audience. <em>Sight and Sound</em>, <em>4</em>(4), 32–33."}
+nearby: [{"id": "upfiperiod_004335", "title": "Being Robin.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_004336", "title": "Obsession. Holdin on.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004337", "title": "Books. Tales from the crypt - <em>The Monster Show: A Cultural History of Horror</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_004338", "title": "Books. Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>.", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_004339", "title": "Books. Murky Waters - <em>Shades of Noir</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_004340", "title": "Reviews. <em>And the Band Played On</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_004341", "title": "Reviews. <em>Backbeat</em>.", "pages": "pp. 35-36 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004337", "title": "Books. Tales from the crypt - <em>The Monster Show: A Cultural History of Horror</em>."}
+next: {"id": "upfiperiod_004339", "title": "Books. Murky Waters - <em>Shades of Noir</em>."}
+citations: {"chicago": "Andy Medhurst, “Books. Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 32–33.", "mla": "Medhurst, Andy. “Books. Karaoke treatment - <em>Tennessee Williams: Everyone Else Is an Audience</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 32–33.", "apa": "Medhurst, A. (1994, Apr). Books. Karaoke treatment - Tennessee Williams: Everyone Else Is an Audience. <em>Sight and Sound</em>, <em>4</em>(4), 32–33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

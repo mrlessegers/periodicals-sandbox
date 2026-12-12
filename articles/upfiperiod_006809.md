@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Antonia's Line/Antonia."
-title_html: "Video - <em>Antonia's Line/Antonia</em>."
+title: "Video. Antonia's Line/Antonia."
+title_html: "Video. <em>Antonia's Line/Antonia</em>."
 permalink: "/articles/upfiperiod_006809.html"
 objectid: "upfiperiod_006809"
 article_identifier: "UPFI-TCC-PER-00108.083"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 83
 issue_total: 133
-nearby: [{"id": "upfiperiod_006806", "title": "Video - <em>Mulholland Falls</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006807", "title": "Video - <em>A Farewell To Arms</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006808", "title": "Video - <em>Len Deighton's Bullet to Beijing</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006809", "title": "Video - <em>Antonia's Line/Antonia</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006810", "title": "Video - <em>Tin Cup</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006811", "title": "Video - <em>The Brood</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006812", "title": "Video - <em>Advise and Consent</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006808", "title": "Video - <em>Len Deighton's Bullet to Beijing</em>."}
-next: {"id": "upfiperiod_006810", "title": "Video - <em>Tin Cup</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Antonia's Line/Antonia</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Antonia's Line/Antonia</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - Antonia's Line/Antonia. <em>Sight and Sound</em>, <em>7</em>(5), 59."}
+nearby: [{"id": "upfiperiod_006806", "title": "Video. <em>Mulholland Falls</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006807", "title": "Video. <em>A Farewell To Arms</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006808", "title": "Video. <em>Len Deighton's Bullet to Beijing</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006809", "title": "Video. <em>Antonia's Line/Antonia</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006810", "title": "Video. <em>Tin Cup</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006811", "title": "Video. <em>The Brood</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006812", "title": "Video. <em>Advise and Consent</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006808", "title": "Video. <em>Len Deighton's Bullet to Beijing</em>."}
+next: {"id": "upfiperiod_006810", "title": "Video. <em>Tin Cup</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Antonia's Line/Antonia</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Antonia's Line/Antonia</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. Antonia's Line/Antonia. <em>Sight and Sound</em>, <em>7</em>(5), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

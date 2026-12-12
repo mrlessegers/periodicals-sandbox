@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - In & out."
-title_html: "Video - In & out."
+title: "Video. In & out."
+title_html: "Video. In & out."
 permalink: "/articles/upfiperiod_008191.html"
 objectid: "upfiperiod_008191"
 article_identifier: "UPFI-TCC-PER-00121.053"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 53
 issue_total: 105
-nearby: [{"id": "upfiperiod_008188", "title": "Video - The edge.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008189", "title": "Video - Excess baggage.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008190", "title": "Video - Face.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008191", "title": "Video - In & out.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008192", "title": "Video - Incognito.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008193", "title": "Video - The myth of fingerprints.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008194", "title": "Video - Picture perfect.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008190", "title": "Video - Face."}
-next: {"id": "upfiperiod_008192", "title": "Video - Incognito."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - In & out,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - In & out.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - In & out. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
+nearby: [{"id": "upfiperiod_008188", "title": "Video. The edge.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008189", "title": "Video. Excess baggage.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008190", "title": "Video. Face.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008191", "title": "Video. In & out.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008192", "title": "Video. Incognito.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008193", "title": "Video. The myth of fingerprints.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008194", "title": "Video. Picture perfect.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008190", "title": "Video. Face."}
+next: {"id": "upfiperiod_008192", "title": "Video. Incognito."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. In & out,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. In & out.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. In & out. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Pumping ironies - Spectacular Bodies: Gender, Genre, and the Action Cinema."
-title_html: "Books - Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>."
+title: "Books. Pumping ironies - Spectacular Bodies: Gender, Genre, and the Action Cinema."
+title_html: "Books. Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>."
 permalink: "/articles/upfiperiod_004220.html"
 objectid: "upfiperiod_004220"
 article_identifier: "UPFI-TCC-PER-00086.013"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 13
 issue_total: 116
-nearby: [{"id": "upfiperiod_004217", "title": "The Odd Couple.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_004218", "title": "Coline Serreau: A High Wire Act.", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_004219", "title": "Obsession - The inscrutable thing.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004220", "title": "Books - Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_004221", "title": "Books - Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_004222", "title": "Books - Learned readers - <em>British Television Drama in the 1980s</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_004223", "title": "Books - Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.", "pages": "pp. 33-34 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004219", "title": "Obsession - The inscrutable thing."}
-next: {"id": "upfiperiod_004221", "title": "Books - Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>."}
-citations: {"chicago": "Paul Burston, “Books - Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 32.", "mla": "Burston, Paul. “Books - Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 32.", "apa": "Burston, P. (1994, Mar). Books - Pumping ironies - Spectacular Bodies: Gender, Genre, and the Action Cinema. <em>Sight and Sound</em>, <em>4</em>(3), 32."}
+nearby: [{"id": "upfiperiod_004217", "title": "The Odd Couple.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_004218", "title": "Coline Serreau: A High Wire Act.", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_004219", "title": "Obsession. The inscrutable thing.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004220", "title": "Books. Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_004221", "title": "Books. Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_004222", "title": "Books. Learned readers - <em>British Television Drama in the 1980s</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_004223", "title": "Books. Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.", "pages": "pp. 33-34 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004219", "title": "Obsession. The inscrutable thing."}
+next: {"id": "upfiperiod_004221", "title": "Books. Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>."}
+citations: {"chicago": "Paul Burston, “Books. Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 32.", "mla": "Burston, Paul. “Books. Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 32.", "apa": "Burston, P. (1994, Mar). Books. Pumping ironies - Spectacular Bodies: Gender, Genre, and the Action Cinema. <em>Sight and Sound</em>, <em>4</em>(3), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Traffic."
-title_html: "Reviews - Traffic."
+title: "Reviews. Traffic."
+title_html: "Reviews. Traffic."
 permalink: "/articles/upfiperiod_008398.html"
 objectid: "upfiperiod_008398"
 article_identifier: "UPFI-TCC-PER-00123.054"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 54
 issue_total: 93
-nearby: [{"id": "upfiperiod_008395", "title": "Reviews - Shadow of the vampire.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_008396", "title": "Reviews - The 6th day.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008397", "title": "Reviews - State and main.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008398", "title": "Reviews - Traffic.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_008399", "title": "Reviews - Unbreakable.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_008400", "title": "Reviews - Under suspincion.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_008401", "title": "Reviews - Vertical limit.", "pages": "p. 56 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008397", "title": "Reviews - State and main."}
-next: {"id": "upfiperiod_008399", "title": "Reviews - Unbreakable."}
-citations: {"chicago": "Andrew O'Herir, “Reviews - Traffic,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 53–54.", "mla": "O'Herir, Andrew. “Reviews - Traffic.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, pp. 53–54.", "apa": "O'Herir, A. (2001, Feb). Reviews - Traffic. <em>Sight and Sound</em>, <em>11</em>(2), 53–54."}
+nearby: [{"id": "upfiperiod_008395", "title": "Reviews. Shadow of the vampire.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_008396", "title": "Reviews. The 6th day.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008397", "title": "Reviews. State and main.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008398", "title": "Reviews. Traffic.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_008399", "title": "Reviews. Unbreakable.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_008400", "title": "Reviews. Under suspincion.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_008401", "title": "Reviews. Vertical limit.", "pages": "p. 56 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008397", "title": "Reviews. State and main."}
+next: {"id": "upfiperiod_008399", "title": "Reviews. Unbreakable."}
+citations: {"chicago": "Andrew O'Herir, “Reviews. Traffic,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 53–54.", "mla": "O'Herir, Andrew. “Reviews. Traffic.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, pp. 53–54.", "apa": "O'Herir, A. (2001, Feb). Reviews. Traffic. <em>Sight and Sound</em>, <em>11</em>(2), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

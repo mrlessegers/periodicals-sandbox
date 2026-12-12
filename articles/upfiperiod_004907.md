@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Kiss Me Monster (Besame monstrue)."
-title_html: "Video - <em>Kiss Me Monster (Besame monstrue)</em>."
+title: "Video. Kiss Me Monster (Besame monstrue)."
+title_html: "Video. <em>Kiss Me Monster (Besame monstrue)</em>."
 permalink: "/articles/upfiperiod_004907.html"
 objectid: "upfiperiod_004907"
 article_identifier: "UPFI-TCC-PER-00091.110"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 110
 issue_total: 111
-nearby: [{"id": "upfiperiod_004904", "title": "Video - <em>Live a Little, Love a Little/Stay Away, Joe</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004905", "title": "Video - <em>The Big Clubs</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004906", "title": "Video - <em>The Judge and the Assassin (Le Juge et l'assassin)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004907", "title": "Video - <em>Kiss Me Monster (Besame monstrue)</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004908", "title": "Video - <em>Sadisterotica (Rote Lippen)</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004906", "title": "Video - <em>The Judge and the Assassin (Le Juge et l'assassin)</em>."}
-next: {"id": "upfiperiod_004908", "title": "Video - <em>Sadisterotica (Rote Lippen)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Kiss Me Monster (Besame monstrue)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Kiss Me Monster (Besame monstrue)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Kiss Me Monster (Besame monstrue). <em>Sight and Sound</em>, <em>4</em>(9), 63."}
+nearby: [{"id": "upfiperiod_004904", "title": "Video. <em>Live a Little, Love a Little/Stay Away, Joe</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004905", "title": "Video. <em>The Big Clubs</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004906", "title": "Video. <em>The Judge and the Assassin (Le Juge et l'assassin)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004907", "title": "Video. <em>Kiss Me Monster (Besame monstrue)</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004908", "title": "Video. <em>Sadisterotica (Rote Lippen)</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004906", "title": "Video. <em>The Judge and the Assassin (Le Juge et l'assassin)</em>."}
+next: {"id": "upfiperiod_004908", "title": "Video. <em>Sadisterotica (Rote Lippen)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Kiss Me Monster (Besame monstrue)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Kiss Me Monster (Besame monstrue)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Kiss Me Monster (Besame monstrue). <em>Sight and Sound</em>, <em>4</em>(9), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

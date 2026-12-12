@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Streetcar Named Desire."
-title_html: "Video - <em>A Streetcar Named Desire</em>."
+title: "Video. A Streetcar Named Desire."
+title_html: "Video. <em>A Streetcar Named Desire</em>."
 permalink: "/articles/upfiperiod_005874.html"
 objectid: "upfiperiod_005874"
 article_identifier: "UPFI-TCC-PER-00100.094"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 94
 issue_total: 94
-nearby: [{"id": "upfiperiod_005871", "title": "Video - <em>Les Roseaux sauvages</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005872", "title": "Video - <em>The Sex Thief</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005873", "title": "Video - <em>Speed</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005874", "title": "Video - <em>A Streetcar Named Desire</em>.", "pages": "p. 68 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_005873", "title": "Video - <em>Speed</em>."}
+nearby: [{"id": "upfiperiod_005871", "title": "Video. <em>Les Roseaux sauvages</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005872", "title": "Video. <em>The Sex Thief</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005873", "title": "Video. <em>Speed</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005874", "title": "Video. <em>A Streetcar Named Desire</em>.", "pages": "p. 68 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_005873", "title": "Video. <em>Speed</em>."}
 next: null
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>A Streetcar Named Desire</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 68.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>A Streetcar Named Desire</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 68.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - A Streetcar Named Desire. <em>Sight and Sound</em>, <em>5</em>(10), 68."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>A Streetcar Named Desire</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 68.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>A Streetcar Named Desire</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 68.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. A Streetcar Named Desire. <em>Sight and Sound</em>, <em>5</em>(10), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

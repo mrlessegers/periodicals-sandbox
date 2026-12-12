@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Cinema: The Beginning and the Future."
-title_html: "Books - <em>Cinema: The Beginning and the Future</em>."
+title: "Books. Cinema: The Beginning and the Future."
+title_html: "Books. <em>Cinema: The Beginning and the Future</em>."
 permalink: "/articles/upfiperiod_006245.html"
 objectid: "upfiperiod_006245"
 article_identifier: "UPFI-TCC-PER-00104.016"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 16
 issue_total: 162
-nearby: [{"id": "upfiperiod_006242", "title": "Cybernotes - Victory to V-Chip.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_006243", "title": "Books - The company among the wolves.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006244", "title": "Books - <em>Cinema and the Invention of Modern Life</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006245", "title": "Books - <em>Cinema: The Beginning and the Future</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_006246", "title": "Books - <em>Gaumont British Cinema</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006247", "title": "Books - <em>Silent Film</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006248", "title": "Books - <em>Talking Films</em>.", "pages": "p. 42 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006244", "title": "Books - <em>Cinema and the Invention of Modern Life</em>."}
-next: {"id": "upfiperiod_006246", "title": "Books - <em>Gaumont British Cinema</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Cinema: The Beginning and the Future</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 42.", "mla": "Christie, Ian, et al. “Books - <em>Cinema: The Beginning and the Future</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 42.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Cinema: The Beginning and the Future. <em>Sight and Sound</em>, <em>6</em>(5), 42."}
+nearby: [{"id": "upfiperiod_006242", "title": "Cybernotes. Victory to V-Chip.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_006243", "title": "Books. The company among the wolves.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006244", "title": "Books. <em>Cinema and the Invention of Modern Life</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006245", "title": "Books. <em>Cinema: The Beginning and the Future</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_006246", "title": "Books. <em>Gaumont British Cinema</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006247", "title": "Books. <em>Silent Film</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006248", "title": "Books. <em>Talking Films</em>.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006244", "title": "Books. <em>Cinema and the Invention of Modern Life</em>."}
+next: {"id": "upfiperiod_006246", "title": "Books. <em>Gaumont British Cinema</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Cinema: The Beginning and the Future</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 42.", "mla": "Christie, Ian, et al. “Books. <em>Cinema: The Beginning and the Future</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 42.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books. Cinema: The Beginning and the Future. <em>Sight and Sound</em>, <em>6</em>(5), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Who's Who of Victorian Cinema."
-title_html: "Books - <em>Who's Who of Victorian Cinema</em>."
+title: "Books. Who's Who of Victorian Cinema."
+title_html: "Books. <em>Who's Who of Victorian Cinema</em>."
 permalink: "/articles/upfiperiod_006306.html"
 objectid: "upfiperiod_006306"
 article_identifier: "UPFI-TCC-PER-00104.077"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 77
 issue_total: 162
-nearby: [{"id": "upfiperiod_006303", "title": "Books - <em>The Little Book of Hollywood Cliches'</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006304", "title": "Books - <em>Projection 5</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006305", "title": "Books - <em>The Stairs: Munich Projection</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006306", "title": "Books - <em>Who's Who of Victorian Cinema</em>.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_006307", "title": "Books - <em>Women Film Directors: An International Bio-Critical Dictionary</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006308", "title": "Reviews - <em>Before and After</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006309", "title": "Reviews - <em>The Birdcage</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006305", "title": "Books - <em>The Stairs: Munich Projection</em>."}
-next: {"id": "upfiperiod_006307", "title": "Books - <em>Women Film Directors: An International Bio-Critical Dictionary</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Who's Who of Victorian Cinema</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 46.", "mla": "Christie, Ian, et al. “Books - <em>Who's Who of Victorian Cinema</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 46.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Who's Who of Victorian Cinema. <em>Sight and Sound</em>, <em>6</em>(5), 46."}
+nearby: [{"id": "upfiperiod_006303", "title": "Books. <em>The Little Book of Hollywood Cliches'</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006304", "title": "Books. <em>Projection 5</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006305", "title": "Books. <em>The Stairs: Munich Projection</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006306", "title": "Books. <em>Who's Who of Victorian Cinema</em>.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_006307", "title": "Books. <em>Women Film Directors: An International Bio-Critical Dictionary</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006308", "title": "Reviews. <em>Before and After</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006309", "title": "Reviews. <em>The Birdcage</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006305", "title": "Books. <em>The Stairs: Munich Projection</em>."}
+next: {"id": "upfiperiod_006307", "title": "Books. <em>Women Film Directors: An International Bio-Critical Dictionary</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Who's Who of Victorian Cinema</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 46.", "mla": "Christie, Ian, et al. “Books. <em>Who's Who of Victorian Cinema</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 46.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books. Who's Who of Victorian Cinema. <em>Sight and Sound</em>, <em>6</em>(5), 46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

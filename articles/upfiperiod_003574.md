@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Orlando."
-title_html: "Reviews - <em>Orlando</em>."
+title: "Reviews. Orlando."
+title_html: "Reviews. <em>Orlando</em>."
 permalink: "/articles/upfiperiod_003574.html"
 objectid: "upfiperiod_003574"
 article_identifier: "UPFI-TCC-PER-00081.031"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 31
 issue_total: 131
-nearby: [{"id": "upfiperiod_003571", "title": "Reviews - <em>Leon The Pig Farmer</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003572", "title": "Reviews - <em>Lorenzo's Oil</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_003573", "title": "Reviews - <em>Malcolm X</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_003574", "title": "Reviews - <em>Orlando</em>.", "pages": "p. 48 (1 p)", "here": true}, {"id": "upfiperiod_003575", "title": "Reviews - <em>Scent Of A Woman</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_003576", "title": "Reviews - <em>Stay Tuned</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003577", "title": "Reviews - <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003573", "title": "Reviews - <em>Malcolm X</em>."}
-next: {"id": "upfiperiod_003575", "title": "Reviews - <em>Scent Of A Woman</em>."}
-citations: {"chicago": "Lizzie Francke, “Reviews - <em>Orlando</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 48.", "mla": "Francke, Lizzie. “Reviews - <em>Orlando</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 48.", "apa": "Francke, L. (1993, Mar). Reviews - Orlando. <em>Sight and Sound</em>, <em>3</em>(3), 48."}
+nearby: [{"id": "upfiperiod_003571", "title": "Reviews. <em>Leon The Pig Farmer</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003572", "title": "Reviews. <em>Lorenzo's Oil</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_003573", "title": "Reviews. <em>Malcolm X</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_003574", "title": "Reviews. <em>Orlando</em>.", "pages": "p. 48 (1 p)", "here": true}, {"id": "upfiperiod_003575", "title": "Reviews. <em>Scent Of A Woman</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_003576", "title": "Reviews. <em>Stay Tuned</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003577", "title": "Reviews. <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003573", "title": "Reviews. <em>Malcolm X</em>."}
+next: {"id": "upfiperiod_003575", "title": "Reviews. <em>Scent Of A Woman</em>."}
+citations: {"chicago": "Lizzie Francke, “Reviews. <em>Orlando</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 48.", "mla": "Francke, Lizzie. “Reviews. <em>Orlando</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 48.", "apa": "Francke, L. (1993, Mar). Reviews. Orlando. <em>Sight and Sound</em>, <em>3</em>(3), 48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

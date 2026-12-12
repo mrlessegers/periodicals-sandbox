@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies - New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids."
-title_html: "Homemovies - New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids. "
+title: "Homemovies. New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids."
+title_html: "Homemovies. New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids."
 permalink: "/articles/upfiperiod_009729.html"
 objectid: "upfiperiod_009729"
 article_identifier: "UPFI-TCC-PER-00145.046"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 46
 issue_total: 52
-nearby: [{"id": "upfiperiod_009726", "title": "Homemovies - New DVD Releases - Prequel Pick: Batman Begins. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009727", "title": "Homemovies - New DVD Releases - Box-Set Pick: Rebel Samuri: Sixties Swordplay Classics. ", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009728", "title": "Homemovies - New DVD Releases - Hot-Doc Pick: Paradise Lost: The Child Murders at Robin Hood Hills. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009729", "title": "Homemovies - New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009730", "title": "Homemovies - New DVD Releases - Eastern-Bloc Pick: Bad Luck. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009731", "title": "Cult Corner. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009732", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009728", "title": "Homemovies - New DVD Releases - Hot-Doc Pick: Paradise Lost: The Child Murders at Robin Hood Hills. "}
-next: {"id": "upfiperiod_009730", "title": "Homemovies - New DVD Releases - Eastern-Bloc Pick: Bad Luck. "}
-citations: {"chicago": "Guy Maddin, “Homemovies - New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 79.", "mla": "Maddin, Guy. “Homemovies - New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 79.", "apa": "Maddin, G. (2005, Nov-Dec). Homemovies - New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids. <em>Film Comment</em>, <em>41</em>(6), 79."}
+nearby: [{"id": "upfiperiod_009726", "title": "Homemovies. New DVD Releases - Prequel Pick: Batman Begins.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009727", "title": "Homemovies. New DVD Releases - Box-Set Pick: Rebel Samuri: Sixties Swordplay Classics.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009728", "title": "Homemovies. New DVD Releases - Hot-Doc Pick: Paradise Lost: The Child Murders at Robin Hood Hills.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009729", "title": "Homemovies. New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009730", "title": "Homemovies. New DVD Releases - Eastern-Bloc Pick: Bad Luck.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009731", "title": "Cult Corner. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009732", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009728", "title": "Homemovies. New DVD Releases - Hot-Doc Pick: Paradise Lost: The Child Murders at Robin Hood Hills."}
+next: {"id": "upfiperiod_009730", "title": "Homemovies. New DVD Releases - Eastern-Bloc Pick: Bad Luck."}
+citations: {"chicago": "Guy Maddin, “Homemovies. New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 79.", "mla": "Maddin, Guy. “Homemovies. New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 79.", "apa": "Maddin, G. (2005, Nov-Dec). Homemovies. New DVD Releases - Cult-Corner Pick: Sins of the Fleshapoids. <em>Film Comment</em>, <em>41</em>(6), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

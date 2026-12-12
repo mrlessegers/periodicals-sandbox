@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Double Takes - The Great Juxtaposer."
-title_html: "Double Takes - The Great Juxtaposer."
+title: "Double Takes. The Great Juxtaposer."
+title_html: "Double Takes. The Great Juxtaposer."
 permalink: "/articles/upfiperiod_002915.html"
 objectid: "upfiperiod_002915"
 article_identifier: "UPFI-TCC-PER-00074.016"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 16
 issue_total: 32
-nearby: [{"id": "upfiperiod_002912", "title": "Framed - Jeremy Thomas.", "pages": "pp. 178-179 (2 p)", "here": false}, {"id": "upfiperiod_002913", "title": "Eisenstein at 90.", "pages": "pp. 181-188 (8 p)", "here": false}, {"id": "upfiperiod_002914", "title": "Jay Leyda.", "pages": "p. 188 (1 p)", "here": false}, {"id": "upfiperiod_002915", "title": "Double Takes - The Great Juxtaposer.", "pages": "pp. 190-191 (2 p)", "here": true}, {"id": "upfiperiod_002916", "title": "Double Takes - Admiral Ruiz.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002917", "title": "Double Takes - Entente more cordiale.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002918", "title": "Easterners.", "pages": "pp. 192-197 (6 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002912", "title": "Framed. Jeremy Thomas.", "pages": "pp. 178-179 (2 p)", "here": false}, {"id": "upfiperiod_002913", "title": "Eisenstein at 90.", "pages": "pp. 181-188 (8 p)", "here": false}, {"id": "upfiperiod_002914", "title": "Jay Leyda.", "pages": "p. 188 (1 p)", "here": false}, {"id": "upfiperiod_002915", "title": "Double Takes. The Great Juxtaposer.", "pages": "pp. 190-191 (2 p)", "here": true}, {"id": "upfiperiod_002916", "title": "Double Takes. Admiral Ruiz.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002917", "title": "Double Takes. Entente more cordiale.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002918", "title": "Easterners.", "pages": "pp. 192-197 (6 p)", "here": false}]
 prev: {"id": "upfiperiod_002914", "title": "Jay Leyda."}
-next: {"id": "upfiperiod_002916", "title": "Double Takes - Admiral Ruiz."}
-citations: {"chicago": "Jill Forbes, “Double Takes - The Great Juxtaposer,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 190–191.", "mla": "Forbes, Jill. “Double Takes - The Great Juxtaposer.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, pp. 190–191.", "apa": "Forbes, J. (1988, Summer). Double Takes - The Great Juxtaposer. <em>Sight and Sound</em>, <em>57</em>(3), 190–191."}
+next: {"id": "upfiperiod_002916", "title": "Double Takes. Admiral Ruiz."}
+citations: {"chicago": "Jill Forbes, “Double Takes. The Great Juxtaposer,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 190–191.", "mla": "Forbes, Jill. “Double Takes. The Great Juxtaposer.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, pp. 190–191.", "apa": "Forbes, J. (1988, Summer). Double Takes. The Great Juxtaposer. <em>Sight and Sound</em>, <em>57</em>(3), 190–191."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

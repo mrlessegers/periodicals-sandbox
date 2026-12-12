@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Deadly Advice."
-title_html: "Video - <em>Deadly Advice</em>."
+title: "Video. Deadly Advice."
+title_html: "Video. <em>Deadly Advice</em>."
 permalink: "/articles/upfiperiod_004844.html"
 objectid: "upfiperiod_004844"
 article_identifier: "UPFI-TCC-PER-00091.047"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 47
 issue_total: 111
-nearby: [{"id": "upfiperiod_004841", "title": "Video - <em>Liebelei</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004842", "title": "Video - <em>The Falls</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004843", "title": "Video - <em>A Bronx Tale</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004844", "title": "Video - <em>Deadly Advice</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004845", "title": "Video - <em>Free Willy</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004846", "title": "Video - <em>Heaven & Earth</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004847", "title": "Video - <em>Mother's Boys</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004843", "title": "Video - <em>A Bronx Tale</em>."}
-next: {"id": "upfiperiod_004845", "title": "Video - <em>Free Willy</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Deadly Advice</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Deadly Advice</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Deadly Advice. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
+nearby: [{"id": "upfiperiod_004841", "title": "Video. <em>Liebelei</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004842", "title": "Video. <em>The Falls</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004843", "title": "Video. <em>A Bronx Tale</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004844", "title": "Video. <em>Deadly Advice</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004845", "title": "Video. <em>Free Willy</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004846", "title": "Video. <em>Heaven & Earth</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004847", "title": "Video. <em>Mother's Boys</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004843", "title": "Video. <em>A Bronx Tale</em>."}
+next: {"id": "upfiperiod_004845", "title": "Video. <em>Free Willy</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Deadly Advice</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Deadly Advice</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Deadly Advice. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

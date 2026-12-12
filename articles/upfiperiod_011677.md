@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "A Krzysztof Kieslowski videolog - Blue."
-title_html: "A Krzysztof Kieslowski videolog - Blue."
+title: "A Krzysztof Kieslowski videolog. Blue."
+title_html: "A Krzysztof Kieslowski videolog. Blue."
 permalink: "/articles/upfiperiod_011677.html"
 objectid: "upfiperiod_011677"
 article_identifier: "UPFI-TCC-PER-00161.040"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 40
 issue_total: 53
-nearby: [{"id": "upfiperiod_011674", "title": "A Krzysztof Kieslowski videolog - Dekalog (the ten commandments).", "pages": "pp. 42-45 (4 p)", "here": false}, {"id": "upfiperiod_011675", "title": "A Krzysztof Kieslowski videolog - A short film about killing / A short film about love.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_011676", "title": "A Krzysztof Kieslowski videolog - The double life of Veronique.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_011677", "title": "A Krzysztof Kieslowski videolog - Blue.", "pages": "pp. 50-52 (3 p)", "here": true}, {"id": "upfiperiod_011678", "title": "A Krzysztof Kieslowski videolog - White.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011679", "title": "A Krzysztof Kieslowski videolog - Red.", "pages": "pp. 53-57 (5 p)", "here": false}, {"id": "upfiperiod_011680", "title": "Laserdiscs - The tingler / 13 ghosts / Strait-jacket. ", "pages": "pp. 58-66 (9 p)", "here": false}]
-prev: {"id": "upfiperiod_011676", "title": "A Krzysztof Kieslowski videolog - The double life of Veronique."}
-next: {"id": "upfiperiod_011678", "title": "A Krzysztof Kieslowski videolog - White."}
-citations: {"chicago": "Tim Lucas, “A Krzysztof Kieslowski videolog - Blue,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 50–52.", "mla": "Lucas, Tim. “A Krzysztof Kieslowski videolog - Blue.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 50–52.", "apa": "Lucas, T. (1995, Sept-Dec). A Krzysztof Kieslowski videolog - Blue. <em>Video Watchdog</em>, <em>1</em>(30), 50–52."}
+nearby: [{"id": "upfiperiod_011674", "title": "A Krzysztof Kieslowski videolog. Dekalog (the ten commandments).", "pages": "pp. 42-45 (4 p)", "here": false}, {"id": "upfiperiod_011675", "title": "A Krzysztof Kieslowski videolog. A short film about killing / A short film about love.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_011676", "title": "A Krzysztof Kieslowski videolog. The double life of Veronique.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_011677", "title": "A Krzysztof Kieslowski videolog. Blue.", "pages": "pp. 50-52 (3 p)", "here": true}, {"id": "upfiperiod_011678", "title": "A Krzysztof Kieslowski videolog. White.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011679", "title": "A Krzysztof Kieslowski videolog. Red.", "pages": "pp. 53-57 (5 p)", "here": false}, {"id": "upfiperiod_011680", "title": "Laserdiscs. The tingler / 13 ghosts / Strait-jacket.", "pages": "pp. 58-66 (9 p)", "here": false}]
+prev: {"id": "upfiperiod_011676", "title": "A Krzysztof Kieslowski videolog. The double life of Veronique."}
+next: {"id": "upfiperiod_011678", "title": "A Krzysztof Kieslowski videolog. White."}
+citations: {"chicago": "Tim Lucas, “A Krzysztof Kieslowski videolog. Blue,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 50–52.", "mla": "Lucas, Tim. “A Krzysztof Kieslowski videolog. Blue.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 50–52.", "apa": "Lucas, T. (1995, Sept-Dec). A Krzysztof Kieslowski videolog. Blue. <em>Video Watchdog</em>, <em>1</em>(30), 50–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

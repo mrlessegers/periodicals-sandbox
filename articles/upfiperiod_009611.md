@@ -26,9 +26,9 @@ issue_year: "2004"
 link_external: ""
 position: 52
 issue_total: 53
-nearby: [{"id": "upfiperiod_009608", "title": "Cult Corner.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009609", "title": "Experimental. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009610", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009611", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009612", "title": "Closing shots - The New York Film Festival", "pages": "p. 80 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009608", "title": "Cult Corner.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009609", "title": "Experimental. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009610", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009611", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009612", "title": "Closing shots. The New York Film Festival", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009610", "title": "Hot Docs. "}
-next: {"id": "upfiperiod_009612", "title": "Closing shots - The New York Film Festival"}
+next: {"id": "upfiperiod_009612", "title": "Closing shots. The New York Film Festival"}
 citations: {"chicago": "“Primetime,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 79.", "mla": "“Primetime.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 79.", "apa": "(2004, Nov-Dec). Primetime. <em>Film Comment</em>, <em>40</em>(6), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Caperucita y pulgarcito contro los monstruos."
-title_html: "DVDs - Caperucita y pulgarcito contro los monstruos."
+title: "DVDs. Caperucita y pulgarcito contro los monstruos."
+title_html: "DVDs. Caperucita y pulgarcito contro los monstruos."
 permalink: "/articles/upfiperiod_011958.html"
 objectid: "upfiperiod_011958"
 article_identifier: "UPFI-TCC-PER-00169.013"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 13
 issue_total: 28
-nearby: [{"id": "upfiperiod_011955", "title": "DVDs - Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}, {"id": "upfiperiod_011956", "title": "DVDs - Black zoo.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_011957", "title": "DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_011958", "title": "DVDs - Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": true}, {"id": "upfiperiod_011959", "title": "DVDs - Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011960", "title": "DVDs - Cool it baby / mini-skirt love / venus in furs.", "pages": "pp. 53-57 (5 p)", "here": false}, {"id": "upfiperiod_011961", "title": "DVDs - Destroy all monsters.", "pages": "pp. 57-59 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011957", "title": "DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore."}
-next: {"id": "upfiperiod_011959", "title": "DVDs - Case 39."}
-citations: {"chicago": "Tim Lucas, “DVDs - Caperucita y pulgarcito contro los monstruos,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 50–52.", "mla": "Lucas, Tim. “DVDs - Caperucita y pulgarcito contro los monstruos.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 50–52.", "apa": "Lucas, T. (2012, Mar-Apr). DVDs - Caperucita y pulgarcito contro los monstruos. <em>Video Watchdog</em>, <em>1</em>(167), 50–52."}
+nearby: [{"id": "upfiperiod_011955", "title": "DVDs. Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}, {"id": "upfiperiod_011956", "title": "DVDs. Black zoo.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_011957", "title": "DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_011958", "title": "DVDs. Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": true}, {"id": "upfiperiod_011959", "title": "DVDs. Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011960", "title": "DVDs. Cool it baby / mini-skirt love / venus in furs.", "pages": "pp. 53-57 (5 p)", "here": false}, {"id": "upfiperiod_011961", "title": "DVDs. Destroy all monsters.", "pages": "pp. 57-59 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011957", "title": "DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore."}
+next: {"id": "upfiperiod_011959", "title": "DVDs. Case 39."}
+citations: {"chicago": "Tim Lucas, “DVDs. Caperucita y pulgarcito contro los monstruos,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 50–52.", "mla": "Lucas, Tim. “DVDs. Caperucita y pulgarcito contro los monstruos.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 50–52.", "apa": "Lucas, T. (2012, Mar-Apr). DVDs. Caperucita y pulgarcito contro los monstruos. <em>Video Watchdog</em>, <em>1</em>(167), 50–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

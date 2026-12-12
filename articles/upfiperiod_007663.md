@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Every girl should be married."
-title_html: "Video - Every girl should be married."
+title: "Video. Every girl should be married."
+title_html: "Video. Every girl should be married."
 permalink: "/articles/upfiperiod_007663.html"
 objectid: "upfiperiod_007663"
 article_identifier: "UPFI-TCC-PER-00116.076"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 76
 issue_total: 96
-nearby: [{"id": "upfiperiod_007660", "title": "Video - Brassed off.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007661", "title": "Video - Carousel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007662", "title": "Video - The craft.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007663", "title": "Video - Every girl should be married.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007664", "title": "Video - Fever pitch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007665", "title": "Video - Home alone/home alone 2: lost in New York.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007666", "title": "Video - In name only.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007662", "title": "Video - The craft."}
-next: {"id": "upfiperiod_007664", "title": "Video - Fever pitch."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Every girl should be married,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Every girl should be married.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - Every girl should be married. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
+nearby: [{"id": "upfiperiod_007660", "title": "Video. Brassed off.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007661", "title": "Video. Carousel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007662", "title": "Video. The craft.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007663", "title": "Video. Every girl should be married.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007664", "title": "Video. Fever pitch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007665", "title": "Video. Home alone/home alone 2: lost in New York.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007666", "title": "Video. In name only.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007662", "title": "Video. The craft."}
+next: {"id": "upfiperiod_007664", "title": "Video. Fever pitch."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Every girl should be married,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Every girl should be married.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. Every girl should be married. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

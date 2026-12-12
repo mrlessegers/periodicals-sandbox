@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Matinee."
-title_html: "Video - Matinee."
+title: "Video. Matinee."
+title_html: "Video. Matinee."
 permalink: "/articles/upfiperiod_005403.html"
 objectid: "upfiperiod_005403"
 article_identifier: "UPFI-TCC-PER-00096.087"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 87
 issue_total: 108
-nearby: [{"id": "upfiperiod_005400", "title": "Video - Lancelot du Lac.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005401", "title": "Video - The Last Outlaw.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005402", "title": "Video - Manhattan Murder Mystery.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005403", "title": "Video - Matinee.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005404", "title": "Video - Nemesis.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005405", "title": "Video - Prince of Shadows (Beltenebros).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005406", "title": "Video - The Real McCoy.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005402", "title": "Video - Manhattan Murder Mystery."}
-next: {"id": "upfiperiod_005404", "title": "Video - Nemesis."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Matinee,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - Matinee.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Matinee. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
+nearby: [{"id": "upfiperiod_005400", "title": "Video. Lancelot du Lac.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005401", "title": "Video. The Last Outlaw.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005402", "title": "Video. Manhattan Murder Mystery.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005403", "title": "Video. Matinee.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005404", "title": "Video. Nemesis.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005405", "title": "Video. Prince of Shadows (Beltenebros).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005406", "title": "Video. The Real McCoy.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005402", "title": "Video. Manhattan Murder Mystery."}
+next: {"id": "upfiperiod_005404", "title": "Video. Nemesis."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Matinee,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. Matinee.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Matinee. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

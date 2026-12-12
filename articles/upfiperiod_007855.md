@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The blackout."
-title_html: "Reviews - The blackout."
+title: "Reviews. The blackout."
+title_html: "Reviews. The blackout."
 permalink: "/articles/upfiperiod_007855.html"
 objectid: "upfiperiod_007855"
 article_identifier: "UPFI-TCC-PER-00118.041"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 41
 issue_total: 119
-nearby: [{"id": "upfiperiod_007852", "title": "Reviews - Amistad.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007853", "title": "Reviews - As good as it gets.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007854", "title": "Reviews - Bent.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007855", "title": "Reviews - The blackout.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_007856", "title": "Reviews - The boxer.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007857", "title": "Reviews - Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007858", "title": "Reviews - Breaking up.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007854", "title": "Reviews - Bent."}
-next: {"id": "upfiperiod_007856", "title": "Reviews - The boxer."}
-citations: {"chicago": "Kim Newman, “Reviews - The blackout,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 40–41.", "mla": "Newman, Kim. “Reviews - The blackout.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 40–41.", "apa": "Newman, K. (1998, Mar). Reviews - The blackout. <em>Sight and Sound</em>, <em>8</em>(3), 40–41."}
+nearby: [{"id": "upfiperiod_007852", "title": "Reviews. Amistad.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007853", "title": "Reviews. As good as it gets.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007854", "title": "Reviews. Bent.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007855", "title": "Reviews. The blackout.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_007856", "title": "Reviews. The boxer.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007857", "title": "Reviews. Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007858", "title": "Reviews. Breaking up.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007854", "title": "Reviews. Bent."}
+next: {"id": "upfiperiod_007856", "title": "Reviews. The boxer."}
+citations: {"chicago": "Kim Newman, “Reviews. The blackout,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 40–41.", "mla": "Newman, Kim. “Reviews. The blackout.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 40–41.", "apa": "Newman, K. (1998, Mar). Reviews. The blackout. <em>Sight and Sound</em>, <em>8</em>(3), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

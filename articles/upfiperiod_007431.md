@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - A simple wish."
-title_html: "Reviews - A simple wish."
+title: "Reviews. A simple wish."
+title_html: "Reviews. A simple wish."
 permalink: "/articles/upfiperiod_007431.html"
 objectid: "upfiperiod_007431"
 article_identifier: "UPFI-TCC-PER-00114.068"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 68
 issue_total: 134
-nearby: [{"id": "upfiperiod_007428", "title": "Reviews - Ma vie en rose.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007429", "title": "Reviews - Nothing to lose.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007430", "title": "Reviews - The peacemaker.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007431", "title": "Reviews - A simple wish.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_007432", "title": "Reviews - Smalltime.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007433", "title": "Reviews - Smilla's feeling for snow/Fraulein smillas gespur fur schnee.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007434", "title": "Reviews - Snow white a tale of terror.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007430", "title": "Reviews - The peacemaker."}
-next: {"id": "upfiperiod_007432", "title": "Reviews - Smalltime."}
-citations: {"chicago": "Charlotte O'Sullivan, “Reviews - A simple wish,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 51.", "mla": "O'Sullivan, Charlotte. “Reviews - A simple wish.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 51.", "apa": "O'Sullivan, C. (1997, Nov). Reviews - A simple wish. <em>Sight and Sound</em>, <em>7</em>(11), 51."}
+nearby: [{"id": "upfiperiod_007428", "title": "Reviews. Ma vie en rose.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007429", "title": "Reviews. Nothing to lose.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007430", "title": "Reviews. The peacemaker.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007431", "title": "Reviews. A simple wish.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_007432", "title": "Reviews. Smalltime.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007433", "title": "Reviews. Smilla's feeling for snow/Fraulein smillas gespur fur schnee.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007434", "title": "Reviews. Snow white a tale of terror.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007430", "title": "Reviews. The peacemaker."}
+next: {"id": "upfiperiod_007432", "title": "Reviews. Smalltime."}
+citations: {"chicago": "Charlotte O'Sullivan, “Reviews. A simple wish,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 51.", "mla": "O'Sullivan, Charlotte. “Reviews. A simple wish.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 51.", "apa": "O'Sullivan, C. (1997, Nov). Reviews. A simple wish. <em>Sight and Sound</em>, <em>7</em>(11), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

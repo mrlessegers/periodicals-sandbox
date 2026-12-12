@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Frighteners."
-title_html: "Reviews - <em>The Frighteners</em>."
+title: "Reviews. The Frighteners."
+title_html: "Reviews. <em>The Frighteners</em>."
 permalink: "/articles/upfiperiod_006560.html"
 objectid: "upfiperiod_006560"
 article_identifier: "UPFI-TCC-PER-00106.077"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 77
 issue_total: 144
-nearby: [{"id": "upfiperiod_006557", "title": "Reviews - <em>Extreme Measures</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006558", "title": "Reviews - <em>Flirting with Disaster</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006559", "title": "Reviews - <em>Fly Away Home</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006560", "title": "Reviews - <em>The Frighteners</em>.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_006561", "title": "Reviews - <em>The Ghost and the Darkness</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006562", "title": "Reviews - <em>Hamlet</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006563", "title": "Reviews - <em>Hard Men</em>.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006559", "title": "Reviews - <em>Fly Away Home</em>."}
-next: {"id": "upfiperiod_006561", "title": "Reviews - <em>The Ghost and the Darkness</em>."}
-citations: {"chicago": "Stella Bruzzi, “Reviews - <em>The Frighteners</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 43–44.", "mla": "Bruzzi, Stella. “Reviews - <em>The Frighteners</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 43–44.", "apa": "Bruzzi, S. (1997, Feb). Reviews - The Frighteners. <em>Sight and Sound</em>, <em>7</em>(2), 43–44."}
+nearby: [{"id": "upfiperiod_006557", "title": "Reviews. <em>Extreme Measures</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006558", "title": "Reviews. <em>Flirting with Disaster</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006559", "title": "Reviews. <em>Fly Away Home</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006560", "title": "Reviews. <em>The Frighteners</em>.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_006561", "title": "Reviews. <em>The Ghost and the Darkness</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006562", "title": "Reviews. <em>Hamlet</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006563", "title": "Reviews. <em>Hard Men</em>.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006559", "title": "Reviews. <em>Fly Away Home</em>."}
+next: {"id": "upfiperiod_006561", "title": "Reviews. <em>The Ghost and the Darkness</em>."}
+citations: {"chicago": "Stella Bruzzi, “Reviews. <em>The Frighteners</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 43–44.", "mla": "Bruzzi, Stella. “Reviews. <em>The Frighteners</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 43–44.", "apa": "Bruzzi, S. (1997, Feb). Reviews. The Frighteners. <em>Sight and Sound</em>, <em>7</em>(2), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

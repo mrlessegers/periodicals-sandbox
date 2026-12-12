@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Matinee."
-title_html: "Reviews - Matinee."
+title: "Reviews. Matinee."
+title_html: "Reviews. Matinee."
 permalink: "/articles/upfiperiod_009102.html"
 objectid: "upfiperiod_009102"
 article_identifier: "UPFI-TCC-PER-00130.074"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 74
 issue_total: 89
-nearby: [{"id": "upfiperiod_009099", "title": "Reviews - West end boys: the small world of sammy lee.", "pages": "pp. 97 & 98 (2 p)", "here": false}, {"id": "upfiperiod_009100", "title": "Reviews - Fedora.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009101", "title": "Reviews - Little fauss and big halsy.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009102", "title": "Reviews - Matinee.", "pages": "pp. 98-99 (2 p)", "here": true}, {"id": "upfiperiod_009103", "title": "Reviews - Odds against tomorrow.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009104", "title": "Reviews - Paris blues.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009105", "title": "Reviews - People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009101", "title": "Reviews - Little fauss and big halsy."}
-next: {"id": "upfiperiod_009103", "title": "Reviews - Odds against tomorrow."}
-citations: {"chicago": "Kate Stables, “Reviews - Matinee,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 98–99.", "mla": "Stables, Kate. “Reviews - Matinee.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 98–99.", "apa": "Stables, K. (2016, Dec). Reviews - Matinee. <em>Sight and Sound</em>, <em>26</em>(12), 98–99."}
+nearby: [{"id": "upfiperiod_009099", "title": "Reviews. West end boys: the small world of sammy lee.", "pages": "pp. 97 & 98 (2 p)", "here": false}, {"id": "upfiperiod_009100", "title": "Reviews. Fedora.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009101", "title": "Reviews. Little fauss and big halsy.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009102", "title": "Reviews. Matinee.", "pages": "pp. 98-99 (2 p)", "here": true}, {"id": "upfiperiod_009103", "title": "Reviews. Odds against tomorrow.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009104", "title": "Reviews. Paris blues.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009105", "title": "Reviews. People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009101", "title": "Reviews. Little fauss and big halsy."}
+next: {"id": "upfiperiod_009103", "title": "Reviews. Odds against tomorrow."}
+citations: {"chicago": "Kate Stables, “Reviews. Matinee,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 98–99.", "mla": "Stables, Kate. “Reviews. Matinee.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 98–99.", "apa": "Stables, K. (2016, Dec). Reviews. Matinee. <em>Sight and Sound</em>, <em>26</em>(12), 98–99."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

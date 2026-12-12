@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Will it snow for Christmas?/ Y'aura t'il de la neige a Noel."
-title_html: "Reviews - Will it snow for Christmas?/ Y'aura t'il de la neige a Noel."
+title: "Reviews. Will it snow for Christmas?/ Y'aura t'il de la neige a Noel."
+title_html: "Reviews. Will it snow for Christmas?/ Y'aura t'il de la neige a Noel."
 permalink: "/articles/upfiperiod_007438.html"
 objectid: "upfiperiod_007438"
 article_identifier: "UPFI-TCC-PER-00114.075"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 75
 issue_total: 134
-nearby: [{"id": "upfiperiod_007435", "title": "Reviews - The swan pricess the secret of the castle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007436", "title": "Reviews - Up on the roof.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007437", "title": "Reviews - Welcome to Sarajevo.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_007438", "title": "Reviews - Will it snow for Christmas?/ Y'aura t'il de la neige a Noel.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_007439", "title": "Video - The addiction.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007440", "title": "Video - Shine.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007441", "title": "Video - The funeral.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007437", "title": "Reviews - Welcome to Sarajevo."}
-next: {"id": "upfiperiod_007439", "title": "Video - The addiction."}
-citations: {"chicago": "Jane Ckarke, “Reviews - Will it snow for Christmas?/ Y'aura t'il de la neige a Noel,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 57.", "mla": "Ckarke, Jane. “Reviews - Will it snow for Christmas?/ Y'aura t'il de la neige a Noel.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 57.", "apa": "Ckarke, J. (1997, Nov). Reviews - Will it snow for Christmas?/ Y'aura t'il de la neige a Noel. <em>Sight and Sound</em>, <em>7</em>(11), 57."}
+nearby: [{"id": "upfiperiod_007435", "title": "Reviews. The swan pricess the secret of the castle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007436", "title": "Reviews. Up on the roof.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007437", "title": "Reviews. Welcome to Sarajevo.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_007438", "title": "Reviews. Will it snow for Christmas?/ Y'aura t'il de la neige a Noel.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_007439", "title": "Video. The addiction.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007440", "title": "Video. Shine.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007441", "title": "Video. The funeral.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007437", "title": "Reviews. Welcome to Sarajevo."}
+next: {"id": "upfiperiod_007439", "title": "Video. The addiction."}
+citations: {"chicago": "Jane Ckarke, “Reviews. Will it snow for Christmas?/ Y'aura t'il de la neige a Noel,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 57.", "mla": "Ckarke, Jane. “Reviews. Will it snow for Christmas?/ Y'aura t'il de la neige a Noel.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 57.", "apa": "Ckarke, J. (1997, Nov). Reviews. Will it snow for Christmas?/ Y'aura t'il de la neige a Noel. <em>Sight and Sound</em>, <em>7</em>(11), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

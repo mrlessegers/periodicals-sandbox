@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Replicant (ARTISAN)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Replicant</em> (ARTISAN)."
+title: "The Video Eye of Dr. Cyclops. Replicant (ARTISAN)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Replicant</em> (ARTISAN)."
 permalink: "/articles/upfiperiod_013802.html"
 objectid: "upfiperiod_013802"
 article_identifier: "UPFI-TCC-PER-00274.006"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 6
 issue_total: 22
-nearby: [{"id": "upfiperiod_013799", "title": "The Video Eye of Dr. Cyclops - <em>Chasing Sleep</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops - <em>Tremors 3: Back to Perfection</em> (UNIVERSAL).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013801", "title": "The Video Eye of Dr. Cyclops - <em>Final Stab</em> (CITY HEAT).", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_013802", "title": "The Video Eye of Dr. Cyclops - <em>Replicant</em> (ARTISAN).", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_013803", "title": "The Video Eye of Dr. Cyclops - <em>Horror 101</em> (KEY EAST).", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_013804", "title": "The Mothman Cometh", "pages": "pp. 30-34, 80 (6 p)", "here": false}, {"id": "upfiperiod_013805", "title": "Inhuman Frailty", "pages": "pp. 36-39 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013801", "title": "The Video Eye of Dr. Cyclops - <em>Final Stab</em> (CITY HEAT)."}
-next: {"id": "upfiperiod_013803", "title": "The Video Eye of Dr. Cyclops - <em>Horror 101</em> (KEY EAST)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Replicant</em> (ARTISAN),” <em>Fangoria</em> no. 210 (Mar 2001): 29.", "mla": "“The Video Eye of Dr. Cyclops - <em>Replicant</em> (ARTISAN).” <em>Fangoria</em>, no. 210, Mar 2001, p. 29.", "apa": "(2001, Mar). The Video Eye of Dr. Cyclops - Replicant (ARTISAN). <em>Fangoria</em>(210), 29."}
+nearby: [{"id": "upfiperiod_013799", "title": "The Video Eye of Dr. Cyclops. <em>Chasing Sleep</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops. <em>Tremors 3: Back to Perfection</em> (UNIVERSAL).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013801", "title": "The Video Eye of Dr. Cyclops. <em>Final Stab</em> (CITY HEAT).", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_013802", "title": "The Video Eye of Dr. Cyclops. <em>Replicant</em> (ARTISAN).", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_013803", "title": "The Video Eye of Dr. Cyclops. <em>Horror 101</em> (KEY EAST).", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_013804", "title": "The Mothman Cometh", "pages": "pp. 30-34, 80 (6 p)", "here": false}, {"id": "upfiperiod_013805", "title": "Inhuman Frailty", "pages": "pp. 36-39 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013801", "title": "The Video Eye of Dr. Cyclops. <em>Final Stab</em> (CITY HEAT)."}
+next: {"id": "upfiperiod_013803", "title": "The Video Eye of Dr. Cyclops. <em>Horror 101</em> (KEY EAST)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Replicant</em> (ARTISAN),” <em>Fangoria</em> no. 210 (Mar 2001): 29.", "mla": "“The Video Eye of Dr. Cyclops. <em>Replicant</em> (ARTISAN).” <em>Fangoria</em>, no. 210, Mar 2001, p. 29.", "apa": "(2001, Mar). The Video Eye of Dr. Cyclops. Replicant (ARTISAN). <em>Fangoria</em>(210), 29."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

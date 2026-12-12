@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Frauds."
-title_html: "Video - <em>Frauds</em>."
+title: "Video. Frauds."
+title_html: "Video. <em>Frauds</em>."
 permalink: "/articles/upfiperiod_003880.html"
 objectid: "upfiperiod_003880"
 article_identifier: "UPFI-TCC-PER-00083.046"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 46
 issue_total: 143
-nearby: [{"id": "upfiperiod_003877", "title": "Video - <em>Alive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003878", "title": "Video - <em>Bad Behaviour</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003879", "title": "Video - <em>Boxing Helena</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003880", "title": "Video - <em>Frauds</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003881", "title": "Video - <em>Indecent Proposal</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003882", "title": "Video - <em>The Last Days of Chez Nous</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003883", "title": "Video - <em>Nowhere to Run</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003879", "title": "Video - <em>Boxing Helena</em>."}
-next: {"id": "upfiperiod_003881", "title": "Video - <em>Indecent Proposal</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Frauds</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video - <em>Frauds</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video - Frauds. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
+nearby: [{"id": "upfiperiod_003877", "title": "Video. <em>Alive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003878", "title": "Video. <em>Bad Behaviour</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003879", "title": "Video. <em>Boxing Helena</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003880", "title": "Video. <em>Frauds</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003881", "title": "Video. <em>Indecent Proposal</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003882", "title": "Video. <em>The Last Days of Chez Nous</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003883", "title": "Video. <em>Nowhere to Run</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003879", "title": "Video. <em>Boxing Helena</em>."}
+next: {"id": "upfiperiod_003881", "title": "Video. <em>Indecent Proposal</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Frauds</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video. <em>Frauds</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video. Frauds. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

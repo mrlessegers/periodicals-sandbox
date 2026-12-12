@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Dangerous Red."
-title_html: "Nightmare Library - <em>Dangerous Red</em>."
+title: "Nightmare Library. Dangerous Red."
+title_html: "Nightmare Library. <em>Dangerous Red</em>."
 permalink: "/articles/upfiperiod_014029.html"
 objectid: "upfiperiod_014029"
 article_identifier: "UPFI-TCC-PER-00284.018"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 18
 issue_total: 22
-nearby: [{"id": "upfiperiod_014026", "title": "DVD Dungeon", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_014027", "title": "Christopher Lee: The Last Horror Star, Part One", "pages": "pp. 74-80 (7 p)", "here": false}, {"id": "upfiperiod_014028", "title": "School Killer Goes Absent", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_014029", "title": "Nightmare Library - <em>Dangerous Red</em>.", "pages": "p. 84 (1 p)", "here": true}, {"id": "upfiperiod_014030", "title": "Nightmare Library - <em>The Good House</em>.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_014031", "title": "Nightmare Library - <em>To Wake the Dead</em>.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_014032", "title": "Nightmare Library - <em>The Harvest</em>.", "pages": "p. 85 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014026", "title": "DVD Dungeon", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_014027", "title": "Christopher Lee: The Last Horror Star, Part One", "pages": "pp. 74-80 (7 p)", "here": false}, {"id": "upfiperiod_014028", "title": "School Killer Goes Absent", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_014029", "title": "Nightmare Library. <em>Dangerous Red</em>.", "pages": "p. 84 (1 p)", "here": true}, {"id": "upfiperiod_014030", "title": "Nightmare Library. <em>The Good House</em>.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_014031", "title": "Nightmare Library. <em>To Wake the Dead</em>.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_014032", "title": "Nightmare Library. <em>The Harvest</em>.", "pages": "p. 85 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014028", "title": "School Killer Goes Absent"}
-next: {"id": "upfiperiod_014030", "title": "Nightmare Library - <em>The Good House</em>."}
-citations: {"chicago": "Thomas Deja, “Nightmare Library - <em>Dangerous Red</em>,” <em>Fangoria</em> no. 227 (Oct 2003): 84.", "mla": "Deja, Thomas. “Nightmare Library - <em>Dangerous Red</em>.” <em>Fangoria</em>, no. 227, Oct 2003, p. 84.", "apa": "Deja, T. (2003, Oct). Nightmare Library - Dangerous Red. <em>Fangoria</em>(227), 84."}
+next: {"id": "upfiperiod_014030", "title": "Nightmare Library. <em>The Good House</em>."}
+citations: {"chicago": "Thomas Deja, “Nightmare Library. <em>Dangerous Red</em>,” <em>Fangoria</em> no. 227 (Oct 2003): 84.", "mla": "Deja, Thomas. “Nightmare Library. <em>Dangerous Red</em>.” <em>Fangoria</em>, no. 227, Oct 2003, p. 84.", "apa": "Deja, T. (2003, Oct). Nightmare Library. Dangerous Red. <em>Fangoria</em>(227), 84."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

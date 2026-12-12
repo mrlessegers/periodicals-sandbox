@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Are They Really So Awful?: A Cameraman's Chronicle."
-title_html: "Books - Are They Really So Awful?: A Cameraman's Chronicle."
+title: "Books. Are They Really So Awful?: A Cameraman's Chronicle."
+title_html: "Books. Are They Really So Awful?: A Cameraman's Chronicle."
 permalink: "/articles/upfiperiod_005533.html"
 objectid: "upfiperiod_005533"
 article_identifier: "UPFI-TCC-PER-00098.011"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 11
 issue_total: 147
-nearby: [{"id": "upfiperiod_005530", "title": "Shocks and Prejudice.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_005531", "title": "The Wicker Man and Others.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_005532", "title": "Books - Getting a life - Katharine Hepburn.", "pages": "pp. 30-32 (3 p)", "here": false}, {"id": "upfiperiod_005533", "title": "Books - Are They Really So Awful?: A Cameraman's Chronicle.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_005534", "title": "Books - Burt Lancaster: The Terrible-Tempered Charmer.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005535", "title": "Books - Garbo: A Biography.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005536", "title": "Books - A Haunted Life: A Biography of Anthony Perkins.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005532", "title": "Books - Getting a life - Katharine Hepburn."}
-next: {"id": "upfiperiod_005534", "title": "Books - Burt Lancaster: The Terrible-Tempered Charmer."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Are They Really So Awful?: A Cameraman's Chronicle,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 32.", "mla": "Christie, Ian, et al. “Books - Are They Really So Awful?: A Cameraman's Chronicle.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 32.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Are They Really So Awful?: A Cameraman's Chronicle. <em>Sight and Sound</em>, <em>5</em>(8), 32."}
+nearby: [{"id": "upfiperiod_005530", "title": "Shocks and Prejudice.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_005531", "title": "The Wicker Man and Others.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_005532", "title": "Books. Getting a life - Katharine Hepburn.", "pages": "pp. 30-32 (3 p)", "here": false}, {"id": "upfiperiod_005533", "title": "Books. Are They Really So Awful?: A Cameraman's Chronicle.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_005534", "title": "Books. Burt Lancaster: The Terrible-Tempered Charmer.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005535", "title": "Books. Garbo: A Biography.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005536", "title": "Books. A Haunted Life: A Biography of Anthony Perkins.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005532", "title": "Books. Getting a life - Katharine Hepburn."}
+next: {"id": "upfiperiod_005534", "title": "Books. Burt Lancaster: The Terrible-Tempered Charmer."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Are They Really So Awful?: A Cameraman's Chronicle,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 32.", "mla": "Christie, Ian, et al. “Books. Are They Really So Awful?: A Cameraman's Chronicle.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 32.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Are They Really So Awful?: A Cameraman's Chronicle. <em>Sight and Sound</em>, <em>5</em>(8), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

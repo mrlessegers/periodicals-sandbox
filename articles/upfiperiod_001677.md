@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Locarno."
-title_html: "Festivals - Locarno."
+title: "Festivals. Locarno."
+title_html: "Festivals. Locarno."
 permalink: "/articles/upfiperiod_001677.html"
 objectid: "upfiperiod_001677"
 article_identifier: "UPFI-TCC-PER-00037.032"
@@ -26,10 +26,10 @@ issue_year: "1992-1993"
 link_external: ""
 position: 32
 issue_total: 33
-nearby: [{"id": "upfiperiod_001674", "title": "Festivals - Fukuoka.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_001675", "title": "Festivals - Jerusalem.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001676", "title": "Festivals - Karlovy Vary.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_001677", "title": "Festivals - Locarno.", "pages": "pp. 97-99 (3 p)", "here": true}, {"id": "upfiperiod_001678", "title": "Festivals - La Rochelle.", "pages": "pp. 99-100 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001676", "title": "Festivals - Karlovy Vary."}
-next: {"id": "upfiperiod_001678", "title": "Festivals - La Rochelle."}
-citations: {"chicago": "Max Tessier, “Festivals - Locarno,” <em>Cinemaya: The Asian Film Quarterly</em> 17 & 18, no. 1 (Autumn-Winter 1992-1993): 97–99.", "mla": "Tessier, Max. “Festivals - Locarno.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 17 & 18, no. 1, Autumn-Winter 1992-1993, pp. 97–99.", "apa": "Tessier, M. (1992-1993, Autumn-Winter). Festivals - Locarno. <em>Cinemaya: The Asian Film Quarterly</em>, <em>17 & 18</em>(1), 97–99."}
+nearby: [{"id": "upfiperiod_001674", "title": "Festivals. Fukuoka.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_001675", "title": "Festivals. Jerusalem.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001676", "title": "Festivals. Karlovy Vary.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_001677", "title": "Festivals. Locarno.", "pages": "pp. 97-99 (3 p)", "here": true}, {"id": "upfiperiod_001678", "title": "Festivals. La Rochelle.", "pages": "pp. 99-100 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001676", "title": "Festivals. Karlovy Vary."}
+next: {"id": "upfiperiod_001678", "title": "Festivals. La Rochelle."}
+citations: {"chicago": "Max Tessier, “Festivals. Locarno,” <em>Cinemaya: The Asian Film Quarterly</em> 17 & 18, no. 1 (Autumn-Winter 1992-1993): 97–99.", "mla": "Tessier, Max. “Festivals. Locarno.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 17 & 18, no. 1, Autumn-Winter 1992-1993, pp. 97–99.", "apa": "Tessier, M. (1992-1993, Autumn-Winter). Festivals. Locarno. <em>Cinemaya: The Asian Film Quarterly</em>, <em>17 & 18</em>(1), 97–99."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

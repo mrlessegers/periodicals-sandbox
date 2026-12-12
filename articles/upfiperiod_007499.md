@@ -26,9 +26,9 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 88
-nearby: [{"id": "upfiperiod_007499", "title": "Sam Fuller1911-1997 - Leading fearlessly.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007500", "title": "The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007501", "title": "Paris Notes - Oh-so-French.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007502", "title": "Born again.", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007499", "title": "Sam Fuller1911-1997 - Leading fearlessly.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007500", "title": "The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007501", "title": "Paris Notes - Oh-so-French.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007502", "title": "Born again.", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_007500", "title": "The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."}
+next: {"id": "upfiperiod_007500", "title": "The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."}
 citations: {"chicago": "Nick James, “Sam Fuller1911-1997 - Leading fearlessly,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 3.", "mla": "James, Nick. “Sam Fuller1911-1997 - Leading fearlessly.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 3.", "apa": "James, N. (1997, Dec). Sam Fuller1911-1997 - Leading fearlessly. <em>Sight and Sound</em>, <em>7</em>(12), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

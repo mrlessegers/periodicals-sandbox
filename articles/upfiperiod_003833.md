@@ -26,8 +26,8 @@ issue_year: "1993"
 link_external: ""
 position: 158
 issue_total: 158
-nearby: [{"id": "upfiperiod_003830", "title": "Video - <em>Ghostbusters/Ghostbusters II</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003831", "title": "Video - <em>Running on Empty</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003832", "title": "Video - <em>The Terminal Man</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003833", "title": "WInd Up.", "pages": "p. 70 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_003832", "title": "Video - <em>The Terminal Man</em>."}
+nearby: [{"id": "upfiperiod_003830", "title": "Video. <em>Ghostbusters/Ghostbusters II</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003831", "title": "Video. <em>Running on Empty</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003832", "title": "Video. <em>The Terminal Man</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003833", "title": "WInd Up.", "pages": "p. 70 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_003832", "title": "Video. <em>The Terminal Man</em>."}
 next: null
 citations: {"chicago": "Peter Dean, “WInd Up,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 70.", "mla": "Dean, Peter. “WInd Up.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 70.", "apa": "Dean, P. (1993, Apr). WInd Up. <em>Sight and Sound</em>, <em>3</em>(4), 70."}
 location: "Teddy Co Periodical Collection Section"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Snow White and the Seven Drawfs."
-title_html: "Video - <em>Snow White and the Seven Drawfs</em>."
+title: "Video. Snow White and the Seven Drawfs."
+title_html: "Video. <em>Snow White and the Seven Drawfs</em>."
 permalink: "/articles/upfiperiod_005117.html"
 objectid: "upfiperiod_005117"
 article_identifier: "UPFI-TCC-PER-00093.095"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 95
 issue_total: 109
-nearby: [{"id": "upfiperiod_005114", "title": "Video - <em>The Secret Adventurers of Tom Thumb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005115", "title": "Video - <em>Slaughter of the Innocents</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005116", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005117", "title": "Video - <em>Snow White and the Seven Drawfs</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005118", "title": "Video - <em>Soft Top, Hard Shoulder</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005119", "title": "Video - <em>Surf Ninjas</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005120", "title": "Video - <em>Tombstone</em>.", "pages": "", "here": false}]
+nearby: [{"id": "upfiperiod_005114", "title": "Video. <em>The Secret Adventurers of Tom Thumb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005115", "title": "Video. <em>Slaughter of the Innocents</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005116", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005117", "title": "Video. <em>Snow White and the Seven Drawfs</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005118", "title": "Video. <em>Soft Top, Hard Shoulder</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005119", "title": "Video. <em>Surf Ninjas</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005120", "title": "Video. <em>Tombstone</em>.", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_005116", "title": "Endnotes."}
-next: {"id": "upfiperiod_005118", "title": "Video - <em>Soft Top, Hard Shoulder</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Snow White and the Seven Drawfs</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Snow White and the Seven Drawfs</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Snow White and the Seven Drawfs. <em>Sight and Sound</em>, <em>4</em>(12)."}
+next: {"id": "upfiperiod_005118", "title": "Video. <em>Soft Top, Hard Shoulder</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Snow White and the Seven Drawfs</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Snow White and the Seven Drawfs</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Snow White and the Seven Drawfs. <em>Sight and Sound</em>, <em>4</em>(12)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

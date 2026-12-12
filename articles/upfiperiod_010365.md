@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Taking a backseat."
-title_html: "Opening shots - Taking a backseat."
+title: "Opening shots. Taking a backseat."
+title_html: "Opening shots. Taking a backseat."
 permalink: "/articles/upfiperiod_010365.html"
 objectid: "upfiperiod_010365"
 article_identifier: "UPFI-TCC-PER-00154.009"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 9
 issue_total: 99
-nearby: [{"id": "upfiperiod_010362", "title": "Opening shots - Not in my name.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010363", "title": "Opening shots - Alex Cox's 10,000 ways to die - Call to arms.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010364", "title": "Opening shots - The last 10 films I've seen: Roman Polanski.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010365", "title": "Opening shots - Taking a backseat.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010366", "title": "Opening shots - From the desk of.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010367", "title": "Opening shots - Site specifics - Growth industry.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010368", "title": "Opening shots - The last 10 films I've seen: Alain Guiraudie.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010364", "title": "Opening shots - The last 10 films I've seen: Roman Polanski."}
-next: {"id": "upfiperiod_010366", "title": "Opening shots - From the desk of."}
-citations: {"chicago": "“Opening shots - Taking a backseat,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 10.", "mla": "“Opening shots - Taking a backseat.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 10.", "apa": "(2014, Jan-Feb). Opening shots - Taking a backseat. <em>Film Comment</em>, <em>50</em>(1), 10."}
+nearby: [{"id": "upfiperiod_010362", "title": "Opening shots. Not in my name.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010363", "title": "Opening shots. Alex Cox's 10,000 ways to die - Call to arms.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010364", "title": "Opening shots. The last 10 films I've seen: Roman Polanski.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010365", "title": "Opening shots. Taking a backseat.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010366", "title": "Opening shots. From the desk of.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010367", "title": "Opening shots. Site specifics - Growth industry.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010368", "title": "Opening shots. The last 10 films I've seen: Alain Guiraudie.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010364", "title": "Opening shots. The last 10 films I've seen: Roman Polanski."}
+next: {"id": "upfiperiod_010366", "title": "Opening shots. From the desk of."}
+citations: {"chicago": "“Opening shots. Taking a backseat,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 10.", "mla": "“Opening shots. Taking a backseat.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 10.", "apa": "(2014, Jan-Feb). Opening shots. Taking a backseat. <em>Film Comment</em>, <em>50</em>(1), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

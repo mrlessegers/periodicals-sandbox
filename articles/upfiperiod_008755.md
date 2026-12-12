@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - In production: Edward Norton."
-title_html: "Rushes - In production: Edward Norton."
+title: "Rushes. In production: Edward Norton."
+title_html: "Rushes. In production: Edward Norton."
 permalink: "/articles/upfiperiod_008755.html"
 objectid: "upfiperiod_008755"
 article_identifier: "UPFI-TCC-PER-00127.020"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 20
 issue_total: 104
-nearby: [{"id": "upfiperiod_008752", "title": "Rushes - In production: Gyorgy Palfi.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008753", "title": "Rushes - In production: Warren Beatty.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008754", "title": "Rushes - In production: Yorgos Lanthimos.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008755", "title": "Rushes - In production: Edward Norton.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_008756", "title": "Rushes - In production: Duane Hopkins.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008757", "title": "Rushes - In production: Zhang Yimou.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008758", "title": "Festivals - Berlin: no alarms, no surprises.", "pages": "pp. 18-20 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_008754", "title": "Rushes - In production: Yorgos Lanthimos."}
-next: {"id": "upfiperiod_008756", "title": "Rushes - In production: Duane Hopkins."}
-citations: {"chicago": "“Rushes - In production: Edward Norton,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 16.", "mla": "“Rushes - In production: Edward Norton.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 16.", "apa": "(2014, Apr). Rushes - In production: Edward Norton. <em>Sight and Sound</em>, <em>24</em>(4), 16."}
+nearby: [{"id": "upfiperiod_008752", "title": "Rushes. In production: Gyorgy Palfi.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008753", "title": "Rushes. In production: Warren Beatty.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008754", "title": "Rushes. In production: Yorgos Lanthimos.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008755", "title": "Rushes. In production: Edward Norton.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_008756", "title": "Rushes. In production: Duane Hopkins.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008757", "title": "Rushes. In production: Zhang Yimou.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008758", "title": "Festivals. Berlin: no alarms, no surprises.", "pages": "pp. 18-20 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_008754", "title": "Rushes. In production: Yorgos Lanthimos."}
+next: {"id": "upfiperiod_008756", "title": "Rushes. In production: Duane Hopkins."}
+citations: {"chicago": "“Rushes. In production: Edward Norton,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 16.", "mla": "“Rushes. In production: Edward Norton.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 16.", "apa": "(2014, Apr). Rushes. In production: Edward Norton. <em>Sight and Sound</em>, <em>24</em>(4), 16."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

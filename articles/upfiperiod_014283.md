@@ -26,9 +26,9 @@ issue_year: "1984"
 link_external: ""
 position: 1
 issue_total: 29
-nearby: [{"id": "upfiperiod_014283", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014284", "title": "The Bookshelf - <em>Video Camera Techniques</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014285", "title": "The Bookshelf - <em>The Independent Film/Videomakers Guide</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014286", "title": "The Bookshelf - <em>Film/Video Budgets</em>.", "pages": "p. 20 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014283", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014284", "title": "The Bookshelf. <em>Video Camera Techniques</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014285", "title": "The Bookshelf. <em>The Independent Film/Videomakers Guide</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014286", "title": "The Bookshelf. <em>Film/Video Budgets</em>.", "pages": "p. 20 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014284", "title": "The Bookshelf - <em>Video Camera Techniques</em>."}
+next: {"id": "upfiperiod_014284", "title": "The Bookshelf. <em>Video Camera Techniques</em>."}
 citations: {"chicago": "Richard Patterson, “From the Editor,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 7.", "mla": "Patterson, Richard. “From the Editor.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 7.", "apa": "Patterson, R. (1984, Nov). From the Editor. <em>American Cinematographer</em>, <em>65</em>(10), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

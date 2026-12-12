@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Bad Women: Regulating Sexuality in Early American Cinema."
-title_html: "Books - <em>Bad Women: Regulating Sexuality in Early American Cinema</em>."
+title: "Books. Bad Women: Regulating Sexuality in Early American Cinema."
+title_html: "Books. <em>Bad Women: Regulating Sexuality in Early American Cinema</em>."
 permalink: "/articles/upfiperiod_006249.html"
 objectid: "upfiperiod_006249"
 article_identifier: "UPFI-TCC-PER-00104.020"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 20
 issue_total: 162
-nearby: [{"id": "upfiperiod_006246", "title": "Books - <em>Gaumont British Cinema</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006247", "title": "Books - <em>Silent Film</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006248", "title": "Books - <em>Talking Films</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006249", "title": "Books - <em>Bad Women: Regulating Sexuality in Early American Cinema</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_006250", "title": "Books - <em>Carry On Laughing: A Celebration</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006251", "title": "Books - <em>Clint Eastwood: Actor and Director</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006252", "title": "Books - <em>Cinemas of the Black Diaspora: Diversity, Dependence, and Oppositionality</em>.", "pages": "p. 42 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006248", "title": "Books - <em>Talking Films</em>."}
-next: {"id": "upfiperiod_006250", "title": "Books - <em>Carry On Laughing: A Celebration</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Bad Women: Regulating Sexuality in Early American Cinema</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 42.", "mla": "Christie, Ian, et al. “Books - <em>Bad Women: Regulating Sexuality in Early American Cinema</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 42.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Bad Women: Regulating Sexuality in Early American Cinema. <em>Sight and Sound</em>, <em>6</em>(5), 42."}
+nearby: [{"id": "upfiperiod_006246", "title": "Books. <em>Gaumont British Cinema</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006247", "title": "Books. <em>Silent Film</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006248", "title": "Books. <em>Talking Films</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006249", "title": "Books. <em>Bad Women: Regulating Sexuality in Early American Cinema</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_006250", "title": "Books. <em>Carry On Laughing: A Celebration</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006251", "title": "Books. <em>Clint Eastwood: Actor and Director</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006252", "title": "Books. <em>Cinemas of the Black Diaspora: Diversity, Dependence, and Oppositionality</em>.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006248", "title": "Books. <em>Talking Films</em>."}
+next: {"id": "upfiperiod_006250", "title": "Books. <em>Carry On Laughing: A Celebration</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Bad Women: Regulating Sexuality in Early American Cinema</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 42.", "mla": "Christie, Ian, et al. “Books. <em>Bad Women: Regulating Sexuality in Early American Cinema</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 42.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books. Bad Women: Regulating Sexuality in Early American Cinema. <em>Sight and Sound</em>, <em>6</em>(5), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

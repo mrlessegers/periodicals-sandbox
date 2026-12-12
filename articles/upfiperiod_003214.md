@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Another You."
-title_html: "Video - <em>Another You</em>."
+title: "Video. Another You."
+title_html: "Video. <em>Another You</em>."
 permalink: "/articles/upfiperiod_003214.html"
 objectid: "upfiperiod_003214"
 article_identifier: "UPFI-TCC-PER-00078.064"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 64
 issue_total: 145
-nearby: [{"id": "upfiperiod_003211", "title": "Video - <em>Naked Lunch</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003212", "title": "Video - <em>Once Upon a Crime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003213", "title": "Video - <em>Shining Through</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003214", "title": "Video - <em>Another You</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003215", "title": "Video - <em>Bad Attitudes</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003216", "title": "Video - <em>Battling for Baby</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003217", "title": "Video - <em>Blackmail</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003213", "title": "Video - <em>Shining Through</em>."}
-next: {"id": "upfiperiod_003215", "title": "Video - <em>Bad Attitudes</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Another You</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66.", "mla": "Kermode, Mark. “Video - <em>Another You</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 66.", "apa": "Kermode, M. (1992, Sept). Video - Another You. <em>Sight and Sound</em>, <em>2</em>(5), 66."}
+nearby: [{"id": "upfiperiod_003211", "title": "Video. <em>Naked Lunch</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003212", "title": "Video. <em>Once Upon a Crime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003213", "title": "Video. <em>Shining Through</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003214", "title": "Video. <em>Another You</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003215", "title": "Video. <em>Bad Attitudes</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003216", "title": "Video. <em>Battling for Baby</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003217", "title": "Video. <em>Blackmail</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003213", "title": "Video. <em>Shining Through</em>."}
+next: {"id": "upfiperiod_003215", "title": "Video. <em>Bad Attitudes</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Another You</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66.", "mla": "Kermode, Mark. “Video. <em>Another You</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 66.", "apa": "Kermode, M. (1992, Sept). Video. Another You. <em>Sight and Sound</em>, <em>2</em>(5), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

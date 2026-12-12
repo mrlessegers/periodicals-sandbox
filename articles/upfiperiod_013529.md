@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - My Soul to Keep."
-title_html: "Nightmare Library - <em>My Soul to Keep</em>."
+title: "Nightmare Library. My Soul to Keep."
+title_html: "Nightmare Library. <em>My Soul to Keep</em>."
 permalink: "/articles/upfiperiod_013529.html"
 objectid: "upfiperiod_013529"
 article_identifier: "UPFI-TCC-PER-00261.018"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 18
 issue_total: 20
-nearby: [{"id": "upfiperiod_013526", "title": "Lycantropus: Paul Naschy Howls Again", "pages": "pp. 66-67, 82 (3 p)", "here": false}, {"id": "upfiperiod_013527", "title": "Nightmare Library - <em>Revelations</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013528", "title": "Nightmare Library - <em>'48</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013529", "title": "Nightmare Library - <em>My Soul to Keep</em>.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_013530", "title": "Nightmare Library - <em>The Ignored</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013531", "title": "Nightmare Library - <em>Jumpers</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013528", "title": "Nightmare Library - <em>'48</em>."}
-next: {"id": "upfiperiod_013530", "title": "Nightmare Library - <em>The Ignored</em>."}
-citations: {"chicago": "Thomas Deja, “Nightmare Library - <em>My Soul to Keep</em>,” <em>Fangoria</em> no. 165 (Aug 1997): 68–69.", "mla": "Deja, Thomas. “Nightmare Library - <em>My Soul to Keep</em>.” <em>Fangoria</em>, no. 165, Aug 1997, pp. 68–69.", "apa": "Deja, T. (1997, Aug). Nightmare Library - My Soul to Keep. <em>Fangoria</em>(165), 68–69."}
+nearby: [{"id": "upfiperiod_013526", "title": "Lycantropus: Paul Naschy Howls Again", "pages": "pp. 66-67, 82 (3 p)", "here": false}, {"id": "upfiperiod_013527", "title": "Nightmare Library. <em>Revelations</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013528", "title": "Nightmare Library. <em>'48</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013529", "title": "Nightmare Library. <em>My Soul to Keep</em>.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_013530", "title": "Nightmare Library. <em>The Ignored</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013531", "title": "Nightmare Library. <em>Jumpers</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013528", "title": "Nightmare Library. <em>'48</em>."}
+next: {"id": "upfiperiod_013530", "title": "Nightmare Library. <em>The Ignored</em>."}
+citations: {"chicago": "Thomas Deja, “Nightmare Library. <em>My Soul to Keep</em>,” <em>Fangoria</em> no. 165 (Aug 1997): 68–69.", "mla": "Deja, Thomas. “Nightmare Library. <em>My Soul to Keep</em>.” <em>Fangoria</em>, no. 165, Aug 1997, pp. 68–69.", "apa": "Deja, T. (1997, Aug). Nightmare Library. My Soul to Keep. <em>Fangoria</em>(165), 68–69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

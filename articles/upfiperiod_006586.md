@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Mary Reilly."
-title_html: "Video - <em>Mary Reilly</em>."
+title: "Video. Mary Reilly."
+title_html: "Video. <em>Mary Reilly</em>."
 permalink: "/articles/upfiperiod_006586.html"
 objectid: "upfiperiod_006586"
 article_identifier: "UPFI-TCC-PER-00106.103"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 103
 issue_total: 144
-nearby: [{"id": "upfiperiod_006583", "title": "Video - <em>Day of the Dead</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006584", "title": "Video - <em>Secret & Lies</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006585", "title": "Video - <em>Last Man Standing</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006586", "title": "Video - <em>Mary Reilly</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_006587", "title": "Video - <em>The Demolitionist</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006588", "title": "Video - <em>A Boy Called Hate</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006589", "title": "Video - <em>Les Dames du bois de Boulogne</em>.", "pages": "p. 65 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006585", "title": "Video - <em>Last Man Standing</em>."}
-next: {"id": "upfiperiod_006587", "title": "Video - <em>The Demolitionist</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Mary Reilly</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 65.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Mary Reilly</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 65.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - Mary Reilly. <em>Sight and Sound</em>, <em>7</em>(2), 65."}
+nearby: [{"id": "upfiperiod_006583", "title": "Video. <em>Day of the Dead</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006584", "title": "Video. <em>Secret & Lies</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006585", "title": "Video. <em>Last Man Standing</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006586", "title": "Video. <em>Mary Reilly</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_006587", "title": "Video. <em>The Demolitionist</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006588", "title": "Video. <em>A Boy Called Hate</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006589", "title": "Video. <em>Les Dames du bois de Boulogne</em>.", "pages": "p. 65 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006585", "title": "Video. <em>Last Man Standing</em>."}
+next: {"id": "upfiperiod_006587", "title": "Video. <em>The Demolitionist</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Mary Reilly</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 65.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Mary Reilly</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 65.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. Mary Reilly. <em>Sight and Sound</em>, <em>7</em>(2), 65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

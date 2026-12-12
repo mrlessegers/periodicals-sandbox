@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Newsreel - Indian Photographer's Technical Breakthrough."
-title_html: "Newsreel - Indian Photographer's Technical Breakthrough."
+title: "Newsreel. Indian Photographer's Technical Breakthrough."
+title_html: "Newsreel. Indian Photographer's Technical Breakthrough."
 permalink: "/articles/upfiperiod_001641.html"
 objectid: "upfiperiod_001641"
 article_identifier: "UPFI-TCC-PER-00036.030"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 30
 issue_total: 33
-nearby: [{"id": "upfiperiod_001638", "title": "Newsreel - Furore in Damascus.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001639", "title": "Newsreel - Chen Kaige's new film <em>Farewell to My Concubine</em> is expected to be ready in October this year.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001640", "title": "Newsreel - Iranian Critics Choose...", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001641", "title": "Newsreel - Indian Photographer's Technical Breakthrough.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_001642", "title": "Newsreel - During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world...", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_001643", "title": "Obituary - Satyajit Ray (1921-1992).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_001644", "title": "Obituary - Shinsuke Ogawa.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001640", "title": "Newsreel - Iranian Critics Choose..."}
-next: {"id": "upfiperiod_001642", "title": "Newsreel - During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world..."}
-citations: {"chicago": "Benoy] [Behl, “Newsreel - Indian Photographer's Technical Breakthrough,” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 62.", "mla": "[Behl, Benoy]. “Newsreel - Indian Photographer's Technical Breakthrough.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, p. 62.", "apa": "[Behl, B. (1992, Spring). Newsreel - Indian Photographer's Technical Breakthrough. <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 62."}
+nearby: [{"id": "upfiperiod_001638", "title": "Newsreel. Furore in Damascus.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001639", "title": "Newsreel. Chen Kaige's new film <em>Farewell to My Concubine</em> is expected to be ready in October this year.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001640", "title": "Newsreel. Iranian Critics Choose...", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001641", "title": "Newsreel. Indian Photographer's Technical Breakthrough.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_001642", "title": "Newsreel. During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world...", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_001643", "title": "Obituary. Satyajit Ray (1921-1992).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_001644", "title": "Obituary. Shinsuke Ogawa.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001640", "title": "Newsreel. Iranian Critics Choose..."}
+next: {"id": "upfiperiod_001642", "title": "Newsreel. During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world..."}
+citations: {"chicago": "Benoy] [Behl, “Newsreel. Indian Photographer's Technical Breakthrough,” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 62.", "mla": "[Behl, Benoy]. “Newsreel. Indian Photographer's Technical Breakthrough.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, p. 62.", "apa": "[Behl, B. (1992, Spring). Newsreel. Indian Photographer's Technical Breakthrough. <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - The Fortune Cookie."
-title_html: "Staff Recommendations - The Fortune Cookie."
+title: "Staff Recommendations. The Fortune Cookie."
+title_html: "Staff Recommendations. The Fortune Cookie."
 permalink: "/articles/upfiperiod_002846.html"
 objectid: "upfiperiod_002846"
 article_identifier: "UPFI-TCC-PER-00072.047"
@@ -26,10 +26,10 @@ issue_year: "2017"
 link_external: ""
 position: 47
 issue_total: 61
-nearby: [{"id": "upfiperiod_002843", "title": "Home Video - The Young Pope.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_002844", "title": "Staff Recommendations - Behind the Door.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002845", "title": "Staff Recommendations - Mifune: The Last Samurai.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002846", "title": "Staff Recommendations - The Fortune Cookie.", "pages": "pp. 67 (1 p)", "here": true}, {"id": "upfiperiod_002847", "title": "Staff Recommendations - Tampopo.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002848", "title": "Staff Recommendations - Women on the Verge of a Nervous Breakdown.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002849", "title": "Book Reviews - Jean Renoir: A Biography.", "pages": "pp. 68-69 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002845", "title": "Staff Recommendations - Mifune: The Last Samurai."}
-next: {"id": "upfiperiod_002847", "title": "Staff Recommendations - Tampopo."}
-citations: {"chicago": "Richard Porton, “Staff Recommendations - The Fortune Cookie,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 67.", "mla": "Porton, Richard. “Staff Recommendations - The Fortune Cookie.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 67.", "apa": "Porton, R. (2017, Fall). Staff Recommendations - The Fortune Cookie. <em>Cineaste</em>, <em>42</em>(4), 67."}
+nearby: [{"id": "upfiperiod_002843", "title": "Home Video. The Young Pope.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_002844", "title": "Staff Recommendations. Behind the Door.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002845", "title": "Staff Recommendations. Mifune: The Last Samurai.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002846", "title": "Staff Recommendations. The Fortune Cookie.", "pages": "pp. 67 (1 p)", "here": true}, {"id": "upfiperiod_002847", "title": "Staff Recommendations. Tampopo.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002848", "title": "Staff Recommendations. Women on the Verge of a Nervous Breakdown.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002849", "title": "Book Reviews. Jean Renoir: A Biography.", "pages": "pp. 68-69 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002845", "title": "Staff Recommendations. Mifune: The Last Samurai."}
+next: {"id": "upfiperiod_002847", "title": "Staff Recommendations. Tampopo."}
+citations: {"chicago": "Richard Porton, “Staff Recommendations. The Fortune Cookie,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 67.", "mla": "Porton, Richard. “Staff Recommendations. The Fortune Cookie.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 67.", "apa": "Porton, R. (2017, Fall). Staff Recommendations. The Fortune Cookie. <em>Cineaste</em>, <em>42</em>(4), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

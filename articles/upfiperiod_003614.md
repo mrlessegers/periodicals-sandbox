@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sexual Response."
-title_html: "Video - <em>Sexual Response</em>."
+title: "Video. Sexual Response."
+title_html: "Video. <em>Sexual Response</em>."
 permalink: "/articles/upfiperiod_003614.html"
 objectid: "upfiperiod_003614"
 article_identifier: "UPFI-TCC-PER-00081.071"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 71
 issue_total: 131
-nearby: [{"id": "upfiperiod_003611", "title": "Video - <em>A Private Matter</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003612", "title": "Video - <em>Prototype</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003613", "title": "Video - <em>Rage and Honour II: Hostile Take-over</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003614", "title": "Video - <em>Sexual Response</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003615", "title": "Video - <em>Tales From The Crypt: Volume III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003616", "title": "Video - <em>The Toy Maker</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003617", "title": "Video - <em>Treacherous Crossing</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003613", "title": "Video - <em>Rage and Honour II: Hostile Take-over</em>."}
-next: {"id": "upfiperiod_003615", "title": "Video - <em>Tales From The Crypt: Volume III</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Sexual Response</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60.", "mla": "Kermode, Mark. “Video - <em>Sexual Response</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 60.", "apa": "Kermode, M. (1993, Mar). Video - Sexual Response. <em>Sight and Sound</em>, <em>3</em>(3), 60."}
+nearby: [{"id": "upfiperiod_003611", "title": "Video. <em>A Private Matter</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003612", "title": "Video. <em>Prototype</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003613", "title": "Video. <em>Rage and Honour II: Hostile Take-over</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003614", "title": "Video. <em>Sexual Response</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003615", "title": "Video. <em>Tales From The Crypt: Volume III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003616", "title": "Video. <em>The Toy Maker</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003617", "title": "Video. <em>Treacherous Crossing</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003613", "title": "Video. <em>Rage and Honour II: Hostile Take-over</em>."}
+next: {"id": "upfiperiod_003615", "title": "Video. <em>Tales From The Crypt: Volume III</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Sexual Response</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60.", "mla": "Kermode, Mark. “Video. <em>Sexual Response</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 60.", "apa": "Kermode, M. (1993, Mar). Video. Sexual Response. <em>Sight and Sound</em>, <em>3</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

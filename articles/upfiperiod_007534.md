@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Cinema of unease/ 40,000 years of dreaming."
-title_html: "Video - Cinema of unease/ 40,000 years of dreaming."
+title: "Video. Cinema of unease/ 40,000 years of dreaming."
+title_html: "Video. Cinema of unease/ 40,000 years of dreaming."
 permalink: "/articles/upfiperiod_007534.html"
 objectid: "upfiperiod_007534"
 article_identifier: "UPFI-TCC-PER-00115.036"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 36
 issue_total: 88
-nearby: [{"id": "upfiperiod_007531", "title": "Reviews - This world, then the fireworks.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007532", "title": "Reviews - Under the skin.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007533", "title": "Video - Cross of iron.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007534", "title": "Video - Cinema of unease/ 40,000 years of dreaming.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_007535", "title": "Video - The people vs. Larry Flynt.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007536", "title": "Video - Le mepris.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007537", "title": "Video - William Shakespeare's Romeo + Juliet.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007533", "title": "Video - Cross of iron."}
-next: {"id": "upfiperiod_007535", "title": "Video - The people vs. Larry Flynt."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Cinema of unease/ 40,000 years of dreaming,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Cinema of unease/ 40,000 years of dreaming.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - Cinema of unease/ 40,000 years of dreaming. <em>Sight and Sound</em>, <em>7</em>(12), 58."}
+nearby: [{"id": "upfiperiod_007531", "title": "Reviews. This world, then the fireworks.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007532", "title": "Reviews. Under the skin.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007533", "title": "Video. Cross of iron.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007534", "title": "Video. Cinema of unease/ 40,000 years of dreaming.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_007535", "title": "Video. The people vs. Larry Flynt.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007536", "title": "Video. Le mepris.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007537", "title": "Video. William Shakespeare's Romeo + Juliet.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007533", "title": "Video. Cross of iron."}
+next: {"id": "upfiperiod_007535", "title": "Video. The people vs. Larry Flynt."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Cinema of unease/ 40,000 years of dreaming,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Cinema of unease/ 40,000 years of dreaming.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. Cinema of unease/ 40,000 years of dreaming. <em>Sight and Sound</em>, <em>7</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

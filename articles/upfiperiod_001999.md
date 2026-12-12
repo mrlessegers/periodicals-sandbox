@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Singapore."
-title_html: "Festivals - Singapore."
+title: "Festivals. Singapore."
+title_html: "Festivals. Singapore."
 permalink: "/articles/upfiperiod_001999.html"
 objectid: "upfiperiod_001999"
 article_identifier: "UPFI-TCC-PER-00047.018"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 18
 issue_total: 30
-nearby: [{"id": "upfiperiod_001996", "title": "Festivals - La Rochelle.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_001997", "title": "Festivals - Oberhausen.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_001998", "title": "Festivals - Pesaro.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_001999", "title": "Festivals - Singapore.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_002000", "title": "Festivals - Tashkent.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002001", "title": "Cannes at 50!", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002002", "title": "A Hectic Jubilee.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001998", "title": "Festivals - Pesaro."}
-next: {"id": "upfiperiod_002000", "title": "Festivals - Tashkent."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Singapore,” <em>Cinemaya: The Asian Film Quarterly</em> 37, no. 1 (Summer 1997): 53–54.", "mla": "Vasudev, Aruna. “Festivals - Singapore.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 37, no. 1, Summer 1997, pp. 53–54.", "apa": "Vasudev, A. (1997, Summer). Festivals - Singapore. <em>Cinemaya: The Asian Film Quarterly</em>, <em>37</em>(1), 53–54."}
+nearby: [{"id": "upfiperiod_001996", "title": "Festivals. La Rochelle.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_001997", "title": "Festivals. Oberhausen.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_001998", "title": "Festivals. Pesaro.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_001999", "title": "Festivals. Singapore.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_002000", "title": "Festivals. Tashkent.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002001", "title": "Cannes at 50!", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002002", "title": "A Hectic Jubilee.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001998", "title": "Festivals. Pesaro."}
+next: {"id": "upfiperiod_002000", "title": "Festivals. Tashkent."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Singapore,” <em>Cinemaya: The Asian Film Quarterly</em> 37, no. 1 (Summer 1997): 53–54.", "mla": "Vasudev, Aruna. “Festivals. Singapore.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 37, no. 1, Summer 1997, pp. 53–54.", "apa": "Vasudev, A. (1997, Summer). Festivals. Singapore. <em>Cinemaya: The Asian Film Quarterly</em>, <em>37</em>(1), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

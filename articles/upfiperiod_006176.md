@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rental Premiere - Halloween: The Curse of Michael Myers."
-title_html: "Rental Premiere - <em>Halloween: The Curse of Michael Myers</em>."
+title: "Rental Premiere. Halloween: The Curse of Michael Myers."
+title_html: "Rental Premiere. <em>Halloween: The Curse of Michael Myers</em>."
 permalink: "/articles/upfiperiod_006176.html"
 objectid: "upfiperiod_006176"
 article_identifier: "UPFI-TCC-PER-00103.051"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 51
 issue_total: 103
-nearby: [{"id": "upfiperiod_006173", "title": "Rental Premiere - <em>The Birds II: Lands End</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006174", "title": "Rental Premiere - <em>Deconstructing Sarah</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006175", "title": "Rental Premiere - <em>The Glass Shield</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006176", "title": "Rental Premiere - <em>Halloween: The Curse of Michael Myers</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006177", "title": "Rental Premiere - <em>New Jersey Drive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006178", "title": "Rental Premiere - <em>Poison Ivy 2</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006179", "title": "Rental Premiere - <em>The Prophecy</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006175", "title": "Rental Premiere - <em>The Glass Shield</em>."}
-next: {"id": "upfiperiod_006177", "title": "Rental Premiere - <em>New Jersey Drive</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Rental Premiere - <em>Halloween: The Curse of Michael Myers</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Rental Premiere - <em>Halloween: The Curse of Michael Myers</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 58.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Rental Premiere - Halloween: The Curse of Michael Myers. <em>Sight and Sound</em>, <em>6</em>(3), 58."}
+nearby: [{"id": "upfiperiod_006173", "title": "Rental Premiere. <em>The Birds II: Lands End</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006174", "title": "Rental Premiere. <em>Deconstructing Sarah</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006175", "title": "Rental Premiere. <em>The Glass Shield</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006176", "title": "Rental Premiere. <em>Halloween: The Curse of Michael Myers</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006177", "title": "Rental Premiere. <em>New Jersey Drive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006178", "title": "Rental Premiere. <em>Poison Ivy 2</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006179", "title": "Rental Premiere. <em>The Prophecy</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006175", "title": "Rental Premiere. <em>The Glass Shield</em>."}
+next: {"id": "upfiperiod_006177", "title": "Rental Premiere. <em>New Jersey Drive</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Rental Premiere. <em>Halloween: The Curse of Michael Myers</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Rental Premiere. <em>Halloween: The Curse of Michael Myers</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 58.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Rental Premiere. Halloween: The Curse of Michael Myers. <em>Sight and Sound</em>, <em>6</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

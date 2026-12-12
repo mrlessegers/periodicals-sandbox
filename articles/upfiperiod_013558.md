@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Eighteenth Angel (COLUMBIA TRISTAR)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR)."
+title: "The Video Eye of Dr. Cyclops. The Eighteenth Angel (COLUMBIA TRISTAR)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR)."
 permalink: "/articles/upfiperiod_013558.html"
 objectid: "upfiperiod_013558"
 article_identifier: "UPFI-TCC-PER-00263.005"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 5
 issue_total: 19
-nearby: [{"id": "upfiperiod_013555", "title": "Laser & DVD Spotlight", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013556", "title": "From Script to Scream", "pages": "pp. 20-25 (6 p)", "here": false}, {"id": "upfiperiod_013557", "title": "Scream Weaver", "pages": "pp. 26-29, 82 (5 p)", "here": false}, {"id": "upfiperiod_013558", "title": "The Video Eye of Dr. Cyclops - <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR).", "pages": "pp. 30-31 (2 p)", "here": true}, {"id": "upfiperiod_013559", "title": "The Video Eye of Dr. Cyclops - <em>Aberration</em> (ARTISAN).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013560", "title": "The Video Eye of Dr. Cyclops - <em>Milo</em> (STERLING).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013561", "title": "The Video Eye of Dr. Cyclops - <em>Trucks</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013555", "title": "Laser & DVD Spotlight", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013556", "title": "From Script to Scream", "pages": "pp. 20-25 (6 p)", "here": false}, {"id": "upfiperiod_013557", "title": "Scream Weaver", "pages": "pp. 26-29, 82 (5 p)", "here": false}, {"id": "upfiperiod_013558", "title": "The Video Eye of Dr. Cyclops. <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR).", "pages": "pp. 30-31 (2 p)", "here": true}, {"id": "upfiperiod_013559", "title": "The Video Eye of Dr. Cyclops. <em>Aberration</em> (ARTISAN).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013560", "title": "The Video Eye of Dr. Cyclops. <em>Milo</em> (STERLING).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013561", "title": "The Video Eye of Dr. Cyclops. <em>Trucks</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_013557", "title": "Scream Weaver"}
-next: {"id": "upfiperiod_013559", "title": "The Video Eye of Dr. Cyclops - <em>Aberration</em> (ARTISAN)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR),” <em>Fangoria</em> no. 180 (Mar 1999): 30–31.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR).” <em>Fangoria</em>, no. 180, Mar 1999, pp. 30–31.", "apa": "(1999, Mar). The Video Eye of Dr. Cyclops - The Eighteenth Angel (COLUMBIA TRISTAR). <em>Fangoria</em>(180), 30–31."}
+next: {"id": "upfiperiod_013559", "title": "The Video Eye of Dr. Cyclops. <em>Aberration</em> (ARTISAN)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR),” <em>Fangoria</em> no. 180 (Mar 1999): 30–31.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR).” <em>Fangoria</em>, no. 180, Mar 1999, pp. 30–31.", "apa": "(1999, Mar). The Video Eye of Dr. Cyclops. The Eighteenth Angel (COLUMBIA TRISTAR). <em>Fangoria</em>(180), 30–31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

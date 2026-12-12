@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Hands Over the City."
-title_html: "DVD Reviews - Hands Over the City."
+title: "DVD Reviews. Hands Over the City."
+title_html: "DVD Reviews. Hands Over the City."
 permalink: "/articles/upfiperiod_002456.html"
 objectid: "upfiperiod_002456"
 article_identifier: "UPFI-TCC-PER-00063.022"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 22
 issue_total: 39
-nearby: [{"id": "upfiperiod_002453", "title": "DVD Reviews - The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews - The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002455", "title": "DVD Reviews - Enthusiasm.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002456", "title": "DVD Reviews - Hands Over the City.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_002457", "title": "DVD Reviews - I Was a Teenage Movie Maker.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002458", "title": "DVD Reviews - The Naked Spur.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002459", "title": "DVD Reviews - The Spirit of the Beehive.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002455", "title": "DVD Reviews - Enthusiasm."}
-next: {"id": "upfiperiod_002457", "title": "DVD Reviews - I Was a Teenage Movie Maker."}
-citations: {"chicago": "Gary Crowdus, “DVD Reviews - Hands Over the City,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 73.", "mla": "Crowdus, Gary. “DVD Reviews - Hands Over the City.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 73.", "apa": "Crowdus, G. (2006, Winter). DVD Reviews - Hands Over the City. <em>Cineaste</em>, <em>32</em>(1), 73."}
+nearby: [{"id": "upfiperiod_002453", "title": "DVD Reviews. The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews. The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002455", "title": "DVD Reviews. Enthusiasm.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002456", "title": "DVD Reviews. Hands Over the City.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_002457", "title": "DVD Reviews. I Was a Teenage Movie Maker.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002458", "title": "DVD Reviews. The Naked Spur.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002459", "title": "DVD Reviews. The Spirit of the Beehive.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002455", "title": "DVD Reviews. Enthusiasm."}
+next: {"id": "upfiperiod_002457", "title": "DVD Reviews. I Was a Teenage Movie Maker."}
+citations: {"chicago": "Gary Crowdus, “DVD Reviews. Hands Over the City,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 73.", "mla": "Crowdus, Gary. “DVD Reviews. Hands Over the City.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 73.", "apa": "Crowdus, G. (2006, Winter). DVD Reviews. Hands Over the City. <em>Cineaste</em>, <em>32</em>(1), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Youth."
-title_html: "Reviews - Youth."
+title: "Reviews. Youth."
+title_html: "Reviews. Youth."
 permalink: "/articles/upfiperiod_009167.html"
 objectid: "upfiperiod_009167"
 article_identifier: "UPFI-TCC-PER-00131.049"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 49
 issue_total: 72
-nearby: [{"id": "upfiperiod_009164", "title": "Reviews - Three billboards outside Ebbing, Missouri.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009165", "title": "Reviews - The unseen.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009166", "title": "Reviews - Walk with me.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009167", "title": "Reviews - Youth.", "pages": "p. 78 (1 p)", "here": true}, {"id": "upfiperiod_009168", "title": "Reviews - Where the genre ends: four film noir classics.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_009169", "title": "Reviews - The apartment.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_009170", "title": "Reviews - The champion: a story of America's first film town.", "pages": "pp. 81-82 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009166", "title": "Reviews - Walk with me."}
-next: {"id": "upfiperiod_009168", "title": "Reviews - Where the genre ends: four film noir classics."}
-citations: {"chicago": "Roger Clarke, “Reviews - Youth,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 78.", "mla": "Clarke, Roger. “Reviews - Youth.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 78.", "apa": "Clarke, R. (2018, Feb). Reviews - Youth. <em>Sight and Sound</em>, <em>28</em>(2), 78."}
+nearby: [{"id": "upfiperiod_009164", "title": "Reviews. Three billboards outside Ebbing, Missouri.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009165", "title": "Reviews. The unseen.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009166", "title": "Reviews. Walk with me.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009167", "title": "Reviews. Youth.", "pages": "p. 78 (1 p)", "here": true}, {"id": "upfiperiod_009168", "title": "Reviews. Where the genre ends: four film noir classics.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_009169", "title": "Reviews. The apartment.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_009170", "title": "Reviews. The champion: a story of America's first film town.", "pages": "pp. 81-82 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009166", "title": "Reviews. Walk with me."}
+next: {"id": "upfiperiod_009168", "title": "Reviews. Where the genre ends: four film noir classics."}
+citations: {"chicago": "Roger Clarke, “Reviews. Youth,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 78.", "mla": "Clarke, Roger. “Reviews. Youth.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 78.", "apa": "Clarke, R. (2018, Feb). Reviews. Youth. <em>Sight and Sound</em>, <em>28</em>(2), 78."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

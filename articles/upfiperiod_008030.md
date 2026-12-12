@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Craving desire."
-title_html: "Video - Craving desire."
+title: "Video. Craving desire."
+title_html: "Video. Craving desire."
 permalink: "/articles/upfiperiod_008030.html"
 objectid: "upfiperiod_008030"
 article_identifier: "UPFI-TCC-PER-00119.096"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 96
 issue_total: 97
-nearby: [{"id": "upfiperiod_008027", "title": "Video - Tea for two.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008028", "title": "Video - To have and have not.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008029", "title": "Video - Turbulence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008030", "title": "Video - Craving desire.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008031", "title": "Video - Dragon Lord/long shaoye. ", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008029", "title": "Video - Turbulence."}
-next: {"id": "upfiperiod_008031", "title": "Video - Dragon Lord/long shaoye. "}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Craving desire,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Craving desire.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Craving desire. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
+nearby: [{"id": "upfiperiod_008027", "title": "Video. Tea for two.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008028", "title": "Video. To have and have not.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008029", "title": "Video. Turbulence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008030", "title": "Video. Craving desire.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008031", "title": "Video. Dragon Lord/long shaoye.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008029", "title": "Video. Turbulence."}
+next: {"id": "upfiperiod_008031", "title": "Video. Dragon Lord/long shaoye."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Craving desire,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Craving desire.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Craving desire. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

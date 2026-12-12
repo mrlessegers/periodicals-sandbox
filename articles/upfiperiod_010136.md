@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Readings - Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx."
-title_html: "Readings - Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx."
+title: "Readings. Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx."
+title_html: "Readings. Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx."
 permalink: "/articles/upfiperiod_010136.html"
 objectid: "upfiperiod_010136"
 article_identifier: "UPFI-TCC-PER-00151.066"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 66
 issue_total: 70
-nearby: [{"id": "upfiperiod_010133", "title": "Home movies - Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010134", "title": "Home movies - Cult pick - Ganja & hess (KIno, $24.95)", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010135", "title": "Home movies - Avant-garde pick - Claudio Caldini: experimental films 1975-1982 (antennae collection, 19", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010136", "title": "Readings - Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx.", "pages": "p. 78 (1 p)", "here": true}, {"id": "upfiperiod_010137", "title": "In brief - Millennial cinema: memory in global film.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010138", "title": "In brief - Siegfriend Kracauer's American writings: essays on film and popular culture.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010139", "title": "In brief - Film after film (or, what became of the 21st century cinema).", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010135", "title": "Home movies - Avant-garde pick - Claudio Caldini: experimental films 1975-1982 (antennae collection, 19"}
-next: {"id": "upfiperiod_010137", "title": "In brief - Millennial cinema: memory in global film."}
-citations: {"chicago": "Joe Milutis, “Readings - Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 78.", "mla": "Milutis, Joe. “Readings - Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 78.", "apa": "Milutis, J. (2012, July-Aug). Readings - Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx. <em>Film Comment</em>, <em>48</em>(4), 78."}
+nearby: [{"id": "upfiperiod_010133", "title": "Home movies. Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010134", "title": "Home movies. Cult pick - Ganja & hess (KIno, $24.95)", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010135", "title": "Home movies. Avant-garde pick - Claudio Caldini: experimental films 1975-1982 (antennae collection, 19", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010136", "title": "Readings. Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx.", "pages": "p. 78 (1 p)", "here": true}, {"id": "upfiperiod_010137", "title": "In brief. Millennial cinema: memory in global film.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010138", "title": "In brief. Siegfriend Kracauer's American writings: essays on film and popular culture.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010139", "title": "In brief. Film after film (or, what became of the 21st century cinema).", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010135", "title": "Home movies. Avant-garde pick - Claudio Caldini: experimental films 1975-1982 (antennae collection, 19"}
+next: {"id": "upfiperiod_010137", "title": "In brief. Millennial cinema: memory in global film."}
+citations: {"chicago": "Joe Milutis, “Readings. Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 78.", "mla": "Milutis, Joe. “Readings. Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 78.", "apa": "Milutis, J. (2012, July-Aug). Readings. Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx. <em>Film Comment</em>, <em>48</em>(4), 78."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

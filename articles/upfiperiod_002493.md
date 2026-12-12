@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - Lost and Found."
-title_html: "Balkan Films of Note - Lost and Found."
+title: "Balkan Films of Note. Lost and Found."
+title_html: "Balkan Films of Note. Lost and Found."
 permalink: "/articles/upfiperiod_002493.html"
 objectid: "upfiperiod_002493"
 article_identifier: "UPFI-TCC-PER-00064.019"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 19
 issue_total: 56
-nearby: [{"id": "upfiperiod_002490", "title": "Balkan Films of Note - Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note - A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note - Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note - Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note - Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note - The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note - A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002492", "title": "Balkan Films of Note - Bal-Can-Can."}
-next: {"id": "upfiperiod_002494", "title": "Balkan Films of Note - Gravehopping."}
-citations: {"chicago": "Nevena Dakovic, “Balkan Films of Note - Lost and Found,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 57–58.", "mla": "Dakovic, Nevena. “Balkan Films of Note - Lost and Found.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 57–58.", "apa": "Dakovic, N. (2007, Summer). Balkan Films of Note - Lost and Found. <em>Cineaste</em>, <em>32</em>(3), 57–58."}
+nearby: [{"id": "upfiperiod_002490", "title": "Balkan Films of Note. Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note. A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note. Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note. Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note. Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note. The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note. A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002492", "title": "Balkan Films of Note. Bal-Can-Can."}
+next: {"id": "upfiperiod_002494", "title": "Balkan Films of Note. Gravehopping."}
+citations: {"chicago": "Nevena Dakovic, “Balkan Films of Note. Lost and Found,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 57–58.", "mla": "Dakovic, Nevena. “Balkan Films of Note. Lost and Found.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 57–58.", "apa": "Dakovic, N. (2007, Summer). Balkan Films of Note. Lost and Found. <em>Cineaste</em>, <em>32</em>(3), 57–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

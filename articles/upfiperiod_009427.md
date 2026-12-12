@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Sundance: bigger than life."
-title_html: "Festivals - Sundance: bigger than life. "
+title: "Festivals. Sundance: bigger than life."
+title_html: "Festivals. Sundance: bigger than life."
 permalink: "/articles/upfiperiod_009427.html"
 objectid: "upfiperiod_009427"
 article_identifier: "UPFI-TCC-PER-00140.027"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 27
 issue_total: 51
-nearby: [{"id": "upfiperiod_009424", "title": "Double play. ", "pages": "pp. 44-49 (6 p)", "here": false}, {"id": "upfiperiod_009425", "title": "The 29th annual grosses gloss: the tail wagging the dog. ", "pages": "pp. 50-53, 78 (5 p)", "here": false}, {"id": "upfiperiod_009426", "title": "Festivals - Sundance: sex, politics, and time travel. ", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009427", "title": "Festivals - Sundance: bigger than life. ", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_009428", "title": "Festivals - Sundance: the park city effect.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009429", "title": "Festivals - Rotterdam: the pleasures of the text.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009430", "title": "Festivals - Rotterdam: live through this.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009426", "title": "Festivals - Sundance: sex, politics, and time travel. "}
-next: {"id": "upfiperiod_009428", "title": "Festivals - Sundance: the park city effect."}
-citations: {"chicago": "Rachel Rosen, “Festivals - Sundance: bigger than life,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 57–58.", "mla": "Rosen, Rachel. “Festivals - Sundance: bigger than life.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 57–58.", "apa": "Rosen, R. (2004, Mar-Apr). Festivals - Sundance: bigger than life. <em>Film Comment</em>, <em>40</em>(2), 57–58."}
+nearby: [{"id": "upfiperiod_009424", "title": "Double play. ", "pages": "pp. 44-49 (6 p)", "here": false}, {"id": "upfiperiod_009425", "title": "The 29th annual grosses gloss: the tail wagging the dog. ", "pages": "pp. 50-53, 78 (5 p)", "here": false}, {"id": "upfiperiod_009426", "title": "Festivals. Sundance: sex, politics, and time travel. ", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009427", "title": "Festivals. Sundance: bigger than life.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_009428", "title": "Festivals. Sundance: the park city effect.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009429", "title": "Festivals. Rotterdam: the pleasures of the text.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009430", "title": "Festivals. Rotterdam: live through this.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009426", "title": "Festivals. Sundance: sex, politics, and time travel. "}
+next: {"id": "upfiperiod_009428", "title": "Festivals. Sundance: the park city effect."}
+citations: {"chicago": "Rachel Rosen, “Festivals. Sundance: bigger than life,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 57–58.", "mla": "Rosen, Rachel. “Festivals. Sundance: bigger than life.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 57–58.", "apa": "Rosen, R. (2004, Mar-Apr). Festivals. Sundance: bigger than life. <em>Film Comment</em>, <em>40</em>(2), 57–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

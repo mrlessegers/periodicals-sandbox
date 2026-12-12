@@ -26,8 +26,8 @@ issue_year: "1993"
 link_external: ""
 position: 3
 issue_total: 94
-nearby: [{"id": "upfiperiod_003449", "title": "Editorial - Closed doors.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003450", "title": "London - Court etiquette.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003451", "title": "Conference - The Real McCoy.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003452", "title": "Is Malcom X the Right Thing?", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_003453", "title": "Doing the Job.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003454", "title": "Making Whoopi.", "pages": "pp. 12-13 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003450", "title": "London - Court etiquette."}
+nearby: [{"id": "upfiperiod_003449", "title": "Editorial. Closed doors.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003450", "title": "London. Court etiquette.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003451", "title": "Conference - The Real McCoy.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003452", "title": "Is Malcom X the Right Thing?", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_003453", "title": "Doing the Job.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003454", "title": "Making Whoopi.", "pages": "pp. 12-13 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003450", "title": "London. Court etiquette."}
 next: {"id": "upfiperiod_003452", "title": "Is Malcom X the Right Thing?"}
 citations: {"chicago": "Celina Smith, “Conference - The Real McCoy,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 5.", "mla": "Smith, Celina. “Conference - The Real McCoy.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 5.", "apa": "Smith, C. (1993, Feb). Conference - The Real McCoy. <em>Sight and Sound</em>, <em>3</em>(2), 5."}
 location: "Teddy Co Periodical Collection Section"

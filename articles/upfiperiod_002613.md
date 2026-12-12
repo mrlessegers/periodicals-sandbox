@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Prospects for Political Cinema Today - John Hughes."
-title_html: "The Prospects for Political Cinema Today - John Hughes."
+title: "The Prospects for Political Cinema Today. John Hughes."
+title_html: "The Prospects for Political Cinema Today. John Hughes."
 permalink: "/articles/upfiperiod_002613.html"
 objectid: "upfiperiod_002613"
 article_identifier: "UPFI-TCC-PER-00067.011"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 11
 issue_total: 50
-nearby: [{"id": "upfiperiod_002610", "title": "The Prospects for Political Cinema Today - Robert Greenwald.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_002611", "title": "The Prospects for Political Cinema Today - Rajko Grlic.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_002612", "title": "The Prospects for Political Cinema Today - Robert Guedeguian.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_002613", "title": "The Prospects for Political Cinema Today - John Hughes.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_002614", "title": "The Prospects for Political Cinema Today - Pere Portabella.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today - Sally Potter.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002616", "title": "The Prospects for Political Cinema Today - Kelly Reichardt.", "pages": "p. 15 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002612", "title": "The Prospects for Political Cinema Today - Robert Guedeguian."}
-next: {"id": "upfiperiod_002614", "title": "The Prospects for Political Cinema Today - Pere Portabella."}
-citations: {"chicago": "John Hughes, “The Prospects for Political Cinema Today - John Hughes,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 12–13.", "mla": "Hughes, John. “The Prospects for Political Cinema Today - John Hughes.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 12–13.", "apa": "Hughes, J. (2011, Winter). The Prospects for Political Cinema Today - John Hughes. <em>Cineaste</em>, <em>37</em>(1), 12–13."}
+nearby: [{"id": "upfiperiod_002610", "title": "The Prospects for Political Cinema Today. Robert Greenwald.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_002611", "title": "The Prospects for Political Cinema Today. Rajko Grlic.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_002612", "title": "The Prospects for Political Cinema Today. Robert Guedeguian.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_002613", "title": "The Prospects for Political Cinema Today. John Hughes.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_002614", "title": "The Prospects for Political Cinema Today. Pere Portabella.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today. Sally Potter.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002616", "title": "The Prospects for Political Cinema Today. Kelly Reichardt.", "pages": "p. 15 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002612", "title": "The Prospects for Political Cinema Today. Robert Guedeguian."}
+next: {"id": "upfiperiod_002614", "title": "The Prospects for Political Cinema Today. Pere Portabella."}
+citations: {"chicago": "John Hughes, “The Prospects for Political Cinema Today. John Hughes,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 12–13.", "mla": "Hughes, John. “The Prospects for Political Cinema Today. John Hughes.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 12–13.", "apa": "Hughes, J. (2011, Winter). The Prospects for Political Cinema Today. John Hughes. <em>Cineaste</em>, <em>37</em>(1), 12–13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

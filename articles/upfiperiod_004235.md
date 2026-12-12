@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Schindler's List."
-title_html: "Reviews - <em>Schindler's List</em>."
+title: "Reviews. Schindler's List."
+title_html: "Reviews. <em>Schindler's List</em>."
 permalink: "/articles/upfiperiod_004235.html"
 objectid: "upfiperiod_004235"
 article_identifier: "UPFI-TCC-PER-00086.028"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 28
 issue_total: 116
-nearby: [{"id": "upfiperiod_004232", "title": "Reviews - <em>De Noorderlinger (The Northerners)</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_004233", "title": "Reviews - <em>The Pelican Brief</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004234", "title": "Reviews - <em>Philadelphia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004235", "title": "Reviews - <em>Schindler's List</em>.", "pages": "pp. 46-48 (3 p)", "here": true}, {"id": "upfiperiod_004236", "title": "Reviews - <em>Shadowlands</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004237", "title": "Reviews - <em>Short Cuts</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004238", "title": "Reviews - <em>Son in Law</em>.", "pages": "p. 51 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004234", "title": "Reviews - <em>Philadelphia</em>."}
-next: {"id": "upfiperiod_004236", "title": "Reviews - <em>Shadowlands</em>."}
-citations: {"chicago": "Philip Strick, “Reviews - <em>Schindler's List</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 46–48.", "mla": "Strick, Philip. “Reviews - <em>Schindler's List</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, pp. 46–48.", "apa": "Strick, P. (1994, Mar). Reviews - Schindler's List. <em>Sight and Sound</em>, <em>4</em>(3), 46–48."}
+nearby: [{"id": "upfiperiod_004232", "title": "Reviews. <em>De Noorderlinger (The Northerners)</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_004233", "title": "Reviews. <em>The Pelican Brief</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004234", "title": "Reviews. <em>Philadelphia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004235", "title": "Reviews. <em>Schindler's List</em>.", "pages": "pp. 46-48 (3 p)", "here": true}, {"id": "upfiperiod_004236", "title": "Reviews. <em>Shadowlands</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004237", "title": "Reviews. <em>Short Cuts</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004238", "title": "Reviews. <em>Son in Law</em>.", "pages": "p. 51 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004234", "title": "Reviews. <em>Philadelphia</em>."}
+next: {"id": "upfiperiod_004236", "title": "Reviews. <em>Shadowlands</em>."}
+citations: {"chicago": "Philip Strick, “Reviews. <em>Schindler's List</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 46–48.", "mla": "Strick, Philip. “Reviews. <em>Schindler's List</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, pp. 46–48.", "apa": "Strick, P. (1994, Mar). Reviews. Schindler's List. <em>Sight and Sound</em>, <em>4</em>(3), 46–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

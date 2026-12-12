@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Screenings - Sixty six."
-title_html: "Screenings - Sixty six."
+title: "Screenings. Sixty six."
+title_html: "Screenings. Sixty six."
 permalink: "/articles/upfiperiod_010946.html"
 objectid: "upfiperiod_010946"
 article_identifier: "UPFI-TCC-PER-00160.095"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 95
 issue_total: 132
-nearby: [{"id": "upfiperiod_010943", "title": "American friends: a group of playfully iconoclastic collaborators fool around with the essential laws of attraction.", "pages": "pp. 48-51 (4 p)", "here": false}, {"id": "upfiperiod_010944", "title": "The history of postward japan as told by a radical anarchist: gangster-film maestro and champion of underdogs Kinji Fukasaku strove for a ferocious realism.", "pages": "pp. 52-59 (8 p)", "here": false}, {"id": "upfiperiod_010945", "title": "Game changers: how technological innovation has shaped film history - Sound.", "pages": "pp. 60-65 (6 p)", "here": false}, {"id": "upfiperiod_010946", "title": "Screenings - Sixty six.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_010947", "title": "The hateful eight.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_010948", "title": "The big short.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_010949", "title": "Aferim!", "pages": "pp. 68-69 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010943", "title": "American friends: a group of playfully iconoclastic collaborators fool around with the essential laws of attraction.", "pages": "pp. 48-51 (4 p)", "here": false}, {"id": "upfiperiod_010944", "title": "The history of postward japan as told by a radical anarchist: gangster-film maestro and champion of underdogs Kinji Fukasaku strove for a ferocious realism.", "pages": "pp. 52-59 (8 p)", "here": false}, {"id": "upfiperiod_010945", "title": "Game changers: how technological innovation has shaped film history - Sound.", "pages": "pp. 60-65 (6 p)", "here": false}, {"id": "upfiperiod_010946", "title": "Screenings. Sixty six.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_010947", "title": "The hateful eight.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_010948", "title": "The big short.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_010949", "title": "Aferim!", "pages": "pp. 68-69 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_010945", "title": "Game changers: how technological innovation has shaped film history - Sound."}
 next: {"id": "upfiperiod_010947", "title": "The hateful eight."}
-citations: {"chicago": "Kristin M. Jones, “Screenings - Sixty six,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 66–67.", "mla": "Jones, Kristin M.. “Screenings - Sixty six.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, pp. 66–67.", "apa": "Jones, K. M. (2016, Jan-Feb). Screenings - Sixty six. <em>Film Comment</em>, <em>52</em>(1), 66–67."}
+citations: {"chicago": "Kristin M. Jones, “Screenings. Sixty six,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 66–67.", "mla": "Jones, Kristin M.. “Screenings. Sixty six.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, pp. 66–67.", "apa": "Jones, K. M. (2016, Jan-Feb). Screenings. Sixty six. <em>Film Comment</em>, <em>52</em>(1), 66–67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

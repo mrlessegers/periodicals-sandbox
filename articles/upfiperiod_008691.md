@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Greek Pete."
-title_html: "Reviews - Greek Pete."
+title: "Reviews. Greek Pete."
+title_html: "Reviews. Greek Pete."
 permalink: "/articles/upfiperiod_008691.html"
 objectid: "upfiperiod_008691"
 article_identifier: "UPFI-TCC-PER-00126.051"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 51
 issue_total: 94
-nearby: [{"id": "upfiperiod_008688", "title": "Reviews - Gamer.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_008689", "title": "Reviews - G.I. Joe the rise of cobra.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008690", "title": "Reviews - The goods live hard sell hard.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008691", "title": "Reviews - Greek Pete.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_008692", "title": "Reviews - Henri-Georges Clouzot's inferno.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008693", "title": "Reviews - The imaginarium of doctor Parnassus.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008694", "title": "Reviews - Ip Man.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008690", "title": "Reviews - The goods live hard sell hard."}
-next: {"id": "upfiperiod_008692", "title": "Reviews - Henri-Georges Clouzot's inferno."}
-citations: {"chicago": "Ben Walters, “Reviews - Greek Pete,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 64.", "mla": "Walters, Ben. “Reviews - Greek Pete.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 64.", "apa": "Walters, B. (2009, Nov). Reviews - Greek Pete. <em>Sight and Sound</em>, <em>19</em>(11), 64."}
+nearby: [{"id": "upfiperiod_008688", "title": "Reviews. Gamer.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_008689", "title": "Reviews. G.I. Joe the rise of cobra.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008690", "title": "Reviews. The goods live hard sell hard.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008691", "title": "Reviews. Greek Pete.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_008692", "title": "Reviews. Henri-Georges Clouzot's inferno.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008693", "title": "Reviews. The imaginarium of doctor Parnassus.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008694", "title": "Reviews. Ip Man.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008690", "title": "Reviews. The goods live hard sell hard."}
+next: {"id": "upfiperiod_008692", "title": "Reviews. Henri-Georges Clouzot's inferno."}
+citations: {"chicago": "Ben Walters, “Reviews. Greek Pete,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 64.", "mla": "Walters, Ben. “Reviews. Greek Pete.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 64.", "apa": "Walters, B. (2009, Nov). Reviews. Greek Pete. <em>Sight and Sound</em>, <em>19</em>(11), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

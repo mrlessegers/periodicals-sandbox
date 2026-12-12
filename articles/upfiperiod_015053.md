@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - Lon Chaney, Jr.: horror film star."
-title_html: "Cinema sourcebook - Lon Chaney, Jr.: horror film star."
+title: "Cinema sourcebook. Lon Chaney, Jr.: horror film star."
+title_html: "Cinema sourcebook. Lon Chaney, Jr.: horror film star."
 permalink: "/articles/upfiperiod_015053.html"
 objectid: "upfiperiod_015053"
 article_identifier: "UPFI-TCC-PER-00200.001"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 1
 issue_total: 26
-nearby: [{"id": "upfiperiod_015053", "title": "Cinema sourcebook - Lon Chaney, Jr.: horror film star.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_015054", "title": "Cinema sourcebook - Ghoulardi: inside Cleaveland TV's wildest ride.", "pages": "pp. 14, 16, 18 (3 p)", "here": false}, {"id": "upfiperiod_015055", "title": "Cinema sourcebook - We belong dead: Frankenstein on film.", "pages": "pp. 18 & 44 (2 p)", "here": false}, {"id": "upfiperiod_015056", "title": "Videoscan - House of horrors.", "pages": "pp. 20-21 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_015053", "title": "Cinema sourcebook. Lon Chaney, Jr.: horror film star.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_015054", "title": "Cinema sourcebook. Ghoulardi: inside Cleaveland TV's wildest ride.", "pages": "pp. 14, 16, 18 (3 p)", "here": false}, {"id": "upfiperiod_015055", "title": "Cinema sourcebook. We belong dead: Frankenstein on film.", "pages": "pp. 18 & 44 (2 p)", "here": false}, {"id": "upfiperiod_015056", "title": "Videoscan. House of horrors.", "pages": "pp. 20-21 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_015054", "title": "Cinema sourcebook - Ghoulardi: inside Cleaveland TV's wildest ride."}
-citations: {"chicago": "Matthew Bradley, “Cinema sourcebook - Lon Chaney, Jr.: horror film star,” <em>Filmfax</em> no. 67 (June-July 1996): 12–13.", "mla": "Bradley, Matthew. “Cinema sourcebook - Lon Chaney, Jr.: horror film star.” <em>Filmfax</em>, no. 67, June-July 1996, pp. 12–13.", "apa": "Bradley, M. (1996, June-July). Cinema sourcebook - Lon Chaney, Jr.: horror film star. <em>Filmfax</em>(67), 12–13."}
+next: {"id": "upfiperiod_015054", "title": "Cinema sourcebook. Ghoulardi: inside Cleaveland TV's wildest ride."}
+citations: {"chicago": "Matthew Bradley, “Cinema sourcebook. Lon Chaney, Jr.: horror film star,” <em>Filmfax</em> no. 67 (June-July 1996): 12–13.", "mla": "Bradley, Matthew. “Cinema sourcebook. Lon Chaney, Jr.: horror film star.” <em>Filmfax</em>, no. 67, June-July 1996, pp. 12–13.", "apa": "Bradley, M. (1996, June-July). Cinema sourcebook. Lon Chaney, Jr.: horror film star. <em>Filmfax</em>(67), 12–13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

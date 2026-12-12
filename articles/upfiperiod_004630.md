@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Perfect World."
-title_html: "Video - <em>A Perfect World</em>."
+title: "Video. A Perfect World."
+title_html: "Video. <em>A Perfect World</em>."
 permalink: "/articles/upfiperiod_004630.html"
 objectid: "upfiperiod_004630"
 article_identifier: "UPFI-TCC-PER-00089.059"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 59
 issue_total: 112
-nearby: [{"id": "upfiperiod_004627", "title": "Video - <em>Malice</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004628", "title": "Video - <em>The Meteor Man</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004629", "title": "Video - <em>My Life</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004630", "title": "Video - <em>A Perfect World</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004631", "title": "Video - <em>Robin Hood: Men in Tights</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004632", "title": "Video - <em>Son in Law</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004633", "title": "Video - <em>Surf Ninjas</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004629", "title": "Video - <em>My Life</em>."}
-next: {"id": "upfiperiod_004631", "title": "Video - <em>Robin Hood: Men in Tights</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>A Perfect World</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>A Perfect World</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - A Perfect World. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
+nearby: [{"id": "upfiperiod_004627", "title": "Video. <em>Malice</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004628", "title": "Video. <em>The Meteor Man</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004629", "title": "Video. <em>My Life</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004630", "title": "Video. <em>A Perfect World</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004631", "title": "Video. <em>Robin Hood: Men in Tights</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004632", "title": "Video. <em>Son in Law</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004633", "title": "Video. <em>Surf Ninjas</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004629", "title": "Video. <em>My Life</em>."}
+next: {"id": "upfiperiod_004631", "title": "Video. <em>Robin Hood: Men in Tights</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>A Perfect World</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>A Perfect World</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. A Perfect World. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

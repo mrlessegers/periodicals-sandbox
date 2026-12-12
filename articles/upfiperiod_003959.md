@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Three Musketeers."
-title_html: "Video - <em>The Three Musketeers</em>."
+title: "Video. The Three Musketeers."
+title_html: "Video. <em>The Three Musketeers</em>."
 permalink: "/articles/upfiperiod_003959.html"
 objectid: "upfiperiod_003959"
 article_identifier: "UPFI-TCC-PER-00083.125"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 125
 issue_total: 143
-nearby: [{"id": "upfiperiod_003956", "title": "Video - <em>Stepping Razor - Red X</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003957", "title": "Video - <em>Tetsuo II: Bodyhammer</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003958", "title": "Video - <em>These Three</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003959", "title": "Video - <em>The Three Musketeers</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003960", "title": "Video - <em>Thunderheart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003961", "title": "Video - <em>Tommy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003962", "title": "Video - <em>Universal Soldier</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003958", "title": "Video - <em>These Three</em>."}
-next: {"id": "upfiperiod_003960", "title": "Video - <em>Thunderheart</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>The Three Musketeers</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 62.", "mla": "Dean, Peter. “Video - <em>The Three Musketeers</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 62.", "apa": "Dean, P. (1993, Dec). Video - The Three Musketeers. <em>Sight and Sound</em>, <em>3</em>(12), 62."}
+nearby: [{"id": "upfiperiod_003956", "title": "Video. <em>Stepping Razor - Red X</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003957", "title": "Video. <em>Tetsuo II: Bodyhammer</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003958", "title": "Video. <em>These Three</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003959", "title": "Video. <em>The Three Musketeers</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003960", "title": "Video. <em>Thunderheart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003961", "title": "Video. <em>Tommy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003962", "title": "Video. <em>Universal Soldier</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003958", "title": "Video. <em>These Three</em>."}
+next: {"id": "upfiperiod_003960", "title": "Video. <em>Thunderheart</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>The Three Musketeers</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 62.", "mla": "Dean, Peter. “Video. <em>The Three Musketeers</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 62.", "apa": "Dean, P. (1993, Dec). Video. The Three Musketeers. <em>Sight and Sound</em>, <em>3</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

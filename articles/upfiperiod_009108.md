@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The organization."
-title_html: "Reviews - The organization."
+title: "Reviews. The organization."
+title_html: "Reviews. The organization."
 permalink: "/articles/upfiperiod_009108.html"
 objectid: "upfiperiod_009108"
 article_identifier: "UPFI-TCC-PER-00130.080"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 80
 issue_total: 89
-nearby: [{"id": "upfiperiod_009105", "title": "Reviews - People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": false}, {"id": "upfiperiod_009106", "title": "Reviews - The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews - The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009108", "title": "Reviews - The organization.", "pages": "p. 100 (1 p)", "here": true}, {"id": "upfiperiod_009109", "title": "Reviews - Films by Douglas Sirk.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009110", "title": "Reviews - The story of the last chrysanthemum.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009111", "title": "Reviews - Wild horses.", "pages": "p. 101 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009107", "title": "Reviews - The legend of King Arthur."}
-next: {"id": "upfiperiod_009109", "title": "Reviews - Films by Douglas Sirk."}
-citations: {"chicago": "Robert Hanks, “Reviews - The organization,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 100.", "mla": "Hanks, Robert. “Reviews - The organization.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 100.", "apa": "Hanks, R. (2016, Dec). Reviews - The organization. <em>Sight and Sound</em>, <em>26</em>(12), 100."}
+nearby: [{"id": "upfiperiod_009105", "title": "Reviews. People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": false}, {"id": "upfiperiod_009106", "title": "Reviews. The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews. The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009108", "title": "Reviews. The organization.", "pages": "p. 100 (1 p)", "here": true}, {"id": "upfiperiod_009109", "title": "Reviews. Films by Douglas Sirk.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009110", "title": "Reviews. The story of the last chrysanthemum.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009111", "title": "Reviews. Wild horses.", "pages": "p. 101 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009107", "title": "Reviews. The legend of King Arthur."}
+next: {"id": "upfiperiod_009109", "title": "Reviews. Films by Douglas Sirk."}
+citations: {"chicago": "Robert Hanks, “Reviews. The organization,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 100.", "mla": "Hanks, Robert. “Reviews. The organization.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 100.", "apa": "Hanks, R. (2016, Dec). Reviews. The organization. <em>Sight and Sound</em>, <em>26</em>(12), 100."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

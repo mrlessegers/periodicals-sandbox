@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Playbill - Plastered: How I became a poster addict."
-title_html: "Playbill - Plastered: How I became a poster addict. "
+title: "Playbill. Plastered: How I became a poster addict."
+title_html: "Playbill. Plastered: How I became a poster addict."
 permalink: "/articles/upfiperiod_009823.html"
 objectid: "upfiperiod_009823"
 article_identifier: "UPFI-TCC-PER-00147.021"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 21
 issue_total: 58
-nearby: [{"id": "upfiperiod_009820", "title": "Brief encounters - Split Seconds: Filmaker Julia Loktev is more interested in the how than the why.", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_009821", "title": "Hot set - Way Out East: Oliver Assayas and Asia Argento get down and dirty with Boarding Gate.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009822", "title": "Encore - State of Desire: The original audience for So Ends Our Night did't get it -- but that's their loss.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_009823", "title": "Playbill - Plastered: How I became a poster addict. ", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_009824", "title": "Horseplay.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_009825", "title": "Recovering Memory.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_009826", "title": "3 Dimensional Man - Judd Appatow's Warm-Hearted Life-Sized Comedies. ", "pages": "pp. 32-34 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_009822", "title": "Encore - State of Desire: The original audience for So Ends Our Night did't get it -- but that's their loss."}
+nearby: [{"id": "upfiperiod_009820", "title": "Brief encounters. Split Seconds: Filmaker Julia Loktev is more interested in the how than the why.", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_009821", "title": "Hot set - Way Out East: Oliver Assayas and Asia Argento get down and dirty with Boarding Gate.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009822", "title": "Encore. State of Desire: The original audience for So Ends Our Night did't get it -- but that's their loss.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_009823", "title": "Playbill. Plastered: How I became a poster addict.", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_009824", "title": "Horseplay.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_009825", "title": "Recovering Memory.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_009826", "title": "3 Dimensional Man - Judd Appatow's Warm-Hearted Life-Sized Comedies. ", "pages": "pp. 32-34 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_009822", "title": "Encore. State of Desire: The original audience for So Ends Our Night did't get it -- but that's their loss."}
 next: {"id": "upfiperiod_009824", "title": "Horseplay."}
-citations: {"chicago": "Otto Buj, “Playbill - Plastered: How I became a poster addict,” <em>Film Comment</em> 43, no. 3 (May-June 2007): 24–25.", "mla": "Buj, Otto. “Playbill - Plastered: How I became a poster addict.” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, pp. 24–25.", "apa": "Buj, O. (2007, May-June). Playbill - Plastered: How I became a poster addict. <em>Film Comment</em>, <em>43</em>(3), 24–25."}
+citations: {"chicago": "Otto Buj, “Playbill. Plastered: How I became a poster addict,” <em>Film Comment</em> 43, no. 3 (May-June 2007): 24–25.", "mla": "Buj, Otto. “Playbill. Plastered: How I became a poster addict.” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, pp. 24–25.", "apa": "Buj, O. (2007, May-June). Playbill. Plastered: How I became a poster addict. <em>Film Comment</em>, <em>43</em>(3), 24–25."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

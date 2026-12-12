@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pie in the Sky."
-title_html: "Video - <em>Pie in the Sky</em>."
+title: "Video. Pie in the Sky."
+title_html: "Video. <em>Pie in the Sky</em>."
 permalink: "/articles/upfiperiod_006327.html"
 objectid: "upfiperiod_006327"
 article_identifier: "UPFI-TCC-PER-00104.098"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 98
 issue_total: 162
-nearby: [{"id": "upfiperiod_006324", "title": "Reviews - <em>Things to Do in Denver When You're Dead</em>.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_006325", "title": "Reviews - <em>White Squall</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006326", "title": "Video - <em>The Switchboard Operator (Ljubavni Slucaj)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006327", "title": "Video - <em>Pie in the Sky</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_006328", "title": "Video - <em>Pillow Talk</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006329", "title": "Video - <em>Land and Freedom</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006330", "title": "Video - <em>Pat Garreet & Billy the Kid</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006326", "title": "Video - <em>The Switchboard Operator (Ljubavni Slucaj)</em>."}
-next: {"id": "upfiperiod_006328", "title": "Video - <em>Pillow Talk</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Pie in the Sky</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 66.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Pie in the Sky</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 66.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Pie in the Sky. <em>Sight and Sound</em>, <em>6</em>(5), 66."}
+nearby: [{"id": "upfiperiod_006324", "title": "Reviews. <em>Things to Do in Denver When You're Dead</em>.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_006325", "title": "Reviews. <em>White Squall</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006326", "title": "Video. <em>The Switchboard Operator (Ljubavni Slucaj)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006327", "title": "Video. <em>Pie in the Sky</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_006328", "title": "Video. <em>Pillow Talk</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006329", "title": "Video. <em>Land and Freedom</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006330", "title": "Video. <em>Pat Garreet & Billy the Kid</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006326", "title": "Video. <em>The Switchboard Operator (Ljubavni Slucaj)</em>."}
+next: {"id": "upfiperiod_006328", "title": "Video. <em>Pillow Talk</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Pie in the Sky</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 66.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Pie in the Sky</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 66.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. Pie in the Sky. <em>Sight and Sound</em>, <em>6</em>(5), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

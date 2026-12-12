@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Voyage (El Viaje)."
-title_html: "Video - <em>The Voyage (El Viaje)</em>."
+title: "Video. The Voyage (El Viaje)."
+title_html: "Video. <em>The Voyage (El Viaje)</em>."
 permalink: "/articles/upfiperiod_004315.html"
 objectid: "upfiperiod_004315"
 article_identifier: "UPFI-TCC-PER-00086.108"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 108
 issue_total: 116
-nearby: [{"id": "upfiperiod_004312", "title": "Video - <em>Suddenly Last Summer</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004313", "title": "Video - <em>Triumph of the Will (Triumph des Willens)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004314", "title": "Video - <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004315", "title": "Video - <em>The Voyage (El Viaje)</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004316", "title": "Video - <em>White Men Can't Jump</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004317", "title": "Video - <em>White Sands</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004318", "title": "Video - <em>Who Done It?</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004314", "title": "Video - <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>."}
-next: {"id": "upfiperiod_004316", "title": "Video - <em>White Men Can't Jump</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Voyage (El Viaje)</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Voyage (El Viaje)</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - The Voyage (El Viaje). <em>Sight and Sound</em>, <em>4</em>(3), 63."}
+nearby: [{"id": "upfiperiod_004312", "title": "Video. <em>Suddenly Last Summer</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004313", "title": "Video. <em>Triumph of the Will (Triumph des Willens)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004314", "title": "Video. <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004315", "title": "Video. <em>The Voyage (El Viaje)</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004316", "title": "Video. <em>White Men Can't Jump</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004317", "title": "Video. <em>White Sands</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004318", "title": "Video. <em>Who Done It?</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004314", "title": "Video. <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>."}
+next: {"id": "upfiperiod_004316", "title": "Video. <em>White Men Can't Jump</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Voyage (El Viaje)</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Voyage (El Viaje)</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. The Voyage (El Viaje). <em>Sight and Sound</em>, <em>4</em>(3), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

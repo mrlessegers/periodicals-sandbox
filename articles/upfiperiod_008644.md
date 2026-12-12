@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - In production: Mike Leigh."
-title_html: "Rushes - In production: Mike Leigh."
+title: "Rushes. In production: Mike Leigh."
+title_html: "Rushes. In production: Mike Leigh."
 permalink: "/articles/upfiperiod_008644.html"
 objectid: "upfiperiod_008644"
 article_identifier: "UPFI-TCC-PER-00126.004"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 4
 issue_total: 94
-nearby: [{"id": "upfiperiod_008641", "title": "Editorial - Whose cinephilia?", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008642", "title": "Rushes - The bigger picture: raising Kane.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008643", "title": "Rushes - Festival:Empire of fright.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008644", "title": "Rushes - In production: Mike Leigh.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_008645", "title": "Rushes - In production: Charles Burnett.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008646", "title": "Rushes - In production: Clint Eastwood.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008647", "title": "Rushes - In production: Kitano Takeshi.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008643", "title": "Rushes - Festival:Empire of fright."}
-next: {"id": "upfiperiod_008645", "title": "Rushes - In production: Charles Burnett."}
-citations: {"chicago": "“Rushes - In production: Mike Leigh,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 8.", "mla": "“Rushes - In production: Mike Leigh.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 8.", "apa": "(2009, Nov). Rushes - In production: Mike Leigh. <em>Sight and Sound</em>, <em>19</em>(11), 8."}
+nearby: [{"id": "upfiperiod_008641", "title": "Editorial. Whose cinephilia?", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008642", "title": "Rushes. The bigger picture: raising Kane.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008643", "title": "Rushes. Festival:Empire of fright.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008644", "title": "Rushes. In production: Mike Leigh.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_008645", "title": "Rushes. In production: Charles Burnett.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008646", "title": "Rushes. In production: Clint Eastwood.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008647", "title": "Rushes. In production: Kitano Takeshi.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008643", "title": "Rushes. Festival:Empire of fright."}
+next: {"id": "upfiperiod_008645", "title": "Rushes. In production: Charles Burnett."}
+citations: {"chicago": "“Rushes. In production: Mike Leigh,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 8.", "mla": "“Rushes. In production: Mike Leigh.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 8.", "apa": "(2009, Nov). Rushes. In production: Mike Leigh. <em>Sight and Sound</em>, <em>19</em>(11), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

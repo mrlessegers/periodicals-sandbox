@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - My fellow Americans."
-title_html: "Video - My fellow Americans."
+title: "Video. My fellow Americans."
+title_html: "Video. My fellow Americans."
 permalink: "/articles/upfiperiod_007224.html"
 objectid: "upfiperiod_007224"
 article_identifier: "UPFI-TCC-PER-00112.046"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 46
 issue_total: 90
-nearby: [{"id": "upfiperiod_007221", "title": "Video - American buffalo.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007222", "title": "Video - Wild in the country.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007223", "title": "Video - Beautiful girls.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007224", "title": "Video - My fellow Americans.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007225", "title": "Video - Bound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007226", "title": "Video - Extreme measures.", "pages": "", "here": false}, {"id": "upfiperiod_007227", "title": "Video - Fled.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007223", "title": "Video - Beautiful girls."}
-next: {"id": "upfiperiod_007225", "title": "Video - Bound."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - My fellow Americans,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - My fellow Americans.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - My fellow Americans. <em>Sight and Sound</em>, <em>7</em>(9), 59."}
+nearby: [{"id": "upfiperiod_007221", "title": "Video. American buffalo.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007222", "title": "Video. Wild in the country.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007223", "title": "Video. Beautiful girls.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007224", "title": "Video. My fellow Americans.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007225", "title": "Video. Bound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007226", "title": "Video. Extreme measures.", "pages": "", "here": false}, {"id": "upfiperiod_007227", "title": "Video. Fled.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007223", "title": "Video. Beautiful girls."}
+next: {"id": "upfiperiod_007225", "title": "Video. Bound."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. My fellow Americans,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. My fellow Americans.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. My fellow Americans. <em>Sight and Sound</em>, <em>7</em>(9), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

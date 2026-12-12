@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The End of St. Petersburg/Konyets Sankt Peterburga."
-title_html: "Video - <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>."
+title: "Video. The End of St. Petersburg/Konyets Sankt Peterburga."
+title_html: "Video. <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>."
 permalink: "/articles/upfiperiod_006580.html"
 objectid: "upfiperiod_006580"
 article_identifier: "UPFI-TCC-PER-00106.097"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 97
 issue_total: 144
-nearby: [{"id": "upfiperiod_006577", "title": "Reviews - <em>White Man's Burden</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006578", "title": "Reviews - <em>Your Beating Heart/Un Coeur qui bat</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006579", "title": "Reviews - <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006580", "title": "Video - <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_006581", "title": "Video - <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006582", "title": "Video - <em>Dallas</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006583", "title": "Video - <em>Day of the Dead</em>.", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006579", "title": "Reviews - <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>."}
-next: {"id": "upfiperiod_006581", "title": "Video - <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 64.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 64.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - The End of St. Petersburg/Konyets Sankt Peterburga. <em>Sight and Sound</em>, <em>7</em>(2), 64."}
+nearby: [{"id": "upfiperiod_006577", "title": "Reviews. <em>White Man's Burden</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006578", "title": "Reviews. <em>Your Beating Heart/Un Coeur qui bat</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006579", "title": "Reviews. <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006580", "title": "Video. <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_006581", "title": "Video. <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006582", "title": "Video. <em>Dallas</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006583", "title": "Video. <em>Day of the Dead</em>.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006579", "title": "Reviews. <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>."}
+next: {"id": "upfiperiod_006581", "title": "Video. <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 64.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 64.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. The End of St. Petersburg/Konyets Sankt Peterburga. <em>Sight and Sound</em>, <em>7</em>(2), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

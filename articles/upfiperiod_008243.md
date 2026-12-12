@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sex and Zen II."
-title_html: "Video - Sex and Zen II."
+title: "Video. Sex and Zen II."
+title_html: "Video. Sex and Zen II."
 permalink: "/articles/upfiperiod_008243.html"
 objectid: "upfiperiod_008243"
 article_identifier: "UPFI-TCC-PER-00121.105"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 105
 issue_total: 105
-nearby: [{"id": "upfiperiod_008240", "title": "Video - 2 or 3 things I know about her.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008241", "title": "Video - The ages of lulu/ las eades de lulu.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008242", "title": "Video - The century of cinema: France, Germany, and Scandanavia.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008243", "title": "Video - Sex and Zen II.", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_008242", "title": "Video - The century of cinema: France, Germany, and Scandanavia."}
+nearby: [{"id": "upfiperiod_008240", "title": "Video. 2 or 3 things I know about her.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008241", "title": "Video. The ages of lulu/ las eades de lulu.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008242", "title": "Video. The century of cinema: France, Germany, and Scandanavia.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008243", "title": "Video. Sex and Zen II.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_008242", "title": "Video. The century of cinema: France, Germany, and Scandanavia."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Sex and Zen II,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Sex and Zen II.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - Sex and Zen II. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Sex and Zen II,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Sex and Zen II.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. Sex and Zen II. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Olivier Olivier."
-title_html: "Reviews - <em>Olivier Olivier</em>."
+title: "Reviews. Olivier Olivier."
+title_html: "Reviews. <em>Olivier Olivier</em>."
 permalink: "/articles/upfiperiod_003488.html"
 objectid: "upfiperiod_003488"
 article_identifier: "UPFI-TCC-PER-00080.040"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 40
 issue_total: 94
-nearby: [{"id": "upfiperiod_003485", "title": "Reviews - <em>Man Trouble</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_003486", "title": "Reviews - <em>The Muppet Christmas Carol</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003487", "title": "Reviews - <em>Night and the City</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003488", "title": "Reviews - <em>Olivier Olivier</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003489", "title": "Reviews - <em>The Public Eye</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003490", "title": "Reviews - <em>A River Runs Through It</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003491", "title": "Reviews - <em>Sarafina!</em>.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003487", "title": "Reviews - <em>Night and the City</em>."}
-next: {"id": "upfiperiod_003489", "title": "Reviews - <em>The Public Eye</em>."}
-citations: {"chicago": "Jonathan Romney, “Reviews - <em>Olivier Olivier</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 53–54.", "mla": "Romney, Jonathan. “Reviews - <em>Olivier Olivier</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 53–54.", "apa": "Romney, J. (1993, Feb). Reviews - Olivier Olivier. <em>Sight and Sound</em>, <em>3</em>(2), 53–54."}
+nearby: [{"id": "upfiperiod_003485", "title": "Reviews. <em>Man Trouble</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_003486", "title": "Reviews. <em>The Muppet Christmas Carol</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003487", "title": "Reviews. <em>Night and the City</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003488", "title": "Reviews. <em>Olivier Olivier</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003489", "title": "Reviews. <em>The Public Eye</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003490", "title": "Reviews. <em>A River Runs Through It</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003491", "title": "Reviews. <em>Sarafina!</em>.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003487", "title": "Reviews. <em>Night and the City</em>."}
+next: {"id": "upfiperiod_003489", "title": "Reviews. <em>The Public Eye</em>."}
+citations: {"chicago": "Jonathan Romney, “Reviews. <em>Olivier Olivier</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 53–54.", "mla": "Romney, Jonathan. “Reviews. <em>Olivier Olivier</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 53–54.", "apa": "Romney, J. (1993, Feb). Reviews. Olivier Olivier. <em>Sight and Sound</em>, <em>3</em>(2), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

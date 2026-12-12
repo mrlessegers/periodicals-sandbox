@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Untamed Heart."
-title_html: "Video - Untamed Heart."
+title: "Video. Untamed Heart."
+title_html: "Video. Untamed Heart."
 permalink: "/articles/upfiperiod_005413.html"
 objectid: "upfiperiod_005413"
 article_identifier: "UPFI-TCC-PER-00096.097"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 97
 issue_total: 108
-nearby: [{"id": "upfiperiod_005410", "title": "Video - Simon of the Dessert (Simon del desierto).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005411", "title": "Video - Stroszek.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005412", "title": "Video - That Night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005413", "title": "Video - Untamed Heart.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005414", "title": "Video - What's Eating Gilbert Grape.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005415", "title": "Video - As Tears Go By.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005416", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005412", "title": "Video - That Night."}
-next: {"id": "upfiperiod_005414", "title": "Video - What's Eating Gilbert Grape."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Untamed Heart,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - Untamed Heart.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Untamed Heart. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
+nearby: [{"id": "upfiperiod_005410", "title": "Video. Simon of the Dessert (Simon del desierto).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005411", "title": "Video. Stroszek.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005412", "title": "Video. That Night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005413", "title": "Video. Untamed Heart.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005414", "title": "Video. What's Eating Gilbert Grape.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005415", "title": "Video. As Tears Go By.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005416", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005412", "title": "Video. That Night."}
+next: {"id": "upfiperiod_005414", "title": "Video. What's Eating Gilbert Grape."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Untamed Heart,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. Untamed Heart.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Untamed Heart. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Black Frames."
-title_html: "The Bookshelf - <em>Black Frames</em>."
+title: "The Bookshelf. Black Frames."
+title_html: "The Bookshelf. <em>Black Frames</em>."
 permalink: "/articles/upfiperiod_014084.html"
 objectid: "upfiperiod_014084"
 article_identifier: "UPFI-TCC-PER-00299.017"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 17
 issue_total: 35
-nearby: [{"id": "upfiperiod_014081", "title": "The Bookshelf - <em>Mystifying Movies</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014082", "title": "The Bookshelf - <em>Breaking the Glass Armor</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014083", "title": "The Bookshelf - <em>Outrageous Conduct</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014084", "title": "The Bookshelf - <em>Black Frames</em>.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_014085", "title": "The Bookshelf - <em>The Willow Sourcebook</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014086", "title": "The Bookshelf - <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014087", "title": "The Friendly Flavor of Mystic Pizza", "pages": "pp. 30-34 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014083", "title": "The Bookshelf - <em>Outrageous Conduct</em>."}
-next: {"id": "upfiperiod_014085", "title": "The Bookshelf - <em>The Willow Sourcebook</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Black Frames</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 28.", "mla": "George, George L.. “The Bookshelf - <em>Black Frames</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 28.", "apa": "George, G. L. (1989, Jan). The Bookshelf - Black Frames. <em>American Cinematographer</em>, <em>70</em>(1), 28."}
+nearby: [{"id": "upfiperiod_014081", "title": "The Bookshelf. <em>Mystifying Movies</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014082", "title": "The Bookshelf. <em>Breaking the Glass Armor</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014083", "title": "The Bookshelf. <em>Outrageous Conduct</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014084", "title": "The Bookshelf. <em>Black Frames</em>.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_014085", "title": "The Bookshelf. <em>The Willow Sourcebook</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014086", "title": "The Bookshelf. <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014087", "title": "The Friendly Flavor of Mystic Pizza", "pages": "pp. 30-34 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014083", "title": "The Bookshelf. <em>Outrageous Conduct</em>."}
+next: {"id": "upfiperiod_014085", "title": "The Bookshelf. <em>The Willow Sourcebook</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Black Frames</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 28.", "mla": "George, George L.. “The Bookshelf. <em>Black Frames</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 28.", "apa": "George, G. L. (1989, Jan). The Bookshelf. Black Frames. <em>American Cinematographer</em>, <em>70</em>(1), 28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

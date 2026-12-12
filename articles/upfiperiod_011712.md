@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Three cases of murder."
-title_html: "Video tapevine - Three cases of murder."
+title: "Video tapevine. Three cases of murder."
+title_html: "Video tapevine. Three cases of murder."
 permalink: "/articles/upfiperiod_011712.html"
 objectid: "upfiperiod_011712"
 article_identifier: "UPFI-TCC-PER-00162.022"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 22
 issue_total: 51
-nearby: [{"id": "upfiperiod_011709", "title": "Video tapevine - La marge.", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_011710", "title": "Video tapevine - Mrs. Hyde (she kills in ecstacy).", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011711", "title": "Video tapevine - Paganini horror.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_011712", "title": "Video tapevine - Three cases of murder.", "pages": "pp. 21-22 (2 p)", "here": true}, {"id": "upfiperiod_011713", "title": "Video tapevine - What price survival? (aka one armed swordsman '94).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_011714", "title": "Video tapevine - The white spider.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_011715", "title": "Anime watchdog - Ranma 1/2 tv series volume 1.", "pages": "pp. 24-25 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011711", "title": "Video tapevine - Paganini horror."}
-next: {"id": "upfiperiod_011713", "title": "Video tapevine - What price survival? (aka one armed swordsman '94)."}
-citations: {"chicago": "Tim Lucas, “Video tapevine - Three cases of murder,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 21–22.", "mla": "Lucas, Tim. “Video tapevine - Three cases of murder.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 21–22.", "apa": "Lucas, T. (1996, Mar-Apr). Video tapevine - Three cases of murder. <em>Video Watchdog</em>, <em>1</em>(32), 21–22."}
+nearby: [{"id": "upfiperiod_011709", "title": "Video tapevine. La marge.", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_011710", "title": "Video tapevine. Mrs. Hyde (she kills in ecstacy).", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011711", "title": "Video tapevine. Paganini horror.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_011712", "title": "Video tapevine. Three cases of murder.", "pages": "pp. 21-22 (2 p)", "here": true}, {"id": "upfiperiod_011713", "title": "Video tapevine. What price survival? (aka one armed swordsman '94).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_011714", "title": "Video tapevine. The white spider.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_011715", "title": "Anime watchdog. Ranma 1/2 tv series volume 1.", "pages": "pp. 24-25 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011711", "title": "Video tapevine. Paganini horror."}
+next: {"id": "upfiperiod_011713", "title": "Video tapevine. What price survival? (aka one armed swordsman '94)."}
+citations: {"chicago": "Tim Lucas, “Video tapevine. Three cases of murder,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 21–22.", "mla": "Lucas, Tim. “Video tapevine. Three cases of murder.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 21–22.", "apa": "Lucas, T. (1996, Mar-Apr). Video tapevine. Three cases of murder. <em>Video Watchdog</em>, <em>1</em>(32), 21–22."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

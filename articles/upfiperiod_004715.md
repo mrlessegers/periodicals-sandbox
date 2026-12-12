@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Renaissance Man."
-title_html: "Reviews - <em>Renaissance Man</em>."
+title: "Reviews. Renaissance Man."
+title_html: "Reviews. <em>Renaissance Man</em>."
 permalink: "/articles/upfiperiod_004715.html"
 objectid: "upfiperiod_004715"
 article_identifier: "UPFI-TCC-PER-00090.031"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 31
 issue_total: 112
-nearby: [{"id": "upfiperiod_004712", "title": "Reviews - <em>Needful Things</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004713", "title": "Reviews - <em>North</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004714", "title": "Reviews - <em>Paris France</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004715", "title": "Reviews - <em>Renaissance Man</em>.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_004716", "title": "Reviews - <em>3-4x Jugatsu (San tai Yon x Jugatsu) (Boiling Point)</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_004717", "title": "Reviews - <em>The Sandlot Kids</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004718", "title": "Reviews - <em>Sirens</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004714", "title": "Reviews - <em>Paris France</em>."}
-next: {"id": "upfiperiod_004716", "title": "Reviews - <em>3-4x Jugatsu (San tai Yon x Jugatsu) (Boiling Point)</em>."}
-citations: {"chicago": "Tom Tunney, “Reviews - <em>Renaissance Man</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 50–51.", "mla": "Tunney, Tom. “Reviews - <em>Renaissance Man</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 50–51.", "apa": "Tunney, T. (1994, Aug). Reviews - Renaissance Man. <em>Sight and Sound</em>, <em>4</em>(8), 50–51."}
+nearby: [{"id": "upfiperiod_004712", "title": "Reviews. <em>Needful Things</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004713", "title": "Reviews. <em>North</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004714", "title": "Reviews. <em>Paris France</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004715", "title": "Reviews. <em>Renaissance Man</em>.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_004716", "title": "Reviews. <em>3-4x Jugatsu (San tai Yon x Jugatsu) (Boiling Point)</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_004717", "title": "Reviews. <em>The Sandlot Kids</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004718", "title": "Reviews. <em>Sirens</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004714", "title": "Reviews. <em>Paris France</em>."}
+next: {"id": "upfiperiod_004716", "title": "Reviews. <em>3-4x Jugatsu (San tai Yon x Jugatsu) (Boiling Point)</em>."}
+citations: {"chicago": "Tom Tunney, “Reviews. <em>Renaissance Man</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 50–51.", "mla": "Tunney, Tom. “Reviews. <em>Renaissance Man</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 50–51.", "apa": "Tunney, T. (1994, Aug). Reviews. Renaissance Man. <em>Sight and Sound</em>, <em>4</em>(8), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

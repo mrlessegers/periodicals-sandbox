@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Star Wars episode VIII the last jedi."
-title_html: "Reviews - Star Wars episode VIII the last jedi."
+title: "Reviews. Star Wars episode VIII the last jedi."
+title_html: "Reviews. Star Wars episode VIII the last jedi."
 permalink: "/articles/upfiperiod_009162.html"
 objectid: "upfiperiod_009162"
 article_identifier: "UPFI-TCC-PER-00131.044"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 44
 issue_total: 72
-nearby: [{"id": "upfiperiod_009159", "title": "Reviews - Rey.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009160", "title": "Reviews - Roman J. Israel, Esq.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009161", "title": "Reviews - Song of granite.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009162", "title": "Reviews - Star Wars episode VIII the last jedi.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_009163", "title": "Reviews - Tempestad.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009164", "title": "Reviews - Three billboards outside Ebbing, Missouri.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009165", "title": "Reviews - The unseen.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009161", "title": "Reviews - Song of granite."}
-next: {"id": "upfiperiod_009163", "title": "Reviews - Tempestad."}
-citations: {"chicago": "Kim Newman, “Reviews - Star Wars episode VIII the last jedi,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 74.", "mla": "Newman, Kim. “Reviews - Star Wars episode VIII the last jedi.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 74.", "apa": "Newman, K. (2018, Feb). Reviews - Star Wars episode VIII the last jedi. <em>Sight and Sound</em>, <em>28</em>(2), 74."}
+nearby: [{"id": "upfiperiod_009159", "title": "Reviews. Rey.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009160", "title": "Reviews. Roman J. Israel, Esq.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009161", "title": "Reviews. Song of granite.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009162", "title": "Reviews. Star Wars episode VIII the last jedi.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_009163", "title": "Reviews. Tempestad.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009164", "title": "Reviews. Three billboards outside Ebbing, Missouri.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009165", "title": "Reviews. The unseen.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009161", "title": "Reviews. Song of granite."}
+next: {"id": "upfiperiod_009163", "title": "Reviews. Tempestad."}
+citations: {"chicago": "Kim Newman, “Reviews. Star Wars episode VIII the last jedi,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 74.", "mla": "Newman, Kim. “Reviews. Star Wars episode VIII the last jedi.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 74.", "apa": "Newman, K. (2018, Feb). Reviews. Star Wars episode VIII the last jedi. <em>Sight and Sound</em>, <em>28</em>(2), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

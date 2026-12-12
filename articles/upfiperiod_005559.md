@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Revisioning History: Film and the Construction of the New Past."
-title_html: "Books - Revisioning History: Film and the Construction of the New Past."
+title: "Books. Revisioning History: Film and the Construction of the New Past."
+title_html: "Books. Revisioning History: Film and the Construction of the New Past."
 permalink: "/articles/upfiperiod_005559.html"
 objectid: "upfiperiod_005559"
 article_identifier: "UPFI-TCC-PER-00098.037"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 37
 issue_total: 147
-nearby: [{"id": "upfiperiod_005556", "title": "Books - Claiming the Real: The Documentary Film Revisited. ", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005557", "title": "Books - Film and the First World War. ", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005558", "title": "Books - The Hollywood Propaganda. ", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005559", "title": "Books - Revisioning History: Film and the Construction of the New Past.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005560", "title": "Books - The Studio System.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005561", "title": "Books - Vital Crises in Italian Cinema: Iconography, Stylistics, Politics.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005562", "title": "Books - With Fire and Sword: Italian Spectacles on American Screens, 1958-1968.", "pages": "p. 34 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005558", "title": "Books - The Hollywood Propaganda. "}
-next: {"id": "upfiperiod_005560", "title": "Books - The Studio System."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Revisioning History: Film and the Construction of the New Past,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 34.", "mla": "Christie, Ian, et al. “Books - Revisioning History: Film and the Construction of the New Past.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Revisioning History: Film and the Construction of the New Past. <em>Sight and Sound</em>, <em>5</em>(8), 34."}
+nearby: [{"id": "upfiperiod_005556", "title": "Books. Claiming the Real: The Documentary Film Revisited.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005557", "title": "Books. Film and the First World War.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005558", "title": "Books. The Hollywood Propaganda.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005559", "title": "Books. Revisioning History: Film and the Construction of the New Past.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005560", "title": "Books. The Studio System.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005561", "title": "Books. Vital Crises in Italian Cinema: Iconography, Stylistics, Politics.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005562", "title": "Books. With Fire and Sword: Italian Spectacles on American Screens, 1958-1968.", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005558", "title": "Books. The Hollywood Propaganda."}
+next: {"id": "upfiperiod_005560", "title": "Books. The Studio System."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Revisioning History: Film and the Construction of the New Past,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 34.", "mla": "Christie, Ian, et al. “Books. Revisioning History: Film and the Construction of the New Past.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Revisioning History: Film and the Construction of the New Past. <em>Sight and Sound</em>, <em>5</em>(8), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

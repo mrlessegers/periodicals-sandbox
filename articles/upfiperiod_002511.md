@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Alexander Revisited: The Final Cut."
-title_html: "DVD Reviews - Alexander Revisited: The Final Cut."
+title: "DVD Reviews. Alexander Revisited: The Final Cut."
+title_html: "DVD Reviews. Alexander Revisited: The Final Cut."
 permalink: "/articles/upfiperiod_002511.html"
 objectid: "upfiperiod_002511"
 article_identifier: "UPFI-TCC-PER-00064.037"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 37
 issue_total: 56
-nearby: [{"id": "upfiperiod_002508", "title": "DVD Reviews - Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_002509", "title": "DVD Reviews - King Lear.", "pages": "pp. 81-80 (2 p)", "here": false}, {"id": "upfiperiod_002510", "title": "DVD Reviews - Gandhi.", "pages": "pp. 82-84 (3 p)", "here": false}, {"id": "upfiperiod_002511", "title": "DVD Reviews - Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": true}, {"id": "upfiperiod_002512", "title": "Staff Recommendations - Animated Soviet Propaganda.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002513", "title": "Staff Recommendations - The Films of Kenneth Anger, Volume One.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002514", "title": "Staff Recommendations - Intimate Lighting.", "pages": "p. 86 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002510", "title": "DVD Reviews - Gandhi."}
-next: {"id": "upfiperiod_002512", "title": "Staff Recommendations - Animated Soviet Propaganda."}
-citations: {"chicago": "Gary Crowdus, “DVD Reviews - Alexander Revisited: The Final Cut,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 84–85.", "mla": "Crowdus, Gary. “DVD Reviews - Alexander Revisited: The Final Cut.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 84–85.", "apa": "Crowdus, G. (2007, Summer). DVD Reviews - Alexander Revisited: The Final Cut. <em>Cineaste</em>, <em>32</em>(3), 84–85."}
+nearby: [{"id": "upfiperiod_002508", "title": "DVD Reviews. Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_002509", "title": "DVD Reviews. King Lear.", "pages": "pp. 81-80 (2 p)", "here": false}, {"id": "upfiperiod_002510", "title": "DVD Reviews. Gandhi.", "pages": "pp. 82-84 (3 p)", "here": false}, {"id": "upfiperiod_002511", "title": "DVD Reviews. Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": true}, {"id": "upfiperiod_002512", "title": "Staff Recommendations. Animated Soviet Propaganda.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002513", "title": "Staff Recommendations. The Films of Kenneth Anger, Volume One.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002514", "title": "Staff Recommendations. Intimate Lighting.", "pages": "p. 86 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002510", "title": "DVD Reviews. Gandhi."}
+next: {"id": "upfiperiod_002512", "title": "Staff Recommendations. Animated Soviet Propaganda."}
+citations: {"chicago": "Gary Crowdus, “DVD Reviews. Alexander Revisited: The Final Cut,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 84–85.", "mla": "Crowdus, Gary. “DVD Reviews. Alexander Revisited: The Final Cut.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 84–85.", "apa": "Crowdus, G. (2007, Summer). DVD Reviews. Alexander Revisited: The Final Cut. <em>Cineaste</em>, <em>32</em>(3), 84–85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

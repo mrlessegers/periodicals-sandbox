@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Dragon Blue (A.D. VISION)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Dragon Blue</em> (A.D. VISION)."
+title: "The Video Eye of Dr. Cyclops. Dragon Blue (A.D. VISION)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Dragon Blue</em> (A.D. VISION)."
 permalink: "/articles/upfiperiod_013692.html"
 objectid: "upfiperiod_013692"
 article_identifier: "UPFI-TCC-PER-00269.009"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 9
 issue_total: 21
-nearby: [{"id": "upfiperiod_013689", "title": "Wild Zero: Brain-Dead and Proud of It", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_013690", "title": "Tell Me Something Horrifying", "pages": "pp. 48-51 (4 p)", "here": false}, {"id": "upfiperiod_013691", "title": "The Video Eye of Dr. Cyclops - <em>Pulgasari</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops - <em>Dragon Blue</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops - <em>The Crow: Salvation</em> (DIMENSION).", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops - <em>Immortality</em> (MIRAMAX).", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_013695", "title": "The Video Eye of Dr. Cyclops - <em>American Vampire</em> (YORK).", "pages": "p. 53 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013691", "title": "The Video Eye of Dr. Cyclops - <em>Pulgasari</em> (A.D. VISION)."}
-next: {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops - <em>The Crow: Salvation</em> (DIMENSION)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Dragon Blue</em> (A.D. VISION),” <em>Fangoria</em> no. 203 (June 2001): 52.", "mla": "“The Video Eye of Dr. Cyclops - <em>Dragon Blue</em> (A.D. VISION).” <em>Fangoria</em>, no. 203, June 2001, p. 52.", "apa": "(2001, June). The Video Eye of Dr. Cyclops - Dragon Blue (A.D. VISION). <em>Fangoria</em>(203), 52."}
+nearby: [{"id": "upfiperiod_013689", "title": "Wild Zero: Brain-Dead and Proud of It", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_013690", "title": "Tell Me Something Horrifying", "pages": "pp. 48-51 (4 p)", "here": false}, {"id": "upfiperiod_013691", "title": "The Video Eye of Dr. Cyclops. <em>Pulgasari</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops. <em>Dragon Blue</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops. <em>The Crow: Salvation</em> (DIMENSION).", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops. <em>Immortality</em> (MIRAMAX).", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_013695", "title": "The Video Eye of Dr. Cyclops. <em>American Vampire</em> (YORK).", "pages": "p. 53 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013691", "title": "The Video Eye of Dr. Cyclops. <em>Pulgasari</em> (A.D. VISION)."}
+next: {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops. <em>The Crow: Salvation</em> (DIMENSION)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Dragon Blue</em> (A.D. VISION),” <em>Fangoria</em> no. 203 (June 2001): 52.", "mla": "“The Video Eye of Dr. Cyclops. <em>Dragon Blue</em> (A.D. VISION).” <em>Fangoria</em>, no. 203, June 2001, p. 52.", "apa": "(2001, June). The Video Eye of Dr. Cyclops. Dragon Blue (A.D. VISION). <em>Fangoria</em>(203), 52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

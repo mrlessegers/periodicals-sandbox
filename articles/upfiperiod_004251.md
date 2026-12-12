@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Tune."
-title_html: "Video - <em>The Tune</em>."
+title: "Video. The Tune."
+title_html: "Video. <em>The Tune</em>."
 permalink: "/articles/upfiperiod_004251.html"
 objectid: "upfiperiod_004251"
 article_identifier: "UPFI-TCC-PER-00086.044"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 44
 issue_total: 116
-nearby: [{"id": "upfiperiod_004248", "title": "Video - <em>La Jetee (The Pier)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004249", "title": "Video - <em>Sans soleil (Sunless)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004250", "title": "Video - <em>In the Soup</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004251", "title": "Video - <em>The Tune</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004252", "title": "Video - <em>Gilda</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004253", "title": "Video - <em>Coneheads</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004254", "title": "Video - <em>Slaughter of the Innocents</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004250", "title": "Video - <em>In the Soup</em>."}
-next: {"id": "upfiperiod_004252", "title": "Video - <em>Gilda</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Tune</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Tune</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - The Tune. <em>Sight and Sound</em>, <em>4</em>(3), 59."}
+nearby: [{"id": "upfiperiod_004248", "title": "Video. <em>La Jetee (The Pier)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004249", "title": "Video. <em>Sans soleil (Sunless)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004250", "title": "Video. <em>In the Soup</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004251", "title": "Video. <em>The Tune</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004252", "title": "Video. <em>Gilda</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004253", "title": "Video. <em>Coneheads</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004254", "title": "Video. <em>Slaughter of the Innocents</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004250", "title": "Video. <em>In the Soup</em>."}
+next: {"id": "upfiperiod_004252", "title": "Video. <em>Gilda</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Tune</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Tune</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. The Tune. <em>Sight and Sound</em>, <em>4</em>(3), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

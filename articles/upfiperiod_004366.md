@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Return of the Living Dead 3."
-title_html: "Video - <em>Return of the Living Dead 3</em>."
+title: "Video. Return of the Living Dead 3."
+title_html: "Video. <em>Return of the Living Dead 3</em>."
 permalink: "/articles/upfiperiod_004366.html"
 objectid: "upfiperiod_004366"
 article_identifier: "UPFI-TCC-PER-00087.042"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 42
 issue_total: 121
-nearby: [{"id": "upfiperiod_004363", "title": "Reviews - <em>The Third Man</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004364", "title": "Reviews - <em>Tokyo Nagaremono (Tokyo Drifter)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004365", "title": "Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004366", "title": "Video - <em>Return of the Living Dead 3</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004367", "title": "Video - <em>Body Melt</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004368", "title": "Video - <em>Beyond Gravity</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004369", "title": "Video - <em>Three Shorts by Hal Hartley (Ambition/Theory of Archivement/Surviving Desire)</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004365", "title": "Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>."}
-next: {"id": "upfiperiod_004367", "title": "Video - <em>Body Melt</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Return of the Living Dead 3</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Return of the Living Dead 3</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Return of the Living Dead 3. <em>Sight and Sound</em>, <em>4</em>(4), 58."}
+nearby: [{"id": "upfiperiod_004363", "title": "Reviews. <em>The Third Man</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004364", "title": "Reviews. <em>Tokyo Nagaremono (Tokyo Drifter)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004365", "title": "Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004366", "title": "Video. <em>Return of the Living Dead 3</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004367", "title": "Video. <em>Body Melt</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004368", "title": "Video. <em>Beyond Gravity</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004369", "title": "Video. <em>Three Shorts by Hal Hartley (Ambition/Theory of Archivement/Surviving Desire)</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004365", "title": "Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>."}
+next: {"id": "upfiperiod_004367", "title": "Video. <em>Body Melt</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Return of the Living Dead 3</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Return of the Living Dead 3</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Return of the Living Dead 3. <em>Sight and Sound</em>, <em>4</em>(4), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

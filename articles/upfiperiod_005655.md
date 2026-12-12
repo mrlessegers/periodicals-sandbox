@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Mystery Train."
-title_html: "Video - Mystery Train."
+title: "Video. Mystery Train."
+title_html: "Video. Mystery Train."
 permalink: "/articles/upfiperiod_005655.html"
 objectid: "upfiperiod_005655"
 article_identifier: "UPFI-TCC-PER-00098.133"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 133
 issue_total: 147
-nearby: [{"id": "upfiperiod_005652", "title": "Video - I Was a Male War Bride.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005653", "title": "Video - The Inn of the Sixth Happiness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005654", "title": "Video - Kuroneko (Yabu NO Naka No Kuroneko).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005655", "title": "Video - Mystery Train.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005657", "title": "Video - Prey.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005658", "title": "Video - Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005654", "title": "Video - Kuroneko (Yabu NO Naka No Kuroneko)."}
+nearby: [{"id": "upfiperiod_005652", "title": "Video. I Was a Male War Bride.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005653", "title": "Video. The Inn of the Sixth Happiness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005654", "title": "Video. Kuroneko (Yabu NO Naka No Kuroneko).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005655", "title": "Video. Mystery Train.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005657", "title": "Video. Prey.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005658", "title": "Video. Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005654", "title": "Video. Kuroneko (Yabu NO Naka No Kuroneko)."}
 next: {"id": "upfiperiod_005656", "title": "The Adjuster."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Mystery Train,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Mystery Train.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Mystery Train. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Mystery Train,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Mystery Train.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Mystery Train. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

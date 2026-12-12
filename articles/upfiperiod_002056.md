@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Dr Akagi (Kanzo Sensei)."
-title_html: "On Screen - <em>Dr Akagi (Kanzo Sensei)</em>."
+title: "On Screen. Dr Akagi (Kanzo Sensei)."
+title_html: "On Screen. <em>Dr Akagi (Kanzo Sensei)</em>."
 permalink: "/articles/upfiperiod_002056.html"
 objectid: "upfiperiod_002056"
 article_identifier: "UPFI-TCC-PER-00049.010"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 10
 issue_total: 30
-nearby: [{"id": "upfiperiod_002053", "title": "At International Festivals 1988-1997 - Asian Award Winners.", "pages": "pp. 18-29 (12 p)", "here": false}, {"id": "upfiperiod_002054", "title": "Wars and Much More.", "pages": "pp. 30-35 (6 p)", "here": false}, {"id": "upfiperiod_002055", "title": "In the decade of renovation.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_002056", "title": "On Screen - <em>Dr Akagi (Kanzo Sensei)</em>.", "pages": "pp. 38-39 (2 p)", "here": true}, {"id": "upfiperiod_002057", "title": "On Screen - <em>Spring in my Hometown (Arumdaun Sijul)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_002058", "title": "On Screen - <em>Jogho</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002059", "title": "On Screen - <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002053", "title": "At International Festivals 1988-1997 - Asian Award Winners.", "pages": "pp. 18-29 (12 p)", "here": false}, {"id": "upfiperiod_002054", "title": "Wars and Much More.", "pages": "pp. 30-35 (6 p)", "here": false}, {"id": "upfiperiod_002055", "title": "In the decade of renovation.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_002056", "title": "On Screen. <em>Dr Akagi (Kanzo Sensei)</em>.", "pages": "pp. 38-39 (2 p)", "here": true}, {"id": "upfiperiod_002057", "title": "On Screen. <em>Spring in my Hometown (Arumdaun Sijul)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_002058", "title": "On Screen. <em>Jogho</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002059", "title": "On Screen. <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002055", "title": "In the decade of renovation."}
-next: {"id": "upfiperiod_002057", "title": "On Screen - <em>Spring in my Hometown (Arumdaun Sijul)</em>."}
-citations: {"chicago": "Max Tessier, “On Screen - <em>Dr Akagi (Kanzo Sensei)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 38–39.", "mla": "Tessier, Max. “On Screen - <em>Dr Akagi (Kanzo Sensei)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 38–39.", "apa": "Tessier, M. (1998). On Screen - Dr Akagi (Kanzo Sensei). <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 38–39."}
+next: {"id": "upfiperiod_002057", "title": "On Screen. <em>Spring in my Hometown (Arumdaun Sijul)</em>."}
+citations: {"chicago": "Max Tessier, “On Screen. <em>Dr Akagi (Kanzo Sensei)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 38–39.", "mla": "Tessier, Max. “On Screen. <em>Dr Akagi (Kanzo Sensei)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 38–39.", "apa": "Tessier, M. (1998). On Screen. Dr Akagi (Kanzo Sensei). <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 38–39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

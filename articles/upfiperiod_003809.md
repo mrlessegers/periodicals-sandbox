@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Thunderbolt and Lightfoot."
-title_html: "Video - <em>Thunderbolt and Lightfoot</em>."
+title: "Video. Thunderbolt and Lightfoot."
+title_html: "Video. <em>Thunderbolt and Lightfoot</em>."
 permalink: "/articles/upfiperiod_003809.html"
 objectid: "upfiperiod_003809"
 article_identifier: "UPFI-TCC-PER-00082.134"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 134
 issue_total: 158
-nearby: [{"id": "upfiperiod_003806", "title": "Video - <em>Son of the Morning Star</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003807", "title": "Video - <em>Summer City</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003808", "title": "Video - <em>Teen Agent</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003809", "title": "Video - <em>Thunderbolt and Lightfoot</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003810", "title": "Video - <em>Ultraman</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003811", "title": "Video - <em>V.I. Warshawski</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003812", "title": "Video - <em>Wayne's World</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003808", "title": "Video - <em>Teen Agent</em>."}
-next: {"id": "upfiperiod_003810", "title": "Video - <em>Ultraman</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Thunderbolt and Lightfoot</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 69.", "mla": "Dean, Peter. “Video - <em>Thunderbolt and Lightfoot</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 69.", "apa": "Dean, P. (1993, Apr). Video - Thunderbolt and Lightfoot. <em>Sight and Sound</em>, <em>3</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003806", "title": "Video. <em>Son of the Morning Star</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003807", "title": "Video. <em>Summer City</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003808", "title": "Video. <em>Teen Agent</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003809", "title": "Video. <em>Thunderbolt and Lightfoot</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003810", "title": "Video. <em>Ultraman</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003811", "title": "Video. <em>V.I. Warshawski</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003812", "title": "Video. <em>Wayne's World</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003808", "title": "Video. <em>Teen Agent</em>."}
+next: {"id": "upfiperiod_003810", "title": "Video. <em>Ultraman</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Thunderbolt and Lightfoot</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 69.", "mla": "Dean, Peter. “Video. <em>Thunderbolt and Lightfoot</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 69.", "apa": "Dean, P. (1993, Apr). Video. Thunderbolt and Lightfoot. <em>Sight and Sound</em>, <em>3</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

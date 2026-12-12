@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - The Young Poisoner's Handbook."
-title_html: "Review - The Young Poisoner's Handbook."
+title: "Review. The Young Poisoner's Handbook."
+title_html: "Review. The Young Poisoner's Handbook."
 permalink: "/articles/upfiperiod_005709.html"
 objectid: "upfiperiod_005709"
 article_identifier: "UPFI-TCC-PER-00099.039"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 39
 issue_total: 109
-nearby: [{"id": "upfiperiod_005706", "title": "Review - The Usual Suspects.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005707", "title": "Review - Waterworld.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_005708", "title": "Review - While You Were Sleeping.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_005709", "title": "Review - The Young Poisoner's Handbook.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_005710", "title": "Video - Fear Eats the Soul.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005711", "title": "Video - The River Wild.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005712", "title": "Video - The Shawshank Redemption.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005708", "title": "Review - While You Were Sleeping."}
-next: {"id": "upfiperiod_005710", "title": "Video - Fear Eats the Soul."}
-citations: {"chicago": "Robert Yates, “Review - The Young Poisoner's Handbook,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 64.", "mla": "Yates, Robert. “Review - The Young Poisoner's Handbook.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 64.", "apa": "Yates, R. (1995, Sept). Review - The Young Poisoner's Handbook. <em>Sight and Sound</em>, <em>5</em>(9), 64."}
+nearby: [{"id": "upfiperiod_005706", "title": "Review. The Usual Suspects.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005707", "title": "Review. Waterworld.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_005708", "title": "Review. While You Were Sleeping.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_005709", "title": "Review. The Young Poisoner's Handbook.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_005710", "title": "Video. Fear Eats the Soul.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005711", "title": "Video. The River Wild.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005712", "title": "Video. The Shawshank Redemption.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005708", "title": "Review. While You Were Sleeping."}
+next: {"id": "upfiperiod_005710", "title": "Video. Fear Eats the Soul."}
+citations: {"chicago": "Robert Yates, “Review. The Young Poisoner's Handbook,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 64.", "mla": "Yates, Robert. “Review. The Young Poisoner's Handbook.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 64.", "apa": "Yates, R. (1995, Sept). Review. The Young Poisoner's Handbook. <em>Sight and Sound</em>, <em>5</em>(9), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

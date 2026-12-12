@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Stag."
-title_html: "Video - Stag."
+title: "Video. Stag."
+title_html: "Video. Stag."
 permalink: "/articles/upfiperiod_008104.html"
 objectid: "upfiperiod_008104"
 article_identifier: "UPFI-TCC-PER-00120.072"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 72
 issue_total: 105
-nearby: [{"id": "upfiperiod_008101", "title": "Video - Rebound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008102", "title": "Video - Retroactive.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008103", "title": "Video - The sixth man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008104", "title": "Video - Stag.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008105", "title": "Video - Twelve angry men.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008106", "title": "Private view - This one's from the heart.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008107", "title": "Video - Appointment in London.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008103", "title": "Video - The sixth man."}
-next: {"id": "upfiperiod_008105", "title": "Video - Twelve angry men."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Stag,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Stag.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - Stag. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
+nearby: [{"id": "upfiperiod_008101", "title": "Video. Rebound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008102", "title": "Video. Retroactive.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008103", "title": "Video. The sixth man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008104", "title": "Video. Stag.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008105", "title": "Video. Twelve angry men.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008106", "title": "Private view. This one's from the heart.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008107", "title": "Video. Appointment in London.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008103", "title": "Video. The sixth man."}
+next: {"id": "upfiperiod_008105", "title": "Video. Twelve angry men."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Stag,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Stag.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. Stag. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

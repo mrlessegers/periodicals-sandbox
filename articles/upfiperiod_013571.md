@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The Cleft and Other Odd Tales."
-title_html: "Nightmare Library - <em>The Cleft and Other Odd Tales</em>."
+title: "Nightmare Library. The Cleft and Other Odd Tales."
+title_html: "Nightmare Library. <em>The Cleft and Other Odd Tales</em>."
 permalink: "/articles/upfiperiod_013571.html"
 objectid: "upfiperiod_013571"
 article_identifier: "UPFI-TCC-PER-00263.018"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 18
 issue_total: 19
-nearby: [{"id": "upfiperiod_013568", "title": "Texas Blood Money", "pages": "pp. 60-64, 76 (6 p)", "here": false}, {"id": "upfiperiod_013569", "title": "Speak of the Devil", "pages": "pp. 66-75 (10 p)", "here": false}, {"id": "upfiperiod_013570", "title": "Nightmare Library - <em>Faces Under Water</em>.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_013571", "title": "Nightmare Library - <em>The Cleft and Other Odd Tales</em>.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_013572", "title": "Nightmare Library - <em>Judgment of Tears</em>.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013570", "title": "Nightmare Library - <em>Faces Under Water</em>."}
-next: {"id": "upfiperiod_013572", "title": "Nightmare Library - <em>Judgment of Tears</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>The Cleft and Other Odd Tales</em>,” <em>Fangoria</em> no. 180 (Mar 1999): 77.", "mla": "Marotta, Linda. “Nightmare Library - <em>The Cleft and Other Odd Tales</em>.” <em>Fangoria</em>, no. 180, Mar 1999, p. 77.", "apa": "Marotta, L. (1999, Mar). Nightmare Library - The Cleft and Other Odd Tales. <em>Fangoria</em>(180), 77."}
+nearby: [{"id": "upfiperiod_013568", "title": "Texas Blood Money", "pages": "pp. 60-64, 76 (6 p)", "here": false}, {"id": "upfiperiod_013569", "title": "Speak of the Devil", "pages": "pp. 66-75 (10 p)", "here": false}, {"id": "upfiperiod_013570", "title": "Nightmare Library. <em>Faces Under Water</em>.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_013571", "title": "Nightmare Library. <em>The Cleft and Other Odd Tales</em>.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_013572", "title": "Nightmare Library. <em>Judgment of Tears</em>.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013570", "title": "Nightmare Library. <em>Faces Under Water</em>."}
+next: {"id": "upfiperiod_013572", "title": "Nightmare Library. <em>Judgment of Tears</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>The Cleft and Other Odd Tales</em>,” <em>Fangoria</em> no. 180 (Mar 1999): 77.", "mla": "Marotta, Linda. “Nightmare Library. <em>The Cleft and Other Odd Tales</em>.” <em>Fangoria</em>, no. 180, Mar 1999, p. 77.", "apa": "Marotta, L. (1999, Mar). Nightmare Library. The Cleft and Other Odd Tales. <em>Fangoria</em>(180), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

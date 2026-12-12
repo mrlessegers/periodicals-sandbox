@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editor's Letter - Out of the Past."
-title_html: "Editor's Letter - Out of the Past."
+title: "Editor's Letter. Out of the Past."
+title_html: "Editor's Letter. Out of the Past."
 permalink: "/articles/upfiperiod_009511.html"
 objectid: "upfiperiod_009511"
 article_identifier: "UPFI-TCC-PER-00142.001"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 1
 issue_total: 48
-nearby: [{"id": "upfiperiod_009511", "title": "Editor's Letter - Out of the Past.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_009512", "title": "Opening Shots - Doll Parts.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009513", "title": "Opening Shots - Silent Scream. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009514", "title": "Opening Shots - Coldcocked.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009511", "title": "Editor's Letter. Out of the Past.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_009512", "title": "Opening Shots. Doll Parts.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009513", "title": "Opening Shots. Silent Scream.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009514", "title": "Opening Shots. Coldcocked.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009512", "title": "Opening Shots - Doll Parts."}
-citations: {"chicago": "Gavin Smith, “Editor's Letter - Out of the Past,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 2.", "mla": "Smith, Gavin. “Editor's Letter - Out of the Past.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 2.", "apa": "Smith, G. (2004, Sept-Oct). Editor's Letter - Out of the Past. <em>Film Comment</em>, <em>40</em>(5), 2."}
+next: {"id": "upfiperiod_009512", "title": "Opening Shots. Doll Parts."}
+citations: {"chicago": "Gavin Smith, “Editor's Letter. Out of the Past,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 2.", "mla": "Smith, Gavin. “Editor's Letter. Out of the Past.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 2.", "apa": "Smith, G. (2004, Sept-Oct). Editor's Letter. Out of the Past. <em>Film Comment</em>, <em>40</em>(5), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

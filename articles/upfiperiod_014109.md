@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - The Complete Films of Ingrid Bergman."
-title_html: "The Bookshelf - <em>The Complete Films of Ingrid Bergman</em>."
+title: "The Bookshelf. The Complete Films of Ingrid Bergman."
+title_html: "The Bookshelf. <em>The Complete Films of Ingrid Bergman</em>."
 permalink: "/articles/upfiperiod_014109.html"
 objectid: "upfiperiod_014109"
 article_identifier: "UPFI-TCC-PER-00300.007"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 7
 issue_total: 31
-nearby: [{"id": "upfiperiod_014106", "title": "The Bookshelf - <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014107", "title": "The Bookshelf - <em>Mae West</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014108", "title": "The Bookshelf - <em>Anita Loos</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014109", "title": "The Bookshelf - <em>The Complete Films of Ingrid Bergman</em>.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_014110", "title": "The Bookshelf - <em>Barbra: The Second Decade</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014111", "title": "The Bookshelf - <em>Barbra: An Actress Who Sings</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014112", "title": "The Bookshelf - <em>Tough Guy: The American Movie Macho</em>.", "pages": "p. 22 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014108", "title": "The Bookshelf - <em>Anita Loos</em>."}
-next: {"id": "upfiperiod_014110", "title": "The Bookshelf - <em>Barbra: The Second Decade</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>The Complete Films of Ingrid Bergman</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 22.", "mla": "George, George L.. “The Bookshelf - <em>The Complete Films of Ingrid Bergman</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 22.", "apa": "George, G. L. (1989, Sept). The Bookshelf - The Complete Films of Ingrid Bergman. <em>American Cinematographer</em>, <em>70</em>(9), 22."}
+nearby: [{"id": "upfiperiod_014106", "title": "The Bookshelf. <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014107", "title": "The Bookshelf. <em>Mae West</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014108", "title": "The Bookshelf. <em>Anita Loos</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014109", "title": "The Bookshelf. <em>The Complete Films of Ingrid Bergman</em>.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_014110", "title": "The Bookshelf. <em>Barbra: The Second Decade</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014111", "title": "The Bookshelf. <em>Barbra: An Actress Who Sings</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014112", "title": "The Bookshelf. <em>Tough Guy: The American Movie Macho</em>.", "pages": "p. 22 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014108", "title": "The Bookshelf. <em>Anita Loos</em>."}
+next: {"id": "upfiperiod_014110", "title": "The Bookshelf. <em>Barbra: The Second Decade</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>The Complete Films of Ingrid Bergman</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 22.", "mla": "George, George L.. “The Bookshelf. <em>The Complete Films of Ingrid Bergman</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 22.", "apa": "George, G. L. (1989, Sept). The Bookshelf. The Complete Films of Ingrid Bergman. <em>American Cinematographer</em>, <em>70</em>(9), 22."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

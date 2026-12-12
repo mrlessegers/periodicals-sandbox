@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - King Rat."
-title_html: "Video - <em>King Rat</em>."
+title: "Video. King Rat."
+title_html: "Video. <em>King Rat</em>."
 permalink: "/articles/upfiperiod_006467.html"
 objectid: "upfiperiod_006467"
 article_identifier: "UPFI-TCC-PER-00105.075"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 75
 issue_total: 90
-nearby: [{"id": "upfiperiod_006464", "title": "Video - <em>The Giant Claww</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006465", "title": "Video - <em>Homicidal</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006466", "title": "Video - <em>The Killer Shrews</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006467", "title": "Video - <em>King Rat</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006468", "title": "Video - <em>A Little Princess</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006469", "title": "Video - <em>Muppet Treasure Island</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006470", "title": "Video - <em>Nadja</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006466", "title": "Video - <em>The Killer Shrews</em>."}
-next: {"id": "upfiperiod_006468", "title": "Video - <em>A Little Princess</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>King Rat</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>King Rat</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - King Rat. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
+nearby: [{"id": "upfiperiod_006464", "title": "Video. <em>The Giant Claww</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006465", "title": "Video. <em>Homicidal</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006466", "title": "Video. <em>The Killer Shrews</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006467", "title": "Video. <em>King Rat</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006468", "title": "Video. <em>A Little Princess</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006469", "title": "Video. <em>Muppet Treasure Island</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006470", "title": "Video. <em>Nadja</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006466", "title": "Video. <em>The Killer Shrews</em>."}
+next: {"id": "upfiperiod_006468", "title": "Video. <em>A Little Princess</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>King Rat</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>King Rat</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. King Rat. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

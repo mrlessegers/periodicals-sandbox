@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Hucksters/San Francisco."
-title_html: "Video - <em>The Hucksters/San Francisco</em>."
+title: "Video. The Hucksters/San Francisco."
+title_html: "Video. <em>The Hucksters/San Francisco</em>."
 permalink: "/articles/upfiperiod_004781.html"
 objectid: "upfiperiod_004781"
 article_identifier: "UPFI-TCC-PER-00090.097"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 97
 issue_total: 112
-nearby: [{"id": "upfiperiod_004778", "title": "Video - <em>The Old Maid/Dangerous</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004779", "title": "Video - <em>The Petrified Forest/Marked Woman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004780", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004781", "title": "Video - <em>The Hucksters/San Francisco</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004782", "title": "Video - <em>One Deadly Summer (L'Ete meutrier)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004783", "title": "Video - <em>Prototype</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004784", "title": "Video - <em>Rouge</em>.", "pages": "p. 63 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_004778", "title": "Video. <em>The Old Maid/Dangerous</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004779", "title": "Video. <em>The Petrified Forest/Marked Woman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004780", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004781", "title": "Video. <em>The Hucksters/San Francisco</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004782", "title": "Video. <em>One Deadly Summer (L'Ete meutrier)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004783", "title": "Video. <em>Prototype</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004784", "title": "Video. <em>Rouge</em>.", "pages": "p. 63 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_004780", "title": "Endnotes."}
-next: {"id": "upfiperiod_004782", "title": "Video - <em>One Deadly Summer (L'Ete meutrier)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Hucksters/San Francisco</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Hucksters/San Francisco</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - The Hucksters/San Francisco. <em>Sight and Sound</em>, <em>4</em>(8), 63."}
+next: {"id": "upfiperiod_004782", "title": "Video. <em>One Deadly Summer (L'Ete meutrier)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Hucksters/San Francisco</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Hucksters/San Francisco</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. The Hucksters/San Francisco. <em>Sight and Sound</em>, <em>4</em>(8), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

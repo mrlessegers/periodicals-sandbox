@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Stepford Wives (ANCHOR BAY)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Stepford Wives</em> (ANCHOR BAY)."
+title: "The Video Eye of Dr. Cyclops. The Stepford Wives (ANCHOR BAY)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Stepford Wives</em> (ANCHOR BAY)."
 permalink: "/articles/upfiperiod_013515.html"
 objectid: "upfiperiod_013515"
 article_identifier: "UPFI-TCC-PER-00261.004"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 4
 issue_total: 20
-nearby: [{"id": "upfiperiod_013512", "title": "The \"Boggy\" Man", "pages": "pp. 13-18, 71 (7 p)", "here": false}, {"id": "upfiperiod_013513", "title": "Horrorcade: Shivers and Crypts", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013514", "title": "To Hell and Back with Spawn", "pages": "pp. 20-26, 75 (8 p)", "here": false}, {"id": "upfiperiod_013515", "title": "The Video Eye of Dr. Cyclops - <em>The Stepford Wives</em> (ANCHOR BAY).", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_013516", "title": "The Video Eye of Dr. Cyclops - <em>Adrenalin: Fear the Rush</em> (DIMENSION).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013517", "title": "The Video Eye of Dr. Cyclops - <em>Leprechaun 4: In Space</em> (VIDMARK).", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_013518", "title": "The Video Eye of Dr. Cyclops - <em>Werewolf</em> (A-PIX).", "pages": "p. 29 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013512", "title": "The \"Boggy\" Man", "pages": "pp. 13-18, 71 (7 p)", "here": false}, {"id": "upfiperiod_013513", "title": "Horrorcade: Shivers and Crypts", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013514", "title": "To Hell and Back with Spawn", "pages": "pp. 20-26, 75 (8 p)", "here": false}, {"id": "upfiperiod_013515", "title": "The Video Eye of Dr. Cyclops. <em>The Stepford Wives</em> (ANCHOR BAY).", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_013516", "title": "The Video Eye of Dr. Cyclops. <em>Adrenalin: Fear the Rush</em> (DIMENSION).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013517", "title": "The Video Eye of Dr. Cyclops. <em>Leprechaun 4: In Space</em> (VIDMARK).", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_013518", "title": "The Video Eye of Dr. Cyclops. <em>Werewolf</em> (A-PIX).", "pages": "p. 29 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013514", "title": "To Hell and Back with Spawn"}
-next: {"id": "upfiperiod_013516", "title": "The Video Eye of Dr. Cyclops - <em>Adrenalin: Fear the Rush</em> (DIMENSION)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Stepford Wives</em> (ANCHOR BAY),” <em>Fangoria</em> no. 165 (Aug 1997): 28.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Stepford Wives</em> (ANCHOR BAY).” <em>Fangoria</em>, no. 165, Aug 1997, p. 28.", "apa": "(1997, Aug). The Video Eye of Dr. Cyclops - The Stepford Wives (ANCHOR BAY). <em>Fangoria</em>(165), 28."}
+next: {"id": "upfiperiod_013516", "title": "The Video Eye of Dr. Cyclops. <em>Adrenalin: Fear the Rush</em> (DIMENSION)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Stepford Wives</em> (ANCHOR BAY),” <em>Fangoria</em> no. 165 (Aug 1997): 28.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Stepford Wives</em> (ANCHOR BAY).” <em>Fangoria</em>, no. 165, Aug 1997, p. 28.", "apa": "(1997, Aug). The Video Eye of Dr. Cyclops. The Stepford Wives (ANCHOR BAY). <em>Fangoria</em>(165), 28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

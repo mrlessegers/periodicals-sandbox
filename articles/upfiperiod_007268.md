@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sex and zen."
-title_html: "Video - Sex and zen."
+title: "Video. Sex and zen."
+title_html: "Video. Sex and zen."
 permalink: "/articles/upfiperiod_007268.html"
 objectid: "upfiperiod_007268"
 article_identifier: "UPFI-TCC-PER-00112.090"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 90
 issue_total: 90
-nearby: [{"id": "upfiperiod_007265", "title": "Video - The wedding party.", "pages": "", "here": false}, {"id": "upfiperiod_007266", "title": "Video - In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}, {"id": "upfiperiod_007267", "title": "Video - Robotrix.", "pages": "", "here": false}, {"id": "upfiperiod_007268", "title": "Video - Sex and zen.", "pages": "", "here": true}]
-prev: {"id": "upfiperiod_007267", "title": "Video - Robotrix."}
+nearby: [{"id": "upfiperiod_007265", "title": "Video. The wedding party.", "pages": "", "here": false}, {"id": "upfiperiod_007266", "title": "Video. In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}, {"id": "upfiperiod_007267", "title": "Video. Robotrix.", "pages": "", "here": false}, {"id": "upfiperiod_007268", "title": "Video. Sex and zen.", "pages": "", "here": true}]
+prev: {"id": "upfiperiod_007267", "title": "Video. Robotrix."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Sex and zen,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Sex and zen.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Sex and zen. <em>Sight and Sound</em>, <em>7</em>(9)."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Sex and zen,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Sex and zen.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Sex and zen. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

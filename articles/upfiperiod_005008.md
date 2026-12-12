@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Raising Cain."
-title_html: "Video - <em>Raising Cain</em>."
+title: "Video. Raising Cain."
+title_html: "Video. <em>Raising Cain</em>."
 permalink: "/articles/upfiperiod_005008.html"
 objectid: "upfiperiod_005008"
 article_identifier: "UPFI-TCC-PER-00092.099"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 99
 issue_total: 112
-nearby: [{"id": "upfiperiod_005005", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005006", "title": "Video - <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005007", "title": "Video - <em>Nowhere to Run</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005008", "title": "Video - <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005009", "title": "Video - <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005010", "title": "Video - <em>Siegfried</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005011", "title": "Video - <em>The Snapper</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005007", "title": "Video - <em>Nowhere to Run</em>."}
-next: {"id": "upfiperiod_005009", "title": "Video - <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Raising Cain</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Raising Cain</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Raising Cain. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
+nearby: [{"id": "upfiperiod_005005", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005006", "title": "Video. <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005007", "title": "Video. <em>Nowhere to Run</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005008", "title": "Video. <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005009", "title": "Video. <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005010", "title": "Video. <em>Siegfried</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005011", "title": "Video. <em>The Snapper</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005007", "title": "Video. <em>Nowhere to Run</em>."}
+next: {"id": "upfiperiod_005009", "title": "Video. <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Raising Cain</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Raising Cain</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Raising Cain. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

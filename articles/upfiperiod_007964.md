@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Money talks."
-title_html: "Reviews - Money talks."
+title: "Reviews. Money talks."
+title_html: "Reviews. Money talks."
 permalink: "/articles/upfiperiod_007964.html"
 objectid: "upfiperiod_007964"
 article_identifier: "UPFI-TCC-PER-00119.030"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 30
 issue_total: 97
-nearby: [{"id": "upfiperiod_007961", "title": "Reviews - Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews - The man in the iron mask.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007963", "title": "Reviews - Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007964", "title": "Reviews - Money talks.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_007965", "title": "Reviews - Mortal kombat 2 annihilation.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007966", "title": "Reviews - Mother and son/ mat i syn/ mutter und sohn.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007967", "title": "Reviews - Mousehunt.", "pages": "pp. 47-48 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007963", "title": "Reviews - Middleton's changeling."}
-next: {"id": "upfiperiod_007965", "title": "Reviews - Mortal kombat 2 annihilation."}
-citations: {"chicago": "Xan Brooks, “Reviews - Money talks,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 44–45.", "mla": "Brooks, Xan. “Reviews - Money talks.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 44–45.", "apa": "Brooks, X. (1998, Apr). Reviews - Money talks. <em>Sight and Sound</em>, <em>8</em>(4), 44–45."}
+nearby: [{"id": "upfiperiod_007961", "title": "Reviews. Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews. The man in the iron mask.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007963", "title": "Reviews. Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007964", "title": "Reviews. Money talks.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_007965", "title": "Reviews. Mortal kombat 2 annihilation.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007966", "title": "Reviews. Mother and son/ mat i syn/ mutter und sohn.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007967", "title": "Reviews. Mousehunt.", "pages": "pp. 47-48 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007963", "title": "Reviews. Middleton's changeling."}
+next: {"id": "upfiperiod_007965", "title": "Reviews. Mortal kombat 2 annihilation."}
+citations: {"chicago": "Xan Brooks, “Reviews. Money talks,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 44–45.", "mla": "Brooks, Xan. “Reviews. Money talks.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 44–45.", "apa": "Brooks, X. (1998, Apr). Reviews. Money talks. <em>Sight and Sound</em>, <em>8</em>(4), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

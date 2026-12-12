@@ -26,9 +26,9 @@ issue_year: "1993"
 link_external: ""
 position: 131
 issue_total: 143
-nearby: [{"id": "upfiperiod_003962", "title": "Video - <em>Universal Soldier</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003963", "title": "Video - <em>The Westerner</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003964", "title": "Video - <em>Woman Chases Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003965", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003966", "title": "Video - <em>Brain Fix</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003967", "title": "Video - <em>Claire of the Moon</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003968", "title": "Video - <em>Condemned</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003964", "title": "Video - <em>Woman Chases Man</em>."}
-next: {"id": "upfiperiod_003966", "title": "Video - <em>Brain Fix</em>."}
+nearby: [{"id": "upfiperiod_003962", "title": "Video. <em>Universal Soldier</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003963", "title": "Video. <em>The Westerner</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003964", "title": "Video. <em>Woman Chases Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003965", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003966", "title": "Video. <em>Brain Fix</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003967", "title": "Video. <em>Claire of the Moon</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003968", "title": "Video. <em>Condemned</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003964", "title": "Video. <em>Woman Chases Man</em>."}
+next: {"id": "upfiperiod_003966", "title": "Video. <em>Brain Fix</em>."}
 citations: {"chicago": "Peter Dean, “Wind Up,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 62.", "mla": "Dean, Peter. “Wind Up.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 62.", "apa": "Dean, P. (1993, Dec). Wind Up. <em>Sight and Sound</em>, <em>3</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

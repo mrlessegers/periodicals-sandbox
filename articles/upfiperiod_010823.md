@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes  - Reality."
-title_html: "Short takes  - Reality."
+title: "Short takes . Reality."
+title_html: "Short takes . Reality."
 permalink: "/articles/upfiperiod_010823.html"
 objectid: "upfiperiod_010823"
 article_identifier: "UPFI-TCC-PER-00159.074"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 74
 issue_total: 101
-nearby: [{"id": "upfiperiod_010820", "title": "Short takes - Good kill.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010821", "title": "Short takes  - In the name of my daughter.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010822", "title": "Short takes  - A pigeon sat on a branch reflecting on existence.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010823", "title": "Short takes  - Reality.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010824", "title": "Short takes  - The tribe.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010825", "title": "Short takes  - The wolfpack.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010826", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010822", "title": "Short takes  - A pigeon sat on a branch reflecting on existence."}
-next: {"id": "upfiperiod_010824", "title": "Short takes  - The tribe."}
-citations: {"chicago": "Violet Lucca, “Short takes  - Reality,” <em>Film Comment</em> 51, no. 5 (May-June 2015): 73.", "mla": "Lucca, Violet. “Short takes  - Reality.” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, p. 73.", "apa": "Lucca, V. (2015, May-June). Short takes  - Reality. <em>Film Comment</em>, <em>51</em>(5), 73."}
+nearby: [{"id": "upfiperiod_010820", "title": "Short takes. Good kill.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010821", "title": "Short takes . In the name of my daughter.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010822", "title": "Short takes . A pigeon sat on a branch reflecting on existence.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010823", "title": "Short takes . Reality.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010824", "title": "Short takes . The tribe.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010825", "title": "Short takes . The wolfpack.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010826", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010822", "title": "Short takes . A pigeon sat on a branch reflecting on existence."}
+next: {"id": "upfiperiod_010824", "title": "Short takes . The tribe."}
+citations: {"chicago": "Violet Lucca, “Short takes . Reality,” <em>Film Comment</em> 51, no. 5 (May-June 2015): 73.", "mla": "Lucca, Violet. “Short takes . Reality.” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, p. 73.", "apa": "Lucca, V. (2015, May-June). Short takes . Reality. <em>Film Comment</em>, <em>51</em>(5), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

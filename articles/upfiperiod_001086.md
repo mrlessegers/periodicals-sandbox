@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 2
 issue_total: 36
-nearby: [{"id": "upfiperiod_001085", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001086", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001087", "title": "Hollywood Gothic - The Male of the Species.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001088", "title": "Fantasia 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001089", "title": "Boss Busted!", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001085", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001086", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001087", "title": "Hollywood Gothic. The Male of the Species.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001088", "title": "Fantasia 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001089", "title": "Boss Busted!", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001085", "title": "Editorial."}
-next: {"id": "upfiperiod_001087", "title": "Hollywood Gothic - The Male of the Species."}
+next: {"id": "upfiperiod_001087", "title": "Hollywood Gothic. The Male of the Species."}
 citations: {"chicago": "Jay Stevenson, “Release Schedule,” <em>Cinefantastique</em> 29, no. 9 (Jan 1998): 4.", "mla": "Stevenson, Jay. “Release Schedule.” <em>Cinefantastique</em>, vol. 29, no. 9, Jan 1998, p. 4.", "apa": "Stevenson, J. (1998, Jan). Release Schedule. <em>Cinefantastique</em>, <em>29</em>(9), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

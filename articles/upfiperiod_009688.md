@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Career Career."
-title_html: "Opening shots - Career Career. "
+title: "Opening shots. Career Career."
+title_html: "Opening shots. Career Career."
 permalink: "/articles/upfiperiod_009688.html"
 objectid: "upfiperiod_009688"
 article_identifier: "UPFI-TCC-PER-00145.005"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 5
 issue_total: 52
-nearby: [{"id": "upfiperiod_009685", "title": "Opening shots - Distributor Wanted: Mutual Appreciation - Rohmer in Williamsburg.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009686", "title": "Opening shots - Afterlife. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009687", "title": "Opening shots - Multiplex.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009688", "title": "Opening shots - Career Career. ", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009689", "title": "Opening shots - Spectacular Situation.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009690", "title": "Must-See Movies.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009691", "title": "Opening Shots - Art Imitates Art. ", "pages": "p. 9 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009687", "title": "Opening shots - Multiplex."}
-next: {"id": "upfiperiod_009689", "title": "Opening shots - Spectacular Situation."}
-citations: {"chicago": "“Opening shots - Career Career,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 8.", "mla": "“Opening shots - Career Career.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 8.", "apa": "(2005, Nov-Dec). Opening shots - Career Career. <em>Film Comment</em>, <em>41</em>(6), 8."}
+nearby: [{"id": "upfiperiod_009685", "title": "Opening shots. Distributor Wanted: Mutual Appreciation - Rohmer in Williamsburg.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009686", "title": "Opening shots. Afterlife.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009687", "title": "Opening shots. Multiplex.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009688", "title": "Opening shots. Career Career.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009689", "title": "Opening shots. Spectacular Situation.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009690", "title": "Must-See Movies.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009691", "title": "Opening Shots. Art Imitates Art.", "pages": "p. 9 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009687", "title": "Opening shots. Multiplex."}
+next: {"id": "upfiperiod_009689", "title": "Opening shots. Spectacular Situation."}
+citations: {"chicago": "“Opening shots. Career Career,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 8.", "mla": "“Opening shots. Career Career.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 8.", "apa": "(2005, Nov-Dec). Opening shots. Career Career. <em>Film Comment</em>, <em>41</em>(6), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

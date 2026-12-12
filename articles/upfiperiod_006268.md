@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Approaches to Media: A Reader."
-title_html: "Books - <em>Approaches to Media: A Reader</em>."
+title: "Books. Approaches to Media: A Reader."
+title_html: "Books. <em>Approaches to Media: A Reader</em>."
 permalink: "/articles/upfiperiod_006268.html"
 objectid: "upfiperiod_006268"
 article_identifier: "UPFI-TCC-PER-00104.039"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 39
 issue_total: 162
-nearby: [{"id": "upfiperiod_006265", "title": "Books - <em>Nightwalkers: Gothic Horror Movies: The Modern Era</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006266", "title": "Books - <em>Replications: A Robotic History of the Sceince Fiction Film</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006267", "title": "Books - <em>AIDS TV: Identity, Community, and Alternative Video</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006268", "title": "Books - <em>Approaches to Media: A Reader</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_006269", "title": "Books - <em>Cinema and Painting: How Art is Used in Film</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006270", "title": "Books - <em>Crime and the Media: The Post-modern Spectacle</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006271", "title": "Books - <em>Cultural Studies Goes to School: Reading adn Teaching Popular Media</em>.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006267", "title": "Books - <em>AIDS TV: Identity, Community, and Alternative Video</em>."}
-next: {"id": "upfiperiod_006269", "title": "Books - <em>Cinema and Painting: How Art is Used in Film</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Approaches to Media: A Reader</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 43.", "mla": "Christie, Ian, et al. “Books - <em>Approaches to Media: A Reader</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 43.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Approaches to Media: A Reader. <em>Sight and Sound</em>, <em>6</em>(5), 43."}
+nearby: [{"id": "upfiperiod_006265", "title": "Books. <em>Nightwalkers: Gothic Horror Movies: The Modern Era</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006266", "title": "Books. <em>Replications: A Robotic History of the Sceince Fiction Film</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006267", "title": "Books. <em>AIDS TV: Identity, Community, and Alternative Video</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006268", "title": "Books. <em>Approaches to Media: A Reader</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_006269", "title": "Books. <em>Cinema and Painting: How Art is Used in Film</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006270", "title": "Books. <em>Crime and the Media: The Post-modern Spectacle</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006271", "title": "Books. <em>Cultural Studies Goes to School: Reading adn Teaching Popular Media</em>.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006267", "title": "Books. <em>AIDS TV: Identity, Community, and Alternative Video</em>."}
+next: {"id": "upfiperiod_006269", "title": "Books. <em>Cinema and Painting: How Art is Used in Film</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Approaches to Media: A Reader</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 43.", "mla": "Christie, Ian, et al. “Books. <em>Approaches to Media: A Reader</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 43.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books. Approaches to Media: A Reader. <em>Sight and Sound</em>, <em>6</em>(5), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

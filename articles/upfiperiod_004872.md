@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)."
-title_html: "Video - <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>."
+title: "Video. Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)."
+title_html: "Video. <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>."
 permalink: "/articles/upfiperiod_004872.html"
 objectid: "upfiperiod_004872"
 article_identifier: "UPFI-TCC-PER-00091.075"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 75
 issue_total: 111
-nearby: [{"id": "upfiperiod_004869", "title": "Video - <em>Baby on Board</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004870", "title": "Video - <em>The Birth of a Nation</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004871", "title": "Video - <em>Chronicle of a Summer (Chronique d'un ete)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004872", "title": "Video - <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004873", "title": "Video - <em>Coneheads</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004874", "title": "Video - <em>Cop and a Half</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004875", "title": "Video - <em>La Crise</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004871", "title": "Video - <em>Chronicle of a Summer (Chronique d'un ete)</em>."}
-next: {"id": "upfiperiod_004873", "title": "Video - <em>Coneheads</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso). <em>Sight and Sound</em>, <em>4</em>(9), 60."}
+nearby: [{"id": "upfiperiod_004869", "title": "Video. <em>Baby on Board</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004870", "title": "Video. <em>The Birth of a Nation</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004871", "title": "Video. <em>Chronicle of a Summer (Chronique d'un ete)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004872", "title": "Video. <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004873", "title": "Video. <em>Coneheads</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004874", "title": "Video. <em>Cop and a Half</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004875", "title": "Video. <em>La Crise</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004871", "title": "Video. <em>Chronicle of a Summer (Chronique d'un ete)</em>."}
+next: {"id": "upfiperiod_004873", "title": "Video. <em>Coneheads</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso). <em>Sight and Sound</em>, <em>4</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

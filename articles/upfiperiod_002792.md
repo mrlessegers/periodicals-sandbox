@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds."
-title_html: "Book Reviews - Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds."
+title: "Book Reviews. Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds."
+title_html: "Book Reviews. Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds."
 permalink: "/articles/upfiperiod_002792.html"
 objectid: "upfiperiod_002792"
 article_identifier: "UPFI-TCC-PER-00071.032"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 32
 issue_total: 38
-nearby: [{"id": "upfiperiod_002789", "title": "Book Reviews - Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002790", "title": "Book Reviews - Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_002791", "title": "Book Reviews - Phantom Ladies: Hollywood Horror and the Home Front.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002792", "title": "Book Reviews - Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds.", "pages": "pp. 75--77 (3 p)", "here": true}, {"id": "upfiperiod_002793", "title": "Book Reviews - Devised and Directed by Mike Leigh.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002794", "title": "Short Takes - Best of Enemies.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002795", "title": "Short Takes - Harper Lee: From Mocking Bird to Watchman.", "pages": "p. 80 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002791", "title": "Book Reviews - Phantom Ladies: Hollywood Horror and the Home Front."}
-next: {"id": "upfiperiod_002793", "title": "Book Reviews - Devised and Directed by Mike Leigh."}
-citations: {"chicago": "Larry Ceplair, “Book Reviews - Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 75––77.", "mla": "Ceplair, Larry. “Book Reviews - Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 75––77.", "apa": "Ceplair, L. (2015, Fall). Book Reviews - Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds. <em>Cineaste</em>, <em>40</em>(4), 75––77."}
+nearby: [{"id": "upfiperiod_002789", "title": "Book Reviews. Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002790", "title": "Book Reviews. Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_002791", "title": "Book Reviews. Phantom Ladies: Hollywood Horror and the Home Front.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002792", "title": "Book Reviews. Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds.", "pages": "pp. 75--77 (3 p)", "here": true}, {"id": "upfiperiod_002793", "title": "Book Reviews. Devised and Directed by Mike Leigh.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002794", "title": "Short Takes. Best of Enemies.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002795", "title": "Short Takes. Harper Lee: From Mocking Bird to Watchman.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002791", "title": "Book Reviews. Phantom Ladies: Hollywood Horror and the Home Front."}
+next: {"id": "upfiperiod_002793", "title": "Book Reviews. Devised and Directed by Mike Leigh."}
+citations: {"chicago": "Larry Ceplair, “Book Reviews. Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 75––77.", "mla": "Ceplair, Larry. “Book Reviews. Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 75––77.", "apa": "Ceplair, L. (2015, Fall). Book Reviews. Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds. <em>Cineaste</em>, <em>40</em>(4), 75––77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

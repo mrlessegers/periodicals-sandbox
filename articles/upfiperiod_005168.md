@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Vanya on 42nd Street."
-title_html: "Reviews - Vanya on 42nd Street. "
+title: "Reviews. Vanya on 42nd Street."
+title_html: "Reviews. Vanya on 42nd Street."
 permalink: "/articles/upfiperiod_005168.html"
 objectid: "upfiperiod_005168"
 article_identifier: "UPFI-TCC-PER-00094.036"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 36
 issue_total: 93
-nearby: [{"id": "upfiperiod_005165", "title": "Reviews - The Specialist. ", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews - Timecop. ", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_005167", "title": "Reviews - Trial By Jury. ", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005168", "title": "Reviews - Vanya on 42nd Street. ", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005169", "title": "Reviews - Wes Craven's New Nightmare. ", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_005170", "title": "Reviews - Yinshi Nan Nu (Eat Drink Man Woman). ", "pages": "pp. 63-66 (2 p)", "here": false}, {"id": "upfiperiod_005171", "title": "Reviews - Dark Summer. ", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005167", "title": "Reviews - Trial By Jury. "}
-next: {"id": "upfiperiod_005169", "title": "Reviews - Wes Craven's New Nightmare. "}
-citations: {"chicago": "Philip Strick, “Reviews - Vanya on 42nd Street,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 61.", "mla": "Strick, Philip. “Reviews - Vanya on 42nd Street.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 61.", "apa": "Strick, P. (1995, Jan). Reviews - Vanya on 42nd Street. <em>Sight and Sound</em>, <em>5</em>(1), 61."}
+nearby: [{"id": "upfiperiod_005165", "title": "Reviews. The Specialist.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews. Timecop.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_005167", "title": "Reviews. Trial By Jury.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005168", "title": "Reviews. Vanya on 42nd Street.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005169", "title": "Reviews. Wes Craven's New Nightmare.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_005170", "title": "Reviews. Yinshi Nan Nu (Eat Drink Man Woman).", "pages": "pp. 63-66 (2 p)", "here": false}, {"id": "upfiperiod_005171", "title": "Reviews. Dark Summer.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005167", "title": "Reviews. Trial By Jury."}
+next: {"id": "upfiperiod_005169", "title": "Reviews. Wes Craven's New Nightmare."}
+citations: {"chicago": "Philip Strick, “Reviews. Vanya on 42nd Street,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 61.", "mla": "Strick, Philip. “Reviews. Vanya on 42nd Street.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 61.", "apa": "Strick, P. (1995, Jan). Reviews. Vanya on 42nd Street. <em>Sight and Sound</em>, <em>5</em>(1), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

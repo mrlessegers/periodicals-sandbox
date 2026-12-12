@@ -26,9 +26,9 @@ issue_year: "1984"
 link_external: ""
 position: 1
 issue_total: 27
-nearby: [{"id": "upfiperiod_014312", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014313", "title": "The Bookshelf - <em>Pursuit of Happiness</em>.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_014314", "title": "The Bookshelf - <em>Taking It All In</em>.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_014315", "title": "The Bookshelf - <em>Film Scheduling</em>.", "pages": "p. 16 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014312", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014313", "title": "The Bookshelf. <em>Pursuit of Happiness</em>.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_014314", "title": "The Bookshelf. <em>Taking It All In</em>.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_014315", "title": "The Bookshelf. <em>Film Scheduling</em>.", "pages": "p. 16 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014313", "title": "The Bookshelf - <em>Pursuit of Happiness</em>."}
+next: {"id": "upfiperiod_014313", "title": "The Bookshelf. <em>Pursuit of Happiness</em>."}
 citations: {"chicago": "Richard Patterson, “From the Editor,” <em>American Cinematographer</em> 65, no. 11 (Dec 1984): 7.", "mla": "Patterson, Richard. “From the Editor.” <em>American Cinematographer</em>, vol. 65, no. 11, Dec 1984, p. 7.", "apa": "Patterson, R. (1984, Dec). From the Editor. <em>American Cinematographer</em>, <em>65</em>(11), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

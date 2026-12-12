@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Client."
-title_html: "Video - <em>The Client</em>."
+title: "Video. The Client."
+title_html: "Video. <em>The Client</em>."
 permalink: "/articles/upfiperiod_006013.html"
 objectid: "upfiperiod_006013"
 article_identifier: "UPFI-TCC-PER-00101.138"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 138
 issue_total: 157
-nearby: [{"id": "upfiperiod_006010", "title": "Video - <em>Stranger by Night</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006011", "title": "Video - <em>Angi Vera</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006012", "title": "Video - <em>The Angry Silence</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006013", "title": "Video - <em>The Client</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006014", "title": "Video - <em>Companeros</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006015", "title": "Video - <em>Cry the Beloved Country</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006016", "title": "Video - <em>The Dam Busters/The Cruel Sea</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006012", "title": "Video - <em>The Angry Silence</em>."}
-next: {"id": "upfiperiod_006014", "title": "Video - <em>Companeros</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Client</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Client</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video - The Client. <em>Sight and Sound</em>, <em>5</em>(11), 60."}
+nearby: [{"id": "upfiperiod_006010", "title": "Video. <em>Stranger by Night</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006011", "title": "Video. <em>Angi Vera</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006012", "title": "Video. <em>The Angry Silence</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006013", "title": "Video. <em>The Client</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006014", "title": "Video. <em>Companeros</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006015", "title": "Video. <em>Cry the Beloved Country</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006016", "title": "Video. <em>The Dam Busters/The Cruel Sea</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006012", "title": "Video. <em>The Angry Silence</em>."}
+next: {"id": "upfiperiod_006014", "title": "Video. <em>Companeros</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Client</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Client</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video. The Client. <em>Sight and Sound</em>, <em>5</em>(11), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

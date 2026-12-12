@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Construx - Attack of the 50 ft. woman."
-title_html: "Construx - Attack of the 50 ft. woman."
+title: "Construx. Attack of the 50 ft. woman."
+title_html: "Construx. Attack of the 50 ft. woman."
 permalink: "/articles/upfiperiod_014999.html"
 objectid: "upfiperiod_014999"
 article_identifier: "UPFI-TCC-PER-00196.006"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 6
 issue_total: 17
-nearby: [{"id": "upfiperiod_014996", "title": "Videoscan - Devil girl from Mars.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014997", "title": "Videoscan - Hollywood or bust (1956).", "pages": "pp. 20-22 (3 p)", "here": false}, {"id": "upfiperiod_014998", "title": "Videoscan - The big noise.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_014999", "title": "Construx - Attack of the 50 ft. woman.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_015000", "title": "Discflix - I married a monster from outer space.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_015001", "title": "Discflix - White zombie.", "pages": "pp. 28 & 30 (2 p)", "here": false}, {"id": "upfiperiod_015002", "title": "Who was that masked batgirl? the ride of her life with Yvonne Craig.", "pages": "pp. 32-36, 98 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_014998", "title": "Videoscan - The big noise."}
-next: {"id": "upfiperiod_015000", "title": "Discflix - I married a monster from outer space."}
-citations: {"chicago": "Tom Stone, “Construx - Attack of the 50 ft. woman,” <em>Filmfax</em> no. 51 (July-Aug 1995): 24.", "mla": "Stone, Tom. “Construx - Attack of the 50 ft. woman.” <em>Filmfax</em>, no. 51, July-Aug 1995, p. 24.", "apa": "Stone, T. (1995, July-Aug). Construx - Attack of the 50 ft. woman. <em>Filmfax</em>(51), 24."}
+nearby: [{"id": "upfiperiod_014996", "title": "Videoscan. Devil girl from Mars.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014997", "title": "Videoscan. Hollywood or bust (1956).", "pages": "pp. 20-22 (3 p)", "here": false}, {"id": "upfiperiod_014998", "title": "Videoscan. The big noise.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_014999", "title": "Construx. Attack of the 50 ft. woman.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_015000", "title": "Discflix. I married a monster from outer space.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_015001", "title": "Discflix. White zombie.", "pages": "pp. 28 & 30 (2 p)", "here": false}, {"id": "upfiperiod_015002", "title": "Who was that masked batgirl? the ride of her life with Yvonne Craig.", "pages": "pp. 32-36, 98 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_014998", "title": "Videoscan. The big noise."}
+next: {"id": "upfiperiod_015000", "title": "Discflix. I married a monster from outer space."}
+citations: {"chicago": "Tom Stone, “Construx. Attack of the 50 ft. woman,” <em>Filmfax</em> no. 51 (July-Aug 1995): 24.", "mla": "Stone, Tom. “Construx. Attack of the 50 ft. woman.” <em>Filmfax</em>, no. 51, July-Aug 1995, p. 24.", "apa": "Stone, T. (1995, July-Aug). Construx. Attack of the 50 ft. woman. <em>Filmfax</em>(51), 24."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

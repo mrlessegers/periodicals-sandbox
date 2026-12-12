@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Timecop."
-title_html: "Video - Timecop."
+title: "Video. Timecop."
+title_html: "Video. Timecop."
 permalink: "/articles/upfiperiod_005624.html"
 objectid: "upfiperiod_005624"
 article_identifier: "UPFI-TCC-PER-00098.102"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 102
 issue_total: 147
-nearby: [{"id": "upfiperiod_005621", "title": "Video - Only You.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005622", "title": "Video - Solitaire for 2.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005623", "title": "Video - Star Trek Generations.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005624", "title": "Video - Timecop.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005625", "title": "Video - Automatic.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005626", "title": "Video - Cops and Robbersons.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005627", "title": "Video - Digital Man.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005623", "title": "Video - Star Trek Generations."}
-next: {"id": "upfiperiod_005625", "title": "Video - Automatic."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Timecop,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Timecop.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Timecop. <em>Sight and Sound</em>, <em>5</em>(8), 60."}
+nearby: [{"id": "upfiperiod_005621", "title": "Video. Only You.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005622", "title": "Video. Solitaire for 2.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005623", "title": "Video. Star Trek Generations.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005624", "title": "Video. Timecop.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005625", "title": "Video. Automatic.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005626", "title": "Video. Cops and Robbersons.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005627", "title": "Video. Digital Man.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005623", "title": "Video. Star Trek Generations."}
+next: {"id": "upfiperiod_005625", "title": "Video. Automatic."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Timecop,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Timecop.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Timecop. <em>Sight and Sound</em>, <em>5</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

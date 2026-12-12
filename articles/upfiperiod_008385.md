@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Dead babies."
-title_html: "Reviews - Dead babies."
+title: "Reviews. Dead babies."
+title_html: "Reviews. Dead babies."
 permalink: "/articles/upfiperiod_008385.html"
 objectid: "upfiperiod_008385"
 article_identifier: "UPFI-TCC-PER-00123.041"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 41
 issue_total: 93
-nearby: [{"id": "upfiperiod_008382", "title": "Reviews - Cast away.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_008383", "title": "Reviews - Crime+punishment in Suburbia.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008384", "title": "Reviews - The criminal.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_008385", "title": "Reviews - Dead babies.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_008386", "title": "Reviews - The family man.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_008387", "title": "Reviews - Lost souls.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008388", "title": "Reviews - The low down.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008384", "title": "Reviews - The criminal."}
-next: {"id": "upfiperiod_008386", "title": "Reviews - The family man."}
-citations: {"chicago": "David Jays, “Reviews - Dead babies,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 40.", "mla": "Jays, David. “Reviews - Dead babies.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 40.", "apa": "Jays, D. (2001, Feb). Reviews - Dead babies. <em>Sight and Sound</em>, <em>11</em>(2), 40."}
+nearby: [{"id": "upfiperiod_008382", "title": "Reviews. Cast away.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_008383", "title": "Reviews. Crime+punishment in Suburbia.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008384", "title": "Reviews. The criminal.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_008385", "title": "Reviews. Dead babies.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_008386", "title": "Reviews. The family man.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_008387", "title": "Reviews. Lost souls.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008388", "title": "Reviews. The low down.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008384", "title": "Reviews. The criminal."}
+next: {"id": "upfiperiod_008386", "title": "Reviews. The family man."}
+citations: {"chicago": "David Jays, “Reviews. Dead babies,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 40.", "mla": "Jays, David. “Reviews. Dead babies.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 40.", "apa": "Jays, D. (2001, Feb). Reviews. Dead babies. <em>Sight and Sound</em>, <em>11</em>(2), 40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

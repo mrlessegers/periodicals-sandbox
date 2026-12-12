@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Music of Chance."
-title_html: "Reviews - <em>The Music of Chance</em>."
+title: "Reviews. The Music of Chance."
+title_html: "Reviews. <em>The Music of Chance</em>."
 permalink: "/articles/upfiperiod_004355.html"
 objectid: "upfiperiod_004355"
 article_identifier: "UPFI-TCC-PER-00087.031"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 31
 issue_total: 121
-nearby: [{"id": "upfiperiod_004352", "title": "Reviews - <em>The Joy Luck Club</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_004353", "title": "Reviews - <em>Kalifornia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004354", "title": "Reviews - <em>Man's Best Friend</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_004355", "title": "Reviews - <em>The Music of Chance</em>.", "pages": "pp. 46-48 (2 p)", "here": true}, {"id": "upfiperiod_004356", "title": "Reviews - <em>My Life</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004357", "title": "Reviews - <em>L'Odeur de la Papaye Verte (Mui Du Du Xanh/The Scent of Green Papaya)</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004358", "title": "Reviews - <em>Petain</em>.", "pages": "p. 50 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004354", "title": "Reviews - <em>Man's Best Friend</em>."}
-next: {"id": "upfiperiod_004356", "title": "Reviews - <em>My Life</em>."}
-citations: {"chicago": "Verina Glaessner, “Reviews - <em>The Music of Chance</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 46–48.", "mla": "Glaessner, Verina. “Reviews - <em>The Music of Chance</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 46–48.", "apa": "Glaessner, V. (1994, Apr). Reviews - The Music of Chance. <em>Sight and Sound</em>, <em>4</em>(4), 46–48."}
+nearby: [{"id": "upfiperiod_004352", "title": "Reviews. <em>The Joy Luck Club</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_004353", "title": "Reviews. <em>Kalifornia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004354", "title": "Reviews. <em>Man's Best Friend</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_004355", "title": "Reviews. <em>The Music of Chance</em>.", "pages": "pp. 46-48 (2 p)", "here": true}, {"id": "upfiperiod_004356", "title": "Reviews. <em>My Life</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004357", "title": "Reviews. <em>L'Odeur de la Papaye Verte (Mui Du Du Xanh/The Scent of Green Papaya)</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004358", "title": "Reviews. <em>Petain</em>.", "pages": "p. 50 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004354", "title": "Reviews. <em>Man's Best Friend</em>."}
+next: {"id": "upfiperiod_004356", "title": "Reviews. <em>My Life</em>."}
+citations: {"chicago": "Verina Glaessner, “Reviews. <em>The Music of Chance</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 46–48.", "mla": "Glaessner, Verina. “Reviews. <em>The Music of Chance</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 46–48.", "apa": "Glaessner, V. (1994, Apr). Reviews. The Music of Chance. <em>Sight and Sound</em>, <em>4</em>(4), 46–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Beyond a Reasonable Doubt."
-title_html: "Reviews - Beyond a Reasonable Doubt."
+title: "Reviews. Beyond a Reasonable Doubt."
+title_html: "Reviews. Beyond a Reasonable Doubt."
 permalink: "/articles/upfiperiod_008678.html"
 objectid: "upfiperiod_008678"
 article_identifier: "UPFI-TCC-PER-00126.038"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 38
 issue_total: 94
-nearby: [{"id": "upfiperiod_008675", "title": "Reviews - Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews - Army of crime.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008677", "title": "Reviews - Baabarr.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008678", "title": "Reviews - Beyond a Reasonable Doubt.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_008679", "title": "Reviews - Colin.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008680", "title": "Reviews - The cove.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008681", "title": "Reviews - Dead man running.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008677", "title": "Reviews - Baabarr."}
-next: {"id": "upfiperiod_008679", "title": "Reviews - Colin."}
-citations: {"chicago": "Vadlim Rizov, “Reviews - Beyond a Reasonable Doubt,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 51–52.", "mla": "Rizov, Vadlim. “Reviews - Beyond a Reasonable Doubt.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 51–52.", "apa": "Rizov, V. (2009, Nov). Reviews - Beyond a Reasonable Doubt. <em>Sight and Sound</em>, <em>19</em>(11), 51–52."}
+nearby: [{"id": "upfiperiod_008675", "title": "Reviews. Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews. Army of crime.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008677", "title": "Reviews. Baabarr.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008678", "title": "Reviews. Beyond a Reasonable Doubt.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_008679", "title": "Reviews. Colin.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008680", "title": "Reviews. The cove.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008681", "title": "Reviews. Dead man running.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008677", "title": "Reviews. Baabarr."}
+next: {"id": "upfiperiod_008679", "title": "Reviews. Colin."}
+citations: {"chicago": "Vadlim Rizov, “Reviews. Beyond a Reasonable Doubt,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 51–52.", "mla": "Rizov, Vadlim. “Reviews. Beyond a Reasonable Doubt.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 51–52.", "apa": "Rizov, V. (2009, Nov). Reviews. Beyond a Reasonable Doubt. <em>Sight and Sound</em>, <em>19</em>(11), 51–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

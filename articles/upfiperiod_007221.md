@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - American buffalo."
-title_html: "Video - American buffalo."
+title: "Video. American buffalo."
+title_html: "Video. American buffalo."
 permalink: "/articles/upfiperiod_007221.html"
 objectid: "upfiperiod_007221"
 article_identifier: "UPFI-TCC-PER-00112.043"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 43
 issue_total: 90
-nearby: [{"id": "upfiperiod_007218", "title": "Video - The next of kin.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007219", "title": "Video - Mars attacks!", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007220", "title": "Video - Hollow reed.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007221", "title": "Video - American buffalo.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007222", "title": "Video - Wild in the country.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007223", "title": "Video - Beautiful girls.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007224", "title": "Video - My fellow Americans.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007220", "title": "Video - Hollow reed."}
-next: {"id": "upfiperiod_007222", "title": "Video - Wild in the country."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - American buffalo,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - American buffalo.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - American buffalo. <em>Sight and Sound</em>, <em>7</em>(9), 59."}
+nearby: [{"id": "upfiperiod_007218", "title": "Video. The next of kin.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007219", "title": "Video. Mars attacks!", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007220", "title": "Video. Hollow reed.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007221", "title": "Video. American buffalo.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007222", "title": "Video. Wild in the country.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007223", "title": "Video. Beautiful girls.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007224", "title": "Video. My fellow Americans.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007220", "title": "Video. Hollow reed."}
+next: {"id": "upfiperiod_007222", "title": "Video. Wild in the country."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. American buffalo,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. American buffalo.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. American buffalo. <em>Sight and Sound</em>, <em>7</em>(9), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

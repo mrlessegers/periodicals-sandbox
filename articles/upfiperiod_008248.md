@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Corporate cuddles."
-title_html: "Rushes - Corporate cuddles."
+title: "Rushes. Corporate cuddles."
+title_html: "Rushes. Corporate cuddles."
 permalink: "/articles/upfiperiod_008248.html"
 objectid: "upfiperiod_008248"
 article_identifier: "UPFI-TCC-PER-00122.004"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 4
 issue_total: 99
-nearby: [{"id": "upfiperiod_008245", "title": "Editorial - Against the sky.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_008246", "title": "Rushes - Across the absent divide.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008247", "title": "Rushes - Life in the fast line.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008248", "title": "Rushes - Corporate cuddles.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_008249", "title": "Rushes - Film unlimited.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008250", "title": "Rushes - Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008247", "title": "Rushes - Life in the fast line."}
-next: {"id": "upfiperiod_008249", "title": "Rushes - Film unlimited."}
-citations: {"chicago": "Nick James, “Rushes - Corporate cuddles,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 6.", "mla": "James, Nick. “Rushes - Corporate cuddles.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 6.", "apa": "James, N. (2000, Dec). Rushes - Corporate cuddles. <em>Sight and Sound</em>, <em>10</em>(12), 6."}
+nearby: [{"id": "upfiperiod_008245", "title": "Editorial. Against the sky.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_008246", "title": "Rushes. Across the absent divide.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008247", "title": "Rushes. Life in the fast line.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008248", "title": "Rushes. Corporate cuddles.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_008249", "title": "Rushes. Film unlimited.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008250", "title": "Rushes. Extras - Lyndon & Sillavan.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008251", "title": "Rushers - Manificent remake.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008247", "title": "Rushes. Life in the fast line."}
+next: {"id": "upfiperiod_008249", "title": "Rushes. Film unlimited."}
+citations: {"chicago": "Nick James, “Rushes. Corporate cuddles,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 6.", "mla": "James, Nick. “Rushes. Corporate cuddles.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 6.", "apa": "James, N. (2000, Dec). Rushes. Corporate cuddles. <em>Sight and Sound</em>, <em>10</em>(12), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Movie of the moment - eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip."
-title_html: "Movie of the moment - eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip."
+title: "Movie of the moment. eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip."
+title_html: "Movie of the moment. eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip."
 permalink: "/articles/upfiperiod_009420.html"
 objectid: "upfiperiod_009420"
 article_identifier: "UPFI-TCC-PER-00140.020"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 20
 issue_total: 51
-nearby: [{"id": "upfiperiod_009417", "title": "Sound and vision: Lost highway (the opera).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009418", "title": "Sound and vision: Isaac Julien. ", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009419", "title": "Critics choice.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009420", "title": "Movie of the moment - eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_009421", "title": "Rules of estrangement.", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_009422", "title": "Ordinary bloke. ", "pages": "pp. 26-36 (11 p)", "here": false}, {"id": "upfiperiod_009423", "title": "Free radical. ", "pages": "pp. 38-43 (6 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009417", "title": "Sound and vision: Lost highway (the opera).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009418", "title": "Sound and vision: Isaac Julien. ", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009419", "title": "Critics choice.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009420", "title": "Movie of the moment. eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_009421", "title": "Rules of estrangement.", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_009422", "title": "Ordinary bloke. ", "pages": "pp. 26-36 (11 p)", "here": false}, {"id": "upfiperiod_009423", "title": "Free radical. ", "pages": "pp. 38-43 (6 p)", "here": false}]
 prev: {"id": "upfiperiod_009419", "title": "Critics choice."}
 next: {"id": "upfiperiod_009421", "title": "Rules of estrangement."}
-citations: {"chicago": "Chris Norris, “Movie of the moment - eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 20–21.", "mla": "Norris, Chris. “Movie of the moment - eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 20–21.", "apa": "Norris, C. (2004, Mar-Apr). Movie of the moment - eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip. <em>Film Comment</em>, <em>40</em>(2), 20–21."}
+citations: {"chicago": "Chris Norris, “Movie of the moment. eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 20–21.", "mla": "Norris, Chris. “Movie of the moment. eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 20–21.", "apa": "Norris, C. (2004, Mar-Apr). Movie of the moment. eternal sunshine of the spotless mind: Charlie Kaufman and Michael Gondry's head trip. <em>Film Comment</em>, <em>40</em>(2), 20–21."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

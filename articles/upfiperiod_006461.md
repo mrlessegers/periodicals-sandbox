@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Denise Calls Up."
-title_html: "Video - <em>Denise Calls Up</em>."
+title: "Video. Denise Calls Up."
+title_html: "Video. <em>Denise Calls Up</em>."
 permalink: "/articles/upfiperiod_006461.html"
 objectid: "upfiperiod_006461"
 article_identifier: "UPFI-TCC-PER-00105.069"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 69
 issue_total: 90
-nearby: [{"id": "upfiperiod_006458", "title": "Video - <em>Carnival of Souls</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006459", "title": "Video - <em>The Damned</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006460", "title": "Private View - Power, corruption and lies.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006461", "title": "Video - <em>Denise Calls Up</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006462", "title": "Video - <em>Une Femme Francaise</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006463", "title": "Video - <em>French Kiss</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006464", "title": "Video - <em>The Giant Claww</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006460", "title": "Private View - Power, corruption and lies."}
-next: {"id": "upfiperiod_006462", "title": "Video - <em>Une Femme Francaise</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Denise Calls Up</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Denise Calls Up</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - Denise Calls Up. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
+nearby: [{"id": "upfiperiod_006458", "title": "Video. <em>Carnival of Souls</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006459", "title": "Video. <em>The Damned</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006460", "title": "Private View. Power, corruption and lies.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006461", "title": "Video. <em>Denise Calls Up</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006462", "title": "Video. <em>Une Femme Francaise</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006463", "title": "Video. <em>French Kiss</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006464", "title": "Video. <em>The Giant Claww</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006460", "title": "Private View. Power, corruption and lies."}
+next: {"id": "upfiperiod_006462", "title": "Video. <em>Une Femme Francaise</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Denise Calls Up</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Denise Calls Up</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. Denise Calls Up. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

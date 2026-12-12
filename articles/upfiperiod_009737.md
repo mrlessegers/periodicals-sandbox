@@ -26,9 +26,9 @@ issue_year: "2007"
 link_external: ""
 position: 1
 issue_total: 65
-nearby: [{"id": "upfiperiod_009737", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009738", "title": "Opening shots - Mysterious Objects. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009739", "title": "Opening shots - Storm Warning.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009740", "title": "Opening shots - Déjà Vu, Part 38.", "pages": "pp. 6-7 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009737", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009738", "title": "Opening shots. Mysterious Objects.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009739", "title": "Opening shots. Storm Warning.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009740", "title": "Opening shots. Déjà Vu, Part 38.", "pages": "pp. 6-7 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009738", "title": "Opening shots - Mysterious Objects. "}
+next: {"id": "upfiperiod_009738", "title": "Opening shots. Mysterious Objects."}
 citations: {"chicago": "Gavin Smith, “Editor's letter,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 4.", "mla": "Smith, Gavin. “Editor's letter.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 4.", "apa": "Smith, G. (2007, July-Aug). Editor's letter. <em>Film Comment</em>, <em>43</em>(4), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

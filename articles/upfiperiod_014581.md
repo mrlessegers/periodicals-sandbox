@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Tabu."
-title_html: "Software reviews - Tabu."
+title: "Software reviews. Tabu."
+title_html: "Software reviews. Tabu."
 permalink: "/articles/upfiperiod_014581.html"
 objectid: "upfiperiod_014581"
 article_identifier: "UPFI-TCC-PER-00174.044"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 44
 issue_total: 51
-nearby: [{"id": "upfiperiod_014578", "title": "Software reviews - Cool world.", "pages": "pp.166 & 168 (2 p)", "here": false}, {"id": "upfiperiod_014579", "title": "Software reviews - 20,000 leagues under the sea.", "pages": "pp. 168-170 (2 p)", "here": false}, {"id": "upfiperiod_014580", "title": "Software reviews - Singles.", "pages": "pp. 170 & 172 (2 p)", "here": false}, {"id": "upfiperiod_014581", "title": "Software reviews - Tabu.", "pages": "pp. 172 & 174 (2 p)", "here": true}, {"id": "upfiperiod_014582", "title": "Software reviews - Impromptu.", "pages": "p. 174 (1 p)", "here": false}, {"id": "upfiperiod_014583", "title": "Software reviews - Body of evidence.", "pages": "pp. 174 & 176 (2 p)", "here": false}, {"id": "upfiperiod_014584", "title": "Software reviews - Husbands and wives.", "pages": "pp. 176 & 178 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014580", "title": "Software reviews - Singles."}
-next: {"id": "upfiperiod_014582", "title": "Software reviews - Impromptu."}
-citations: {"chicago": "Rad Bennet, “Software reviews - Tabu,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 172 & 174.", "mla": "Bennet, Rad. “Software reviews - Tabu.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, p. 172 & 174.", "apa": "Bennet, R. (1993, Fall). Software reviews - Tabu. <em>The Perfect Vision</em>, <em>5</em>(19), 172 & 174."}
+nearby: [{"id": "upfiperiod_014578", "title": "Software reviews. Cool world.", "pages": "pp.166 & 168 (2 p)", "here": false}, {"id": "upfiperiod_014579", "title": "Software reviews. 20,000 leagues under the sea.", "pages": "pp. 168-170 (2 p)", "here": false}, {"id": "upfiperiod_014580", "title": "Software reviews. Singles.", "pages": "pp. 170 & 172 (2 p)", "here": false}, {"id": "upfiperiod_014581", "title": "Software reviews. Tabu.", "pages": "pp. 172 & 174 (2 p)", "here": true}, {"id": "upfiperiod_014582", "title": "Software reviews. Impromptu.", "pages": "p. 174 (1 p)", "here": false}, {"id": "upfiperiod_014583", "title": "Software reviews. Body of evidence.", "pages": "pp. 174 & 176 (2 p)", "here": false}, {"id": "upfiperiod_014584", "title": "Software reviews. Husbands and wives.", "pages": "pp. 176 & 178 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014580", "title": "Software reviews. Singles."}
+next: {"id": "upfiperiod_014582", "title": "Software reviews. Impromptu."}
+citations: {"chicago": "Rad Bennet, “Software reviews. Tabu,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 172 & 174.", "mla": "Bennet, Rad. “Software reviews. Tabu.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, p. 172 & 174.", "apa": "Bennet, R. (1993, Fall). Software reviews. Tabu. <em>The Perfect Vision</em>, <em>5</em>(19), 172 & 174."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

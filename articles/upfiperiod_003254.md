@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Hudson Hawk."
-title_html: "Video - <em>Hudson Hawk</em>."
+title: "Video. Hudson Hawk."
+title_html: "Video. <em>Hudson Hawk</em>."
 permalink: "/articles/upfiperiod_003254.html"
 objectid: "upfiperiod_003254"
 article_identifier: "UPFI-TCC-PER-00078.104"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 104
 issue_total: 145
-nearby: [{"id": "upfiperiod_003251", "title": "Video - <em>Grease/Grease 2</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003252", "title": "Video - <em>Hamlet</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003253", "title": "Video - <em>Henry and June</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003254", "title": "Video - <em>Hudson Hawk</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003255", "title": "Video - <em>Jesus Christ Superstar</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003256", "title": "Video - <em>The Jolson Story</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003257", "title": "Video - <em>A Kiss Before Dying</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003253", "title": "Video - <em>Henry and June</em>."}
-next: {"id": "upfiperiod_003255", "title": "Video - <em>Jesus Christ Superstar</em>."}
-citations: {"chicago": "William Green, “Video - <em>Hudson Hawk</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 68.", "mla": "Green, William. “Video - <em>Hudson Hawk</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 68.", "apa": "Green, W. (1992, Sept). Video - Hudson Hawk. <em>Sight and Sound</em>, <em>2</em>(5), 68."}
+nearby: [{"id": "upfiperiod_003251", "title": "Video. <em>Grease/Grease 2</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003252", "title": "Video. <em>Hamlet</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003253", "title": "Video. <em>Henry and June</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003254", "title": "Video. <em>Hudson Hawk</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003255", "title": "Video. <em>Jesus Christ Superstar</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003256", "title": "Video. <em>The Jolson Story</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003257", "title": "Video. <em>A Kiss Before Dying</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003253", "title": "Video. <em>Henry and June</em>."}
+next: {"id": "upfiperiod_003255", "title": "Video. <em>Jesus Christ Superstar</em>."}
+citations: {"chicago": "William Green, “Video. <em>Hudson Hawk</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 68.", "mla": "Green, William. “Video. <em>Hudson Hawk</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 68.", "apa": "Green, W. (1992, Sept). Video. Hudson Hawk. <em>Sight and Sound</em>, <em>2</em>(5), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

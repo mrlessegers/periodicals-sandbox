@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Kundun."
-title_html: "Reviews - Kundun."
+title: "Reviews. Kundun."
+title_html: "Reviews. Kundun."
 permalink: "/articles/upfiperiod_007960.html"
 objectid: "upfiperiod_007960"
 article_identifier: "UPFI-TCC-PER-00119.026"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 26
 issue_total: 97
-nearby: [{"id": "upfiperiod_007957", "title": "Reviews - Gummo.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007958", "title": "Reviews - Jackie Brown.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007959", "title": "Reviews - Junk mail/ budbringeren/ postbudet der vidste for meget.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007960", "title": "Reviews - Kundun.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_007961", "title": "Reviews - Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews - The man in the iron mask.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007963", "title": "Reviews - Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007959", "title": "Reviews - Junk mail/ budbringeren/ postbudet der vidste for meget."}
-next: {"id": "upfiperiod_007961", "title": "Reviews - Love etc."}
-citations: {"chicago": "Andrew O'Hehir, “Reviews - Kundun,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 41–42.", "mla": "O'Hehir, Andrew. “Reviews - Kundun.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 41–42.", "apa": "O'Hehir, A. (1998, Apr). Reviews - Kundun. <em>Sight and Sound</em>, <em>8</em>(4), 41–42."}
+nearby: [{"id": "upfiperiod_007957", "title": "Reviews. Gummo.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007958", "title": "Reviews. Jackie Brown.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007959", "title": "Reviews. Junk mail/ budbringeren/ postbudet der vidste for meget.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007960", "title": "Reviews. Kundun.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_007961", "title": "Reviews. Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews. The man in the iron mask.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007963", "title": "Reviews. Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007959", "title": "Reviews. Junk mail/ budbringeren/ postbudet der vidste for meget."}
+next: {"id": "upfiperiod_007961", "title": "Reviews. Love etc."}
+citations: {"chicago": "Andrew O'Hehir, “Reviews. Kundun,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 41–42.", "mla": "O'Hehir, Andrew. “Reviews. Kundun.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 41–42.", "apa": "O'Hehir, A. (1998, Apr). Reviews. Kundun. <em>Sight and Sound</em>, <em>8</em>(4), 41–42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

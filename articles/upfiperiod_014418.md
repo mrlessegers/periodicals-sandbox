@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film technology - Two-bladed vs three-bladed shutter."
-title_html: "Film technology - Two-bladed vs three-bladed shutter."
+title: "Film technology. Two-bladed vs three-bladed shutter."
+title_html: "Film technology. Two-bladed vs three-bladed shutter."
 permalink: "/articles/upfiperiod_014418.html"
 objectid: "upfiperiod_014418"
 article_identifier: "UPFI-TCC-PER-00171.014"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 14
 issue_total: 51
-nearby: [{"id": "upfiperiod_014415", "title": "Film technology - Seeing films in the theater.", "pages": "pp. 54-61 (8 p)", "here": false}, {"id": "upfiperiod_014416", "title": "Film technology - Horizon sag.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_014417", "title": "Film technology - Dimension 150.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_014418", "title": "Film technology - Two-bladed vs three-bladed shutter.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_014419", "title": "Film technology - Pulldown.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_014420", "title": "Film technology - 70mm print vs. 35mm vs. 35mm anamorphic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_014421", "title": "Hardware reviews - The Mitsubishi HS-U65 S-VHS VCR.", "pages": "pp. 62-66 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014417", "title": "Film technology - Dimension 150."}
-next: {"id": "upfiperiod_014419", "title": "Film technology - Pulldown."}
-citations: {"chicago": "Jim Millick, “Film technology - Two-bladed vs three-bladed shutter,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 59.", "mla": "Millick, Jim. “Film technology - Two-bladed vs three-bladed shutter.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 59.", "apa": "Millick, J. (1991/1992, Winter). Film technology - Two-bladed vs three-bladed shutter. <em>The Perfect Vision</em>, <em>3</em>(12), 59."}
+nearby: [{"id": "upfiperiod_014415", "title": "Film technology. Seeing films in the theater.", "pages": "pp. 54-61 (8 p)", "here": false}, {"id": "upfiperiod_014416", "title": "Film technology. Horizon sag.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_014417", "title": "Film technology. Dimension 150.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_014418", "title": "Film technology. Two-bladed vs three-bladed shutter.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_014419", "title": "Film technology. Pulldown.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_014420", "title": "Film technology. 70mm print vs. 35mm vs. 35mm anamorphic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_014421", "title": "Hardware reviews. The Mitsubishi HS-U65 S-VHS VCR.", "pages": "pp. 62-66 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014417", "title": "Film technology. Dimension 150."}
+next: {"id": "upfiperiod_014419", "title": "Film technology. Pulldown."}
+citations: {"chicago": "Jim Millick, “Film technology. Two-bladed vs three-bladed shutter,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 59.", "mla": "Millick, Jim. “Film technology. Two-bladed vs three-bladed shutter.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 59.", "apa": "Millick, J. (1991/1992, Winter). Film technology. Two-bladed vs three-bladed shutter. <em>The Perfect Vision</em>, <em>3</em>(12), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

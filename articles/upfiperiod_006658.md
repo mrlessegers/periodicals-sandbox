@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Tokyo Fist."
-title_html: "Reviews - <em>Tokyo Fist</em>."
+title: "Reviews. Tokyo Fist."
+title_html: "Reviews. <em>Tokyo Fist</em>."
 permalink: "/articles/upfiperiod_006658.html"
 objectid: "upfiperiod_006658"
 article_identifier: "UPFI-TCC-PER-00107.030"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 30
 issue_total: 97
-nearby: [{"id": "upfiperiod_006655", "title": "Reviews - <em>A Self-Made Hero/Un Heros tres discret</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_006656", "title": "Reviews - <em>Space Jam</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006657", "title": "Reviews - <em>Star Wars Episode IV A New Hope</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006658", "title": "Reviews - <em>Tokyo Fist</em>.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_006659", "title": "Reviews - <em>Total Eclipse</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006660", "title": "Reviews - <em>Trojan Eddie</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_006661", "title": "Reviews - <em>Twin Town</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006657", "title": "Reviews - <em>Star Wars Episode IV A New Hope</em>."}
-next: {"id": "upfiperiod_006659", "title": "Reviews - <em>Total Eclipse</em>."}
-citations: {"chicago": "David Tse, “Reviews - <em>Tokyo Fist</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 51.", "mla": "Tse, David. “Reviews - <em>Tokyo Fist</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 51.", "apa": "Tse, D. (1997, Apr). Reviews - Tokyo Fist. <em>Sight and Sound</em>, <em>7</em>(4), 51."}
+nearby: [{"id": "upfiperiod_006655", "title": "Reviews. <em>A Self-Made Hero/Un Heros tres discret</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_006656", "title": "Reviews. <em>Space Jam</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006657", "title": "Reviews. <em>Star Wars Episode IV A New Hope</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006658", "title": "Reviews. <em>Tokyo Fist</em>.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_006659", "title": "Reviews. <em>Total Eclipse</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006660", "title": "Reviews. <em>Trojan Eddie</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_006661", "title": "Reviews. <em>Twin Town</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006657", "title": "Reviews. <em>Star Wars Episode IV A New Hope</em>."}
+next: {"id": "upfiperiod_006659", "title": "Reviews. <em>Total Eclipse</em>."}
+citations: {"chicago": "David Tse, “Reviews. <em>Tokyo Fist</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 51.", "mla": "Tse, David. “Reviews. <em>Tokyo Fist</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 51.", "apa": "Tse, D. (1997, Apr). Reviews. Tokyo Fist. <em>Sight and Sound</em>, <em>7</em>(4), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Good Father."
-title_html: "Video - The Good Father."
+title: "Video. The Good Father."
+title_html: "Video. The Good Father."
 permalink: "/articles/upfiperiod_005293.html"
 objectid: "upfiperiod_005293"
 article_identifier: "UPFI-TCC-PER-00095.067"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 67
 issue_total: 89
-nearby: [{"id": "upfiperiod_005290", "title": "Video - Body melt.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005291", "title": "Video - City of Women (La Citta dela donne).", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005292", "title": "Video - Equinox.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005293", "title": "Video - The Good Father.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005294", "title": "Video - The House of the Spirits.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005295", "title": "Private View - Blood and redemption. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005296", "title": "Video - Identification of a Woman (Identificazzione di una donna).", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005292", "title": "Video - Equinox."}
-next: {"id": "upfiperiod_005294", "title": "Video - The House of the Spirits."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - The Good Father,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - The Good Father.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - The Good Father. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005290", "title": "Video. Body melt.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005291", "title": "Video. City of Women (La Citta dela donne).", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005292", "title": "Video. Equinox.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005293", "title": "Video. The Good Father.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005294", "title": "Video. The House of the Spirits.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005295", "title": "Private View. Blood and redemption.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005296", "title": "Video. Identification of a Woman (Identificazzione di una donna).", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005292", "title": "Video. Equinox."}
+next: {"id": "upfiperiod_005294", "title": "Video. The House of the Spirits."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. The Good Father,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. The Good Father.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. The Good Father. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

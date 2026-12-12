@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bound."
-title_html: "Video - Bound."
+title: "Video. Bound."
+title_html: "Video. Bound."
 permalink: "/articles/upfiperiod_007225.html"
 objectid: "upfiperiod_007225"
 article_identifier: "UPFI-TCC-PER-00112.047"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 47
 issue_total: 90
-nearby: [{"id": "upfiperiod_007222", "title": "Video - Wild in the country.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007223", "title": "Video - Beautiful girls.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007224", "title": "Video - My fellow Americans.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007225", "title": "Video - Bound.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007226", "title": "Video - Extreme measures.", "pages": "", "here": false}, {"id": "upfiperiod_007227", "title": "Video - Fled.", "pages": "", "here": false}, {"id": "upfiperiod_007228", "title": "Video - Flirting with disaster.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007224", "title": "Video - My fellow Americans."}
-next: {"id": "upfiperiod_007226", "title": "Video - Extreme measures."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Bound,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Bound.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Bound. <em>Sight and Sound</em>, <em>7</em>(9), 60."}
+nearby: [{"id": "upfiperiod_007222", "title": "Video. Wild in the country.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007223", "title": "Video. Beautiful girls.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007224", "title": "Video. My fellow Americans.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007225", "title": "Video. Bound.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007226", "title": "Video. Extreme measures.", "pages": "", "here": false}, {"id": "upfiperiod_007227", "title": "Video. Fled.", "pages": "", "here": false}, {"id": "upfiperiod_007228", "title": "Video. Flirting with disaster.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007224", "title": "Video. My fellow Americans."}
+next: {"id": "upfiperiod_007226", "title": "Video. Extreme measures."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Bound,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Bound.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Bound. <em>Sight and Sound</em>, <em>7</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

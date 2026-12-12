@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - My Father and the Man in Black."
-title_html: "Short Takes - My Father and the Man in Black."
+title: "Short Takes. My Father and the Man in Black."
+title_html: "Short Takes. My Father and the Man in Black."
 permalink: "/articles/upfiperiod_002757.html"
 objectid: "upfiperiod_002757"
 article_identifier: "UPFI-TCC-PER-00070.034"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 34
 issue_total: 36
-nearby: [{"id": "upfiperiod_002754", "title": "Book Reviews - Berlin School Glossary / Christian Petzold / The Counter-Cinema of the Berlin School / The Berlin School: Films of the Berliner Schule.", "pages": "pp. 66-67 (3 p)", "here": false}, {"id": "upfiperiod_002755", "title": "Short Takes - After Tiller.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002756", "title": "Short Takes - Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002757", "title": "Short Takes - My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002758", "title": "Short Takes - People of a Feather.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002759", "title": "Short Takes - The Square.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002756", "title": "Short Takes - Kinderblock 66: Return to Buchenwald."}
-next: {"id": "upfiperiod_002758", "title": "Short Takes - People of a Feather."}
-citations: {"chicago": "Kevin Stoehr, “Short Takes - My Father and the Man in Black,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Stoehr, Kevin. “Short Takes - My Father and the Man in Black.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Stoehr, K. (2014, Spring). Short Takes - My Father and the Man in Black. <em>Cineaste</em>, <em>39</em>(2), 72."}
+nearby: [{"id": "upfiperiod_002754", "title": "Book Reviews. Berlin School Glossary / Christian Petzold / The Counter-Cinema of the Berlin School / The Berlin School: Films of the Berliner Schule.", "pages": "pp. 66-67 (3 p)", "here": false}, {"id": "upfiperiod_002755", "title": "Short Takes. After Tiller.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002756", "title": "Short Takes. Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002757", "title": "Short Takes. My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002758", "title": "Short Takes. People of a Feather.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002759", "title": "Short Takes. The Square.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002756", "title": "Short Takes. Kinderblock 66: Return to Buchenwald."}
+next: {"id": "upfiperiod_002758", "title": "Short Takes. People of a Feather."}
+citations: {"chicago": "Kevin Stoehr, “Short Takes. My Father and the Man in Black,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Stoehr, Kevin. “Short Takes. My Father and the Man in Black.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Stoehr, K. (2014, Spring). Short Takes. My Father and the Man in Black. <em>Cineaste</em>, <em>39</em>(2), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

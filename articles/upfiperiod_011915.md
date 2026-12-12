@@ -26,9 +26,9 @@ issue_year: "2011"
 link_external: ""
 position: 1
 issue_total: 31
-nearby: [{"id": "upfiperiod_011915", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011916", "title": "Dog bytes - Dog eat dog.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011917", "title": "Dog bytes - Dracula's fiancee.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011918", "title": "Dog bytes - The magician.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011915", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011916", "title": "Dog bytes. Dog eat dog.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011917", "title": "Dog bytes. Dracula's fiancee.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011918", "title": "Dog bytes. The magician.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_011916", "title": "Dog bytes - Dog eat dog."}
+next: {"id": "upfiperiod_011916", "title": "Dog bytes. Dog eat dog."}
 citations: {"chicago": "Tim Lucas, “The watchdog barks,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 3.", "mla": "Lucas, Tim. “The watchdog barks.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, p. 3.", "apa": "Lucas, T. (2011, Mar-Apr). The watchdog barks. <em>Video Watchdog</em>, <em>1</em>(161), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

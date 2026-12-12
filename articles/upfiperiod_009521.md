@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening Shots - Distributor wanted: Doppleganger."
-title_html: "Opening Shots - Distributor wanted: Doppleganger. "
+title: "Opening Shots. Distributor wanted: Doppleganger."
+title_html: "Opening Shots. Distributor wanted: Doppleganger."
 permalink: "/articles/upfiperiod_009521.html"
 objectid: "upfiperiod_009521"
 article_identifier: "UPFI-TCC-PER-00142.011"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 11
 issue_total: 48
-nearby: [{"id": "upfiperiod_009518", "title": "Frame-Up.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009519", "title": "Opening Shots - Daniel Handler's Guilty Pleasures. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009520", "title": "Opening Shots - My Jolly Corner: Guy Maddin's Movie Treasures. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009521", "title": "Opening Shots - Distributor wanted: Doppleganger. ", "pages": "p. 9 (1 p)", "here": true}, {"id": "upfiperiod_009522", "title": "Journal - Hong Kong. ", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_009523", "title": "First Look - Ingmar Bergman's Saraband.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009524", "title": "Sound and vision - Rebirth Of A Nation. ", "pages": "p. 16 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009520", "title": "Opening Shots - My Jolly Corner: Guy Maddin's Movie Treasures. "}
-next: {"id": "upfiperiod_009522", "title": "Journal - Hong Kong. "}
-citations: {"chicago": "Chuck Stephens, “Opening Shots - Distributor wanted: Doppleganger,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 9.", "mla": "Stephens, Chuck. “Opening Shots - Distributor wanted: Doppleganger.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 9.", "apa": "Stephens, C. (2004, Sept-Oct). Opening Shots - Distributor wanted: Doppleganger. <em>Film Comment</em>, <em>40</em>(5), 9."}
+nearby: [{"id": "upfiperiod_009518", "title": "Frame-Up.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009519", "title": "Opening Shots. Daniel Handler's Guilty Pleasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009520", "title": "Opening Shots. My Jolly Corner: Guy Maddin's Movie Treasures.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009521", "title": "Opening Shots. Distributor wanted: Doppleganger.", "pages": "p. 9 (1 p)", "here": true}, {"id": "upfiperiod_009522", "title": "Journal. Hong Kong.", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_009523", "title": "First Look. Ingmar Bergman's Saraband.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009524", "title": "Sound and vision. Rebirth Of A Nation.", "pages": "p. 16 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009520", "title": "Opening Shots. My Jolly Corner: Guy Maddin's Movie Treasures."}
+next: {"id": "upfiperiod_009522", "title": "Journal. Hong Kong."}
+citations: {"chicago": "Chuck Stephens, “Opening Shots. Distributor wanted: Doppleganger,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 9.", "mla": "Stephens, Chuck. “Opening Shots. Distributor wanted: Doppleganger.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 9.", "apa": "Stephens, C. (2004, Sept-Oct). Opening Shots. Distributor wanted: Doppleganger. <em>Film Comment</em>, <em>40</em>(5), 9."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

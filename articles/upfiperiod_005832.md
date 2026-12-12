@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Leon."
-title_html: "Video - <em>Leon</em>."
+title: "Video. Leon."
+title_html: "Video. <em>Leon</em>."
 permalink: "/articles/upfiperiod_005832.html"
 objectid: "upfiperiod_005832"
 article_identifier: "UPFI-TCC-PER-00100.052"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 52
 issue_total: 94
-nearby: [{"id": "upfiperiod_005829", "title": "Video - <em>Quiz Show</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005830", "title": "Video - <em>An Awfully Big Adventure</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005831", "title": "Video - <em>I.D.</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005832", "title": "Video - <em>Leon</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005833", "title": "Video - <em>Poetic Justice</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005834", "title": "Video - <em>Silent Tongue</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005835", "title": "Video - <em>Bank Robber</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005831", "title": "Video - <em>I.D.</em>."}
-next: {"id": "upfiperiod_005833", "title": "Video - <em>Poetic Justice</em>."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>Leon</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 66.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>Leon</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 66.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - Leon. <em>Sight and Sound</em>, <em>5</em>(10), 66."}
+nearby: [{"id": "upfiperiod_005829", "title": "Video. <em>Quiz Show</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005830", "title": "Video. <em>An Awfully Big Adventure</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005831", "title": "Video. <em>I.D.</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005832", "title": "Video. <em>Leon</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005833", "title": "Video. <em>Poetic Justice</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005834", "title": "Video. <em>Silent Tongue</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005835", "title": "Video. <em>Bank Robber</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005831", "title": "Video. <em>I.D.</em>."}
+next: {"id": "upfiperiod_005833", "title": "Video. <em>Poetic Justice</em>."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>Leon</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 66.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>Leon</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 66.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. Leon. <em>Sight and Sound</em>, <em>5</em>(10), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

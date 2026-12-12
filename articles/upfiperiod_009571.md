@@ -26,8 +26,8 @@ issue_year: "2004"
 link_external: ""
 position: 12
 issue_total: 53
-nearby: [{"id": "upfiperiod_009568", "title": "Opening shots - Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots - Newer Testament.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009570", "title": "Opening shots - Short Ends. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009571", "title": "Critics Choice.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_009572", "title": "Journal: Tightrope. ", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_009573", "title": "Sound & vision - Call It Anything. ", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009574", "title": "Sound & vision - Bloodwork.", "pages": "p. 17 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009570", "title": "Opening shots - Short Ends. "}
+nearby: [{"id": "upfiperiod_009568", "title": "Opening shots. Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots. Newer Testament.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009570", "title": "Opening shots. Short Ends.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009571", "title": "Critics Choice.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_009572", "title": "Journal: Tightrope. ", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_009573", "title": "Sound & vision. Call It Anything.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009574", "title": "Sound & vision. Bloodwork.", "pages": "p. 17 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009570", "title": "Opening shots. Short Ends."}
 next: {"id": "upfiperiod_009572", "title": "Journal: Tightrope. "}
 citations: {"chicago": "“Critics Choice,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 10.", "mla": "“Critics Choice.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 10.", "apa": "(2004, Nov-Dec). Critics Choice. <em>Film Comment</em>, <em>40</em>(6), 10."}
 location: "Teddy Co Periodical Collection Section"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Arizona Dream."
-title_html: "Reviews - Arizona Dream."
+title: "Reviews. Arizona Dream."
+title_html: "Reviews. Arizona Dream."
 permalink: "/articles/upfiperiod_005439.html"
 objectid: "upfiperiod_005439"
 article_identifier: "UPFI-TCC-PER-00097.014"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 14
 issue_total: 96
-nearby: [{"id": "upfiperiod_005436", "title": "Drawing it out.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_005437", "title": "Obsession - From Buster to Marty.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005438", "title": "Reviews - Angels.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_005439", "title": "Reviews - Arizona Dream.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_005440", "title": "Reviews - Bad Boys.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005441", "title": "Reviews - Beyond Rangoon.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005442", "title": "Reviews - Cobb.", "pages": "pp. 42-43 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005438", "title": "Reviews - Angels."}
-next: {"id": "upfiperiod_005440", "title": "Reviews - Bad Boys."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - Arizona Dream,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 39–40.", "mla": "Macnab, Geoffrey. “Reviews - Arizona Dream.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, pp. 39–40.", "apa": "Macnab, G. (1995, July). Reviews - Arizona Dream. <em>Sight and Sound</em>, <em>5</em>(7), 39–40."}
+nearby: [{"id": "upfiperiod_005436", "title": "Drawing it out.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_005437", "title": "Obsession. From Buster to Marty.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005438", "title": "Reviews. Angels.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_005439", "title": "Reviews. Arizona Dream.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_005440", "title": "Reviews. Bad Boys.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005441", "title": "Reviews. Beyond Rangoon.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005442", "title": "Reviews. Cobb.", "pages": "pp. 42-43 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005438", "title": "Reviews. Angels."}
+next: {"id": "upfiperiod_005440", "title": "Reviews. Bad Boys."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. Arizona Dream,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 39–40.", "mla": "Macnab, Geoffrey. “Reviews. Arizona Dream.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, pp. 39–40.", "apa": "Macnab, G. (1995, July). Reviews. Arizona Dream. <em>Sight and Sound</em>, <em>5</em>(7), 39–40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

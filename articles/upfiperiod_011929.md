@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Scott Pilgrim vs. the world."
-title_html: "DVDs - Scott Pilgrim vs. the world."
+title: "DVDs. Scott Pilgrim vs. the world."
+title_html: "DVDs. Scott Pilgrim vs. the world."
 permalink: "/articles/upfiperiod_011929.html"
 objectid: "upfiperiod_011929"
 article_identifier: "UPFI-TCC-PER-00168.015"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 15
 issue_total: 31
-nearby: [{"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}, {"id": "upfiperiod_011927", "title": "The mimsy farmer experience.", "pages": "pp. 20-43 (24 p)", "here": false}, {"id": "upfiperiod_011928", "title": "DVD spotlight - Columbia pictures film noir classics I.", "pages": "pp. 44-53 (10 p)", "here": false}, {"id": "upfiperiod_011929", "title": "DVDs - Scott Pilgrim vs. the world.", "pages": "pp. 54-56 (3 p)", "here": true}, {"id": "upfiperiod_011930", "title": "DVDs - Black dynamite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011931", "title": "DVDs - The crazies.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_011932", "title": "DVDs - House.", "pages": "pp. 58-60 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011928", "title": "DVD spotlight - Columbia pictures film noir classics I."}
-next: {"id": "upfiperiod_011930", "title": "DVDs - Black dynamite."}
-citations: {"chicago": "Shane M. Dallmann, “DVDs - Scott Pilgrim vs. the world,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 54–56.", "mla": "Dallmann, Shane M.. “DVDs - Scott Pilgrim vs. the world.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 54–56.", "apa": "Dallmann, S. M. (2011, Mar-Apr). DVDs - Scott Pilgrim vs. the world. <em>Video Watchdog</em>, <em>1</em>(161), 54–56."}
+nearby: [{"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}, {"id": "upfiperiod_011927", "title": "The mimsy farmer experience.", "pages": "pp. 20-43 (24 p)", "here": false}, {"id": "upfiperiod_011928", "title": "DVD spotlight. Columbia pictures film noir classics I.", "pages": "pp. 44-53 (10 p)", "here": false}, {"id": "upfiperiod_011929", "title": "DVDs. Scott Pilgrim vs. the world.", "pages": "pp. 54-56 (3 p)", "here": true}, {"id": "upfiperiod_011930", "title": "DVDs. Black dynamite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011931", "title": "DVDs. The crazies.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_011932", "title": "DVDs. House.", "pages": "pp. 58-60 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011928", "title": "DVD spotlight. Columbia pictures film noir classics I."}
+next: {"id": "upfiperiod_011930", "title": "DVDs. Black dynamite."}
+citations: {"chicago": "Shane M. Dallmann, “DVDs. Scott Pilgrim vs. the world,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 54–56.", "mla": "Dallmann, Shane M.. “DVDs. Scott Pilgrim vs. the world.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 54–56.", "apa": "Dallmann, S. M. (2011, Mar-Apr). DVDs. Scott Pilgrim vs. the world. <em>Video Watchdog</em>, <em>1</em>(161), 54–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Newer Testament."
-title_html: "Opening shots - Newer Testament."
+title: "Opening shots. Newer Testament."
+title_html: "Opening shots. Newer Testament."
 permalink: "/articles/upfiperiod_009569.html"
 objectid: "upfiperiod_009569"
 article_identifier: "UPFI-TCC-PER-00143.010"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 10
 issue_total: 53
-nearby: [{"id": "upfiperiod_009566", "title": "Opening shots - My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009567", "title": "Chatterbox. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009568", "title": "Opening shots - Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots - Newer Testament.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009570", "title": "Opening shots - Short Ends. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009571", "title": "Critics Choice.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009572", "title": "Journal: Tightrope. ", "pages": "pp. 12-14 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_009568", "title": "Opening shots - Got Spam?"}
-next: {"id": "upfiperiod_009570", "title": "Opening shots - Short Ends. "}
-citations: {"chicago": "“Opening shots - Newer Testament,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 8.", "mla": "“Opening shots - Newer Testament.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 8.", "apa": "(2004, Nov-Dec). Opening shots - Newer Testament. <em>Film Comment</em>, <em>40</em>(6), 8."}
+nearby: [{"id": "upfiperiod_009566", "title": "Opening shots. My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009567", "title": "Chatterbox. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009568", "title": "Opening shots. Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots. Newer Testament.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009570", "title": "Opening shots. Short Ends.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009571", "title": "Critics Choice.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009572", "title": "Journal: Tightrope. ", "pages": "pp. 12-14 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_009568", "title": "Opening shots. Got Spam?"}
+next: {"id": "upfiperiod_009570", "title": "Opening shots. Short Ends."}
+citations: {"chicago": "“Opening shots. Newer Testament,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 8.", "mla": "“Opening shots. Newer Testament.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 8.", "apa": "(2004, Nov-Dec). Opening shots. Newer Testament. <em>Film Comment</em>, <em>40</em>(6), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

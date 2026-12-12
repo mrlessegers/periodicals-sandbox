@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Young Frankenstein."
-title_html: "Video - Young Frankenstein."
+title: "Video. Young Frankenstein."
+title_html: "Video. Young Frankenstein."
 permalink: "/articles/upfiperiod_008331.html"
 objectid: "upfiperiod_008331"
 article_identifier: "UPFI-TCC-PER-00122.087"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 87
 issue_total: 99
-nearby: [{"id": "upfiperiod_008328", "title": "Video - Spellbound.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008329", "title": "Video - The straight story.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008330", "title": "Video - With or without you.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008331", "title": "Video - Young Frankenstein.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008332", "title": "Video - Beau travail.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008333", "title": "Video - The bridge on the river Kwai.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008334", "title": "Video - Donald Cammell's wild side.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008330", "title": "Video - With or without you."}
-next: {"id": "upfiperiod_008332", "title": "Video - Beau travail."}
-citations: {"chicago": "Geoffrey Macnab, “Video - Young Frankenstein,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video - Young Frankenstein.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video - Young Frankenstein. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
+nearby: [{"id": "upfiperiod_008328", "title": "Video. Spellbound.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008329", "title": "Video. The straight story.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008330", "title": "Video. With or without you.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008331", "title": "Video. Young Frankenstein.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008332", "title": "Video. Beau travail.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008333", "title": "Video. The bridge on the river Kwai.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008334", "title": "Video. Donald Cammell's wild side.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008330", "title": "Video. With or without you."}
+next: {"id": "upfiperiod_008332", "title": "Video. Beau travail."}
+citations: {"chicago": "Geoffrey Macnab, “Video. Young Frankenstein,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video. Young Frankenstein.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video. Young Frankenstein. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

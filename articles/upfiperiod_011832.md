@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Virgin sacrifice."
-title_html: "Video tapevine - Virgin sacrifice."
+title: "Video tapevine. Virgin sacrifice."
+title_html: "Video tapevine. Virgin sacrifice."
 permalink: "/articles/upfiperiod_011832.html"
 objectid: "upfiperiod_011832"
 article_identifier: "UPFI-TCC-PER-00165.008"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 8
 issue_total: 30
-nearby: [{"id": "upfiperiod_011829", "title": "Video tapevine - It's a haunted hppenin'!", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011830", "title": "Video tapevine - The thirsty dead.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_011831", "title": "Video tapevine - Up your teddy bear.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011832", "title": "Video tapevine - Virgin sacrifice.", "pages": "pp. 16-17 (2 p)", "here": true}, {"id": "upfiperiod_011833", "title": "Video tapevine - Way out.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011834", "title": "Video tapevine - You've got to be smart.", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011835", "title": "Video tapevine - The zodiac killer.", "pages": "p. 20 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011831", "title": "Video tapevine - Up your teddy bear."}
-next: {"id": "upfiperiod_011833", "title": "Video tapevine - Way out."}
-citations: {"chicago": "John Charles, “Video tapevine - Virgin sacrifice,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 16–17.", "mla": "Charles, John. “Video tapevine - Virgin sacrifice.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 16–17.", "apa": "Charles, J. (2003, May). Video tapevine - Virgin sacrifice. <em>Video Watchdog</em>, <em>1</em>(95), 16–17."}
+nearby: [{"id": "upfiperiod_011829", "title": "Video tapevine. It's a haunted hppenin'!", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011830", "title": "Video tapevine. The thirsty dead.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_011831", "title": "Video tapevine. Up your teddy bear.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011832", "title": "Video tapevine. Virgin sacrifice.", "pages": "pp. 16-17 (2 p)", "here": true}, {"id": "upfiperiod_011833", "title": "Video tapevine. Way out.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011834", "title": "Video tapevine. You've got to be smart.", "pages": "pp. 19-20 (2 p)", "here": false}, {"id": "upfiperiod_011835", "title": "Video tapevine. The zodiac killer.", "pages": "p. 20 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011831", "title": "Video tapevine. Up your teddy bear."}
+next: {"id": "upfiperiod_011833", "title": "Video tapevine. Way out."}
+citations: {"chicago": "John Charles, “Video tapevine. Virgin sacrifice,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 16–17.", "mla": "Charles, John. “Video tapevine. Virgin sacrifice.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 16–17.", "apa": "Charles, J. (2003, May). Video tapevine. Virgin sacrifice. <em>Video Watchdog</em>, <em>1</em>(95), 16–17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

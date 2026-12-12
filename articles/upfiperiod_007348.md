@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - I'll be seeing you."
-title_html: "Video - I'll be seeing you."
+title: "Video. I'll be seeing you."
+title_html: "Video. I'll be seeing you."
 permalink: "/articles/upfiperiod_007348.html"
 objectid: "upfiperiod_007348"
 article_identifier: "UPFI-TCC-PER-00113.079"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 79
 issue_total: 93
-nearby: [{"id": "upfiperiod_007345", "title": "Video - The english patient.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007346", "title": "Video - Fantastic planet/la planete sauvage.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007347", "title": "Video - Flirt.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007348", "title": "Video - I'll be seeing you.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007349", "title": "Video - Jailhouse rock.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007350", "title": "Video - The last supper.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007351", "title": "Video - Lone star.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007347", "title": "Video - Flirt."}
-next: {"id": "upfiperiod_007349", "title": "Video - Jailhouse rock."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - I'll be seeing you,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - I'll be seeing you.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video - I'll be seeing you. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
+nearby: [{"id": "upfiperiod_007345", "title": "Video. The english patient.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007346", "title": "Video. Fantastic planet/la planete sauvage.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007347", "title": "Video. Flirt.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007348", "title": "Video. I'll be seeing you.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007349", "title": "Video. Jailhouse rock.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007350", "title": "Video. The last supper.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007351", "title": "Video. Lone star.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007347", "title": "Video. Flirt."}
+next: {"id": "upfiperiod_007349", "title": "Video. Jailhouse rock."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. I'll be seeing you,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. I'll be seeing you.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video. I'll be seeing you. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

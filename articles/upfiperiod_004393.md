@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sins of Desire."
-title_html: "Video - <em>Sins of Desire</em>."
+title: "Video. Sins of Desire."
+title_html: "Video. <em>Sins of Desire</em>."
 permalink: "/articles/upfiperiod_004393.html"
 objectid: "upfiperiod_004393"
 article_identifier: "UPFI-TCC-PER-00087.069"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 69
 issue_total: 121
-nearby: [{"id": "upfiperiod_004390", "title": "Video - <em>Save Me</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004391", "title": "Video - <em>Sex, Love and Cold Hard Cash</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004392", "title": "Video - <em>Silent Victim</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004393", "title": "Video - <em>Sins of Desire</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004394", "title": "Private View - Caught in the act. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004395", "title": "Video - <em>S.I.S.</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004396", "title": "Video - <em>Sweet Justice</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004392", "title": "Video - <em>Silent Victim</em>."}
-next: {"id": "upfiperiod_004394", "title": "Private View - Caught in the act. "}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Sins of Desire</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Sins of Desire</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Sins of Desire. <em>Sight and Sound</em>, <em>4</em>(4), 60."}
+nearby: [{"id": "upfiperiod_004390", "title": "Video. <em>Save Me</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004391", "title": "Video. <em>Sex, Love and Cold Hard Cash</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004392", "title": "Video. <em>Silent Victim</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004393", "title": "Video. <em>Sins of Desire</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004394", "title": "Private View. Caught in the act.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004395", "title": "Video. <em>S.I.S.</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004396", "title": "Video. <em>Sweet Justice</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004392", "title": "Video. <em>Silent Victim</em>."}
+next: {"id": "upfiperiod_004394", "title": "Private View. Caught in the act."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Sins of Desire</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Sins of Desire</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Sins of Desire. <em>Sight and Sound</em>, <em>4</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1999"
 link_external: ""
 position: 28
 issue_total: 43
-nearby: [{"id": "upfiperiod_001455", "title": "#30 Joss Whedon", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_001456", "title": "Vicenzo Natale.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_001457", "title": "#37 Joel Silver.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_001458", "title": "#40 David Koepp.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_001459", "title": "Cinema - Dark Dreams, Gods and Monsters.", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_001460", "title": "Videofile - Temporary Respite from the DTV Drought.", "pages": "pp. 50-51, 61 (3 p)", "here": false}, {"id": "upfiperiod_001461", "title": "Laserblast - Tracking the Best of 1998.", "pages": "pp. 51-52 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001455", "title": "#30 Joss Whedon", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_001456", "title": "Vicenzo Natale.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_001457", "title": "#37 Joel Silver.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_001458", "title": "#40 David Koepp.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_001459", "title": "Cinema. Dark Dreams, Gods and Monsters.", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_001460", "title": "Videofile - Temporary Respite from the DTV Drought.", "pages": "pp. 50-51, 61 (3 p)", "here": false}, {"id": "upfiperiod_001461", "title": "Laserblast. Tracking the Best of 1998.", "pages": "pp. 51-52 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_001457", "title": "#37 Joel Silver."}
-next: {"id": "upfiperiod_001459", "title": "Cinema - Dark Dreams, Gods and Monsters."}
+next: {"id": "upfiperiod_001459", "title": "Cinema. Dark Dreams, Gods and Monsters."}
 citations: {"chicago": "Peter Sobczynski, “#40 David Koepp,” <em>Cinefantastique</em> 31, no. 4 (Apr 1999): 45.", "mla": "Sobczynski, Peter. “#40 David Koepp.” <em>Cinefantastique</em>, vol. 31, no. 4, Apr 1999, p. 45.", "apa": "Sobczynski, P. (1999, Apr). #40 David Koepp. <em>Cinefantastique</em>, <em>31</em>(4), 45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

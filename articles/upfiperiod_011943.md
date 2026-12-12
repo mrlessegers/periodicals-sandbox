@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Biblio watchdog - Horror noir: where cinema's dark sisters meet."
-title_html: "Biblio watchdog - Horror noir: where cinema's dark sisters meet."
+title: "Biblio watchdog. Horror noir: where cinema's dark sisters meet."
+title_html: "Biblio watchdog. Horror noir: where cinema's dark sisters meet."
 permalink: "/articles/upfiperiod_011943.html"
 objectid: "upfiperiod_011943"
 article_identifier: "UPFI-TCC-PER-00168.029"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 29
 issue_total: 31
-nearby: [{"id": "upfiperiod_011940", "title": "Audio watchdog - Big boss man.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011941", "title": "Audio watchdog - Left freedom ring.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011942", "title": "Biblio watchdog - Horror! 333 films to scare you death.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011943", "title": "Biblio watchdog - Horror noir: where cinema's dark sisters meet.", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_011944", "title": "Biblio watchdog - Ingrid pitt, queen of horror: the complete career.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_011945", "title": "Biblio watchdog - Jamie Lee Curtis: scream queen.", "pages": "p. 78 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011942", "title": "Biblio watchdog - Horror! 333 films to scare you death."}
-next: {"id": "upfiperiod_011944", "title": "Biblio watchdog - Ingrid pitt, queen of horror: the complete career."}
-citations: {"chicago": "Tim Lucas, “Biblio watchdog - Horror noir: where cinema's dark sisters meet,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 76–77.", "mla": "Lucas, Tim. “Biblio watchdog - Horror noir: where cinema's dark sisters meet.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 76–77.", "apa": "Lucas, T. (2011, Mar-Apr). Biblio watchdog - Horror noir: where cinema's dark sisters meet. <em>Video Watchdog</em>, <em>1</em>(161), 76–77."}
+nearby: [{"id": "upfiperiod_011940", "title": "Audio watchdog. Big boss man.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011941", "title": "Audio watchdog. Left freedom ring.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011942", "title": "Biblio watchdog. Horror! 333 films to scare you death.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011943", "title": "Biblio watchdog. Horror noir: where cinema's dark sisters meet.", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_011944", "title": "Biblio watchdog. Ingrid pitt, queen of horror: the complete career.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_011945", "title": "Biblio watchdog. Jamie Lee Curtis: scream queen.", "pages": "p. 78 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011942", "title": "Biblio watchdog. Horror! 333 films to scare you death."}
+next: {"id": "upfiperiod_011944", "title": "Biblio watchdog. Ingrid pitt, queen of horror: the complete career."}
+citations: {"chicago": "Tim Lucas, “Biblio watchdog. Horror noir: where cinema's dark sisters meet,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 76–77.", "mla": "Lucas, Tim. “Biblio watchdog. Horror noir: where cinema's dark sisters meet.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 76–77.", "apa": "Lucas, T. (2011, Mar-Apr). Biblio watchdog. Horror noir: where cinema's dark sisters meet. <em>Video Watchdog</em>, <em>1</em>(161), 76–77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

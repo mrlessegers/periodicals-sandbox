@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Side out."
-title_html: "Video - Side out."
+title: "Video. Side out."
+title_html: "Video. Side out."
 permalink: "/articles/upfiperiod_007261.html"
 objectid: "upfiperiod_007261"
 article_identifier: "UPFI-TCC-PER-00112.083"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 83
 issue_total: 90
-nearby: [{"id": "upfiperiod_007258", "title": "Video - Phenomenon.", "pages": "", "here": false}, {"id": "upfiperiod_007259", "title": "Video - The rock.", "pages": "", "here": false}, {"id": "upfiperiod_007260", "title": "Video - 101 dalmatians.", "pages": "", "here": false}, {"id": "upfiperiod_007261", "title": "Video - Side out.", "pages": "", "here": true}, {"id": "upfiperiod_007262", "title": "Video - Tall in the saddle.", "pages": "", "here": false}, {"id": "upfiperiod_007263", "title": "Video - The truth about cats & dogs.", "pages": "", "here": false}, {"id": "upfiperiod_007264", "title": "Video - Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007260", "title": "Video - 101 dalmatians."}
-next: {"id": "upfiperiod_007262", "title": "Video - Tall in the saddle."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Side out,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Side out.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Side out. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007258", "title": "Video. Phenomenon.", "pages": "", "here": false}, {"id": "upfiperiod_007259", "title": "Video. The rock.", "pages": "", "here": false}, {"id": "upfiperiod_007260", "title": "Video. 101 dalmatians.", "pages": "", "here": false}, {"id": "upfiperiod_007261", "title": "Video. Side out.", "pages": "", "here": true}, {"id": "upfiperiod_007262", "title": "Video. Tall in the saddle.", "pages": "", "here": false}, {"id": "upfiperiod_007263", "title": "Video. The truth about cats & dogs.", "pages": "", "here": false}, {"id": "upfiperiod_007264", "title": "Video. Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007260", "title": "Video. 101 dalmatians."}
+next: {"id": "upfiperiod_007262", "title": "Video. Tall in the saddle."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Side out,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Side out.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Side out. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

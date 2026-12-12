@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pure Luck."
-title_html: "Video - <em>Pure Luck</em>."
+title: "Video. Pure Luck."
+title_html: "Video. <em>Pure Luck</em>."
 permalink: "/articles/upfiperiod_003383.html"
 objectid: "upfiperiod_003383"
 article_identifier: "UPFI-TCC-PER-00079.087"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 87
 issue_total: 151
-nearby: [{"id": "upfiperiod_003380", "title": "Video - <em>The Last Prostitute</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003381", "title": "Video - <em>Lost in Time</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003382", "title": "Video - <em>Nails</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003383", "title": "Video - <em>Pure Luck</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003384", "title": "Video - <em>Secret Games</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003385", "title": "Video - <em>Secrets</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003386", "title": "Video - <em>Shakma</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003382", "title": "Video - <em>Nails</em>."}
-next: {"id": "upfiperiod_003384", "title": "Video - <em>Secret Games</em>."}
-citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video - <em>Pure Luck</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 67.", "mla": "Kermode, Mark, and Trevor Johnston. “Video - <em>Pure Luck</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 67.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video - Pure Luck. <em>Sight and Sound</em>, <em>2</em>(6), 67."}
+nearby: [{"id": "upfiperiod_003380", "title": "Video. <em>The Last Prostitute</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003381", "title": "Video. <em>Lost in Time</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003382", "title": "Video. <em>Nails</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003383", "title": "Video. <em>Pure Luck</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003384", "title": "Video. <em>Secret Games</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003385", "title": "Video. <em>Secrets</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003386", "title": "Video. <em>Shakma</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003382", "title": "Video. <em>Nails</em>."}
+next: {"id": "upfiperiod_003384", "title": "Video. <em>Secret Games</em>."}
+citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video. <em>Pure Luck</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 67.", "mla": "Kermode, Mark, and Trevor Johnston. “Video. <em>Pure Luck</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 67.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video. Pure Luck. <em>Sight and Sound</em>, <em>2</em>(6), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

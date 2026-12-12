@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books in Review - Job Descriptions for Film, Video & CGI: A Professional Guide."
-title_html: "Books in Review - <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>."
+title: "Books in Review. Job Descriptions for Film, Video & CGI: A Professional Guide."
+title_html: "Books in Review. <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>."
 permalink: "/articles/upfiperiod_014063.html"
 objectid: "upfiperiod_014063"
 article_identifier: "UPFI-TCC-PER-00320.018"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 18
 issue_total: 22
-nearby: [{"id": "upfiperiod_014060", "title": "Rebuilding History", "pages": "pp. 126-128 (3 p)", "here": false}, {"id": "upfiperiod_014061", "title": "New Products", "pages": "pp. 131-138 (8 p)", "here": false}, {"id": "upfiperiod_014062", "title": "Amazing Effects at Affordable Prices", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014063", "title": "Books in Review - <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>.", "pages": "p. 141 (1 p)", "here": true}, {"id": "upfiperiod_014064", "title": "Books in Review - <em>Spaghetti Westerns</em>.", "pages": "pp. 141-142 (2 p)", "here": false}, {"id": "upfiperiod_014065", "title": "Books in Review - <em>Video Editing and Postproduction</em>.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014066", "title": "Projecting the Movies", "pages": "p. 143 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014060", "title": "Rebuilding History", "pages": "pp. 126-128 (3 p)", "here": false}, {"id": "upfiperiod_014061", "title": "New Products", "pages": "pp. 131-138 (8 p)", "here": false}, {"id": "upfiperiod_014062", "title": "Amazing Effects at Affordable Prices", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014063", "title": "Books in Review. <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>.", "pages": "p. 141 (1 p)", "here": true}, {"id": "upfiperiod_014064", "title": "Books in Review. <em>Spaghetti Westerns</em>.", "pages": "pp. 141-142 (2 p)", "here": false}, {"id": "upfiperiod_014065", "title": "Books in Review. <em>Video Editing and Postproduction</em>.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014066", "title": "Projecting the Movies", "pages": "p. 143 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014062", "title": "Amazing Effects at Affordable Prices"}
-next: {"id": "upfiperiod_014064", "title": "Books in Review - <em>Spaghetti Westerns</em>."}
-citations: {"chicago": "George Turner, “Books in Review - <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>,” <em>American Cinematographer</em> 80, no. 5 (May 1999): 141.", "mla": "Turner, George. “Books in Review - <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>.” <em>American Cinematographer</em>, vol. 80, no. 5, May 1999, p. 141.", "apa": "Turner, G. (1999, May). Books in Review - Job Descriptions for Film, Video & CGI: A Professional Guide. <em>American Cinematographer</em>, <em>80</em>(5), 141."}
+next: {"id": "upfiperiod_014064", "title": "Books in Review. <em>Spaghetti Westerns</em>."}
+citations: {"chicago": "George Turner, “Books in Review. <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>,” <em>American Cinematographer</em> 80, no. 5 (May 1999): 141.", "mla": "Turner, George. “Books in Review. <em>Job Descriptions for Film, Video & CGI: A Professional Guide</em>.” <em>American Cinematographer</em>, vol. 80, no. 5, May 1999, p. 141.", "apa": "Turner, G. (1999, May). Books in Review. Job Descriptions for Film, Video & CGI: A Professional Guide. <em>American Cinematographer</em>, <em>80</em>(5), 141."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

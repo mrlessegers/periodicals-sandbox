@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Wind."
-title_html: "Reviews - <em>Wind</em>."
+title: "Reviews. Wind."
+title_html: "Reviews. <em>Wind</em>."
 permalink: "/articles/upfiperiod_003723.html"
 objectid: "upfiperiod_003723"
 article_identifier: "UPFI-TCC-PER-00082.048"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 48
 issue_total: 158
-nearby: [{"id": "upfiperiod_003720", "title": "Reviews - <em>El Sol de Membrillo (The Quince Tree Sun)</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003721", "title": "Reviews - <em>Trespass</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003722", "title": "Reviews - <em>Used People</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003723", "title": "Reviews - <em>Wind</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003724", "title": "Reviews - <em>Wittgenstein</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003725", "title": "Reviews - <em>Mean Streets</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003726", "title": "Reviews - <em>The Attendant</em>.", "pages": "pp. 64-65 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003722", "title": "Reviews - <em>Used People</em>."}
-next: {"id": "upfiperiod_003724", "title": "Reviews - <em>Wittgenstein</em>."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - <em>Wind</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 62.", "mla": "Macnab, Geoffrey. “Reviews - <em>Wind</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 62.", "apa": "Macnab, G. (1993, Apr). Reviews - Wind. <em>Sight and Sound</em>, <em>3</em>(4), 62."}
+nearby: [{"id": "upfiperiod_003720", "title": "Reviews. <em>El Sol de Membrillo (The Quince Tree Sun)</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003721", "title": "Reviews. <em>Trespass</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003722", "title": "Reviews. <em>Used People</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003723", "title": "Reviews. <em>Wind</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003724", "title": "Reviews. <em>Wittgenstein</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003725", "title": "Reviews. <em>Mean Streets</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003726", "title": "Reviews. <em>The Attendant</em>.", "pages": "pp. 64-65 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003722", "title": "Reviews. <em>Used People</em>."}
+next: {"id": "upfiperiod_003724", "title": "Reviews. <em>Wittgenstein</em>."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. <em>Wind</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 62.", "mla": "Macnab, Geoffrey. “Reviews. <em>Wind</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 62.", "apa": "Macnab, G. (1993, Apr). Reviews. Wind. <em>Sight and Sound</em>, <em>3</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

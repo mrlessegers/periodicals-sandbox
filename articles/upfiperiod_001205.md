@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - Long Dark Knight."
-title_html: "Hollywood Gothic - Long Dark Knight."
+title: "Hollywood Gothic. Long Dark Knight."
+title_html: "Hollywood Gothic. Long Dark Knight."
 permalink: "/articles/upfiperiod_001205.html"
 objectid: "upfiperiod_001205"
 article_identifier: "UPFI-TCC-PER-00028.004"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 4
 issue_total: 59
-nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic - Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic - Long Dark Knight.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001206", "title": "Headless Horseman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001207", "title": "Obituary - Jerome (Jay Lewis) Bixby.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001208", "title": "Obituary - Henry G. Saperstein.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001204", "title": "Hollywood Gothic - Angel, Back from Hell."}
+nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic. Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic. Long Dark Knight.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001206", "title": "Headless Horseman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001207", "title": "Obituary. Jerome (Jay Lewis) Bixby.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001208", "title": "Obituary. Henry G. Saperstein.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001204", "title": "Hollywood Gothic. Angel, Back from Hell."}
 next: {"id": "upfiperiod_001206", "title": "Headless Horseman."}
-citations: {"chicago": "Douglas Eby, “Hollywood Gothic - Long Dark Knight,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 5.", "mla": "Eby, Douglas. “Hollywood Gothic - Long Dark Knight.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 5.", "apa": "Eby, D. (1998, Oct). Hollywood Gothic - Long Dark Knight. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 5."}
+citations: {"chicago": "Douglas Eby, “Hollywood Gothic. Long Dark Knight,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 5.", "mla": "Eby, Douglas. “Hollywood Gothic. Long Dark Knight.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 5.", "apa": "Eby, D. (1998, Oct). Hollywood Gothic. Long Dark Knight. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

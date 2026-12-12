@@ -26,8 +26,8 @@ issue_year: "2015"
 link_external: ""
 position: 77
 issue_total: 101
-nearby: [{"id": "upfiperiod_010823", "title": "Short takes  - Reality.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010824", "title": "Short takes  - The tribe.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010825", "title": "Short takes  - The wolfpack.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010826", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010827", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010828", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010829", "title": "Top 20 blu-ray.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010825", "title": "Short takes  - The wolfpack."}
+nearby: [{"id": "upfiperiod_010823", "title": "Short takes . Reality.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010824", "title": "Short takes . The tribe.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010825", "title": "Short takes . The wolfpack.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010826", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010827", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010828", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010829", "title": "Top 20 blu-ray.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010825", "title": "Short takes . The wolfpack."}
 next: {"id": "upfiperiod_010827", "title": "Recommended."}
 citations: {"chicago": "“Top 10,” <em>Film Comment</em> 51, no. 5 (May-June 2015): 74.", "mla": "“Top 10.” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, p. 74.", "apa": "(2015, May-June). Top 10. <em>Film Comment</em>, <em>51</em>(5), 74."}
 location: "Teddy Co Periodical Collection Section"

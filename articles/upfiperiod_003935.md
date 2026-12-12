@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Jules et Jim."
-title_html: "Video - <em>Jules et Jim</em>."
+title: "Video. Jules et Jim."
+title_html: "Video. <em>Jules et Jim</em>."
 permalink: "/articles/upfiperiod_003935.html"
 objectid: "upfiperiod_003935"
 article_identifier: "UPFI-TCC-PER-00083.101"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 101
 issue_total: 143
-nearby: [{"id": "upfiperiod_003932", "title": "Video - <em>Inner Cirlce (El proiezionista)</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003933", "title": "Video - <em>It's in the Air</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003934", "title": "Video - <em>Johnny Suede</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003935", "title": "Video - <em>Jules et Jim</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003936", "title": "Video - <em>Just Another Girl on the I.R.T.</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003937", "title": "Video - <em>The Kid From Brooklyn</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003938", "title": "Video - <em>The Lawnmower Man: Director's Cut</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003934", "title": "Video - <em>Johnny Suede</em>."}
-next: {"id": "upfiperiod_003936", "title": "Video - <em>Just Another Girl on the I.R.T.</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Jules et Jim</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video - <em>Jules et Jim</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video - Jules et Jim. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
+nearby: [{"id": "upfiperiod_003932", "title": "Video. <em>Inner Cirlce (El proiezionista)</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003933", "title": "Video. <em>It's in the Air</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003934", "title": "Video. <em>Johnny Suede</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003935", "title": "Video. <em>Jules et Jim</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003936", "title": "Video. <em>Just Another Girl on the I.R.T.</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003937", "title": "Video. <em>The Kid From Brooklyn</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003938", "title": "Video. <em>The Lawnmower Man: Director's Cut</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003934", "title": "Video. <em>Johnny Suede</em>."}
+next: {"id": "upfiperiod_003936", "title": "Video. <em>Just Another Girl on the I.R.T.</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Jules et Jim</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video. <em>Jules et Jim</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video. Jules et Jim. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

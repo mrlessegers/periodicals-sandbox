@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - The well-digger's daughter."
-title_html: "Short takes - The well-digger's daughter."
+title: "Short takes. The well-digger's daughter."
+title_html: "Short takes. The well-digger's daughter."
 permalink: "/articles/upfiperiod_010114.html"
 objectid: "upfiperiod_010114"
 article_identifier: "UPFI-TCC-PER-00151.044"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 44
 issue_total: 70
-nearby: [{"id": "upfiperiod_010111", "title": "Short takes - Chicken with plums.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010112", "title": "Short takes - Little white lies.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010113", "title": "Short takes - Unforgivable.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010114", "title": "Short takes - The well-digger's daughter.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010115", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010116", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010117", "title": "On demand.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010113", "title": "Short takes - Unforgivable."}
+nearby: [{"id": "upfiperiod_010111", "title": "Short takes. Chicken with plums.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010112", "title": "Short takes. Little white lies.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010113", "title": "Short takes. Unforgivable.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010114", "title": "Short takes. The well-digger's daughter.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010115", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010116", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010117", "title": "On demand.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010113", "title": "Short takes. Unforgivable."}
 next: {"id": "upfiperiod_010115", "title": "Top 10. "}
-citations: {"chicago": "Nicolas Rapold, “Short takes - The well-digger's daughter,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 73.", "mla": "Rapold, Nicolas. “Short takes - The well-digger's daughter.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 73.", "apa": "Rapold, N. (2012, July-Aug). Short takes - The well-digger's daughter. <em>Film Comment</em>, <em>48</em>(4), 73."}
+citations: {"chicago": "Nicolas Rapold, “Short takes. The well-digger's daughter,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 73.", "mla": "Rapold, Nicolas. “Short takes. The well-digger's daughter.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 73.", "apa": "Rapold, N. (2012, July-Aug). Short takes. The well-digger's daughter. <em>Film Comment</em>, <em>48</em>(4), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

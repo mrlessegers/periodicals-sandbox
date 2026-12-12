@@ -26,8 +26,8 @@ issue_year: "1992"
 link_external: ""
 position: 51
 issue_total: 51
-nearby: [{"id": "upfiperiod_014503", "title": "Software reviews - Rossini: la cambiale di matrimonio.", "pages": "pp. 143-144 (2 p)", "here": false}, {"id": "upfiperiod_014504", "title": "Software reviews - Carnegie Hall 1891-1991: \"a place of dreams\".", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014505", "title": "Software reviews - Simply mad about the mouse.", "pages": "p. 146 (1 p)", "here": false}, {"id": "upfiperiod_014506", "title": "HP's collector's corner.", "pages": "pp. 148-156 (9 p)", "here": true}]
-prev: {"id": "upfiperiod_014505", "title": "Software reviews - Simply mad about the mouse."}
+nearby: [{"id": "upfiperiod_014503", "title": "Software reviews. Rossini: la cambiale di matrimonio.", "pages": "pp. 143-144 (2 p)", "here": false}, {"id": "upfiperiod_014504", "title": "Software reviews. Carnegie Hall 1891-1991: \"a place of dreams\".", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014505", "title": "Software reviews. Simply mad about the mouse.", "pages": "p. 146 (1 p)", "here": false}, {"id": "upfiperiod_014506", "title": "HP's collector's corner.", "pages": "pp. 148-156 (9 p)", "here": true}]
+prev: {"id": "upfiperiod_014505", "title": "Software reviews. Simply mad about the mouse."}
 next: null
 citations: {"chicago": "Harry Pearson, “HP's collector's corner,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 148–156.", "mla": "Pearson, Harry. “HP's collector's corner.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 148–156.", "apa": "Pearson, H. (1992, Spring). HP's collector's corner. <em>The Perfect Vision</em>, <em>4</em>(13), 148–156."}
 location: "Teddy Co Periodical Collection Section"

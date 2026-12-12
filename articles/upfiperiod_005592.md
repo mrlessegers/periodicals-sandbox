@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - Casper."
-title_html: "Review - Casper."
+title: "Review. Casper."
+title_html: "Review. Casper."
 permalink: "/articles/upfiperiod_005592.html"
 objectid: "upfiperiod_005592"
 article_identifier: "UPFI-TCC-PER-00098.070"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 70
 issue_total: 147
-nearby: [{"id": "upfiperiod_005589", "title": "Review - Batman Forever.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005590", "title": "Review - Burnt by the Sun (Utomlennye solntsem/Solein trompeur).", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005591", "title": "Review - Butterfly Kiss.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005592", "title": "Review - Casper.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_005593", "title": "Review - Congo.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005594", "title": "Review - Die Hard with a Vengeance.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_005595", "title": "Review - Don't Get Me Started.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005591", "title": "Review - Butterfly Kiss."}
-next: {"id": "upfiperiod_005593", "title": "Review - Congo."}
-citations: {"chicago": "Nick James, “Review - Casper,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 43–44.", "mla": "James, Nick. “Review - Casper.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, pp. 43–44.", "apa": "James, N. (1995, Aug). Review - Casper. <em>Sight and Sound</em>, <em>5</em>(8), 43–44."}
+nearby: [{"id": "upfiperiod_005589", "title": "Review. Batman Forever.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005590", "title": "Review. Burnt by the Sun (Utomlennye solntsem/Solein trompeur).", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005591", "title": "Review. Butterfly Kiss.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005592", "title": "Review. Casper.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_005593", "title": "Review. Congo.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005594", "title": "Review. Die Hard with a Vengeance.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_005595", "title": "Review. Don't Get Me Started.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005591", "title": "Review. Butterfly Kiss."}
+next: {"id": "upfiperiod_005593", "title": "Review. Congo."}
+citations: {"chicago": "Nick James, “Review. Casper,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 43–44.", "mla": "James, Nick. “Review. Casper.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, pp. 43–44.", "apa": "James, N. (1995, Aug). Review. Casper. <em>Sight and Sound</em>, <em>5</em>(8), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

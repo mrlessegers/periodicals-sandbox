@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Mausolea of dreams  - ABC: The First Name in Entertainment."
-title_html: "Books - Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>."
+title: "Books. Mausolea of dreams  - ABC: The First Name in Entertainment."
+title_html: "Books. Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>."
 permalink: "/articles/upfiperiod_003848.html"
 objectid: "upfiperiod_003848"
 article_identifier: "UPFI-TCC-PER-00083.014"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 14
 issue_total: 143
-nearby: [{"id": "upfiperiod_003845", "title": "Writer's block - Not a Piccadilly actor in sight.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_003846", "title": "Books - In flagrante delicto - <em>Howard Hughes: The Secret Life</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_003847", "title": "Books - Hats off - <em>Dressing the Part: Sternberg, Dietrich, and Costume</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_003848", "title": "Books - Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>.", "pages": "pp. 35-36 (2 p)", "here": true}, {"id": "upfiperiod_003849", "title": "Books - Reason to live - <em>A Certain Realism: Making Use of Pasolini's Film Theory and Practice</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003850", "title": "Books - No looking - <em>French National Cinema</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003851", "title": "Books - <em>The Vampire Film: From Nosferatu to Bram Stoker's Dracula</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003847", "title": "Books - Hats off - <em>Dressing the Part: Sternberg, Dietrich, and Costume</em>."}
-next: {"id": "upfiperiod_003849", "title": "Books - Reason to live - <em>A Certain Realism: Making Use of Pasolini's Film Theory and Practice</em>."}
-citations: {"chicago": "Philip Kemp, “Books - Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 35–36.", "mla": "Kemp, Philip. “Books - Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, pp. 35–36.", "apa": "Kemp, P. (1993, Dec). Books - Mausolea of dreams  - ABC: The First Name in Entertainment. <em>Sight and Sound</em>, <em>3</em>(12), 35–36."}
+nearby: [{"id": "upfiperiod_003845", "title": "Writer's block. Not a Piccadilly actor in sight.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_003846", "title": "Books. In flagrante delicto - <em>Howard Hughes: The Secret Life</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_003847", "title": "Books. Hats off - <em>Dressing the Part: Sternberg, Dietrich, and Costume</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_003848", "title": "Books. Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>.", "pages": "pp. 35-36 (2 p)", "here": true}, {"id": "upfiperiod_003849", "title": "Books. Reason to live - <em>A Certain Realism: Making Use of Pasolini's Film Theory and Practice</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003850", "title": "Books. No looking - <em>French National Cinema</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003851", "title": "Books. <em>The Vampire Film: From Nosferatu to Bram Stoker's Dracula</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003847", "title": "Books. Hats off - <em>Dressing the Part: Sternberg, Dietrich, and Costume</em>."}
+next: {"id": "upfiperiod_003849", "title": "Books. Reason to live - <em>A Certain Realism: Making Use of Pasolini's Film Theory and Practice</em>."}
+citations: {"chicago": "Philip Kemp, “Books. Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 35–36.", "mla": "Kemp, Philip. “Books. Mausolea of dreams  - <em>ABC: The First Name in Entertainment</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, pp. 35–36.", "apa": "Kemp, P. (1993, Dec). Books. Mausolea of dreams  - ABC: The First Name in Entertainment. <em>Sight and Sound</em>, <em>3</em>(12), 35–36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

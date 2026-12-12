@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Cape Fear."
-title_html: "Video - <em>Cape Fear</em>."
+title: "Video. Cape Fear."
+title_html: "Video. <em>Cape Fear</em>."
 permalink: "/articles/upfiperiod_003779.html"
 objectid: "upfiperiod_003779"
 article_identifier: "UPFI-TCC-PER-00082.104"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 104
 issue_total: 158
-nearby: [{"id": "upfiperiod_003776", "title": "Video - <em>Another You</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003777", "title": "Video - <em>Le Belle Noiseuse</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003778", "title": "Video - <em>Bugsy</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003779", "title": "Video - <em>Cape Fear</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003780", "title": "Video - <em>The Cincinnati Kid</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003781", "title": "Video - <em>Deceived</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003782", "title": "Video - <em>Desert Law</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003778", "title": "Video - <em>Bugsy</em>."}
-next: {"id": "upfiperiod_003780", "title": "Video - <em>The Cincinnati Kid</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Cape Fear</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 68.", "mla": "Dean, Peter. “Video - <em>Cape Fear</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 68.", "apa": "Dean, P. (1993, Apr). Video - Cape Fear. <em>Sight and Sound</em>, <em>3</em>(4), 68."}
+nearby: [{"id": "upfiperiod_003776", "title": "Video. <em>Another You</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003777", "title": "Video. <em>Le Belle Noiseuse</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003778", "title": "Video. <em>Bugsy</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003779", "title": "Video. <em>Cape Fear</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003780", "title": "Video. <em>The Cincinnati Kid</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003781", "title": "Video. <em>Deceived</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003782", "title": "Video. <em>Desert Law</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003778", "title": "Video. <em>Bugsy</em>."}
+next: {"id": "upfiperiod_003780", "title": "Video. <em>The Cincinnati Kid</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Cape Fear</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 68.", "mla": "Dean, Peter. “Video. <em>Cape Fear</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 68.", "apa": "Dean, P. (1993, Apr). Video. Cape Fear. <em>Sight and Sound</em>, <em>3</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

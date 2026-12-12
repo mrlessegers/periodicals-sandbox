@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Anime watchdog - Wings of honneamise."
-title_html: "Anime watchdog - Wings of honneamise."
+title: "Anime watchdog. Wings of honneamise."
+title_html: "Anime watchdog. Wings of honneamise."
 permalink: "/articles/upfiperiod_011669.html"
 objectid: "upfiperiod_011669"
 article_identifier: "UPFI-TCC-PER-00161.032"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 32
 issue_total: 53
-nearby: [{"id": "upfiperiod_011666", "title": "Anime watchdog - The fuma conspiracy.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_011667", "title": "Anime watchdog - Judge.", "pages": "pp. 27-28 (2 p)", "here": false}, {"id": "upfiperiod_011668", "title": "Anime watchdog - The record of lodoss war.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_011669", "title": "Anime watchdog - Wings of honneamise.", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_011670", "title": "The art of Buster Keaton.", "pages": "pp. 30-37 (8 p)", "here": false}, {"id": "upfiperiod_011671", "title": "How death will judeg us: A Krzysztof Kieslowski videolog.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_011672", "title": "A Krzysztof Kieslowski videolog - Camera buff.", "pages": "pp. 40-41 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011668", "title": "Anime watchdog - The record of lodoss war."}
+nearby: [{"id": "upfiperiod_011666", "title": "Anime watchdog. The fuma conspiracy.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_011667", "title": "Anime watchdog. Judge.", "pages": "pp. 27-28 (2 p)", "here": false}, {"id": "upfiperiod_011668", "title": "Anime watchdog. The record of lodoss war.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_011669", "title": "Anime watchdog. Wings of honneamise.", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_011670", "title": "The art of Buster Keaton.", "pages": "pp. 30-37 (8 p)", "here": false}, {"id": "upfiperiod_011671", "title": "How death will judeg us: A Krzysztof Kieslowski videolog.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_011672", "title": "A Krzysztof Kieslowski videolog. Camera buff.", "pages": "pp. 40-41 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011668", "title": "Anime watchdog. The record of lodoss war."}
 next: {"id": "upfiperiod_011670", "title": "The art of Buster Keaton."}
-citations: {"chicago": "Greg Barr, “Anime watchdog - Wings of honneamise,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 29.", "mla": "Barr, Greg. “Anime watchdog - Wings of honneamise.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 29.", "apa": "Barr, G. (1995, Sept-Dec). Anime watchdog - Wings of honneamise. <em>Video Watchdog</em>, <em>1</em>(30), 29."}
+citations: {"chicago": "Greg Barr, “Anime watchdog. Wings of honneamise,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 29.", "mla": "Barr, Greg. “Anime watchdog. Wings of honneamise.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 29.", "apa": "Barr, G. (1995, Sept-Dec). Anime watchdog. Wings of honneamise. <em>Video Watchdog</em>, <em>1</em>(30), 29."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lorenzo's Oil."
-title_html: "Video - <em>Lorenzo's Oil</em>."
+title: "Video. Lorenzo's Oil."
+title_html: "Video. <em>Lorenzo's Oil</em>."
 permalink: "/articles/upfiperiod_004544.html"
 objectid: "upfiperiod_004544"
 article_identifier: "UPFI-TCC-PER-00088.098"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 98
 issue_total: 124
-nearby: [{"id": "upfiperiod_004541", "title": "Video - <em>The Last of His Tribe</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004542", "title": "Video - <em>Leon the Pig Farmer</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004543", "title": "Video - <em>Liar's Moon</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004544", "title": "Video - <em>Lorenzo's Oil</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004545", "title": "Video - <em>Love Field</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004546", "title": "Video - <em>Man of Aran</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004547", "title": "Video - <em>Maniac Cop 3: Badge of Silence</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004543", "title": "Video - <em>Liar's Moon</em>."}
-next: {"id": "upfiperiod_004545", "title": "Video - <em>Love Field</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Lorenzo's Oil</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video - <em>Lorenzo's Oil</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video - Lorenzo's Oil. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
+nearby: [{"id": "upfiperiod_004541", "title": "Video. <em>The Last of His Tribe</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004542", "title": "Video. <em>Leon the Pig Farmer</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004543", "title": "Video. <em>Liar's Moon</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004544", "title": "Video. <em>Lorenzo's Oil</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004545", "title": "Video. <em>Love Field</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004546", "title": "Video. <em>Man of Aran</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004547", "title": "Video. <em>Maniac Cop 3: Badge of Silence</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004543", "title": "Video. <em>Liar's Moon</em>."}
+next: {"id": "upfiperiod_004545", "title": "Video. <em>Love Field</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Lorenzo's Oil</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video. <em>Lorenzo's Oil</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video. Lorenzo's Oil. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

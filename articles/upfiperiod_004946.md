@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Belle Epoque."
-title_html: "Video - <em>Belle Epoque</em>."
+title: "Video. Belle Epoque."
+title_html: "Video. <em>Belle Epoque</em>."
 permalink: "/articles/upfiperiod_004946.html"
 objectid: "upfiperiod_004946"
 article_identifier: "UPFI-TCC-PER-00092.037"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 37
 issue_total: 112
-nearby: [{"id": "upfiperiod_004943", "title": "Reviews - <em>Wrestling Ernest Hemingway</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004944", "title": "Reviews - <em>Criminal</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004945", "title": "Reviews - <em>In the Cold Light of Day</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004946", "title": "Video - <em>Belle Epoque</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004947", "title": "Video - <em>Dark Waters</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004948", "title": "Video - <em>The Virgin Spring (Jungfrukallan)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004949", "title": "Video - <em>In the Name of the Father</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004945", "title": "Reviews - <em>In the Cold Light of Day</em>."}
-next: {"id": "upfiperiod_004947", "title": "Video - <em>Dark Waters</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Belle Epoque</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Belle Epoque</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Belle Epoque. <em>Sight and Sound</em>, <em>4</em>(10), 58."}
+nearby: [{"id": "upfiperiod_004943", "title": "Reviews. <em>Wrestling Ernest Hemingway</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004944", "title": "Reviews. <em>Criminal</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004945", "title": "Reviews. <em>In the Cold Light of Day</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004946", "title": "Video. <em>Belle Epoque</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004947", "title": "Video. <em>Dark Waters</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004948", "title": "Video. <em>The Virgin Spring (Jungfrukallan)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004949", "title": "Video. <em>In the Name of the Father</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004945", "title": "Reviews. <em>In the Cold Light of Day</em>."}
+next: {"id": "upfiperiod_004947", "title": "Video. <em>Dark Waters</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Belle Epoque</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Belle Epoque</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Belle Epoque. <em>Sight and Sound</em>, <em>4</em>(10), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

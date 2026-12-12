@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The River Wild."
-title_html: "Video - The River Wild."
+title: "Video. The River Wild."
+title_html: "Video. The River Wild."
 permalink: "/articles/upfiperiod_005711.html"
 objectid: "upfiperiod_005711"
 article_identifier: "UPFI-TCC-PER-00099.041"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 41
 issue_total: 109
-nearby: [{"id": "upfiperiod_005708", "title": "Review - While You Were Sleeping.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_005709", "title": "Review - The Young Poisoner's Handbook.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005710", "title": "Video - Fear Eats the Soul.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005711", "title": "Video - The River Wild.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005712", "title": "Video - The Shawshank Redemption.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005713", "title": "Video - Being Human.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005714", "title": "Video - Disclosure.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005710", "title": "Video - Fear Eats the Soul."}
-next: {"id": "upfiperiod_005712", "title": "Video - The Shawshank Redemption."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The River Wild,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 66.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The River Wild.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 66.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - The River Wild. <em>Sight and Sound</em>, <em>5</em>(9), 66."}
+nearby: [{"id": "upfiperiod_005708", "title": "Review. While You Were Sleeping.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_005709", "title": "Review. The Young Poisoner's Handbook.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005710", "title": "Video. Fear Eats the Soul.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005711", "title": "Video. The River Wild.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005712", "title": "Video. The Shawshank Redemption.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005713", "title": "Video. Being Human.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005714", "title": "Video. Disclosure.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005710", "title": "Video. Fear Eats the Soul."}
+next: {"id": "upfiperiod_005712", "title": "Video. The Shawshank Redemption."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The River Wild,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 66.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The River Wild.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 66.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. The River Wild. <em>Sight and Sound</em>, <em>5</em>(9), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

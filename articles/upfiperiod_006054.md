@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Dr. Jekyll and Ms. Hyde."
-title_html: "Reviews - <em>Dr. Jekyll and Ms. Hyde</em>."
+title: "Reviews. Dr. Jekyll and Ms. Hyde."
+title_html: "Reviews. <em>Dr. Jekyll and Ms. Hyde</em>."
 permalink: "/articles/upfiperiod_006054.html"
 objectid: "upfiperiod_006054"
 article_identifier: "UPFI-TCC-PER-00102.021"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 21
 issue_total: 91
-nearby: [{"id": "upfiperiod_006051", "title": "Reviews - <em>The Brothers McMullen</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006052", "title": "Reviews - <em>Candyman 2: Farewell to the Flesh</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006053", "title": "Reviews - <em>Crimson Tide</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006054", "title": "Reviews - <em>Dr. Jekyll and Ms. Hyde</em>.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_006055", "title": "Reviews - <em>Elisa</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006056", "title": "Reviews - <em>Institute Benjamenta, or This Dream People Call Human Life</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006057", "title": "Reviews - <em>In the Bleak Midwinter</em>.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006053", "title": "Reviews - <em>Crimson Tide</em>."}
-next: {"id": "upfiperiod_006055", "title": "Reviews - <em>Elisa</em>."}
-citations: {"chicago": "Kim Newman, “Reviews - <em>Dr. Jekyll and Ms. Hyde</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 44–45.", "mla": "Newman, Kim. “Reviews - <em>Dr. Jekyll and Ms. Hyde</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, pp. 44–45.", "apa": "Newman, K. (1995, Dec). Reviews - Dr. Jekyll and Ms. Hyde. <em>Sight and Sound</em>, <em>5</em>(12), 44–45."}
+nearby: [{"id": "upfiperiod_006051", "title": "Reviews. <em>The Brothers McMullen</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006052", "title": "Reviews. <em>Candyman 2: Farewell to the Flesh</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006053", "title": "Reviews. <em>Crimson Tide</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006054", "title": "Reviews. <em>Dr. Jekyll and Ms. Hyde</em>.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_006055", "title": "Reviews. <em>Elisa</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006056", "title": "Reviews. <em>Institute Benjamenta, or This Dream People Call Human Life</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006057", "title": "Reviews. <em>In the Bleak Midwinter</em>.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006053", "title": "Reviews. <em>Crimson Tide</em>."}
+next: {"id": "upfiperiod_006055", "title": "Reviews. <em>Elisa</em>."}
+citations: {"chicago": "Kim Newman, “Reviews. <em>Dr. Jekyll and Ms. Hyde</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 44–45.", "mla": "Newman, Kim. “Reviews. <em>Dr. Jekyll and Ms. Hyde</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, pp. 44–45.", "apa": "Newman, K. (1995, Dec). Reviews. Dr. Jekyll and Ms. Hyde. <em>Sight and Sound</em>, <em>5</em>(12), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

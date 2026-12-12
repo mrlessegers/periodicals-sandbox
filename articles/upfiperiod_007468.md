@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Private view - Battling for integrity."
-title_html: "Private view - Battling for integrity."
+title: "Private view. Battling for integrity."
+title_html: "Private view. Battling for integrity."
 permalink: "/articles/upfiperiod_007468.html"
 objectid: "upfiperiod_007468"
 article_identifier: "UPFI-TCC-PER-00114.105"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 105
 issue_total: 134
-nearby: [{"id": "upfiperiod_007465", "title": "Video - Last lives.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007466", "title": "Video - Portraits of innocence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007467", "title": "Video - Suspicious minds.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007468", "title": "Private view - Battling for integrity.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007469", "title": "Video - The Alamo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007470", "title": "Video - Beneath the valley of the ultra vixens.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007471", "title": "Video - The big country.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007467", "title": "Video - Suspicious minds."}
-next: {"id": "upfiperiod_007469", "title": "Video - The Alamo."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Private view - Battling for integrity,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Private view - Battling for integrity.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Private view - Battling for integrity. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
+nearby: [{"id": "upfiperiod_007465", "title": "Video. Last lives.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007466", "title": "Video. Portraits of innocence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007467", "title": "Video. Suspicious minds.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007468", "title": "Private view. Battling for integrity.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007469", "title": "Video. The Alamo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007470", "title": "Video. Beneath the valley of the ultra vixens.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007471", "title": "Video. The big country.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007467", "title": "Video. Suspicious minds."}
+next: {"id": "upfiperiod_007469", "title": "Video. The Alamo."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Private view. Battling for integrity,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Private view. Battling for integrity.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Private view. Battling for integrity. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

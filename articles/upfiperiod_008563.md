@@ -26,9 +26,9 @@ issue_year: "2005"
 link_external: ""
 position: 15
 issue_total: 91
-nearby: [{"id": "upfiperiod_008560", "title": "Rushes - !Que Viva Mexico!", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008561", "title": "Rushes - Poetry and transgression: the films of Jaromil Jires.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008562", "title": "Rushes - Michelangelo Antonioni.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008563", "title": "Color me noir.", "pages": "pp. 12-16 (5 p)", "here": true}, {"id": "upfiperiod_008564", "title": "Interview - I'm all those guys.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008565", "title": "In the name of the father.", "pages": "pp. 18-21 (4 p)", "here": false}, {"id": "upfiperiod_008566", "title": "Interview - Under the skin.", "pages": "p. 21 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008562", "title": "Rushes - Michelangelo Antonioni."}
-next: {"id": "upfiperiod_008564", "title": "Interview - I'm all those guys."}
+nearby: [{"id": "upfiperiod_008560", "title": "Rushes. !Que Viva Mexico!", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008561", "title": "Rushes. Poetry and transgression: the films of Jaromil Jires.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008562", "title": "Rushes. Michelangelo Antonioni.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008563", "title": "Color me noir.", "pages": "pp. 12-16 (5 p)", "here": true}, {"id": "upfiperiod_008564", "title": "Interview. I'm all those guys.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008565", "title": "In the name of the father.", "pages": "pp. 18-21 (4 p)", "here": false}, {"id": "upfiperiod_008566", "title": "Interview. Under the skin.", "pages": "p. 21 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008562", "title": "Rushes. Michelangelo Antonioni."}
+next: {"id": "upfiperiod_008564", "title": "Interview. I'm all those guys."}
 citations: {"chicago": "Graham Fuller, “Color me noir,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 12–16.", "mla": "Fuller, Graham. “Color me noir.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 12–16.", "apa": "Fuller, G. (2005, June). Color me noir. <em>Sight and Sound</em>, <em>15</em>(6), 12–16."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

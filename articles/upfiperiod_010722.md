@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - The two faces of January."
-title_html: "Short takes - The two faces of January."
+title: "Short takes. The two faces of January."
+title_html: "Short takes. The two faces of January."
 permalink: "/articles/upfiperiod_010722.html"
 objectid: "upfiperiod_010722"
 article_identifier: "UPFI-TCC-PER-00158.041"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 41
 issue_total: 67
-nearby: [{"id": "upfiperiod_010719", "title": "Short takes - Canopy.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010720", "title": "Short takes - The overnighters.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010721", "title": "Short takes - Stop the pounding heart.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010722", "title": "Short takes - The two faces of January.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010723", "title": "Short takes - Wetlands.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010724", "title": "Short takes - The zero theorem.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010725", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010721", "title": "Short takes - Stop the pounding heart."}
-next: {"id": "upfiperiod_010723", "title": "Short takes - Wetlands."}
-citations: {"chicago": "Steven Mears, “Short takes - The two faces of January,” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 73.", "mla": "Mears, Steven. “Short takes - The two faces of January.” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 73.", "apa": "Mears, S. (2014, Sept-Oct). Short takes - The two faces of January. <em>Film Comment</em>, <em>50</em>(5), 73."}
+nearby: [{"id": "upfiperiod_010719", "title": "Short takes. Canopy.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010720", "title": "Short takes. The overnighters.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010721", "title": "Short takes. Stop the pounding heart.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010722", "title": "Short takes. The two faces of January.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010723", "title": "Short takes. Wetlands.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010724", "title": "Short takes. The zero theorem.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010725", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010721", "title": "Short takes. Stop the pounding heart."}
+next: {"id": "upfiperiod_010723", "title": "Short takes. Wetlands."}
+citations: {"chicago": "Steven Mears, “Short takes. The two faces of January,” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 73.", "mla": "Mears, Steven. “Short takes. The two faces of January.” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 73.", "apa": "Mears, S. (2014, Sept-Oct). Short takes. The two faces of January. <em>Film Comment</em>, <em>50</em>(5), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

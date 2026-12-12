@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Mimic."
-title_html: "Video tapevine - Mimic."
+title: "Video tapevine. Mimic."
+title_html: "Video tapevine. Mimic."
 permalink: "/articles/upfiperiod_011751.html"
 objectid: "upfiperiod_011751"
 article_identifier: "UPFI-TCC-PER-00163.010"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 10
 issue_total: 40
-nearby: [{"id": "upfiperiod_011748", "title": "Video tapevine - Dark prince: intimate tales of Marquis de Sade.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011749", "title": "Video tapevine - Downtown torpedoes.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011750", "title": "Video tapevine - Hybrid.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011751", "title": "Video tapevine - Mimic.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_011752", "title": "Video tapevine - The night stalker; the night strangler.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_011753", "title": "Video tapevine - The reincarnation of Golden Lotus.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_011754", "title": "Video tapevine - Scared to death.", "pages": "pp. 16-17 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011750", "title": "Video tapevine - Hybrid."}
-next: {"id": "upfiperiod_011752", "title": "Video tapevine - The night stalker; the night strangler."}
-citations: {"chicago": "Tim Lucas, “Video tapevine - Mimic,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 12–13.", "mla": "Lucas, Tim. “Video tapevine - Mimic.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 12–13.", "apa": "Lucas, T. (1998, July-Aug). Video tapevine - Mimic. <em>Video Watchdog</em>, <em>1</em>(46), 12–13."}
+nearby: [{"id": "upfiperiod_011748", "title": "Video tapevine. Dark prince: intimate tales of Marquis de Sade.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011749", "title": "Video tapevine. Downtown torpedoes.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011750", "title": "Video tapevine. Hybrid.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011751", "title": "Video tapevine. Mimic.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_011752", "title": "Video tapevine. The night stalker; the night strangler.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_011753", "title": "Video tapevine. The reincarnation of Golden Lotus.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_011754", "title": "Video tapevine. Scared to death.", "pages": "pp. 16-17 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011750", "title": "Video tapevine. Hybrid."}
+next: {"id": "upfiperiod_011752", "title": "Video tapevine. The night stalker; the night strangler."}
+citations: {"chicago": "Tim Lucas, “Video tapevine. Mimic,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 12–13.", "mla": "Lucas, Tim. “Video tapevine. Mimic.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 12–13.", "apa": "Lucas, T. (1998, July-Aug). Video tapevine. Mimic. <em>Video Watchdog</em>, <em>1</em>(46), 12–13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

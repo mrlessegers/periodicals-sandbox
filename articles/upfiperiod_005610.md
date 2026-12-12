@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Strange Love of Matha Ivers."
-title_html: "Video - The Strange Love of Matha Ivers."
+title: "Video. The Strange Love of Matha Ivers."
+title_html: "Video. The Strange Love of Matha Ivers."
 permalink: "/articles/upfiperiod_005610.html"
 objectid: "upfiperiod_005610"
 article_identifier: "UPFI-TCC-PER-00098.088"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 88
 issue_total: 147
-nearby: [{"id": "upfiperiod_005607", "title": "Video - Scanner Cop 2: Volkin's Revenge.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005608", "title": "Video - A Sense of Freedom.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005609", "title": "Video - Captives.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005610", "title": "Video - The Strange Love of Matha Ivers.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005611", "title": "Video - Stargate.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005612", "title": "Video - Shallow Grave.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005613", "title": "Video - Choose Me.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005609", "title": "Video - Captives."}
-next: {"id": "upfiperiod_005611", "title": "Video - Stargate."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Strange Love of Matha Ivers,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Strange Love of Matha Ivers.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - The Strange Love of Matha Ivers. <em>Sight and Sound</em>, <em>5</em>(8), 58."}
+nearby: [{"id": "upfiperiod_005607", "title": "Video. Scanner Cop 2: Volkin's Revenge.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005608", "title": "Video. A Sense of Freedom.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005609", "title": "Video. Captives.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005610", "title": "Video. The Strange Love of Matha Ivers.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005611", "title": "Video. Stargate.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005612", "title": "Video. Shallow Grave.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005613", "title": "Video. Choose Me.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005609", "title": "Video. Captives."}
+next: {"id": "upfiperiod_005611", "title": "Video. Stargate."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Strange Love of Matha Ivers,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Strange Love of Matha Ivers.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. The Strange Love of Matha Ivers. <em>Sight and Sound</em>, <em>5</em>(8), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

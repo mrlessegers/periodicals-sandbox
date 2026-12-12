@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Informed voices - Charles Heston."
-title_html: "Informed voices - Charles Heston."
+title: "Informed voices. Charles Heston."
+title_html: "Informed voices. Charles Heston."
 permalink: "/articles/upfiperiod_014673.html"
 objectid: "upfiperiod_014673"
 article_identifier: "UPFI-TCC-PER-00177.005"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 5
 issue_total: 37
-nearby: [{"id": "upfiperiod_014670", "title": "Editorial notes - Erratum.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014671", "title": "Snow White and the seven dwarfs: epic animation restored.", "pages": "pp. 26-31 (6 p)", "here": false}, {"id": "upfiperiod_014672", "title": "Ollie Johnston on Snow White and the seven dwarfs.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014673", "title": "Informed voices - Charles Heston.", "pages": "pp. 32-37 (6 p)", "here": true}, {"id": "upfiperiod_014674", "title": "Informed voices - Ralph Winters.", "pages": "pp. 38-42 (5 p)", "here": false}, {"id": "upfiperiod_014675", "title": "Informed voices - Steve Reeves.", "pages": "pp. 43-50 (8 p)", "here": false}, {"id": "upfiperiod_014676", "title": "The battle in space.", "pages": "pp. 51-55 (5 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014670", "title": "Editorial notes. Erratum.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014671", "title": "Snow White and the seven dwarfs: epic animation restored.", "pages": "pp. 26-31 (6 p)", "here": false}, {"id": "upfiperiod_014672", "title": "Ollie Johnston on Snow White and the seven dwarfs.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014673", "title": "Informed voices. Charles Heston.", "pages": "pp. 32-37 (6 p)", "here": true}, {"id": "upfiperiod_014674", "title": "Informed voices. Ralph Winters.", "pages": "pp. 38-42 (5 p)", "here": false}, {"id": "upfiperiod_014675", "title": "Informed voices. Steve Reeves.", "pages": "pp. 43-50 (8 p)", "here": false}, {"id": "upfiperiod_014676", "title": "The battle in space.", "pages": "pp. 51-55 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_014672", "title": "Ollie Johnston on Snow White and the seven dwarfs."}
-next: {"id": "upfiperiod_014674", "title": "Informed voices - Ralph Winters."}
-citations: {"chicago": "The Perfect Vision, “Informed voices - Charles Heston,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 32–37.", "mla": "The Perfect Vision. “Informed voices - Charles Heston.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 32–37.", "apa": "The Perfect Vision (1994, July). Informed voices - Charles Heston. <em>The Perfect Vision</em>, <em>6</em>(22), 32–37."}
+next: {"id": "upfiperiod_014674", "title": "Informed voices. Ralph Winters."}
+citations: {"chicago": "The Perfect Vision, “Informed voices. Charles Heston,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 32–37.", "mla": "The Perfect Vision. “Informed voices. Charles Heston.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 32–37.", "apa": "The Perfect Vision (1994, July). Informed voices. Charles Heston. <em>The Perfect Vision</em>, <em>6</em>(22), 32–37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

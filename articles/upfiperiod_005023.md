@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - On the run."
-title_html: "Editorial - On the run."
+title: "Editorial. On the run."
+title_html: "Editorial. On the run."
 permalink: "/articles/upfiperiod_005023.html"
 objectid: "upfiperiod_005023"
 article_identifier: "UPFI-TCC-PER-00093.001"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 109
-nearby: [{"id": "upfiperiod_005023", "title": "Editorial - On the run.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_005024", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005025", "title": "Vancouver Notes - Northern exposure.", "pages": "p. 5  (1 p)", "here": false}, {"id": "upfiperiod_005026", "title": "Oliver Stone: Why do I have to provoke?", "pages": "pp. 8-12 (5 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005023", "title": "Editorial. On the run.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_005024", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005025", "title": "Vancouver Notes - Northern exposure.", "pages": "p. 5  (1 p)", "here": false}, {"id": "upfiperiod_005026", "title": "Oliver Stone: Why do I have to provoke?", "pages": "pp. 8-12 (5 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_005024", "title": "The Business. "}
-citations: {"chicago": "Philip Dodd, “Editorial - On the run,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 3.", "mla": "Dodd, Philip. “Editorial - On the run.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 3.", "apa": "Dodd, P. (1994, Dec). Editorial - On the run. <em>Sight and Sound</em>, <em>4</em>(12), 3."}
+citations: {"chicago": "Philip Dodd, “Editorial. On the run,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 3.", "mla": "Dodd, Philip. “Editorial. On the run.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 3.", "apa": "Dodd, P. (1994, Dec). Editorial. On the run. <em>Sight and Sound</em>, <em>4</em>(12), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

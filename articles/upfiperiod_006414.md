@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Roald Dahl's Mathilda."
-title_html: "Reviews - <em>Roald Dahl's Mathilda</em>."
+title: "Reviews. Roald Dahl's Mathilda."
+title_html: "Reviews. <em>Roald Dahl's Mathilda</em>."
 permalink: "/articles/upfiperiod_006414.html"
 objectid: "upfiperiod_006414"
 article_identifier: "UPFI-TCC-PER-00105.022"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 22
 issue_total: 90
-nearby: [{"id": "upfiperiod_006411", "title": "Reviews - <em>The Last of the High Kings</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_006412", "title": "Reviews - <em>A Midsummer Night's Dream</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_006413", "title": "Reviews - <em>101 Dalmatians</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006414", "title": "Reviews - <em>Roald Dahl's Mathilda</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_006415", "title": "Reviews - <em>Robinson in Space</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006416", "title": "Reviews - <em>Shine</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_006417", "title": "Reviews - <em>Sleepers</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006413", "title": "Reviews - <em>101 Dalmatians</em>."}
-next: {"id": "upfiperiod_006415", "title": "Reviews - <em>Robinson in Space</em>."}
-citations: {"chicago": "Vicky Allan, “Reviews - <em>Roald Dahl's Mathilda</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 43.", "mla": "Allan, Vicky. “Reviews - <em>Roald Dahl's Mathilda</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 43.", "apa": "Allan, V. (1997, Jan). Reviews - Roald Dahl's Mathilda. <em>Sight and Sound</em>, <em>7</em>(1), 43."}
+nearby: [{"id": "upfiperiod_006411", "title": "Reviews. <em>The Last of the High Kings</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_006412", "title": "Reviews. <em>A Midsummer Night's Dream</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_006413", "title": "Reviews. <em>101 Dalmatians</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006414", "title": "Reviews. <em>Roald Dahl's Mathilda</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_006415", "title": "Reviews. <em>Robinson in Space</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006416", "title": "Reviews. <em>Shine</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_006417", "title": "Reviews. <em>Sleepers</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006413", "title": "Reviews. <em>101 Dalmatians</em>."}
+next: {"id": "upfiperiod_006415", "title": "Reviews. <em>Robinson in Space</em>."}
+citations: {"chicago": "Vicky Allan, “Reviews. <em>Roald Dahl's Mathilda</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 43.", "mla": "Allan, Vicky. “Reviews. <em>Roald Dahl's Mathilda</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 43.", "apa": "Allan, V. (1997, Jan). Reviews. Roald Dahl's Mathilda. <em>Sight and Sound</em>, <em>7</em>(1), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Site specifics - Due credit."
-title_html: "Opening shots - Site specifics - Due credit."
+title: "Opening shots. Site specifics - Due credit."
+title_html: "Opening shots. Site specifics - Due credit."
 permalink: "/articles/upfiperiod_009944.html"
 objectid: "upfiperiod_009944"
 article_identifier: "UPFI-TCC-PER-00149.011"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 11
 issue_total: 66
-nearby: [{"id": "upfiperiod_009941", "title": "Opening shots - Alex Cox's 10,000 ways to die - Give the drummer some.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009942", "title": "Opening shots - The last 10 films I've seen: Abel Ferrara.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009943", "title": "Opening shots - Exquisite corpse.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009944", "title": "Opening shots - Site specifics - Due credit.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_009945", "title": "Opening shots - The last 10 films I've seen: Mia Hansen-Love.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009946", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009947", "title": "Fade out - Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. ", "pages": "pp. 14-15 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009943", "title": "Opening shots - Exquisite corpse."}
-next: {"id": "upfiperiod_009945", "title": "Opening shots - The last 10 films I've seen: Mia Hansen-Love."}
-citations: {"chicago": "Jesse P. Finnegan, “Opening shots - Site specifics - Due credit,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 10.", "mla": "Finnegan, Jesse P.. “Opening shots - Site specifics - Due credit.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 10.", "apa": "Finnegan, J. P. (2011, Nov-Dec). Opening shots - Site specifics - Due credit. <em>Film Comment</em>, <em>47</em>(6), 10."}
+nearby: [{"id": "upfiperiod_009941", "title": "Opening shots. Alex Cox's 10,000 ways to die - Give the drummer some.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009942", "title": "Opening shots. The last 10 films I've seen: Abel Ferrara.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009943", "title": "Opening shots. Exquisite corpse.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009944", "title": "Opening shots. Site specifics - Due credit.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_009945", "title": "Opening shots. The last 10 films I've seen: Mia Hansen-Love.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009946", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009947", "title": "Fade out. Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. ", "pages": "pp. 14-15 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009943", "title": "Opening shots. Exquisite corpse."}
+next: {"id": "upfiperiod_009945", "title": "Opening shots. The last 10 films I've seen: Mia Hansen-Love."}
+citations: {"chicago": "Jesse P. Finnegan, “Opening shots. Site specifics - Due credit,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 10.", "mla": "Finnegan, Jesse P.. “Opening shots. Site specifics - Due credit.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 10.", "apa": "Finnegan, J. P. (2011, Nov-Dec). Opening shots. Site specifics - Due credit. <em>Film Comment</em>, <em>47</em>(6), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

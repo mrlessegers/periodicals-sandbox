@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - True Romance."
-title_html: "Video - True Romance."
+title: "Video. True Romance."
+title_html: "Video. True Romance."
 permalink: "/articles/upfiperiod_005177.html"
 objectid: "upfiperiod_005177"
 article_identifier: "UPFI-TCC-PER-00094.045"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 45
 issue_total: 93
-nearby: [{"id": "upfiperiod_005174", "title": "Video - Raging Bull.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005175", "title": "Video - The Blue Kite (Lan Fengzheng).", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005176", "title": "Video - Intersection.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005177", "title": "Video - True Romance.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_005178", "title": "Video - Naked in New York.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005179", "title": "Video - The Hidden Fortress (Kakushi Toride no San-Akunin).", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005180", "title": "Video - Go Fish.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005176", "title": "Video - Intersection."}
-next: {"id": "upfiperiod_005178", "title": "Video - Naked in New York."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - True Romance,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 67.", "mla": "Kermode, Mark, and Peter Dean. “Video - True Romance.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 67.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - True Romance. <em>Sight and Sound</em>, <em>5</em>(1), 67."}
+nearby: [{"id": "upfiperiod_005174", "title": "Video. Raging Bull.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005175", "title": "Video. The Blue Kite (Lan Fengzheng).", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005176", "title": "Video. Intersection.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005177", "title": "Video. True Romance.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_005178", "title": "Video. Naked in New York.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005179", "title": "Video. The Hidden Fortress (Kakushi Toride no San-Akunin).", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005180", "title": "Video. Go Fish.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005176", "title": "Video. Intersection."}
+next: {"id": "upfiperiod_005178", "title": "Video. Naked in New York."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. True Romance,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 67.", "mla": "Kermode, Mark, and Peter Dean. “Video. True Romance.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 67.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. True Romance. <em>Sight and Sound</em>, <em>5</em>(1), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

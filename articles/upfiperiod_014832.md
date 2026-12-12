@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - American picture places: the architecture of fantasy."
-title_html: "Cinema sourcebook - American picture places: the architecture of fantasy."
+title: "Cinema sourcebook. American picture places: the architecture of fantasy."
+title_html: "Cinema sourcebook. American picture places: the architecture of fantasy."
 permalink: "/articles/upfiperiod_014832.html"
 objectid: "upfiperiod_014832"
 article_identifier: "UPFI-TCC-PER-00185.002"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 2
 issue_total: 15
-nearby: [{"id": "upfiperiod_014831", "title": "Cinema sourcebook - A separate cinema: fifty years of black cast posters.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014832", "title": "Cinema sourcebook - American picture places: the architecture of fantasy.", "pages": "pp. 12 & 14 (2 p)", "here": true}, {"id": "upfiperiod_014833", "title": "Videoscan - Quicksand.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014834", "title": "Videoscan - The adventures of Dr. Fu Manchu.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_014835", "title": "Videoscan - Mars needs women..", "pages": "pp. 20 & 30 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014831", "title": "Cinema sourcebook - A separate cinema: fifty years of black cast posters."}
-next: {"id": "upfiperiod_014833", "title": "Videoscan - Quicksand."}
-citations: {"chicago": "David J. Hogan, “Cinema sourcebook - American picture places: the architecture of fantasy,” <em>Filmfax</em> no. 38 (Apr-May 1993): 12 & 14.", "mla": "Hogan, David J.. “Cinema sourcebook - American picture places: the architecture of fantasy.” <em>Filmfax</em>, no. 38, Apr-May 1993, p. 12 & 14.", "apa": "Hogan, D. J. (1993, Apr-May). Cinema sourcebook - American picture places: the architecture of fantasy. <em>Filmfax</em>(38), 12 & 14."}
+nearby: [{"id": "upfiperiod_014831", "title": "Cinema sourcebook. A separate cinema: fifty years of black cast posters.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014832", "title": "Cinema sourcebook. American picture places: the architecture of fantasy.", "pages": "pp. 12 & 14 (2 p)", "here": true}, {"id": "upfiperiod_014833", "title": "Videoscan. Quicksand.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014834", "title": "Videoscan. The adventures of Dr. Fu Manchu.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_014835", "title": "Videoscan. Mars needs women..", "pages": "pp. 20 & 30 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014831", "title": "Cinema sourcebook. A separate cinema: fifty years of black cast posters."}
+next: {"id": "upfiperiod_014833", "title": "Videoscan. Quicksand."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook. American picture places: the architecture of fantasy,” <em>Filmfax</em> no. 38 (Apr-May 1993): 12 & 14.", "mla": "Hogan, David J.. “Cinema sourcebook. American picture places: the architecture of fantasy.” <em>Filmfax</em>, no. 38, Apr-May 1993, p. 12 & 14.", "apa": "Hogan, D. J. (1993, Apr-May). Cinema sourcebook. American picture places: the architecture of fantasy. <em>Filmfax</em>(38), 12 & 14."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

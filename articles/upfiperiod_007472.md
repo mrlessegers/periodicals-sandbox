@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The divorce of lady X."
-title_html: "Video - The divorce of lady X."
+title: "Video. The divorce of lady X."
+title_html: "Video. The divorce of lady X."
 permalink: "/articles/upfiperiod_007472.html"
 objectid: "upfiperiod_007472"
 article_identifier: "UPFI-TCC-PER-00114.109"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 109
 issue_total: 134
-nearby: [{"id": "upfiperiod_007469", "title": "Video - The Alamo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007470", "title": "Video - Beneath the valley of the ultra vixens.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007471", "title": "Video - The big country.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007472", "title": "Video - The divorce of lady X.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007473", "title": "Video - DragonHeart.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007474", "title": "Video - Eraser.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007475", "title": "Video - From the pole to the equator/dal polo all'equatore.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007471", "title": "Video - The big country."}
-next: {"id": "upfiperiod_007473", "title": "Video - DragonHeart."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The divorce of lady X,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The divorce of lady X.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - The divorce of lady X. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
+nearby: [{"id": "upfiperiod_007469", "title": "Video. The Alamo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007470", "title": "Video. Beneath the valley of the ultra vixens.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007471", "title": "Video. The big country.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007472", "title": "Video. The divorce of lady X.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007473", "title": "Video. DragonHeart.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007474", "title": "Video. Eraser.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007475", "title": "Video. From the pole to the equator/dal polo all'equatore.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007471", "title": "Video. The big country."}
+next: {"id": "upfiperiod_007473", "title": "Video. DragonHeart."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The divorce of lady X,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The divorce of lady X.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. The divorce of lady X. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

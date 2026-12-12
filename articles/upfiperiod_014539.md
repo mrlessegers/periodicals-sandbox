@@ -26,8 +26,8 @@ issue_year: "1993"
 link_external: ""
 position: 2
 issue_total: 51
-nearby: [{"id": "upfiperiod_014538", "title": "Editorial notes - The black cover and vampires.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014539", "title": "About town big screen theme rides.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_014540", "title": "The color of gray - revisited.", "pages": "pp. 8 & 10 (2 p)", "here": false}, {"id": "upfiperiod_014541", "title": "John Landis responds to Ludmila Tcherina and then some...", "pages": "pp. 22-24 (3 p)", "here": false}, {"id": "upfiperiod_014542", "title": "Film technology - Home theater and its double collecting orignal movies - the reel thing.", "pages": "pp. 26-36 (11 p)", "here": false}]
-prev: {"id": "upfiperiod_014538", "title": "Editorial notes - The black cover and vampires."}
+nearby: [{"id": "upfiperiod_014538", "title": "Editorial notes. The black cover and vampires.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014539", "title": "About town big screen theme rides.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_014540", "title": "The color of gray - revisited.", "pages": "pp. 8 & 10 (2 p)", "here": false}, {"id": "upfiperiod_014541", "title": "John Landis responds to Ludmila Tcherina and then some...", "pages": "pp. 22-24 (3 p)", "here": false}, {"id": "upfiperiod_014542", "title": "Film technology. Home theater and its double collecting orignal movies - the reel thing.", "pages": "pp. 26-36 (11 p)", "here": false}]
+prev: {"id": "upfiperiod_014538", "title": "Editorial notes. The black cover and vampires."}
 next: {"id": "upfiperiod_014540", "title": "The color of gray - revisited."}
 citations: {"chicago": "Neil A. Gader, “About town big screen theme rides,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 6.", "mla": "Gader, Neil A.. “About town big screen theme rides.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, p. 6.", "apa": "Gader, N. A. (1993, Fall). About town big screen theme rides. <em>The Perfect Vision</em>, <em>5</em>(19), 6."}
 location: "Teddy Co Periodical Collection Section"

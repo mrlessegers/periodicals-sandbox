@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pee-wee's big adventure."
-title_html: "Video - Pee-wee's big adventure."
+title: "Video. Pee-wee's big adventure."
+title_html: "Video. Pee-wee's big adventure."
 permalink: "/articles/upfiperiod_007358.html"
 objectid: "upfiperiod_007358"
 article_identifier: "UPFI-TCC-PER-00113.089"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 89
 issue_total: 93
-nearby: [{"id": "upfiperiod_007355", "title": "Video - Nina takes a lover.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007356", "title": "Video - One, two, three.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007357", "title": "Video - Pale rider.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007358", "title": "Video - Pee-wee's big adventure.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007359", "title": "Video - They shoot horses, don't they?", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007360", "title": "Video - Twister.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007361", "title": "Video - Naked killer 2.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007357", "title": "Video - Pale rider."}
-next: {"id": "upfiperiod_007359", "title": "Video - They shoot horses, don't they?"}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Pee-wee's big adventure,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Pee-wee's big adventure.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video - Pee-wee's big adventure. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
+nearby: [{"id": "upfiperiod_007355", "title": "Video. Nina takes a lover.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007356", "title": "Video. One, two, three.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007357", "title": "Video. Pale rider.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007358", "title": "Video. Pee-wee's big adventure.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007359", "title": "Video. They shoot horses, don't they?", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007360", "title": "Video. Twister.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007361", "title": "Video. Naked killer 2.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007357", "title": "Video. Pale rider."}
+next: {"id": "upfiperiod_007359", "title": "Video. They shoot horses, don't they?"}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Pee-wee's big adventure,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Pee-wee's big adventure.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video. Pee-wee's big adventure. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 54
 issue_total: 59
-nearby: [{"id": "upfiperiod_001252", "title": "<em>Armadgeddon</em>.", "pages": "p. 119 (1 p)", "here": false}, {"id": "upfiperiod_001253", "title": "Art House - Magic Kingdom.", "pages": "p. 120 (1 p)", "here": false}, {"id": "upfiperiod_001254", "title": "<em>Insomia</em>.", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_001255", "title": "Revivals - Picnic at Hanging Rock.", "pages": "p. 121 (1 p)", "here": true}, {"id": "upfiperiod_001256", "title": "The Watcher - Sc-Fi TV -- Boom or Bust?", "pages": "p. 122 (1 p)", "here": false}, {"id": "upfiperiod_001257", "title": "<em>Gargantua</em>", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_001258", "title": "<em>Nick Fury</em>", "pages": "p. 123 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001252", "title": "<em>Armadgeddon</em>.", "pages": "p. 119 (1 p)", "here": false}, {"id": "upfiperiod_001253", "title": "Art House. Magic Kingdom.", "pages": "p. 120 (1 p)", "here": false}, {"id": "upfiperiod_001254", "title": "<em>Insomia</em>.", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_001255", "title": "Revivals - Picnic at Hanging Rock.", "pages": "p. 121 (1 p)", "here": true}, {"id": "upfiperiod_001256", "title": "The Watcher. Sc-Fi TV -- Boom or Bust?", "pages": "p. 122 (1 p)", "here": false}, {"id": "upfiperiod_001257", "title": "<em>Gargantua</em>", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_001258", "title": "<em>Nick Fury</em>", "pages": "p. 123 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001254", "title": "<em>Insomia</em>."}
-next: {"id": "upfiperiod_001256", "title": "The Watcher - Sc-Fi TV -- Boom or Bust?"}
+next: {"id": "upfiperiod_001256", "title": "The Watcher. Sc-Fi TV -- Boom or Bust?"}
 citations: {"chicago": "Steve Biodrowski, “Revivals - Picnic at Hanging Rock,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 121.", "mla": "Biodrowski, Steve. “Revivals - Picnic at Hanging Rock.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 121.", "apa": "Biodrowski, S. (1998, Oct). Revivals - Picnic at Hanging Rock. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 121."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

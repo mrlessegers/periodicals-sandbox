@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - La frontera."
-title_html: "Video - La frontera."
+title: "Video. La frontera."
+title_html: "Video. La frontera."
 permalink: "/articles/upfiperiod_005647.html"
 objectid: "upfiperiod_005647"
 article_identifier: "UPFI-TCC-PER-00098.125"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 125
 issue_total: 147
-nearby: [{"id": "upfiperiod_005644", "title": "Video - Flashpoint.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005645", "title": "Video - Forbidden Planet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005646", "title": "Video - 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk....", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005647", "title": "Video - La frontera.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005648", "title": "Video - Giant.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005649", "title": "Video - Heaven & Earth.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005650", "title": "Video - The Hidden Sun Demon.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005646", "title": "Video - 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk...."}
-next: {"id": "upfiperiod_005648", "title": "Video - Giant."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - La frontera,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - La frontera.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - La frontera. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
+nearby: [{"id": "upfiperiod_005644", "title": "Video. Flashpoint.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005645", "title": "Video. Forbidden Planet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005646", "title": "Video. 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk....", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005647", "title": "Video. La frontera.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005648", "title": "Video. Giant.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005649", "title": "Video. Heaven & Earth.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005650", "title": "Video. The Hidden Sun Demon.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005646", "title": "Video. 4 Shorts by Herzog: How much Wood WOuld a Woodchunk Chunk...."}
+next: {"id": "upfiperiod_005648", "title": "Video. Giant."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. La frontera,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. La frontera.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. La frontera. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

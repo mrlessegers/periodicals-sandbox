@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Screenings - The road."
-title_html: "Screenings - The road."
+title: "Screenings. The road."
+title_html: "Screenings. The road."
 permalink: "/articles/upfiperiod_009900.html"
 objectid: "upfiperiod_009900"
 article_identifier: "UPFI-TCC-PER-00148.039"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 39
 issue_total: 71
-nearby: [{"id": "upfiperiod_009897", "title": "Screenings - A single man.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_009898", "title": "Screenings - Bad lieutenant: port of call new orleans.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009899", "title": "Screenings - Broken embraces.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009900", "title": "Screenings - The road.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_009901", "title": "Screenings - Act of God.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009902", "title": "Screenings - Brothers.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009903", "title": "Screenings - Mammoth.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009899", "title": "Screenings - Broken embraces."}
-next: {"id": "upfiperiod_009901", "title": "Screenings - Act of God."}
-citations: {"chicago": "Jose Teodoro, “Screenings - The road,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 71.", "mla": "Teodoro, Jose. “Screenings - The road.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 71.", "apa": "Teodoro, J. (2009, Nov-Dec). Screenings - The road. <em>Film Comment</em>, <em>45</em>(6), 71."}
+nearby: [{"id": "upfiperiod_009897", "title": "Screenings. A single man.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_009898", "title": "Screenings. Bad lieutenant: port of call new orleans.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009899", "title": "Screenings. Broken embraces.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009900", "title": "Screenings. The road.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_009901", "title": "Screenings. Act of God.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009902", "title": "Screenings. Brothers.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009903", "title": "Screenings. Mammoth.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009899", "title": "Screenings. Broken embraces."}
+next: {"id": "upfiperiod_009901", "title": "Screenings. Act of God."}
+citations: {"chicago": "Jose Teodoro, “Screenings. The road,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 71.", "mla": "Teodoro, Jose. “Screenings. The road.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 71.", "apa": "Teodoro, J. (2009, Nov-Dec). Screenings. The road. <em>Film Comment</em>, <em>45</em>(6), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

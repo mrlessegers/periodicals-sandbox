@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Anime watchdog - Ranma 1/2 tv series volume 1."
-title_html: "Anime watchdog - Ranma 1/2 tv series volume 1."
+title: "Anime watchdog. Ranma 1/2 tv series volume 1."
+title_html: "Anime watchdog. Ranma 1/2 tv series volume 1."
 permalink: "/articles/upfiperiod_011715.html"
 objectid: "upfiperiod_011715"
 article_identifier: "UPFI-TCC-PER-00162.025"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 25
 issue_total: 51
-nearby: [{"id": "upfiperiod_011712", "title": "Video tapevine - Three cases of murder.", "pages": "pp. 21-22 (2 p)", "here": false}, {"id": "upfiperiod_011713", "title": "Video tapevine - What price survival? (aka one armed swordsman '94).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_011714", "title": "Video tapevine - The white spider.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_011715", "title": "Anime watchdog - Ranma 1/2 tv series volume 1.", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_011716", "title": "Anime watchdog - Zenki the demon prince volume 1.", "pages": "pp. 25-26 (2 p)", "here": false}, {"id": "upfiperiod_011717", "title": "Anime watchdog - The secret of blue water (Nadia-the adventure begins).", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_011718", "title": "Anime watchdog - Metal fighter Miku volume 1.", "pages": "p. 27 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011714", "title": "Video tapevine - The white spider."}
-next: {"id": "upfiperiod_011716", "title": "Anime watchdog - Zenki the demon prince volume 1."}
-citations: {"chicago": "Greg Barr, “Anime watchdog - Ranma 1/2 tv series volume 1,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 24–25.", "mla": "Barr, Greg. “Anime watchdog - Ranma 1/2 tv series volume 1.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 24–25.", "apa": "Barr, G. (1996, Mar-Apr). Anime watchdog - Ranma 1/2 tv series volume 1. <em>Video Watchdog</em>, <em>1</em>(32), 24–25."}
+nearby: [{"id": "upfiperiod_011712", "title": "Video tapevine. Three cases of murder.", "pages": "pp. 21-22 (2 p)", "here": false}, {"id": "upfiperiod_011713", "title": "Video tapevine. What price survival? (aka one armed swordsman '94).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_011714", "title": "Video tapevine. The white spider.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_011715", "title": "Anime watchdog. Ranma 1/2 tv series volume 1.", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_011716", "title": "Anime watchdog. Zenki the demon prince volume 1.", "pages": "pp. 25-26 (2 p)", "here": false}, {"id": "upfiperiod_011717", "title": "Anime watchdog. The secret of blue water (Nadia-the adventure begins).", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_011718", "title": "Anime watchdog. Metal fighter Miku volume 1.", "pages": "p. 27 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011714", "title": "Video tapevine. The white spider."}
+next: {"id": "upfiperiod_011716", "title": "Anime watchdog. Zenki the demon prince volume 1."}
+citations: {"chicago": "Greg Barr, “Anime watchdog. Ranma 1/2 tv series volume 1,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 24–25.", "mla": "Barr, Greg. “Anime watchdog. Ranma 1/2 tv series volume 1.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 24–25.", "apa": "Barr, G. (1996, Mar-Apr). Anime watchdog. Ranma 1/2 tv series volume 1. <em>Video Watchdog</em>, <em>1</em>(32), 24–25."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

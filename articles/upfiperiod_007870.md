@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - This is the sea."
-title_html: "Reviews - This is the sea."
+title: "Reviews. This is the sea."
+title_html: "Reviews. This is the sea."
 permalink: "/articles/upfiperiod_007870.html"
 objectid: "upfiperiod_007870"
 article_identifier: "UPFI-TCC-PER-00118.056"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 56
 issue_total: 119
-nearby: [{"id": "upfiperiod_007867", "title": "Reviews - Midnight in the garden of good and evil.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007868", "title": "Reviews - Mrs Dalloway.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007869", "title": "Reviews - Paws.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007870", "title": "Reviews - This is the sea.", "pages": "pp. 55-56 (1 p)", "here": true}, {"id": "upfiperiod_007871", "title": "Reviews - The ugly.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007872", "title": "Reviews - Wag the dog.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007873", "title": "Video - Tom Tunney discovers the pleasures of reunions.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007869", "title": "Reviews - Paws."}
-next: {"id": "upfiperiod_007871", "title": "Reviews - The ugly."}
-citations: {"chicago": "Liese Spencer, “Reviews - This is the sea,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 55–56.", "mla": "Spencer, Liese. “Reviews - This is the sea.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 55–56.", "apa": "Spencer, L. (1998, Mar). Reviews - This is the sea. <em>Sight and Sound</em>, <em>8</em>(3), 55–56."}
+nearby: [{"id": "upfiperiod_007867", "title": "Reviews. Midnight in the garden of good and evil.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007868", "title": "Reviews. Mrs Dalloway.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007869", "title": "Reviews. Paws.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007870", "title": "Reviews. This is the sea.", "pages": "pp. 55-56 (1 p)", "here": true}, {"id": "upfiperiod_007871", "title": "Reviews. The ugly.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007872", "title": "Reviews. Wag the dog.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007873", "title": "Video. Tom Tunney discovers the pleasures of reunions.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007869", "title": "Reviews. Paws."}
+next: {"id": "upfiperiod_007871", "title": "Reviews. The ugly."}
+citations: {"chicago": "Liese Spencer, “Reviews. This is the sea,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 55–56.", "mla": "Spencer, Liese. “Reviews. This is the sea.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 55–56.", "apa": "Spencer, L. (1998, Mar). Reviews. This is the sea. <em>Sight and Sound</em>, <em>8</em>(3), 55–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

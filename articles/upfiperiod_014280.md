@@ -26,9 +26,9 @@ issue_year: "1984"
 link_external: ""
 position: 29
 issue_total: 31
-nearby: [{"id": "upfiperiod_014277", "title": "Appliance Make-up & Cinematography for <em>Why Me?</em>", "pages": "pp. 81-88 (8 p)", "here": false}, {"id": "upfiperiod_014278", "title": "Time Code for a Concert Film", "pages": "pp. 89-94 (6 p)", "here": false}, {"id": "upfiperiod_014279", "title": "3-D Cinematography Techniques", "pages": "pp. 95-102 (8 p)", "here": false}, {"id": "upfiperiod_014280", "title": "Image Enhancement", "pages": "pp. 105-117 (13 p)", "here": true}, {"id": "upfiperiod_014281", "title": "In Memoriam - Frank Ganahl (Kit) Carson", "pages": "p. 126 (1 p)", "here": false}, {"id": "upfiperiod_014282", "title": "Personal Favorite - <em>Johnny Belinda</em>.", "pages": "p. 128 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014277", "title": "Appliance Make-up & Cinematography for <em>Why Me?</em>", "pages": "pp. 81-88 (8 p)", "here": false}, {"id": "upfiperiod_014278", "title": "Time Code for a Concert Film", "pages": "pp. 89-94 (6 p)", "here": false}, {"id": "upfiperiod_014279", "title": "3-D Cinematography Techniques", "pages": "pp. 95-102 (8 p)", "here": false}, {"id": "upfiperiod_014280", "title": "Image Enhancement", "pages": "pp. 105-117 (13 p)", "here": true}, {"id": "upfiperiod_014281", "title": "In Memoriam. Frank Ganahl (Kit) Carson", "pages": "p. 126 (1 p)", "here": false}, {"id": "upfiperiod_014282", "title": "Personal Favorite. <em>Johnny Belinda</em>.", "pages": "p. 128 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014279", "title": "3-D Cinematography Techniques"}
-next: {"id": "upfiperiod_014281", "title": "In Memoriam - Frank Ganahl (Kit) Carson"}
+next: {"id": "upfiperiod_014281", "title": "In Memoriam. Frank Ganahl (Kit) Carson"}
 citations: {"chicago": "Jim Gillie and Bob Fisher, “Image Enhancement,” <em>American Cinematographer</em> 65, no. 9 (Oct 1984): 105–117.", "mla": "Gillie, Jim, and Bob Fisher. “Image Enhancement.” <em>American Cinematographer</em>, vol. 65, no. 9, Oct 1984, pp. 105–117.", "apa": "Gillie, J. & Fisher, B. (1984, Oct). Image Enhancement. <em>American Cinematographer</em>, <em>65</em>(9), 105–117."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

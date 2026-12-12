@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Fencing Master (El maestro de esgrima)."
-title_html: "Video - <em>The Fencing Master (El maestro de esgrima)</em>."
+title: "Video. The Fencing Master (El maestro de esgrima)."
+title_html: "Video. <em>The Fencing Master (El maestro de esgrima)</em>."
 permalink: "/articles/upfiperiod_004289.html"
 objectid: "upfiperiod_004289"
 article_identifier: "UPFI-TCC-PER-00086.082"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 82
 issue_total: 116
-nearby: [{"id": "upfiperiod_004286", "title": "Video - <em>Driving Miss Daisy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004287", "title": "Video - <em>Eigth O'Clock Walk</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004288", "title": "Video - <em>Elenya</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004289", "title": "Video - <em>The Fencing Master (El maestro de esgrima)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004290", "title": "Video - <em>Five Dolls for an August Moon (Cinque bambole per la luna d'agosto)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004291", "title": "Video - <em>Flavia the Heretic (aka Rebel Nun, Flavia Priestess of Violence,Flavia la Monaca Musulmana)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004292", "title": "Video - <em>La Grande Illusion</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004288", "title": "Video - <em>Elenya</em>."}
-next: {"id": "upfiperiod_004290", "title": "Video - <em>Five Dolls for an August Moon (Cinque bambole per la luna d'agosto)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Fencing Master (El maestro de esgrima)</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Fencing Master (El maestro de esgrima)</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - The Fencing Master (El maestro de esgrima). <em>Sight and Sound</em>, <em>4</em>(3), 62."}
+nearby: [{"id": "upfiperiod_004286", "title": "Video. <em>Driving Miss Daisy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004287", "title": "Video. <em>Eigth O'Clock Walk</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004288", "title": "Video. <em>Elenya</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004289", "title": "Video. <em>The Fencing Master (El maestro de esgrima)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004290", "title": "Video. <em>Five Dolls for an August Moon (Cinque bambole per la luna d'agosto)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004291", "title": "Video. <em>Flavia the Heretic (aka Rebel Nun, Flavia Priestess of Violence,Flavia la Monaca Musulmana)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004292", "title": "Video. <em>La Grande Illusion</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004288", "title": "Video. <em>Elenya</em>."}
+next: {"id": "upfiperiod_004290", "title": "Video. <em>Five Dolls for an August Moon (Cinque bambole per la luna d'agosto)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Fencing Master (El maestro de esgrima)</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Fencing Master (El maestro de esgrima)</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. The Fencing Master (El maestro de esgrima). <em>Sight and Sound</em>, <em>4</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

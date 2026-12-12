@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - Border Post."
-title_html: "Balkan Films of Note - Border Post."
+title: "Balkan Films of Note. Border Post."
+title_html: "Balkan Films of Note. Border Post."
 permalink: "/articles/upfiperiod_002499.html"
 objectid: "upfiperiod_002499"
 article_identifier: "UPFI-TCC-PER-00064.025"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 25
 issue_total: 56
-nearby: [{"id": "upfiperiod_002496", "title": "Balkan Films of Note - A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note - Grbavica.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note - 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note - Border Post.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note - Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": false}, {"id": "upfiperiod_002502", "title": "Film Reviews - Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002498", "title": "Balkan Films of Note - 12:08, East Bucharest."}
-next: {"id": "upfiperiod_002500", "title": "Balkan Films of Note - Das Fraulen."}
-citations: {"chicago": "Pavle Levi, “Balkan Films of Note - Border Post,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 63.", "mla": "Levi, Pavle. “Balkan Films of Note - Border Post.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 63.", "apa": "Levi, P. (2007, Summer). Balkan Films of Note - Border Post. <em>Cineaste</em>, <em>32</em>(3), 63."}
+nearby: [{"id": "upfiperiod_002496", "title": "Balkan Films of Note. A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note. Grbavica.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note. 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note. Border Post.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note. Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": false}, {"id": "upfiperiod_002502", "title": "Film Reviews. Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002498", "title": "Balkan Films of Note. 12:08, East Bucharest."}
+next: {"id": "upfiperiod_002500", "title": "Balkan Films of Note. Das Fraulen."}
+citations: {"chicago": "Pavle Levi, “Balkan Films of Note. Border Post,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 63.", "mla": "Levi, Pavle. “Balkan Films of Note. Border Post.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 63.", "apa": "Levi, P. (2007, Summer). Balkan Films of Note. Border Post. <em>Cineaste</em>, <em>32</em>(3), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

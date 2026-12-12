@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - My Girl."
-title_html: "Video - <em>My Girl</em>."
+title: "Video. My Girl."
+title_html: "Video. <em>My Girl</em>."
 permalink: "/articles/upfiperiod_003210.html"
 objectid: "upfiperiod_003210"
 article_identifier: "UPFI-TCC-PER-00078.060"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 60
 issue_total: 145
-nearby: [{"id": "upfiperiod_003207", "title": "Video - <em>The Butcher's Wife</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003208", "title": "Video - <em>Dead Again</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003209", "title": "Video - <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003210", "title": "Video - <em>My Girl</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003211", "title": "Video - <em>Naked Lunch</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003212", "title": "Video - <em>Once Upon a Crime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003213", "title": "Video - <em>Shining Through</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003209", "title": "Video - <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>."}
-next: {"id": "upfiperiod_003211", "title": "Video - <em>Naked Lunch</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>My Girl</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66.", "mla": "Kermode, Mark. “Video - <em>My Girl</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 66.", "apa": "Kermode, M. (1992, Sept). Video - My Girl. <em>Sight and Sound</em>, <em>2</em>(5), 66."}
+nearby: [{"id": "upfiperiod_003207", "title": "Video. <em>The Butcher's Wife</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003208", "title": "Video. <em>Dead Again</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003209", "title": "Video. <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003210", "title": "Video. <em>My Girl</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003211", "title": "Video. <em>Naked Lunch</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003212", "title": "Video. <em>Once Upon a Crime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003213", "title": "Video. <em>Shining Through</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003209", "title": "Video. <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>."}
+next: {"id": "upfiperiod_003211", "title": "Video. <em>Naked Lunch</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>My Girl</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66.", "mla": "Kermode, Mark. “Video. <em>My Girl</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 66.", "apa": "Kermode, M. (1992, Sept). Video. My Girl. <em>Sight and Sound</em>, <em>2</em>(5), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - I confess."
-title_html: "Video - I confess."
+title: "Video. I confess."
+title_html: "Video. I confess."
 permalink: "/articles/upfiperiod_007480.html"
 objectid: "upfiperiod_007480"
 article_identifier: "UPFI-TCC-PER-00114.117"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 117
 issue_total: 134
-nearby: [{"id": "upfiperiod_007477", "title": "Video - The glimmer man.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007478", "title": "Video - The godfather.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007479", "title": "Video - How the west was won.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007480", "title": "Video - I confess.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007481", "title": "Video - The Kentuckian.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007482", "title": "Video - Mars Attack!", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007483", "title": "Video - The merchant of the four seasons/der handler der vier Jahreszeiten.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007479", "title": "Video - How the west was won."}
-next: {"id": "upfiperiod_007481", "title": "Video - The Kentuckian."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - I confess,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - I confess.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - I confess. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
+nearby: [{"id": "upfiperiod_007477", "title": "Video. The glimmer man.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007478", "title": "Video. The godfather.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007479", "title": "Video. How the west was won.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007480", "title": "Video. I confess.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007481", "title": "Video. The Kentuckian.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007482", "title": "Video. Mars Attack!", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007483", "title": "Video. The merchant of the four seasons/der handler der vier Jahreszeiten.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007479", "title": "Video. How the west was won."}
+next: {"id": "upfiperiod_007481", "title": "Video. The Kentuckian."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. I confess,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. I confess.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. I confess. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

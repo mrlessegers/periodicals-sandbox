@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - Three monitors and a mod."
-title_html: "Hardware reviews - Three monitors and a mod."
+title: "Hardware reviews. Three monitors and a mod."
+title_html: "Hardware reviews. Three monitors and a mod."
 permalink: "/articles/upfiperiod_014469.html"
 objectid: "upfiperiod_014469"
 article_identifier: "UPFI-TCC-PER-00172.014"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 14
 issue_total: 51
-nearby: [{"id": "upfiperiod_014466", "title": "The mac directive.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_014467", "title": "Hardware reviews - Hitachi's 31KX2B monitor.", "pages": "pp. 66-69 (4 p)", "here": false}, {"id": "upfiperiod_014468", "title": "Hardware reviews - The ProScan direct-view monitors the PS20111 and PS27111.", "pages": "pp. 69-74 (6 p)", "here": false}, {"id": "upfiperiod_014469", "title": "Hardware reviews - Three monitors and a mod.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_014470", "title": "Hardware reviews - Technical talk: modifying the proton VT-331.", "pages": "pp. 75-77 (3 p)", "here": false}, {"id": "upfiperiod_014471", "title": "Hardware reviews - The quart 90M wandlautsprecher (wall speaker) considering the possibilities.", "pages": "pp. 77-79 (3 p)", "here": false}, {"id": "upfiperiod_014472", "title": "Hardware reviews - Sonic holography: the carver DPL-3 dolby pro logic surround sound processors/amplifier.", "pages": "pp. 80-82 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_014468", "title": "Hardware reviews - The ProScan direct-view monitors the PS20111 and PS27111."}
-next: {"id": "upfiperiod_014470", "title": "Hardware reviews - Technical talk: modifying the proton VT-331."}
-citations: {"chicago": "Dan Schwartz, “Hardware reviews - Three monitors and a mod,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 74–75.", "mla": "Schwartz, Dan. “Hardware reviews - Three monitors and a mod.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 74–75.", "apa": "Schwartz, D. (1992, Spring). Hardware reviews - Three monitors and a mod. <em>The Perfect Vision</em>, <em>4</em>(13), 74–75."}
+nearby: [{"id": "upfiperiod_014466", "title": "The mac directive.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_014467", "title": "Hardware reviews. Hitachi's 31KX2B monitor.", "pages": "pp. 66-69 (4 p)", "here": false}, {"id": "upfiperiod_014468", "title": "Hardware reviews. The ProScan direct-view monitors the PS20111 and PS27111.", "pages": "pp. 69-74 (6 p)", "here": false}, {"id": "upfiperiod_014469", "title": "Hardware reviews. Three monitors and a mod.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_014470", "title": "Hardware reviews. Technical talk: modifying the proton VT-331.", "pages": "pp. 75-77 (3 p)", "here": false}, {"id": "upfiperiod_014471", "title": "Hardware reviews. The quart 90M wandlautsprecher (wall speaker) considering the possibilities.", "pages": "pp. 77-79 (3 p)", "here": false}, {"id": "upfiperiod_014472", "title": "Hardware reviews. Sonic holography: the carver DPL-3 dolby pro logic surround sound processors/amplifier.", "pages": "pp. 80-82 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_014468", "title": "Hardware reviews. The ProScan direct-view monitors the PS20111 and PS27111."}
+next: {"id": "upfiperiod_014470", "title": "Hardware reviews. Technical talk: modifying the proton VT-331."}
+citations: {"chicago": "Dan Schwartz, “Hardware reviews. Three monitors and a mod,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 74–75.", "mla": "Schwartz, Dan. “Hardware reviews. Three monitors and a mod.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 74–75.", "apa": "Schwartz, D. (1992, Spring). Hardware reviews. Three monitors and a mod. <em>The Perfect Vision</em>, <em>4</em>(13), 74–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

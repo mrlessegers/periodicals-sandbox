@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pump Up the Volume."
-title_html: "Video - <em>Pump Up the Volume</em>."
+title: "Video. Pump Up the Volume."
+title_html: "Video. <em>Pump Up the Volume</em>."
 permalink: "/articles/upfiperiod_003426.html"
 objectid: "upfiperiod_003426"
 article_identifier: "UPFI-TCC-PER-00079.130"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 130
 issue_total: 151
-nearby: [{"id": "upfiperiod_003423", "title": "Video - <em>Miami Blues</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003424", "title": "Video - <em>Out for Justice</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003425", "title": "Video - <em>The Pope Must Die</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003426", "title": "Video - <em>Pump Up the Volume</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003427", "title": "Video - <em>The Quiet Man</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003428", "title": "Video - <em>Salmonberries</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003429", "title": "Video - <em>Show Boat</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003425", "title": "Video - <em>The Pope Must Die</em>."}
-next: {"id": "upfiperiod_003427", "title": "Video - <em>The Quiet Man</em>."}
-citations: {"chicago": "William Green, “Video - <em>Pump Up the Volume</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 69.", "mla": "Green, William. “Video - <em>Pump Up the Volume</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 69.", "apa": "Green, W. (1992, Oct). Video - Pump Up the Volume. <em>Sight and Sound</em>, <em>2</em>(6), 69."}
+nearby: [{"id": "upfiperiod_003423", "title": "Video. <em>Miami Blues</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003424", "title": "Video. <em>Out for Justice</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003425", "title": "Video. <em>The Pope Must Die</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003426", "title": "Video. <em>Pump Up the Volume</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003427", "title": "Video. <em>The Quiet Man</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003428", "title": "Video. <em>Salmonberries</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003429", "title": "Video. <em>Show Boat</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003425", "title": "Video. <em>The Pope Must Die</em>."}
+next: {"id": "upfiperiod_003427", "title": "Video. <em>The Quiet Man</em>."}
+citations: {"chicago": "William Green, “Video. <em>Pump Up the Volume</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 69.", "mla": "Green, William. “Video. <em>Pump Up the Volume</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 69.", "apa": "Green, W. (1992, Oct). Video. Pump Up the Volume. <em>Sight and Sound</em>, <em>2</em>(6), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

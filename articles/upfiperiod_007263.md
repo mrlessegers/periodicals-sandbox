@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The truth about cats & dogs."
-title_html: "Video - The truth about cats & dogs."
+title: "Video. The truth about cats & dogs."
+title_html: "Video. The truth about cats & dogs."
 permalink: "/articles/upfiperiod_007263.html"
 objectid: "upfiperiod_007263"
 article_identifier: "UPFI-TCC-PER-00112.085"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 85
 issue_total: 90
-nearby: [{"id": "upfiperiod_007260", "title": "Video - 101 dalmatians.", "pages": "", "here": false}, {"id": "upfiperiod_007261", "title": "Video - Side out.", "pages": "", "here": false}, {"id": "upfiperiod_007262", "title": "Video - Tall in the saddle.", "pages": "", "here": false}, {"id": "upfiperiod_007263", "title": "Video - The truth about cats & dogs.", "pages": "", "here": true}, {"id": "upfiperiod_007264", "title": "Video - Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}, {"id": "upfiperiod_007265", "title": "Video - The wedding party.", "pages": "", "here": false}, {"id": "upfiperiod_007266", "title": "Video - In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007262", "title": "Video - Tall in the saddle."}
-next: {"id": "upfiperiod_007264", "title": "Video - Wheel of fortune/a man betrayed/ citadel of crime."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The truth about cats & dogs,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The truth about cats & dogs.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - The truth about cats & dogs. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007260", "title": "Video. 101 dalmatians.", "pages": "", "here": false}, {"id": "upfiperiod_007261", "title": "Video. Side out.", "pages": "", "here": false}, {"id": "upfiperiod_007262", "title": "Video. Tall in the saddle.", "pages": "", "here": false}, {"id": "upfiperiod_007263", "title": "Video. The truth about cats & dogs.", "pages": "", "here": true}, {"id": "upfiperiod_007264", "title": "Video. Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}, {"id": "upfiperiod_007265", "title": "Video. The wedding party.", "pages": "", "here": false}, {"id": "upfiperiod_007266", "title": "Video. In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007262", "title": "Video. Tall in the saddle."}
+next: {"id": "upfiperiod_007264", "title": "Video. Wheel of fortune/a man betrayed/ citadel of crime."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The truth about cats & dogs,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The truth about cats & dogs.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. The truth about cats & dogs. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

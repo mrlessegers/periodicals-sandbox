@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Adult Comics: An Introduction."
-title_html: "Books - <em>Adult Comics: An Introduction</em>."
+title: "Books. Adult Comics: An Introduction."
+title_html: "Books. <em>Adult Comics: An Introduction</em>."
 permalink: "/articles/upfiperiod_003563.html"
 objectid: "upfiperiod_003563"
 article_identifier: "UPFI-TCC-PER-00081.020"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 20
 issue_total: 131
-nearby: [{"id": "upfiperiod_003560", "title": "Books - Worlds apart - <em>African Cinema: Politics and Culture</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_003561", "title": "Books - King of comedy - <em>Christmas in July: The Life and Art of Preston Sturges</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003562", "title": "Books - <em>High Anxiety: Catastrophe, Scandal, Age, & Comedy</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003563", "title": "Books - <em>Adult Comics: An Introduction</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_003564", "title": "Books - <em>Reframing Japanese Cinema: Authorship, Genre, History</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003565", "title": "Reviews - <em>Annabelle Partagee</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003566", "title": "Reviews - <em>Candyman</em>.", "pages": "pp. 38-39 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003562", "title": "Books - <em>High Anxiety: Catastrophe, Scandal, Age, & Comedy</em>."}
-next: {"id": "upfiperiod_003564", "title": "Books - <em>Reframing Japanese Cinema: Authorship, Genre, History</em>."}
-citations: {"chicago": "“Books - <em>Adult Comics: An Introduction</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 37.", "mla": "“Books - <em>Adult Comics: An Introduction</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 37.", "apa": "(1993, Mar). Books - Adult Comics: An Introduction. <em>Sight and Sound</em>, <em>3</em>(3), 37."}
+nearby: [{"id": "upfiperiod_003560", "title": "Books. Worlds apart - <em>African Cinema: Politics and Culture</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_003561", "title": "Books. King of comedy - <em>Christmas in July: The Life and Art of Preston Sturges</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003562", "title": "Books. <em>High Anxiety: Catastrophe, Scandal, Age, & Comedy</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003563", "title": "Books. <em>Adult Comics: An Introduction</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_003564", "title": "Books. <em>Reframing Japanese Cinema: Authorship, Genre, History</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003565", "title": "Reviews. <em>Annabelle Partagee</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003566", "title": "Reviews. <em>Candyman</em>.", "pages": "pp. 38-39 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003562", "title": "Books. <em>High Anxiety: Catastrophe, Scandal, Age, & Comedy</em>."}
+next: {"id": "upfiperiod_003564", "title": "Books. <em>Reframing Japanese Cinema: Authorship, Genre, History</em>."}
+citations: {"chicago": "“Books. <em>Adult Comics: An Introduction</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 37.", "mla": "“Books. <em>Adult Comics: An Introduction</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 37.", "apa": "(1993, Mar). Books. Adult Comics: An Introduction. <em>Sight and Sound</em>, <em>3</em>(3), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

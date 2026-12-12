@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Sid James."
-title_html: "Books - Sid James."
+title: "Books. Sid James."
+title_html: "Books. Sid James."
 permalink: "/articles/upfiperiod_005543.html"
 objectid: "upfiperiod_005543"
 article_identifier: "UPFI-TCC-PER-00098.021"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 21
 issue_total: 147
-nearby: [{"id": "upfiperiod_005540", "title": "Books - Orson Welles: The Road to Xanadu.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005541", "title": "Books - Lana: The Life and Loves of Lana Turner.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005542", "title": "Books - River Pheonix: The Biography.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005543", "title": "Books - Sid James.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_005544", "title": "Books - Celluloid Ivy: Higher Education in the Movies, 1960-1990.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005545", "title": "Books - David Lynch.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005546", "title": "Books - The Films of Luis Bunuel: Subjectivity and Desire.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005542", "title": "Books - River Pheonix: The Biography."}
-next: {"id": "upfiperiod_005544", "title": "Books - Celluloid Ivy: Higher Education in the Movies, 1960-1990."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Sid James,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 33.", "mla": "Christie, Ian, et al. “Books - Sid James.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 33.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Sid James. <em>Sight and Sound</em>, <em>5</em>(8), 33."}
+nearby: [{"id": "upfiperiod_005540", "title": "Books. Orson Welles: The Road to Xanadu.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005541", "title": "Books. Lana: The Life and Loves of Lana Turner.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005542", "title": "Books. River Pheonix: The Biography.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005543", "title": "Books. Sid James.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_005544", "title": "Books. Celluloid Ivy: Higher Education in the Movies, 1960-1990.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005545", "title": "Books. David Lynch.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005546", "title": "Books. The Films of Luis Bunuel: Subjectivity and Desire.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005542", "title": "Books. River Pheonix: The Biography."}
+next: {"id": "upfiperiod_005544", "title": "Books. Celluloid Ivy: Higher Education in the Movies, 1960-1990."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Sid James,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 33.", "mla": "Christie, Ian, et al. “Books. Sid James.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 33.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Sid James. <em>Sight and Sound</em>, <em>5</em>(8), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

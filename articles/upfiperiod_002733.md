@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Inside Llewyn Davis."
-title_html: "Film Reviews - Inside Llewyn Davis."
+title: "Film Reviews. Inside Llewyn Davis."
+title_html: "Film Reviews. Inside Llewyn Davis."
 permalink: "/articles/upfiperiod_002733.html"
 objectid: "upfiperiod_002733"
 article_identifier: "UPFI-TCC-PER-00070.010"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 10
 issue_total: 36
-nearby: [{"id": "upfiperiod_002730", "title": "Beyond New Romanian Cinema: Old Traps and New Beginnings.", "pages": "pp. 30-34 (5 p)", "here": false}, {"id": "upfiperiod_002731", "title": "Film Reviews - American Hustle.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_002732", "title": "Film Reviews - The Unknown Known.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_002733", "title": "Film Reviews - Inside Llewyn Davis.", "pages": "pp. 38-40 (3 p)", "here": true}, {"id": "upfiperiod_002734", "title": "Film Reviews - Blue Is The Warmest Color.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_002735", "title": "Film Reviews - The Last of the Unjust.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_002736", "title": "Film Reviews - Le Week-End.", "pages": "pp. 44-46 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002732", "title": "Film Reviews - The Unknown Known."}
-next: {"id": "upfiperiod_002734", "title": "Film Reviews - Blue Is The Warmest Color."}
-citations: {"chicago": "David Sterritt, “Film Reviews - Inside Llewyn Davis,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 38–40.", "mla": "Sterritt, David. “Film Reviews - Inside Llewyn Davis.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 38–40.", "apa": "Sterritt, D. (2014, Spring). Film Reviews - Inside Llewyn Davis. <em>Cineaste</em>, <em>39</em>(2), 38–40."}
+nearby: [{"id": "upfiperiod_002730", "title": "Beyond New Romanian Cinema: Old Traps and New Beginnings.", "pages": "pp. 30-34 (5 p)", "here": false}, {"id": "upfiperiod_002731", "title": "Film Reviews. American Hustle.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_002732", "title": "Film Reviews. The Unknown Known.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_002733", "title": "Film Reviews. Inside Llewyn Davis.", "pages": "pp. 38-40 (3 p)", "here": true}, {"id": "upfiperiod_002734", "title": "Film Reviews. Blue Is The Warmest Color.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_002735", "title": "Film Reviews. The Last of the Unjust.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_002736", "title": "Film Reviews. Le Week-End.", "pages": "pp. 44-46 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002732", "title": "Film Reviews. The Unknown Known."}
+next: {"id": "upfiperiod_002734", "title": "Film Reviews. Blue Is The Warmest Color."}
+citations: {"chicago": "David Sterritt, “Film Reviews. Inside Llewyn Davis,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 38–40.", "mla": "Sterritt, David. “Film Reviews. Inside Llewyn Davis.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 38–40.", "apa": "Sterritt, D. (2014, Spring). Film Reviews. Inside Llewyn Davis. <em>Cineaste</em>, <em>39</em>(2), 38–40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,7 +26,7 @@ issue_year: "1992-1993"
 link_external: ""
 position: 1
 issue_total: 33
-nearby: [{"id": "upfiperiod_001646", "title": "Editorial.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_001647", "title": "Memories of Bitter-Sweet Years: France Looks Back at Indochina.", "pages": "pp. 4-9 (6 p)", "here": false}, {"id": "upfiperiod_001648", "title": "Dear Vietnam: Shadows of Forgotten Warrios.", "pages": "pp. 10-15 (6 p)", "here": false}, {"id": "upfiperiod_001649", "title": "Interview - Nguyen Thu.", "pages": "p. 15 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001646", "title": "Editorial.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_001647", "title": "Memories of Bitter-Sweet Years: France Looks Back at Indochina.", "pages": "pp. 4-9 (6 p)", "here": false}, {"id": "upfiperiod_001648", "title": "Dear Vietnam: Shadows of Forgotten Warrios.", "pages": "pp. 10-15 (6 p)", "here": false}, {"id": "upfiperiod_001649", "title": "Interview. Nguyen Thu.", "pages": "p. 15 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001647", "title": "Memories of Bitter-Sweet Years: France Looks Back at Indochina."}
 citations: {"chicago": "Aruna Vasudev, “Editorial,” <em>Cinemaya: The Asian Film Quarterly</em> 17 & 18, no. 1 (Autumn-Winter 1992-1993): 1.", "mla": "Vasudev, Aruna. “Editorial.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 17 & 18, no. 1, Autumn-Winter 1992-1993, p. 1.", "apa": "Vasudev, A. (1992-1993, Autumn-Winter). Editorial. <em>Cinemaya: The Asian Film Quarterly</em>, <em>17 & 18</em>(1), 1."}

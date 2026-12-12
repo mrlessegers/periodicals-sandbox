@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Greed."
-title_html: "Video - Greed."
+title: "Video. Greed."
+title_html: "Video. Greed."
 permalink: "/articles/upfiperiod_005468.html"
 objectid: "upfiperiod_005468"
 article_identifier: "UPFI-TCC-PER-00097.043"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 43
 issue_total: 96
-nearby: [{"id": "upfiperiod_005465", "title": "Video - Freaked.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005466", "title": "Video - The Life of Oharu.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005467", "title": "Video - Blanche.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005468", "title": "Video - Greed.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_005469", "title": "Video - Amateur.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005470", "title": "Video - Bad Boy Bubby.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005471", "title": "Video - Dallas Doll.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005467", "title": "Video - Blanche."}
-next: {"id": "upfiperiod_005469", "title": "Video - Amateur."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Greed,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Greed.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - Greed. <em>Sight and Sound</em>, <em>5</em>(7), 59."}
+nearby: [{"id": "upfiperiod_005465", "title": "Video. Freaked.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005466", "title": "Video. The Life of Oharu.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005467", "title": "Video. Blanche.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005468", "title": "Video. Greed.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_005469", "title": "Video. Amateur.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005470", "title": "Video. Bad Boy Bubby.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005471", "title": "Video. Dallas Doll.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005467", "title": "Video. Blanche."}
+next: {"id": "upfiperiod_005469", "title": "Video. Amateur."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Greed,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Greed.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. Greed. <em>Sight and Sound</em>, <em>5</em>(7), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

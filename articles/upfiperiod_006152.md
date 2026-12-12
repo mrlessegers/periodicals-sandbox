@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Toy Story."
-title_html: "Reviews - <em>Toy Story</em>."
+title: "Reviews. Toy Story."
+title_html: "Reviews. <em>Toy Story</em>."
 permalink: "/articles/upfiperiod_006152.html"
 objectid: "upfiperiod_006152"
 article_identifier: "UPFI-TCC-PER-00103.027"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 27
 issue_total: 103
-nearby: [{"id": "upfiperiod_006149", "title": "Reviews - <em>Nixon</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006150", "title": "Reviews - <em>The Pebble and the Penguin</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_006151", "title": "Reviews - <em>Sense and Sensibility</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006152", "title": "Reviews - <em>Toy Story</em>.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_006153", "title": "Reviews - <em>Trainspotting</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006154", "title": "Reviews - <em>Underground/It etait une fois un pays</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006155", "title": "Reviews - <em>The Underneath</em>.", "pages": "pp. 54-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006151", "title": "Reviews - <em>Sense and Sensibility</em>."}
-next: {"id": "upfiperiod_006153", "title": "Reviews - <em>Trainspotting</em>."}
-citations: {"chicago": "Leslie Felsperin, “Reviews - <em>Toy Story</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 51–52.", "mla": "Felsperin, Leslie. “Reviews - <em>Toy Story</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 51–52.", "apa": "Felsperin, L. (1996, Mar). Reviews - Toy Story. <em>Sight and Sound</em>, <em>6</em>(3), 51–52."}
+nearby: [{"id": "upfiperiod_006149", "title": "Reviews. <em>Nixon</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006150", "title": "Reviews. <em>The Pebble and the Penguin</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_006151", "title": "Reviews. <em>Sense and Sensibility</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006152", "title": "Reviews. <em>Toy Story</em>.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_006153", "title": "Reviews. <em>Trainspotting</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006154", "title": "Reviews. <em>Underground/It etait une fois un pays</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006155", "title": "Reviews. <em>The Underneath</em>.", "pages": "pp. 54-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006151", "title": "Reviews. <em>Sense and Sensibility</em>."}
+next: {"id": "upfiperiod_006153", "title": "Reviews. <em>Trainspotting</em>."}
+citations: {"chicago": "Leslie Felsperin, “Reviews. <em>Toy Story</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 51–52.", "mla": "Felsperin, Leslie. “Reviews. <em>Toy Story</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 51–52.", "apa": "Felsperin, L. (1996, Mar). Reviews. Toy Story. <em>Sight and Sound</em>, <em>6</em>(3), 51–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

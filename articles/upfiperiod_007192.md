@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Career girls."
-title_html: "Reviews - Career girls."
+title: "Reviews. Career girls."
+title_html: "Reviews. Career girls."
 permalink: "/articles/upfiperiod_007192.html"
 objectid: "upfiperiod_007192"
 article_identifier: "UPFI-TCC-PER-00112.014"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 14
 issue_total: 90
-nearby: [{"id": "upfiperiod_007189", "title": "Soundtrack - Hearing the invisible.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007190", "title": "Reviews - Addicted to love.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007191", "title": "Reviews - Austin Powers internaitonal man of mystery.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007192", "title": "Reviews - Career girls.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_007193", "title": "Reviews - Cloud-capped star/ meghe dhaka tara.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007194", "title": "Reviews - Conspiracy theory.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007195", "title": "Reviews - Deep crimson/ profundo carmesi/ carmin profond.", "pages": "pp. 40-41 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007191", "title": "Reviews - Austin Powers internaitonal man of mystery."}
-next: {"id": "upfiperiod_007193", "title": "Reviews - Cloud-capped star/ meghe dhaka tara."}
-citations: {"chicago": "Stella Bruzzi, “Reviews - Career girls,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 38.", "mla": "Bruzzi, Stella. “Reviews - Career girls.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 38.", "apa": "Bruzzi, S. (1997, Sept). Reviews - Career girls. <em>Sight and Sound</em>, <em>7</em>(9), 38."}
+nearby: [{"id": "upfiperiod_007189", "title": "Soundtrack - Hearing the invisible.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007190", "title": "Reviews. Addicted to love.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007191", "title": "Reviews. Austin Powers internaitonal man of mystery.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007192", "title": "Reviews. Career girls.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_007193", "title": "Reviews. Cloud-capped star/ meghe dhaka tara.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007194", "title": "Reviews. Conspiracy theory.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007195", "title": "Reviews. Deep crimson/ profundo carmesi/ carmin profond.", "pages": "pp. 40-41 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007191", "title": "Reviews. Austin Powers internaitonal man of mystery."}
+next: {"id": "upfiperiod_007193", "title": "Reviews. Cloud-capped star/ meghe dhaka tara."}
+citations: {"chicago": "Stella Bruzzi, “Reviews. Career girls,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 38.", "mla": "Bruzzi, Stella. “Reviews. Career girls.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 38.", "apa": "Bruzzi, S. (1997, Sept). Reviews. Career girls. <em>Sight and Sound</em>, <em>7</em>(9), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

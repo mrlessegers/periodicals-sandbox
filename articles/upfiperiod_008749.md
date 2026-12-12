@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - The industry: Svengali."
-title_html: "Rushes - The industry: Svengali."
+title: "Rushes. The industry: Svengali."
+title_html: "Rushes. The industry: Svengali."
 permalink: "/articles/upfiperiod_008749.html"
 objectid: "upfiperiod_008749"
 article_identifier: "UPFI-TCC-PER-00127.014"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 14
 issue_total: 104
-nearby: [{"id": "upfiperiod_008746", "title": "Rushes - Fictional European states.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008747", "title": "Rushes - A Tale of two sisters.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_008748", "title": "Rushes - A story of talebi and film.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_008749", "title": "Rushes - The industry: Svengali.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_008750", "title": "Rushes - The industry: The numbers Dallas buyers club.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008751", "title": "Rushes - The industry: shock value.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008752", "title": "Rushes - In production: Gyorgy Palfi.", "pages": "p. 16 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008748", "title": "Rushes - A story of talebi and film."}
-next: {"id": "upfiperiod_008750", "title": "Rushes - The industry: The numbers Dallas buyers club."}
-citations: {"chicago": "Charles Gant, “Rushes - The industry: Svengali,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 14–15.", "mla": "Gant, Charles. “Rushes - The industry: Svengali.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, pp. 14–15.", "apa": "Gant, C. (2014, Apr). Rushes - The industry: Svengali. <em>Sight and Sound</em>, <em>24</em>(4), 14–15."}
+nearby: [{"id": "upfiperiod_008746", "title": "Rushes. Fictional European states.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008747", "title": "Rushes. A Tale of two sisters.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_008748", "title": "Rushes. A story of talebi and film.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_008749", "title": "Rushes. The industry: Svengali.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_008750", "title": "Rushes. The industry: The numbers Dallas buyers club.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008751", "title": "Rushes. The industry: shock value.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_008752", "title": "Rushes. In production: Gyorgy Palfi.", "pages": "p. 16 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008748", "title": "Rushes. A story of talebi and film."}
+next: {"id": "upfiperiod_008750", "title": "Rushes. The industry: The numbers Dallas buyers club."}
+citations: {"chicago": "Charles Gant, “Rushes. The industry: Svengali,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 14–15.", "mla": "Gant, Charles. “Rushes. The industry: Svengali.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, pp. 14–15.", "apa": "Gant, C. (2014, Apr). Rushes. The industry: Svengali. <em>Sight and Sound</em>, <em>24</em>(4), 14–15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

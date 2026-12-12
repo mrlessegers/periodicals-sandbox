@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Personal bests - J. Hoberman."
-title_html: "Personal bests - J. Hoberman."
+title: "Personal bests. J. Hoberman."
+title_html: "Personal bests. J. Hoberman."
 permalink: "/articles/upfiperiod_010400.html"
 objectid: "upfiperiod_010400"
 article_identifier: "UPFI-TCC-PER-00154.044"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 44
 issue_total: 99
-nearby: [{"id": "upfiperiod_010397", "title": "Personal bests - Scott Foundas.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_010398", "title": "Personal bests - Graham Fuller.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_010399", "title": "Personal bests - Howard Hampton.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_010400", "title": "Personal bests - J. Hoberman.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_010401", "title": "Personal bests - Alexander Horwath.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_010402", "title": "Personal bests - Nathan Lee.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_010403", "title": "Personal bests - Elisabeth Lequeret.", "pages": "p. 46 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010399", "title": "Personal bests - Howard Hampton."}
-next: {"id": "upfiperiod_010401", "title": "Personal bests - Alexander Horwath."}
-citations: {"chicago": "J. Hoberman, “Personal bests - J. Hoberman,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 46.", "mla": "Hoberman, J.. “Personal bests - J. Hoberman.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 46.", "apa": "Hoberman, J. (2014, Jan-Feb). Personal bests - J. Hoberman. <em>Film Comment</em>, <em>50</em>(1), 46."}
+nearby: [{"id": "upfiperiod_010397", "title": "Personal bests. Scott Foundas.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_010398", "title": "Personal bests. Graham Fuller.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_010399", "title": "Personal bests. Howard Hampton.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_010400", "title": "Personal bests. J. Hoberman.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_010401", "title": "Personal bests. Alexander Horwath.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_010402", "title": "Personal bests. Nathan Lee.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_010403", "title": "Personal bests. Elisabeth Lequeret.", "pages": "p. 46 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010399", "title": "Personal bests. Howard Hampton."}
+next: {"id": "upfiperiod_010401", "title": "Personal bests. Alexander Horwath."}
+citations: {"chicago": "J. Hoberman, “Personal bests. J. Hoberman,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 46.", "mla": "Hoberman, J.. “Personal bests. J. Hoberman.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 46.", "apa": "Hoberman, J. (2014, Jan-Feb). Personal bests. J. Hoberman. <em>Film Comment</em>, <em>50</em>(1), 46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Plot for peace."
-title_html: "Reviews - Plot for peace."
+title: "Reviews. Plot for peace."
+title_html: "Reviews. Plot for peace."
 permalink: "/articles/upfiperiod_008802.html"
 objectid: "upfiperiod_008802"
 article_identifier: "UPFI-TCC-PER-00127.067"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 67
 issue_total: 104
-nearby: [{"id": "upfiperiod_008799", "title": "Reviews - My stuff.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008800", "title": "Reviews - Need for speed.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008801", "title": "Reviews - Paranoia.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008802", "title": "Reviews - Plot for peace.", "pages": "p. 81 (1 p)", "here": true}, {"id": "upfiperiod_008803", "title": "Reviews - Robocop.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008804", "title": "Reviews - The rocket.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008805", "title": "Reviews - The stag.", "pages": "pp. 83-84 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008801", "title": "Reviews - Paranoia."}
-next: {"id": "upfiperiod_008803", "title": "Reviews - Robocop."}
-citations: {"chicago": "Clark Ashley, “Reviews - Plot for peace,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 81.", "mla": "Ashley, Clark. “Reviews - Plot for peace.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 81.", "apa": "Ashley, C. (2014, Apr). Reviews - Plot for peace. <em>Sight and Sound</em>, <em>24</em>(4), 81."}
+nearby: [{"id": "upfiperiod_008799", "title": "Reviews. My stuff.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008800", "title": "Reviews. Need for speed.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008801", "title": "Reviews. Paranoia.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008802", "title": "Reviews. Plot for peace.", "pages": "p. 81 (1 p)", "here": true}, {"id": "upfiperiod_008803", "title": "Reviews. Robocop.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008804", "title": "Reviews. The rocket.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008805", "title": "Reviews. The stag.", "pages": "pp. 83-84 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008801", "title": "Reviews. Paranoia."}
+next: {"id": "upfiperiod_008803", "title": "Reviews. Robocop."}
+citations: {"chicago": "Clark Ashley, “Reviews. Plot for peace,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 81.", "mla": "Ashley, Clark. “Reviews. Plot for peace.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 81.", "apa": "Ashley, C. (2014, Apr). Reviews. Plot for peace. <em>Sight and Sound</em>, <em>24</em>(4), 81."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

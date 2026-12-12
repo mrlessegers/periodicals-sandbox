@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Anime watchdog - The fuma conspiracy."
-title_html: "Anime watchdog - The fuma conspiracy."
+title: "Anime watchdog. The fuma conspiracy."
+title_html: "Anime watchdog. The fuma conspiracy."
 permalink: "/articles/upfiperiod_011666.html"
 objectid: "upfiperiod_011666"
 article_identifier: "UPFI-TCC-PER-00161.029"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 29
 issue_total: 53
-nearby: [{"id": "upfiperiod_011663", "title": "Video tapevine - The sweet body of Deborah.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_011664", "title": "Video tapevine - Sword of doom.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_011665", "title": "Video tapevine - Time without pity.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_011666", "title": "Anime watchdog - The fuma conspiracy.", "pages": "pp. 26-27 (2 p)", "here": true}, {"id": "upfiperiod_011667", "title": "Anime watchdog - Judge.", "pages": "pp. 27-28 (2 p)", "here": false}, {"id": "upfiperiod_011668", "title": "Anime watchdog - The record of lodoss war.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_011669", "title": "Anime watchdog - Wings of honneamise.", "pages": "p. 29 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011665", "title": "Video tapevine - Time without pity."}
-next: {"id": "upfiperiod_011667", "title": "Anime watchdog - Judge."}
-citations: {"chicago": "Greg Barr, “Anime watchdog - The fuma conspiracy,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 26–27.", "mla": "Barr, Greg. “Anime watchdog - The fuma conspiracy.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 26–27.", "apa": "Barr, G. (1995, Sept-Dec). Anime watchdog - The fuma conspiracy. <em>Video Watchdog</em>, <em>1</em>(30), 26–27."}
+nearby: [{"id": "upfiperiod_011663", "title": "Video tapevine. The sweet body of Deborah.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_011664", "title": "Video tapevine. Sword of doom.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_011665", "title": "Video tapevine. Time without pity.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_011666", "title": "Anime watchdog. The fuma conspiracy.", "pages": "pp. 26-27 (2 p)", "here": true}, {"id": "upfiperiod_011667", "title": "Anime watchdog. Judge.", "pages": "pp. 27-28 (2 p)", "here": false}, {"id": "upfiperiod_011668", "title": "Anime watchdog. The record of lodoss war.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_011669", "title": "Anime watchdog. Wings of honneamise.", "pages": "p. 29 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011665", "title": "Video tapevine. Time without pity."}
+next: {"id": "upfiperiod_011667", "title": "Anime watchdog. Judge."}
+citations: {"chicago": "Greg Barr, “Anime watchdog. The fuma conspiracy,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 26–27.", "mla": "Barr, Greg. “Anime watchdog. The fuma conspiracy.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 26–27.", "apa": "Barr, G. (1995, Sept-Dec). Anime watchdog. The fuma conspiracy. <em>Video Watchdog</em>, <em>1</em>(30), 26–27."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

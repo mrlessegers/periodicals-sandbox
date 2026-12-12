@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 112
-nearby: [{"id": "upfiperiod_004910", "title": "Editorial - Vertical hold.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004911", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004912", "title": "Bombay Notes - Beyond 'Bandit Queen'.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004913", "title": "Action!", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_004914", "title": "Speedy!", "pages": "pp. 10-11 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004910", "title": "Editorial - Vertical hold."}
+nearby: [{"id": "upfiperiod_004910", "title": "Editorial. Vertical hold.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004911", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004912", "title": "Bombay Notes - Beyond 'Bandit Queen'.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004913", "title": "Action!", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_004914", "title": "Speedy!", "pages": "pp. 10-11 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004910", "title": "Editorial. Vertical hold."}
 next: {"id": "upfiperiod_004912", "title": "Bombay Notes - Beyond 'Bandit Queen'."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, pp. 4–5.", "apa": "(1994, Oct). The Business. <em>Sight and Sound</em>, <em>4</em>(10), 4–5."}
 location: "Teddy Co Periodical Collection Section"

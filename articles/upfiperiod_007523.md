@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Maximum risk."
-title_html: "Reviews - Maximum risk."
+title: "Reviews. Maximum risk."
+title_html: "Reviews. Maximum risk."
 permalink: "/articles/upfiperiod_007523.html"
 objectid: "upfiperiod_007523"
 article_identifier: "UPFI-TCC-PER-00115.025"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 25
 issue_total: 88
-nearby: [{"id": "upfiperiod_007520", "title": "Reviews - Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007521", "title": "Reviews - Latin boys go to hell.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007522", "title": "Reviews - Marius et Jeannette.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007523", "title": "Reviews - Maximum risk.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_007524", "title": "Reviews - The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews - One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007526", "title": "Reviews - Paradise road.", "pages": "pp. 50-51 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007522", "title": "Reviews - Marius et Jeannette."}
-next: {"id": "upfiperiod_007524", "title": "Reviews - The myth of fingerprints."}
-citations: {"chicago": "Leslie Felperin, “Reviews - Maximum risk,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 47.", "mla": "Felperin, Leslie. “Reviews - Maximum risk.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 47.", "apa": "Felperin, L. (1997, Dec). Reviews - Maximum risk. <em>Sight and Sound</em>, <em>7</em>(12), 47."}
+nearby: [{"id": "upfiperiod_007520", "title": "Reviews. Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007521", "title": "Reviews. Latin boys go to hell.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007522", "title": "Reviews. Marius et Jeannette.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007523", "title": "Reviews. Maximum risk.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_007524", "title": "Reviews. The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews. One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007526", "title": "Reviews. Paradise road.", "pages": "pp. 50-51 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007522", "title": "Reviews. Marius et Jeannette."}
+next: {"id": "upfiperiod_007524", "title": "Reviews. The myth of fingerprints."}
+citations: {"chicago": "Leslie Felperin, “Reviews. Maximum risk,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 47.", "mla": "Felperin, Leslie. “Reviews. Maximum risk.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 47.", "apa": "Felperin, L. (1997, Dec). Reviews. Maximum risk. <em>Sight and Sound</em>, <em>7</em>(12), 47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

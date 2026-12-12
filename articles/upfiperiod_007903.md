@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bio-dome."
-title_html: "Video - Bio-dome."
+title: "Video. Bio-dome."
+title_html: "Video. Bio-dome."
 permalink: "/articles/upfiperiod_007903.html"
 objectid: "upfiperiod_007903"
 article_identifier: "UPFI-TCC-PER-00118.089"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 89
 issue_total: 119
-nearby: [{"id": "upfiperiod_007900", "title": "Video - Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di...", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007901", "title": "Video - The barefoot contessa.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007902", "title": "Video - Beautiful girls.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007903", "title": "Video - Bio-dome.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007904", "title": "Video - Daylight.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007905", "title": "Video - Deep crimson/ profundo carmesi.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007906", "title": "Video - The evening star.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007902", "title": "Video - Beautiful girls."}
-next: {"id": "upfiperiod_007904", "title": "Video - Daylight."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Bio-dome,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Bio-dome.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Bio-dome. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
+nearby: [{"id": "upfiperiod_007900", "title": "Video. Adios, sabata/aka the bounty hunters/ indio black, sei che ti dico? sei un gran figlio di...", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007901", "title": "Video. The barefoot contessa.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007902", "title": "Video. Beautiful girls.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007903", "title": "Video. Bio-dome.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007904", "title": "Video. Daylight.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007905", "title": "Video. Deep crimson/ profundo carmesi.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007906", "title": "Video. The evening star.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007902", "title": "Video. Beautiful girls."}
+next: {"id": "upfiperiod_007904", "title": "Video. Daylight."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Bio-dome,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Bio-dome.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Bio-dome. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

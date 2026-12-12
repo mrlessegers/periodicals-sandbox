@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Beetle Queen Conquers Tokyo."
-title_html: "Short Takes - Beetle Queen Conquers Tokyo."
+title: "Short Takes. Beetle Queen Conquers Tokyo."
+title_html: "Short Takes. Beetle Queen Conquers Tokyo."
 permalink: "/articles/upfiperiod_002564.html"
 objectid: "upfiperiod_002564"
 article_identifier: "UPFI-TCC-PER-00065.033"
@@ -26,10 +26,10 @@ issue_year: "2010"
 link_external: ""
 position: 33
 issue_total: 35
-nearby: [{"id": "upfiperiod_002561", "title": "Book Reviews - Hard Hats, Rednecks and Macho Men: Class in 1970s American Cinema.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_002562", "title": "Short Takes - American Faust: From Condi to Neo-Condi.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002563", "title": "Short Takes - Garbage Dreams.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002564", "title": "Short Takes - Beetle Queen Conquers Tokyo.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002565", "title": "Short Takes - Mustapha Kemal Ataturk: The Birth of Republic.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002566", "title": "Short Takes - October Country.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002563", "title": "Short Takes - Garbage Dreams."}
-next: {"id": "upfiperiod_002565", "title": "Short Takes - Mustapha Kemal Ataturk: The Birth of Republic."}
-citations: {"chicago": "Alexander Swanson, “Short Takes - Beetle Queen Conquers Tokyo,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 72.", "mla": "Swanson, Alexander. “Short Takes - Beetle Queen Conquers Tokyo.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 72.", "apa": "Swanson, A. (2010, Summer). Short Takes - Beetle Queen Conquers Tokyo. <em>Cineaste</em>, <em>35</em>(3), 72."}
+nearby: [{"id": "upfiperiod_002561", "title": "Book Reviews. Hard Hats, Rednecks and Macho Men: Class in 1970s American Cinema.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_002562", "title": "Short Takes. American Faust: From Condi to Neo-Condi.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002563", "title": "Short Takes. Garbage Dreams.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002564", "title": "Short Takes. Beetle Queen Conquers Tokyo.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002565", "title": "Short Takes. Mustapha Kemal Ataturk: The Birth of Republic.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002566", "title": "Short Takes. October Country.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002563", "title": "Short Takes. Garbage Dreams."}
+next: {"id": "upfiperiod_002565", "title": "Short Takes. Mustapha Kemal Ataturk: The Birth of Republic."}
+citations: {"chicago": "Alexander Swanson, “Short Takes. Beetle Queen Conquers Tokyo,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 72.", "mla": "Swanson, Alexander. “Short Takes. Beetle Queen Conquers Tokyo.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 72.", "apa": "Swanson, A. (2010, Summer). Short Takes. Beetle Queen Conquers Tokyo. <em>Cineaste</em>, <em>35</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

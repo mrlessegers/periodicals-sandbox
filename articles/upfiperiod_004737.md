@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Decadence."
-title_html: "Video - <em>Decadence</em>."
+title: "Video. Decadence."
+title_html: "Video. <em>Decadence</em>."
 permalink: "/articles/upfiperiod_004737.html"
 objectid: "upfiperiod_004737"
 article_identifier: "UPFI-TCC-PER-00090.053"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 53
 issue_total: 112
-nearby: [{"id": "upfiperiod_004734", "title": "Video - <em>American Heart</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004735", "title": "Video - <em>Another Stakeout</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004736", "title": "Video - <em>Bhaji on the Beach</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004737", "title": "Video - <em>Decadence</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004738", "title": "Video - <em>Kafka</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004739", "title": "Video - <em>Prince of Shadows (Beltenebros)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004740", "title": "Video - <em>Undercover Blues</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004736", "title": "Video - <em>Bhaji on the Beach</em>."}
-next: {"id": "upfiperiod_004738", "title": "Video - <em>Kafka</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Decadence</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Decadence</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Decadence. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
+nearby: [{"id": "upfiperiod_004734", "title": "Video. <em>American Heart</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004735", "title": "Video. <em>Another Stakeout</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004736", "title": "Video. <em>Bhaji on the Beach</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004737", "title": "Video. <em>Decadence</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004738", "title": "Video. <em>Kafka</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004739", "title": "Video. <em>Prince of Shadows (Beltenebros)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004740", "title": "Video. <em>Undercover Blues</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004736", "title": "Video. <em>Bhaji on the Beach</em>."}
+next: {"id": "upfiperiod_004738", "title": "Video. <em>Kafka</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Decadence</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Decadence</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Decadence. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Front Page Story."
-title_html: "Video - <em>Front Page Story</em>."
+title: "Video. Front Page Story."
+title_html: "Video. <em>Front Page Story</em>."
 permalink: "/articles/upfiperiod_006371.html"
 objectid: "upfiperiod_006371"
 article_identifier: "UPFI-TCC-PER-00104.142"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 142
 issue_total: 162
-nearby: [{"id": "upfiperiod_006368", "title": "Video - <em>Frankenstein and the Monster from Hell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006369", "title": "Video - <em>Frankenstein Must Be Destroyed</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006370", "title": "Video - <em>Fresh</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006371", "title": "Video - <em>Front Page Story</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006372", "title": "Video - <em>Greystroke - The Legend of Tarzan</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006373", "title": "Video - <em>i.d.</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006374", "title": "Video - <em>Innocence Unprotected (Nevinost Bez Zastite)</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006370", "title": "Video - <em>Fresh</em>."}
-next: {"id": "upfiperiod_006372", "title": "Video - <em>Greystroke - The Legend of Tarzan</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Front Page Story</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Front Page Story</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 70.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Front Page Story. <em>Sight and Sound</em>, <em>6</em>(5), 70."}
+nearby: [{"id": "upfiperiod_006368", "title": "Video. <em>Frankenstein and the Monster from Hell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006369", "title": "Video. <em>Frankenstein Must Be Destroyed</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006370", "title": "Video. <em>Fresh</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006371", "title": "Video. <em>Front Page Story</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006372", "title": "Video. <em>Greystroke - The Legend of Tarzan</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006373", "title": "Video. <em>i.d.</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006374", "title": "Video. <em>Innocence Unprotected (Nevinost Bez Zastite)</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006370", "title": "Video. <em>Fresh</em>."}
+next: {"id": "upfiperiod_006372", "title": "Video. <em>Greystroke - The Legend of Tarzan</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Front Page Story</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Front Page Story</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 70.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. Front Page Story. <em>Sight and Sound</em>, <em>6</em>(5), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

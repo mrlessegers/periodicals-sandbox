@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Forever England."
-title_html: "Video - <em>Forever England</em>."
+title: "Video. Forever England."
+title_html: "Video. <em>Forever England</em>."
 permalink: "/articles/upfiperiod_006367.html"
 objectid: "upfiperiod_006367"
 article_identifier: "UPFI-TCC-PER-00104.138"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 138
 issue_total: 162
-nearby: [{"id": "upfiperiod_006364", "title": "Video - <em>Drop Zone</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006365", "title": "Video - <em>Farinelli il castrato</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006366", "title": "Video - <em>A Feast at Midnight</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006367", "title": "Video - <em>Forever England</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006368", "title": "Video - <em>Frankenstein and the Monster from Hell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006369", "title": "Video - <em>Frankenstein Must Be Destroyed</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006370", "title": "Video - <em>Fresh</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006366", "title": "Video - <em>A Feast at Midnight</em>."}
-next: {"id": "upfiperiod_006368", "title": "Video - <em>Frankenstein and the Monster from Hell</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Forever England</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Forever England</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 70.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Forever England. <em>Sight and Sound</em>, <em>6</em>(5), 70."}
+nearby: [{"id": "upfiperiod_006364", "title": "Video. <em>Drop Zone</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006365", "title": "Video. <em>Farinelli il castrato</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006366", "title": "Video. <em>A Feast at Midnight</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006367", "title": "Video. <em>Forever England</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006368", "title": "Video. <em>Frankenstein and the Monster from Hell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006369", "title": "Video. <em>Frankenstein Must Be Destroyed</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006370", "title": "Video. <em>Fresh</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006366", "title": "Video. <em>A Feast at Midnight</em>."}
+next: {"id": "upfiperiod_006368", "title": "Video. <em>Frankenstein and the Monster from Hell</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Forever England</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Forever England</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 70.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. Forever England. <em>Sight and Sound</em>, <em>6</em>(5), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

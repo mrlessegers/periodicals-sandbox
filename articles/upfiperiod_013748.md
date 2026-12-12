@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Amnesia."
-title_html: "Nightmare Library - <em>Amnesia</em>."
+title: "Nightmare Library. Amnesia."
+title_html: "Nightmare Library. <em>Amnesia</em>."
 permalink: "/articles/upfiperiod_013748.html"
 objectid: "upfiperiod_013748"
 article_identifier: "UPFI-TCC-PER-00271.021"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 21
 issue_total: 23
-nearby: [{"id": "upfiperiod_013745", "title": "Carnivals of Cruelty", "pages": "pp. 70-73, 82 (5 p)", "here": false}, {"id": "upfiperiod_013746", "title": "Nightmare Library - <em>American Gods</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013747", "title": "Nightmare Library - <em>The Last Vampire</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013748", "title": "Nightmare Library - <em>Amnesia</em>.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_013749", "title": "Nightmare Library - <em>The White Room</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013750", "title": "Nightmare Library - <em>Memoirs of a Wolfman</em>.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013747", "title": "Nightmare Library - <em>The Last Vampire</em>."}
-next: {"id": "upfiperiod_013749", "title": "Nightmare Library - <em>The White Room</em>."}
-citations: {"chicago": "Thomas Deja, “Nightmare Library - <em>Amnesia</em>,” <em>Fangoria</em> no. 206 (Sept 2001): 74–75.", "mla": "Deja, Thomas. “Nightmare Library - <em>Amnesia</em>.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 74–75.", "apa": "Deja, T. (2001, Sept). Nightmare Library - Amnesia. <em>Fangoria</em>(206), 74–75."}
+nearby: [{"id": "upfiperiod_013745", "title": "Carnivals of Cruelty", "pages": "pp. 70-73, 82 (5 p)", "here": false}, {"id": "upfiperiod_013746", "title": "Nightmare Library. <em>American Gods</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013747", "title": "Nightmare Library. <em>The Last Vampire</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013748", "title": "Nightmare Library. <em>Amnesia</em>.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_013749", "title": "Nightmare Library. <em>The White Room</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013750", "title": "Nightmare Library. <em>Memoirs of a Wolfman</em>.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013747", "title": "Nightmare Library. <em>The Last Vampire</em>."}
+next: {"id": "upfiperiod_013749", "title": "Nightmare Library. <em>The White Room</em>."}
+citations: {"chicago": "Thomas Deja, “Nightmare Library. <em>Amnesia</em>,” <em>Fangoria</em> no. 206 (Sept 2001): 74–75.", "mla": "Deja, Thomas. “Nightmare Library. <em>Amnesia</em>.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 74–75.", "apa": "Deja, T. (2001, Sept). Nightmare Library. Amnesia. <em>Fangoria</em>(206), 74–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

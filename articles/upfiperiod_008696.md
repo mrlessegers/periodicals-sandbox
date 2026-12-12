@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Katalin Varga."
-title_html: "Reviews - Katalin Varga."
+title: "Reviews. Katalin Varga."
+title_html: "Reviews. Katalin Varga."
 permalink: "/articles/upfiperiod_008696.html"
 objectid: "upfiperiod_008696"
 article_identifier: "UPFI-TCC-PER-00126.056"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 56
 issue_total: 94
-nearby: [{"id": "upfiperiod_008693", "title": "Reviews - The imaginarium of doctor Parnassus.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008694", "title": "Reviews - Ip Man.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008695", "title": "Reviews - Jack Said.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008696", "title": "Reviews - Katalin Varga.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_008697", "title": "Reviews - Le Donk & Scor-Zay-Zee.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008698", "title": "Reviews - Love exposure.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008699", "title": "Reviews - 9.", "pages": "pp. 71-72 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008695", "title": "Reviews - Jack Said."}
-next: {"id": "upfiperiod_008697", "title": "Reviews - Le Donk & Scor-Zay-Zee."}
-citations: {"chicago": "Michael Brooke, “Reviews - Katalin Varga,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 69–70.", "mla": "Brooke, Michael. “Reviews - Katalin Varga.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 69–70.", "apa": "Brooke, M. (2009, Nov). Reviews - Katalin Varga. <em>Sight and Sound</em>, <em>19</em>(11), 69–70."}
+nearby: [{"id": "upfiperiod_008693", "title": "Reviews. The imaginarium of doctor Parnassus.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008694", "title": "Reviews. Ip Man.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008695", "title": "Reviews. Jack Said.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008696", "title": "Reviews. Katalin Varga.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_008697", "title": "Reviews. Le Donk & Scor-Zay-Zee.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008698", "title": "Reviews. Love exposure.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008699", "title": "Reviews. 9.", "pages": "pp. 71-72 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008695", "title": "Reviews. Jack Said."}
+next: {"id": "upfiperiod_008697", "title": "Reviews. Le Donk & Scor-Zay-Zee."}
+citations: {"chicago": "Michael Brooke, “Reviews. Katalin Varga,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 69–70.", "mla": "Brooke, Michael. “Reviews. Katalin Varga.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 69–70.", "apa": "Brooke, M. (2009, Nov). Reviews. Katalin Varga. <em>Sight and Sound</em>, <em>19</em>(11), 69–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

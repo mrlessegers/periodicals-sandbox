@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Secret & Lies."
-title_html: "Video - <em>Secret & Lies</em>."
+title: "Video. Secret & Lies."
+title_html: "Video. <em>Secret & Lies</em>."
 permalink: "/articles/upfiperiod_006584.html"
 objectid: "upfiperiod_006584"
 article_identifier: "UPFI-TCC-PER-00106.101"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 101
 issue_total: 144
-nearby: [{"id": "upfiperiod_006581", "title": "Video - <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006582", "title": "Video - <em>Dallas</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006583", "title": "Video - <em>Day of the Dead</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006584", "title": "Video - <em>Secret & Lies</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_006585", "title": "Video - <em>Last Man Standing</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006586", "title": "Video - <em>Mary Reilly</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006587", "title": "Video - <em>The Demolitionist</em>.", "pages": "p. 65 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006583", "title": "Video - <em>Day of the Dead</em>."}
-next: {"id": "upfiperiod_006585", "title": "Video - <em>Last Man Standing</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Secret & Lies</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 65.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Secret & Lies</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 65.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - Secret & Lies. <em>Sight and Sound</em>, <em>7</em>(2), 65."}
+nearby: [{"id": "upfiperiod_006581", "title": "Video. <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006582", "title": "Video. <em>Dallas</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006583", "title": "Video. <em>Day of the Dead</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006584", "title": "Video. <em>Secret & Lies</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_006585", "title": "Video. <em>Last Man Standing</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006586", "title": "Video. <em>Mary Reilly</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006587", "title": "Video. <em>The Demolitionist</em>.", "pages": "p. 65 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006583", "title": "Video. <em>Day of the Dead</em>."}
+next: {"id": "upfiperiod_006585", "title": "Video. <em>Last Man Standing</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Secret & Lies</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 65.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Secret & Lies</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 65.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. Secret & Lies. <em>Sight and Sound</em>, <em>7</em>(2), 65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

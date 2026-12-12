@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The van."
-title_html: "Video - The van."
+title: "Video. The van."
+title_html: "Video. The van."
 permalink: "/articles/upfiperiod_007139.html"
 objectid: "upfiperiod_007139"
 article_identifier: "UPFI-TCC-PER-00111.087"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 87
 issue_total: 125
-nearby: [{"id": "upfiperiod_007136", "title": "Video - Dracula dead and loving it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007137", "title": "Video - In love and war.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007138", "title": "Video - The silence of the hams/il selenzio dei prosciutti.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007139", "title": "Video - The van.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007140", "title": "Video - Blast.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007141", "title": "Video - The boys club.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007142", "title": "Video - Blackwater trail.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007138", "title": "Video - The silence of the hams/il selenzio dei prosciutti."}
-next: {"id": "upfiperiod_007140", "title": "Video - Blast."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The van,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The van.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video - The van. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
+nearby: [{"id": "upfiperiod_007136", "title": "Video. Dracula dead and loving it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007137", "title": "Video. In love and war.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007138", "title": "Video. The silence of the hams/il selenzio dei prosciutti.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007139", "title": "Video. The van.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007140", "title": "Video. Blast.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007141", "title": "Video. The boys club.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007142", "title": "Video. Blackwater trail.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007138", "title": "Video. The silence of the hams/il selenzio dei prosciutti."}
+next: {"id": "upfiperiod_007140", "title": "Video. Blast."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The van,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The van.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video. The van. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

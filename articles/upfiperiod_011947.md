@@ -26,9 +26,9 @@ issue_year: "2012"
 link_external: ""
 position: 2
 issue_total: 28
-nearby: [{"id": "upfiperiod_011946", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011947", "title": "Lina Romay 1954-2012.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_011948", "title": "Dog bytes - Act of vengeance.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011949", "title": "Dog bytes - The Aurora monsters: the model craze that gripped the world.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011950", "title": "Dog bytes - Cobra unknown.", "pages": "pp. 8-9 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011946", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011947", "title": "Lina Romay 1954-2012.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_011948", "title": "Dog bytes. Act of vengeance.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011949", "title": "Dog bytes. The Aurora monsters: the model craze that gripped the world.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011950", "title": "Dog bytes. Cobra unknown.", "pages": "pp. 8-9 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_011946", "title": "The watchdog barks."}
-next: {"id": "upfiperiod_011948", "title": "Dog bytes - Act of vengeance."}
+next: {"id": "upfiperiod_011948", "title": "Dog bytes. Act of vengeance."}
 citations: {"chicago": "Tim Lucas, “Lina Romay 1954-2012,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 4–5.", "mla": "Lucas, Tim. “Lina Romay 1954-2012.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 4–5.", "apa": "Lucas, T. (2012, Mar-Apr). Lina Romay 1954-2012. <em>Video Watchdog</em>, <em>1</em>(167), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

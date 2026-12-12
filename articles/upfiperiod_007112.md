@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Grosse pointe blank."
-title_html: "Reviews - Grosse pointe blank."
+title: "Reviews. Grosse pointe blank."
+title_html: "Reviews. Grosse pointe blank."
 permalink: "/articles/upfiperiod_007112.html"
 objectid: "upfiperiod_007112"
 article_identifier: "UPFI-TCC-PER-00111.060"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 60
 issue_total: 125
-nearby: [{"id": "upfiperiod_007109", "title": "Reviews - Broken english.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007110", "title": "Reviews - The butterfly effect/el efecto mariposa.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007111", "title": "Reviews - City of industry.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007112", "title": "Reviews - Grosse pointe blank.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_007113", "title": "Reviews - Ma vie sexuelle (how I got into an argument)/Comment je me suis dispute... (\"ma vie sexuelle\").", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007114", "title": "Reviews - Men in black.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007115", "title": "Reviews - Palookaville.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007111", "title": "Reviews - City of industry."}
-next: {"id": "upfiperiod_007113", "title": "Reviews - Ma vie sexuelle (how I got into an argument)/Comment je me suis dispute... (\"ma vie sexuelle\")."}
-citations: {"chicago": "John Wrathall, “Reviews - Grosse pointe blank,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 45–46.", "mla": "Wrathall, John. “Reviews - Grosse pointe blank.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, pp. 45–46.", "apa": "Wrathall, J. (1997, Aug). Reviews - Grosse pointe blank. <em>Sight and Sound</em>, <em>7</em>(8), 45–46."}
+nearby: [{"id": "upfiperiod_007109", "title": "Reviews. Broken english.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007110", "title": "Reviews. The butterfly effect/el efecto mariposa.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007111", "title": "Reviews. City of industry.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007112", "title": "Reviews. Grosse pointe blank.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_007113", "title": "Reviews. Ma vie sexuelle (how I got into an argument)/Comment je me suis dispute... (\"ma vie sexuelle\").", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007114", "title": "Reviews. Men in black.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007115", "title": "Reviews. Palookaville.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007111", "title": "Reviews. City of industry."}
+next: {"id": "upfiperiod_007113", "title": "Reviews. Ma vie sexuelle (how I got into an argument)/Comment je me suis dispute... (\"ma vie sexuelle\")."}
+citations: {"chicago": "John Wrathall, “Reviews. Grosse pointe blank,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 45–46.", "mla": "Wrathall, John. “Reviews. Grosse pointe blank.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, pp. 45–46.", "apa": "Wrathall, J. (1997, Aug). Reviews. Grosse pointe blank. <em>Sight and Sound</em>, <em>7</em>(8), 45–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

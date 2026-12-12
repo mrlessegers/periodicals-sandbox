@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Silents are Golden."
-title_html: "Editorial - Silents are Golden."
+title: "Editorial. Silents are Golden."
+title_html: "Editorial. Silents are Golden."
 permalink: "/articles/upfiperiod_002654.html"
 objectid: "upfiperiod_002654"
 article_identifier: "UPFI-TCC-PER-00068.001"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 1
 issue_total: 34
-nearby: [{"id": "upfiperiod_002654", "title": "Editorial - Silents are Golden.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_002655", "title": "The Silent Treatment: An Interview with Michel Hazanavicius.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_002656", "title": "Lewis Milestone: The Russian Connection.", "pages": "pp. 10-14 (5 p)", "here": false}, {"id": "upfiperiod_002657", "title": "Fathers and Sons: An Interview with Joseph Cedar.", "pages": "pp. 15-17 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002654", "title": "Editorial. Silents are Golden.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_002655", "title": "The Silent Treatment: An Interview with Michel Hazanavicius.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_002656", "title": "Lewis Milestone: The Russian Connection.", "pages": "pp. 10-14 (5 p)", "here": false}, {"id": "upfiperiod_002657", "title": "Fathers and Sons: An Interview with Joseph Cedar.", "pages": "pp. 15-17 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_002655", "title": "The Silent Treatment: An Interview with Michel Hazanavicius."}
-citations: {"chicago": "The Editors, “Editorial - Silents are Golden,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 2.", "mla": "The Editors. “Editorial - Silents are Golden.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, p. 2.", "apa": "The Editors (2012, Spring). Editorial - Silents are Golden. <em>Cineaste</em>, <em>37</em>(2), 2."}
+citations: {"chicago": "The Editors, “Editorial. Silents are Golden,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 2.", "mla": "The Editors. “Editorial. Silents are Golden.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, p. 2.", "apa": "The Editors (2012, Spring). Editorial. Silents are Golden. <em>Cineaste</em>, <em>37</em>(2), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

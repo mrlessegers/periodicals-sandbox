@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Screenings - A town called panic."
-title_html: "Screenings - A town called panic."
+title: "Screenings. A town called panic."
+title_html: "Screenings. A town called panic."
 permalink: "/articles/upfiperiod_009905.html"
 objectid: "upfiperiod_009905"
 article_identifier: "UPFI-TCC-PER-00148.044"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 44
 issue_total: 71
-nearby: [{"id": "upfiperiod_009902", "title": "Screenings - Brothers.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009903", "title": "Screenings - Mammoth.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009904", "title": "Screenings - Me and Orson Welles.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009905", "title": "Screenings - A town called panic.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_009906", "title": "Screenings - Until the light takes us.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009907", "title": "Top 10.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009908", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009904", "title": "Screenings - Me and Orson Welles."}
-next: {"id": "upfiperiod_009906", "title": "Screenings - Until the light takes us."}
-citations: {"chicago": "Nicolas Rapold, “Screenings - A town called panic,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 73.", "mla": "Rapold, Nicolas. “Screenings - A town called panic.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 73.", "apa": "Rapold, N. (2009, Nov-Dec). Screenings - A town called panic. <em>Film Comment</em>, <em>45</em>(6), 73."}
+nearby: [{"id": "upfiperiod_009902", "title": "Screenings. Brothers.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009903", "title": "Screenings. Mammoth.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009904", "title": "Screenings. Me and Orson Welles.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009905", "title": "Screenings. A town called panic.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_009906", "title": "Screenings. Until the light takes us.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009907", "title": "Top 10.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009908", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009904", "title": "Screenings. Me and Orson Welles."}
+next: {"id": "upfiperiod_009906", "title": "Screenings. Until the light takes us."}
+citations: {"chicago": "Nicolas Rapold, “Screenings. A town called panic,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 73.", "mla": "Rapold, Nicolas. “Screenings. A town called panic.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 73.", "apa": "Rapold, N. (2009, Nov-Dec). Screenings. A town called panic. <em>Film Comment</em>, <em>45</em>(6), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

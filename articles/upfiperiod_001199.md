@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserblast - Monty Python's Life of Brian."
-title_html: "Laserblast - <em>Monty Python's Life of Brian</em>."
+title: "Laserblast. Monty Python's Life of Brian."
+title_html: "Laserblast. <em>Monty Python's Life of Brian</em>."
 permalink: "/articles/upfiperiod_001199.html"
 objectid: "upfiperiod_001199"
 article_identifier: "UPFI-TCC-PER-00027.039"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 39
 issue_total: 40
-nearby: [{"id": "upfiperiod_001196", "title": "Bibliofile - <em>Pinocchio</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_001197", "title": "Soundtrax - Kino's Silent Horrors.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_001198", "title": "Fant-Asia: The Fancy Fighting of Fant-Asia.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_001199", "title": "Laserblast - <em>Monty Python's Life of Brian</em>.", "pages": "pp. 59-62 (2 p)", "here": true}, {"id": "upfiperiod_001200", "title": "Videophile - Video Limbo: <em>Miracle Mile</em>.", "pages": "p. 60 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001196", "title": "Bibliofile. <em>Pinocchio</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_001197", "title": "Soundtrax. Kino's Silent Horrors.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_001198", "title": "Fant-Asia: The Fancy Fighting of Fant-Asia.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_001199", "title": "Laserblast. <em>Monty Python's Life of Brian</em>.", "pages": "pp. 59-62 (2 p)", "here": true}, {"id": "upfiperiod_001200", "title": "Videophile - Video Limbo: <em>Miracle Mile</em>.", "pages": "p. 60 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001198", "title": "Fant-Asia: The Fancy Fighting of Fant-Asia."}
 next: {"id": "upfiperiod_001200", "title": "Videophile - Video Limbo: <em>Miracle Mile</em>."}
-citations: {"chicago": "Dennis K. Fisher, “Laserblast - <em>Monty Python's Life of Brian</em>,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 59–62.", "mla": "Fisher, Dennis K.. “Laserblast - <em>Monty Python's Life of Brian</em>.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, pp. 59–62.", "apa": "Fisher, D. K. (1998, June). Laserblast - Monty Python's Life of Brian. <em>Cinefantastique</em>, <em>30</em>(2), 59–62."}
+citations: {"chicago": "Dennis K. Fisher, “Laserblast. <em>Monty Python's Life of Brian</em>,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 59–62.", "mla": "Fisher, Dennis K.. “Laserblast. <em>Monty Python's Life of Brian</em>.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, pp. 59–62.", "apa": "Fisher, D. K. (1998, June). Laserblast. Monty Python's Life of Brian. <em>Cinefantastique</em>, <em>30</em>(2), 59–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

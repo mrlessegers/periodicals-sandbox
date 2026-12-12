@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Surviving Picasso."
-title_html: "Video - Surviving Picasso."
+title: "Video. Surviving Picasso."
+title_html: "Video. Surviving Picasso."
 permalink: "/articles/upfiperiod_007017.html"
 objectid: "upfiperiod_007017"
 article_identifier: "UPFI-TCC-PER-00110.056"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 56
 issue_total: 90
-nearby: [{"id": "upfiperiod_007014", "title": "Video - The last of the high kings.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007015", "title": "Video - The long kiss goodnight.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007016", "title": "Video - Some mother's son.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007017", "title": "Video - Surviving Picasso.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007018", "title": "Video - The wind in the willows.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007019", "title": "Video - Double dragon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007020", "title": "Video - Embrace of the vampire (aka vampire's embrace).", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007016", "title": "Video - Some mother's son."}
-next: {"id": "upfiperiod_007018", "title": "Video - The wind in the willows."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Surviving Picasso,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Surviving Picasso.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Surviving Picasso. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
+nearby: [{"id": "upfiperiod_007014", "title": "Video. The last of the high kings.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007015", "title": "Video. The long kiss goodnight.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007016", "title": "Video. Some mother's son.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007017", "title": "Video. Surviving Picasso.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007018", "title": "Video. The wind in the willows.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007019", "title": "Video. Double dragon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007020", "title": "Video. Embrace of the vampire (aka vampire's embrace).", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007016", "title": "Video. Some mother's son."}
+next: {"id": "upfiperiod_007018", "title": "Video. The wind in the willows."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Surviving Picasso,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Surviving Picasso.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. Surviving Picasso. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

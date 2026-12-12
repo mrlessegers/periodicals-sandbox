@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Norman McLaren: Creative Process."
-title_html: "Video - <em>Norman McLaren: Creative Process</em>."
+title: "Video. Norman McLaren: Creative Process."
+title_html: "Video. <em>Norman McLaren: Creative Process</em>."
 permalink: "/articles/upfiperiod_003817.html"
 objectid: "upfiperiod_003817"
 article_identifier: "UPFI-TCC-PER-00082.142"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 142
 issue_total: 158
-nearby: [{"id": "upfiperiod_003814", "title": "Video - <em>Young Soul Rebels</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003815", "title": "Video - <em>Zero de conduite</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003816", "title": "Video - <em>Dr. Who and the Daleks/Daleks: Invasion Earth 2150 AD</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003817", "title": "Video - <em>Norman McLaren: Creative Process</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_003818", "title": "Video - <em>Norman MacLaren: Selected Films</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003819", "title": "Video - <em>Ray Harryhausen Sci-Fi Collection: Earth vs the Flying Suacers/First Men in the Moon</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003820", "title": "Video - <em>It Came from Beneath the Sea/ 20 Million Miles to Earth</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003816", "title": "Video - <em>Dr. Who and the Daleks/Daleks: Invasion Earth 2150 AD</em>."}
-next: {"id": "upfiperiod_003818", "title": "Video - <em>Norman MacLaren: Selected Films</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Norman McLaren: Creative Process</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 70.", "mla": "Dean, Peter. “Video - <em>Norman McLaren: Creative Process</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 70.", "apa": "Dean, P. (1993, Apr). Video - Norman McLaren: Creative Process. <em>Sight and Sound</em>, <em>3</em>(4), 70."}
+nearby: [{"id": "upfiperiod_003814", "title": "Video. <em>Young Soul Rebels</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003815", "title": "Video. <em>Zero de conduite</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003816", "title": "Video. <em>Dr. Who and the Daleks/Daleks: Invasion Earth 2150 AD</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003817", "title": "Video. <em>Norman McLaren: Creative Process</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_003818", "title": "Video. <em>Norman MacLaren: Selected Films</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003819", "title": "Video. <em>Ray Harryhausen Sci-Fi Collection: Earth vs the Flying Suacers/First Men in the Moon</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_003820", "title": "Video. <em>It Came from Beneath the Sea/ 20 Million Miles to Earth</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003816", "title": "Video. <em>Dr. Who and the Daleks/Daleks: Invasion Earth 2150 AD</em>."}
+next: {"id": "upfiperiod_003818", "title": "Video. <em>Norman MacLaren: Selected Films</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Norman McLaren: Creative Process</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 70.", "mla": "Dean, Peter. “Video. <em>Norman McLaren: Creative Process</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 70.", "apa": "Dean, P. (1993, Apr). Video. Norman McLaren: Creative Process. <em>Sight and Sound</em>, <em>3</em>(4), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

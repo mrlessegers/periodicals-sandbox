@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editor's best - Kent Jones."
-title_html: "Editor's best - Kent Jones."
+title: "Editor's best. Kent Jones."
+title_html: "Editor's best. Kent Jones."
 permalink: "/articles/upfiperiod_010885.html"
 objectid: "upfiperiod_010885"
 article_identifier: "UPFI-TCC-PER-00160.034"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 34
 issue_total: 132
-nearby: [{"id": "upfiperiod_010882", "title": "Editor's best - Laura Kern.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010883", "title": "Editor's best - Nicolas Rapold.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010884", "title": "Editor's best - Violet Lucca.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010885", "title": "Editor's best - Kent Jones.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_010886", "title": "Personal bests - Joumane Chahine.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010887", "title": "Personal bests - Richard Combs.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010888", "title": "Personal bests - Manohla Dargis.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010884", "title": "Editor's best - Violet Lucca."}
-next: {"id": "upfiperiod_010886", "title": "Personal bests - Joumane Chahine."}
-citations: {"chicago": "Kent Jones, “Editor's best - Kent Jones,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 35.", "mla": "Jones, Kent. “Editor's best - Kent Jones.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 35.", "apa": "Jones, K. (2016, Jan-Feb). Editor's best - Kent Jones. <em>Film Comment</em>, <em>52</em>(1), 35."}
+nearby: [{"id": "upfiperiod_010882", "title": "Editor's best. Laura Kern.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010883", "title": "Editor's best. Nicolas Rapold.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010884", "title": "Editor's best. Violet Lucca.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010885", "title": "Editor's best. Kent Jones.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_010886", "title": "Personal bests. Joumane Chahine.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010887", "title": "Personal bests. Richard Combs.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010888", "title": "Personal bests. Manohla Dargis.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010884", "title": "Editor's best. Violet Lucca."}
+next: {"id": "upfiperiod_010886", "title": "Personal bests. Joumane Chahine."}
+citations: {"chicago": "Kent Jones, “Editor's best. Kent Jones,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 35.", "mla": "Jones, Kent. “Editor's best. Kent Jones.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 35.", "apa": "Jones, K. (2016, Jan-Feb). Editor's best. Kent Jones. <em>Film Comment</em>, <em>52</em>(1), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

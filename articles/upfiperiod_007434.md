@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Snow white a tale of terror."
-title_html: "Reviews - Snow white a tale of terror."
+title: "Reviews. Snow white a tale of terror."
+title_html: "Reviews. Snow white a tale of terror."
 permalink: "/articles/upfiperiod_007434.html"
 objectid: "upfiperiod_007434"
 article_identifier: "UPFI-TCC-PER-00114.071"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 71
 issue_total: 134
-nearby: [{"id": "upfiperiod_007431", "title": "Reviews - A simple wish.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_007432", "title": "Reviews - Smalltime.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007433", "title": "Reviews - Smilla's feeling for snow/Fraulein smillas gespur fur schnee.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007434", "title": "Reviews - Snow white a tale of terror.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_007435", "title": "Reviews - The swan pricess the secret of the castle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007436", "title": "Reviews - Up on the roof.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007437", "title": "Reviews - Welcome to Sarajevo.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007433", "title": "Reviews - Smilla's feeling for snow/Fraulein smillas gespur fur schnee."}
-next: {"id": "upfiperiod_007435", "title": "Reviews - The swan pricess the secret of the castle."}
-citations: {"chicago": "Stella Bruzzi, “Reviews - Snow white a tale of terror,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 53–54.", "mla": "Bruzzi, Stella. “Reviews - Snow white a tale of terror.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 53–54.", "apa": "Bruzzi, S. (1997, Nov). Reviews - Snow white a tale of terror. <em>Sight and Sound</em>, <em>7</em>(11), 53–54."}
+nearby: [{"id": "upfiperiod_007431", "title": "Reviews. A simple wish.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_007432", "title": "Reviews. Smalltime.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007433", "title": "Reviews. Smilla's feeling for snow/Fraulein smillas gespur fur schnee.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007434", "title": "Reviews. Snow white a tale of terror.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_007435", "title": "Reviews. The swan pricess the secret of the castle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007436", "title": "Reviews. Up on the roof.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007437", "title": "Reviews. Welcome to Sarajevo.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007433", "title": "Reviews. Smilla's feeling for snow/Fraulein smillas gespur fur schnee."}
+next: {"id": "upfiperiod_007435", "title": "Reviews. The swan pricess the secret of the castle."}
+citations: {"chicago": "Stella Bruzzi, “Reviews. Snow white a tale of terror,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 53–54.", "mla": "Bruzzi, Stella. “Reviews. Snow white a tale of terror.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 53–54.", "apa": "Bruzzi, S. (1997, Nov). Reviews. Snow white a tale of terror. <em>Sight and Sound</em>, <em>7</em>(11), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

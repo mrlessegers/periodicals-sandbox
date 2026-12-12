@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Venice."
-title_html: "Festivals - Venice."
+title: "Festivals. Venice."
+title_html: "Festivals. Venice."
 permalink: "/articles/upfiperiod_001814.html"
 objectid: "upfiperiod_001814"
 article_identifier: "UPFI-TCC-PER-00041.041"
@@ -26,10 +26,10 @@ issue_year: "1994-1995"
 link_external: ""
 position: 41
 issue_total: 52
-nearby: [{"id": "upfiperiod_001811", "title": "Festivals - Toronto.", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_001812", "title": "Festivals - Vancouver.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001813", "title": "Festivals - San Sebastian.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_001814", "title": "Festivals - Venice.", "pages": "p. 96 (1 p)", "here": true}, {"id": "upfiperiod_001815", "title": "<em>Traps</em>.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_001816", "title": "<em>Sishi Buho (Family Portrait)</em>.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_001817", "title": "<em>Digeh Che Khabar? (What Else is New?)</em>.", "pages": "p. 100 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001813", "title": "Festivals - San Sebastian."}
+nearby: [{"id": "upfiperiod_001811", "title": "Festivals. Toronto.", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_001812", "title": "Festivals. Vancouver.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001813", "title": "Festivals. San Sebastian.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_001814", "title": "Festivals. Venice.", "pages": "p. 96 (1 p)", "here": true}, {"id": "upfiperiod_001815", "title": "<em>Traps</em>.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_001816", "title": "<em>Sishi Buho (Family Portrait)</em>.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_001817", "title": "<em>Digeh Che Khabar? (What Else is New?)</em>.", "pages": "p. 100 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001813", "title": "Festivals. San Sebastian."}
 next: {"id": "upfiperiod_001815", "title": "<em>Traps</em>."}
-citations: {"chicago": "Umberto Rossi, “Festivals - Venice,” <em>Cinemaya: The Asian Film Quarterly</em> 25 & 26, no. 1 (Autumn-Winter 1994-1995): 96.", "mla": "Rossi, Umberto. “Festivals - Venice.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 25 & 26, no. 1, Autumn-Winter 1994-1995, p. 96.", "apa": "Rossi, U. (1994-1995, Autumn-Winter). Festivals - Venice. <em>Cinemaya: The Asian Film Quarterly</em>, <em>25 & 26</em>(1), 96."}
+citations: {"chicago": "Umberto Rossi, “Festivals. Venice,” <em>Cinemaya: The Asian Film Quarterly</em> 25 & 26, no. 1 (Autumn-Winter 1994-1995): 96.", "mla": "Rossi, Umberto. “Festivals. Venice.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 25 & 26, no. 1, Autumn-Winter 1994-1995, p. 96.", "apa": "Rossi, U. (1994-1995, Autumn-Winter). Festivals. Venice. <em>Cinemaya: The Asian Film Quarterly</em>, <em>25 & 26</em>(1), 96."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

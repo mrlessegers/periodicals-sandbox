@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Nine Months."
-title_html: "Reviews - <em>Nine Months</em>."
+title: "Reviews. Nine Months."
+title_html: "Reviews. <em>Nine Months</em>."
 permalink: "/articles/upfiperiod_005814.html"
 objectid: "upfiperiod_005814"
 article_identifier: "UPFI-TCC-PER-00100.034"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 34
 issue_total: 94
-nearby: [{"id": "upfiperiod_005811", "title": "Reviews - <em>My Family</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_005812", "title": "Reviews - <em>The Neon Bible</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_005813", "title": "Reviews - <em>The Net</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005814", "title": "Reviews - <em>Nine Months</em>.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_005815", "title": "Reviews - <em>Pocahontas</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005816", "title": "Reviews - <em>Rudy</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005817", "title": "Reviews - <em>La Separation</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005813", "title": "Reviews - <em>The Net</em>."}
-next: {"id": "upfiperiod_005815", "title": "Reviews - <em>Pocahontas</em>."}
-citations: {"chicago": "Claire Monk, “Reviews - <em>Nine Months</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 56–57.", "mla": "Monk, Claire. “Reviews - <em>Nine Months</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, pp. 56–57.", "apa": "Monk, C. (1995, Oct). Reviews - Nine Months. <em>Sight and Sound</em>, <em>5</em>(10), 56–57."}
+nearby: [{"id": "upfiperiod_005811", "title": "Reviews. <em>My Family</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_005812", "title": "Reviews. <em>The Neon Bible</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_005813", "title": "Reviews. <em>The Net</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005814", "title": "Reviews. <em>Nine Months</em>.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_005815", "title": "Reviews. <em>Pocahontas</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005816", "title": "Reviews. <em>Rudy</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005817", "title": "Reviews. <em>La Separation</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005813", "title": "Reviews. <em>The Net</em>."}
+next: {"id": "upfiperiod_005815", "title": "Reviews. <em>Pocahontas</em>."}
+citations: {"chicago": "Claire Monk, “Reviews. <em>Nine Months</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 56–57.", "mla": "Monk, Claire. “Reviews. <em>Nine Months</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, pp. 56–57.", "apa": "Monk, C. (1995, Oct). Reviews. Nine Months. <em>Sight and Sound</em>, <em>5</em>(10), 56–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

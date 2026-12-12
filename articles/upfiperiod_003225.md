@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Killer Image."
-title_html: "Video - <em>Killer Image</em>."
+title: "Video. Killer Image."
+title_html: "Video. <em>Killer Image</em>."
 permalink: "/articles/upfiperiod_003225.html"
 objectid: "upfiperiod_003225"
 article_identifier: "UPFI-TCC-PER-00078.075"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 75
 issue_total: 145
-nearby: [{"id": "upfiperiod_003222", "title": "Video - <em>Forgotten Prisoners</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003223", "title": "Video - <em>Hurricane Smith</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003224", "title": "Video - <em>I Posed for Playboy</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003225", "title": "Video - <em>Killer Image</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003226", "title": "Video - <em>Lies of the Twins</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003227", "title": "Video - <em>Live from Death Row</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003228", "title": "Video - <em>Past Midnight</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003224", "title": "Video - <em>I Posed for Playboy</em>."}
-next: {"id": "upfiperiod_003226", "title": "Video - <em>Lies of the Twins</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Killer Image</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video - <em>Killer Image</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video - Killer Image. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
+nearby: [{"id": "upfiperiod_003222", "title": "Video. <em>Forgotten Prisoners</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003223", "title": "Video. <em>Hurricane Smith</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003224", "title": "Video. <em>I Posed for Playboy</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003225", "title": "Video. <em>Killer Image</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003226", "title": "Video. <em>Lies of the Twins</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003227", "title": "Video. <em>Live from Death Row</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003228", "title": "Video. <em>Past Midnight</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003224", "title": "Video. <em>I Posed for Playboy</em>."}
+next: {"id": "upfiperiod_003226", "title": "Video. <em>Lies of the Twins</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Killer Image</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video. <em>Killer Image</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video. Killer Image. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

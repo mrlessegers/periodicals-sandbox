@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The unknown girl."
-title_html: "Reviews - The unknown girl."
+title: "Reviews. The unknown girl."
+title_html: "Reviews. The unknown girl."
 permalink: "/articles/upfiperiod_009090.html"
 objectid: "upfiperiod_009090"
 article_identifier: "UPFI-TCC-PER-00130.062"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 62
 issue_total: 89
-nearby: [{"id": "upfiperiod_009087", "title": "Reviews - Sully.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_009088", "title": "Reviews - 13th.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009089", "title": "Reviews - A United Kingdom.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_009090", "title": "Reviews - The unknown girl.", "pages": "p. 90 (1 p)", "here": true}, {"id": "upfiperiod_009091", "title": "Reviews - The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews - We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_009093", "title": "Reviews - Your name.", "pages": "p. 92 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009089", "title": "Reviews - A United Kingdom."}
-next: {"id": "upfiperiod_009091", "title": "Reviews - The wailing."}
-citations: {"chicago": "Hannah McGill, “Reviews - The unknown girl,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 90.", "mla": "McGill, Hannah. “Reviews - The unknown girl.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 90.", "apa": "McGill, H. (2016, Dec). Reviews - The unknown girl. <em>Sight and Sound</em>, <em>26</em>(12), 90."}
+nearby: [{"id": "upfiperiod_009087", "title": "Reviews. Sully.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_009088", "title": "Reviews. 13th.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009089", "title": "Reviews. A United Kingdom.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_009090", "title": "Reviews. The unknown girl.", "pages": "p. 90 (1 p)", "here": true}, {"id": "upfiperiod_009091", "title": "Reviews. The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews. We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_009093", "title": "Reviews. Your name.", "pages": "p. 92 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009089", "title": "Reviews. A United Kingdom."}
+next: {"id": "upfiperiod_009091", "title": "Reviews. The wailing."}
+citations: {"chicago": "Hannah McGill, “Reviews. The unknown girl,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 90.", "mla": "McGill, Hannah. “Reviews. The unknown girl.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 90.", "apa": "McGill, H. (2016, Dec). Reviews. The unknown girl. <em>Sight and Sound</em>, <em>26</em>(12), 90."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

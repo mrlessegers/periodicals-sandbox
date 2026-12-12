@@ -26,8 +26,8 @@ issue_year: "1995"
 link_external: ""
 position: 2
 issue_total: 147
-nearby: [{"id": "upfiperiod_005523", "title": "Editorial - After the screens.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_005525", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005526", "title": "Big and Loud.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005527", "title": "Life's a Dream.", "pages": "pp. 12-15 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_005523", "title": "Editorial - After the screens."}
+nearby: [{"id": "upfiperiod_005523", "title": "Editorial. After the screens.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_005525", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005526", "title": "Big and Loud.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005527", "title": "Life's a Dream.", "pages": "pp. 12-15 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_005523", "title": "Editorial. After the screens."}
 next: {"id": "upfiperiod_005525", "title": "The Business. "}
 citations: {"chicago": "Esi Eshun, “Brussels Notes - Africa's future film,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 5.", "mla": "Eshun, Esi. “Brussels Notes - Africa's future film.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 5.", "apa": "Eshun, E. (1995, Aug). Brussels Notes - Africa's future film. <em>Sight and Sound</em>, <em>5</em>(8), 5."}
 location: "Teddy Co Periodical Collection Section"

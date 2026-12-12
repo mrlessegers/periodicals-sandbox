@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lipstick Camera."
-title_html: "Video - <em>Lipstick Camera</em>."
+title: "Video. Lipstick Camera."
+title_html: "Video. <em>Lipstick Camera</em>."
 permalink: "/articles/upfiperiod_006350.html"
 objectid: "upfiperiod_006350"
 article_identifier: "UPFI-TCC-PER-00104.121"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 121
 issue_total: 162
-nearby: [{"id": "upfiperiod_006347", "title": "Video - <em>Under Seige 2: Dark Territory</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006348", "title": "Video - <em>Avenging Angel</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006349", "title": "Video - <em>Fluke</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006350", "title": "Video - <em>Lipstick Camera</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006351", "title": "Video - <em>Night Hunter</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006352", "title": "Video - <em>No Exit</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006353", "title": "Video - <em>White Tiger</em>.", "pages": "pp. 68-69 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006349", "title": "Video - <em>Fluke</em>."}
-next: {"id": "upfiperiod_006351", "title": "Video - <em>Night Hunter</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Lipstick Camera</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Lipstick Camera</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 68.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Lipstick Camera. <em>Sight and Sound</em>, <em>6</em>(5), 68."}
+nearby: [{"id": "upfiperiod_006347", "title": "Video. <em>Under Seige 2: Dark Territory</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006348", "title": "Video. <em>Avenging Angel</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006349", "title": "Video. <em>Fluke</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006350", "title": "Video. <em>Lipstick Camera</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006351", "title": "Video. <em>Night Hunter</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006352", "title": "Video. <em>No Exit</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006353", "title": "Video. <em>White Tiger</em>.", "pages": "pp. 68-69 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006349", "title": "Video. <em>Fluke</em>."}
+next: {"id": "upfiperiod_006351", "title": "Video. <em>Night Hunter</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Lipstick Camera</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Lipstick Camera</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 68.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. Lipstick Camera. <em>Sight and Sound</em>, <em>6</em>(5), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

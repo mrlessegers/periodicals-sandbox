@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Sexual Life of the Belgians 1950-1978."
-title_html: "Video - The Sexual Life of the Belgians 1950-1978."
+title: "Video. The Sexual Life of the Belgians 1950-1978."
+title_html: "Video. The Sexual Life of the Belgians 1950-1978."
 permalink: "/articles/upfiperiod_005767.html"
 objectid: "upfiperiod_005767"
 article_identifier: "UPFI-TCC-PER-00099.097"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 97
 issue_total: 109
-nearby: [{"id": "upfiperiod_005764", "title": "Video - Rookie of the Year.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005765", "title": "Video - La Rupture.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005766", "title": "Video - The Sandlot Kids.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005767", "title": "Video - The Sexual Life of the Belgians 1950-1978.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005768", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005769", "title": "Video - Some Will, Some Won't.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005770", "title": "Video - Solyent Green.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005766", "title": "Video - The Sandlot Kids."}
+nearby: [{"id": "upfiperiod_005764", "title": "Video. Rookie of the Year.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005765", "title": "Video. La Rupture.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005766", "title": "Video. The Sandlot Kids.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005767", "title": "Video. The Sexual Life of the Belgians 1950-1978.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005768", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005769", "title": "Video. Some Will, Some Won't.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005770", "title": "Video. Solyent Green.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005766", "title": "Video. The Sandlot Kids."}
 next: {"id": "upfiperiod_005768", "title": "End Notes."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Sexual Life of the Belgians 1950-1978,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Sexual Life of the Belgians 1950-1978.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - The Sexual Life of the Belgians 1950-1978. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Sexual Life of the Belgians 1950-1978,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Sexual Life of the Belgians 1950-1978.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. The Sexual Life of the Belgians 1950-1978. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

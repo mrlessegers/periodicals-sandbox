@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Downtown torpedoes."
-title_html: "Video tapevine - Downtown torpedoes."
+title: "Video tapevine. Downtown torpedoes."
+title_html: "Video tapevine. Downtown torpedoes."
 permalink: "/articles/upfiperiod_011749.html"
 objectid: "upfiperiod_011749"
 article_identifier: "UPFI-TCC-PER-00163.008"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 8
 issue_total: 40
-nearby: [{"id": "upfiperiod_011746", "title": "Watchdog news - Destroy all monsters. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011747", "title": "Watchdog news - Godzilla vs king Ghidora; Godzilla and Mothra: the battle for Earth. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011748", "title": "Video tapevine - Dark prince: intimate tales of Marquis de Sade.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011749", "title": "Video tapevine - Downtown torpedoes.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011750", "title": "Video tapevine - Hybrid.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011751", "title": "Video tapevine - Mimic.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011752", "title": "Video tapevine - The night stalker; the night strangler.", "pages": "pp. 13-14 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011748", "title": "Video tapevine - Dark prince: intimate tales of Marquis de Sade."}
-next: {"id": "upfiperiod_011750", "title": "Video tapevine - Hybrid."}
-citations: {"chicago": "John Charles, “Video tapevine - Downtown torpedoes,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 10–11.", "mla": "Charles, John. “Video tapevine - Downtown torpedoes.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 10–11.", "apa": "Charles, J. (1998, July-Aug). Video tapevine - Downtown torpedoes. <em>Video Watchdog</em>, <em>1</em>(46), 10–11."}
+nearby: [{"id": "upfiperiod_011746", "title": "Watchdog news. Destroy all monsters.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011747", "title": "Watchdog news. Godzilla vs king Ghidora; Godzilla and Mothra: the battle for Earth.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011748", "title": "Video tapevine. Dark prince: intimate tales of Marquis de Sade.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011749", "title": "Video tapevine. Downtown torpedoes.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011750", "title": "Video tapevine. Hybrid.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011751", "title": "Video tapevine. Mimic.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011752", "title": "Video tapevine. The night stalker; the night strangler.", "pages": "pp. 13-14 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011748", "title": "Video tapevine. Dark prince: intimate tales of Marquis de Sade."}
+next: {"id": "upfiperiod_011750", "title": "Video tapevine. Hybrid."}
+citations: {"chicago": "John Charles, “Video tapevine. Downtown torpedoes,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 10–11.", "mla": "Charles, John. “Video tapevine. Downtown torpedoes.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 10–11.", "apa": "Charles, J. (1998, July-Aug). Video tapevine. Downtown torpedoes. <em>Video Watchdog</em>, <em>1</em>(46), 10–11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

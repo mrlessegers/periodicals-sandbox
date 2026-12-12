@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - The chamber."
-title_html: "Reviews  - The chamber."
+title: "Reviews . The chamber."
+title_html: "Reviews . The chamber."
 permalink: "/articles/upfiperiod_006977.html"
 objectid: "upfiperiod_006977"
 article_identifier: "UPFI-TCC-PER-00110.016"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 16
 issue_total: 90
-nearby: [{"id": "upfiperiod_006974", "title": "Reviews  - Adrenalin fear the rush.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006975", "title": "Reviews  - Alive and kicking/ Indian summer.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006976", "title": "Reviews  - Anaconda.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_006977", "title": "Reviews  - The chamber.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_006978", "title": "Reviews  - Con air.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_006979", "title": "Reviews  - Entertaining angels the Dorothy Day story.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_006980", "title": "Reviews  - The fifth element/ le cinquieme element.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006976", "title": "Reviews  - Anaconda."}
-next: {"id": "upfiperiod_006978", "title": "Reviews  - Con air."}
-citations: {"chicago": "Philip Kemp, “Reviews  - The chamber,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 36–37.", "mla": "Kemp, Philip. “Reviews  - The chamber.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, pp. 36–37.", "apa": "Kemp, P. (1997, July). Reviews  - The chamber. <em>Sight and Sound</em>, <em>7</em>(7), 36–37."}
+nearby: [{"id": "upfiperiod_006974", "title": "Reviews . Adrenalin fear the rush.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006975", "title": "Reviews . Alive and kicking/ Indian summer.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006976", "title": "Reviews . Anaconda.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_006977", "title": "Reviews . The chamber.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_006978", "title": "Reviews . Con air.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_006979", "title": "Reviews . Entertaining angels the Dorothy Day story.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_006980", "title": "Reviews . The fifth element/ le cinquieme element.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006976", "title": "Reviews . Anaconda."}
+next: {"id": "upfiperiod_006978", "title": "Reviews . Con air."}
+citations: {"chicago": "Philip Kemp, “Reviews . The chamber,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 36–37.", "mla": "Kemp, Philip. “Reviews . The chamber.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, pp. 36–37.", "apa": "Kemp, P. (1997, July). Reviews . The chamber. <em>Sight and Sound</em>, <em>7</em>(7), 36–37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

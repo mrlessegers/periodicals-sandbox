@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Keep the Aspidistra flying."
-title_html: "Reviews - Keep the Aspidistra flying."
+title: "Reviews. Keep the Aspidistra flying."
+title_html: "Reviews. Keep the Aspidistra flying."
 permalink: "/articles/upfiperiod_007424.html"
 objectid: "upfiperiod_007424"
 article_identifier: "UPFI-TCC-PER-00114.061"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 61
 issue_total: 134
-nearby: [{"id": "upfiperiod_007421", "title": "Reviews - The game.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007422", "title": "Reviews - G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007423", "title": "Reviews - Inventing the Abbotts.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007424", "title": "Reviews - Keep the Aspidistra flying.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_007425", "title": "Reviews - L.A. confidential.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007426", "title": "Reviews - Lawn dogs.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007427", "title": "Reviews - A life less ordinary.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007423", "title": "Reviews - Inventing the Abbotts."}
-next: {"id": "upfiperiod_007425", "title": "Reviews - L.A. confidential."}
-citations: {"chicago": "Claire Monk, “Reviews - Keep the Aspidistra flying,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 44.", "mla": "Monk, Claire. “Reviews - Keep the Aspidistra flying.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 44.", "apa": "Monk, C. (1997, Nov). Reviews - Keep the Aspidistra flying. <em>Sight and Sound</em>, <em>7</em>(11), 44."}
+nearby: [{"id": "upfiperiod_007421", "title": "Reviews. The game.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007422", "title": "Reviews. G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007423", "title": "Reviews. Inventing the Abbotts.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007424", "title": "Reviews. Keep the Aspidistra flying.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_007425", "title": "Reviews. L.A. confidential.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007426", "title": "Reviews. Lawn dogs.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007427", "title": "Reviews. A life less ordinary.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007423", "title": "Reviews. Inventing the Abbotts."}
+next: {"id": "upfiperiod_007425", "title": "Reviews. L.A. confidential."}
+citations: {"chicago": "Claire Monk, “Reviews. Keep the Aspidistra flying,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 44.", "mla": "Monk, Claire. “Reviews. Keep the Aspidistra flying.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 44.", "apa": "Monk, C. (1997, Nov). Reviews. Keep the Aspidistra flying. <em>Sight and Sound</em>, <em>7</em>(11), 44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

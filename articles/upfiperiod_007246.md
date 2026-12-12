@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bogus bandits/The devil's brother."
-title_html: "Video - Bogus bandits/The devil's brother."
+title: "Video. Bogus bandits/The devil's brother."
+title_html: "Video. Bogus bandits/The devil's brother."
 permalink: "/articles/upfiperiod_007246.html"
 objectid: "upfiperiod_007246"
 article_identifier: "UPFI-TCC-PER-00112.068"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 68
 issue_total: 90
-nearby: [{"id": "upfiperiod_007243", "title": "Video - Twilight man.", "pages": "", "here": false}, {"id": "upfiperiod_007244", "title": "Video - Ultimate revenge (Sioux city).", "pages": "", "here": false}, {"id": "upfiperiod_007245", "title": "Video - Angel baby.", "pages": "", "here": false}, {"id": "upfiperiod_007246", "title": "Video - Bogus bandits/The devil's brother.", "pages": "", "here": true}, {"id": "upfiperiod_007247", "title": "Video - Buffalo Bill and the indians or sitting bull's history lesson.", "pages": "", "here": false}, {"id": "upfiperiod_007248", "title": "Video - Dakota.", "pages": "", "here": false}, {"id": "upfiperiod_007249", "title": "Video - Dead man.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007245", "title": "Video - Angel baby."}
-next: {"id": "upfiperiod_007247", "title": "Video - Buffalo Bill and the indians or sitting bull's history lesson."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Bogus bandits/The devil's brother,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Bogus bandits/The devil's brother.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Bogus bandits/The devil's brother. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007243", "title": "Video. Twilight man.", "pages": "", "here": false}, {"id": "upfiperiod_007244", "title": "Video. Ultimate revenge (Sioux city).", "pages": "", "here": false}, {"id": "upfiperiod_007245", "title": "Video. Angel baby.", "pages": "", "here": false}, {"id": "upfiperiod_007246", "title": "Video. Bogus bandits/The devil's brother.", "pages": "", "here": true}, {"id": "upfiperiod_007247", "title": "Video. Buffalo Bill and the indians or sitting bull's history lesson.", "pages": "", "here": false}, {"id": "upfiperiod_007248", "title": "Video. Dakota.", "pages": "", "here": false}, {"id": "upfiperiod_007249", "title": "Video. Dead man.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007245", "title": "Video. Angel baby."}
+next: {"id": "upfiperiod_007247", "title": "Video. Buffalo Bill and the indians or sitting bull's history lesson."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Bogus bandits/The devil's brother,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Bogus bandits/The devil's brother.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Bogus bandits/The devil's brother. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

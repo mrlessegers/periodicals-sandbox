@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Wuthering Heights."
-title_html: "Video - <em>Wuthering Heights</em>."
+title: "Video. Wuthering Heights."
+title_html: "Video. <em>Wuthering Heights</em>."
 permalink: "/articles/upfiperiod_006622.html"
 objectid: "upfiperiod_006622"
 article_identifier: "UPFI-TCC-PER-00106.139"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 139
 issue_total: 144
-nearby: [{"id": "upfiperiod_006619", "title": "Video - <em>Those Magnifecent Men in Their Flying Machines Or How I Flew From London to Paris in 25 Hours and 11 Minutes</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006620", "title": "Video - <em>The Tit & The Moon/La Teta y la Luna/La teta i la Illuna/ La Lune et le teton</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006621", "title": "Video - <em>Tommy Boy</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006622", "title": "Video - <em>Wuthering Heights</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006623", "title": "Video - <em>Alligator Eyes</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006624", "title": "Video - <em>Heroes Shed No Tears</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006625", "title": "Video - <em>She Killed In Ecstasy/Mrs Hyde/Sie Toete in Ekstase</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006621", "title": "Video - <em>Tommy Boy</em>."}
-next: {"id": "upfiperiod_006623", "title": "Video - <em>Alligator Eyes</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Wuthering Heights</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Wuthering Heights</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - Wuthering Heights. <em>Sight and Sound</em>, <em>7</em>(2), 68."}
+nearby: [{"id": "upfiperiod_006619", "title": "Video. <em>Those Magnifecent Men in Their Flying Machines Or How I Flew From London to Paris in 25 Hours and 11 Minutes</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006620", "title": "Video. <em>The Tit & The Moon/La Teta y la Luna/La teta i la Illuna/ La Lune et le teton</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006621", "title": "Video. <em>Tommy Boy</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006622", "title": "Video. <em>Wuthering Heights</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006623", "title": "Video. <em>Alligator Eyes</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006624", "title": "Video. <em>Heroes Shed No Tears</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006625", "title": "Video. <em>She Killed In Ecstasy/Mrs Hyde/Sie Toete in Ekstase</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006621", "title": "Video. <em>Tommy Boy</em>."}
+next: {"id": "upfiperiod_006623", "title": "Video. <em>Alligator Eyes</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Wuthering Heights</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Wuthering Heights</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. Wuthering Heights. <em>Sight and Sound</em>, <em>7</em>(2), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Iranian New Wave - Beyond the Shadow of a Doubt."
-title_html: "Iranian New Wave - Beyond the Shadow of a Doubt."
+title: "Iranian New Wave. Beyond the Shadow of a Doubt."
+title_html: "Iranian New Wave. Beyond the Shadow of a Doubt."
 permalink: "/articles/upfiperiod_001740.html"
 objectid: "upfiperiod_001740"
 article_identifier: "UPFI-TCC-PER-00039.023"
@@ -26,10 +26,10 @@ issue_year: "1993-1994"
 link_external: ""
 position: 23
 issue_total: 28
-nearby: [{"id": "upfiperiod_001737", "title": "Festivals - Udaipur.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_001738", "title": "The Third International Netpac Conference.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001739", "title": "Syrian Cinema: A Difficult Self-Assertion.", "pages": "pp. 48-50 (2 p)", "here": false}, {"id": "upfiperiod_001740", "title": "Iranian New Wave - Beyond the Shadow of a Doubt.", "pages": "pp. 52-56 (3 p)", "here": true}, {"id": "upfiperiod_001741", "title": "Iranian New Wave - Documentary Cinema: A Voice Fading into the Past.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_001742", "title": "Iranian New Wave - The Poster as Individual Idiom.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_001743", "title": "Iranian New Wave - The Short Film: Staying Afloat.", "pages": "pp. 60-61 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001737", "title": "Festivals. Udaipur.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_001738", "title": "The Third International Netpac Conference.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001739", "title": "Syrian Cinema: A Difficult Self-Assertion.", "pages": "pp. 48-50 (2 p)", "here": false}, {"id": "upfiperiod_001740", "title": "Iranian New Wave. Beyond the Shadow of a Doubt.", "pages": "pp. 52-56 (3 p)", "here": true}, {"id": "upfiperiod_001741", "title": "Iranian New Wave. Documentary Cinema: A Voice Fading into the Past.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_001742", "title": "Iranian New Wave. The Poster as Individual Idiom.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_001743", "title": "Iranian New Wave. The Short Film: Staying Afloat.", "pages": "pp. 60-61 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_001739", "title": "Syrian Cinema: A Difficult Self-Assertion."}
-next: {"id": "upfiperiod_001741", "title": "Iranian New Wave - Documentary Cinema: A Voice Fading into the Past."}
-citations: {"chicago": "Houshang Golmakani, “Iranian New Wave - Beyond the Shadow of a Doubt,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 52–56.", "mla": "Golmakani, Houshang. “Iranian New Wave - Beyond the Shadow of a Doubt.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 52–56.", "apa": "Golmakani, H. (1993-1994, Winter). Iranian New Wave - Beyond the Shadow of a Doubt. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 52–56."}
+next: {"id": "upfiperiod_001741", "title": "Iranian New Wave. Documentary Cinema: A Voice Fading into the Past."}
+citations: {"chicago": "Houshang Golmakani, “Iranian New Wave. Beyond the Shadow of a Doubt,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 52–56.", "mla": "Golmakani, Houshang. “Iranian New Wave. Beyond the Shadow of a Doubt.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 52–56.", "apa": "Golmakani, H. (1993-1994, Winter). Iranian New Wave. Beyond the Shadow of a Doubt. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 52–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

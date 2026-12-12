@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Twin town."
-title_html: "Video - Twin town."
+title: "Video. Twin town."
+title_html: "Video. Twin town."
 permalink: "/articles/upfiperiod_007235.html"
 objectid: "upfiperiod_007235"
 article_identifier: "UPFI-TCC-PER-00112.057"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 57
 issue_total: 90
-nearby: [{"id": "upfiperiod_007232", "title": "Video - The mirror has two faces.", "pages": "", "here": false}, {"id": "upfiperiod_007233", "title": "Video - Normal life.", "pages": "", "here": false}, {"id": "upfiperiod_007234", "title": "Video - Ransom.", "pages": "", "here": false}, {"id": "upfiperiod_007235", "title": "Video - Twin town.", "pages": "", "here": true}, {"id": "upfiperiod_007236", "title": "Video - Walking and talking.", "pages": "", "here": false}, {"id": "upfiperiod_007237", "title": "Video - Bogus.", "pages": "", "here": false}, {"id": "upfiperiod_007238", "title": "Video - Exception to the Rule.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007234", "title": "Video - Ransom."}
-next: {"id": "upfiperiod_007236", "title": "Video - Walking and talking."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Twin town,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Twin town.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Twin town. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007232", "title": "Video. The mirror has two faces.", "pages": "", "here": false}, {"id": "upfiperiod_007233", "title": "Video. Normal life.", "pages": "", "here": false}, {"id": "upfiperiod_007234", "title": "Video. Ransom.", "pages": "", "here": false}, {"id": "upfiperiod_007235", "title": "Video. Twin town.", "pages": "", "here": true}, {"id": "upfiperiod_007236", "title": "Video. Walking and talking.", "pages": "", "here": false}, {"id": "upfiperiod_007237", "title": "Video. Bogus.", "pages": "", "here": false}, {"id": "upfiperiod_007238", "title": "Video. Exception to the Rule.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007234", "title": "Video. Ransom."}
+next: {"id": "upfiperiod_007236", "title": "Video. Walking and talking."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Twin town,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Twin town.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Twin town. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

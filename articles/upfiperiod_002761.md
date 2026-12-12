@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Print Is Alive and Well at Cineaste."
-title_html: "Editorial - Print Is Alive and Well at Cineaste."
+title: "Editorial. Print Is Alive and Well at Cineaste."
+title_html: "Editorial. Print Is Alive and Well at Cineaste."
 permalink: "/articles/upfiperiod_002761.html"
 objectid: "upfiperiod_002761"
 article_identifier: "UPFI-TCC-PER-00071.001"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 1
 issue_total: 38
-nearby: [{"id": "upfiperiod_002761", "title": "Editorial - Print Is Alive and Well at Cineaste.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002762", "title": "Before Citizen Kane: Orson Welles and the Making of Too Much Johnson.", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_002763", "title": "Film Editing, Plumbing, and Revolution: An Interview with Walter Murch.", "pages": "pp. 8-12 (5 p)", "here": false}, {"id": "upfiperiod_002764", "title": "Back to the Boys: An Interview with William Friedkin.", "pages": "pp. 13-15 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002761", "title": "Editorial. Print Is Alive and Well at Cineaste.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002762", "title": "Before Citizen Kane: Orson Welles and the Making of Too Much Johnson.", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_002763", "title": "Film Editing, Plumbing, and Revolution: An Interview with Walter Murch.", "pages": "pp. 8-12 (5 p)", "here": false}, {"id": "upfiperiod_002764", "title": "Back to the Boys: An Interview with William Friedkin.", "pages": "pp. 13-15 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_002762", "title": "Before Citizen Kane: Orson Welles and the Making of Too Much Johnson."}
-citations: {"chicago": "The Editors, “Editorial - Print Is Alive and Well at Cineaste,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 1.", "mla": "The Editors. “Editorial - Print Is Alive and Well at Cineaste.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, p. 1.", "apa": "The Editors (2015, Fall). Editorial - Print Is Alive and Well at Cineaste. <em>Cineaste</em>, <em>40</em>(4), 1."}
+citations: {"chicago": "The Editors, “Editorial. Print Is Alive and Well at Cineaste,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 1.", "mla": "The Editors. “Editorial. Print Is Alive and Well at Cineaste.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, p. 1.", "apa": "The Editors (2015, Fall). Editorial. Print Is Alive and Well at Cineaste. <em>Cineaste</em>, <em>40</em>(4), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

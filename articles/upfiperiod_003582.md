@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Clothes In The Wardrobe."
-title_html: "Reviews - <em>Clothes In The Wardrobe</em>."
+title: "Reviews. Clothes In The Wardrobe."
+title_html: "Reviews. <em>Clothes In The Wardrobe</em>."
 permalink: "/articles/upfiperiod_003582.html"
 objectid: "upfiperiod_003582"
 article_identifier: "UPFI-TCC-PER-00081.039"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 39
 issue_total: 131
-nearby: [{"id": "upfiperiod_003579", "title": "Reviews - <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003580", "title": "Reviews - <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003581", "title": "Reviews - <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003582", "title": "Reviews - <em>Clothes In The Wardrobe</em>.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_003583", "title": "Reviews - <em>Dead Romantic</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003584", "title": "Reviews - <em>Maria's Child</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003585", "title": "Reviews - <em>Voices in the Garden</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003581", "title": "Reviews - <em>Nox w Wodzie (Knife in the Water)</em>."}
-next: {"id": "upfiperiod_003583", "title": "Reviews - <em>Dead Romantic</em>."}
-citations: {"chicago": "Farrah Anwar, “Reviews - <em>Clothes In The Wardrobe</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 55.", "mla": "Anwar, Farrah. “Reviews - <em>Clothes In The Wardrobe</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 55.", "apa": "Anwar, F. (1993, Mar). Reviews - Clothes In The Wardrobe. <em>Sight and Sound</em>, <em>3</em>(3), 55."}
+nearby: [{"id": "upfiperiod_003579", "title": "Reviews. <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003580", "title": "Reviews. <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003581", "title": "Reviews. <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003582", "title": "Reviews. <em>Clothes In The Wardrobe</em>.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_003583", "title": "Reviews. <em>Dead Romantic</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003584", "title": "Reviews. <em>Maria's Child</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003585", "title": "Reviews. <em>Voices in the Garden</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003581", "title": "Reviews. <em>Nox w Wodzie (Knife in the Water)</em>."}
+next: {"id": "upfiperiod_003583", "title": "Reviews. <em>Dead Romantic</em>."}
+citations: {"chicago": "Farrah Anwar, “Reviews. <em>Clothes In The Wardrobe</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 55.", "mla": "Anwar, Farrah. “Reviews. <em>Clothes In The Wardrobe</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 55.", "apa": "Anwar, F. (1993, Mar). Reviews. Clothes In The Wardrobe. <em>Sight and Sound</em>, <em>3</em>(3), 55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

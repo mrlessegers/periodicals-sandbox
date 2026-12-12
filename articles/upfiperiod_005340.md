@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - I.Q.."
-title_html: "Reviews - I.Q.."
+title: "Reviews. I.Q.."
+title_html: "Reviews. I.Q.."
 permalink: "/articles/upfiperiod_005340.html"
 objectid: "upfiperiod_005340"
 article_identifier: "UPFI-TCC-PER-00096.024"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 24
 issue_total: 108
-nearby: [{"id": "upfiperiod_005337", "title": "Reviews - I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_005338", "title": "Reviews - I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews - Immortal Beloved.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_005340", "title": "Reviews - I.Q..", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_005341", "title": "Reviews - Little Women.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005342", "title": "Reviews - Mrs. Parker and the Vicious Circle.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005343", "title": "Reviews - Natural Born Killers.", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005339", "title": "Reviews - Immortal Beloved."}
-next: {"id": "upfiperiod_005341", "title": "Reviews - Little Women."}
-citations: {"chicago": "Chris Darke, “Reviews - I.Q,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 42.", "mla": "Darke, Chris. “Reviews - I.Q.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 42.", "apa": "Darke, C. (1995, Mar). Reviews - I.Q. <em>Sight and Sound</em>, <em>5</em>(3), 42."}
+nearby: [{"id": "upfiperiod_005337", "title": "Reviews. I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_005338", "title": "Reviews. I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews. Immortal Beloved.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_005340", "title": "Reviews. I.Q..", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_005341", "title": "Reviews. Little Women.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005342", "title": "Reviews. Mrs. Parker and the Vicious Circle.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005343", "title": "Reviews. Natural Born Killers.", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005339", "title": "Reviews. Immortal Beloved."}
+next: {"id": "upfiperiod_005341", "title": "Reviews. Little Women."}
+citations: {"chicago": "Chris Darke, “Reviews. I.Q,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 42.", "mla": "Darke, Chris. “Reviews. I.Q.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 42.", "apa": "Darke, C. (1995, Mar). Reviews. I.Q. <em>Sight and Sound</em>, <em>5</em>(3), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

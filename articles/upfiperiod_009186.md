@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Hitler in Los Angeles."
-title_html: "Books - Hitler in Los Angeles."
+title: "Books. Hitler in Los Angeles."
+title_html: "Books. Hitler in Los Angeles."
 permalink: "/articles/upfiperiod_009186.html"
 objectid: "upfiperiod_009186"
 article_identifier: "UPFI-TCC-PER-00131.068"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 68
 issue_total: 72
-nearby: [{"id": "upfiperiod_009183", "title": "Reviews - The wonderful worlds of Ray Harryhausen, Vol 2.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_009184", "title": "Reviews - Four friends.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009185", "title": "Books - The ages of Lulu: pandora's box.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_009186", "title": "Books - Hitler in Los Angeles.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_009187", "title": "Books - Movies that mattered.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009188", "title": "Books - The films of Terence Fisher.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009189", "title": "Books - I am (not) a number.", "pages": "p. 93 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009185", "title": "Books - The ages of Lulu: pandora's box."}
-next: {"id": "upfiperiod_009187", "title": "Books - Movies that mattered."}
-citations: {"chicago": "Tom Charity, “Books - Hitler in Los Angeles,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 91.", "mla": "Charity, Tom. “Books - Hitler in Los Angeles.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 91.", "apa": "Charity, T. (2018, Feb). Books - Hitler in Los Angeles. <em>Sight and Sound</em>, <em>28</em>(2), 91."}
+nearby: [{"id": "upfiperiod_009183", "title": "Reviews. The wonderful worlds of Ray Harryhausen, Vol 2.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_009184", "title": "Reviews. Four friends.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009185", "title": "Books. The ages of Lulu: pandora's box.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_009186", "title": "Books. Hitler in Los Angeles.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_009187", "title": "Books. Movies that mattered.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009188", "title": "Books. The films of Terence Fisher.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009189", "title": "Books. I am (not) a number.", "pages": "p. 93 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009185", "title": "Books. The ages of Lulu: pandora's box."}
+next: {"id": "upfiperiod_009187", "title": "Books. Movies that mattered."}
+citations: {"chicago": "Tom Charity, “Books. Hitler in Los Angeles,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 91.", "mla": "Charity, Tom. “Books. Hitler in Los Angeles.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 91.", "apa": "Charity, T. (2018, Feb). Books. Hitler in Los Angeles. <em>Sight and Sound</em>, <em>28</em>(2), 91."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Lessons in life - An education."
-title_html: "Reviews - Lessons in life - An education."
+title: "Reviews. Lessons in life - An education."
+title_html: "Reviews. Lessons in life - An education."
 permalink: "/articles/upfiperiod_008674.html"
 objectid: "upfiperiod_008674"
 article_identifier: "UPFI-TCC-PER-00126.034"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 34
 issue_total: 94
-nearby: [{"id": "upfiperiod_008671", "title": "It's a small country.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_008672", "title": "The vampire next door.", "pages": "pp. 40-42 & 44 (4 p)", "here": false}, {"id": "upfiperiod_008673", "title": "A stake through the heart.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008674", "title": "Reviews - Lessons in life - An education.", "pages": "pp. 48-49 & 57 (3 p)", "here": true}, {"id": "upfiperiod_008675", "title": "Reviews - Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews - Army of crime.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008677", "title": "Reviews - Baabarr.", "pages": "p. 51 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008671", "title": "It's a small country.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_008672", "title": "The vampire next door.", "pages": "pp. 40-42 & 44 (4 p)", "here": false}, {"id": "upfiperiod_008673", "title": "A stake through the heart.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008674", "title": "Reviews. Lessons in life - An education.", "pages": "pp. 48-49 & 57 (3 p)", "here": true}, {"id": "upfiperiod_008675", "title": "Reviews. Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews. Army of crime.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008677", "title": "Reviews. Baabarr.", "pages": "p. 51 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_008673", "title": "A stake through the heart."}
-next: {"id": "upfiperiod_008675", "title": "Reviews - Life vs education."}
-citations: {"chicago": "Carey Mulligan, “Reviews - Lessons in life - An education,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 48–49 & 57.", "mla": "Mulligan, Carey. “Reviews - Lessons in life - An education.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 48–49 & 57.", "apa": "Mulligan, C. (2009, Nov). Reviews - Lessons in life - An education. <em>Sight and Sound</em>, <em>19</em>(11), 48–49 & 57."}
+next: {"id": "upfiperiod_008675", "title": "Reviews. Life vs education."}
+citations: {"chicago": "Carey Mulligan, “Reviews. Lessons in life - An education,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 48–49 & 57.", "mla": "Mulligan, Carey. “Reviews. Lessons in life - An education.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 48–49 & 57.", "apa": "Mulligan, C. (2009, Nov). Reviews. Lessons in life - An education. <em>Sight and Sound</em>, <em>19</em>(11), 48–49 & 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,8 +26,8 @@ issue_year: "1998"
 link_external: ""
 position: 29
 issue_total: 30
-nearby: [{"id": "upfiperiod_002072", "title": "Festivals - Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals - Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002074", "title": "Festivals - Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_002076", "title": "Musings - On Being in the Movies.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002074", "title": "Festivals - Trivandrum."}
+nearby: [{"id": "upfiperiod_002072", "title": "Festivals. Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals. Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002074", "title": "Festivals. Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_002076", "title": "Musings - On Being in the Movies.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002074", "title": "Festivals. Trivandrum."}
 next: {"id": "upfiperiod_002076", "title": "Musings - On Being in the Movies."}
 citations: {"chicago": "“Awards,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 64–65.", "mla": "“Awards.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 64–65.", "apa": "(1998). Awards. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 64–65."}
 location: "Teddy Co Periodical Collection Section"

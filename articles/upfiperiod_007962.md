@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The man in the iron mask."
-title_html: "Reviews - The man in the iron mask."
+title: "Reviews. The man in the iron mask."
+title_html: "Reviews. The man in the iron mask."
 permalink: "/articles/upfiperiod_007962.html"
 objectid: "upfiperiod_007962"
 article_identifier: "UPFI-TCC-PER-00119.028"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 28
 issue_total: 97
-nearby: [{"id": "upfiperiod_007959", "title": "Reviews - Junk mail/ budbringeren/ postbudet der vidste for meget.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007960", "title": "Reviews - Kundun.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007961", "title": "Reviews - Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews - The man in the iron mask.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_007963", "title": "Reviews - Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007964", "title": "Reviews - Money talks.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007965", "title": "Reviews - Mortal kombat 2 annihilation.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007961", "title": "Reviews - Love etc."}
-next: {"id": "upfiperiod_007963", "title": "Reviews - Middleton's changeling."}
-citations: {"chicago": "Rob White, “Reviews - The man in the iron mask,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 43.", "mla": "White, Rob. “Reviews - The man in the iron mask.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 43.", "apa": "White, R. (1998, Apr). Reviews - The man in the iron mask. <em>Sight and Sound</em>, <em>8</em>(4), 43."}
+nearby: [{"id": "upfiperiod_007959", "title": "Reviews. Junk mail/ budbringeren/ postbudet der vidste for meget.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007960", "title": "Reviews. Kundun.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007961", "title": "Reviews. Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews. The man in the iron mask.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_007963", "title": "Reviews. Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007964", "title": "Reviews. Money talks.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007965", "title": "Reviews. Mortal kombat 2 annihilation.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007961", "title": "Reviews. Love etc."}
+next: {"id": "upfiperiod_007963", "title": "Reviews. Middleton's changeling."}
+citations: {"chicago": "Rob White, “Reviews. The man in the iron mask,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 43.", "mla": "White, Rob. “Reviews. The man in the iron mask.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 43.", "apa": "White, R. (1998, Apr). Reviews. The man in the iron mask. <em>Sight and Sound</em>, <em>8</em>(4), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

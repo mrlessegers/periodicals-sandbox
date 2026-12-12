@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Television - Hall of mirrors."
-title_html: "Television - Hall of mirrors."
+title: "Television. Hall of mirrors."
+title_html: "Television. Hall of mirrors."
 permalink: "/articles/upfiperiod_003152.html"
 objectid: "upfiperiod_003152"
 article_identifier: "UPFI-TCC-PER-00078.002"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 2
 issue_total: 145
-nearby: [{"id": "upfiperiod_003151", "title": "Editorial - After the fall.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003152", "title": "Television - Hall of mirrors.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_003153", "title": "London - Touch of evil.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003154", "title": "Once Upon a Time in Paris.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003155", "title": "Leos Carax.", "pages": "pp. 10-11 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003151", "title": "Editorial - After the fall."}
-next: {"id": "upfiperiod_003153", "title": "London - Touch of evil."}
-citations: {"chicago": "John Harkness, “Television - Hall of mirrors,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 4.", "mla": "Harkness, John. “Television - Hall of mirrors.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 4.", "apa": "Harkness, J. (1992, Sept). Television - Hall of mirrors. <em>Sight and Sound</em>, <em>2</em>(5), 4."}
+nearby: [{"id": "upfiperiod_003151", "title": "Editorial. After the fall.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003152", "title": "Television. Hall of mirrors.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_003153", "title": "London. Touch of evil.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003154", "title": "Once Upon a Time in Paris.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003155", "title": "Leos Carax.", "pages": "pp. 10-11 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003151", "title": "Editorial. After the fall."}
+next: {"id": "upfiperiod_003153", "title": "London. Touch of evil."}
+citations: {"chicago": "John Harkness, “Television. Hall of mirrors,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 4.", "mla": "Harkness, John. “Television. Hall of mirrors.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 4.", "apa": "Harkness, J. (1992, Sept). Television. Hall of mirrors. <em>Sight and Sound</em>, <em>2</em>(5), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

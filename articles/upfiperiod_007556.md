@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - DNA."
-title_html: "Video - DNA."
+title: "Video. DNA."
+title_html: "Video. DNA."
 permalink: "/articles/upfiperiod_007556.html"
 objectid: "upfiperiod_007556"
 article_identifier: "UPFI-TCC-PER-00115.058"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 58
 issue_total: 88
-nearby: [{"id": "upfiperiod_007553", "title": "Video - Stephen King's thinner.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007554", "title": "Video - Bulletproof.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007555", "title": "Video - Dead silence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007556", "title": "Video - DNA.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007557", "title": "Video - Gold in the streets.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007558", "title": "Video - Invasion of privacy/todliche umstande.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007559", "title": "Video - The peacemaker.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007555", "title": "Video - Dead silence."}
-next: {"id": "upfiperiod_007557", "title": "Video - Gold in the streets."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - DNA,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - DNA.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - DNA. <em>Sight and Sound</em>, <em>7</em>(12), 60."}
+nearby: [{"id": "upfiperiod_007553", "title": "Video. Stephen King's thinner.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007554", "title": "Video. Bulletproof.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007555", "title": "Video. Dead silence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007556", "title": "Video. DNA.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007557", "title": "Video. Gold in the streets.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007558", "title": "Video. Invasion of privacy/todliche umstande.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007559", "title": "Video. The peacemaker.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007555", "title": "Video. Dead silence."}
+next: {"id": "upfiperiod_007557", "title": "Video. Gold in the streets."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. DNA,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. DNA.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. DNA. <em>Sight and Sound</em>, <em>7</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

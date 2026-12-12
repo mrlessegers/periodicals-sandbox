@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom."
-title_html: "Video - <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>."
+title: "Video. The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom."
+title_html: "Video. <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>."
 permalink: "/articles/upfiperiod_005084.html"
 objectid: "upfiperiod_005084"
 article_identifier: "UPFI-TCC-PER-00093.062"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 62
 issue_total: 109
-nearby: [{"id": "upfiperiod_005081", "title": "Video - <em>Amelia Earhart: The Final Flight</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005082", "title": "Video - <em>Geronimo</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005083", "title": "Video - <em>Heart of Darkness</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005084", "title": "Video - <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005085", "title": "Video - <em>Revenge of the Nerds IV: Nerds in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005086", "title": "Private View - Chance encounters. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005087", "title": "Video - <em>The Substitute Wife</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005083", "title": "Video - <em>Heart of Darkness</em>."}
-next: {"id": "upfiperiod_005085", "title": "Video - <em>Revenge of the Nerds IV: Nerds in Love</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom. <em>Sight and Sound</em>, <em>4</em>(12), 60."}
+nearby: [{"id": "upfiperiod_005081", "title": "Video. <em>Amelia Earhart: The Final Flight</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005082", "title": "Video. <em>Geronimo</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005083", "title": "Video. <em>Heart of Darkness</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005084", "title": "Video. <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005085", "title": "Video. <em>Revenge of the Nerds IV: Nerds in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005086", "title": "Private View. Chance encounters.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005087", "title": "Video. <em>The Substitute Wife</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005083", "title": "Video. <em>Heart of Darkness</em>."}
+next: {"id": "upfiperiod_005085", "title": "Video. <em>Revenge of the Nerds IV: Nerds in Love</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. The Positively True Adventures of the Alleged Texas Cheerleader-Mudering Mom. <em>Sight and Sound</em>, <em>4</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

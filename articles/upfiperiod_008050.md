@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Television - The baby and the bathwater."
-title_html: "Television - The baby and the bathwater."
+title: "Television. The baby and the bathwater."
+title_html: "Television. The baby and the bathwater."
 permalink: "/articles/upfiperiod_008050.html"
 objectid: "upfiperiod_008050"
 article_identifier: "UPFI-TCC-PER-00120.018"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 18
 issue_total: 105
-nearby: [{"id": "upfiperiod_008047", "title": "Sight and sound a-z of cinema - z : zoetrope.", "pages": "pp. 28-30 (4 p)", "here": false}, {"id": "upfiperiod_008048", "title": "Television - Four dogs in a flat.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008049", "title": "Television - One watchdog.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008050", "title": "Television - The baby and the bathwater.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_008051", "title": "Television - Saloon-bar science.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008052", "title": "Television - 100 tribe nation.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_008053", "title": "Reviews - Eye travel - journey to the beginning of the world/ viagem ao principio do mundo/ voyage au debut du monde.", "pages": "pp. 34-35 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008049", "title": "Television - One watchdog."}
-next: {"id": "upfiperiod_008051", "title": "Television - Saloon-bar science."}
-citations: {"chicago": "Ray Cathode, “Television - The baby and the bathwater,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 32.", "mla": "Cathode, Ray. “Television - The baby and the bathwater.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 32.", "apa": "Cathode, R. (1998, July). Television - The baby and the bathwater. <em>Sight and Sound</em>, <em>8</em>(7), 32."}
+nearby: [{"id": "upfiperiod_008047", "title": "Sight and sound a-z of cinema - z : zoetrope.", "pages": "pp. 28-30 (4 p)", "here": false}, {"id": "upfiperiod_008048", "title": "Television. Four dogs in a flat.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008049", "title": "Television. One watchdog.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008050", "title": "Television. The baby and the bathwater.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_008051", "title": "Television. Saloon-bar science.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008052", "title": "Television. 100 tribe nation.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_008053", "title": "Reviews. Eye travel - journey to the beginning of the world/ viagem ao principio do mundo/ voyage au debut du monde.", "pages": "pp. 34-35 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008049", "title": "Television. One watchdog."}
+next: {"id": "upfiperiod_008051", "title": "Television. Saloon-bar science."}
+citations: {"chicago": "Ray Cathode, “Television. The baby and the bathwater,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 32.", "mla": "Cathode, Ray. “Television. The baby and the bathwater.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 32.", "apa": "Cathode, R. (1998, July). Television. The baby and the bathwater. <em>Sight and Sound</em>, <em>8</em>(7), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

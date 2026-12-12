@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - The Future of an Illusion."
-title_html: "The Bookshelf - <em>The Future of an Illusion</em>."
+title: "The Bookshelf. The Future of an Illusion."
+title_html: "The Bookshelf. <em>The Future of an Illusion</em>."
 permalink: "/articles/upfiperiod_014104.html"
 objectid: "upfiperiod_014104"
 article_identifier: "UPFI-TCC-PER-00300.002"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 2
 issue_total: 31
-nearby: [{"id": "upfiperiod_014103", "title": "What's New", "pages": "pp. 12-18 (7 p)", "here": false}, {"id": "upfiperiod_014104", "title": "The Bookshelf - <em>The Future of an Illusion</em>.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_014105", "title": "The Bookshelf - <em>Shot/Countershot</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014106", "title": "The Bookshelf - <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014107", "title": "The Bookshelf - <em>Mae West</em>.", "pages": "p. 22 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014103", "title": "What's New", "pages": "pp. 12-18 (7 p)", "here": false}, {"id": "upfiperiod_014104", "title": "The Bookshelf. <em>The Future of an Illusion</em>.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_014105", "title": "The Bookshelf. <em>Shot/Countershot</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014106", "title": "The Bookshelf. <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014107", "title": "The Bookshelf. <em>Mae West</em>.", "pages": "p. 22 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014103", "title": "What's New"}
-next: {"id": "upfiperiod_014105", "title": "The Bookshelf - <em>Shot/Countershot</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>The Future of an Illusion</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 22.", "mla": "George, George L.. “The Bookshelf - <em>The Future of an Illusion</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 22.", "apa": "George, G. L. (1989, Sept). The Bookshelf - The Future of an Illusion. <em>American Cinematographer</em>, <em>70</em>(9), 22."}
+next: {"id": "upfiperiod_014105", "title": "The Bookshelf. <em>Shot/Countershot</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>The Future of an Illusion</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 22.", "mla": "George, George L.. “The Bookshelf. <em>The Future of an Illusion</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 22.", "apa": "George, G. L. (1989, Sept). The Bookshelf. The Future of an Illusion. <em>American Cinematographer</em>, <em>70</em>(9), 22."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

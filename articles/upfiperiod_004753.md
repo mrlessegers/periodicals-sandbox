@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pointman."
-title_html: "Video - <em>Pointman</em>."
+title: "Video. Pointman."
+title_html: "Video. <em>Pointman</em>."
 permalink: "/articles/upfiperiod_004753.html"
 objectid: "upfiperiod_004753"
 article_identifier: "UPFI-TCC-PER-00090.069"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 69
 issue_total: 112
-nearby: [{"id": "upfiperiod_004750", "title": "Private View - Acting up. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004751", "title": "Video - <em>Last Light</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004752", "title": "Video - <em>The Last Outlaw</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004753", "title": "Video - <em>Pointman</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004754", "title": "Video - <em>Puppet Master 4</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004755", "title": "Video - <em>With Harmful Intent</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004756", "title": "Video - <em>Alexander's Ragtime Band</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004752", "title": "Video - <em>The Last Outlaw</em>."}
-next: {"id": "upfiperiod_004754", "title": "Video - <em>Puppet Master 4</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Pointman</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Pointman</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Pointman. <em>Sight and Sound</em>, <em>4</em>(8), 61."}
+nearby: [{"id": "upfiperiod_004750", "title": "Private View. Acting up.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004751", "title": "Video. <em>Last Light</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004752", "title": "Video. <em>The Last Outlaw</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004753", "title": "Video. <em>Pointman</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004754", "title": "Video. <em>Puppet Master 4</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004755", "title": "Video. <em>With Harmful Intent</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004756", "title": "Video. <em>Alexander's Ragtime Band</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004752", "title": "Video. <em>The Last Outlaw</em>."}
+next: {"id": "upfiperiod_004754", "title": "Video. <em>Puppet Master 4</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Pointman</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Pointman</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Pointman. <em>Sight and Sound</em>, <em>4</em>(8), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

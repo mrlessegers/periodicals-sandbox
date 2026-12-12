@@ -26,7 +26,7 @@ issue_year: "1999"
 link_external: ""
 position: 2
 issue_total: 19
-nearby: [{"id": "upfiperiod_013554", "title": "The Second Cutting", "pages": "pp. 12-17 (6 p)", "here": false}, {"id": "upfiperiod_013555", "title": "Laser & DVD Spotlight", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_013556", "title": "From Script to Scream", "pages": "pp. 20-25 (6 p)", "here": false}, {"id": "upfiperiod_013557", "title": "Scream Weaver", "pages": "pp. 26-29, 82 (5 p)", "here": false}, {"id": "upfiperiod_013558", "title": "The Video Eye of Dr. Cyclops - <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR).", "pages": "pp. 30-31 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013554", "title": "The Second Cutting", "pages": "pp. 12-17 (6 p)", "here": false}, {"id": "upfiperiod_013555", "title": "Laser & DVD Spotlight", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_013556", "title": "From Script to Scream", "pages": "pp. 20-25 (6 p)", "here": false}, {"id": "upfiperiod_013557", "title": "Scream Weaver", "pages": "pp. 26-29, 82 (5 p)", "here": false}, {"id": "upfiperiod_013558", "title": "The Video Eye of Dr. Cyclops. <em>The Eighteenth Angel</em> (COLUMBIA TRISTAR).", "pages": "pp. 30-31 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_013554", "title": "The Second Cutting"}
 next: {"id": "upfiperiod_013556", "title": "From Script to Scream"}
 citations: {"chicago": "Matthew Kiernan and Michael Gingold, “Laser & DVD Spotlight,” <em>Fangoria</em> no. 180 (Mar 1999): 19.", "mla": "Kiernan, Matthew, and Michael Gingold. “Laser & DVD Spotlight.” <em>Fangoria</em>, no. 180, Mar 1999, p. 19.", "apa": "Kiernan, M. & Gingold, M. (1999, Mar). Laser & DVD Spotlight. <em>Fangoria</em>(180), 19."}

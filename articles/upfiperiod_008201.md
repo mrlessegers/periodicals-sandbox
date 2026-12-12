@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Trial and error."
-title_html: "Video - Trial and error."
+title: "Video. Trial and error."
+title_html: "Video. Trial and error."
 permalink: "/articles/upfiperiod_008201.html"
 objectid: "upfiperiod_008201"
 article_identifier: "UPFI-TCC-PER-00121.063"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 63
 issue_total: 105
-nearby: [{"id": "upfiperiod_008198", "title": "Video - Telling lies in America.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008199", "title": "Video - This world, then the fireworks.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008200", "title": "Video - Traveller.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008201", "title": "Video - Trial and error.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008202", "title": "Video - The wings of the dove.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008203", "title": "Video - The woodlanders.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008204", "title": "Video - Aberration.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008200", "title": "Video - Traveller."}
-next: {"id": "upfiperiod_008202", "title": "Video - The wings of the dove."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Trial and error,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Trial and error.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - Trial and error. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
+nearby: [{"id": "upfiperiod_008198", "title": "Video. Telling lies in America.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008199", "title": "Video. This world, then the fireworks.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008200", "title": "Video. Traveller.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008201", "title": "Video. Trial and error.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008202", "title": "Video. The wings of the dove.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008203", "title": "Video. The woodlanders.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008204", "title": "Video. Aberration.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008200", "title": "Video. Traveller."}
+next: {"id": "upfiperiod_008202", "title": "Video. The wings of the dove."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Trial and error,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Trial and error.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. Trial and error. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Adam & Paul."
-title_html: "Reviews - Adam & Paul."
+title: "Reviews. Adam & Paul."
+title_html: "Reviews. Adam & Paul."
 permalink: "/articles/upfiperiod_008572.html"
 objectid: "upfiperiod_008572"
 article_identifier: "UPFI-TCC-PER-00125.024"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 24
 issue_total: 91
-nearby: [{"id": "upfiperiod_008569", "title": "Close encounters.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008570", "title": "The fickle finger of fame.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_008571", "title": "Reviews - Mother courage.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008572", "title": "Reviews - Adam & Paul.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_008573", "title": "Reviews - The Amityville horror.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008574", "title": "Reviews - Around the bend.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_008575", "title": "Reviews - Baadasssss!", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008571", "title": "Reviews - Mother courage."}
-next: {"id": "upfiperiod_008573", "title": "Reviews - The Amityville horror."}
-citations: {"chicago": "Kevin Maher, “Reviews - Adam & Paul,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 42.", "mla": "Maher, Kevin. “Reviews - Adam & Paul.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 42.", "apa": "Maher, K. (2005, June). Reviews - Adam & Paul. <em>Sight and Sound</em>, <em>15</em>(6), 42."}
+nearby: [{"id": "upfiperiod_008569", "title": "Close encounters.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008570", "title": "The fickle finger of fame.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_008571", "title": "Reviews. Mother courage.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008572", "title": "Reviews. Adam & Paul.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_008573", "title": "Reviews. The Amityville horror.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008574", "title": "Reviews. Around the bend.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_008575", "title": "Reviews. Baadasssss!", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008571", "title": "Reviews. Mother courage."}
+next: {"id": "upfiperiod_008573", "title": "Reviews. The Amityville horror."}
+citations: {"chicago": "Kevin Maher, “Reviews. Adam & Paul,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 42.", "mla": "Maher, Kevin. “Reviews. Adam & Paul.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 42.", "apa": "Maher, K. (2005, June). Reviews. Adam & Paul. <em>Sight and Sound</em>, <em>15</em>(6), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

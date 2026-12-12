@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Freefall."
-title_html: "Video - Freefall."
+title: "Video. Freefall."
+title_html: "Video. Freefall."
 permalink: "/articles/upfiperiod_005752.html"
 objectid: "upfiperiod_005752"
 article_identifier: "UPFI-TCC-PER-00099.082"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 82
 issue_total: 109
-nearby: [{"id": "upfiperiod_005749", "title": "Video - Cabin in the Sky.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005750", "title": "Video - The Flintstones.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005751", "title": "Video - Fiorile.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005752", "title": "Video - Freefall.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005753", "title": "Video - The Getting of Wisdom.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005754", "title": "Video - Hannie Caulder.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005755", "title": "Video - The Harder They Come.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005751", "title": "Video - Fiorile."}
-next: {"id": "upfiperiod_005753", "title": "Video - The Getting of Wisdom."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Freefall,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Freefall.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - Freefall. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
+nearby: [{"id": "upfiperiod_005749", "title": "Video. Cabin in the Sky.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005750", "title": "Video. The Flintstones.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005751", "title": "Video. Fiorile.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005752", "title": "Video. Freefall.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005753", "title": "Video. The Getting of Wisdom.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005754", "title": "Video. Hannie Caulder.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005755", "title": "Video. The Harder They Come.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005751", "title": "Video. Fiorile."}
+next: {"id": "upfiperiod_005753", "title": "Video. The Getting of Wisdom."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Freefall,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Freefall.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. Freefall. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

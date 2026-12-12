@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Small Back Room."
-title_html: "Video - <em>The Small Back Room</em>."
+title: "Video. The Small Back Room."
+title_html: "Video. <em>The Small Back Room</em>."
 permalink: "/articles/upfiperiod_006070.html"
 objectid: "upfiperiod_006070"
 article_identifier: "UPFI-TCC-PER-00102.037"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 37
 issue_total: 91
-nearby: [{"id": "upfiperiod_006067", "title": "Video - <em>Muriel's Wedding</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006068", "title": "Video - <em>San Demetrio, London</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006069", "title": "Video - <em>Clockwork Mice</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006070", "title": "Video - <em>The Small Back Room</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006071", "title": "Video - <em>The Stranger</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006072", "title": "Video - <em>In the Mouth of Madness</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006073", "title": "Video - <em>Spare Me</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006069", "title": "Video - <em>Clockwork Mice</em>."}
-next: {"id": "upfiperiod_006071", "title": "Video - <em>The Stranger</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Small Back Room</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 57.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Small Back Room</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 57.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - The Small Back Room. <em>Sight and Sound</em>, <em>5</em>(12), 57."}
+nearby: [{"id": "upfiperiod_006067", "title": "Video. <em>Muriel's Wedding</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006068", "title": "Video. <em>San Demetrio, London</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006069", "title": "Video. <em>Clockwork Mice</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006070", "title": "Video. <em>The Small Back Room</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006071", "title": "Video. <em>The Stranger</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006072", "title": "Video. <em>In the Mouth of Madness</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006073", "title": "Video. <em>Spare Me</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006069", "title": "Video. <em>Clockwork Mice</em>."}
+next: {"id": "upfiperiod_006071", "title": "Video. <em>The Stranger</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Small Back Room</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 57.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Small Back Room</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 57.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. The Small Back Room. <em>Sight and Sound</em>, <em>5</em>(12), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

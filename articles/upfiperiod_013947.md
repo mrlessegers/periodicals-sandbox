@@ -26,8 +26,8 @@ issue_year: "2002"
 link_external: ""
 position: 21
 issue_total: 21
-nearby: [{"id": "upfiperiod_013944", "title": "Nightmare Library - <em>The Haunted Air</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013945", "title": "Nightmare Library - <em>Underland</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013946", "title": "Nightmare Library - <em>The Frankenstein Archive</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013947", "title": "Flesh Eaters and Fantasy", "pages": "pp. 70-75, 82 (7 p)", "here": true}]
-prev: {"id": "upfiperiod_013946", "title": "Nightmare Library - <em>The Frankenstein Archive</em>."}
+nearby: [{"id": "upfiperiod_013944", "title": "Nightmare Library. <em>The Haunted Air</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013945", "title": "Nightmare Library. <em>Underland</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013946", "title": "Nightmare Library. <em>The Frankenstein Archive</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_013947", "title": "Flesh Eaters and Fantasy", "pages": "pp. 70-75, 82 (7 p)", "here": true}]
+prev: {"id": "upfiperiod_013946", "title": "Nightmare Library. <em>The Frankenstein Archive</em>."}
 next: null
 citations: {"chicago": "Tom Weaver, “Flesh Eaters and Fantasy,” <em>Fangoria</em> no. 219 (Jan 2002): 70–75, 82.", "mla": "Weaver, Tom. “Flesh Eaters and Fantasy.” <em>Fangoria</em>, no. 219, Jan 2002, pp. 70–75, 82.", "apa": "Weaver, T. (2002, Jan). Flesh Eaters and Fantasy. <em>Fangoria</em>(219), 70–75, 82."}
 location: "Teddy Co Periodical Collection Section"

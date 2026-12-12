@@ -26,7 +26,7 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 21
-nearby: [{"id": "upfiperiod_013423", "title": "Gorillas in Her Midst", "pages": "pp. 12-17, 74 (7 p)", "here": true}, {"id": "upfiperiod_013424", "title": "Frankenstein", "pages": "pp. 20-24, 75 (6 p)", "here": false}, {"id": "upfiperiod_013425", "title": "Dellamorte Dellamore", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops - <em>Lurking Fear</em> (PARAMOUNT).", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013423", "title": "Gorillas in Her Midst", "pages": "pp. 12-17, 74 (7 p)", "here": true}, {"id": "upfiperiod_013424", "title": "Frankenstein", "pages": "pp. 20-24, 75 (6 p)", "here": false}, {"id": "upfiperiod_013425", "title": "Dellamorte Dellamore", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops. <em>Lurking Fear</em> (PARAMOUNT).", "pages": "p. 32 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013424", "title": "Frankenstein"}
 citations: {"chicago": "Tom Weaver, “Gorillas in Her Midst,” <em>Fangoria</em> no. 137 (Oct 1994): 12–17, 74.", "mla": "Weaver, Tom. “Gorillas in Her Midst.” <em>Fangoria</em>, no. 137, Oct 1994, pp. 12–17, 74.", "apa": "Weaver, T. (1994, Oct). Gorillas in Her Midst. <em>Fangoria</em>(137), 12–17, 74."}

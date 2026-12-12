@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Down periscope."
-title_html: "Video - Down periscope."
+title: "Video. Down periscope."
+title_html: "Video. Down periscope."
 permalink: "/articles/upfiperiod_007250.html"
 objectid: "upfiperiod_007250"
 article_identifier: "UPFI-TCC-PER-00112.072"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 72
 issue_total: 90
-nearby: [{"id": "upfiperiod_007247", "title": "Video - Buffalo Bill and the indians or sitting bull's history lesson.", "pages": "", "here": false}, {"id": "upfiperiod_007248", "title": "Video - Dakota.", "pages": "", "here": false}, {"id": "upfiperiod_007249", "title": "Video - Dead man.", "pages": "", "here": false}, {"id": "upfiperiod_007250", "title": "Video - Down periscope.", "pages": "", "here": true}, {"id": "upfiperiod_007251", "title": "Video - Extase.", "pages": "", "here": false}, {"id": "upfiperiod_007252", "title": "Video - The first rebel/Allegheny uprising.", "pages": "", "here": false}, {"id": "upfiperiod_007253", "title": "Video - Flaming star.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007249", "title": "Video - Dead man."}
-next: {"id": "upfiperiod_007251", "title": "Video - Extase."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Down periscope,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Down periscope.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Down periscope. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007247", "title": "Video. Buffalo Bill and the indians or sitting bull's history lesson.", "pages": "", "here": false}, {"id": "upfiperiod_007248", "title": "Video. Dakota.", "pages": "", "here": false}, {"id": "upfiperiod_007249", "title": "Video. Dead man.", "pages": "", "here": false}, {"id": "upfiperiod_007250", "title": "Video. Down periscope.", "pages": "", "here": true}, {"id": "upfiperiod_007251", "title": "Video. Extase.", "pages": "", "here": false}, {"id": "upfiperiod_007252", "title": "Video. The first rebel/Allegheny uprising.", "pages": "", "here": false}, {"id": "upfiperiod_007253", "title": "Video. Flaming star.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007249", "title": "Video. Dead man."}
+next: {"id": "upfiperiod_007251", "title": "Video. Extase."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Down periscope,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Down periscope.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Down periscope. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

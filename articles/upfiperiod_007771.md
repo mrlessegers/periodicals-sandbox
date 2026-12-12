@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Intimate relations."
-title_html: "Video - Intimate relations."
+title: "Video. Intimate relations."
+title_html: "Video. Intimate relations."
 permalink: "/articles/upfiperiod_007771.html"
 objectid: "upfiperiod_007771"
 article_identifier: "UPFI-TCC-PER-00117.087"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 87
 issue_total: 129
-nearby: [{"id": "upfiperiod_007768", "title": "Video - Entertaining angels the Dorothy Day story.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007769", "title": "Video - The fifth element/ le cinquieme element.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007770", "title": "Video - High school high.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007771", "title": "Video - Intimate relations.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007772", "title": "Video - Leo Tolstoy's Anna Karenina.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007773", "title": "Video - Marvin's room.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007774", "title": "Video - The near room.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007770", "title": "Video - High school high."}
-next: {"id": "upfiperiod_007772", "title": "Video - Leo Tolstoy's Anna Karenina."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Intimate relations,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Intimate relations.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Intimate relations. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
+nearby: [{"id": "upfiperiod_007768", "title": "Video. Entertaining angels the Dorothy Day story.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007769", "title": "Video. The fifth element/ le cinquieme element.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007770", "title": "Video. High school high.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007771", "title": "Video. Intimate relations.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007772", "title": "Video. Leo Tolstoy's Anna Karenina.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007773", "title": "Video. Marvin's room.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007774", "title": "Video. The near room.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007770", "title": "Video. High school high."}
+next: {"id": "upfiperiod_007772", "title": "Video. Leo Tolstoy's Anna Karenina."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Intimate relations,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Intimate relations.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Intimate relations. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

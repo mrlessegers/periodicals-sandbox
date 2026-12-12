@@ -26,7 +26,7 @@ issue_year: "1991"
 link_external: ""
 position: 2
 issue_total: 20
-nearby: [{"id": "upfiperiod_013331", "title": "The Bride of AIP", "pages": "pp. 14-19, 63 (7 p)", "here": false}, {"id": "upfiperiod_013332", "title": "Say Goodbye to Horrorwood", "pages": "pp. 21-24, 58 (5 p)", "here": true}, {"id": "upfiperiod_013333", "title": "Under the Stairs and Through the Blood", "pages": "pp. 26-29, 68 (5 p)", "here": false}, {"id": "upfiperiod_013334", "title": "Meet the Addams Family: 1990s Style", "pages": "pp. 30-33, 68 (5 p)", "here": false}, {"id": "upfiperiod_013335", "title": "The Video Eye of Dr. Cyclops - <em>Maniac Cop 2</em> (LIVE).", "pages": "p. 34 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013331", "title": "The Bride of AIP", "pages": "pp. 14-19, 63 (7 p)", "here": false}, {"id": "upfiperiod_013332", "title": "Say Goodbye to Horrorwood", "pages": "pp. 21-24, 58 (5 p)", "here": true}, {"id": "upfiperiod_013333", "title": "Under the Stairs and Through the Blood", "pages": "pp. 26-29, 68 (5 p)", "here": false}, {"id": "upfiperiod_013334", "title": "Meet the Addams Family: 1990s Style", "pages": "pp. 30-33, 68 (5 p)", "here": false}, {"id": "upfiperiod_013335", "title": "The Video Eye of Dr. Cyclops. <em>Maniac Cop 2</em> (LIVE).", "pages": "p. 34 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013331", "title": "The Bride of AIP"}
 next: {"id": "upfiperiod_013333", "title": "Under the Stairs and Through the Blood"}
 citations: {"chicago": "Marc Shapiro, “Say Goodbye to Horrorwood,” <em>Fangoria</em> no. 108 (Nov 1991): 21–24, 58.", "mla": "Shapiro, Marc. “Say Goodbye to Horrorwood.” <em>Fangoria</em>, no. 108, Nov 1991, pp. 21–24, 58.", "apa": "Shapiro, M. (1991, Nov). Say Goodbye to Horrorwood. <em>Fangoria</em>(108), 21–24, 58."}

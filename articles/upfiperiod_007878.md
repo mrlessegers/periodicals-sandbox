@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Grosse pointe blank."
-title_html: "Video - Grosse pointe blank."
+title: "Video. Grosse pointe blank."
+title_html: "Video. Grosse pointe blank."
 permalink: "/articles/upfiperiod_007878.html"
 objectid: "upfiperiod_007878"
 article_identifier: "UPFI-TCC-PER-00118.064"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 64
 issue_total: 119
-nearby: [{"id": "upfiperiod_007875", "title": "Video - B*A*P*S.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007876", "title": "Video - Career girls.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007877", "title": "Video - A futher gesture.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007878", "title": "Video - Grosse pointe blank.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007879", "title": "Video - Murder at 1600.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007880", "title": "Video - One fine day.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007881", "title": "Video - The quest.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007877", "title": "Video - A futher gesture."}
-next: {"id": "upfiperiod_007879", "title": "Video - Murder at 1600."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Grosse pointe blank,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Grosse pointe blank.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Grosse pointe blank. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
+nearby: [{"id": "upfiperiod_007875", "title": "Video. B*A*P*S.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007876", "title": "Video. Career girls.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007877", "title": "Video. A futher gesture.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007878", "title": "Video. Grosse pointe blank.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007879", "title": "Video. Murder at 1600.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007880", "title": "Video. One fine day.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007881", "title": "Video. The quest.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007877", "title": "Video. A futher gesture."}
+next: {"id": "upfiperiod_007879", "title": "Video. Murder at 1600."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Grosse pointe blank,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Grosse pointe blank.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Grosse pointe blank. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

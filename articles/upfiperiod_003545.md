@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Ice pix."
-title_html: "Festivals - Ice pix."
+title: "Festivals. Ice pix."
+title_html: "Festivals. Ice pix."
 permalink: "/articles/upfiperiod_003545.html"
 objectid: "upfiperiod_003545"
 article_identifier: "UPFI-TCC-PER-00081.002"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 2
 issue_total: 131
-nearby: [{"id": "upfiperiod_003544", "title": "Editorial - Video times.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003545", "title": "Festivals - Ice pix.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_003546", "title": "Johannesburg - Beyond the haze.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003547", "title": "Heroes and Memories.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003548", "title": "Immortal Longing.", "pages": "pp. 10-12 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_003544", "title": "Editorial - Video times."}
+nearby: [{"id": "upfiperiod_003544", "title": "Editorial. Video times.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003545", "title": "Festivals. Ice pix.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_003546", "title": "Johannesburg - Beyond the haze.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003547", "title": "Heroes and Memories.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003548", "title": "Immortal Longing.", "pages": "pp. 10-12 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_003544", "title": "Editorial. Video times."}
 next: {"id": "upfiperiod_003546", "title": "Johannesburg - Beyond the haze."}
-citations: {"chicago": "Kim Newman, “Festivals - Ice pix,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 4.", "mla": "Newman, Kim. “Festivals - Ice pix.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 4.", "apa": "Newman, K. (1993, Mar). Festivals - Ice pix. <em>Sight and Sound</em>, <em>3</em>(3), 4."}
+citations: {"chicago": "Kim Newman, “Festivals. Ice pix,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 4.", "mla": "Newman, Kim. “Festivals. Ice pix.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 4.", "apa": "Newman, K. (1993, Mar). Festivals. Ice pix. <em>Sight and Sound</em>, <em>3</em>(3), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

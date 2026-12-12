@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Shaking the Tree."
-title_html: "Video - <em>Shaking the Tree</em>."
+title: "Video. Shaking the Tree."
+title_html: "Video. <em>Shaking the Tree</em>."
 permalink: "/articles/upfiperiod_003652.html"
 objectid: "upfiperiod_003652"
 article_identifier: "UPFI-TCC-PER-00081.109"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 109
 issue_total: 131
-nearby: [{"id": "upfiperiod_003649", "title": "Video - <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003650", "title": "Video - <em>Point Break</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003651", "title": "Video - <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003652", "title": "Video - <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003653", "title": "Video - <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video - <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003655", "title": "Video - <em>State of Grade</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003651", "title": "Video - <em>The Ritz</em>."}
-next: {"id": "upfiperiod_003653", "title": "Video - <em>Sir Henry at Rawlinson's End</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Shaking the Tree</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>Shaking the Tree</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - Shaking the Tree. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003649", "title": "Video. <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003650", "title": "Video. <em>Point Break</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003651", "title": "Video. <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003652", "title": "Video. <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003653", "title": "Video. <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video. <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003655", "title": "Video. <em>State of Grade</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003651", "title": "Video. <em>The Ritz</em>."}
+next: {"id": "upfiperiod_003653", "title": "Video. <em>Sir Henry at Rawlinson's End</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Shaking the Tree</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>Shaking the Tree</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. Shaking the Tree. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

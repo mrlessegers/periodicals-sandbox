@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - 3-iron."
-title_html: "Reviews - 3-iron."
+title: "Reviews. 3-iron."
+title_html: "Reviews. 3-iron."
 permalink: "/articles/upfiperiod_008540.html"
 objectid: "upfiperiod_008540"
 article_identifier: "UPFI-TCC-PER-00124.102"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 102
 issue_total: 109
-nearby: [{"id": "upfiperiod_008537", "title": "Reviews - Sky blue.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008538", "title": "Reviews - A slightly pregnant man.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008539", "title": "Reviews - Sweet sweetback's baad asssss song.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008540", "title": "Reviews - 3-iron.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008541", "title": "Reviews - The tit and the moon.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008542", "title": "Close-up - Origins of the species: Godzilla/ the mysterians.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008543", "title": "Reviews - Whisky.", "pages": "p. 92 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008539", "title": "Reviews - Sweet sweetback's baad asssss song."}
-next: {"id": "upfiperiod_008541", "title": "Reviews - The tit and the moon."}
-citations: {"chicago": "Matthew Leyland, “Reviews - 3-iron,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 91.", "mla": "Leyland, Matthew. “Reviews - 3-iron.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 91.", "apa": "Leyland, M. (2005, Mar). Reviews - 3-iron. <em>Sight and Sound</em>, <em>16</em>(3), 91."}
+nearby: [{"id": "upfiperiod_008537", "title": "Reviews. Sky blue.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008538", "title": "Reviews. A slightly pregnant man.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008539", "title": "Reviews. Sweet sweetback's baad asssss song.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008540", "title": "Reviews. 3-iron.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008541", "title": "Reviews. The tit and the moon.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008542", "title": "Close-up - Origins of the species: Godzilla/ the mysterians.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008543", "title": "Reviews. Whisky.", "pages": "p. 92 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008539", "title": "Reviews. Sweet sweetback's baad asssss song."}
+next: {"id": "upfiperiod_008541", "title": "Reviews. The tit and the moon."}
+citations: {"chicago": "Matthew Leyland, “Reviews. 3-iron,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 91.", "mla": "Leyland, Matthew. “Reviews. 3-iron.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 91.", "apa": "Leyland, M. (2005, Mar). Reviews. 3-iron. <em>Sight and Sound</em>, <em>16</em>(3), 91."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

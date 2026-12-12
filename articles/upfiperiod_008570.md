@@ -26,9 +26,9 @@ issue_year: "2005"
 link_external: ""
 position: 22
 issue_total: 91
-nearby: [{"id": "upfiperiod_008567", "title": "Anatomy of a skin flick.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_008568", "title": "The Godard interview: I, a man of the image.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_008569", "title": "Close encounters.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008570", "title": "The fickle finger of fame.", "pages": "pp. 36-39 (4 p)", "here": true}, {"id": "upfiperiod_008571", "title": "Reviews - Mother courage.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008572", "title": "Reviews - Adam & Paul.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008573", "title": "Reviews - The Amityville horror.", "pages": "pp. 42-43 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008567", "title": "Anatomy of a skin flick.", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_008568", "title": "The Godard interview: I, a man of the image.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_008569", "title": "Close encounters.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008570", "title": "The fickle finger of fame.", "pages": "pp. 36-39 (4 p)", "here": true}, {"id": "upfiperiod_008571", "title": "Reviews. Mother courage.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008572", "title": "Reviews. Adam & Paul.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008573", "title": "Reviews. The Amityville horror.", "pages": "pp. 42-43 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_008569", "title": "Close encounters."}
-next: {"id": "upfiperiod_008571", "title": "Reviews - Mother courage."}
+next: {"id": "upfiperiod_008571", "title": "Reviews. Mother courage."}
 citations: {"chicago": "Jonathan Romney, “The fickle finger of fame,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 36–39.", "mla": "Romney, Jonathan. “The fickle finger of fame.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 36–39.", "apa": "Romney, J. (2005, June). The fickle finger of fame. <em>Sight and Sound</em>, <em>15</em>(6), 36–39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

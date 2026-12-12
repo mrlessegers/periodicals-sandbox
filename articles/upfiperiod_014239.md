@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - L. A. 411."
-title_html: "The Bookshelf - <em>L. A. 411</em>."
+title: "The Bookshelf. L. A. 411."
+title_html: "The Bookshelf. <em>L. A. 411</em>."
 permalink: "/articles/upfiperiod_014239.html"
 objectid: "upfiperiod_014239"
 article_identifier: "UPFI-TCC-PER-00294.019"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 19
 issue_total: 31
-nearby: [{"id": "upfiperiod_014236", "title": "The Bookshelf - <em>Variety Film Reviews 1907-1980</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014237", "title": "The Bookshelf - <em>On Screen Directing</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014238", "title": "The Bookshelf - <em>Film Directors</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014239", "title": "The Bookshelf - <em>L. A. 411</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_014240", "title": "The Bookshelf - <em>Opportunities in Films</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014241", "title": "Filming Lillian Gish", "pages": "pp. 42-46 (5 p)", "here": false}, {"id": "upfiperiod_014242", "title": "Arts Express", "pages": "pp. 47-51 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014238", "title": "The Bookshelf - <em>Film Directors</em>."}
-next: {"id": "upfiperiod_014240", "title": "The Bookshelf - <em>Opportunities in Films</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>L. A. 411</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 34.", "mla": "George, George L.. “The Bookshelf - <em>L. A. 411</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 34.", "apa": "George, G. L. (1984, June). The Bookshelf - L. A. 411. <em>American Cinematographer</em>, <em>65</em>(6), 34."}
+nearby: [{"id": "upfiperiod_014236", "title": "The Bookshelf. <em>Variety Film Reviews 1907-1980</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014237", "title": "The Bookshelf. <em>On Screen Directing</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014238", "title": "The Bookshelf. <em>Film Directors</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014239", "title": "The Bookshelf. <em>L. A. 411</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_014240", "title": "The Bookshelf. <em>Opportunities in Films</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014241", "title": "Filming Lillian Gish", "pages": "pp. 42-46 (5 p)", "here": false}, {"id": "upfiperiod_014242", "title": "Arts Express", "pages": "pp. 47-51 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014238", "title": "The Bookshelf. <em>Film Directors</em>."}
+next: {"id": "upfiperiod_014240", "title": "The Bookshelf. <em>Opportunities in Films</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>L. A. 411</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 34.", "mla": "George, George L.. “The Bookshelf. <em>L. A. 411</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 34.", "apa": "George, G. L. (1984, June). The Bookshelf. L. A. 411. <em>American Cinematographer</em>, <em>65</em>(6), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

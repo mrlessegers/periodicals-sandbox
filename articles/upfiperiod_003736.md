@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Knight Moves."
-title_html: "Video - <em>Knight Moves</em>."
+title: "Video. Knight Moves."
+title_html: "Video. <em>Knight Moves</em>."
 permalink: "/articles/upfiperiod_003736.html"
 objectid: "upfiperiod_003736"
 article_identifier: "UPFI-TCC-PER-00082.061"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 61
 issue_total: 158
-nearby: [{"id": "upfiperiod_003733", "title": "Video - <em>Cool World</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003734", "title": "Video - <em>1492: Conquest of Paradise</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003735", "title": "Video - <em>Housesitter</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003736", "title": "Video - <em>Knight Moves</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003737", "title": "Video - <em>A League of Their Own</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003738", "title": "Video - <em>The Long Day Closes</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003739", "title": "Video - <em>Straight Out of Brooklyn</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003735", "title": "Video - <em>Housesitter</em>."}
-next: {"id": "upfiperiod_003737", "title": "Video - <em>A League of Their Own</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Knight Moves</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 66.", "mla": "Kermode, Mark. “Video - <em>Knight Moves</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 66.", "apa": "Kermode, M. (1993, Apr). Video - Knight Moves. <em>Sight and Sound</em>, <em>3</em>(4), 66."}
+nearby: [{"id": "upfiperiod_003733", "title": "Video. <em>Cool World</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003734", "title": "Video. <em>1492: Conquest of Paradise</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003735", "title": "Video. <em>Housesitter</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003736", "title": "Video. <em>Knight Moves</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003737", "title": "Video. <em>A League of Their Own</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003738", "title": "Video. <em>The Long Day Closes</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003739", "title": "Video. <em>Straight Out of Brooklyn</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003735", "title": "Video. <em>Housesitter</em>."}
+next: {"id": "upfiperiod_003737", "title": "Video. <em>A League of Their Own</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Knight Moves</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 66.", "mla": "Kermode, Mark. “Video. <em>Knight Moves</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 66.", "apa": "Kermode, M. (1993, Apr). Video. Knight Moves. <em>Sight and Sound</em>, <em>3</em>(4), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

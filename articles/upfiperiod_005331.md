@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Andre."
-title_html: "Reviews - Andre."
+title: "Reviews. Andre."
+title_html: "Reviews. Andre."
 permalink: "/articles/upfiperiod_005331.html"
 objectid: "upfiperiod_005331"
 article_identifier: "UPFI-TCC-PER-00096.015"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 15
 issue_total: 108
-nearby: [{"id": "upfiperiod_005328", "title": "Books - Surrealosaurus - Buñuel. ", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005329", "title": "Books -  Only the lonely - Burton or Burton. ", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_005330", "title": "Books -  Coincident lives - Jean Renoir: Letters. ", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005331", "title": "Reviews - Andre.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005332", "title": "Reviews - Camilla.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005333", "title": "Reviews - Disclosure.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_005334", "title": "Reviews - Dong-Chun de Rizi (The Days).", "pages": "pp.36-37 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005328", "title": "Books. Surrealosaurus - Buñuel.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005329", "title": "Books -  Only the lonely - Burton or Burton. ", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_005330", "title": "Books -  Coincident lives - Jean Renoir: Letters. ", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005331", "title": "Reviews. Andre.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005332", "title": "Reviews. Camilla.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005333", "title": "Reviews. Disclosure.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_005334", "title": "Reviews. Dong-Chun de Rizi (The Days).", "pages": "pp.36-37 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_005330", "title": "Books -  Coincident lives - Jean Renoir: Letters. "}
-next: {"id": "upfiperiod_005332", "title": "Reviews - Camilla."}
-citations: {"chicago": "Jo Comino, “Reviews - Andre,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 34.", "mla": "Comino, Jo. “Reviews - Andre.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 34.", "apa": "Comino, J. (1995, Mar). Reviews - Andre. <em>Sight and Sound</em>, <em>5</em>(3), 34."}
+next: {"id": "upfiperiod_005332", "title": "Reviews. Camilla."}
+citations: {"chicago": "Jo Comino, “Reviews. Andre,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 34.", "mla": "Comino, Jo. “Reviews. Andre.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 34.", "apa": "Comino, J. (1995, Mar). Reviews. Andre. <em>Sight and Sound</em>, <em>5</em>(3), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Critic's choice - Eight film critics rate recent and upcoming releases."
-title_html: "Critic's choice - Eight film critics rate recent and upcoming releases. "
+title: "Critic's choice. Eight film critics rate recent and upcoming releases."
+title_html: "Critic's choice. Eight film critics rate recent and upcoming releases."
 permalink: "/articles/upfiperiod_010772.html"
 objectid: "upfiperiod_010772"
 article_identifier: "UPFI-TCC-PER-00159.023"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 23
 issue_total: 101
-nearby: [{"id": "upfiperiod_010769", "title": "Vision - On the corner: in field niggas, photographer Khalik Allah shines a light on Harlem street life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_010770", "title": "Olaf's world - State of the reunion: Dominik Graf's crime thrillers and melodramas show us the demeaning realities behind the new Germany.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_010771", "title": "A face in the crowd - Female trouble: keep hope (Emerson) alive..", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_010772", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_010773", "title": "Being human: the indelible images of the late documentary giant Albert Maysles.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_010774", "title": "Living with contingency: two shots fired makes the culmination of Martin Rejtman's singular comedies of middle-class malaise.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_010775", "title": "The straight story: rescuing movies and the people who make them from the selective readings of anti-narrative purists.", "pages": "pp. 28-31 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_010771", "title": "A face in the crowd - Female trouble: keep hope (Emerson) alive.."}
+nearby: [{"id": "upfiperiod_010769", "title": "Vision. On the corner: in field niggas, photographer Khalik Allah shines a light on Harlem street life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_010770", "title": "Olaf's world. State of the reunion: Dominik Graf's crime thrillers and melodramas show us the demeaning realities behind the new Germany.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_010771", "title": "A face in the crowd. Female trouble: keep hope (Emerson) alive..", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_010772", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_010773", "title": "Being human: the indelible images of the late documentary giant Albert Maysles.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_010774", "title": "Living with contingency: two shots fired makes the culmination of Martin Rejtman's singular comedies of middle-class malaise.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_010775", "title": "The straight story: rescuing movies and the people who make them from the selective readings of anti-narrative purists.", "pages": "pp. 28-31 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_010771", "title": "A face in the crowd. Female trouble: keep hope (Emerson) alive.."}
 next: {"id": "upfiperiod_010773", "title": "Being human: the indelible images of the late documentary giant Albert Maysles."}
-citations: {"chicago": "“Critic's choice - Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 51, no. 5 (May-June 2015): 19.", "mla": "“Critic's choice - Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, p. 19.", "apa": "(2015, May-June). Critic's choice - Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>51</em>(5), 19."}
+citations: {"chicago": "“Critic's choice. Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 51, no. 5 (May-June 2015): 19.", "mla": "“Critic's choice. Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, p. 19.", "apa": "(2015, May-June). Critic's choice. Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>51</em>(5), 19."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

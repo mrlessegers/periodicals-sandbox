@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The grass harp."
-title_html: "Reviews - The grass harp."
+title: "Reviews. The grass harp."
+title_html: "Reviews. The grass harp."
 permalink: "/articles/upfiperiod_007519.html"
 objectid: "upfiperiod_007519"
 article_identifier: "UPFI-TCC-PER-00115.021"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 21
 issue_total: 88
-nearby: [{"id": "upfiperiod_007516", "title": "Reviews - Close-up/ namayeh nazdik.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007517", "title": "Reviews - CopLand.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007518", "title": "Reviews - 8 heads in a duffel bag.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007519", "title": "Reviews - The grass harp.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_007520", "title": "Reviews - Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007521", "title": "Reviews - Latin boys go to hell.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007522", "title": "Reviews - Marius et Jeannette.", "pages": "p. 46 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007518", "title": "Reviews - 8 heads in a duffel bag."}
-next: {"id": "upfiperiod_007520", "title": "Reviews - Kiss me, Guido."}
-citations: {"chicago": "Philip Strick, “Reviews - The grass harp,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 43–44.", "mla": "Strick, Philip. “Reviews - The grass harp.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 43–44.", "apa": "Strick, P. (1997, Dec). Reviews - The grass harp. <em>Sight and Sound</em>, <em>7</em>(12), 43–44."}
+nearby: [{"id": "upfiperiod_007516", "title": "Reviews. Close-up/ namayeh nazdik.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007517", "title": "Reviews. CopLand.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007518", "title": "Reviews. 8 heads in a duffel bag.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007519", "title": "Reviews. The grass harp.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_007520", "title": "Reviews. Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007521", "title": "Reviews. Latin boys go to hell.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007522", "title": "Reviews. Marius et Jeannette.", "pages": "p. 46 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007518", "title": "Reviews. 8 heads in a duffel bag."}
+next: {"id": "upfiperiod_007520", "title": "Reviews. Kiss me, Guido."}
+citations: {"chicago": "Philip Strick, “Reviews. The grass harp,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 43–44.", "mla": "Strick, Philip. “Reviews. The grass harp.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 43–44.", "apa": "Strick, P. (1997, Dec). Reviews. The grass harp. <em>Sight and Sound</em>, <em>7</em>(12), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

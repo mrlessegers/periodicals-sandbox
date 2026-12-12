@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Under Siege."
-title_html: "Reviews - <em>Under Siege</em>."
+title: "Reviews. Under Siege."
+title_html: "Reviews. <em>Under Siege</em>."
 permalink: "/articles/upfiperiod_003580.html"
 objectid: "upfiperiod_003580"
 article_identifier: "UPFI-TCC-PER-00081.037"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 37
 issue_total: 131
-nearby: [{"id": "upfiperiod_003577", "title": "Reviews - <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003578", "title": "Reviews - <em>Toys</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003579", "title": "Reviews - <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003580", "title": "Reviews - <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003581", "title": "Reviews - <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003582", "title": "Reviews - <em>Clothes In The Wardrobe</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_003583", "title": "Reviews - <em>Dead Romantic</em>.", "pages": "pp. 55-56 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003579", "title": "Reviews - <em>Triple Bogey on a Par Five Hole</em>."}
-next: {"id": "upfiperiod_003581", "title": "Reviews - <em>Nox w Wodzie (Knife in the Water)</em>."}
-citations: {"chicago": "Nigel Foyd, “Reviews - <em>Under Siege</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 53–54.", "mla": "Foyd, Nigel. “Reviews - <em>Under Siege</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 53–54.", "apa": "Foyd, N. (1993, Mar). Reviews - Under Siege. <em>Sight and Sound</em>, <em>3</em>(3), 53–54."}
+nearby: [{"id": "upfiperiod_003577", "title": "Reviews. <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003578", "title": "Reviews. <em>Toys</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003579", "title": "Reviews. <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003580", "title": "Reviews. <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003581", "title": "Reviews. <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003582", "title": "Reviews. <em>Clothes In The Wardrobe</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_003583", "title": "Reviews. <em>Dead Romantic</em>.", "pages": "pp. 55-56 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003579", "title": "Reviews. <em>Triple Bogey on a Par Five Hole</em>."}
+next: {"id": "upfiperiod_003581", "title": "Reviews. <em>Nox w Wodzie (Knife in the Water)</em>."}
+citations: {"chicago": "Nigel Foyd, “Reviews. <em>Under Siege</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 53–54.", "mla": "Foyd, Nigel. “Reviews. <em>Under Siege</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 53–54.", "apa": "Foyd, N. (1993, Mar). Reviews. Under Siege. <em>Sight and Sound</em>, <em>3</em>(3), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

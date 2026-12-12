@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - Cordon."
-title_html: "Balkan Films of Note - Cordon."
+title: "Balkan Films of Note. Cordon."
+title_html: "Balkan Films of Note. Cordon."
 permalink: "/articles/upfiperiod_002489.html"
 objectid: "upfiperiod_002489"
 article_identifier: "UPFI-TCC-PER-00064.015"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 15
 issue_total: 56
-nearby: [{"id": "upfiperiod_002486", "title": "High Profile Yet Invisible: Balkan Cinema on the Festival Circuit.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_002487", "title": "Balkan Films of Note: Reviews of sixteen outstanding Balkan productions, assesing their\npersonal artistic style, use of national cinematic conventions and Balkan sensibilities - Balkanisateur.", "pages": "pp. 51 (1 p)", "here": false}, {"id": "upfiperiod_002488", "title": "Balkan Films of Note - Kolonel Bunker / Magic Eye.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002489", "title": "Balkan Films of Note - Cordon.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note - Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note - A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note - Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002488", "title": "Balkan Films of Note - Kolonel Bunker / Magic Eye."}
-next: {"id": "upfiperiod_002490", "title": "Balkan Films of Note - Distant / Climates."}
-citations: {"chicago": "Marko Zivkovic, “Balkan Films of Note - Cordon,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 53–54.", "mla": "Zivkovic, Marko. “Balkan Films of Note - Cordon.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 53–54.", "apa": "Zivkovic, M. (2007, Summer). Balkan Films of Note - Cordon. <em>Cineaste</em>, <em>32</em>(3), 53–54."}
+nearby: [{"id": "upfiperiod_002486", "title": "High Profile Yet Invisible: Balkan Cinema on the Festival Circuit.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_002487", "title": "Balkan Films of Note: Reviews of sixteen outstanding Balkan productions, assesing their\npersonal artistic style, use of national cinematic conventions and Balkan sensibilities - Balkanisateur.", "pages": "pp. 51 (1 p)", "here": false}, {"id": "upfiperiod_002488", "title": "Balkan Films of Note. Kolonel Bunker / Magic Eye.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002489", "title": "Balkan Films of Note. Cordon.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note. Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note. A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note. Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002488", "title": "Balkan Films of Note. Kolonel Bunker / Magic Eye."}
+next: {"id": "upfiperiod_002490", "title": "Balkan Films of Note. Distant / Climates."}
+citations: {"chicago": "Marko Zivkovic, “Balkan Films of Note. Cordon,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 53–54.", "mla": "Zivkovic, Marko. “Balkan Films of Note. Cordon.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 53–54.", "apa": "Zivkovic, M. (2007, Summer). Balkan Films of Note. Cordon. <em>Cineaste</em>, <em>32</em>(3), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

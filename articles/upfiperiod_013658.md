@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The Reckoning."
-title_html: "Nightmare Library - <em>The Reckoning</em>."
+title: "Nightmare Library. The Reckoning."
+title_html: "Nightmare Library. <em>The Reckoning</em>."
 permalink: "/articles/upfiperiod_013658.html"
 objectid: "upfiperiod_013658"
 article_identifier: "UPFI-TCC-PER-00267.020"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 20
 issue_total: 24
-nearby: [{"id": "upfiperiod_013655", "title": "Do You Believe", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_013656", "title": "The Fangoria Index: 1999", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_013657", "title": "DVD Dungeon", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013658", "title": "Nightmare Library - <em>The Reckoning</em>.", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_013659", "title": "Nightmare Library - <em>The Mammoth Book of Best New Horror (Tenth Anniversary Edition)</em>.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_013660", "title": "Nightmare Library - <em>Superstition</em>.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_013661", "title": "Nightmare Library - <em>Worse Than Death</em>.", "pages": "p. 77 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013655", "title": "Do You Believe", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_013656", "title": "The Fangoria Index: 1999", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_013657", "title": "DVD Dungeon", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013658", "title": "Nightmare Library. <em>The Reckoning</em>.", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_013659", "title": "Nightmare Library. <em>The Mammoth Book of Best New Horror (Tenth Anniversary Edition)</em>.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_013660", "title": "Nightmare Library. <em>Superstition</em>.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_013661", "title": "Nightmare Library. <em>Worse Than Death</em>.", "pages": "p. 77 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013657", "title": "DVD Dungeon"}
-next: {"id": "upfiperiod_013659", "title": "Nightmare Library - <em>The Mammoth Book of Best New Horror (Tenth Anniversary Edition)</em>."}
-citations: {"chicago": "Thomas Deja, “Nightmare Library - <em>The Reckoning</em>,” <em>Fangoria</em> no. 190 (Mar 2000): 76.", "mla": "Deja, Thomas. “Nightmare Library - <em>The Reckoning</em>.” <em>Fangoria</em>, no. 190, Mar 2000, p. 76.", "apa": "Deja, T. (2000, Mar). Nightmare Library - The Reckoning. <em>Fangoria</em>(190), 76."}
+next: {"id": "upfiperiod_013659", "title": "Nightmare Library. <em>The Mammoth Book of Best New Horror (Tenth Anniversary Edition)</em>."}
+citations: {"chicago": "Thomas Deja, “Nightmare Library. <em>The Reckoning</em>,” <em>Fangoria</em> no. 190 (Mar 2000): 76.", "mla": "Deja, Thomas. “Nightmare Library. <em>The Reckoning</em>.” <em>Fangoria</em>, no. 190, Mar 2000, p. 76.", "apa": "Deja, T. (2000, Mar). Nightmare Library. The Reckoning. <em>Fangoria</em>(190), 76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

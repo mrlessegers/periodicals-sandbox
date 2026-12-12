@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The rage."
-title_html: "Video - The rage."
+title: "Video. The rage."
+title_html: "Video. The rage."
 permalink: "/articles/upfiperiod_007027.html"
 objectid: "upfiperiod_007027"
 article_identifier: "UPFI-TCC-PER-00110.066"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 66
 issue_total: 90
-nearby: [{"id": "upfiperiod_007024", "title": "Video - Mashal law.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007025", "title": "Video - Mrs. Winterbourne.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007026", "title": "Video - Public enemy #1.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007027", "title": "Video - The rage.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007028", "title": "Private view - It was grim, I was happy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007029", "title": "Video - Raven.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007030", "title": "Video - Whiskey down.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007026", "title": "Video - Public enemy #1."}
-next: {"id": "upfiperiod_007028", "title": "Private view - It was grim, I was happy."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The rage,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The rage.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - The rage. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
+nearby: [{"id": "upfiperiod_007024", "title": "Video. Mashal law.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007025", "title": "Video. Mrs. Winterbourne.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007026", "title": "Video. Public enemy #1.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007027", "title": "Video. The rage.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007028", "title": "Private view. It was grim, I was happy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007029", "title": "Video. Raven.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007030", "title": "Video. Whiskey down.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007026", "title": "Video. Public enemy #1."}
+next: {"id": "upfiperiod_007028", "title": "Private view. It was grim, I was happy."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The rage,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The rage.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. The rage. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

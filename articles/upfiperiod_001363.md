@@ -26,9 +26,9 @@ issue_year: "1999"
 link_external: ""
 position: 2
 issue_total: 68
-nearby: [{"id": "upfiperiod_001362", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001363", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001364", "title": "Hollywood Gothic - Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001365", "title": "Obituaries - Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries - Jean Marais.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001362", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001363", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001364", "title": "Hollywood Gothic. Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001365", "title": "Obituaries. Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries. Jean Marais.", "pages": "p. 5 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001362", "title": "Editorial."}
-next: {"id": "upfiperiod_001364", "title": "Hollywood Gothic - Dark Knight 2000."}
+next: {"id": "upfiperiod_001364", "title": "Hollywood Gothic. Dark Knight 2000."}
 citations: {"chicago": "Jay Stevenson, “Release Schedule,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 4.", "mla": "Stevenson, Jay. “Release Schedule.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 4.", "apa": "Stevenson, J. (1999, Feb). Release Schedule. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

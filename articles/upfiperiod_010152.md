@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Site specifics - Music of the spheres."
-title_html: "Opening shots - Site specifics - Music of the spheres."
+title: "Opening shots. Site specifics - Music of the spheres."
+title_html: "Opening shots. Site specifics - Music of the spheres."
 permalink: "/articles/upfiperiod_010152.html"
 objectid: "upfiperiod_010152"
 article_identifier: "UPFI-TCC-PER-00152.011"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 11
 issue_total: 146
-nearby: [{"id": "upfiperiod_010149", "title": "Opening shots - Alex Cox's 10,000 ways to die - Police story.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010150", "title": "Opening shots - The last 10 films I've seen: Laura Dern.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010151", "title": "Opening shots - Northern promises.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010152", "title": "Opening shots - Site specifics - Music of the spheres.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010153", "title": "Opening shots - The last 10 films I've seen: Michael Apted.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010154", "title": "Opening shots - Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010155", "title": "Opening shots - Running on empty - no ideas? no problem.", "pages": "p. 11 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010151", "title": "Opening shots - Northern promises."}
-next: {"id": "upfiperiod_010153", "title": "Opening shots - The last 10 films I've seen: Michael Apted."}
-citations: {"chicago": "“Opening shots - Site specifics - Music of the spheres,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 10.", "mla": "“Opening shots - Site specifics - Music of the spheres.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 10.", "apa": "(2013, Jan-Feb). Opening shots - Site specifics - Music of the spheres. <em>Film Comment</em>, <em>49</em>(1), 10."}
+nearby: [{"id": "upfiperiod_010149", "title": "Opening shots. Alex Cox's 10,000 ways to die - Police story.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010150", "title": "Opening shots. The last 10 films I've seen: Laura Dern.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010151", "title": "Opening shots. Northern promises.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010152", "title": "Opening shots. Site specifics - Music of the spheres.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010153", "title": "Opening shots. The last 10 films I've seen: Michael Apted.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010154", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010155", "title": "Opening shots. Running on empty - no ideas? no problem.", "pages": "p. 11 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010151", "title": "Opening shots. Northern promises."}
+next: {"id": "upfiperiod_010153", "title": "Opening shots. The last 10 films I've seen: Michael Apted."}
+citations: {"chicago": "“Opening shots. Site specifics - Music of the spheres,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 10.", "mla": "“Opening shots. Site specifics - Music of the spheres.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 10.", "apa": "(2013, Jan-Feb). Opening shots. Site specifics - Music of the spheres. <em>Film Comment</em>, <em>49</em>(1), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

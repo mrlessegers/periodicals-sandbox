@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Maggie's Plan."
-title_html: "Reviews - Maggie's Plan."
+title: "Reviews. Maggie's Plan."
+title_html: "Reviews. Maggie's Plan."
 permalink: "/articles/upfiperiod_008893.html"
 objectid: "upfiperiod_008893"
 article_identifier: "UPFI-TCC-PER-00128.053"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 53
 issue_total: 91
-nearby: [{"id": "upfiperiod_008890", "title": "Reviews - The keeping room.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_008891", "title": "Reviews - Learning to drive.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008892", "title": "Reviews - Long way north.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_008893", "title": "Reviews - Maggie's Plan.", "pages": "p. 80 (1 p)", "here": true}, {"id": "upfiperiod_008894", "title": "Reviews - Ma ma.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008895", "title": "Reviews - The measure of a man.", "pages": "pp. 81-82 (2 p)", "here": false}, {"id": "upfiperiod_008896", "title": "Reviews - Miracles from heaven.", "pages": "pp. 82-83 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008892", "title": "Reviews - Long way north."}
-next: {"id": "upfiperiod_008894", "title": "Reviews - Ma ma."}
-citations: {"chicago": "Adam Nayman, “Reviews - Maggie's Plan,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 80.", "mla": "Nayman, Adam. “Reviews - Maggie's Plan.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 80.", "apa": "Nayman, A. (2016, July). Reviews - Maggie's Plan. <em>Sight and Sound</em>, <em>26</em>(7), 80."}
+nearby: [{"id": "upfiperiod_008890", "title": "Reviews. The keeping room.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_008891", "title": "Reviews. Learning to drive.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008892", "title": "Reviews. Long way north.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_008893", "title": "Reviews. Maggie's Plan.", "pages": "p. 80 (1 p)", "here": true}, {"id": "upfiperiod_008894", "title": "Reviews. Ma ma.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008895", "title": "Reviews. The measure of a man.", "pages": "pp. 81-82 (2 p)", "here": false}, {"id": "upfiperiod_008896", "title": "Reviews. Miracles from heaven.", "pages": "pp. 82-83 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008892", "title": "Reviews. Long way north."}
+next: {"id": "upfiperiod_008894", "title": "Reviews. Ma ma."}
+citations: {"chicago": "Adam Nayman, “Reviews. Maggie's Plan,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 80.", "mla": "Nayman, Adam. “Reviews. Maggie's Plan.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 80.", "apa": "Nayman, A. (2016, July). Reviews. Maggie's Plan. <em>Sight and Sound</em>, <em>26</em>(7), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

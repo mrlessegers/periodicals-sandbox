@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The image."
-title_html: "Books - The image."
+title: "Books. The image."
+title_html: "Books. The image."
 permalink: "/articles/upfiperiod_007382.html"
 objectid: "upfiperiod_007382"
 article_identifier: "UPFI-TCC-PER-00114.019"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 19
 issue_total: 134
-nearby: [{"id": "upfiperiod_007379", "title": "Books - Film essys and criticism.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007380", "title": "Books - The films of Jacques Tati.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_007381", "title": "Books - Blade runner.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007382", "title": "Books - The image.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007383", "title": "Books - The last modernist: the films of Theo Angelopoulus.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007384", "title": "Books - Looking for the other: feminism, film, and the imperial gaze.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007385", "title": "Books - Mexican cinema/Mexican woman, 1940-1950.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007381", "title": "Books - Blade runner."}
-next: {"id": "upfiperiod_007383", "title": "Books - The last modernist: the films of Theo Angelopoulus."}
-citations: {"chicago": "Peter Matthews, “Books - The image,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 31.", "mla": "Matthews, Peter. “Books - The image.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 31.", "apa": "Matthews, P. (1997, Nov). Books - The image. <em>Sight and Sound</em>, <em>7</em>(11), 31."}
+nearby: [{"id": "upfiperiod_007379", "title": "Books. Film essys and criticism.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007380", "title": "Books. The films of Jacques Tati.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_007381", "title": "Books. Blade runner.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007382", "title": "Books. The image.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007383", "title": "Books. The last modernist: the films of Theo Angelopoulus.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007384", "title": "Books. Looking for the other: feminism, film, and the imperial gaze.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007385", "title": "Books. Mexican cinema/Mexican woman, 1940-1950.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007381", "title": "Books. Blade runner."}
+next: {"id": "upfiperiod_007383", "title": "Books. The last modernist: the films of Theo Angelopoulus."}
+citations: {"chicago": "Peter Matthews, “Books. The image,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 31.", "mla": "Matthews, Peter. “Books. The image.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 31.", "apa": "Matthews, P. (1997, Nov). Books. The image. <em>Sight and Sound</em>, <em>7</em>(11), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

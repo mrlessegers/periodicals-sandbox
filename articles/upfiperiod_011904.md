@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - It! / The shuttered room."
-title_html: "DVDs - It! / The shuttered room."
+title: "DVDs. It! / The shuttered room."
+title_html: "DVDs. It! / The shuttered room."
 permalink: "/articles/upfiperiod_011904.html"
 objectid: "upfiperiod_011904"
 article_identifier: "UPFI-TCC-PER-00167.019"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 19
 issue_total: 29
-nearby: [{"id": "upfiperiod_011901", "title": "DVDs - Darkness surrounds Roberta.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_011902", "title": "DVDs - Elevator to the gallows.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_011903", "title": "DVDs - Fox horror classics vol. 2.", "pages": "pp. 51-55 (5 p)", "here": false}, {"id": "upfiperiod_011904", "title": "DVDs - It! / The shuttered room.", "pages": "pp. 55-58 (4 p)", "here": true}, {"id": "upfiperiod_011905", "title": "DVDs - Magic.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011906", "title": "DVDs - The mickey mouse club presents Annette 1957-1958 season.", "pages": "pp. 60-62 (2 p)", "here": false}, {"id": "upfiperiod_011907", "title": "DVDs - Privele.", "pages": "pp. 62-64 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011903", "title": "DVDs - Fox horror classics vol. 2."}
-next: {"id": "upfiperiod_011905", "title": "DVDs - Magic."}
-citations: {"chicago": "Tim Lucas, “DVDs - It! / The shuttered room,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 55–58.", "mla": "Lucas, Tim. “DVDs - It! / The shuttered room.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 55–58.", "apa": "Lucas, T. (2009, Feb-Mar). DVDs - It! / The shuttered room. <em>Video Watchdog</em>, <em>1</em>(147), 55–58."}
+nearby: [{"id": "upfiperiod_011901", "title": "DVDs. Darkness surrounds Roberta.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_011902", "title": "DVDs. Elevator to the gallows.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_011903", "title": "DVDs. Fox horror classics vol. 2.", "pages": "pp. 51-55 (5 p)", "here": false}, {"id": "upfiperiod_011904", "title": "DVDs. It! / The shuttered room.", "pages": "pp. 55-58 (4 p)", "here": true}, {"id": "upfiperiod_011905", "title": "DVDs. Magic.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011906", "title": "DVDs. The mickey mouse club presents Annette 1957-1958 season.", "pages": "pp. 60-62 (2 p)", "here": false}, {"id": "upfiperiod_011907", "title": "DVDs. Privele.", "pages": "pp. 62-64 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011903", "title": "DVDs. Fox horror classics vol. 2."}
+next: {"id": "upfiperiod_011905", "title": "DVDs. Magic."}
+citations: {"chicago": "Tim Lucas, “DVDs. It! / The shuttered room,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 55–58.", "mla": "Lucas, Tim. “DVDs. It! / The shuttered room.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 55–58.", "apa": "Lucas, T. (2009, Feb-Mar). DVDs. It! / The shuttered room. <em>Video Watchdog</em>, <em>1</em>(147), 55–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

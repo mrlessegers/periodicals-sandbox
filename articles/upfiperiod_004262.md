@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - El Mariachi."
-title_html: "Video - <em>El Mariachi</em>."
+title: "Video. El Mariachi."
+title_html: "Video. <em>El Mariachi</em>."
 permalink: "/articles/upfiperiod_004262.html"
 objectid: "upfiperiod_004262"
 article_identifier: "UPFI-TCC-PER-00086.055"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 55
 issue_total: 116
-nearby: [{"id": "upfiperiod_004259", "title": "Video - <em>Hard-Boiled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004260", "title": "Video - <em>Innocent Blood</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004261", "title": "Video - <em>Made in America</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004262", "title": "Video - <em>El Mariachi</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004263", "title": "Video - <em>Much Ado About Nothing</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004264", "title": "Video - <em>The Night We Never Met</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004265", "title": "Video - <em>Sliver</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004261", "title": "Video - <em>Made in America</em>."}
-next: {"id": "upfiperiod_004263", "title": "Video - <em>Much Ado About Nothing</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>El Mariachi</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>El Mariachi</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - El Mariachi. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
+nearby: [{"id": "upfiperiod_004259", "title": "Video. <em>Hard-Boiled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004260", "title": "Video. <em>Innocent Blood</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004261", "title": "Video. <em>Made in America</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004262", "title": "Video. <em>El Mariachi</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004263", "title": "Video. <em>Much Ado About Nothing</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004264", "title": "Video. <em>The Night We Never Met</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004265", "title": "Video. <em>Sliver</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004261", "title": "Video. <em>Made in America</em>."}
+next: {"id": "upfiperiod_004263", "title": "Video. <em>Much Ado About Nothing</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>El Mariachi</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>El Mariachi</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. El Mariachi. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

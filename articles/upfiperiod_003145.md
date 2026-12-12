@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fast Gateway."
-title_html: "Video - <em>Fast Gateway</em>."
+title: "Video. Fast Gateway."
+title_html: "Video. <em>Fast Gateway</em>."
 permalink: "/articles/upfiperiod_003145.html"
 objectid: "upfiperiod_003145"
 article_identifier: "UPFI-TCC-PER-00077.147"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 147
 issue_total: 151
-nearby: [{"id": "upfiperiod_003142", "title": "Video - <em>Swing Shift</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003143", "title": "Video - <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003144", "title": "Video - <em>Dream a Little Dream</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003145", "title": "Video - <em>Fast Gateway</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003146", "title": "Video - <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video - <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003148", "title": "Video - <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003144", "title": "Video - <em>Dream a Little Dream</em>."}
-next: {"id": "upfiperiod_003146", "title": "Video - <em>Hust-a-bye Baby</em>."}
-citations: {"chicago": "William Green, “Video - <em>Fast Gateway</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video - <em>Fast Gateway</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video - Fast Gateway. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003142", "title": "Video. <em>Swing Shift</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003143", "title": "Video. <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003144", "title": "Video. <em>Dream a Little Dream</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003145", "title": "Video. <em>Fast Gateway</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003146", "title": "Video. <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video. <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003148", "title": "Video. <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003144", "title": "Video. <em>Dream a Little Dream</em>."}
+next: {"id": "upfiperiod_003146", "title": "Video. <em>Hust-a-bye Baby</em>."}
+citations: {"chicago": "William Green, “Video. <em>Fast Gateway</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video. <em>Fast Gateway</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video. Fast Gateway. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

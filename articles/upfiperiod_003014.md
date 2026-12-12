@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - A classic case - The Wizard of Oz, Double Indemnity, Went the Day Well?, Stagecoach."
-title_html: "Books - A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>."
+title: "Books. A classic case - The Wizard of Oz, Double Indemnity, Went the Day Well?, Stagecoach."
+title_html: "Books. A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>."
 permalink: "/articles/upfiperiod_003014.html"
 objectid: "upfiperiod_003014"
 article_identifier: "UPFI-TCC-PER-00077.016"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 16
 issue_total: 151
-nearby: [{"id": "upfiperiod_003011", "title": "Attenborough on Ray.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003012", "title": "Rewind - Curious tears.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_003013", "title": "Obssession - Memories of the future.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003014", "title": "Books - A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_003015", "title": "Books - Dressed to thrill - <em>Vested Interests: Cross-dressing and Cultural Anxiety</em>.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_003016", "title": "Books - A long goodbye - <em>Robert Altman's American</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003017", "title": "Books - Magnificent obsessives - <em>The Adoring Audience: Fan Culture and Popular Media</em>.", "pages": "p. 44 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_003011", "title": "Attenborough on Ray.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003012", "title": "Rewind - Curious tears.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_003013", "title": "Obssession - Memories of the future.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003014", "title": "Books. A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_003015", "title": "Books. Dressed to thrill - <em>Vested Interests: Cross-dressing and Cultural Anxiety</em>.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_003016", "title": "Books. A long goodbye - <em>Robert Altman's American</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003017", "title": "Books. Magnificent obsessives - <em>The Adoring Audience: Fan Culture and Popular Media</em>.", "pages": "p. 44 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_003013", "title": "Obssession - Memories of the future."}
-next: {"id": "upfiperiod_003015", "title": "Books - Dressed to thrill - <em>Vested Interests: Cross-dressing and Cultural Anxiety</em>."}
-citations: {"chicago": "David Thompson, “Books - A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 42.", "mla": "Thompson, David. “Books - A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 42.", "apa": "Thompson, D. (1992, Aug). Books - A classic case - The Wizard of Oz, Double Indemnity, Went the Day Well?, Stagecoach. <em>Sight and Sound</em>, <em>2</em>(4), 42."}
+next: {"id": "upfiperiod_003015", "title": "Books. Dressed to thrill - <em>Vested Interests: Cross-dressing and Cultural Anxiety</em>."}
+citations: {"chicago": "David Thompson, “Books. A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 42.", "mla": "Thompson, David. “Books. A classic case - <em>The Wizard of Oz</em>, <em>Double Indemnity</em>, <em>Went the Day Well?</em>, <em>Stagecoach</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 42.", "apa": "Thompson, D. (1992, Aug). Books. A classic case - The Wizard of Oz, Double Indemnity, Went the Day Well?, Stagecoach. <em>Sight and Sound</em>, <em>2</em>(4), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

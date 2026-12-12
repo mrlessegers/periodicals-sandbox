@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Wildcats."
-title_html: "Video - <em>Wildcats</em>."
+title: "Video. Wildcats."
+title_html: "Video. <em>Wildcats</em>."
 permalink: "/articles/upfiperiod_003148.html"
 objectid: "upfiperiod_003148"
 article_identifier: "UPFI-TCC-PER-00077.150"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 150
 issue_total: 151
-nearby: [{"id": "upfiperiod_003145", "title": "Video - <em>Fast Gateway</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003146", "title": "Video - <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video - <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003148", "title": "Video - <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003149", "title": "If... - Virtual Berlin.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003147", "title": "Video - <em>Lean on Me</em>."}
-next: {"id": "upfiperiod_003149", "title": "If... - Virtual Berlin."}
-citations: {"chicago": "William Green, “Video - <em>Wildcats</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video - <em>Wildcats</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video - Wildcats. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003145", "title": "Video. <em>Fast Gateway</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003146", "title": "Video. <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video. <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003148", "title": "Video. <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003149", "title": "If.... Virtual Berlin.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003147", "title": "Video. <em>Lean on Me</em>."}
+next: {"id": "upfiperiod_003149", "title": "If.... Virtual Berlin."}
+citations: {"chicago": "William Green, “Video. <em>Wildcats</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video. <em>Wildcats</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video. Wildcats. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "2018"
 link_external: ""
 position: 15
 issue_total: 72
-nearby: [{"id": "upfiperiod_009130", "title": "Small wonder.", "pages": "pp. 33-35 (3 p)", "here": false}, {"id": "upfiperiod_009131", "title": "Bergman keeping the faith.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_009132", "title": "It can never be more fun'.", "pages": "pp. 40-41 (4 p)", "here": false}, {"id": "upfiperiod_009133", "title": "The awful truth.", "pages": "pp. 42-45 (4 p)", "here": true}, {"id": "upfiperiod_009134", "title": "Reviews - Lover for a day.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009135", "title": "Reviews - The nothing factory.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_009136", "title": "Reviews - A woman's life.", "pages": "pp. 52-53 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009130", "title": "Small wonder.", "pages": "pp. 33-35 (3 p)", "here": false}, {"id": "upfiperiod_009131", "title": "Bergman keeping the faith.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_009132", "title": "It can never be more fun'.", "pages": "pp. 40-41 (4 p)", "here": false}, {"id": "upfiperiod_009133", "title": "The awful truth.", "pages": "pp. 42-45 (4 p)", "here": true}, {"id": "upfiperiod_009134", "title": "Reviews. Lover for a day.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009135", "title": "Reviews. The nothing factory.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_009136", "title": "Reviews. A woman's life.", "pages": "pp. 52-53 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_009132", "title": "It can never be more fun'."}
-next: {"id": "upfiperiod_009134", "title": "Reviews - Lover for a day."}
+next: {"id": "upfiperiod_009134", "title": "Reviews. Lover for a day."}
 citations: {"chicago": "Michael Atkinson, “The awful truth,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 42–45.", "mla": "Atkinson, Michael. “The awful truth.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 42–45.", "apa": "Atkinson, M. (2018, Feb). The awful truth. <em>Sight and Sound</em>, <em>28</em>(2), 42–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

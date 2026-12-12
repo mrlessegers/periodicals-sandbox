@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 110
 issue_total: 124
-nearby: [{"id": "upfiperiod_004553", "title": "Video - <em>Petain</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004554", "title": "Video - <em>Providence</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004555", "title": "Video - <em>Querelle</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004556", "title": "Endnotes.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004557", "title": "Video - <em>The Rebel</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004558", "title": "Video - <em>Room at the Top</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004559", "title": "Video - <em>Sommersby</em>.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004555", "title": "Video - <em>Querelle</em>."}
-next: {"id": "upfiperiod_004557", "title": "Video - <em>The Rebel</em>."}
+nearby: [{"id": "upfiperiod_004553", "title": "Video. <em>Petain</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004554", "title": "Video. <em>Providence</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004555", "title": "Video. <em>Querelle</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004556", "title": "Endnotes.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004557", "title": "Video. <em>The Rebel</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004558", "title": "Video. <em>Room at the Top</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004559", "title": "Video. <em>Sommersby</em>.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004555", "title": "Video. <em>Querelle</em>."}
+next: {"id": "upfiperiod_004557", "title": "Video. <em>The Rebel</em>."}
 citations: {"chicago": "Mark Kermode, “Endnotes,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Kermode, Mark. “Endnotes.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Kermode, M. (1994, June). Endnotes. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

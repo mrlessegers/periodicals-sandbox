@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Confessional/Le Confessional."
-title_html: "Video - <em>The Confessional/Le Confessional</em>."
+title: "Video. The Confessional/Le Confessional."
+title_html: "Video. <em>The Confessional/Le Confessional</em>."
 permalink: "/articles/upfiperiod_006429.html"
 objectid: "upfiperiod_006429"
 article_identifier: "UPFI-TCC-PER-00105.037"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 37
 issue_total: 90
-nearby: [{"id": "upfiperiod_006426", "title": "Video - <em>The Golem (Der Golem, Wie er in die Welt Kam)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006427", "title": "Video - <em>Kicking and Screaming</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006428", "title": "Video - <em>Comanche Station</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006429", "title": "Video - <em>The Confessional/Le Confessional</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006430", "title": "Video - <em>Fargo</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006431", "title": "Video - <em>True Crime</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006432", "title": "Video - <em>Primal Fear</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006428", "title": "Video - <em>Comanche Station</em>."}
-next: {"id": "upfiperiod_006430", "title": "Video - <em>Fargo</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Confessional/Le Confessional</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Confessional/Le Confessional</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - The Confessional/Le Confessional. <em>Sight and Sound</em>, <em>7</em>(1), 58."}
+nearby: [{"id": "upfiperiod_006426", "title": "Video. <em>The Golem (Der Golem, Wie er in die Welt Kam)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006427", "title": "Video. <em>Kicking and Screaming</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006428", "title": "Video. <em>Comanche Station</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006429", "title": "Video. <em>The Confessional/Le Confessional</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006430", "title": "Video. <em>Fargo</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006431", "title": "Video. <em>True Crime</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006432", "title": "Video. <em>Primal Fear</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006428", "title": "Video. <em>Comanche Station</em>."}
+next: {"id": "upfiperiod_006430", "title": "Video. <em>Fargo</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Confessional/Le Confessional</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Confessional/Le Confessional</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. The Confessional/Le Confessional. <em>Sight and Sound</em>, <em>7</em>(1), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

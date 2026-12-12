@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 108
 issue_total: 121
-nearby: [{"id": "upfiperiod_004429", "title": "Video - <em>Night of the Living Dead</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004430", "title": "Video - <em>Of Mide and Men</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004431", "title": "Video - <em>One False Move</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004432", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004433", "title": "Video - <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004434", "title": "Video - <em>Puerto Escondido</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004435", "title": "Video - <em>Rhubarb/The Bargee</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004431", "title": "Video - <em>One False Move</em>."}
-next: {"id": "upfiperiod_004433", "title": "Video - <em>Orlando</em>."}
+nearby: [{"id": "upfiperiod_004429", "title": "Video. <em>Night of the Living Dead</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004430", "title": "Video. <em>Of Mide and Men</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004431", "title": "Video. <em>One False Move</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004432", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004433", "title": "Video. <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004434", "title": "Video. <em>Puerto Escondido</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004435", "title": "Video. <em>Rhubarb/The Bargee</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004431", "title": "Video. <em>One False Move</em>."}
+next: {"id": "upfiperiod_004433", "title": "Video. <em>Orlando</em>."}
 citations: {"chicago": "Peter Dean, “Wind Up,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 63.", "mla": "Dean, Peter. “Wind Up.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 63.", "apa": "Dean, P. (1994, Apr). Wind Up. <em>Sight and Sound</em>, <em>4</em>(4), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

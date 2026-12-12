@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Animation pick - Fantastic Mr. Fox (Criterion, $39.95)."
-title_html: "Home movies - Animation pick - Fantastic Mr. Fox (Criterion, $39.95)."
+title: "Home movies. Animation pick - Fantastic Mr. Fox (Criterion, $39.95)."
+title_html: "Home movies. Animation pick - Fantastic Mr. Fox (Criterion, $39.95)."
 permalink: "/articles/upfiperiod_010512.html"
 objectid: "upfiperiod_010512"
 article_identifier: "UPFI-TCC-PER-00155.056"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 56
 issue_total: 71
-nearby: [{"id": "upfiperiod_010509", "title": "Hot docs. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010510", "title": "Home movies - Blu-ray pick - The counselor (Fox, $39.99).", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010511", "title": "Home movies - Neo-noir pick - The postman always rings twice (Warners, $19.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010512", "title": "Home movies - Animation pick - Fantastic Mr. Fox (Criterion, $39.95).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_010513", "title": "Home movies - Art cinema pick - Nostalghia (Kino, $34.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010514", "title": "Foreign releases.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010515", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010511", "title": "Home movies - Neo-noir pick - The postman always rings twice (Warners, $19.98)."}
-next: {"id": "upfiperiod_010513", "title": "Home movies - Art cinema pick - Nostalghia (Kino, $34.95)."}
-citations: {"chicago": "David Filipi, “Home movies - Animation pick - Fantastic Mr. Fox (Criterion, $39.95),” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 75.", "mla": "Filipi, David. “Home movies - Animation pick - Fantastic Mr. Fox (Criterion, $39.95).” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 75.", "apa": "Filipi, D. (2014, Mar-Apr). Home movies - Animation pick - Fantastic Mr. Fox (Criterion, $39.95). <em>Film Comment</em>, <em>50</em>(3), 75."}
+nearby: [{"id": "upfiperiod_010509", "title": "Hot docs. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010510", "title": "Home movies. Blu-ray pick - The counselor (Fox, $39.99).", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010511", "title": "Home movies. Neo-noir pick - The postman always rings twice (Warners, $19.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010512", "title": "Home movies. Animation pick - Fantastic Mr. Fox (Criterion, $39.95).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_010513", "title": "Home movies. Art cinema pick - Nostalghia (Kino, $34.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010514", "title": "Foreign releases.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010515", "title": "Of interest.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010511", "title": "Home movies. Neo-noir pick - The postman always rings twice (Warners, $19.98)."}
+next: {"id": "upfiperiod_010513", "title": "Home movies. Art cinema pick - Nostalghia (Kino, $34.95)."}
+citations: {"chicago": "David Filipi, “Home movies. Animation pick - Fantastic Mr. Fox (Criterion, $39.95),” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 75.", "mla": "Filipi, David. “Home movies. Animation pick - Fantastic Mr. Fox (Criterion, $39.95).” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 75.", "apa": "Filipi, D. (2014, Mar-Apr). Home movies. Animation pick - Fantastic Mr. Fox (Criterion, $39.95). <em>Film Comment</em>, <em>50</em>(3), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

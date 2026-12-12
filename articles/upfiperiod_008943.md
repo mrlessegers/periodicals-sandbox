@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Trouble at home."
-title_html: "Rushes - Trouble at home."
+title: "Rushes. Trouble at home."
+title_html: "Rushes. Trouble at home."
 permalink: "/articles/upfiperiod_008943.html"
 objectid: "upfiperiod_008943"
 article_identifier: "UPFI-TCC-PER-00129.011"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 11
 issue_total: 95
-nearby: [{"id": "upfiperiod_008940", "title": "Rushes - Quote of the Month: Cary Grant.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008941", "title": "Rushes - Just for the record.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008942", "title": "Rushes - The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008943", "title": "Rushes - Trouble at home.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_008944", "title": "Rushes - The geography of light.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_008945", "title": "Rushes - Art imitating life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008946", "title": "The industry - The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008942", "title": "Rushes - The five key: Ali screen appearance."}
-next: {"id": "upfiperiod_008944", "title": "Rushes - The geography of light."}
-citations: {"chicago": "Abbey Bender, “Rushes - Trouble at home,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 10.", "mla": "Bender, Abbey. “Rushes - Trouble at home.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 10.", "apa": "Bender, A. (2016, Aug). Rushes - Trouble at home. <em>Sight and Sound</em>, <em>26</em>(8), 10."}
+nearby: [{"id": "upfiperiod_008940", "title": "Rushes. Quote of the Month: Cary Grant.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008941", "title": "Rushes. Just for the record.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008942", "title": "Rushes. The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008943", "title": "Rushes. Trouble at home.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_008944", "title": "Rushes. The geography of light.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_008945", "title": "Rushes. Art imitating life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008946", "title": "The industry. The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008942", "title": "Rushes. The five key: Ali screen appearance."}
+next: {"id": "upfiperiod_008944", "title": "Rushes. The geography of light."}
+citations: {"chicago": "Abbey Bender, “Rushes. Trouble at home,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 10.", "mla": "Bender, Abbey. “Rushes. Trouble at home.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 10.", "apa": "Bender, A. (2016, Aug). Rushes. Trouble at home. <em>Sight and Sound</em>, <em>26</em>(8), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

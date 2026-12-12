@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Wes Craven's last house on the left: the making of a classic."
-title_html: "Books - Wes Craven's last house on the left: the making of a classic."
+title: "Books. Wes Craven's last house on the left: the making of a classic."
+title_html: "Books. Wes Craven's last house on the left: the making of a classic."
 permalink: "/articles/upfiperiod_008374.html"
 objectid: "upfiperiod_008374"
 article_identifier: "UPFI-TCC-PER-00123.030"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 30
 issue_total: 93
-nearby: [{"id": "upfiperiod_008371", "title": "Books - Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008372", "title": "Books - New developments in film theory.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008373", "title": "Books - Planet Hong Kong: popular cinema and the art of entertainment.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008374", "title": "Books - Wes Craven's last house on the left: the making of a classic.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_008375", "title": "Books - Salo or the 120 days of Sodom.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008376", "title": "Books - Screening Scotland.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008377", "title": "Reviews - Lies and whispers -  Faithless.", "pages": "pp. 32-33 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008373", "title": "Books - Planet Hong Kong: popular cinema and the art of entertainment."}
-next: {"id": "upfiperiod_008375", "title": "Books - Salo or the 120 days of Sodom."}
-citations: {"chicago": "Charlotte O'Sullivan, “Books - Wes Craven's last house on the left: the making of a classic,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 31.", "mla": "O'Sullivan, Charlotte. “Books - Wes Craven's last house on the left: the making of a classic.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 31.", "apa": "O'Sullivan, C. (2001, Feb). Books - Wes Craven's last house on the left: the making of a classic. <em>Sight and Sound</em>, <em>11</em>(2), 31."}
+nearby: [{"id": "upfiperiod_008371", "title": "Books. Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008372", "title": "Books. New developments in film theory.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008373", "title": "Books. Planet Hong Kong: popular cinema and the art of entertainment.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008374", "title": "Books. Wes Craven's last house on the left: the making of a classic.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_008375", "title": "Books. Salo or the 120 days of Sodom.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008376", "title": "Books. Screening Scotland.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008377", "title": "Reviews. Lies and whispers -  Faithless.", "pages": "pp. 32-33 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008373", "title": "Books. Planet Hong Kong: popular cinema and the art of entertainment."}
+next: {"id": "upfiperiod_008375", "title": "Books. Salo or the 120 days of Sodom."}
+citations: {"chicago": "Charlotte O'Sullivan, “Books. Wes Craven's last house on the left: the making of a classic,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 31.", "mla": "O'Sullivan, Charlotte. “Books. Wes Craven's last house on the left: the making of a classic.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 31.", "apa": "O'Sullivan, C. (2001, Feb). Books. Wes Craven's last house on the left: the making of a classic. <em>Sight and Sound</em>, <em>11</em>(2), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

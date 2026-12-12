@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The Laurel & Hardy Encyclopedia."
-title_html: "Books - The Laurel & Hardy Encyclopedia."
+title: "Books. The Laurel & Hardy Encyclopedia."
+title_html: "Books. The Laurel & Hardy Encyclopedia."
 permalink: "/articles/upfiperiod_005579.html"
 objectid: "upfiperiod_005579"
 article_identifier: "UPFI-TCC-PER-00098.057"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 57
 issue_total: 147
-nearby: [{"id": "upfiperiod_005576", "title": "Books - Bad Movies We Love.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005577", "title": "Books - Cinema is 100 Years Old.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005578", "title": "Books - Chronicle of the CIneam.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005579", "title": "Books - The Laurel & Hardy Encyclopedia.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005580", "title": "Books - The Encyclopedia of TV Science Fiction.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005581", "title": "Books - Derek Jarman's Garden.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005582", "title": "Books - Freedom of the Press Throughout the World: 1995 Report.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005578", "title": "Books - Chronicle of the CIneam."}
-next: {"id": "upfiperiod_005580", "title": "Books - The Encyclopedia of TV Science Fiction."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - The Laurel & Hardy Encyclopedia,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books - The Laurel & Hardy Encyclopedia.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - The Laurel & Hardy Encyclopedia. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
+nearby: [{"id": "upfiperiod_005576", "title": "Books. Bad Movies We Love.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005577", "title": "Books. Cinema is 100 Years Old.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005578", "title": "Books. Chronicle of the CIneam.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005579", "title": "Books. The Laurel & Hardy Encyclopedia.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005580", "title": "Books. The Encyclopedia of TV Science Fiction.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005581", "title": "Books. Derek Jarman's Garden.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005582", "title": "Books. Freedom of the Press Throughout the World: 1995 Report.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005578", "title": "Books. Chronicle of the CIneam."}
+next: {"id": "upfiperiod_005580", "title": "Books. The Encyclopedia of TV Science Fiction."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. The Laurel & Hardy Encyclopedia,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books. The Laurel & Hardy Encyclopedia.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. The Laurel & Hardy Encyclopedia. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

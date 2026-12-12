@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Day of the triffids."
-title_html: "Reviews - Day of the triffids."
+title: "Reviews. Day of the triffids."
+title_html: "Reviews. Day of the triffids."
 permalink: "/articles/upfiperiod_008626.html"
 objectid: "upfiperiod_008626"
 article_identifier: "UPFI-TCC-PER-00125.078"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 78
 issue_total: 91
-nearby: [{"id": "upfiperiod_008623", "title": "Reviews - Nobody knows.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008624", "title": "Reviews - One from the heart.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008625", "title": "Reviews - The ascent of man.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008626", "title": "Reviews - Day of the triffids.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008627", "title": "Reviews - Hitler in colour.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008628", "title": "Reviews - Six Feet Under: the complete third series.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008629", "title": "Reviews - The wire.", "pages": "pp. 85-86 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008625", "title": "Reviews - The ascent of man."}
-next: {"id": "upfiperiod_008627", "title": "Reviews - Hitler in colour."}
-citations: {"chicago": "Rob White, “Reviews - Day of the triffids,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 85.", "mla": "White, Rob. “Reviews - Day of the triffids.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 85.", "apa": "White, R. (2005, June). Reviews - Day of the triffids. <em>Sight and Sound</em>, <em>15</em>(6), 85."}
+nearby: [{"id": "upfiperiod_008623", "title": "Reviews. Nobody knows.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008624", "title": "Reviews. One from the heart.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008625", "title": "Reviews. The ascent of man.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008626", "title": "Reviews. Day of the triffids.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008627", "title": "Reviews. Hitler in colour.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008628", "title": "Reviews. Six Feet Under: the complete third series.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008629", "title": "Reviews. The wire.", "pages": "pp. 85-86 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008625", "title": "Reviews. The ascent of man."}
+next: {"id": "upfiperiod_008627", "title": "Reviews. Hitler in colour."}
+citations: {"chicago": "Rob White, “Reviews. Day of the triffids,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 85.", "mla": "White, Rob. “Reviews. Day of the triffids.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 85.", "apa": "White, R. (2005, June). Reviews. Day of the triffids. <em>Sight and Sound</em>, <em>15</em>(6), 85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

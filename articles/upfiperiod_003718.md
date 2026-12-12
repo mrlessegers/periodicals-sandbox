@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Silent Touch."
-title_html: "Reviews - <em>The Silent Touch</em>."
+title: "Reviews. The Silent Touch."
+title_html: "Reviews. <em>The Silent Touch</em>."
 permalink: "/articles/upfiperiod_003718.html"
 objectid: "upfiperiod_003718"
 article_identifier: "UPFI-TCC-PER-00082.043"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 43
 issue_total: 158
-nearby: [{"id": "upfiperiod_003715", "title": "Reviews - <em>Paris Is Burning</em>.", "pages": "pp. 54 -55 (2 p)", "here": false}, {"id": "upfiperiod_003716", "title": "Reviews - <em>Romper Stomper</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003717", "title": "Reviews - <em>Shadows and Fog</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003718", "title": "Reviews - <em>The Silent Touch</em>.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_003719", "title": "Reviews - <em>Sniper</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_003720", "title": "Reviews - <em>El Sol de Membrillo (The Quince Tree Sun)</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003721", "title": "Reviews - <em>Trespass</em>.", "pages": "pp. 60-61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003717", "title": "Reviews - <em>Shadows and Fog</em>."}
-next: {"id": "upfiperiod_003719", "title": "Reviews - <em>Sniper</em>."}
-citations: {"chicago": "Julian Graffy, “Reviews - <em>The Silent Touch</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 57–58.", "mla": "Graffy, Julian. “Reviews - <em>The Silent Touch</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 57–58.", "apa": "Graffy, J. (1993, Apr). Reviews - The Silent Touch. <em>Sight and Sound</em>, <em>3</em>(4), 57–58."}
+nearby: [{"id": "upfiperiod_003715", "title": "Reviews. <em>Paris Is Burning</em>.", "pages": "pp. 54 -55 (2 p)", "here": false}, {"id": "upfiperiod_003716", "title": "Reviews. <em>Romper Stomper</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003717", "title": "Reviews. <em>Shadows and Fog</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003718", "title": "Reviews. <em>The Silent Touch</em>.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_003719", "title": "Reviews. <em>Sniper</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_003720", "title": "Reviews. <em>El Sol de Membrillo (The Quince Tree Sun)</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003721", "title": "Reviews. <em>Trespass</em>.", "pages": "pp. 60-61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003717", "title": "Reviews. <em>Shadows and Fog</em>."}
+next: {"id": "upfiperiod_003719", "title": "Reviews. <em>Sniper</em>."}
+citations: {"chicago": "Julian Graffy, “Reviews. <em>The Silent Touch</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 57–58.", "mla": "Graffy, Julian. “Reviews. <em>The Silent Touch</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 57–58.", "apa": "Graffy, J. (1993, Apr). Reviews. The Silent Touch. <em>Sight and Sound</em>, <em>3</em>(4), 57–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

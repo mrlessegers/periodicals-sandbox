@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bandit Queen."
-title_html: "Video - Bandit Queen."
+title: "Video. Bandit Queen."
+title_html: "Video. Bandit Queen."
 permalink: "/articles/upfiperiod_005741.html"
 objectid: "upfiperiod_005741"
 article_identifier: "UPFI-TCC-PER-00099.071"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 71
 issue_total: 109
-nearby: [{"id": "upfiperiod_005738", "title": "Video - African Shorts: Denko/Borom Sarret/Le Certificat d'indigence.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005739", "title": "Video - American Yakuza.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005740", "title": "Video - Baby's Day Out.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005741", "title": "Video - Bandit Queen.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005742", "title": "Video - Beyond Bedlam.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005743", "title": "Video - Bhaji on the Beach.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005744", "title": "Video - Black Beauty.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005740", "title": "Video - Baby's Day Out."}
-next: {"id": "upfiperiod_005742", "title": "Video - Beyond Bedlam."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Bandit Queen,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 69.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Bandit Queen.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 69.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - Bandit Queen. <em>Sight and Sound</em>, <em>5</em>(9), 69."}
+nearby: [{"id": "upfiperiod_005738", "title": "Video. African Shorts: Denko/Borom Sarret/Le Certificat d'indigence.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005739", "title": "Video. American Yakuza.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005740", "title": "Video. Baby's Day Out.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005741", "title": "Video. Bandit Queen.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005742", "title": "Video. Beyond Bedlam.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005743", "title": "Video. Bhaji on the Beach.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005744", "title": "Video. Black Beauty.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005740", "title": "Video. Baby's Day Out."}
+next: {"id": "upfiperiod_005742", "title": "Video. Beyond Bedlam."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Bandit Queen,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 69.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Bandit Queen.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 69.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. Bandit Queen. <em>Sight and Sound</em>, <em>5</em>(9), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

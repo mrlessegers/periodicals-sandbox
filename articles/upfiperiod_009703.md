@@ -26,8 +26,8 @@ issue_year: "2005"
 link_external: ""
 position: 20
 issue_total: 52
-nearby: [{"id": "upfiperiod_009700", "title": "Sound & vision: Metropolitan. ", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009701", "title": "Olaf's world - The Big Picture.", "pages": "pp. 19-22 (4 p)", "here": false}, {"id": "upfiperiod_009702", "title": "Movie of the Moment - Endgame. ", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_009703", "title": "From There to Here. ", "pages": "pp. 30-33 (4 p)", "here": true}, {"id": "upfiperiod_009704", "title": "Cracking Wise. ", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_009705", "title": "The Joker. ", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_009706", "title": "Strange Bird. ", "pages": "pp. 40-41 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009702", "title": "Movie of the Moment - Endgame. "}
+nearby: [{"id": "upfiperiod_009700", "title": "Sound & vision: Metropolitan. ", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009701", "title": "Olaf's world. The Big Picture.", "pages": "pp. 19-22 (4 p)", "here": false}, {"id": "upfiperiod_009702", "title": "Movie of the Moment. Endgame.", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_009703", "title": "From There to Here. ", "pages": "pp. 30-33 (4 p)", "here": true}, {"id": "upfiperiod_009704", "title": "Cracking Wise. ", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_009705", "title": "The Joker. ", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_009706", "title": "Strange Bird. ", "pages": "pp. 40-41 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009702", "title": "Movie of the Moment. Endgame."}
 next: {"id": "upfiperiod_009704", "title": "Cracking Wise. "}
 citations: {"chicago": "Amy Taubin, “From There to Here,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 30–33.", "mla": "Taubin, Amy. “From There to Here.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, pp. 30–33.", "apa": "Taubin, A. (2005, Nov-Dec). From There to Here. <em>Film Comment</em>, <em>41</em>(6), 30–33."}
 location: "Teddy Co Periodical Collection Section"

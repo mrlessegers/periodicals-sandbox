@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lethal Weapon 3."
-title_html: "Video - <em>Lethal Weapon 3</em>."
+title: "Video. Lethal Weapon 3."
+title_html: "Video. <em>Lethal Weapon 3</em>."
 permalink: "/articles/upfiperiod_003593.html"
 objectid: "upfiperiod_003593"
 article_identifier: "UPFI-TCC-PER-00081.050"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 50
 issue_total: 131
-nearby: [{"id": "upfiperiod_003590", "title": "Video - <em>Double X</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003591", "title": "Video - <em>Henry: Portrait of a Serial Killer</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003592", "title": "Video - <em>Immaculate Conception</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003593", "title": "Video - <em>Lethal Weapon 3</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003594", "title": "Video - <em>The Lover (L'Amant)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003595", "title": "Video - <em>Paradise</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003596", "title": "Video - <em>The Power of One</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003592", "title": "Video - <em>Immaculate Conception</em>."}
-next: {"id": "upfiperiod_003594", "title": "Video - <em>The Lover (L'Amant)</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Lethal Weapon 3</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 58.", "mla": "Kermode, Mark. “Video - <em>Lethal Weapon 3</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 58.", "apa": "Kermode, M. (1993, Mar). Video - Lethal Weapon 3. <em>Sight and Sound</em>, <em>3</em>(3), 58."}
+nearby: [{"id": "upfiperiod_003590", "title": "Video. <em>Double X</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003591", "title": "Video. <em>Henry: Portrait of a Serial Killer</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003592", "title": "Video. <em>Immaculate Conception</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003593", "title": "Video. <em>Lethal Weapon 3</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003594", "title": "Video. <em>The Lover (L'Amant)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003595", "title": "Video. <em>Paradise</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003596", "title": "Video. <em>The Power of One</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003592", "title": "Video. <em>Immaculate Conception</em>."}
+next: {"id": "upfiperiod_003594", "title": "Video. <em>The Lover (L'Amant)</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Lethal Weapon 3</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 58.", "mla": "Kermode, Mark. “Video. <em>Lethal Weapon 3</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 58.", "apa": "Kermode, M. (1993, Mar). Video. Lethal Weapon 3. <em>Sight and Sound</em>, <em>3</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

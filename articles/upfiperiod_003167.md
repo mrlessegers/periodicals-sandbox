@@ -26,9 +26,9 @@ issue_year: "1992"
 link_external: ""
 position: 17
 issue_total: 145
-nearby: [{"id": "upfiperiod_003164", "title": "Queer Questions.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_003165", "title": "Tom Kalin.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003166", "title": "Beyond the Sons of Scorsese.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003167", "title": "Trash Femme Cocktail.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_003168", "title": "Obsession - The voyeur's revenge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003169", "title": "Books - <em>Up against the system.</em>", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003170", "title": "Books - <em>New wave theories.</em>", "pages": "p. 43 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_003164", "title": "Queer Questions.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_003165", "title": "Tom Kalin.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003166", "title": "Beyond the Sons of Scorsese.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003167", "title": "Trash Femme Cocktail.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_003168", "title": "Obsession. The voyeur's revenge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003169", "title": "Books. <em>Up against the system.</em>", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003170", "title": "Books. <em>New wave theories.</em>", "pages": "p. 43 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_003166", "title": "Beyond the Sons of Scorsese."}
-next: {"id": "upfiperiod_003168", "title": "Obsession - The voyeur's revenge."}
+next: {"id": "upfiperiod_003168", "title": "Obsession. The voyeur's revenge."}
 citations: {"chicago": "Cherry Smyth, “Trash Femme Cocktail,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 39.", "mla": "Smyth, Cherry. “Trash Femme Cocktail.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 39.", "apa": "Smyth, C. (1992, Sept). Trash Femme Cocktail. <em>Sight and Sound</em>, <em>2</em>(5), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

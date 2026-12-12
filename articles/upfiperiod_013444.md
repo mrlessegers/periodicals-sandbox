@@ -26,7 +26,7 @@ issue_year: "1996"
 link_external: ""
 position: 1
 issue_total: 21
-nearby: [{"id": "upfiperiod_013444", "title": "Big Terror", "pages": "pp. 12-17, 80 (7 p)", "here": true}, {"id": "upfiperiod_013445", "title": "Beast Puts the Squeeze on You", "pages": "pp. 19-23 (5 p)", "here": false}, {"id": "upfiperiod_013446", "title": "To Master the Craft", "pages": "pp. 24-28, 82 (6 p)", "here": false}, {"id": "upfiperiod_013447", "title": "Nightmare Library - <em>The World on Blood</em>.", "pages": "p. 30 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013444", "title": "Big Terror", "pages": "pp. 12-17, 80 (7 p)", "here": true}, {"id": "upfiperiod_013445", "title": "Beast Puts the Squeeze on You", "pages": "pp. 19-23 (5 p)", "here": false}, {"id": "upfiperiod_013446", "title": "To Master the Craft", "pages": "pp. 24-28, 82 (6 p)", "here": false}, {"id": "upfiperiod_013447", "title": "Nightmare Library. <em>The World on Blood</em>.", "pages": "p. 30 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013445", "title": "Beast Puts the Squeeze on You"}
 citations: {"chicago": "Thomas Deja, “Big Terror,” <em>Fangoria</em> no. 152 (May 1996): 12–17, 80.", "mla": "Deja, Thomas. “Big Terror.” <em>Fangoria</em>, no. 152, May 1996, pp. 12–17, 80.", "apa": "Deja, T. (1996, May). Big Terror. <em>Fangoria</em>(152), 12–17, 80."}

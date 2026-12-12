@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Gene Kelly: A Celebration."
-title_html: "Books - <em>Gene Kelly: A Celebration</em>."
+title: "Books. Gene Kelly: A Celebration."
+title_html: "Books. <em>Gene Kelly: A Celebration</em>."
 permalink: "/articles/upfiperiod_006498.html"
 objectid: "upfiperiod_006498"
 article_identifier: "UPFI-TCC-PER-00106.015"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 15
 issue_total: 144
-nearby: [{"id": "upfiperiod_006495", "title": "Cybernotes - Robo-Composer.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_006496", "title": "Books - <em>Clint Eastwood - a biography</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006497", "title": "Books - <em>Dirk Bogarde: Rank Outsider</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006498", "title": "Books - <em>Gene Kelly: A Celebration</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006499", "title": "Books - <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006500", "title": "Books - <em>Steven Spielberg: Father to the Man</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006501", "title": "Books - <em>Terrence Rattigan</em>.", "pages": "p. 34 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006497", "title": "Books - <em>Dirk Bogarde: Rank Outsider</em>."}
-next: {"id": "upfiperiod_006499", "title": "Books - <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Gene Kelly: A Celebration</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 34.", "mla": "Christie, Ian, et al. “Books - <em>Gene Kelly: A Celebration</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Gene Kelly: A Celebration. <em>Sight and Sound</em>, <em>7</em>(2), 34."}
+nearby: [{"id": "upfiperiod_006495", "title": "Cybernotes. Robo-Composer.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_006496", "title": "Books. <em>Clint Eastwood - a biography</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006497", "title": "Books. <em>Dirk Bogarde: Rank Outsider</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006498", "title": "Books. <em>Gene Kelly: A Celebration</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006499", "title": "Books. <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006500", "title": "Books. <em>Steven Spielberg: Father to the Man</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006501", "title": "Books. <em>Terrence Rattigan</em>.", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006497", "title": "Books. <em>Dirk Bogarde: Rank Outsider</em>."}
+next: {"id": "upfiperiod_006499", "title": "Books. <em>The Sewing Circle: Hollywood's Greatest Secret: Female Stars Who Loved Other Women</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Gene Kelly: A Celebration</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 34.", "mla": "Christie, Ian, et al. “Books. <em>Gene Kelly: A Celebration</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Gene Kelly: A Celebration. <em>Sight and Sound</em>, <em>7</em>(2), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

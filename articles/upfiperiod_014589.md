@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial notes - Getting hold of the great HP."
-title_html: "Editorial notes - Getting hold of the great HP."
+title: "Editorial notes. Getting hold of the great HP."
+title_html: "Editorial notes. Getting hold of the great HP."
 permalink: "/articles/upfiperiod_014589.html"
 objectid: "upfiperiod_014589"
 article_identifier: "UPFI-TCC-PER-00175.001"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 39
-nearby: [{"id": "upfiperiod_014589", "title": "Editorial notes - Getting hold of the great HP.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_014590", "title": "Editorial notes - Around town the independent filmmakers and the New York film festival.", "pages": "pp. 4 & 6 (2 p)", "here": false}, {"id": "upfiperiod_014591", "title": "Editorial notes - Film noir: through a lens darkly the sixth annual Virginia Festival of American film.", "pages": "pp. 6 & 8 (2 p)", "here": false}, {"id": "upfiperiod_014592", "title": "Editorial notes - The empire strikes back TPV visits Dolby laboratories.", "pages": "pp. 8, 10, 12 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014589", "title": "Editorial notes. Getting hold of the great HP.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_014590", "title": "Editorial notes. Around town the independent filmmakers and the New York film festival.", "pages": "pp. 4 & 6 (2 p)", "here": false}, {"id": "upfiperiod_014591", "title": "Editorial notes. Film noir: through a lens darkly the sixth annual Virginia Festival of American film.", "pages": "pp. 6 & 8 (2 p)", "here": false}, {"id": "upfiperiod_014592", "title": "Editorial notes. The empire strikes back TPV visits Dolby laboratories.", "pages": "pp. 8, 10, 12 (3 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014590", "title": "Editorial notes - Around town the independent filmmakers and the New York film festival."}
-citations: {"chicago": "Roy Frumkes, “Editorial notes - Getting hold of the great HP,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 4.", "mla": "Frumkes, Roy. “Editorial notes - Getting hold of the great HP.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, p. 4.", "apa": "Frumkes, R. (1994, Winter). Editorial notes - Getting hold of the great HP. <em>The Perfect Vision</em>, <em>5</em>(20), 4."}
+next: {"id": "upfiperiod_014590", "title": "Editorial notes. Around town the independent filmmakers and the New York film festival."}
+citations: {"chicago": "Roy Frumkes, “Editorial notes. Getting hold of the great HP,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 4.", "mla": "Frumkes, Roy. “Editorial notes. Getting hold of the great HP.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, p. 4.", "apa": "Frumkes, R. (1994, Winter). Editorial notes. Getting hold of the great HP. <em>The Perfect Vision</em>, <em>5</em>(20), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

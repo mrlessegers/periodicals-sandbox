@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - They died with their boots on."
-title_html: "Video - They died with their boots on."
+title: "Video. They died with their boots on."
+title_html: "Video. They died with their boots on."
 permalink: "/articles/upfiperiod_007808.html"
 objectid: "upfiperiod_007808"
 article_identifier: "UPFI-TCC-PER-00117.124"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 124
 issue_total: 129
-nearby: [{"id": "upfiperiod_007805", "title": "Video - Some Mother's Son.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007806", "title": "Video - Stage door canteen.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007807", "title": "Video - Sweet smell of success.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007808", "title": "Video - They died with their boots on.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007809", "title": "Video - 12 angry men.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007810", "title": "Video - Dolemite.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007811", "title": "Video - Fighters.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007807", "title": "Video - Sweet smell of success."}
-next: {"id": "upfiperiod_007809", "title": "Video - 12 angry men."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - They died with their boots on,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - They died with their boots on.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - They died with their boots on. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
+nearby: [{"id": "upfiperiod_007805", "title": "Video. Some Mother's Son.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007806", "title": "Video. Stage door canteen.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007807", "title": "Video. Sweet smell of success.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007808", "title": "Video. They died with their boots on.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007809", "title": "Video. 12 angry men.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007810", "title": "Video. Dolemite.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007811", "title": "Video. Fighters.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007807", "title": "Video. Sweet smell of success."}
+next: {"id": "upfiperiod_007809", "title": "Video. 12 angry men."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. They died with their boots on,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. They died with their boots on.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. They died with their boots on. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

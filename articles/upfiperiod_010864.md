@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - The last 10 films I've seen: Phyllis Nagy."
-title_html: "Opening shots - The last 10 films I've seen: Phyllis Nagy."
+title: "Opening shots. The last 10 films I've seen: Phyllis Nagy."
+title_html: "Opening shots. The last 10 films I've seen: Phyllis Nagy."
 permalink: "/articles/upfiperiod_010864.html"
 objectid: "upfiperiod_010864"
 article_identifier: "UPFI-TCC-PER-00160.013"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 13
 issue_total: 132
-nearby: [{"id": "upfiperiod_010861", "title": "Opening shots - Small shoulders.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010862", "title": "Opening shots - Mr. Sunshine.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010863", "title": "Opening shots - Site specifics - Mapmaker, mapmaker.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010864", "title": "Opening shots - The last 10 films I've seen: Phyllis Nagy.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010865", "title": "Opening shots - Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010866", "title": "Opening shots - Running on empty?", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010867", "title": "In the moment - Loose fit.", "pages": "p. 11 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010863", "title": "Opening shots - Site specifics - Mapmaker, mapmaker."}
-next: {"id": "upfiperiod_010865", "title": "Opening shots - Film comment's trivial top 20."}
-citations: {"chicago": "“Opening shots - The last 10 films I've seen: Phyllis Nagy,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 10.", "mla": "“Opening shots - The last 10 films I've seen: Phyllis Nagy.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 10.", "apa": "(2016, Jan-Feb). Opening shots - The last 10 films I've seen: Phyllis Nagy. <em>Film Comment</em>, <em>52</em>(1), 10."}
+nearby: [{"id": "upfiperiod_010861", "title": "Opening shots. Small shoulders.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010862", "title": "Opening shots. Mr. Sunshine.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010863", "title": "Opening shots. Site specifics - Mapmaker, mapmaker.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010864", "title": "Opening shots. The last 10 films I've seen: Phyllis Nagy.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010865", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010866", "title": "Opening shots. Running on empty?", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010867", "title": "In the moment - Loose fit.", "pages": "p. 11 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010863", "title": "Opening shots. Site specifics - Mapmaker, mapmaker."}
+next: {"id": "upfiperiod_010865", "title": "Opening shots. Film comment's trivial top 20."}
+citations: {"chicago": "“Opening shots. The last 10 films I've seen: Phyllis Nagy,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 10.", "mla": "“Opening shots. The last 10 films I've seen: Phyllis Nagy.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 10.", "apa": "(2016, Jan-Feb). Opening shots. The last 10 films I've seen: Phyllis Nagy. <em>Film Comment</em>, <em>52</em>(1), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

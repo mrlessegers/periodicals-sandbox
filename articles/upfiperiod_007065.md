@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Jean Arthur: The Acress Nobody Knew."
-title_html: "Books - Jean Arthur: The Acress Nobody Knew."
+title: "Books. Jean Arthur: The Acress Nobody Knew."
+title_html: "Books. Jean Arthur: The Acress Nobody Knew."
 permalink: "/articles/upfiperiod_007065.html"
 objectid: "upfiperiod_007065"
 article_identifier: "UPFI-TCC-PER-00111.013"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 13
 issue_total: 125
-nearby: [{"id": "upfiperiod_007062", "title": "Books - Bruce Willis: the unauthorized biography.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007063", "title": "Books - Driving under the affluence.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007064", "title": "Books - De Toth on De Toth: putting the drama in front of the camera.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007065", "title": "Books - Jean Arthur: The Acress Nobody Knew.", "pages": "P. 30 (1 p)", "here": true}, {"id": "upfiperiod_007066", "title": "Books - Steven Spielberg.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007067", "title": "Books - Before the animation begins: the art and lives of Disney inspirational sketch artists.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007068", "title": "Books - City of dreams; the making and remaking of Universal Pictures.", "pages": "P. 30 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007064", "title": "Books - De Toth on De Toth: putting the drama in front of the camera."}
-next: {"id": "upfiperiod_007066", "title": "Books - Steven Spielberg."}
-citations: {"chicago": "Peter Matthews, “Books - Jean Arthur: The Acress Nobody Knew,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 30.", "mla": "Matthews, Peter. “Books - Jean Arthur: The Acress Nobody Knew.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 30.", "apa": "Matthews, P. (1997, Aug). Books - Jean Arthur: The Acress Nobody Knew. <em>Sight and Sound</em>, <em>7</em>(8), 30."}
+nearby: [{"id": "upfiperiod_007062", "title": "Books. Bruce Willis: the unauthorized biography.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007063", "title": "Books. Driving under the affluence.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007064", "title": "Books. De Toth on De Toth: putting the drama in front of the camera.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007065", "title": "Books. Jean Arthur: The Acress Nobody Knew.", "pages": "P. 30 (1 p)", "here": true}, {"id": "upfiperiod_007066", "title": "Books. Steven Spielberg.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007067", "title": "Books. Before the animation begins: the art and lives of Disney inspirational sketch artists.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007068", "title": "Books. City of dreams; the making and remaking of Universal Pictures.", "pages": "P. 30 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007064", "title": "Books. De Toth on De Toth: putting the drama in front of the camera."}
+next: {"id": "upfiperiod_007066", "title": "Books. Steven Spielberg."}
+citations: {"chicago": "Peter Matthews, “Books. Jean Arthur: The Acress Nobody Knew,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 30.", "mla": "Matthews, Peter. “Books. Jean Arthur: The Acress Nobody Knew.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 30.", "apa": "Matthews, P. (1997, Aug). Books. Jean Arthur: The Acress Nobody Knew. <em>Sight and Sound</em>, <em>7</em>(8), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

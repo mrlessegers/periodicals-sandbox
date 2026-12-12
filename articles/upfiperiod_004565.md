@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Waterdance."
-title_html: "Video - <em>The Waterdance</em>."
+title: "Video. The Waterdance."
+title_html: "Video. <em>The Waterdance</em>."
 permalink: "/articles/upfiperiod_004565.html"
 objectid: "upfiperiod_004565"
 article_identifier: "UPFI-TCC-PER-00088.119"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 119
 issue_total: 124
-nearby: [{"id": "upfiperiod_004562", "title": "Video - <em>Ten Days Wonder (La Decade prodigieuse)</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004563", "title": "Video - <em>Toys</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004564", "title": "Video - <em>Trent's Last Case</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004565", "title": "Video - <em>The Waterdance</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_004566", "title": "Video - <em>Fascination</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004567", "title": "Video - <em>90 deg South</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004568", "title": "Video - <em>Secrets</em>.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004564", "title": "Video - <em>Trent's Last Case</em>."}
-next: {"id": "upfiperiod_004566", "title": "Video - <em>Fascination</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>The Waterdance</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video - <em>The Waterdance</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video - The Waterdance. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
+nearby: [{"id": "upfiperiod_004562", "title": "Video. <em>Ten Days Wonder (La Decade prodigieuse)</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004563", "title": "Video. <em>Toys</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004564", "title": "Video. <em>Trent's Last Case</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004565", "title": "Video. <em>The Waterdance</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_004566", "title": "Video. <em>Fascination</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004567", "title": "Video. <em>90 deg South</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004568", "title": "Video. <em>Secrets</em>.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004564", "title": "Video. <em>Trent's Last Case</em>."}
+next: {"id": "upfiperiod_004566", "title": "Video. <em>Fascination</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>The Waterdance</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video. <em>The Waterdance</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video. The Waterdance. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

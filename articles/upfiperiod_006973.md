@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cybernotes - Flesh-eating bug."
-title_html: "Cybernotes - Flesh-eating bug."
+title: "Cybernotes. Flesh-eating bug."
+title_html: "Cybernotes. Flesh-eating bug."
 permalink: "/articles/upfiperiod_006973.html"
 objectid: "upfiperiod_006973"
 article_identifier: "UPFI-TCC-PER-00110.012"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 12
 issue_total: 90
-nearby: [{"id": "upfiperiod_006970", "title": "The Chinese syndrome.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_006971", "title": "Sight and sound a-z of cinema - n : noir.", "pages": "pp. 28-31 (3 p)", "here": false}, {"id": "upfiperiod_006972", "title": "The box - Channel 3-way split... US 'Cracker'...", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006973", "title": "Cybernotes - Flesh-eating bug.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_006974", "title": "Reviews  - Adrenalin fear the rush.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006975", "title": "Reviews  - Alive and kicking/ Indian summer.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006976", "title": "Reviews  - Anaconda.", "pages": "pp. 35-36 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006972", "title": "The box - Channel 3-way split... US 'Cracker'..."}
-next: {"id": "upfiperiod_006974", "title": "Reviews  - Adrenalin fear the rush."}
-citations: {"chicago": "Chris Jones, “Cybernotes - Flesh-eating bug,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 33.", "mla": "Jones, Chris. “Cybernotes - Flesh-eating bug.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 33.", "apa": "Jones, C. (1997, July). Cybernotes - Flesh-eating bug. <em>Sight and Sound</em>, <em>7</em>(7), 33."}
+nearby: [{"id": "upfiperiod_006970", "title": "The Chinese syndrome.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_006971", "title": "Sight and sound a-z of cinema - n : noir.", "pages": "pp. 28-31 (3 p)", "here": false}, {"id": "upfiperiod_006972", "title": "The box. Channel 3-way split... US 'Cracker'...", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006973", "title": "Cybernotes. Flesh-eating bug.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_006974", "title": "Reviews . Adrenalin fear the rush.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006975", "title": "Reviews . Alive and kicking/ Indian summer.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006976", "title": "Reviews . Anaconda.", "pages": "pp. 35-36 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006972", "title": "The box. Channel 3-way split... US 'Cracker'..."}
+next: {"id": "upfiperiod_006974", "title": "Reviews . Adrenalin fear the rush."}
+citations: {"chicago": "Chris Jones, “Cybernotes. Flesh-eating bug,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 33.", "mla": "Jones, Chris. “Cybernotes. Flesh-eating bug.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 33.", "apa": "Jones, C. (1997, July). Cybernotes. Flesh-eating bug. <em>Sight and Sound</em>, <em>7</em>(7), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

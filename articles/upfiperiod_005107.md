@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Much Ado About Nothing."
-title_html: "Video - <em>Much Ado About Nothing</em>."
+title: "Video. Much Ado About Nothing."
+title_html: "Video. <em>Much Ado About Nothing</em>."
 permalink: "/articles/upfiperiod_005107.html"
 objectid: "upfiperiod_005107"
 article_identifier: "UPFI-TCC-PER-00093.085"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 85
 issue_total: 109
-nearby: [{"id": "upfiperiod_005104", "title": "Video - <em>In the Soup</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005105", "title": "Video - <em>The Man Without a Face</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005106", "title": "Video - <em>Motherhood</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005107", "title": "Video - <em>Much Ado About Nothing</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005108", "title": "Video - <em>Naked</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005109", "title": "Video - <em>Les Noces rouges (Blood Wedding)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005110", "title": "Video - <em>The Piano</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005106", "title": "Video - <em>Motherhood</em>."}
-next: {"id": "upfiperiod_005108", "title": "Video - <em>Naked</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Much Ado About Nothing</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Much Ado About Nothing</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Much Ado About Nothing. <em>Sight and Sound</em>, <em>4</em>(12), 62."}
+nearby: [{"id": "upfiperiod_005104", "title": "Video. <em>In the Soup</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005105", "title": "Video. <em>The Man Without a Face</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005106", "title": "Video. <em>Motherhood</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005107", "title": "Video. <em>Much Ado About Nothing</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005108", "title": "Video. <em>Naked</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005109", "title": "Video. <em>Les Noces rouges (Blood Wedding)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005110", "title": "Video. <em>The Piano</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005106", "title": "Video. <em>Motherhood</em>."}
+next: {"id": "upfiperiod_005108", "title": "Video. <em>Naked</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Much Ado About Nothing</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Much Ado About Nothing</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Much Ado About Nothing. <em>Sight and Sound</em>, <em>4</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

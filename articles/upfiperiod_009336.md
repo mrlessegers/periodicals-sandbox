@@ -26,9 +26,9 @@ issue_year: "2003"
 link_external: ""
 position: 1
 issue_total: 64
-nearby: [{"id": "upfiperiod_009336", "title": "Editor's Letter: Hors competition.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_009337", "title": "Opening Shots - Battle of the Auteurs. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009338", "title": "Opening Shots - Surreality TV.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009339", "title": "Opening Shots - News from France.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009336", "title": "Editor's Letter: Hors competition.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_009337", "title": "Opening Shots. Battle of the Auteurs.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009338", "title": "Opening Shots. Surreality TV.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009339", "title": "Opening Shots. News from France.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009337", "title": "Opening Shots - Battle of the Auteurs. "}
+next: {"id": "upfiperiod_009337", "title": "Opening Shots. Battle of the Auteurs."}
 citations: {"chicago": "Gavin Smith, “Editor's Letter: Hors competition,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 2.", "mla": "Smith, Gavin. “Editor's Letter: Hors competition.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 2.", "apa": "Smith, G. (2003, July-Aug). Editor's Letter: Hors competition. <em>Film Comment</em>, <em>39</em>(4), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

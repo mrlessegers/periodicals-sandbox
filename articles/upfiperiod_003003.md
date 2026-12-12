@@ -26,8 +26,8 @@ issue_year: "1992"
 link_external: ""
 position: 5
 issue_total: 151
-nearby: [{"id": "upfiperiod_003000", "title": "Television - Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals - Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003002", "title": "Festivals - Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003003", "title": "Roadside attractions.", "pages": "pp. 6-8 (3 p)", "here": true}, {"id": "upfiperiod_003004", "title": "Home and away.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_003005", "title": "New Times.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_003006", "title": "Fire and Ice.", "pages": "pp. 12-15 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_003002", "title": "Festivals - Into the centre [Istanbul]."}
+nearby: [{"id": "upfiperiod_003000", "title": "Television. Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals. Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003002", "title": "Festivals. Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003003", "title": "Roadside attractions.", "pages": "pp. 6-8 (3 p)", "here": true}, {"id": "upfiperiod_003004", "title": "Home and away.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_003005", "title": "New Times.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_003006", "title": "Fire and Ice.", "pages": "pp. 12-15 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_003002", "title": "Festivals. Into the centre [Istanbul]."}
 next: {"id": "upfiperiod_003004", "title": "Home and away."}
 citations: {"chicago": "J. Hoberman, “Roadside attractions,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 6–8.", "mla": "Hoberman, J.. “Roadside attractions.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, pp. 6–8.", "apa": "Hoberman, J. (1992, Aug). Roadside attractions. <em>Sight and Sound</em>, <em>2</em>(4), 6–8."}
 location: "Teddy Co Periodical Collection Section"

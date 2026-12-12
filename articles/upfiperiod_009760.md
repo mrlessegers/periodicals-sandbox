@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Fade out - Danse Macabre."
-title_html: "Fade out - Danse Macabre. "
+title: "Fade out. Danse Macabre."
+title_html: "Fade out. Danse Macabre."
 permalink: "/articles/upfiperiod_009760.html"
 objectid: "upfiperiod_009760"
 article_identifier: "UPFI-TCC-PER-00146.024"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 24
 issue_total: 65
-nearby: [{"id": "upfiperiod_009757", "title": "Olaf's world - Undefeated.", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_009758", "title": "Encore - Sweet Bird of Youth.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_009759", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_009760", "title": "Fade out - Danse Macabre. ", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_009761", "title": "Brief encounters - Working Class Act.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_009762", "title": "Fever pitch. ", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_009763", "title": "Burnt By The Sun: Danny Boyle's Dazzling Deep-Space Spectacle. ", "pages": "pp. 30-35 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_009759", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. "}
-next: {"id": "upfiperiod_009761", "title": "Brief encounters - Working Class Act."}
-citations: {"chicago": "Chuck Stephens, “Fade out - Danse Macabre,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 22–23.", "mla": "Stephens, Chuck. “Fade out - Danse Macabre.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 22–23.", "apa": "Stephens, C. (2007, July-Aug). Fade out - Danse Macabre. <em>Film Comment</em>, <em>43</em>(4), 22–23."}
+nearby: [{"id": "upfiperiod_009757", "title": "Olaf's world. Undefeated.", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_009758", "title": "Encore. Sweet Bird of Youth.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_009759", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_009760", "title": "Fade out. Danse Macabre.", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_009761", "title": "Brief encounters. Working Class Act.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_009762", "title": "Fever pitch. ", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_009763", "title": "Burnt By The Sun: Danny Boyle's Dazzling Deep-Space Spectacle. ", "pages": "pp. 30-35 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_009759", "title": "Critic's choice. Eight film critics rate recent and upcoming releases."}
+next: {"id": "upfiperiod_009761", "title": "Brief encounters. Working Class Act."}
+citations: {"chicago": "Chuck Stephens, “Fade out. Danse Macabre,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 22–23.", "mla": "Stephens, Chuck. “Fade out. Danse Macabre.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 22–23.", "apa": "Stephens, C. (2007, July-Aug). Fade out. Danse Macabre. <em>Film Comment</em>, <em>43</em>(4), 22–23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

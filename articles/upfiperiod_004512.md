@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fearless Tiger."
-title_html: "Video - <em>Fearless Tiger</em>."
+title: "Video. Fearless Tiger."
+title_html: "Video. <em>Fearless Tiger</em>."
 permalink: "/articles/upfiperiod_004512.html"
 objectid: "upfiperiod_004512"
 article_identifier: "UPFI-TCC-PER-00088.066"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 66
 issue_total: 124
-nearby: [{"id": "upfiperiod_004509", "title": "Video - <em>Circuitry Man</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004510", "title": "Video - <em>Corrupt Justice</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004511", "title": "Video - <em>Every Breath</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004512", "title": "Video - <em>Fearless Tiger</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004513", "title": "Video - <em>Inside Edge</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004514", "title": "Video - <em>The Lemon Sisters</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004515", "title": "Video - <em>Motherhood</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004511", "title": "Video - <em>Every Breath</em>."}
-next: {"id": "upfiperiod_004513", "title": "Video - <em>Inside Edge</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Fearless Tiger</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 68.", "mla": "Dean, Peter. “Video - <em>Fearless Tiger</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 68.", "apa": "Dean, P. (1994, June). Video - Fearless Tiger. <em>Sight and Sound</em>, <em>4</em>(6), 68."}
+nearby: [{"id": "upfiperiod_004509", "title": "Video. <em>Circuitry Man</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004510", "title": "Video. <em>Corrupt Justice</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004511", "title": "Video. <em>Every Breath</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004512", "title": "Video. <em>Fearless Tiger</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004513", "title": "Video. <em>Inside Edge</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004514", "title": "Video. <em>The Lemon Sisters</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004515", "title": "Video. <em>Motherhood</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004511", "title": "Video. <em>Every Breath</em>."}
+next: {"id": "upfiperiod_004513", "title": "Video. <em>Inside Edge</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Fearless Tiger</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 68.", "mla": "Dean, Peter. “Video. <em>Fearless Tiger</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 68.", "apa": "Dean, P. (1994, June). Video. Fearless Tiger. <em>Sight and Sound</em>, <em>4</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

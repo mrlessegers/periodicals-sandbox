@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Eric Claption life in 12 bars."
-title_html: "Reviews - Eric Claption life in 12 bars."
+title: "Reviews. Eric Claption life in 12 bars."
+title_html: "Reviews. Eric Claption life in 12 bars."
 permalink: "/articles/upfiperiod_009144.html"
 objectid: "upfiperiod_009144"
 article_identifier: "UPFI-TCC-PER-00131.026"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 26
 issue_total: 72
-nearby: [{"id": "upfiperiod_009141", "title": "Reviews - The commuter.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_009142", "title": "Reviews - Darkest hour.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_009143", "title": "Reviews - Downsizing.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_009144", "title": "Reviews - Eric Claption life in 12 bars.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_009145", "title": "Reviews - Ferdinand.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_009146", "title": "Reviews - The final year.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009147", "title": "Reviews - Glory.", "pages": "pp. 61-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009143", "title": "Reviews - Downsizing."}
-next: {"id": "upfiperiod_009145", "title": "Reviews - Ferdinand."}
-citations: {"chicago": "Trevor Johnston, “Reviews - Eric Claption life in 12 bars,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 59.", "mla": "Johnston, Trevor. “Reviews - Eric Claption life in 12 bars.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 59.", "apa": "Johnston, T. (2018, Feb). Reviews - Eric Claption life in 12 bars. <em>Sight and Sound</em>, <em>28</em>(2), 59."}
+nearby: [{"id": "upfiperiod_009141", "title": "Reviews. The commuter.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_009142", "title": "Reviews. Darkest hour.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_009143", "title": "Reviews. Downsizing.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_009144", "title": "Reviews. Eric Claption life in 12 bars.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_009145", "title": "Reviews. Ferdinand.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_009146", "title": "Reviews. The final year.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009147", "title": "Reviews. Glory.", "pages": "pp. 61-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009143", "title": "Reviews. Downsizing."}
+next: {"id": "upfiperiod_009145", "title": "Reviews. Ferdinand."}
+citations: {"chicago": "Trevor Johnston, “Reviews. Eric Claption life in 12 bars,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 59.", "mla": "Johnston, Trevor. “Reviews. Eric Claption life in 12 bars.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 59.", "apa": "Johnston, T. (2018, Feb). Reviews. Eric Claption life in 12 bars. <em>Sight and Sound</em>, <em>28</em>(2), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

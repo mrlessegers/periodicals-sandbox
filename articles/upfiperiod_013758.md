@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Blood Surf (TRIMARK)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Blood Surf</em> (TRIMARK)."
+title: "The Video Eye of Dr. Cyclops. Blood Surf (TRIMARK)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Blood Surf</em> (TRIMARK)."
 permalink: "/articles/upfiperiod_013758.html"
 objectid: "upfiperiod_013758"
 article_identifier: "UPFI-TCC-PER-00272.008"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 8
 issue_total: 24
-nearby: [{"id": "upfiperiod_013755", "title": "The Video Eye of Dr. Cyclops - <em>Parasite Eve</em> (A.D. VISION).", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_013756", "title": "The Video Eye of Dr. Cyclops - <em>Reptilian</em> (COLUMBIA TRISTAR).", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_013757", "title": "The Video Eye of Dr. Cyclops - <em>Demonicus</em> (CULT VIDEO/FULL MOON).", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013758", "title": "The Video Eye of Dr. Cyclops - <em>Blood Surf</em> (TRIMARK).", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_013759", "title": "The Video Eye of Dr. Cyclops - <em>Creatures from the Abyss</em> (SHRIEK SHOW/MEDIA BLASTERS).", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_013760", "title": "Joy Ride: Highway or the Die Way", "pages": "pp. 37-40 (4 p)", "here": false}, {"id": "upfiperiod_013761", "title": "Count on Thir13en Ghosts", "pages": "pp. 42-46 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013757", "title": "The Video Eye of Dr. Cyclops - <em>Demonicus</em> (CULT VIDEO/FULL MOON)."}
-next: {"id": "upfiperiod_013759", "title": "The Video Eye of Dr. Cyclops - <em>Creatures from the Abyss</em> (SHRIEK SHOW/MEDIA BLASTERS)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Blood Surf</em> (TRIMARK),” <em>Fangoria</em> no. 207 (Oct 2001): 35.", "mla": "“The Video Eye of Dr. Cyclops - <em>Blood Surf</em> (TRIMARK).” <em>Fangoria</em>, no. 207, Oct 2001, p. 35.", "apa": "(2001, Oct). The Video Eye of Dr. Cyclops - Blood Surf (TRIMARK). <em>Fangoria</em>(207), 35."}
+nearby: [{"id": "upfiperiod_013755", "title": "The Video Eye of Dr. Cyclops. <em>Parasite Eve</em> (A.D. VISION).", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_013756", "title": "The Video Eye of Dr. Cyclops. <em>Reptilian</em> (COLUMBIA TRISTAR).", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_013757", "title": "The Video Eye of Dr. Cyclops. <em>Demonicus</em> (CULT VIDEO/FULL MOON).", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013758", "title": "The Video Eye of Dr. Cyclops. <em>Blood Surf</em> (TRIMARK).", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_013759", "title": "The Video Eye of Dr. Cyclops. <em>Creatures from the Abyss</em> (SHRIEK SHOW/MEDIA BLASTERS).", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_013760", "title": "Joy Ride: Highway or the Die Way", "pages": "pp. 37-40 (4 p)", "here": false}, {"id": "upfiperiod_013761", "title": "Count on Thir13en Ghosts", "pages": "pp. 42-46 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013757", "title": "The Video Eye of Dr. Cyclops. <em>Demonicus</em> (CULT VIDEO/FULL MOON)."}
+next: {"id": "upfiperiod_013759", "title": "The Video Eye of Dr. Cyclops. <em>Creatures from the Abyss</em> (SHRIEK SHOW/MEDIA BLASTERS)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Blood Surf</em> (TRIMARK),” <em>Fangoria</em> no. 207 (Oct 2001): 35.", "mla": "“The Video Eye of Dr. Cyclops. <em>Blood Surf</em> (TRIMARK).” <em>Fangoria</em>, no. 207, Oct 2001, p. 35.", "apa": "(2001, Oct). The Video Eye of Dr. Cyclops. Blood Surf (TRIMARK). <em>Fangoria</em>(207), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

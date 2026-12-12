@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews in Brief - Suddenly."
-title_html: "Reviews in Brief - Suddenly. "
+title: "Reviews in Brief. Suddenly."
+title_html: "Reviews in Brief. Suddenly."
 permalink: "/articles/upfiperiod_009390.html"
 objectid: "upfiperiod_009390"
 article_identifier: "UPFI-TCC-PER-00139.055"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 55
 issue_total: 64
-nearby: [{"id": "upfiperiod_009387", "title": "Reviews in Brief - Buffalo Soldiers. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009388", "title": "Reviews in Brief - Cremaster 3. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009389", "title": "Reviews in Brief - The Holy Land. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009390", "title": "Reviews in Brief - Suddenly. ", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009391", "title": "DVD Pick. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009392", "title": "Recommended. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009393", "title": "Top 10 DVD Picks. ", "pages": "p. 76 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009389", "title": "Reviews in Brief - The Holy Land. "}
+nearby: [{"id": "upfiperiod_009387", "title": "Reviews in Brief. Buffalo Soldiers.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009388", "title": "Reviews in Brief. Cremaster 3.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009389", "title": "Reviews in Brief. The Holy Land.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009390", "title": "Reviews in Brief. Suddenly.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009391", "title": "DVD Pick. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009392", "title": "Recommended. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009393", "title": "Top 10 DVD Picks. ", "pages": "p. 76 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009389", "title": "Reviews in Brief. The Holy Land."}
 next: {"id": "upfiperiod_009391", "title": "DVD Pick. "}
-citations: {"chicago": "Chris Chang, “Reviews in Brief - Suddenly,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 75.", "mla": "Chang, Chris. “Reviews in Brief - Suddenly.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 75.", "apa": "Chang, C. (2003, July-Aug). Reviews in Brief - Suddenly. <em>Film Comment</em>, <em>39</em>(4), 75."}
+citations: {"chicago": "Chris Chang, “Reviews in Brief. Suddenly,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 75.", "mla": "Chang, Chris. “Reviews in Brief. Suddenly.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 75.", "apa": "Chang, C. (2003, July-Aug). Reviews in Brief. Suddenly. <em>Film Comment</em>, <em>39</em>(4), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

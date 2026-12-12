@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Montreal."
-title_html: "Festivals - Montreal."
+title: "Festivals. Montreal."
+title_html: "Festivals. Montreal."
 permalink: "/articles/upfiperiod_001940.html"
 objectid: "upfiperiod_001940"
 article_identifier: "UPFI-TCC-PER-00045.020"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 20
 issue_total: 29
-nearby: [{"id": "upfiperiod_001937", "title": "Festivals - Fukuoka.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_001938", "title": "Festivals - Karlovy Vary.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001939", "title": "Festivals - Locarno.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_001940", "title": "Festivals - Montreal.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_001941", "title": "Festivals - Pusan.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001942", "title": "Festivals - San Sebastian.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_001943", "title": "Festivals - Telluride.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001939", "title": "Festivals - Locarno."}
-next: {"id": "upfiperiod_001941", "title": "Festivals - Pusan."}
-citations: {"chicago": "Max Tessier, “Festivals - Montreal,” <em>Cinemaya: The Asian Film Quarterly</em> 34, no. 1 (Autumn 1996): 46–47.", "mla": "Tessier, Max. “Festivals - Montreal.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 34, no. 1, Autumn 1996, pp. 46–47.", "apa": "Tessier, M. (1996, Autumn). Festivals - Montreal. <em>Cinemaya: The Asian Film Quarterly</em>, <em>34</em>(1), 46–47."}
+nearby: [{"id": "upfiperiod_001937", "title": "Festivals. Fukuoka.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_001938", "title": "Festivals. Karlovy Vary.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001939", "title": "Festivals. Locarno.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_001940", "title": "Festivals. Montreal.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_001941", "title": "Festivals. Pusan.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001942", "title": "Festivals. San Sebastian.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_001943", "title": "Festivals. Telluride.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001939", "title": "Festivals. Locarno."}
+next: {"id": "upfiperiod_001941", "title": "Festivals. Pusan."}
+citations: {"chicago": "Max Tessier, “Festivals. Montreal,” <em>Cinemaya: The Asian Film Quarterly</em> 34, no. 1 (Autumn 1996): 46–47.", "mla": "Tessier, Max. “Festivals. Montreal.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 34, no. 1, Autumn 1996, pp. 46–47.", "apa": "Tessier, M. (1996, Autumn). Festivals. Montreal. <em>Cinemaya: The Asian Film Quarterly</em>, <em>34</em>(1), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

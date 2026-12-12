@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Film comment's trivial top 20."
-title_html: "Opening shots - Film comment's trivial top 20."
+title: "Opening shots. Film comment's trivial top 20."
+title_html: "Opening shots. Film comment's trivial top 20."
 permalink: "/articles/upfiperiod_010301.html"
 objectid: "upfiperiod_010301"
 article_identifier: "UPFI-TCC-PER-00153.013"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 13
 issue_total: 67
-nearby: [{"id": "upfiperiod_010298", "title": "Opening shots - Precious cargo.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010299", "title": "Opening shots - Site specifics - Fashion forward.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010300", "title": "Opening shots - The last 10 films I've seen: Shane Carruth.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010301", "title": "Opening shots - Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010302", "title": "Opening shots - Reader's poll - The last word.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010303", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_010304", "title": "Olaf's world - The war rages on: Rene Vautier's annals of injustice are news that stays news.", "pages": "pp. 14-15 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_010300", "title": "Opening shots - The last 10 films I've seen: Shane Carruth."}
-next: {"id": "upfiperiod_010302", "title": "Opening shots - Reader's poll - The last word."}
-citations: {"chicago": "“Opening shots - Film comment's trivial top 20,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 11.", "mla": "“Opening shots - Film comment's trivial top 20.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 11.", "apa": "(2013, Mar-Apr). Opening shots - Film comment's trivial top 20. <em>Film Comment</em>, <em>49</em>(2), 11."}
+nearby: [{"id": "upfiperiod_010298", "title": "Opening shots. Precious cargo.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010299", "title": "Opening shots. Site specifics - Fashion forward.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010300", "title": "Opening shots. The last 10 films I've seen: Shane Carruth.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010301", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010302", "title": "Opening shots. Reader's poll - The last word.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010303", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_010304", "title": "Olaf's world. The war rages on: Rene Vautier's annals of injustice are news that stays news.", "pages": "pp. 14-15 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_010300", "title": "Opening shots. The last 10 films I've seen: Shane Carruth."}
+next: {"id": "upfiperiod_010302", "title": "Opening shots. Reader's poll - The last word."}
+citations: {"chicago": "“Opening shots. Film comment's trivial top 20,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 11.", "mla": "“Opening shots. Film comment's trivial top 20.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 11.", "apa": "(2013, Mar-Apr). Opening shots. Film comment's trivial top 20. <em>Film Comment</em>, <em>49</em>(2), 11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

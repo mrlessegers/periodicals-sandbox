@@ -26,9 +26,9 @@ issue_year: "2003"
 link_external: ""
 position: 2
 issue_total: 23
-nearby: [{"id": "upfiperiod_013948", "title": "Tremors: The Series - You'll Dig This Show", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_013949", "title": "Another Heaven: A Different Kind of Hell", "pages": "pp. 20-23 (4 p)", "here": true}, {"id": "upfiperiod_013950", "title": "The Video Eye of Dr. Cyclops - <em>Dog Soldiers</em> (ARTISAN).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013951", "title": "The Video Eye of Dr. Cyclops - <em>Hellraiser: Hellseeker</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013952", "title": "The Video Eye of Dr. Cyclops - <em>Shark Attack 3: Megalodon</em> (LIONS GATE).", "pages": "pp. 24-25 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013948", "title": "Tremors: The Series - You'll Dig This Show", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_013949", "title": "Another Heaven: A Different Kind of Hell", "pages": "pp. 20-23 (4 p)", "here": true}, {"id": "upfiperiod_013950", "title": "The Video Eye of Dr. Cyclops. <em>Dog Soldiers</em> (ARTISAN).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013951", "title": "The Video Eye of Dr. Cyclops. <em>Hellraiser: Hellseeker</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013952", "title": "The Video Eye of Dr. Cyclops. <em>Shark Attack 3: Megalodon</em> (LIONS GATE).", "pages": "pp. 24-25 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_013948", "title": "Tremors: The Series - You'll Dig This Show"}
-next: {"id": "upfiperiod_013950", "title": "The Video Eye of Dr. Cyclops - <em>Dog Soldiers</em> (ARTISAN)."}
+next: {"id": "upfiperiod_013950", "title": "The Video Eye of Dr. Cyclops. <em>Dog Soldiers</em> (ARTISAN)."}
 citations: {"chicago": "Norman England, “Another Heaven: A Different Kind of Hell,” <em>Fangoria</em> no. 220 (Mar 2003): 20–23.", "mla": "England, Norman. “Another Heaven: A Different Kind of Hell.” <em>Fangoria</em>, no. 220, Mar 2003, pp. 20–23.", "apa": "England, N. (2003, Mar). Another Heaven: A Different Kind of Hell. <em>Fangoria</em>(220), 20–23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

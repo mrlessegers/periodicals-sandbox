@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The films of Terence Fisher."
-title_html: "Books - The films of Terence Fisher."
+title: "Books. The films of Terence Fisher."
+title_html: "Books. The films of Terence Fisher."
 permalink: "/articles/upfiperiod_009188.html"
 objectid: "upfiperiod_009188"
 article_identifier: "UPFI-TCC-PER-00131.070"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 70
 issue_total: 72
-nearby: [{"id": "upfiperiod_009185", "title": "Books - The ages of Lulu: pandora's box.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_009186", "title": "Books - Hitler in Los Angeles.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009187", "title": "Books - Movies that mattered.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009188", "title": "Books - The films of Terence Fisher.", "pages": "p. 92 (1 p)", "here": true}, {"id": "upfiperiod_009189", "title": "Books - I am (not) a number.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_009190", "title": "Wild strawberries.", "pages": "p. 96 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009187", "title": "Books - Movies that mattered."}
-next: {"id": "upfiperiod_009189", "title": "Books - I am (not) a number."}
-citations: {"chicago": "Jonathan Rigby, “Books - The films of Terence Fisher,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 92.", "mla": "Rigby, Jonathan. “Books - The films of Terence Fisher.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 92.", "apa": "Rigby, J. (2018, Feb). Books - The films of Terence Fisher. <em>Sight and Sound</em>, <em>28</em>(2), 92."}
+nearby: [{"id": "upfiperiod_009185", "title": "Books. The ages of Lulu: pandora's box.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_009186", "title": "Books. Hitler in Los Angeles.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009187", "title": "Books. Movies that mattered.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009188", "title": "Books. The films of Terence Fisher.", "pages": "p. 92 (1 p)", "here": true}, {"id": "upfiperiod_009189", "title": "Books. I am (not) a number.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_009190", "title": "Wild strawberries.", "pages": "p. 96 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009187", "title": "Books. Movies that mattered."}
+next: {"id": "upfiperiod_009189", "title": "Books. I am (not) a number."}
+citations: {"chicago": "Jonathan Rigby, “Books. The films of Terence Fisher,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 92.", "mla": "Rigby, Jonathan. “Books. The films of Terence Fisher.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 92.", "apa": "Rigby, J. (2018, Feb). Books. The films of Terence Fisher. <em>Sight and Sound</em>, <em>28</em>(2), 92."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

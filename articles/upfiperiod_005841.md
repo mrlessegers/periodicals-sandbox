@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Reckless Kelly."
-title_html: "Video - <em>Reckless Kelly</em>."
+title: "Video. Reckless Kelly."
+title_html: "Video. <em>Reckless Kelly</em>."
 permalink: "/articles/upfiperiod_005841.html"
 objectid: "upfiperiod_005841"
 article_identifier: "UPFI-TCC-PER-00100.061"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 61
 issue_total: 94
-nearby: [{"id": "upfiperiod_005838", "title": "Video - <em>China Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005839", "title": "Video - <em>Flinch</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005840", "title": "Video - <em>Night Train to Venice</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005841", "title": "Video - <em>Reckless Kelly</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005842", "title": "Video - <em>Replikator</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005843", "title": "Video - <em>Separate Lives</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005844", "title": "Video - <em>Shrunken Heads</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005840", "title": "Video - <em>Night Train to Venice</em>."}
-next: {"id": "upfiperiod_005842", "title": "Video - <em>Replikator</em>."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>Reckless Kelly</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 66.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>Reckless Kelly</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 66.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - Reckless Kelly. <em>Sight and Sound</em>, <em>5</em>(10), 66."}
+nearby: [{"id": "upfiperiod_005838", "title": "Video. <em>China Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005839", "title": "Video. <em>Flinch</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005840", "title": "Video. <em>Night Train to Venice</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005841", "title": "Video. <em>Reckless Kelly</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005842", "title": "Video. <em>Replikator</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005843", "title": "Video. <em>Separate Lives</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005844", "title": "Video. <em>Shrunken Heads</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005840", "title": "Video. <em>Night Train to Venice</em>."}
+next: {"id": "upfiperiod_005842", "title": "Video. <em>Replikator</em>."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>Reckless Kelly</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 66.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>Reckless Kelly</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 66.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. Reckless Kelly. <em>Sight and Sound</em>, <em>5</em>(10), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

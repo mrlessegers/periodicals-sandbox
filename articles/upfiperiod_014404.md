@@ -26,8 +26,8 @@ issue_year: "1991"
 link_external: ""
 position: 66
 issue_total: 66
-nearby: [{"id": "upfiperiod_014401", "title": "Software reviews - Destination universe (1989).", "pages": "pp. 140-141 (2 p)", "here": false}, {"id": "upfiperiod_014402", "title": "Software reviews - The floating world (1989).", "pages": "p. 141 (1 p)", "here": false}, {"id": "upfiperiod_014403", "title": "Software reviews - Nature's symphony.", "pages": "p. 141 (1 p)", "here": false}, {"id": "upfiperiod_014404", "title": "Collector's corner.", "pages": "pp. 142-154 (13 p)", "here": true}]
-prev: {"id": "upfiperiod_014403", "title": "Software reviews - Nature's symphony."}
+nearby: [{"id": "upfiperiod_014401", "title": "Software reviews. Destination universe (1989).", "pages": "pp. 140-141 (2 p)", "here": false}, {"id": "upfiperiod_014402", "title": "Software reviews. The floating world (1989).", "pages": "p. 141 (1 p)", "here": false}, {"id": "upfiperiod_014403", "title": "Software reviews. Nature's symphony.", "pages": "p. 141 (1 p)", "here": false}, {"id": "upfiperiod_014404", "title": "Collector's corner.", "pages": "pp. 142-154 (13 p)", "here": true}]
+prev: {"id": "upfiperiod_014403", "title": "Software reviews. Nature's symphony."}
 next: null
 citations: {"chicago": "Joe Kane, “Collector's corner,” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 142–154.", "mla": "Kane, Joe. “Collector's corner.” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 142–154.", "apa": "Kane, J. (1991, Fall). Collector's corner. <em>The Perfect Vision</em>, <em>3</em>(11), 142–154."}
 location: "Teddy Co Periodical Collection Section"

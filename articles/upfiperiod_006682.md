@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Family Thing."
-title_html: "Video - <em>A Family Thing</em>."
+title: "Video. A Family Thing."
+title_html: "Video. <em>A Family Thing</em>."
 permalink: "/articles/upfiperiod_006682.html"
 objectid: "upfiperiod_006682"
 article_identifier: "UPFI-TCC-PER-00107.054"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 54
 issue_total: 97
-nearby: [{"id": "upfiperiod_006679", "title": "Video - <em>Twister</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006680", "title": "Video - <em>The Arrival</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006681", "title": "Video - <em>Evil Has a Face</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006682", "title": "Video - <em>A Family Thing</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006683", "title": "Video - <em>Little Witches</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006684", "title": "Video - <em>Mystery Science Theatre 3000: The Movie</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006685", "title": "Video - <em>An Occasional Hell</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006681", "title": "Video - <em>Evil Has a Face</em>."}
-next: {"id": "upfiperiod_006683", "title": "Video - <em>Little Witches</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>A Family Thing</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>A Family Thing</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - A Family Thing. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
+nearby: [{"id": "upfiperiod_006679", "title": "Video. <em>Twister</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006680", "title": "Video. <em>The Arrival</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006681", "title": "Video. <em>Evil Has a Face</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006682", "title": "Video. <em>A Family Thing</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006683", "title": "Video. <em>Little Witches</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006684", "title": "Video. <em>Mystery Science Theatre 3000: The Movie</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006685", "title": "Video. <em>An Occasional Hell</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006681", "title": "Video. <em>Evil Has a Face</em>."}
+next: {"id": "upfiperiod_006683", "title": "Video. <em>Little Witches</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>A Family Thing</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>A Family Thing</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. A Family Thing. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Screenings - Brothers."
-title_html: "Screenings - Brothers."
+title: "Screenings. Brothers."
+title_html: "Screenings. Brothers."
 permalink: "/articles/upfiperiod_009902.html"
 objectid: "upfiperiod_009902"
 article_identifier: "UPFI-TCC-PER-00148.041"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 41
 issue_total: 71
-nearby: [{"id": "upfiperiod_009899", "title": "Screenings - Broken embraces.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009900", "title": "Screenings - The road.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009901", "title": "Screenings - Act of God.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009902", "title": "Screenings - Brothers.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009903", "title": "Screenings - Mammoth.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009904", "title": "Screenings - Me and Orson Welles.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009905", "title": "Screenings - A town called panic.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009901", "title": "Screenings - Act of God."}
-next: {"id": "upfiperiod_009903", "title": "Screenings - Mammoth."}
-citations: {"chicago": "Laura Kern, “Screenings - Brothers,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 72.", "mla": "Kern, Laura. “Screenings - Brothers.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 72.", "apa": "Kern, L. (2009, Nov-Dec). Screenings - Brothers. <em>Film Comment</em>, <em>45</em>(6), 72."}
+nearby: [{"id": "upfiperiod_009899", "title": "Screenings. Broken embraces.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009900", "title": "Screenings. The road.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009901", "title": "Screenings. Act of God.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009902", "title": "Screenings. Brothers.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009903", "title": "Screenings. Mammoth.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009904", "title": "Screenings. Me and Orson Welles.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009905", "title": "Screenings. A town called panic.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009901", "title": "Screenings. Act of God."}
+next: {"id": "upfiperiod_009903", "title": "Screenings. Mammoth."}
+citations: {"chicago": "Laura Kern, “Screenings. Brothers,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 72.", "mla": "Kern, Laura. “Screenings. Brothers.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 72.", "apa": "Kern, L. (2009, Nov-Dec). Screenings. Brothers. <em>Film Comment</em>, <em>45</em>(6), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

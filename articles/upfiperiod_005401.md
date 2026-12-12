@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Last Outlaw."
-title_html: "Video - The Last Outlaw."
+title: "Video. The Last Outlaw."
+title_html: "Video. The Last Outlaw."
 permalink: "/articles/upfiperiod_005401.html"
 objectid: "upfiperiod_005401"
 article_identifier: "UPFI-TCC-PER-00096.085"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 85
 issue_total: 108
-nearby: [{"id": "upfiperiod_005398", "title": "Video - The Hour of the Pig.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005399", "title": "Video - Innocent Blood.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005400", "title": "Video - Lancelot du Lac.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005401", "title": "Video - The Last Outlaw.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005402", "title": "Video - Manhattan Murder Mystery.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005403", "title": "Video - Matinee.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005404", "title": "Video - Nemesis.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005400", "title": "Video - Lancelot du Lac."}
-next: {"id": "upfiperiod_005402", "title": "Video - Manhattan Murder Mystery."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - The Last Outlaw,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - The Last Outlaw.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - The Last Outlaw. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
+nearby: [{"id": "upfiperiod_005398", "title": "Video. The Hour of the Pig.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005399", "title": "Video. Innocent Blood.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005400", "title": "Video. Lancelot du Lac.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005401", "title": "Video. The Last Outlaw.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005402", "title": "Video. Manhattan Murder Mystery.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005403", "title": "Video. Matinee.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005404", "title": "Video. Nemesis.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005400", "title": "Video. Lancelot du Lac."}
+next: {"id": "upfiperiod_005402", "title": "Video. Manhattan Murder Mystery."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. The Last Outlaw,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. The Last Outlaw.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. The Last Outlaw. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

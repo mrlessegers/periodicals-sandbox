@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Frame by Frame."
-title_html: "Editorial - Frame by Frame."
+title: "Editorial. Frame by Frame."
+title_html: "Editorial. Frame by Frame."
 permalink: "/articles/upfiperiod_001680.html"
 objectid: "upfiperiod_001680"
 article_identifier: "UPFI-TCC-PER-00038.001"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 1
 issue_total: 37
-nearby: [{"id": "upfiperiod_001680", "title": "Editorial - Frame by Frame.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_001681", "title": "History's Subtle Shadows: Hou Hsiao-Hsien's <em>The Pupper Master</em>.", "pages": "pp. 4-11 (8 p)", "here": false}, {"id": "upfiperiod_001682", "title": "\"Films Rather Than Cinema\" ", "pages": "pp. 12-15 (4 p)", "here": false}, {"id": "upfiperiod_001683", "title": "A Brief History of Japanese Experimental Cinema.", "pages": "pp. 16-19 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001680", "title": "Editorial. Frame by Frame.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_001681", "title": "History's Subtle Shadows: Hou Hsiao-Hsien's <em>The Pupper Master</em>.", "pages": "pp. 4-11 (8 p)", "here": false}, {"id": "upfiperiod_001682", "title": "\"Films Rather Than Cinema\" ", "pages": "pp. 12-15 (4 p)", "here": false}, {"id": "upfiperiod_001683", "title": "A Brief History of Japanese Experimental Cinema.", "pages": "pp. 16-19 (4 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001681", "title": "History's Subtle Shadows: Hou Hsiao-Hsien's <em>The Pupper Master</em>."}
-citations: {"chicago": "Aruna Vasudev, “Editorial - Frame by Frame,” <em>Cinemaya: The Asian Film Quarterly</em> 21, no. 1 (Autumn 1993): 1.", "mla": "Vasudev, Aruna. “Editorial - Frame by Frame.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 21, no. 1, Autumn 1993, p. 1.", "apa": "Vasudev, A. (1993, Autumn). Editorial - Frame by Frame. <em>Cinemaya: The Asian Film Quarterly</em>, <em>21</em>(1), 1."}
+citations: {"chicago": "Aruna Vasudev, “Editorial. Frame by Frame,” <em>Cinemaya: The Asian Film Quarterly</em> 21, no. 1 (Autumn 1993): 1.", "mla": "Vasudev, Aruna. “Editorial. Frame by Frame.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 21, no. 1, Autumn 1993, p. 1.", "apa": "Vasudev, A. (1993, Autumn). Editorial. Frame by Frame. <em>Cinemaya: The Asian Film Quarterly</em>, <em>21</em>(1), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

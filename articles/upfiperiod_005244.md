@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Barcelona."
-title_html: "Reviews - Barcelona."
+title: "Reviews. Barcelona."
+title_html: "Reviews. Barcelona."
 permalink: "/articles/upfiperiod_005244.html"
 objectid: "upfiperiod_005244"
 article_identifier: "UPFI-TCC-PER-00095.018"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 18
 issue_total: 89
-nearby: [{"id": "upfiperiod_005241", "title": "Books - Robust vanities - The Cradle Will Rock. ", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005242", "title": "Obession - The Goons and a bomb on Broadway.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005243", "title": "Reviews - Bandit Queen.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005244", "title": "Reviews - Barcelona.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_005245", "title": "Reviews - Black Beauty.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005246", "title": "Reviews - Clean, Shaven.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005247", "title": "Reviews - Dallas Doll.", "pages": "pp. 43-44 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005243", "title": "Reviews - Bandit Queen."}
-next: {"id": "upfiperiod_005245", "title": "Reviews - Black Beauty."}
-citations: {"chicago": "Nick James, “Reviews - Barcelona,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 41.", "mla": "James, Nick. “Reviews - Barcelona.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 41.", "apa": "James, N. (1995, Feb). Reviews - Barcelona. <em>Sight and Sound</em>, <em>5</em>(2), 41."}
+nearby: [{"id": "upfiperiod_005241", "title": "Books. Robust vanities - The Cradle Will Rock.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005242", "title": "Obession. The Goons and a bomb on Broadway.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005243", "title": "Reviews. Bandit Queen.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005244", "title": "Reviews. Barcelona.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_005245", "title": "Reviews. Black Beauty.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005246", "title": "Reviews. Clean, Shaven.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005247", "title": "Reviews. Dallas Doll.", "pages": "pp. 43-44 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005243", "title": "Reviews. Bandit Queen."}
+next: {"id": "upfiperiod_005245", "title": "Reviews. Black Beauty."}
+citations: {"chicago": "Nick James, “Reviews. Barcelona,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 41.", "mla": "James, Nick. “Reviews. Barcelona.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 41.", "apa": "James, N. (1995, Feb). Reviews. Barcelona. <em>Sight and Sound</em>, <em>5</em>(2), 41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

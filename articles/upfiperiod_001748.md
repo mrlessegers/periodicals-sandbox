@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 26
-nearby: [{"id": "upfiperiod_001747", "title": "Editorial - Frame by Frame.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_001748", "title": "Tran Anh Hung and the Scents of Vietnam.", "pages": "pp. 4-7 (4 p)", "here": true}, {"id": "upfiperiod_001749", "title": "Philippine Independence and National Cinema.", "pages": "pp. 8-21 (14 p)", "here": false}, {"id": "upfiperiod_001750", "title": "Mitsuo Yanagimachi: The Maker of Myths.", "pages": "pp. 22-28 (7 p)", "here": false}, {"id": "upfiperiod_001751", "title": "The NETPAC Asian Film Conference.", "pages": "p. 29 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001747", "title": "Editorial - Frame by Frame."}
+nearby: [{"id": "upfiperiod_001747", "title": "Editorial. Frame by Frame.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_001748", "title": "Tran Anh Hung and the Scents of Vietnam.", "pages": "pp. 4-7 (4 p)", "here": true}, {"id": "upfiperiod_001749", "title": "Philippine Independence and National Cinema.", "pages": "pp. 8-21 (14 p)", "here": false}, {"id": "upfiperiod_001750", "title": "Mitsuo Yanagimachi: The Maker of Myths.", "pages": "pp. 22-28 (7 p)", "here": false}, {"id": "upfiperiod_001751", "title": "The NETPAC Asian Film Conference.", "pages": "p. 29 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001747", "title": "Editorial. Frame by Frame."}
 next: {"id": "upfiperiod_001749", "title": "Philippine Independence and National Cinema."}
 citations: {"chicago": "Scarlet Cheng, “Tran Anh Hung and the Scents of Vietnam,” <em>Cinemaya: The Asian Film Quarterly</em> 24, no. 1 (Summer 1994): 4–7.", "mla": "Cheng, Scarlet. “Tran Anh Hung and the Scents of Vietnam.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 24, no. 1, Summer 1994, pp. 4–7.", "apa": "Cheng, S. (1994, Summer). Tran Anh Hung and the Scents of Vietnam. <em>Cinemaya: The Asian Film Quarterly</em>, <em>24</em>(1), 4–7."}
 location: "Teddy Co Periodical Collection Section"

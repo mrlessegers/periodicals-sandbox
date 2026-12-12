@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Lies we tell."
-title_html: "Reviews - Lies we tell."
+title: "Reviews. Lies we tell."
+title_html: "Reviews. Lies we tell."
 permalink: "/articles/upfiperiod_009153.html"
 objectid: "upfiperiod_009153"
 article_identifier: "UPFI-TCC-PER-00131.035"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 35
 issue_total: 72
-nearby: [{"id": "upfiperiod_009150", "title": "Reviews - Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009151", "title": "Reviews - Jupiter's moon.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009152", "title": "Reviews - Last flag flying.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_009153", "title": "Reviews - Lies we tell.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_009154", "title": "Reviews - Love is thicker than water.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_009155", "title": "Reviews - Makala.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009156", "title": "Reviews - Phantom thread.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009152", "title": "Reviews - Last flag flying."}
-next: {"id": "upfiperiod_009154", "title": "Reviews - Love is thicker than water."}
-citations: {"chicago": "Nikki Baughan, “Reviews - Lies we tell,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 66–67.", "mla": "Baughan, Nikki. “Reviews - Lies we tell.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 66–67.", "apa": "Baughan, N. (2018, Feb). Reviews - Lies we tell. <em>Sight and Sound</em>, <em>28</em>(2), 66–67."}
+nearby: [{"id": "upfiperiod_009150", "title": "Reviews. Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009151", "title": "Reviews. Jupiter's moon.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009152", "title": "Reviews. Last flag flying.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_009153", "title": "Reviews. Lies we tell.", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_009154", "title": "Reviews. Love is thicker than water.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_009155", "title": "Reviews. Makala.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009156", "title": "Reviews. Phantom thread.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009152", "title": "Reviews. Last flag flying."}
+next: {"id": "upfiperiod_009154", "title": "Reviews. Love is thicker than water."}
+citations: {"chicago": "Nikki Baughan, “Reviews. Lies we tell,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 66–67.", "mla": "Baughan, Nikki. “Reviews. Lies we tell.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 66–67.", "apa": "Baughan, N. (2018, Feb). Reviews. Lies we tell. <em>Sight and Sound</em>, <em>28</em>(2), 66–67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

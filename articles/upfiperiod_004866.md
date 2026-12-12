@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Open Fire."
-title_html: "Video - <em>Open Fire</em>."
+title: "Video. Open Fire."
+title_html: "Video. <em>Open Fire</em>."
 permalink: "/articles/upfiperiod_004866.html"
 objectid: "upfiperiod_004866"
 article_identifier: "UPFI-TCC-PER-00091.069"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 69
 issue_total: 111
-nearby: [{"id": "upfiperiod_004863", "title": "Video - <em>House Party 3</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004864", "title": "Video - <em>Invisible: The Chronicles of Benjamin Knight</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004865", "title": "Video - <em>Money for Nothing</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004866", "title": "Video - <em>Open Fire</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004867", "title": "Video - <em>Royce</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004868", "title": "Video - <em>The Assassins (US Title: The Point of No Return)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004869", "title": "Video - <em>Baby on Board</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004865", "title": "Video - <em>Money for Nothing</em>."}
-next: {"id": "upfiperiod_004867", "title": "Video - <em>Royce</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Open Fire</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Open Fire</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Open Fire. <em>Sight and Sound</em>, <em>4</em>(9), 59."}
+nearby: [{"id": "upfiperiod_004863", "title": "Video. <em>House Party 3</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004864", "title": "Video. <em>Invisible: The Chronicles of Benjamin Knight</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004865", "title": "Video. <em>Money for Nothing</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004866", "title": "Video. <em>Open Fire</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004867", "title": "Video. <em>Royce</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004868", "title": "Video. <em>The Assassins (US Title: The Point of No Return)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004869", "title": "Video. <em>Baby on Board</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004865", "title": "Video. <em>Money for Nothing</em>."}
+next: {"id": "upfiperiod_004867", "title": "Video. <em>Royce</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Open Fire</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Open Fire</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Open Fire. <em>Sight and Sound</em>, <em>4</em>(9), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Must-see movies."
-title_html: "Opening shots - Must-see movies."
+title: "Opening shots. Must-see movies."
+title_html: "Opening shots. Must-see movies."
 permalink: "/articles/upfiperiod_010458.html"
 objectid: "upfiperiod_010458"
 article_identifier: "UPFI-TCC-PER-00155.002"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 2
 issue_total: 71
-nearby: [{"id": "upfiperiod_010457", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010458", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010459", "title": "Opening shots - Hot property - Divine intervention.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010460", "title": "Opening shots - Swan song.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010461", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010457", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010458", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010459", "title": "Opening shots. Hot property - Divine intervention.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010460", "title": "Opening shots. Swan song.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010461", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_010457", "title": "Editor's letter."}
-next: {"id": "upfiperiod_010459", "title": "Opening shots - Hot property - Divine intervention."}
-citations: {"chicago": "“Opening shots - Must-see movies,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 6.", "mla": "“Opening shots - Must-see movies.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 6.", "apa": "(2014, Mar-Apr). Opening shots - Must-see movies. <em>Film Comment</em>, <em>50</em>(3), 6."}
+next: {"id": "upfiperiod_010459", "title": "Opening shots. Hot property - Divine intervention."}
+citations: {"chicago": "“Opening shots. Must-see movies,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 6.", "mla": "“Opening shots. Must-see movies.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 6.", "apa": "(2014, Mar-Apr). Opening shots. Must-see movies. <em>Film Comment</em>, <em>50</em>(3), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

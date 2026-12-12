@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Profile: Brothers Quay: Return to Marienbad."
-title_html: "Rushes - Profile: Brothers Quay: Return to Marienbad."
+title: "Rushes. Profile: Brothers Quay: Return to Marienbad."
+title_html: "Rushes. Profile: Brothers Quay: Return to Marienbad."
 permalink: "/articles/upfiperiod_008454.html"
 objectid: "upfiperiod_008454"
 article_identifier: "UPFI-TCC-PER-00124.016"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 16
 issue_total: 109
-nearby: [{"id": "upfiperiod_008451", "title": "Rushes - The numbers: going for 'Brokeback'.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008452", "title": "Rushes - Profile: Dave McKean: fantasy in the real world.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008453", "title": "Rushes - What I do: music supervisor Randall Poster.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008454", "title": "Rushes - Profile: Brothers Quay: Return to Marienbad.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_008455", "title": "Rushes - Michael Brooke dissects the Quays' unique aesthetic.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008456", "title": "Rushes - Rotterdam festival: Imagination's last supper.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_008457", "title": "Rushes - US.", "pages": "p. 12 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008453", "title": "Rushes - What I do: music supervisor Randall Poster."}
-next: {"id": "upfiperiod_008455", "title": "Rushes - Michael Brooke dissects the Quays' unique aesthetic."}
-citations: {"chicago": "David Jays, “Rushes - Profile: Brothers Quay: Return to Marienbad,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 10.", "mla": "Jays, David. “Rushes - Profile: Brothers Quay: Return to Marienbad.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 10.", "apa": "Jays, D. (2005, Mar). Rushes - Profile: Brothers Quay: Return to Marienbad. <em>Sight and Sound</em>, <em>16</em>(3), 10."}
+nearby: [{"id": "upfiperiod_008451", "title": "Rushes. The numbers: going for 'Brokeback'.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_008452", "title": "Rushes. Profile: Dave McKean: fantasy in the real world.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008453", "title": "Rushes. What I do: music supervisor Randall Poster.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008454", "title": "Rushes. Profile: Brothers Quay: Return to Marienbad.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_008455", "title": "Rushes. Michael Brooke dissects the Quays' unique aesthetic.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008456", "title": "Rushes. Rotterdam festival: Imagination's last supper.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_008457", "title": "Rushes. US.", "pages": "p. 12 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008453", "title": "Rushes. What I do: music supervisor Randall Poster."}
+next: {"id": "upfiperiod_008455", "title": "Rushes. Michael Brooke dissects the Quays' unique aesthetic."}
+citations: {"chicago": "David Jays, “Rushes. Profile: Brothers Quay: Return to Marienbad,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 10.", "mla": "Jays, David. “Rushes. Profile: Brothers Quay: Return to Marienbad.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 10.", "apa": "Jays, D. (2005, Mar). Rushes. Profile: Brothers Quay: Return to Marienbad. <em>Sight and Sound</em>, <em>16</em>(3), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

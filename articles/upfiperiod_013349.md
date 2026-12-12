@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Mastery."
-title_html: "Nightmare Library - <em>Mastery</em>."
+title: "Nightmare Library. Mastery."
+title_html: "Nightmare Library. <em>Mastery</em>."
 permalink: "/articles/upfiperiod_013349.html"
 objectid: "upfiperiod_013349"
 article_identifier: "UPFI-TCC-PER-00252.020"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 20
 issue_total: 20
-nearby: [{"id": "upfiperiod_013346", "title": "Nightmare Library - <em>Beast</em>.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_013347", "title": "Nightmare Library - <em>Incubi</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013348", "title": "Nightmare Library - <em>Cold Blood</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013349", "title": "Nightmare Library - <em>Mastery</em>.", "pages": "p. 70 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_013348", "title": "Nightmare Library - <em>Cold Blood</em>."}
+nearby: [{"id": "upfiperiod_013346", "title": "Nightmare Library. <em>Beast</em>.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_013347", "title": "Nightmare Library. <em>Incubi</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013348", "title": "Nightmare Library. <em>Cold Blood</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013349", "title": "Nightmare Library. <em>Mastery</em>.", "pages": "p. 70 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_013348", "title": "Nightmare Library. <em>Cold Blood</em>."}
 next: null
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>Mastery</em>,” <em>Fangoria</em> no. 107 (Oct 1991): 70.", "mla": "Marotta, Linda. “Nightmare Library - <em>Mastery</em>.” <em>Fangoria</em>, no. 107, Oct 1991, p. 70.", "apa": "Marotta, L. (1991, Oct). Nightmare Library - Mastery. <em>Fangoria</em>(107), 70."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>Mastery</em>,” <em>Fangoria</em> no. 107 (Oct 1991): 70.", "mla": "Marotta, Linda. “Nightmare Library. <em>Mastery</em>.” <em>Fangoria</em>, no. 107, Oct 1991, p. 70.", "apa": "Marotta, L. (1991, Oct). Nightmare Library. Mastery. <em>Fangoria</em>(107), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

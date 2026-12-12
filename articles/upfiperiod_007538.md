@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Donnie Brasco."
-title_html: "Video - Donnie Brasco."
+title: "Video. Donnie Brasco."
+title_html: "Video. Donnie Brasco."
 permalink: "/articles/upfiperiod_007538.html"
 objectid: "upfiperiod_007538"
 article_identifier: "UPFI-TCC-PER-00115.040"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 40
 issue_total: 88
-nearby: [{"id": "upfiperiod_007535", "title": "Video - The people vs. Larry Flynt.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007536", "title": "Video - Le mepris.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007537", "title": "Video - William Shakespeare's Romeo + Juliet.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007538", "title": "Video - Donnie Brasco.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007539", "title": "Video - Mon homme.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007540", "title": "Video - Space truckers.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007541", "title": "Video - Kansas city.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007537", "title": "Video - William Shakespeare's Romeo + Juliet."}
-next: {"id": "upfiperiod_007539", "title": "Video - Mon homme."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Donnie Brasco,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Donnie Brasco.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - Donnie Brasco. <em>Sight and Sound</em>, <em>7</em>(12), 59."}
+nearby: [{"id": "upfiperiod_007535", "title": "Video. The people vs. Larry Flynt.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007536", "title": "Video. Le mepris.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007537", "title": "Video. William Shakespeare's Romeo + Juliet.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007538", "title": "Video. Donnie Brasco.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007539", "title": "Video. Mon homme.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007540", "title": "Video. Space truckers.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007541", "title": "Video. Kansas city.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007537", "title": "Video. William Shakespeare's Romeo + Juliet."}
+next: {"id": "upfiperiod_007539", "title": "Video. Mon homme."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Donnie Brasco,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Donnie Brasco.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. Donnie Brasco. <em>Sight and Sound</em>, <em>7</em>(12), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

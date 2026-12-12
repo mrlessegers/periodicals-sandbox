@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 14
 issue_total: 96
-nearby: [{"id": "upfiperiod_007598", "title": "The James gang.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_007599", "title": "It will be worth it.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_007600", "title": "Cinephile nation.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_007601", "title": "Sight and sound a-z of cinema - t : tears.", "pages": "pp. 28-30 (3 p)", "here": true}, {"id": "upfiperiod_007602", "title": "Television - Puppet Love.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007603", "title": "Television - Cable tangle.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007604", "title": "Television - Flyblown 3.", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007598", "title": "The James gang.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_007599", "title": "It will be worth it.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_007600", "title": "Cinephile nation.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_007601", "title": "Sight and sound a-z of cinema - t : tears.", "pages": "pp. 28-30 (3 p)", "here": true}, {"id": "upfiperiod_007602", "title": "Television. Puppet Love.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007603", "title": "Television. Cable tangle.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007604", "title": "Television. Flyblown 3.", "pages": "p. 32 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_007600", "title": "Cinephile nation."}
-next: {"id": "upfiperiod_007602", "title": "Television - Puppet Love."}
+next: {"id": "upfiperiod_007602", "title": "Television. Puppet Love."}
 citations: {"chicago": "Liese Spencer, “Sight and sound a-z of cinema - t : tears,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 28–30.", "mla": "Spencer, Liese. “Sight and sound a-z of cinema - t : tears.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, pp. 28–30.", "apa": "Spencer, L. (1998, Jan). Sight and sound a-z of cinema - t : tears. <em>Sight and Sound</em>, <em>8</em>(1), 28–30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

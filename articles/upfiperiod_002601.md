@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Genius Within: The Inner Life of Glenn Gould."
-title_html: "Short Takes - Genius Within: The Inner Life of Glenn Gould."
+title: "Short Takes. Genius Within: The Inner Life of Glenn Gould."
+title_html: "Short Takes. Genius Within: The Inner Life of Glenn Gould."
 permalink: "/articles/upfiperiod_002601.html"
 objectid: "upfiperiod_002601"
 article_identifier: "UPFI-TCC-PER-00066.034"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 34
 issue_total: 34
-nearby: [{"id": "upfiperiod_002598", "title": "Short Takes - Disco and Atomic War.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002599", "title": "Short Takes - The Desert of Forbidden Art.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002600", "title": "Short Takes - Henri-Georges Clouzot's Inferno.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002601", "title": "Short Takes - Genius Within: The Inner Life of Glenn Gould.", "pages": "p. 72 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_002600", "title": "Short Takes - Henri-Georges Clouzot's Inferno."}
+nearby: [{"id": "upfiperiod_002598", "title": "Short Takes. Disco and Atomic War.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002599", "title": "Short Takes. The Desert of Forbidden Art.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002600", "title": "Short Takes. Henri-Georges Clouzot's Inferno.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002601", "title": "Short Takes. Genius Within: The Inner Life of Glenn Gould.", "pages": "p. 72 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_002600", "title": "Short Takes. Henri-Georges Clouzot's Inferno."}
 next: null
-citations: {"chicago": "Mark Hennessey, “Short Takes - Genius Within: The Inner Life of Glenn Gould,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 72.", "mla": "Hennessey, Mark. “Short Takes - Genius Within: The Inner Life of Glenn Gould.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 72.", "apa": "Hennessey, M. (2011, Summer). Short Takes - Genius Within: The Inner Life of Glenn Gould. <em>Cineaste</em>, <em>36</em>(3), 72."}
+citations: {"chicago": "Mark Hennessey, “Short Takes. Genius Within: The Inner Life of Glenn Gould,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 72.", "mla": "Hennessey, Mark. “Short Takes. Genius Within: The Inner Life of Glenn Gould.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 72.", "apa": "Hennessey, M. (2011, Summer). Short Takes. Genius Within: The Inner Life of Glenn Gould. <em>Cineaste</em>, <em>36</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

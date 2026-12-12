@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Blue Tiger."
-title_html: "Video - Blue Tiger."
+title: "Video. Blue Tiger."
+title_html: "Video. Blue Tiger."
 permalink: "/articles/upfiperiod_005281.html"
 objectid: "upfiperiod_005281"
 article_identifier: "UPFI-TCC-PER-00095.055"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 55
 issue_total: 89
-nearby: [{"id": "upfiperiod_005278", "title": "Video - Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video - My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005280", "title": "Video - Renaissance Man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005281", "title": "Video - Blue Tiger.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005282", "title": "Video - Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005283", "title": "Video - Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005284", "title": "Video - Men of War.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005280", "title": "Video - Renaissance Man."}
-next: {"id": "upfiperiod_005282", "title": "Video - Codename: Assassin."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Blue Tiger,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Blue Tiger.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Blue Tiger. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005278", "title": "Video. Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video. My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005280", "title": "Video. Renaissance Man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005281", "title": "Video. Blue Tiger.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005282", "title": "Video. Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005283", "title": "Video. Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005284", "title": "Video. Men of War.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005280", "title": "Video. Renaissance Man."}
+next: {"id": "upfiperiod_005282", "title": "Video. Codename: Assassin."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Blue Tiger,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Blue Tiger.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Blue Tiger. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

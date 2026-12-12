@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Desperado."
-title_html: "Video - Desperado."
+title: "Video. Desperado."
+title_html: "Video. Desperado."
 permalink: "/articles/upfiperiod_006937.html"
 objectid: "upfiperiod_006937"
 article_identifier: "UPFI-TCC-PER-00109.077"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 77
 issue_total: 100
-nearby: [{"id": "upfiperiod_006934", "title": "Video - The curse of Frankenstein.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006935", "title": "Video - CutThroat island.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006936", "title": "Video - Dead man walking.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006937", "title": "Video - Desperado.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_006938", "title": "Video - Eskimo nell.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006939", "title": "Video - 55 days at Peking.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006940", "title": "Video - Fargo.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006936", "title": "Video - Dead man walking."}
-next: {"id": "upfiperiod_006938", "title": "Video - Eskimo nell."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Desperado,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Desperado.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - Desperado. <em>Sight and Sound</em>, <em>7</em>(6), 69."}
+nearby: [{"id": "upfiperiod_006934", "title": "Video. The curse of Frankenstein.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006935", "title": "Video. CutThroat island.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006936", "title": "Video. Dead man walking.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006937", "title": "Video. Desperado.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_006938", "title": "Video. Eskimo nell.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006939", "title": "Video. 55 days at Peking.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006940", "title": "Video. Fargo.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006936", "title": "Video. Dead man walking."}
+next: {"id": "upfiperiod_006938", "title": "Video. Eskimo nell."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Desperado,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Desperado.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. Desperado. <em>Sight and Sound</em>, <em>7</em>(6), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

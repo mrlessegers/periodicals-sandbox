@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lorna."
-title_html: "Video - Lorna."
+title: "Video. Lorna."
+title_html: "Video. Lorna."
 permalink: "/articles/upfiperiod_007051.html"
 objectid: "upfiperiod_007051"
 article_identifier: "UPFI-TCC-PER-00110.090"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 90
 issue_total: 90
-nearby: [{"id": "upfiperiod_007048", "title": "Video - The trouble with Harry.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007049", "title": "Video - Born to defend.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007050", "title": "Video - Code of honour.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007051", "title": "Video - Lorna.", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_007050", "title": "Video - Code of honour."}
+nearby: [{"id": "upfiperiod_007048", "title": "Video. The trouble with Harry.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007049", "title": "Video. Born to defend.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007050", "title": "Video. Code of honour.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007051", "title": "Video. Lorna.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_007050", "title": "Video. Code of honour."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Lorna,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Lorna.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Lorna. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Lorna,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Lorna.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. Lorna. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

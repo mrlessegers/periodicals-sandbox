@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Zorro's fighting legion (1939)."
-title_html: "Software reviews - Zorro's fighting legion (1939)."
+title: "Software reviews. Zorro's fighting legion (1939)."
+title_html: "Software reviews. Zorro's fighting legion (1939)."
 permalink: "/articles/upfiperiod_014393.html"
 objectid: "upfiperiod_014393"
 article_identifier: "UPFI-TCC-PER-00170.055"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 55
 issue_total: 66
-nearby: [{"id": "upfiperiod_014390", "title": "Software reviews - The man who could work miracles (1934).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014391", "title": "Software reviews - G-men vs. the black dragon (1943).", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014392", "title": "Software reviews - Zorro's black whip (1944).", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014393", "title": "Software reviews - Zorro's fighting legion (1939).", "pages": "p. 136 (1 p)", "here": true}, {"id": "upfiperiod_014394", "title": "Software reviews - The blue and the gray (1982).", "pages": "p. 137 (1 p)", "here": false}, {"id": "upfiperiod_014395", "title": "Software reviews - The adventure of Tom Sawyer (1938).", "pages": "p. 137 (1 p)", "here": false}, {"id": "upfiperiod_014396", "title": "Software reviews - Teenage mutant ninja turtles, the movie (1990).", "pages": "pp. 137-138 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014392", "title": "Software reviews - Zorro's black whip (1944)."}
-next: {"id": "upfiperiod_014394", "title": "Software reviews - The blue and the gray (1982)."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Zorro's fighting legion (1939),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 136.", "mla": "Bennett, Rad. “Software reviews - Zorro's fighting legion (1939).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 136.", "apa": "Bennett, R. (1991, Fall). Software reviews - Zorro's fighting legion (1939). <em>The Perfect Vision</em>, <em>3</em>(11), 136."}
+nearby: [{"id": "upfiperiod_014390", "title": "Software reviews. The man who could work miracles (1934).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014391", "title": "Software reviews. G-men vs. the black dragon (1943).", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014392", "title": "Software reviews. Zorro's black whip (1944).", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014393", "title": "Software reviews. Zorro's fighting legion (1939).", "pages": "p. 136 (1 p)", "here": true}, {"id": "upfiperiod_014394", "title": "Software reviews. The blue and the gray (1982).", "pages": "p. 137 (1 p)", "here": false}, {"id": "upfiperiod_014395", "title": "Software reviews. The adventure of Tom Sawyer (1938).", "pages": "p. 137 (1 p)", "here": false}, {"id": "upfiperiod_014396", "title": "Software reviews. Teenage mutant ninja turtles, the movie (1990).", "pages": "pp. 137-138 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014392", "title": "Software reviews. Zorro's black whip (1944)."}
+next: {"id": "upfiperiod_014394", "title": "Software reviews. The blue and the gray (1982)."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Zorro's fighting legion (1939),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 136.", "mla": "Bennett, Rad. “Software reviews. Zorro's fighting legion (1939).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 136.", "apa": "Bennett, R. (1991, Fall). Software reviews. Zorro's fighting legion (1939). <em>The Perfect Vision</em>, <em>3</em>(11), 136."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

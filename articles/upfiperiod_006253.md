@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Condrad and Cinema: The Art of Adaptation."
-title_html: "Books - <em>Condrad and Cinema: The Art of Adaptation</em>."
+title: "Books. Condrad and Cinema: The Art of Adaptation."
+title_html: "Books. <em>Condrad and Cinema: The Art of Adaptation</em>."
 permalink: "/articles/upfiperiod_006253.html"
 objectid: "upfiperiod_006253"
 article_identifier: "UPFI-TCC-PER-00104.024"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 24
 issue_total: 162
-nearby: [{"id": "upfiperiod_006250", "title": "Books - <em>Carry On Laughing: A Celebration</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006251", "title": "Books - <em>Clint Eastwood: Actor and Director</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006252", "title": "Books - <em>Cinemas of the Black Diaspora: Diversity, Dependence, and Oppositionality</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006253", "title": "Books - <em>Condrad and Cinema: The Art of Adaptation</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_006254", "title": "Books - <em>Contemporary Italian Filmmaking: Strategies of Subversion: Pirandello, Fellini, Scola, and the Directors of the New Generation</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006255", "title": "Books - <em>Fashioning the Nation: Costume and Identity in British Cinema</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006256", "title": "Books - <em>Film Genre Reader II</em>.", "pages": "p. 42 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006252", "title": "Books - <em>Cinemas of the Black Diaspora: Diversity, Dependence, and Oppositionality</em>."}
-next: {"id": "upfiperiod_006254", "title": "Books - <em>Contemporary Italian Filmmaking: Strategies of Subversion: Pirandello, Fellini, Scola, and the Directors of the New Generation</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Condrad and Cinema: The Art of Adaptation</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 42.", "mla": "Christie, Ian, et al. “Books - <em>Condrad and Cinema: The Art of Adaptation</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 42.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Condrad and Cinema: The Art of Adaptation. <em>Sight and Sound</em>, <em>6</em>(5), 42."}
+nearby: [{"id": "upfiperiod_006250", "title": "Books. <em>Carry On Laughing: A Celebration</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006251", "title": "Books. <em>Clint Eastwood: Actor and Director</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006252", "title": "Books. <em>Cinemas of the Black Diaspora: Diversity, Dependence, and Oppositionality</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006253", "title": "Books. <em>Condrad and Cinema: The Art of Adaptation</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_006254", "title": "Books. <em>Contemporary Italian Filmmaking: Strategies of Subversion: Pirandello, Fellini, Scola, and the Directors of the New Generation</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006255", "title": "Books. <em>Fashioning the Nation: Costume and Identity in British Cinema</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006256", "title": "Books. <em>Film Genre Reader II</em>.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006252", "title": "Books. <em>Cinemas of the Black Diaspora: Diversity, Dependence, and Oppositionality</em>."}
+next: {"id": "upfiperiod_006254", "title": "Books. <em>Contemporary Italian Filmmaking: Strategies of Subversion: Pirandello, Fellini, Scola, and the Directors of the New Generation</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Condrad and Cinema: The Art of Adaptation</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 42.", "mla": "Christie, Ian, et al. “Books. <em>Condrad and Cinema: The Art of Adaptation</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 42.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books. Condrad and Cinema: The Art of Adaptation. <em>Sight and Sound</em>, <em>6</em>(5), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - L.A. confidential."
-title_html: "Reviews - L.A. confidential."
+title: "Reviews. L.A. confidential."
+title_html: "Reviews. L.A. confidential."
 permalink: "/articles/upfiperiod_007425.html"
 objectid: "upfiperiod_007425"
 article_identifier: "UPFI-TCC-PER-00114.062"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 62
 issue_total: 134
-nearby: [{"id": "upfiperiod_007422", "title": "Reviews - G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007423", "title": "Reviews - Inventing the Abbotts.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007424", "title": "Reviews - Keep the Aspidistra flying.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007425", "title": "Reviews - L.A. confidential.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_007426", "title": "Reviews - Lawn dogs.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007427", "title": "Reviews - A life less ordinary.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007428", "title": "Reviews - Ma vie en rose.", "pages": "p. 48 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007424", "title": "Reviews - Keep the Aspidistra flying."}
-next: {"id": "upfiperiod_007426", "title": "Reviews - Lawn dogs."}
-citations: {"chicago": "John Wrathall, “Reviews - L.A. confidential,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 45–46.", "mla": "Wrathall, John. “Reviews - L.A. confidential.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 45–46.", "apa": "Wrathall, J. (1997, Nov). Reviews - L.A. confidential. <em>Sight and Sound</em>, <em>7</em>(11), 45–46."}
+nearby: [{"id": "upfiperiod_007422", "title": "Reviews. G.I. Jane.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007423", "title": "Reviews. Inventing the Abbotts.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007424", "title": "Reviews. Keep the Aspidistra flying.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007425", "title": "Reviews. L.A. confidential.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_007426", "title": "Reviews. Lawn dogs.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007427", "title": "Reviews. A life less ordinary.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007428", "title": "Reviews. Ma vie en rose.", "pages": "p. 48 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007424", "title": "Reviews. Keep the Aspidistra flying."}
+next: {"id": "upfiperiod_007426", "title": "Reviews. Lawn dogs."}
+citations: {"chicago": "John Wrathall, “Reviews. L.A. confidential,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 45–46.", "mla": "Wrathall, John. “Reviews. L.A. confidential.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 45–46.", "apa": "Wrathall, J. (1997, Nov). Reviews. L.A. confidential. <em>Sight and Sound</em>, <em>7</em>(11), 45–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

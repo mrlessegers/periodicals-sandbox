@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Hurlyburly."
-title_html: "Video - Hurlyburly."
+title: "Video. Hurlyburly."
+title_html: "Video. Hurlyburly."
 permalink: "/articles/upfiperiod_008298.html"
 objectid: "upfiperiod_008298"
 article_identifier: "UPFI-TCC-PER-00122.054"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 54
 issue_total: 99
-nearby: [{"id": "upfiperiod_008295", "title": "Video - Final destination.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008296", "title": "Video - Hanging up.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008297", "title": "Video - House!", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008298", "title": "Video - Hurlyburly.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008299", "title": "Video - Joan of arc/jeanne d'Arc.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008300", "title": "Video - Man on the moon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008301", "title": "Video - Mission to Mars.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008297", "title": "Video - House!"}
-next: {"id": "upfiperiod_008299", "title": "Video - Joan of arc/jeanne d'Arc."}
-citations: {"chicago": "Danny Leigh, “Video - Hurlyburly,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video - Hurlyburly.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video - Hurlyburly. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
+nearby: [{"id": "upfiperiod_008295", "title": "Video. Final destination.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008296", "title": "Video. Hanging up.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008297", "title": "Video. House!", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008298", "title": "Video. Hurlyburly.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008299", "title": "Video. Joan of arc/jeanne d'Arc.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008300", "title": "Video. Man on the moon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008301", "title": "Video. Mission to Mars.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008297", "title": "Video. House!"}
+next: {"id": "upfiperiod_008299", "title": "Video. Joan of arc/jeanne d'Arc."}
+citations: {"chicago": "Danny Leigh, “Video. Hurlyburly,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video. Hurlyburly.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video. Hurlyburly. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Angst Alert."
-title_html: "Opening shots - Angst Alert. "
+title: "Opening shots. Angst Alert."
+title_html: "Opening shots. Angst Alert."
 permalink: "/articles/upfiperiod_009562.html"
 objectid: "upfiperiod_009562"
 article_identifier: "UPFI-TCC-PER-00143.003"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 3
 issue_total: 53
-nearby: [{"id": "upfiperiod_009560", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_009561", "title": "Opening shots - Vincent Gallo Superstar.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009562", "title": "Opening shots - Angst Alert. ", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009563", "title": "Opening shots - Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009564", "title": "Opening shots - Off With Her Head!", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009565", "title": "Opening shots - French Connection. ", "pages": "pp. 6-8 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_009561", "title": "Opening shots - Vincent Gallo Superstar."}
-next: {"id": "upfiperiod_009563", "title": "Opening shots - Distributor Wanted: Whisky, Romeo, Zulu - Ground Control."}
-citations: {"chicago": "“Opening shots - Angst Alert,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 6.", "mla": "“Opening shots - Angst Alert.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 6.", "apa": "(2004, Nov-Dec). Opening shots - Angst Alert. <em>Film Comment</em>, <em>40</em>(6), 6."}
+nearby: [{"id": "upfiperiod_009560", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_009561", "title": "Opening shots. Vincent Gallo Superstar.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009562", "title": "Opening shots. Angst Alert.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009563", "title": "Opening shots. Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009564", "title": "Opening shots. Off With Her Head!", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009565", "title": "Opening shots. French Connection.", "pages": "pp. 6-8 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_009561", "title": "Opening shots. Vincent Gallo Superstar."}
+next: {"id": "upfiperiod_009563", "title": "Opening shots. Distributor Wanted: Whisky, Romeo, Zulu - Ground Control."}
+citations: {"chicago": "“Opening shots. Angst Alert,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 6.", "mla": "“Opening shots. Angst Alert.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 6.", "apa": "(2004, Nov-Dec). Opening shots. Angst Alert. <em>Film Comment</em>, <em>40</em>(6), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

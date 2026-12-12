@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - The Best of Youth."
-title_html: "DVD Reviews - The Best of Youth."
+title: "DVD Reviews. The Best of Youth."
+title_html: "DVD Reviews. The Best of Youth."
 permalink: "/articles/upfiperiod_002454.html"
 objectid: "upfiperiod_002454"
 article_identifier: "UPFI-TCC-PER-00063.020"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 20
 issue_total: 39
-nearby: [{"id": "upfiperiod_002451", "title": "DVD Reviews - La Bataille du Rail / Forbidden Games.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002452", "title": "DVD Reviews - Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_002453", "title": "DVD Reviews - The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews - The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_002455", "title": "DVD Reviews - Enthusiasm.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002456", "title": "DVD Reviews - Hands Over the City.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002457", "title": "DVD Reviews - I Was a Teenage Movie Maker.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002453", "title": "DVD Reviews - The Rocky Road to Dublin."}
-next: {"id": "upfiperiod_002455", "title": "DVD Reviews - Enthusiasm."}
-citations: {"chicago": "Nancy Keefe Rhodes, “DVD Reviews - The Best of Youth,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 70–71.", "mla": "Rhodes, Nancy Keefe. “DVD Reviews - The Best of Youth.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 70–71.", "apa": "Rhodes, N. K. (2006, Winter). DVD Reviews - The Best of Youth. <em>Cineaste</em>, <em>32</em>(1), 70–71."}
+nearby: [{"id": "upfiperiod_002451", "title": "DVD Reviews. La Bataille du Rail / Forbidden Games.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002452", "title": "DVD Reviews. Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_002453", "title": "DVD Reviews. The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews. The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_002455", "title": "DVD Reviews. Enthusiasm.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002456", "title": "DVD Reviews. Hands Over the City.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002457", "title": "DVD Reviews. I Was a Teenage Movie Maker.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002453", "title": "DVD Reviews. The Rocky Road to Dublin."}
+next: {"id": "upfiperiod_002455", "title": "DVD Reviews. Enthusiasm."}
+citations: {"chicago": "Nancy Keefe Rhodes, “DVD Reviews. The Best of Youth,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 70–71.", "mla": "Rhodes, Nancy Keefe. “DVD Reviews. The Best of Youth.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 70–71.", "apa": "Rhodes, N. K. (2006, Winter). DVD Reviews. The Best of Youth. <em>Cineaste</em>, <em>32</em>(1), 70–71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

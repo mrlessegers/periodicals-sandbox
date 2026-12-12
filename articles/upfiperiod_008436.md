@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "HomeMovies - Surf Nazis must die"
-title_html: "HomeMovies - Surf Nazis must die"
+title: "HomeMovies. Surf Nazis must die"
+title_html: "HomeMovies. Surf Nazis must die"
 permalink: "/articles/upfiperiod_008436.html"
 objectid: "upfiperiod_008436"
 article_identifier: "UPFI-TCC-PER-00123.092"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 92
 issue_total: 93
-nearby: [{"id": "upfiperiod_008433", "title": "HomeMovies - History of the avant-garde: Britain in the twenties.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008434", "title": "HomeMovies - History of the avant-garde: Britain in the thirties.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008435", "title": "HomeMovies - The hound of the Baskervilles.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008436", "title": "HomeMovies - Surf Nazis must die", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008437", "title": "HomeMovies - Zatoichi breaks out/zatoichi royaburi.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008435", "title": "HomeMovies - The hound of the Baskervilles."}
-next: {"id": "upfiperiod_008437", "title": "HomeMovies - Zatoichi breaks out/zatoichi royaburi."}
-citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies - Surf Nazis must die,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 62.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies - Surf Nazis must die.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 62.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies - Surf Nazis must die. <em>Sight and Sound</em>, <em>11</em>(2), 62."}
+nearby: [{"id": "upfiperiod_008433", "title": "HomeMovies. History of the avant-garde: Britain in the twenties.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008434", "title": "HomeMovies. History of the avant-garde: Britain in the thirties.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008435", "title": "HomeMovies. The hound of the Baskervilles.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008436", "title": "HomeMovies. Surf Nazis must die", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008437", "title": "HomeMovies. Zatoichi breaks out/zatoichi royaburi.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008435", "title": "HomeMovies. The hound of the Baskervilles."}
+next: {"id": "upfiperiod_008437", "title": "HomeMovies. Zatoichi breaks out/zatoichi royaburi."}
+citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies. Surf Nazis must die,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 62.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies. Surf Nazis must die.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 62.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies. Surf Nazis must die. <em>Sight and Sound</em>, <em>11</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

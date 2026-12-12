@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Black eyes - Black Looks: Race and Representation."
-title_html: "Books - Black eyes - <em>Black Looks: Race and Representation</em>."
+title: "Books. Black eyes - Black Looks: Race and Representation."
+title_html: "Books. Black eyes - <em>Black Looks: Race and Representation</em>."
 permalink: "/articles/upfiperiod_003693.html"
 objectid: "upfiperiod_003693"
 article_identifier: "UPFI-TCC-PER-00082.018"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 18
 issue_total: 158
-nearby: [{"id": "upfiperiod_003690", "title": "Books - Memory lapse  - <em>Screening history</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_003691", "title": "Books - Social codes - <em>Film and Politics in America: A Social Tradition</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003692", "title": "Books - Voices of Britain - <em>Sixty Voices: Celebrity Recall the Golden Age of British Cinema</em>.", "pages": "pp. 37-39 (2 p)", "here": false}, {"id": "upfiperiod_003693", "title": "Books - Black eyes - <em>Black Looks: Race and Representation</em>.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_003694", "title": "Books - Situation comedy - <em>Levinson on Levinson</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003695", "title": "Books - No drama - <em>New Australian Cinema: Sources and Parallels in American and British Film</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003696", "title": "Books - <em>Malcolm X: The Great Photographs</em>.", "pages": "p. 40 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003692", "title": "Books - Voices of Britain - <em>Sixty Voices: Celebrity Recall the Golden Age of British Cinema</em>."}
-next: {"id": "upfiperiod_003694", "title": "Books - Situation comedy - <em>Levinson on Levinson</em>."}
-citations: {"chicago": "Karen Alexander, “Books - Black eyes - <em>Black Looks: Race and Representation</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 39.", "mla": "Alexander, Karen. “Books - Black eyes - <em>Black Looks: Race and Representation</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 39.", "apa": "Alexander, K. (1993, Apr). Books - Black eyes - Black Looks: Race and Representation. <em>Sight and Sound</em>, <em>3</em>(4), 39."}
+nearby: [{"id": "upfiperiod_003690", "title": "Books. Memory lapse  - <em>Screening history</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_003691", "title": "Books. Social codes - <em>Film and Politics in America: A Social Tradition</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003692", "title": "Books. Voices of Britain - <em>Sixty Voices: Celebrity Recall the Golden Age of British Cinema</em>.", "pages": "pp. 37-39 (2 p)", "here": false}, {"id": "upfiperiod_003693", "title": "Books. Black eyes - <em>Black Looks: Race and Representation</em>.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_003694", "title": "Books. Situation comedy - <em>Levinson on Levinson</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003695", "title": "Books. No drama - <em>New Australian Cinema: Sources and Parallels in American and British Film</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003696", "title": "Books. <em>Malcolm X: The Great Photographs</em>.", "pages": "p. 40 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003692", "title": "Books. Voices of Britain - <em>Sixty Voices: Celebrity Recall the Golden Age of British Cinema</em>."}
+next: {"id": "upfiperiod_003694", "title": "Books. Situation comedy - <em>Levinson on Levinson</em>."}
+citations: {"chicago": "Karen Alexander, “Books. Black eyes - <em>Black Looks: Race and Representation</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 39.", "mla": "Alexander, Karen. “Books. Black eyes - <em>Black Looks: Race and Representation</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 39.", "apa": "Alexander, K. (1993, Apr). Books. Black eyes - Black Looks: Race and Representation. <em>Sight and Sound</em>, <em>3</em>(4), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

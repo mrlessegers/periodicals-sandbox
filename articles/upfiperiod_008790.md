@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Highway."
-title_html: "Reviews - Highway."
+title: "Reviews. Highway."
+title_html: "Reviews. Highway."
 permalink: "/articles/upfiperiod_008790.html"
 objectid: "upfiperiod_008790"
 article_identifier: "UPFI-TCC-PER-00127.055"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 55
 issue_total: 104
-nearby: [{"id": "upfiperiod_008787", "title": "Reviews - The fold.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_008788", "title": "Reviews - G.B.F.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008789", "title": "Reviews - Half of a yellow sun.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_008790", "title": "Reviews - Highway.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_008791", "title": "Reviews - Honour.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_008792", "title": "Reviews - I declare war.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_008793", "title": "Reviews - The legend of hercules.", "pages": "p. 76 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008789", "title": "Reviews - Half of a yellow sun."}
-next: {"id": "upfiperiod_008791", "title": "Reviews - Honour."}
-citations: {"chicago": "Naman Ramachandran, “Reviews - Highway,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 74–75.", "mla": "Ramachandran, Naman. “Reviews - Highway.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, pp. 74–75.", "apa": "Ramachandran, N. (2014, Apr). Reviews - Highway. <em>Sight and Sound</em>, <em>24</em>(4), 74–75."}
+nearby: [{"id": "upfiperiod_008787", "title": "Reviews. The fold.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_008788", "title": "Reviews. G.B.F.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008789", "title": "Reviews. Half of a yellow sun.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_008790", "title": "Reviews. Highway.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_008791", "title": "Reviews. Honour.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_008792", "title": "Reviews. I declare war.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_008793", "title": "Reviews. The legend of hercules.", "pages": "p. 76 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008789", "title": "Reviews. Half of a yellow sun."}
+next: {"id": "upfiperiod_008791", "title": "Reviews. Honour."}
+citations: {"chicago": "Naman Ramachandran, “Reviews. Highway,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 74–75.", "mla": "Ramachandran, Naman. “Reviews. Highway.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, pp. 74–75.", "apa": "Ramachandran, N. (2014, Apr). Reviews. Highway. <em>Sight and Sound</em>, <em>24</em>(4), 74–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bad Girls."
-title_html: "Video - Bad Girls."
+title: "Video. Bad Girls."
+title_html: "Video. Bad Girls."
 permalink: "/articles/upfiperiod_005368.html"
 objectid: "upfiperiod_005368"
 article_identifier: "UPFI-TCC-PER-00096.052"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 52
 issue_total: 108
-nearby: [{"id": "upfiperiod_005365", "title": "Video - The Air Up There.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005366", "title": "Video - Angie.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005367", "title": "Video - Baby's Day Out.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005368", "title": "Video - Bad Girls.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005369", "title": "Video - Beverly Hills Cop III.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005370", "title": "Video - Brainscan.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005371", "title": "Video - Getting Even with Dad.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005367", "title": "Video - Baby's Day Out."}
-next: {"id": "upfiperiod_005369", "title": "Video - Beverly Hills Cop III."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Bad Girls,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Bad Girls.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Bad Girls. <em>Sight and Sound</em>, <em>5</em>(3), 60."}
+nearby: [{"id": "upfiperiod_005365", "title": "Video. The Air Up There.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005366", "title": "Video. Angie.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005367", "title": "Video. Baby's Day Out.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005368", "title": "Video. Bad Girls.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005369", "title": "Video. Beverly Hills Cop III.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005370", "title": "Video. Brainscan.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005371", "title": "Video. Getting Even with Dad.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005367", "title": "Video. Baby's Day Out."}
+next: {"id": "upfiperiod_005369", "title": "Video. Beverly Hills Cop III."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Bad Girls,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Bad Girls.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Bad Girls. <em>Sight and Sound</em>, <em>5</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

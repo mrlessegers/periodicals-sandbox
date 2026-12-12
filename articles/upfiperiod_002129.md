@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Carthage."
-title_html: "Festivals - Carthage."
+title: "Festivals. Carthage."
+title_html: "Festivals. Carthage."
 permalink: "/articles/upfiperiod_002129.html"
 objectid: "upfiperiod_002129"
 article_identifier: "UPFI-TCC-PER-00051.013"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 13
 issue_total: 29
-nearby: [{"id": "upfiperiod_002126", "title": "The erotic, the exotic: Sex in Indonesian Cinema.", "pages": "pp. 36-38 (2 p)", "here": false}, {"id": "upfiperiod_002127", "title": "Confucian Confusion: Understanding Sexuality in Korean Cinema.", "pages": "pp. 39-42 (4 p)", "here": false}, {"id": "upfiperiod_002128", "title": "Nana Djordjadze: When the Fog Lifts.", "pages": "pp. 43-47 (5 p)", "here": false}, {"id": "upfiperiod_002129", "title": "Festivals - Carthage.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_002130", "title": "Festivals - Faces of Love: Moscow.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002131", "title": "Festivals - Hawaii.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002132", "title": "Festivals - Mumbai.", "pages": "pp. 52-53 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002126", "title": "The erotic, the exotic: Sex in Indonesian Cinema.", "pages": "pp. 36-38 (2 p)", "here": false}, {"id": "upfiperiod_002127", "title": "Confucian Confusion: Understanding Sexuality in Korean Cinema.", "pages": "pp. 39-42 (4 p)", "here": false}, {"id": "upfiperiod_002128", "title": "Nana Djordjadze: When the Fog Lifts.", "pages": "pp. 43-47 (5 p)", "here": false}, {"id": "upfiperiod_002129", "title": "Festivals. Carthage.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_002130", "title": "Festivals. Faces of Love: Moscow.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002131", "title": "Festivals. Hawaii.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002132", "title": "Festivals. Mumbai.", "pages": "pp. 52-53 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002128", "title": "Nana Djordjadze: When the Fog Lifts."}
-next: {"id": "upfiperiod_002130", "title": "Festivals - Faces of Love: Moscow."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Carthage,” <em>Cinemaya: The Asian Film Quarterly</em> 51, no. 1 (Spring 2001): 48–49.", "mla": "Vasudev, Aruna. “Festivals - Carthage.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 51, no. 1, Spring 2001, pp. 48–49.", "apa": "Vasudev, A. (2001, Spring). Festivals - Carthage. <em>Cinemaya: The Asian Film Quarterly</em>, <em>51</em>(1), 48–49."}
+next: {"id": "upfiperiod_002130", "title": "Festivals. Faces of Love: Moscow."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Carthage,” <em>Cinemaya: The Asian Film Quarterly</em> 51, no. 1 (Spring 2001): 48–49.", "mla": "Vasudev, Aruna. “Festivals. Carthage.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 51, no. 1, Spring 2001, pp. 48–49.", "apa": "Vasudev, A. (2001, Spring). Festivals. Carthage. <em>Cinemaya: The Asian Film Quarterly</em>, <em>51</em>(1), 48–49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

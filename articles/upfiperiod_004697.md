@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - China syndrome - From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China."
-title_html: "Books - China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>."
+title: "Books. China syndrome - From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China."
+title_html: "Books. China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>."
 permalink: "/articles/upfiperiod_004697.html"
 objectid: "upfiperiod_004697"
 article_identifier: "UPFI-TCC-PER-00090.013"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 13
 issue_total: 112
-nearby: [{"id": "upfiperiod_004694", "title": "Obession - Fever pitch.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004695", "title": "Books - Animal Farm - <em>Laughing Screaming: Modern Hollywood Horror and Comedy</em>.", "pages": "pp. 32 (1 p)", "here": false}, {"id": "upfiperiod_004696", "title": "Books - Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>.", "pages": "pp. 32-34 (2 p)", "here": false}, {"id": "upfiperiod_004697", "title": "Books - China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_004698", "title": "Reviews - <em>Appleseed</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_004699", "title": "Reviews - <em>The Beverly Hillbillies</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_004700", "title": "Reviews - <em>Cible emouvante (Wild Target)</em>.", "pages": "pp. 37-38 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004696", "title": "Books - Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>."}
-next: {"id": "upfiperiod_004698", "title": "Reviews - <em>Appleseed</em>."}
-citations: {"chicago": "Bin Zhao, “Books - China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 34.", "mla": "Zhao, Bin. “Books - China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 34.", "apa": "Zhao, B. (1994, Aug). Books - China syndrome - From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China. <em>Sight and Sound</em>, <em>4</em>(8), 34."}
+nearby: [{"id": "upfiperiod_004694", "title": "Obession. Fever pitch.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004695", "title": "Books. Animal Farm - <em>Laughing Screaming: Modern Hollywood Horror and Comedy</em>.", "pages": "pp. 32 (1 p)", "here": false}, {"id": "upfiperiod_004696", "title": "Books. Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>.", "pages": "pp. 32-34 (2 p)", "here": false}, {"id": "upfiperiod_004697", "title": "Books. China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_004698", "title": "Reviews. <em>Appleseed</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_004699", "title": "Reviews. <em>The Beverly Hillbillies</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_004700", "title": "Reviews. <em>Cible emouvante (Wild Target)</em>.", "pages": "pp. 37-38 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004696", "title": "Books. Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>."}
+next: {"id": "upfiperiod_004698", "title": "Reviews. <em>Appleseed</em>."}
+citations: {"chicago": "Bin Zhao, “Books. China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 34.", "mla": "Zhao, Bin. “Books. China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 34.", "apa": "Zhao, B. (1994, Aug). Books. China syndrome - From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China. <em>Sight and Sound</em>, <em>4</em>(8), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

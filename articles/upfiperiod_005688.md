@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - Blue Juice."
-title_html: "Review - Blue Juice."
+title: "Review. Blue Juice."
+title_html: "Review. Blue Juice."
 permalink: "/articles/upfiperiod_005688.html"
 objectid: "upfiperiod_005688"
 article_identifier: "UPFI-TCC-PER-00099.018"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 18
 issue_total: 109
-nearby: [{"id": "upfiperiod_005685", "title": "Obsession - Seeing with the heart.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005686", "title": "Review - Apollo 13.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005687", "title": "Review - The Bait.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005688", "title": "Review - Blue Juice.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_005689", "title": "Review - Braveheart.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_005690", "title": "Review - The Bridges of Madison Country.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005691", "title": "Review - Carrington.", "pages": "pp. 46-47 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005687", "title": "Review - The Bait."}
-next: {"id": "upfiperiod_005689", "title": "Review - Braveheart."}
-citations: {"chicago": "Ben Thompson, “Review - Blue Juice,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 44.", "mla": "Thompson, Ben. “Review - Blue Juice.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 44.", "apa": "Thompson, B. (1995, Sept). Review - Blue Juice. <em>Sight and Sound</em>, <em>5</em>(9), 44."}
+nearby: [{"id": "upfiperiod_005685", "title": "Obsession. Seeing with the heart.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005686", "title": "Review. Apollo 13.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005687", "title": "Review. The Bait.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005688", "title": "Review. Blue Juice.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_005689", "title": "Review. Braveheart.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_005690", "title": "Review. The Bridges of Madison Country.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005691", "title": "Review. Carrington.", "pages": "pp. 46-47 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005687", "title": "Review. The Bait."}
+next: {"id": "upfiperiod_005689", "title": "Review. Braveheart."}
+citations: {"chicago": "Ben Thompson, “Review. Blue Juice,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 44.", "mla": "Thompson, Ben. “Review. Blue Juice.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 44.", "apa": "Thompson, B. (1995, Sept). Review. Blue Juice. <em>Sight and Sound</em>, <em>5</em>(9), 44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

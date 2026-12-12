@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Peter Greenaway: museums and moving images."
-title_html: "Books - Peter Greenaway: museums and moving images."
+title: "Books. Peter Greenaway: museums and moving images."
+title_html: "Books. Peter Greenaway: museums and moving images."
 permalink: "/articles/upfiperiod_007704.html"
 objectid: "upfiperiod_007704"
 article_identifier: "UPFI-TCC-PER-00117.020"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 20
 issue_total: 129
-nearby: [{"id": "upfiperiod_007701", "title": "Books - Explorations in theology and film.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007702", "title": "Books - The films of Michael Powell and the archers.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007703", "title": "Books - Gilles Deleuze's time machine.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007704", "title": "Books - Peter Greenaway: museums and moving images.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007705", "title": "Books - L'age d'or.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007706", "title": "Books - Projecting illusion: film spectatorship and the impression of reality.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007707", "title": "Books - Refiguring Spain: cinema/media/representation.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007703", "title": "Books - Gilles Deleuze's time machine."}
-next: {"id": "upfiperiod_007705", "title": "Books - L'age d'or."}
-citations: {"chicago": "Ian Christie, “Books - Peter Greenaway: museums and moving images,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 30.", "mla": "Christie, Ian. “Books - Peter Greenaway: museums and moving images.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 30.", "apa": "Christie, I. (1998, Feb). Books - Peter Greenaway: museums and moving images. <em>Sight and Sound</em>, <em>8</em>(2), 30."}
+nearby: [{"id": "upfiperiod_007701", "title": "Books. Explorations in theology and film.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007702", "title": "Books. The films of Michael Powell and the archers.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007703", "title": "Books. Gilles Deleuze's time machine.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007704", "title": "Books. Peter Greenaway: museums and moving images.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007705", "title": "Books. L'age d'or.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007706", "title": "Books. Projecting illusion: film spectatorship and the impression of reality.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007707", "title": "Books. Refiguring Spain: cinema/media/representation.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007703", "title": "Books. Gilles Deleuze's time machine."}
+next: {"id": "upfiperiod_007705", "title": "Books. L'age d'or."}
+citations: {"chicago": "Ian Christie, “Books. Peter Greenaway: museums and moving images,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 30.", "mla": "Christie, Ian. “Books. Peter Greenaway: museums and moving images.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 30.", "apa": "Christie, I. (1998, Feb). Books. Peter Greenaway: museums and moving images. <em>Sight and Sound</em>, <em>8</em>(2), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

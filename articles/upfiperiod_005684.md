@@ -26,9 +26,9 @@ issue_year: "1995"
 link_external: ""
 position: 14
 issue_total: 109
-nearby: [{"id": "upfiperiod_005681", "title": "African Conversations.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_005682", "title": "Visions of Resistance.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_005683", "title": "Torn apart.", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_005684", "title": "Dream Aloud.", "pages": "pp. 37-39 (3 p)", "here": true}, {"id": "upfiperiod_005685", "title": "Obsession - Seeing with the heart.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005686", "title": "Review - Apollo 13.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005687", "title": "Review - The Bait.", "pages": "pp. 43-44 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005681", "title": "African Conversations.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_005682", "title": "Visions of Resistance.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_005683", "title": "Torn apart.", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_005684", "title": "Dream Aloud.", "pages": "pp. 37-39 (3 p)", "here": true}, {"id": "upfiperiod_005685", "title": "Obsession. Seeing with the heart.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005686", "title": "Review. Apollo 13.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005687", "title": "Review. The Bait.", "pages": "pp. 43-44 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_005683", "title": "Torn apart."}
-next: {"id": "upfiperiod_005685", "title": "Obsession - Seeing with the heart."}
+next: {"id": "upfiperiod_005685", "title": "Obsession. Seeing with the heart."}
 citations: {"chicago": "June Givanni and John Akomfrah, “Dream Aloud,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 37–39.", "mla": "Givanni, June, and John Akomfrah. “Dream Aloud.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, pp. 37–39.", "apa": "Givanni, J. & Akomfrah, J. (1995, Sept). Dream Aloud. <em>Sight and Sound</em>, <em>5</em>(9), 37–39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

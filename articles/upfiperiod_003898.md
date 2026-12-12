@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Leprechaun."
-title_html: "Video - <em>Leprechaun</em>."
+title: "Video. Leprechaun."
+title_html: "Video. <em>Leprechaun</em>."
 permalink: "/articles/upfiperiod_003898.html"
 objectid: "upfiperiod_003898"
 article_identifier: "UPFI-TCC-PER-00083.064"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 64
 issue_total: 143
-nearby: [{"id": "upfiperiod_003895", "title": "Video - <em>Fade to Black</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003896", "title": "Video - <em>Hard Promises</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003897", "title": "Video - <em>In Too Deep</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003898", "title": "Video - <em>Leprechaun</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_003899", "title": "Video - <em>Love Field</em>.", "pages": "pp. 59-60  (2 p)", "here": false}, {"id": "upfiperiod_003900", "title": "Video - <em>Mr. Baseball</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003901", "title": "Video - <em>The Outfit</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003897", "title": "Video - <em>In Too Deep</em>."}
-next: {"id": "upfiperiod_003899", "title": "Video - <em>Love Field</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Leprechaun</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 59.", "mla": "Kermode, Mark. “Video - <em>Leprechaun</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 59.", "apa": "Kermode, M. (1993, Dec). Video - Leprechaun. <em>Sight and Sound</em>, <em>3</em>(12), 59."}
+nearby: [{"id": "upfiperiod_003895", "title": "Video. <em>Fade to Black</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003896", "title": "Video. <em>Hard Promises</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003897", "title": "Video. <em>In Too Deep</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003898", "title": "Video. <em>Leprechaun</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_003899", "title": "Video. <em>Love Field</em>.", "pages": "pp. 59-60  (2 p)", "here": false}, {"id": "upfiperiod_003900", "title": "Video. <em>Mr. Baseball</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003901", "title": "Video. <em>The Outfit</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003897", "title": "Video. <em>In Too Deep</em>."}
+next: {"id": "upfiperiod_003899", "title": "Video. <em>Love Field</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Leprechaun</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 59.", "mla": "Kermode, Mark. “Video. <em>Leprechaun</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 59.", "apa": "Kermode, M. (1993, Dec). Video. Leprechaun. <em>Sight and Sound</em>, <em>3</em>(12), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

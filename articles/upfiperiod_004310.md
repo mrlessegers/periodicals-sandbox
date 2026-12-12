@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 103
 issue_total: 116
-nearby: [{"id": "upfiperiod_004307", "title": "Video - <em>She</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004308", "title": "Video - <em>Singles</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004309", "title": "Video - <em>Son of the Sheik</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004310", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004311", "title": "Video - <em>The Story of Qiu Ju (Qiuju Da Guansi)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004312", "title": "Video - <em>Suddenly Last Summer</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004313", "title": "Video - <em>Triumph of the Will (Triumph des Willens)</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004309", "title": "Video - <em>Son of the Sheik</em>."}
-next: {"id": "upfiperiod_004311", "title": "Video - <em>The Story of Qiu Ju (Qiuju Da Guansi)</em>."}
+nearby: [{"id": "upfiperiod_004307", "title": "Video. <em>She</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004308", "title": "Video. <em>Singles</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004309", "title": "Video. <em>Son of the Sheik</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004310", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004311", "title": "Video. <em>The Story of Qiu Ju (Qiuju Da Guansi)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004312", "title": "Video. <em>Suddenly Last Summer</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004313", "title": "Video. <em>Triumph of the Will (Triumph des Willens)</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004309", "title": "Video. <em>Son of the Sheik</em>."}
+next: {"id": "upfiperiod_004311", "title": "Video. <em>The Story of Qiu Ju (Qiuju Da Guansi)</em>."}
 citations: {"chicago": "Peter Dean, “Wind Up,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Dean, Peter. “Wind Up.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Dean, P. (1994, Mar). Wind Up. <em>Sight and Sound</em>, <em>4</em>(3), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

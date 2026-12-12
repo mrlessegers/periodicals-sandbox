@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The first rebel/Allegheny uprising."
-title_html: "Video - The first rebel/Allegheny uprising."
+title: "Video. The first rebel/Allegheny uprising."
+title_html: "Video. The first rebel/Allegheny uprising."
 permalink: "/articles/upfiperiod_007252.html"
 objectid: "upfiperiod_007252"
 article_identifier: "UPFI-TCC-PER-00112.074"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 74
 issue_total: 90
-nearby: [{"id": "upfiperiod_007249", "title": "Video - Dead man.", "pages": "", "here": false}, {"id": "upfiperiod_007250", "title": "Video - Down periscope.", "pages": "", "here": false}, {"id": "upfiperiod_007251", "title": "Video - Extase.", "pages": "", "here": false}, {"id": "upfiperiod_007252", "title": "Video - The first rebel/Allegheny uprising.", "pages": "", "here": true}, {"id": "upfiperiod_007253", "title": "Video - Flaming star.", "pages": "", "here": false}, {"id": "upfiperiod_007254", "title": "Video - Girl 6.", "pages": "", "here": false}, {"id": "upfiperiod_007255", "title": "Video - The great white hype.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007251", "title": "Video - Extase."}
-next: {"id": "upfiperiod_007253", "title": "Video - Flaming star."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The first rebel/Allegheny uprising,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The first rebel/Allegheny uprising.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - The first rebel/Allegheny uprising. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007249", "title": "Video. Dead man.", "pages": "", "here": false}, {"id": "upfiperiod_007250", "title": "Video. Down periscope.", "pages": "", "here": false}, {"id": "upfiperiod_007251", "title": "Video. Extase.", "pages": "", "here": false}, {"id": "upfiperiod_007252", "title": "Video. The first rebel/Allegheny uprising.", "pages": "", "here": true}, {"id": "upfiperiod_007253", "title": "Video. Flaming star.", "pages": "", "here": false}, {"id": "upfiperiod_007254", "title": "Video. Girl 6.", "pages": "", "here": false}, {"id": "upfiperiod_007255", "title": "Video. The great white hype.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007251", "title": "Video. Extase."}
+next: {"id": "upfiperiod_007253", "title": "Video. Flaming star."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The first rebel/Allegheny uprising,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The first rebel/Allegheny uprising.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. The first rebel/Allegheny uprising. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

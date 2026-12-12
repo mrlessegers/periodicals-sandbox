@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Ways of seeing - The great levelling."
-title_html: "Ways of seeing - The great levelling."
+title: "Ways of seeing. The great levelling."
+title_html: "Ways of seeing. The great levelling."
 permalink: "/articles/upfiperiod_008960.html"
 objectid: "upfiperiod_008960"
 article_identifier: "UPFI-TCC-PER-00129.028"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 28
 issue_total: 95
-nearby: [{"id": "upfiperiod_008957", "title": "Blue valentine.", "pages": "pp. 36-37 (3 p)", "here": false}, {"id": "upfiperiod_008958", "title": "Ways of seeing - The changing shape of cinema distribution.", "pages": "pp. 38-43 (6 p)", "here": false}, {"id": "upfiperiod_008959", "title": "Ways of seeing - Keep it in the community.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_008960", "title": "Ways of seeing - The great levelling.", "pages": "pp. 46-47 (3 p)", "here": true}, {"id": "upfiperiod_008961", "title": "Ways of seeing - Up on the barricades.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008962", "title": "D.A. Pennebaker and Chris Hegedus.", "pages": "pp. 50-54 (5 p)", "here": false}, {"id": "upfiperiod_008963", "title": "Green unpleasant land.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008959", "title": "Ways of seeing - Keep it in the community."}
-next: {"id": "upfiperiod_008961", "title": "Ways of seeing - Up on the barricades."}
-citations: {"chicago": "Nick Pinkerton, “Ways of seeing - The great levelling,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 46–47.", "mla": "Pinkerton, Nick. “Ways of seeing - The great levelling.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 46–47.", "apa": "Pinkerton, N. (2016, Aug). Ways of seeing - The great levelling. <em>Sight and Sound</em>, <em>26</em>(8), 46–47."}
+nearby: [{"id": "upfiperiod_008957", "title": "Blue valentine.", "pages": "pp. 36-37 (3 p)", "here": false}, {"id": "upfiperiod_008958", "title": "Ways of seeing. The changing shape of cinema distribution.", "pages": "pp. 38-43 (6 p)", "here": false}, {"id": "upfiperiod_008959", "title": "Ways of seeing. Keep it in the community.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_008960", "title": "Ways of seeing. The great levelling.", "pages": "pp. 46-47 (3 p)", "here": true}, {"id": "upfiperiod_008961", "title": "Ways of seeing. Up on the barricades.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008962", "title": "D.A. Pennebaker and Chris Hegedus.", "pages": "pp. 50-54 (5 p)", "here": false}, {"id": "upfiperiod_008963", "title": "Green unpleasant land.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008959", "title": "Ways of seeing. Keep it in the community."}
+next: {"id": "upfiperiod_008961", "title": "Ways of seeing. Up on the barricades."}
+citations: {"chicago": "Nick Pinkerton, “Ways of seeing. The great levelling,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 46–47.", "mla": "Pinkerton, Nick. “Ways of seeing. The great levelling.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 46–47.", "apa": "Pinkerton, N. (2016, Aug). Ways of seeing. The great levelling. <em>Sight and Sound</em>, <em>26</em>(8), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

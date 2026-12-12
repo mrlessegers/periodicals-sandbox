@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - The 1988 Motion Picture Guide Annual."
-title_html: "The Bookshelf - <em>The 1988 Motion Picture Guide Annual</em>."
+title: "The Bookshelf. The 1988 Motion Picture Guide Annual."
+title_html: "The Bookshelf. <em>The 1988 Motion Picture Guide Annual</em>."
 permalink: "/articles/upfiperiod_014135.html"
 objectid: "upfiperiod_014135"
 article_identifier: "UPFI-TCC-PER-00298.016"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 16
 issue_total: 48
-nearby: [{"id": "upfiperiod_012365", "title": "VideoGram", "pages": "p. 115", "here": false}, {"id": "upfiperiod_012366", "title": "The Last Page", "pages": "p. 128", "here": false}, {"id": "upfiperiod_014134", "title": "Imagine: John Lennon - Life, Music, Death", "pages": "pp. 50-58 (9 p)", "here": false}, {"id": "upfiperiod_014135", "title": "The Bookshelf - <em>The 1988 Motion Picture Guide Annual</em>.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_014136", "title": "The Bookshelf - <em>Chinese Cinema</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014137", "title": "The Bookshelf - <em>Chinese Film</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014138", "title": "The Bookshelf - <em>The Film Industry in Brazil</em>.", "pages": "p. 30 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_012365", "title": "VideoGram", "pages": "p. 115", "here": false}, {"id": "upfiperiod_012366", "title": "The Last Page", "pages": "p. 128", "here": false}, {"id": "upfiperiod_014134", "title": "Imagine: John Lennon - Life, Music, Death", "pages": "pp. 50-58 (9 p)", "here": false}, {"id": "upfiperiod_014135", "title": "The Bookshelf. <em>The 1988 Motion Picture Guide Annual</em>.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_014136", "title": "The Bookshelf. <em>Chinese Cinema</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014137", "title": "The Bookshelf. <em>Chinese Film</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014138", "title": "The Bookshelf. <em>The Film Industry in Brazil</em>.", "pages": "p. 30 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014134", "title": "Imagine: John Lennon - Life, Music, Death"}
-next: {"id": "upfiperiod_014136", "title": "The Bookshelf - <em>Chinese Cinema</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>The 1988 Motion Picture Guide Annual</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 30.", "mla": "George, George L.. “The Bookshelf - <em>The 1988 Motion Picture Guide Annual</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 30.", "apa": "George, G. L. (1988, Oct). The Bookshelf - The 1988 Motion Picture Guide Annual. <em>American Cinematographer</em>, <em>69</em>(10), 30."}
+next: {"id": "upfiperiod_014136", "title": "The Bookshelf. <em>Chinese Cinema</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>The 1988 Motion Picture Guide Annual</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 30.", "mla": "George, George L.. “The Bookshelf. <em>The 1988 Motion Picture Guide Annual</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 30.", "apa": "George, G. L. (1988, Oct). The Bookshelf. The 1988 Motion Picture Guide Annual. <em>American Cinematographer</em>, <em>69</em>(10), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

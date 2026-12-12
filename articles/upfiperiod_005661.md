@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Taste the Blood of Dracula."
-title_html: "Video - Taste the Blood of Dracula."
+title: "Video. Taste the Blood of Dracula."
+title_html: "Video. Taste the Blood of Dracula."
 permalink: "/articles/upfiperiod_005661.html"
 objectid: "upfiperiod_005661"
 article_identifier: "UPFI-TCC-PER-00098.139"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 139
 issue_total: 147
-nearby: [{"id": "upfiperiod_005658", "title": "Video - Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video - Scarlet Street.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005660", "title": "Video - Success is the Best Revenge.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005661", "title": "Video - Taste the Blood of Dracula.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005662", "title": "Video - That Night in Varnennes (La Nuit de Varennes).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005663", "title": "Video - To the Devil a Daughter.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005664", "title": "Video - Trouble in Mind.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005660", "title": "Video - Success is the Best Revenge."}
-next: {"id": "upfiperiod_005662", "title": "Video - That Night in Varnennes (La Nuit de Varennes)."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Taste the Blood of Dracula,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Taste the Blood of Dracula.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Taste the Blood of Dracula. <em>Sight and Sound</em>, <em>5</em>(8), 63."}
+nearby: [{"id": "upfiperiod_005658", "title": "Video. Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video. Scarlet Street.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005660", "title": "Video. Success is the Best Revenge.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005661", "title": "Video. Taste the Blood of Dracula.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005662", "title": "Video. That Night in Varnennes (La Nuit de Varennes).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005663", "title": "Video. To the Devil a Daughter.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005664", "title": "Video. Trouble in Mind.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005660", "title": "Video. Success is the Best Revenge."}
+next: {"id": "upfiperiod_005662", "title": "Video. That Night in Varnennes (La Nuit de Varennes)."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Taste the Blood of Dracula,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Taste the Blood of Dracula.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Taste the Blood of Dracula. <em>Sight and Sound</em>, <em>5</em>(8), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Television - Faithless and fancy free."
-title_html: "Television - Faithless and fancy free."
+title: "Television. Faithless and fancy free."
+title_html: "Television. Faithless and fancy free."
 permalink: "/articles/upfiperiod_007606.html"
 objectid: "upfiperiod_007606"
 article_identifier: "UPFI-TCC-PER-00116.019"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 19
 issue_total: 96
-nearby: [{"id": "upfiperiod_007603", "title": "Television - Cable tangle.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007604", "title": "Television - Flyblown 3.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007605", "title": "Television - Thinking right.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007606", "title": "Television - Faithless and fancy free.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007607", "title": "Television - Box fresh.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007608", "title": "Drama not crisis.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007609", "title": "Reviews - To live and die in L.A. - The end of violence.", "pages": "pp. 34-35 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007605", "title": "Television - Thinking right."}
-next: {"id": "upfiperiod_007607", "title": "Television - Box fresh."}
-citations: {"chicago": "Ray Cathode, “Television - Faithless and fancy free,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 32.", "mla": "Cathode, Ray. “Television - Faithless and fancy free.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 32.", "apa": "Cathode, R. (1998, Jan). Television - Faithless and fancy free. <em>Sight and Sound</em>, <em>8</em>(1), 32."}
+nearby: [{"id": "upfiperiod_007603", "title": "Television. Cable tangle.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007604", "title": "Television. Flyblown 3.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007605", "title": "Television. Thinking right.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007606", "title": "Television. Faithless and fancy free.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007607", "title": "Television. Box fresh.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007608", "title": "Drama not crisis.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007609", "title": "Reviews. To live and die in L.A. - The end of violence.", "pages": "pp. 34-35 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007605", "title": "Television. Thinking right."}
+next: {"id": "upfiperiod_007607", "title": "Television. Box fresh."}
+citations: {"chicago": "Ray Cathode, “Television. Faithless and fancy free,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 32.", "mla": "Cathode, Ray. “Television. Faithless and fancy free.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 32.", "apa": "Cathode, R. (1998, Jan). Television. Faithless and fancy free. <em>Sight and Sound</em>, <em>8</em>(1), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

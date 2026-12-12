@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lady Boss."
-title_html: "Video - <em>Lady Boss</em>."
+title: "Video. Lady Boss."
+title_html: "Video. <em>Lady Boss</em>."
 permalink: "/articles/upfiperiod_003755.html"
 objectid: "upfiperiod_003755"
 article_identifier: "UPFI-TCC-PER-00082.080"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 80
 issue_total: 158
-nearby: [{"id": "upfiperiod_003752", "title": "Video - <em>Da Vinci's War</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003753", "title": "Video - <em>Dirty Work</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003754", "title": "Video - <em>Doppelganger</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003755", "title": "Video - <em>Lady Boss</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003756", "title": "Video - <em>Legacy of Lies</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003757", "title": "Video - <em>The Linguini Incident</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003758", "title": "Video - <em>Mission of Justice</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003754", "title": "Video - <em>Doppelganger</em>."}
-next: {"id": "upfiperiod_003756", "title": "Video - <em>Legacy of Lies</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Lady Boss</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 67.", "mla": "Kermode, Mark. “Video - <em>Lady Boss</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 67.", "apa": "Kermode, M. (1993, Apr). Video - Lady Boss. <em>Sight and Sound</em>, <em>3</em>(4), 67."}
+nearby: [{"id": "upfiperiod_003752", "title": "Video. <em>Da Vinci's War</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003753", "title": "Video. <em>Dirty Work</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003754", "title": "Video. <em>Doppelganger</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003755", "title": "Video. <em>Lady Boss</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003756", "title": "Video. <em>Legacy of Lies</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003757", "title": "Video. <em>The Linguini Incident</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003758", "title": "Video. <em>Mission of Justice</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003754", "title": "Video. <em>Doppelganger</em>."}
+next: {"id": "upfiperiod_003756", "title": "Video. <em>Legacy of Lies</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Lady Boss</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 67.", "mla": "Kermode, Mark. “Video. <em>Lady Boss</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 67.", "apa": "Kermode, M. (1993, Apr). Video. Lady Boss. <em>Sight and Sound</em>, <em>3</em>(4), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "2014"
 link_external: ""
 position: 1
 issue_total: 84
-nearby: [{"id": "upfiperiod_010529", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010530", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010531", "title": "Opening shots - Hot property - Closed system.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010532", "title": "Opening shots - Reverse angle.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010529", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010530", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010531", "title": "Opening shots. Hot property - Closed system.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010532", "title": "Opening shots. Reverse angle.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_010530", "title": "Opening shots - Must-see movies."}
+next: {"id": "upfiperiod_010530", "title": "Opening shots. Must-see movies."}
 citations: {"chicago": "Gavin Smith, “Editor's letter,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 4.", "mla": "Smith, Gavin. “Editor's letter.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 4.", "apa": "Smith, G. (2014, May-June). Editor's letter. <em>Film Comment</em>, <em>50</em>(3), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950."
-title_html: "Books - <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>."
+title: "Books. Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950."
+title_html: "Books. <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>."
 permalink: "/articles/upfiperiod_003472.html"
 objectid: "upfiperiod_003472"
 article_identifier: "UPFI-TCC-PER-00080.024"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 24
 issue_total: 94
-nearby: [{"id": "upfiperiod_003469", "title": "Books - <em>The Scorsese Picture: The Art and Life of Martin Scorsese</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003470", "title": "Books - <em>West of Everything: The Inner Life of Westerns</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003471", "title": "Books - <em>The Cinema in France: After the New Wave</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003472", "title": "Books - <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_003473", "title": "Books - <em>Missing Believed Lost: The Great British Film Search</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003474", "title": "Reviews - <em>Bad Lieutenant</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003475", "title": "Reviews - <em>Damage</em>.", "pages": "p. 41 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003471", "title": "Books - <em>The Cinema in France: After the New Wave</em>."}
-next: {"id": "upfiperiod_003473", "title": "Books - <em>Missing Believed Lost: The Great British Film Search</em>."}
-citations: {"chicago": "“Books - <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 38.", "mla": "“Books - <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 38.", "apa": "(1993, Feb). Books - Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950. <em>Sight and Sound</em>, <em>3</em>(2), 38."}
+nearby: [{"id": "upfiperiod_003469", "title": "Books. <em>The Scorsese Picture: The Art and Life of Martin Scorsese</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003470", "title": "Books. <em>West of Everything: The Inner Life of Westerns</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003471", "title": "Books. <em>The Cinema in France: After the New Wave</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003472", "title": "Books. <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_003473", "title": "Books. <em>Missing Believed Lost: The Great British Film Search</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003474", "title": "Reviews. <em>Bad Lieutenant</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003475", "title": "Reviews. <em>Damage</em>.", "pages": "p. 41 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003471", "title": "Books. <em>The Cinema in France: After the New Wave</em>."}
+next: {"id": "upfiperiod_003473", "title": "Books. <em>Missing Believed Lost: The Great British Film Search</em>."}
+citations: {"chicago": "“Books. <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 38.", "mla": "“Books. <em>Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 38.", "apa": "(1993, Feb). Books. Hollywood's Overseas Campaign: The North Atlantic Movie Trade, 1920-1950. <em>Sight and Sound</em>, <em>3</em>(2), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

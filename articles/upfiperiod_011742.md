@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 40
-nearby: [{"id": "upfiperiod_011742", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011743", "title": "Watchdog news - Godzilla invades home video!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_011744", "title": "Watchdog news - Godzilla, king of the monsters; Godzilla vs Mothra; Godzilla vs. monster zero; Godzilla's revenge; terrors of Mechagodzilla.", "pages": "pp. 5-7 (3 p)", "here": false}, {"id": "upfiperiod_011745", "title": "Watchdog news - The Godzilla 5-pack. ", "pages": "p. 7 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011742", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011743", "title": "Watchdog news. Godzilla invades home video!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_011744", "title": "Watchdog news. Godzilla, king of the monsters; Godzilla vs Mothra; Godzilla vs. monster zero; Godzilla's revenge; terrors of Mechagodzilla.", "pages": "pp. 5-7 (3 p)", "here": false}, {"id": "upfiperiod_011745", "title": "Watchdog news. The Godzilla 5-pack.", "pages": "p. 7 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_011743", "title": "Watchdog news - Godzilla invades home video!"}
+next: {"id": "upfiperiod_011743", "title": "Watchdog news. Godzilla invades home video!"}
 citations: {"chicago": "Tim Lucas, “The watchdog barks,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 3.", "mla": "Lucas, Tim. “The watchdog barks.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 3.", "apa": "Lucas, T. (1998, July-Aug). The watchdog barks. <em>Video Watchdog</em>, <em>1</em>(46), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

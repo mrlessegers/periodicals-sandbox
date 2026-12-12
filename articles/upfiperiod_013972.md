@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Killer Rats (VELOCITY/DEJ)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Killer Rats</em> (VELOCITY/DEJ)."
+title: "The Video Eye of Dr. Cyclops. Killer Rats (VELOCITY/DEJ)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Killer Rats</em> (VELOCITY/DEJ)."
 permalink: "/articles/upfiperiod_013972.html"
 objectid: "upfiperiod_013972"
 article_identifier: "UPFI-TCC-PER-00282.002"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 2
 issue_total: 21
-nearby: [{"id": "upfiperiod_013971", "title": "Dream a Little Dreamcatcher", "pages": "pp. 16-20 (5 p)", "here": false}, {"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops - <em>Killer Rats</em> (VELOCITY/DEJ).", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops - <em>Psyclops</em> (MTI).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops - <em>Bludgeoned</em> (DEAD ALIVE).", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_013975", "title": "The Video Eye of Dr. Cyclops - <em>The Barber</em> (VELOCITY).", "pages": "p. 23 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013971", "title": "Dream a Little Dreamcatcher", "pages": "pp. 16-20 (5 p)", "here": false}, {"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops. <em>Killer Rats</em> (VELOCITY/DEJ).", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops. <em>Psyclops</em> (MTI).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops. <em>Bludgeoned</em> (DEAD ALIVE).", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_013975", "title": "The Video Eye of Dr. Cyclops. <em>The Barber</em> (VELOCITY).", "pages": "p. 23 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013971", "title": "Dream a Little Dreamcatcher"}
-next: {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops - <em>Psyclops</em> (MTI)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Killer Rats</em> (VELOCITY/DEJ),” <em>Fangoria</em> no. 221 (Apr 2003): 22.", "mla": "“The Video Eye of Dr. Cyclops - <em>Killer Rats</em> (VELOCITY/DEJ).” <em>Fangoria</em>, no. 221, Apr 2003, p. 22.", "apa": "(2003, Apr). The Video Eye of Dr. Cyclops - Killer Rats (VELOCITY/DEJ). <em>Fangoria</em>(221), 22."}
+next: {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops. <em>Psyclops</em> (MTI)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Killer Rats</em> (VELOCITY/DEJ),” <em>Fangoria</em> no. 221 (Apr 2003): 22.", "mla": "“The Video Eye of Dr. Cyclops. <em>Killer Rats</em> (VELOCITY/DEJ).” <em>Fangoria</em>, no. 221, Apr 2003, p. 22.", "apa": "(2003, Apr). The Video Eye of Dr. Cyclops. Killer Rats (VELOCITY/DEJ). <em>Fangoria</em>(221), 22."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

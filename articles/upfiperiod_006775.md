@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The Carry On Companion."
-title_html: "Books - <em>The Carry On Companion</em>."
+title: "Books. The Carry On Companion."
+title_html: "Books. <em>The Carry On Companion</em>."
 permalink: "/articles/upfiperiod_006775.html"
 objectid: "upfiperiod_006775"
 article_identifier: "UPFI-TCC-PER-00108.049"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 49
 issue_total: 133
-nearby: [{"id": "upfiperiod_006772", "title": "Books - <em>The Act of Seeing: Essays and Conversation</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006773", "title": "Books - <em>The BFI Companion to Horror</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006774", "title": "Books - <em>Michael Collins</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006775", "title": "Books - <em>The Carry On Companion</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_006776", "title": "Books - <em>Necronomicon Book 1</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006777", "title": "Books - <em>The Oscars Stars from A-Z</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006778", "title": "Books - <em>Pix 2</em>.", "pages": "p. 36 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006774", "title": "Books - <em>Michael Collins</em>."}
-next: {"id": "upfiperiod_006776", "title": "Books - <em>Necronomicon Book 1</em>."}
-citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books - <em>The Carry On Companion</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 36.", "mla": "Christie, Ian, et al. “Books - <em>The Carry On Companion</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 36.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books - The Carry On Companion. <em>Sight and Sound</em>, <em>7</em>(5), 36."}
+nearby: [{"id": "upfiperiod_006772", "title": "Books. <em>The Act of Seeing: Essays and Conversation</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006773", "title": "Books. <em>The BFI Companion to Horror</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006774", "title": "Books. <em>Michael Collins</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006775", "title": "Books. <em>The Carry On Companion</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_006776", "title": "Books. <em>Necronomicon Book 1</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006777", "title": "Books. <em>The Oscars Stars from A-Z</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006778", "title": "Books. <em>Pix 2</em>.", "pages": "p. 36 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006774", "title": "Books. <em>Michael Collins</em>."}
+next: {"id": "upfiperiod_006776", "title": "Books. <em>Necronomicon Book 1</em>."}
+citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books. <em>The Carry On Companion</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 36.", "mla": "Christie, Ian, et al. “Books. <em>The Carry On Companion</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 36.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books. The Carry On Companion. <em>Sight and Sound</em>, <em>7</em>(5), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

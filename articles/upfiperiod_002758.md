@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - People of a Feather."
-title_html: "Short Takes - People of a Feather."
+title: "Short Takes. People of a Feather."
+title_html: "Short Takes. People of a Feather."
 permalink: "/articles/upfiperiod_002758.html"
 objectid: "upfiperiod_002758"
 article_identifier: "UPFI-TCC-PER-00070.035"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 35
 issue_total: 36
-nearby: [{"id": "upfiperiod_002755", "title": "Short Takes - After Tiller.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002756", "title": "Short Takes - Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002757", "title": "Short Takes - My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002758", "title": "Short Takes - People of a Feather.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002759", "title": "Short Takes - The Square.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002757", "title": "Short Takes - My Father and the Man in Black."}
-next: {"id": "upfiperiod_002759", "title": "Short Takes - The Square."}
-citations: {"chicago": "Frankie Vanaria, “Short Takes - People of a Feather,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Vanaria, Frankie. “Short Takes - People of a Feather.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Vanaria, F. (2014, Spring). Short Takes - People of a Feather. <em>Cineaste</em>, <em>39</em>(2), 72."}
+nearby: [{"id": "upfiperiod_002755", "title": "Short Takes. After Tiller.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002756", "title": "Short Takes. Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002757", "title": "Short Takes. My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002758", "title": "Short Takes. People of a Feather.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002759", "title": "Short Takes. The Square.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002757", "title": "Short Takes. My Father and the Man in Black."}
+next: {"id": "upfiperiod_002759", "title": "Short Takes. The Square."}
+citations: {"chicago": "Frankie Vanaria, “Short Takes. People of a Feather,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Vanaria, Frankie. “Short Takes. People of a Feather.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Vanaria, F. (2014, Spring). Short Takes. People of a Feather. <em>Cineaste</em>, <em>39</em>(2), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

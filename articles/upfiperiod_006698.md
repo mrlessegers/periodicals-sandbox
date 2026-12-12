@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fair Game."
-title_html: "Video - <em>Fair Game</em>."
+title: "Video. Fair Game."
+title_html: "Video. <em>Fair Game</em>."
 permalink: "/articles/upfiperiod_006698.html"
 objectid: "upfiperiod_006698"
 article_identifier: "UPFI-TCC-PER-00107.070"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 70
 issue_total: 97
-nearby: [{"id": "upfiperiod_006695", "title": "Video - <em>A Bridge Too Far</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006696", "title": "Video - <em>Casino</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006697", "title": "Video - <em>Cyclo</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006698", "title": "Video - <em>Fair Game</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006699", "title": "Video - <em>Father Of the Bride 2</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006700", "title": "Video - <em>Foreign Correspondent</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006701", "title": "Video - <em>Go Tell the Spartans</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006697", "title": "Video - <em>Cyclo</em>."}
-next: {"id": "upfiperiod_006699", "title": "Video - <em>Father Of the Bride 2</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Fair Game</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Fair Game</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - Fair Game. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
+nearby: [{"id": "upfiperiod_006695", "title": "Video. <em>A Bridge Too Far</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006696", "title": "Video. <em>Casino</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006697", "title": "Video. <em>Cyclo</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006698", "title": "Video. <em>Fair Game</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006699", "title": "Video. <em>Father Of the Bride 2</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006700", "title": "Video. <em>Foreign Correspondent</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006701", "title": "Video. <em>Go Tell the Spartans</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006697", "title": "Video. <em>Cyclo</em>."}
+next: {"id": "upfiperiod_006699", "title": "Video. <em>Father Of the Bride 2</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Fair Game</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Fair Game</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. Fair Game. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

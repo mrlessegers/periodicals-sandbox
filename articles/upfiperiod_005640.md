@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Driver."
-title_html: "Video - The Driver."
+title: "Video. The Driver."
+title_html: "Video. The Driver."
 permalink: "/articles/upfiperiod_005640.html"
 objectid: "upfiperiod_005640"
 article_identifier: "UPFI-TCC-PER-00098.118"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 118
 issue_total: 147
-nearby: [{"id": "upfiperiod_005637", "title": "Video - The Cosmic Man.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005638", "title": "Video - The Dangerous Game.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005639", "title": "Video - The Devil's Eye.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005640", "title": "Video - The Driver.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005641", "title": "Video - East of Eden.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005642", "title": "Video - Eating Raoul.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005643", "title": "Video - Eyewitness.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005639", "title": "Video - The Devil's Eye."}
-next: {"id": "upfiperiod_005641", "title": "Video - East of Eden."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Driver,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Driver.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - The Driver. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
+nearby: [{"id": "upfiperiod_005637", "title": "Video. The Cosmic Man.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005638", "title": "Video. The Dangerous Game.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005639", "title": "Video. The Devil's Eye.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005640", "title": "Video. The Driver.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005641", "title": "Video. East of Eden.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005642", "title": "Video. Eating Raoul.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005643", "title": "Video. Eyewitness.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005639", "title": "Video. The Devil's Eye."}
+next: {"id": "upfiperiod_005641", "title": "Video. East of Eden."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Driver,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Driver.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. The Driver. <em>Sight and Sound</em>, <em>5</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

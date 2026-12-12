@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "If... - Bill' n' Al's modern adventure."
-title_html: "If... - Bill' n' Al's modern adventure."
+title: "If.... Bill' n' Al's modern adventure."
+title_html: "If.... Bill' n' Al's modern adventure."
 permalink: "/articles/upfiperiod_003542.html"
 objectid: "upfiperiod_003542"
 article_identifier: "UPFI-TCC-PER-00080.094"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 94
 issue_total: 94
-nearby: [{"id": "upfiperiod_003539", "title": "Video - <em>Monsieur Verdoux</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003540", "title": "Video - <em>Limelight</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003541", "title": "Video - <em>Urotsukidoji: Legend of the Overfiend</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003542", "title": "If... - Bill' n' Al's modern adventure.", "pages": "p. 64 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_003541", "title": "Video - <em>Urotsukidoji: Legend of the Overfiend</em>."}
+nearby: [{"id": "upfiperiod_003539", "title": "Video. <em>Monsieur Verdoux</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003540", "title": "Video. <em>Limelight</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003541", "title": "Video. <em>Urotsukidoji: Legend of the Overfiend</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003542", "title": "If.... Bill' n' Al's modern adventure.", "pages": "p. 64 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_003541", "title": "Video. <em>Urotsukidoji: Legend of the Overfiend</em>."}
 next: null
-citations: {"chicago": "Benjamin Woolley, “If... - Bill' n' Al's modern adventure,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 64.", "mla": "Woolley, Benjamin. “If... - Bill' n' Al's modern adventure.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 64.", "apa": "Woolley, B. (1993, Feb). If... - Bill' n' Al's modern adventure. <em>Sight and Sound</em>, <em>3</em>(2), 64."}
+citations: {"chicago": "Benjamin Woolley, “If.... Bill' n' Al's modern adventure,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 64.", "mla": "Woolley, Benjamin. “If.... Bill' n' Al's modern adventure.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 64.", "apa": "Woolley, B. (1993, Feb). If.... Bill' n' Al's modern adventure. <em>Sight and Sound</em>, <em>3</em>(2), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

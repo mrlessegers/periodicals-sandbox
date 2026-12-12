@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Junior."
-title_html: "Reviews - Junior. "
+title: "Reviews. Junior."
+title_html: "Reviews. Junior."
 permalink: "/articles/upfiperiod_005152.html"
 objectid: "upfiperiod_005152"
 article_identifier: "UPFI-TCC-PER-00094.020"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 20
 issue_total: 93
-nearby: [{"id": "upfiperiod_005149", "title": "Reviews - Chasing the Deer. ", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005150", "title": "Reviews - D2: The Might Ducks. ", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005151", "title": "Reviews - Even Cowgirls Get the Blues. ", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_005152", "title": "Reviews - Junior. ", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_005153", "title": "Reviews - Killing Zoe. ", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005154", "title": "Reviews - Love, Cheat & Steal.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_005155", "title": "Reviews - Miracle on the 34th Street.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005151", "title": "Reviews - Even Cowgirls Get the Blues. "}
-next: {"id": "upfiperiod_005153", "title": "Reviews - Killing Zoe. "}
-citations: {"chicago": "Howard Feinstein, “Reviews - Junior,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 46–47.", "mla": "Feinstein, Howard. “Reviews - Junior.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 46–47.", "apa": "Feinstein, H. (1995, Jan). Reviews - Junior. <em>Sight and Sound</em>, <em>5</em>(1), 46–47."}
+nearby: [{"id": "upfiperiod_005149", "title": "Reviews. Chasing the Deer.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005150", "title": "Reviews. D2: The Might Ducks.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005151", "title": "Reviews. Even Cowgirls Get the Blues.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_005152", "title": "Reviews. Junior.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_005153", "title": "Reviews. Killing Zoe.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005154", "title": "Reviews. Love, Cheat & Steal.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_005155", "title": "Reviews. Miracle on the 34th Street.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005151", "title": "Reviews. Even Cowgirls Get the Blues."}
+next: {"id": "upfiperiod_005153", "title": "Reviews. Killing Zoe."}
+citations: {"chicago": "Howard Feinstein, “Reviews. Junior,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 46–47.", "mla": "Feinstein, Howard. “Reviews. Junior.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 46–47.", "apa": "Feinstein, H. (1995, Jan). Reviews. Junior. <em>Sight and Sound</em>, <em>5</em>(1), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

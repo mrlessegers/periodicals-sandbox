@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Hawaii."
-title_html: "Festivals - Hawaii."
+title: "Festivals. Hawaii."
+title_html: "Festivals. Hawaii."
 permalink: "/articles/upfiperiod_001731.html"
 objectid: "upfiperiod_001731"
 article_identifier: "UPFI-TCC-PER-00039.014"
@@ -26,10 +26,10 @@ issue_year: "1993-1994"
 link_external: ""
 position: 14
 issue_total: 28
-nearby: [{"id": "upfiperiod_001728", "title": "On Screen - <em>Bhaji on the Beach</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_001729", "title": "On Screen - <em>Cheot Sarang (First Love)</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_001730", "title": "Festivals - Damascus.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_001731", "title": "Festivals - Hawaii.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_001732", "title": "Festivals - Nantes.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_001733", "title": "Festivals - New York.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_001734", "title": "Festivals - Shanghai.", "pages": "pp. 41-42 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001730", "title": "Festivals - Damascus."}
-next: {"id": "upfiperiod_001732", "title": "Festivals - Nantes."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Hawaii,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 37–38.", "mla": "Vasudev, Aruna. “Festivals - Hawaii.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 37–38.", "apa": "Vasudev, A. (1993-1994, Winter). Festivals - Hawaii. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 37–38."}
+nearby: [{"id": "upfiperiod_001728", "title": "On Screen. <em>Bhaji on the Beach</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_001729", "title": "On Screen. <em>Cheot Sarang (First Love)</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_001730", "title": "Festivals. Damascus.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_001731", "title": "Festivals. Hawaii.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_001732", "title": "Festivals. Nantes.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_001733", "title": "Festivals. New York.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_001734", "title": "Festivals. Shanghai.", "pages": "pp. 41-42 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001730", "title": "Festivals. Damascus."}
+next: {"id": "upfiperiod_001732", "title": "Festivals. Nantes."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Hawaii,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 37–38.", "mla": "Vasudev, Aruna. “Festivals. Hawaii.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 37–38.", "apa": "Vasudev, A. (1993-1994, Winter). Festivals. Hawaii. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 37–38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

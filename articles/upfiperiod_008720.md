@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The last days of disco."
-title_html: "Reviews - The last days of disco."
+title: "Reviews. The last days of disco."
+title_html: "Reviews. The last days of disco."
 permalink: "/articles/upfiperiod_008720.html"
 objectid: "upfiperiod_008720"
 article_identifier: "UPFI-TCC-PER-00126.080"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 80
 issue_total: 94
-nearby: [{"id": "upfiperiod_008717", "title": "Reviews - Gervaise.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008718", "title": "Reviews - The human condition.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008719", "title": "Reviews - If war should come: GPO film unit collection volume 3.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008720", "title": "Reviews - The last days of disco.", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_008721", "title": "Reviews - Man of violence.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008723", "title": "Nozone - Love among the ruins.", "pages": "p. 88 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008719", "title": "Reviews - If war should come: GPO film unit collection volume 3."}
-next: {"id": "upfiperiod_008721", "title": "Reviews - Man of violence."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - The last days of disco,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 87.", "mla": "Macnab, Geoffrey. “Reviews - The last days of disco.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 87.", "apa": "Macnab, G. (2009, Nov). Reviews - The last days of disco. <em>Sight and Sound</em>, <em>19</em>(11), 87."}
+nearby: [{"id": "upfiperiod_008717", "title": "Reviews. Gervaise.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008718", "title": "Reviews. The human condition.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008719", "title": "Reviews. If war should come: GPO film unit collection volume 3.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008720", "title": "Reviews. The last days of disco.", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_008721", "title": "Reviews. Man of violence.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008723", "title": "Nozone. Love among the ruins.", "pages": "p. 88 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008719", "title": "Reviews. If war should come: GPO film unit collection volume 3."}
+next: {"id": "upfiperiod_008721", "title": "Reviews. Man of violence."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. The last days of disco,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 87.", "mla": "Macnab, Geoffrey. “Reviews. The last days of disco.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 87.", "apa": "Macnab, G. (2009, Nov). Reviews. The last days of disco. <em>Sight and Sound</em>, <em>19</em>(11), 87."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

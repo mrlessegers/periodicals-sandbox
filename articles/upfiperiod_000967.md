@@ -26,9 +26,9 @@ issue_year: "1996"
 link_external: ""
 position: 32
 issue_total: 49
-nearby: [{"id": "upfiperiod_000964", "title": "<em>Adventures of Pinocchio</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000965", "title": "<em>Bogus</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000966", "title": "<em>Chain Reaction</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000967", "title": "<em>Jack</em>.", "pages": "pp. 49-55 (2 p)", "here": true}, {"id": "upfiperiod_000968", "title": "Cinema - No Escape in the City of Angels.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000969", "title": "<em>Laserblast - John Carpender on Disc</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_000970", "title": "<em>Escape from L.A.</em>.", "pages": "p. 51 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000964", "title": "<em>Adventures of Pinocchio</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000965", "title": "<em>Bogus</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000966", "title": "<em>Chain Reaction</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000967", "title": "<em>Jack</em>.", "pages": "pp. 49-55 (2 p)", "here": true}, {"id": "upfiperiod_000968", "title": "Cinema. No Escape in the City of Angels.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000969", "title": "<em>Laserblast. John Carpender on Disc</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_000970", "title": "<em>Escape from L.A.</em>.", "pages": "p. 51 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000966", "title": "<em>Chain Reaction</em>."}
-next: {"id": "upfiperiod_000968", "title": "Cinema - No Escape in the City of Angels."}
+next: {"id": "upfiperiod_000968", "title": "Cinema. No Escape in the City of Angels."}
 citations: {"chicago": "Steve Biodrowski, “<em>Jack</em>,” <em>Cinefantastique</em> 28, no. 6 (Dec 1996): 49–55.", "mla": "Biodrowski, Steve. “<em>Jack</em>.” <em>Cinefantastique</em>, vol. 28, no. 6, Dec 1996, pp. 49–55.", "apa": "Biodrowski, S. (1996, Dec). Jack. <em>Cinefantastique</em>, <em>28</em>(6), 49–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

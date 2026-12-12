@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial notes - Peter Newbrook brought our attention."
-title_html: "Editorial notes - Peter Newbrook brought our attention."
+title: "Editorial notes. Peter Newbrook brought our attention."
+title_html: "Editorial notes. Peter Newbrook brought our attention."
 permalink: "/articles/upfiperiod_014712.html"
 objectid: "upfiperiod_014712"
 article_identifier: "UPFI-TCC-PER-00178.007"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 7
 issue_total: 36
-nearby: [{"id": "upfiperiod_014709", "title": "Editorial notes - Say no to mondo video.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014710", "title": "Editorial notes - How to Find TPV and TAS.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014711", "title": "Editorial notes -  Errata.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014712", "title": "Editorial notes - Peter Newbrook brought our attention.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014713", "title": "Editorial notes - In Issue 22, in the review of the Vidikron Crystal One Projector.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014714", "title": "Film journal - 25 years ago... the wild bunch an appreciation update.", "pages": "pp. 24-42 (19 p)", "here": false}, {"id": "upfiperiod_014715", "title": "Film journal - The various versions of the wild bunch.", "pages": "pp. 44-58 (15 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014709", "title": "Editorial notes. Say no to mondo video.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014710", "title": "Editorial notes. How to Find TPV and TAS.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014711", "title": "Editorial notes -  Errata.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014712", "title": "Editorial notes. Peter Newbrook brought our attention.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014713", "title": "Editorial notes. In Issue 22, in the review of the Vidikron Crystal One Projector.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014714", "title": "Film journal. 25 years ago... the wild bunch an appreciation update.", "pages": "pp. 24-42 (19 p)", "here": false}, {"id": "upfiperiod_014715", "title": "Film journal. The various versions of the wild bunch.", "pages": "pp. 44-58 (15 p)", "here": false}]
 prev: {"id": "upfiperiod_014711", "title": "Editorial notes -  Errata."}
-next: {"id": "upfiperiod_014713", "title": "Editorial notes - In Issue 22, in the review of the Vidikron Crystal One Projector."}
-citations: {"chicago": "Roy Frumkes, “Editorial notes - Peter Newbrook brought our attention,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 7.", "mla": "Frumkes, Roy. “Editorial notes - Peter Newbrook brought our attention.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, p. 7.", "apa": "Frumkes, R. (1994, Oct). Editorial notes - Peter Newbrook brought our attention. <em>The Perfect Vision</em>, <em>6</em>(23), 7."}
+next: {"id": "upfiperiod_014713", "title": "Editorial notes. In Issue 22, in the review of the Vidikron Crystal One Projector."}
+citations: {"chicago": "Roy Frumkes, “Editorial notes. Peter Newbrook brought our attention,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 7.", "mla": "Frumkes, Roy. “Editorial notes. Peter Newbrook brought our attention.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, p. 7.", "apa": "Frumkes, R. (1994, Oct). Editorial notes. Peter Newbrook brought our attention. <em>The Perfect Vision</em>, <em>6</em>(23), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

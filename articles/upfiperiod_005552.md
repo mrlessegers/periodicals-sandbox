@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The Phantom Empire."
-title_html: "Books - The Phantom Empire."
+title: "Books. The Phantom Empire."
+title_html: "Books. The Phantom Empire."
 permalink: "/articles/upfiperiod_005552.html"
 objectid: "upfiperiod_005552"
 article_identifier: "UPFI-TCC-PER-00098.030"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 30
 issue_total: 147
-nearby: [{"id": "upfiperiod_005549", "title": "Books - Hollywood Cinema.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005550", "title": "Books - Placing Movies: The Practice of Film Criticism.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005551", "title": "Books - Post-Franco, Postmodern: The Films of Pedro Almodovar.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005552", "title": "Books - The Phantom Empire.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_005553", "title": "Books - Robert Altman: Hollywood Survivor.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005554", "title": "Books - Value Export: Fragments of the Imagination.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005555", "title": "Books - Censorship and the Permissive Society: British Cinema & Theater, 1955-1965. ", "pages": "p. 34 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005551", "title": "Books - Post-Franco, Postmodern: The Films of Pedro Almodovar."}
-next: {"id": "upfiperiod_005553", "title": "Books - Robert Altman: Hollywood Survivor."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - The Phantom Empire,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 33.", "mla": "Christie, Ian, et al. “Books - The Phantom Empire.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 33.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - The Phantom Empire. <em>Sight and Sound</em>, <em>5</em>(8), 33."}
+nearby: [{"id": "upfiperiod_005549", "title": "Books. Hollywood Cinema.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005550", "title": "Books. Placing Movies: The Practice of Film Criticism.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005551", "title": "Books. Post-Franco, Postmodern: The Films of Pedro Almodovar.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005552", "title": "Books. The Phantom Empire.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_005553", "title": "Books. Robert Altman: Hollywood Survivor.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005554", "title": "Books. Value Export: Fragments of the Imagination.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_005555", "title": "Books. Censorship and the Permissive Society: British Cinema & Theater, 1955-1965. ", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005551", "title": "Books. Post-Franco, Postmodern: The Films of Pedro Almodovar."}
+next: {"id": "upfiperiod_005553", "title": "Books. Robert Altman: Hollywood Survivor."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. The Phantom Empire,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 33.", "mla": "Christie, Ian, et al. “Books. The Phantom Empire.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 33.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. The Phantom Empire. <em>Sight and Sound</em>, <em>5</em>(8), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

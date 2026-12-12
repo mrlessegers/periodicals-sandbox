@@ -26,9 +26,9 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 100
-nearby: [{"id": "upfiperiod_006861", "title": "Obituary - Buñuel's eyes.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_006862", "title": "The business - case for Superman... Cannes cutouts... Gilliam's 'fear and loathing'...", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006863", "title": "Seoul documentary notes - market Stalinism.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006864", "title": "Infinite city.", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_006861", "title": "Obituary - Buñuel's eyes.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_006862", "title": "The business. case for Superman... Cannes cutouts... Gilliam's 'fear and loathing'...", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006863", "title": "Seoul documentary notes - market Stalinism.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006864", "title": "Infinite city.", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_006862", "title": "The business - case for Superman... Cannes cutouts... Gilliam's 'fear and loathing'..."}
+next: {"id": "upfiperiod_006862", "title": "The business. case for Superman... Cannes cutouts... Gilliam's 'fear and loathing'..."}
 citations: {"chicago": "Nick James, “Obituary - Buñuel's eyes,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 3.", "mla": "James, Nick. “Obituary - Buñuel's eyes.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 3.", "apa": "James, N. (1997, June). Obituary - Buñuel's eyes. <em>Sight and Sound</em>, <em>7</em>(6), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

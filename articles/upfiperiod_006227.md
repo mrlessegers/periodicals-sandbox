@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Retail Premiere - Ugly, Dirty and Bad (Brutti, sporchi e cattivi)."
-title_html: "Retail Premiere - <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>."
+title: "Retail Premiere. Ugly, Dirty and Bad (Brutti, sporchi e cattivi)."
+title_html: "Retail Premiere. <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>."
 permalink: "/articles/upfiperiod_006227.html"
 objectid: "upfiperiod_006227"
 article_identifier: "UPFI-TCC-PER-00103.102"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 102
 issue_total: 103
-nearby: [{"id": "upfiperiod_006224", "title": "Retail Premiere - <em>Expect No Mercy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006225", "title": "Retail Premiere - <em>Stagefright</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006226", "title": "Retail Premiere - <em>Time to Kill (Tempo di uccidere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006227", "title": "Retail Premiere - <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006228", "title": "End Notes.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006226", "title": "Retail Premiere - <em>Time to Kill (Tempo di uccidere)</em>."}
+nearby: [{"id": "upfiperiod_006224", "title": "Retail Premiere. <em>Expect No Mercy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006225", "title": "Retail Premiere. <em>Stagefright</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006226", "title": "Retail Premiere. <em>Time to Kill (Tempo di uccidere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006227", "title": "Retail Premiere. <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006228", "title": "End Notes.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006226", "title": "Retail Premiere. <em>Time to Kill (Tempo di uccidere)</em>."}
 next: {"id": "upfiperiod_006228", "title": "End Notes."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail Premiere - <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail Premiere - <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 62.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail Premiere - Ugly, Dirty and Bad (Brutti, sporchi e cattivi). <em>Sight and Sound</em>, <em>6</em>(3), 62."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail Premiere. <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail Premiere. <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 62.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail Premiere. Ugly, Dirty and Bad (Brutti, sporchi e cattivi). <em>Sight and Sound</em>, <em>6</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

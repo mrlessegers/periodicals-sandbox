@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Venice."
-title_html: "Festivals - Venice."
+title: "Festivals. Venice."
+title_html: "Festivals. Venice."
 permalink: "/articles/upfiperiod_001845.html"
 objectid: "upfiperiod_001845"
 article_identifier: "UPFI-TCC-PER-00042.019"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 19
 issue_total: 25
-nearby: [{"id": "upfiperiod_001842", "title": "Festivals - Montreal.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_001843", "title": "Festivals - Telluride.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_001844", "title": "Festivals - Toronto.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001845", "title": "Festivals - Venice.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_001846", "title": "Hawaii International Film Festival Salutes Zhang Yimou.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001847", "title": "Zhang Yimou, Master of Film Language.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_001848", "title": "Calm in the Eye of the Storm.", "pages": "pp. 50-52 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_001844", "title": "Festivals - Toronto."}
+nearby: [{"id": "upfiperiod_001842", "title": "Festivals. Montreal.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_001843", "title": "Festivals. Telluride.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_001844", "title": "Festivals. Toronto.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001845", "title": "Festivals. Venice.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_001846", "title": "Hawaii International Film Festival Salutes Zhang Yimou.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001847", "title": "Zhang Yimou, Master of Film Language.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_001848", "title": "Calm in the Eye of the Storm.", "pages": "pp. 50-52 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_001844", "title": "Festivals. Toronto."}
 next: {"id": "upfiperiod_001846", "title": "Hawaii International Film Festival Salutes Zhang Yimou."}
-citations: {"chicago": "Marcel Martin, “Festivals - Venice,” <em>Cinemaya: The Asian Film Quarterly</em> 30, no. 1 (Autumn 1995): 44.", "mla": "Martin, Marcel. “Festivals - Venice.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 30, no. 1, Autumn 1995, p. 44.", "apa": "Martin, M. (1995, Autumn). Festivals - Venice. <em>Cinemaya: The Asian Film Quarterly</em>, <em>30</em>(1), 44."}
+citations: {"chicago": "Marcel Martin, “Festivals. Venice,” <em>Cinemaya: The Asian Film Quarterly</em> 30, no. 1 (Autumn 1995): 44.", "mla": "Martin, Marcel. “Festivals. Venice.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 30, no. 1, Autumn 1995, p. 44.", "apa": "Martin, M. (1995, Autumn). Festivals. Venice. <em>Cinemaya: The Asian Film Quarterly</em>, <em>30</em>(1), 44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

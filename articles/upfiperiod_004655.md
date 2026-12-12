@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Falling Down."
-title_html: "Video - <em>Falling Down</em>."
+title: "Video. Falling Down."
+title_html: "Video. <em>Falling Down</em>."
 permalink: "/articles/upfiperiod_004655.html"
 objectid: "upfiperiod_004655"
 article_identifier: "UPFI-TCC-PER-00089.084"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 84
 issue_total: 112
-nearby: [{"id": "upfiperiod_004652", "title": "Video - <em>Dead Reckoning</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004653", "title": "Video - <em>Dunkirk</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004654", "title": "Video - <em>Effi Briest (Fontane Effi Briest)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004655", "title": "Video - <em>Falling Down</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004656", "title": "Video - <em>Le Feu follet</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004657", "title": "Video - <em>A Flame in My Heart (Une Flame dans mon coeur)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004658", "title": "Video - <em>Folks!</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004654", "title": "Video - <em>Effi Briest (Fontane Effi Briest)</em>."}
-next: {"id": "upfiperiod_004656", "title": "Video - <em>Le Feu follet</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Falling Down</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Falling Down</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Falling Down. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
+nearby: [{"id": "upfiperiod_004652", "title": "Video. <em>Dead Reckoning</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004653", "title": "Video. <em>Dunkirk</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004654", "title": "Video. <em>Effi Briest (Fontane Effi Briest)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004655", "title": "Video. <em>Falling Down</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004656", "title": "Video. <em>Le Feu follet</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004657", "title": "Video. <em>A Flame in My Heart (Une Flame dans mon coeur)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004658", "title": "Video. <em>Folks!</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004654", "title": "Video. <em>Effi Briest (Fontane Effi Briest)</em>."}
+next: {"id": "upfiperiod_004656", "title": "Video. <em>Le Feu follet</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Falling Down</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Falling Down</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Falling Down. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

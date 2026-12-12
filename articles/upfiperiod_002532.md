@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - A Special Focus on the DVD."
-title_html: "Editorial - A Special Focus on the DVD."
+title: "Editorial. A Special Focus on the DVD."
+title_html: "Editorial. A Special Focus on the DVD."
 permalink: "/articles/upfiperiod_002532.html"
 objectid: "upfiperiod_002532"
 article_identifier: "UPFI-TCC-PER-00065.001"
@@ -26,10 +26,10 @@ issue_year: "2010"
 link_external: ""
 position: 1
 issue_total: 35
-nearby: [{"id": "upfiperiod_002532", "title": "Editorial - A Special Focus on the DVD.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002533", "title": "An Auteur in Spite of Himself: An Interview with Alain Resnais.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_002534", "title": "A Death in the Family: An Interview with Mia Hansen-Love.", "pages": "pp. 10-14 (5 p)", "here": false}, {"id": "upfiperiod_002535", "title": "DVDs: A New form of Collective Cinephilia.", "pages": "pp. 15-16 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002532", "title": "Editorial. A Special Focus on the DVD.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002533", "title": "An Auteur in Spite of Himself: An Interview with Alain Resnais.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_002534", "title": "A Death in the Family: An Interview with Mia Hansen-Love.", "pages": "pp. 10-14 (5 p)", "here": false}, {"id": "upfiperiod_002535", "title": "DVDs: A New form of Collective Cinephilia.", "pages": "pp. 15-16 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_002533", "title": "An Auteur in Spite of Himself: An Interview with Alain Resnais."}
-citations: {"chicago": "The Editors, “Editorial - A Special Focus on the DVD,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 1.", "mla": "The Editors. “Editorial - A Special Focus on the DVD.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 1.", "apa": "The Editors (2010, Summer). Editorial - A Special Focus on the DVD. <em>Cineaste</em>, <em>35</em>(3), 1."}
+citations: {"chicago": "The Editors, “Editorial. A Special Focus on the DVD,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 1.", "mla": "The Editors. “Editorial. A Special Focus on the DVD.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 1.", "apa": "The Editors (2010, Summer). Editorial. A Special Focus on the DVD. <em>Cineaste</em>, <em>35</em>(3), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

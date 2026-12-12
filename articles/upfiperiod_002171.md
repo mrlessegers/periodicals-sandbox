@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Moscow."
-title_html: "Festivals - Moscow."
+title: "Festivals. Moscow."
+title_html: "Festivals. Moscow."
 permalink: "/articles/upfiperiod_002171.html"
 objectid: "upfiperiod_002171"
 article_identifier: "UPFI-TCC-PER-00052.025"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 25
 issue_total: 34
-nearby: [{"id": "upfiperiod_002168", "title": "Festivals - La Rochelle.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_002169", "title": "Festivals - Locarno.", "pages": "pp. 51-53 (2 p)", "here": false}, {"id": "upfiperiod_002170", "title": "Festivals - Montreal.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002171", "title": "Festivals - Moscow.", "pages": "pp. 55-57 (3 p)", "here": true}, {"id": "upfiperiod_002172", "title": "Festivals - Singapore.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002173", "title": "Awards.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002174", "title": "Forthcoming Festivals.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002170", "title": "Festivals - Montreal."}
-next: {"id": "upfiperiod_002172", "title": "Festivals - Singapore."}
-citations: {"chicago": "Ron Holloway, “Festivals - Moscow,” <em>Cinemaya: The Asian Film Quarterly</em> 53, no. 1 (Autumn 2001): 55–57.", "mla": "Holloway, Ron. “Festivals - Moscow.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 53, no. 1, Autumn 2001, pp. 55–57.", "apa": "Holloway, R. (2001, Autumn). Festivals - Moscow. <em>Cinemaya: The Asian Film Quarterly</em>, <em>53</em>(1), 55–57."}
+nearby: [{"id": "upfiperiod_002168", "title": "Festivals. La Rochelle.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_002169", "title": "Festivals. Locarno.", "pages": "pp. 51-53 (2 p)", "here": false}, {"id": "upfiperiod_002170", "title": "Festivals. Montreal.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002171", "title": "Festivals. Moscow.", "pages": "pp. 55-57 (3 p)", "here": true}, {"id": "upfiperiod_002172", "title": "Festivals. Singapore.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002173", "title": "Awards.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002174", "title": "Forthcoming Festivals.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002170", "title": "Festivals. Montreal."}
+next: {"id": "upfiperiod_002172", "title": "Festivals. Singapore."}
+citations: {"chicago": "Ron Holloway, “Festivals. Moscow,” <em>Cinemaya: The Asian Film Quarterly</em> 53, no. 1 (Autumn 2001): 55–57.", "mla": "Holloway, Ron. “Festivals. Moscow.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 53, no. 1, Autumn 2001, pp. 55–57.", "apa": "Holloway, R. (2001, Autumn). Festivals. Moscow. <em>Cinemaya: The Asian Film Quarterly</em>, <em>53</em>(1), 55–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

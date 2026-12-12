@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - Luis Buñuel / El Elermitaño errante."
-title_html: "Book Reviews - Luis Buñuel / El Elermitaño errante."
+title: "Book Reviews. Luis Buñuel / El Elermitaño errante."
+title_html: "Book Reviews. Luis Buñuel / El Elermitaño errante."
 permalink: "/articles/upfiperiod_002642.html"
 objectid: "upfiperiod_002642"
 article_identifier: "UPFI-TCC-PER-00067.040"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 40
 issue_total: 50
-nearby: [{"id": "upfiperiod_002639", "title": "Staff Recommendations - Deep End.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002640", "title": "Staff Recommendations - Father.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002641", "title": "Staff Recommendations - Secret Sunshine.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002642", "title": "Book Reviews - Luis Buñuel / El Elermitaño errante.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_002643", "title": "Book Reviews - Israeli Cinema: East/West and the Politics of Representation / Israeli Cinema: Identities in Motion.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_002644", "title": "Book Reviews - When Movies Mattered: Reviews from a Transformative Decade.", "pages": "pp. 72-74 (3 p)", "here": false}, {"id": "upfiperiod_002645", "title": "Book Reviews - An Army of Phantoms: American Movies and the Making of the Cold War.", "pages": "pp. 74-76 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002641", "title": "Staff Recommendations - Secret Sunshine."}
-next: {"id": "upfiperiod_002643", "title": "Book Reviews - Israeli Cinema: East/West and the Politics of Representation / Israeli Cinema: Identities in Motion."}
-citations: {"chicago": "Julie Jones, “Book Reviews - Luis Buñuel / El Elermitaño errante,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 69–70.", "mla": "Jones, Julie. “Book Reviews - Luis Buñuel / El Elermitaño errante.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 69–70.", "apa": "Jones, J. (2011, Winter). Book Reviews - Luis Buñuel / El Elermitaño errante. <em>Cineaste</em>, <em>37</em>(1), 69–70."}
+nearby: [{"id": "upfiperiod_002639", "title": "Staff Recommendations. Deep End.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002640", "title": "Staff Recommendations. Father.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002641", "title": "Staff Recommendations. Secret Sunshine.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002642", "title": "Book Reviews. Luis Buñuel / El Elermitaño errante.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_002643", "title": "Book Reviews. Israeli Cinema: East/West and the Politics of Representation / Israeli Cinema: Identities in Motion.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_002644", "title": "Book Reviews. When Movies Mattered: Reviews from a Transformative Decade.", "pages": "pp. 72-74 (3 p)", "here": false}, {"id": "upfiperiod_002645", "title": "Book Reviews. An Army of Phantoms: American Movies and the Making of the Cold War.", "pages": "pp. 74-76 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002641", "title": "Staff Recommendations. Secret Sunshine."}
+next: {"id": "upfiperiod_002643", "title": "Book Reviews. Israeli Cinema: East/West and the Politics of Representation / Israeli Cinema: Identities in Motion."}
+citations: {"chicago": "Julie Jones, “Book Reviews. Luis Buñuel / El Elermitaño errante,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 69–70.", "mla": "Jones, Julie. “Book Reviews. Luis Buñuel / El Elermitaño errante.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 69–70.", "apa": "Jones, J. (2011, Winter). Book Reviews. Luis Buñuel / El Elermitaño errante. <em>Cineaste</em>, <em>37</em>(1), 69–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

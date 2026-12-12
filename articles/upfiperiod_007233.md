@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Normal life."
-title_html: "Video - Normal life."
+title: "Video. Normal life."
+title_html: "Video. Normal life."
 permalink: "/articles/upfiperiod_007233.html"
 objectid: "upfiperiod_007233"
 article_identifier: "UPFI-TCC-PER-00112.055"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 55
 issue_total: 90
-nearby: [{"id": "upfiperiod_007230", "title": "Video - The frighteners.", "pages": "", "here": false}, {"id": "upfiperiod_007231", "title": "Video - Home for the holidays.", "pages": "", "here": false}, {"id": "upfiperiod_007232", "title": "Video - The mirror has two faces.", "pages": "", "here": false}, {"id": "upfiperiod_007233", "title": "Video - Normal life.", "pages": "", "here": true}, {"id": "upfiperiod_007234", "title": "Video - Ransom.", "pages": "", "here": false}, {"id": "upfiperiod_007235", "title": "Video - Twin town.", "pages": "", "here": false}, {"id": "upfiperiod_007236", "title": "Video - Walking and talking.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007232", "title": "Video - The mirror has two faces."}
-next: {"id": "upfiperiod_007234", "title": "Video - Ransom."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Normal life,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Normal life.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Normal life. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007230", "title": "Video. The frighteners.", "pages": "", "here": false}, {"id": "upfiperiod_007231", "title": "Video. Home for the holidays.", "pages": "", "here": false}, {"id": "upfiperiod_007232", "title": "Video. The mirror has two faces.", "pages": "", "here": false}, {"id": "upfiperiod_007233", "title": "Video. Normal life.", "pages": "", "here": true}, {"id": "upfiperiod_007234", "title": "Video. Ransom.", "pages": "", "here": false}, {"id": "upfiperiod_007235", "title": "Video. Twin town.", "pages": "", "here": false}, {"id": "upfiperiod_007236", "title": "Video. Walking and talking.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007232", "title": "Video. The mirror has two faces."}
+next: {"id": "upfiperiod_007234", "title": "Video. Ransom."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Normal life,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Normal life.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Normal life. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

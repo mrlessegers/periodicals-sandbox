@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Trois Couleurs: Blanc (Three Colours: White)."
-title_html: "Reviews - <em>Trois Couleurs: Blanc (Three Colours: White)</em>."
+title: "Reviews. Trois Couleurs: Blanc (Three Colours: White)."
+title_html: "Reviews. <em>Trois Couleurs: Blanc (Three Colours: White)</em>."
 permalink: "/articles/upfiperiod_004486.html"
 objectid: "upfiperiod_004486"
 article_identifier: "UPFI-TCC-PER-00088.040"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 40
 issue_total: 124
-nearby: [{"id": "upfiperiod_004483", "title": "Reviews - <em>Serial Mom</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_004484", "title": "Reviews - <em>Svart Lucia (The Premonition)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_004485", "title": "Reviews - <em>That Night</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004486", "title": "Reviews - <em>Trois Couleurs: Blanc (Three Colours: White)</em>.", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_004487", "title": "Reviews - <em>Henri</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004488", "title": "Reviews - <em>Men of the Month</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_004489", "title": "Reviews - <em>Zinky Boys Go Underground</em>.", "pages": "p. 65 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004485", "title": "Reviews - <em>That Night</em>."}
-next: {"id": "upfiperiod_004487", "title": "Reviews - <em>Henri</em>."}
-citations: {"chicago": "Philip Strick, “Reviews - <em>Trois Couleurs: Blanc (Three Colours: White)</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 63–64.", "mla": "Strick, Philip. “Reviews - <em>Trois Couleurs: Blanc (Three Colours: White)</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, pp. 63–64.", "apa": "Strick, P. (1994, June). Reviews - Trois Couleurs: Blanc (Three Colours: White). <em>Sight and Sound</em>, <em>4</em>(6), 63–64."}
+nearby: [{"id": "upfiperiod_004483", "title": "Reviews. <em>Serial Mom</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_004484", "title": "Reviews. <em>Svart Lucia (The Premonition)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_004485", "title": "Reviews. <em>That Night</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004486", "title": "Reviews. <em>Trois Couleurs: Blanc (Three Colours: White)</em>.", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_004487", "title": "Reviews. <em>Henri</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004488", "title": "Reviews. <em>Men of the Month</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_004489", "title": "Reviews. <em>Zinky Boys Go Underground</em>.", "pages": "p. 65 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004485", "title": "Reviews. <em>That Night</em>."}
+next: {"id": "upfiperiod_004487", "title": "Reviews. <em>Henri</em>."}
+citations: {"chicago": "Philip Strick, “Reviews. <em>Trois Couleurs: Blanc (Three Colours: White)</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 63–64.", "mla": "Strick, Philip. “Reviews. <em>Trois Couleurs: Blanc (Three Colours: White)</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, pp. 63–64.", "apa": "Strick, P. (1994, June). Reviews. Trois Couleurs: Blanc (Three Colours: White). <em>Sight and Sound</em>, <em>4</em>(6), 63–64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

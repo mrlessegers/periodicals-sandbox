@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Exception to the Rule."
-title_html: "Video - Exception to the Rule."
+title: "Video. Exception to the Rule."
+title_html: "Video. Exception to the Rule."
 permalink: "/articles/upfiperiod_007238.html"
 objectid: "upfiperiod_007238"
 article_identifier: "UPFI-TCC-PER-00112.060"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 60
 issue_total: 90
-nearby: [{"id": "upfiperiod_007235", "title": "Video - Twin town.", "pages": "", "here": false}, {"id": "upfiperiod_007236", "title": "Video - Walking and talking.", "pages": "", "here": false}, {"id": "upfiperiod_007237", "title": "Video - Bogus.", "pages": "", "here": false}, {"id": "upfiperiod_007238", "title": "Video - Exception to the Rule.", "pages": "", "here": true}, {"id": "upfiperiod_007239", "title": "Video - A kid in King Arthur's court.", "pages": "", "here": false}, {"id": "upfiperiod_007240", "title": "Video - Power of attorney.", "pages": "", "here": false}, {"id": "upfiperiod_007241", "title": "Video - To Gillian on her 37th birthday.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007237", "title": "Video - Bogus."}
-next: {"id": "upfiperiod_007239", "title": "Video - A kid in King Arthur's court."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Exception to the Rule,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Exception to the Rule.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Exception to the Rule. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007235", "title": "Video. Twin town.", "pages": "", "here": false}, {"id": "upfiperiod_007236", "title": "Video. Walking and talking.", "pages": "", "here": false}, {"id": "upfiperiod_007237", "title": "Video. Bogus.", "pages": "", "here": false}, {"id": "upfiperiod_007238", "title": "Video. Exception to the Rule.", "pages": "", "here": true}, {"id": "upfiperiod_007239", "title": "Video. A kid in King Arthur's court.", "pages": "", "here": false}, {"id": "upfiperiod_007240", "title": "Video. Power of attorney.", "pages": "", "here": false}, {"id": "upfiperiod_007241", "title": "Video. To Gillian on her 37th birthday.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007237", "title": "Video. Bogus."}
+next: {"id": "upfiperiod_007239", "title": "Video. A kid in King Arthur's court."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Exception to the Rule,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Exception to the Rule.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Exception to the Rule. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

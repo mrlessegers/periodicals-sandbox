@@ -26,9 +26,9 @@ issue_year: "1993"
 link_external: ""
 position: 74
 issue_total: 158
-nearby: [{"id": "upfiperiod_003746", "title": "Video - <em>Body Language</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003747", "title": "Video - <em>The Broken Cord</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003748", "title": "Video - <em>Buford's Beach Bunnies</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003749", "title": "A cutting part.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003750", "title": "Video - <em>Comrades of Summer</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003751", "title": "Video - <em>Crazy in Love</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003752", "title": "Video - <em>Da Vinci's War</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003748", "title": "Video - <em>Buford's Beach Bunnies</em>."}
-next: {"id": "upfiperiod_003750", "title": "Video - <em>Comrades of Summer</em>."}
+nearby: [{"id": "upfiperiod_003746", "title": "Video. <em>Body Language</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003747", "title": "Video. <em>The Broken Cord</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003748", "title": "Video. <em>Buford's Beach Bunnies</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003749", "title": "A cutting part.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003750", "title": "Video. <em>Comrades of Summer</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003751", "title": "Video. <em>Crazy in Love</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003752", "title": "Video. <em>Da Vinci's War</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003748", "title": "Video. <em>Buford's Beach Bunnies</em>."}
+next: {"id": "upfiperiod_003750", "title": "Video. <em>Comrades of Summer</em>."}
 citations: {"chicago": "Brad Stevens, “A cutting part,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 67.", "mla": "Stevens, Brad. “A cutting part.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 67.", "apa": "Stevens, B. (1993, Apr). A cutting part. <em>Sight and Sound</em>, <em>3</em>(4), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

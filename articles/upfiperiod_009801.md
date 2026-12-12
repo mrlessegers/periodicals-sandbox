@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Closing shots - Film Society of Lincoln Center Special Events."
-title_html: "Closing shots - Film Society of Lincoln Center Special Events."
+title: "Closing shots. Film Society of Lincoln Center Special Events."
+title_html: "Closing shots. Film Society of Lincoln Center Special Events."
 permalink: "/articles/upfiperiod_009801.html"
 objectid: "upfiperiod_009801"
 article_identifier: "UPFI-TCC-PER-00146.065"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 65
 issue_total: 65
-nearby: [{"id": "upfiperiod_009798", "title": "Readings - In brief - Words into Images: Screenwriters on the Studio System. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009799", "title": "Readings - In brief - Discovering Orson Welles. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009800", "title": "Readings - In brief - The Cinematic. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009801", "title": "Closing shots - Film Society of Lincoln Center Special Events.", "pages": "p. 80 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_009800", "title": "Readings - In brief - The Cinematic. "}
+nearby: [{"id": "upfiperiod_009798", "title": "Readings. In brief - Words into Images: Screenwriters on the Studio System.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009799", "title": "Readings. In brief - Discovering Orson Welles.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009800", "title": "Readings. In brief - The Cinematic.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009801", "title": "Closing shots. Film Society of Lincoln Center Special Events.", "pages": "p. 80 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_009800", "title": "Readings. In brief - The Cinematic."}
 next: null
-citations: {"chicago": "Godlis, C.J. Contino, Dave Alloca and Stephanie Berger, “Closing shots - Film Society of Lincoln Center Special Events,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 80.", "mla": "Godlis, et al. “Closing shots - Film Society of Lincoln Center Special Events.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 80.", "apa": "Godlis, Contino, C., Alloca, D., & Berger, S. (2007, July-Aug). Closing shots - Film Society of Lincoln Center Special Events. <em>Film Comment</em>, <em>43</em>(4), 80."}
+citations: {"chicago": "Godlis, C.J. Contino, Dave Alloca and Stephanie Berger, “Closing shots. Film Society of Lincoln Center Special Events,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 80.", "mla": "Godlis, et al. “Closing shots. Film Society of Lincoln Center Special Events.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 80.", "apa": "Godlis, Contino, C., Alloca, D., & Berger, S. (2007, July-Aug). Closing shots. Film Society of Lincoln Center Special Events. <em>Film Comment</em>, <em>43</em>(4), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

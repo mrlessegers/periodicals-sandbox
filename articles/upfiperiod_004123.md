@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Desperate Remedies."
-title_html: "Reviews - <em>Desperate Remedies</em>."
+title: "Reviews. Desperate Remedies."
+title_html: "Reviews. <em>Desperate Remedies</em>."
 permalink: "/articles/upfiperiod_004123.html"
 objectid: "upfiperiod_004123"
 article_identifier: "UPFI-TCC-PER-00085.021"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 21
 issue_total: 104
-nearby: [{"id": "upfiperiod_004120", "title": "Reviews - <em>Calendar</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004121", "title": "Reviews - <em>Carlito's Way</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004122", "title": "Reviews - <em>Decadence</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_004123", "title": "Reviews - <em>Desperate Remedies</em>.", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_004124", "title": "Reviews - <em>The Hour of the Pig</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_004125", "title": "Reviews - <em>Jack Be Nimble</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_004126", "title": "Reviews - <em>Lan Fengzheng (The Blue Kite)</em>.", "pages": "p. 55 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004122", "title": "Reviews - <em>Decadence</em>."}
-next: {"id": "upfiperiod_004124", "title": "Reviews - <em>The Hour of the Pig</em>."}
-citations: {"chicago": "Claire Monk, “Reviews - <em>Desperate Remedies</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 52.", "mla": "Monk, Claire. “Reviews - <em>Desperate Remedies</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 52.", "apa": "Monk, C. (1994, Feb). Reviews - Desperate Remedies. <em>Sight and Sound</em>, <em>4</em>(2), 52."}
+nearby: [{"id": "upfiperiod_004120", "title": "Reviews. <em>Calendar</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004121", "title": "Reviews. <em>Carlito's Way</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004122", "title": "Reviews. <em>Decadence</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_004123", "title": "Reviews. <em>Desperate Remedies</em>.", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_004124", "title": "Reviews. <em>The Hour of the Pig</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_004125", "title": "Reviews. <em>Jack Be Nimble</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_004126", "title": "Reviews. <em>Lan Fengzheng (The Blue Kite)</em>.", "pages": "p. 55 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004122", "title": "Reviews. <em>Decadence</em>."}
+next: {"id": "upfiperiod_004124", "title": "Reviews. <em>The Hour of the Pig</em>."}
+citations: {"chicago": "Claire Monk, “Reviews. <em>Desperate Remedies</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 52.", "mla": "Monk, Claire. “Reviews. <em>Desperate Remedies</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 52.", "apa": "Monk, C. (1994, Feb). Reviews. Desperate Remedies. <em>Sight and Sound</em>, <em>4</em>(2), 52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

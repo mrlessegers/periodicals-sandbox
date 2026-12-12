@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - No way home."
-title_html: "Video - No way home."
+title: "Video. No way home."
+title_html: "Video. No way home."
 permalink: "/articles/upfiperiod_007551.html"
 objectid: "upfiperiod_007551"
 article_identifier: "UPFI-TCC-PER-00115.053"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 53
 issue_total: 88
-nearby: [{"id": "upfiperiod_007548", "title": "Video - Liar liar.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007549", "title": "Video - Moll Flanders.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007550", "title": "Video - Never talk to strangers.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007551", "title": "Video - No way home.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007552", "title": "Video - Scream.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007553", "title": "Video - Stephen King's thinner.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007554", "title": "Video - Bulletproof.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007550", "title": "Video - Never talk to strangers."}
-next: {"id": "upfiperiod_007552", "title": "Video - Scream."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - No way home,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - No way home.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - No way home. <em>Sight and Sound</em>, <em>7</em>(12), 60."}
+nearby: [{"id": "upfiperiod_007548", "title": "Video. Liar liar.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007549", "title": "Video. Moll Flanders.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007550", "title": "Video. Never talk to strangers.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007551", "title": "Video. No way home.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007552", "title": "Video. Scream.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007553", "title": "Video. Stephen King's thinner.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007554", "title": "Video. Bulletproof.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007550", "title": "Video. Never talk to strangers."}
+next: {"id": "upfiperiod_007552", "title": "Video. Scream."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. No way home,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. No way home.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. No way home. <em>Sight and Sound</em>, <em>7</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

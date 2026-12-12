@@ -26,8 +26,8 @@ issue_year: "1995"
 link_external: ""
 position: 20
 issue_total: 20
-nearby: [{"id": "upfiperiod_009231", "title": "The Joyous Pessimism of Barbet Schroeder.", "pages": "pp. 64-75 (12 p)", "here": false}, {"id": "upfiperiod_009232", "title": "Charley with a y.", "pages": "pp. 76-81 (6 p)", "here": false}, {"id": "upfiperiod_009233", "title": "Books - 'Legend to Leper' - The Kid Stays in the Picture.", "pages": "pp. 82-85 (4 p)", "here": false}, {"id": "upfiperiod_009234", "title": "Handheld Heaven, Agitprop Purgatory. ", "pages": "pp. 87-88 (2 p)", "here": true}]
-prev: {"id": "upfiperiod_009233", "title": "Books - 'Legend to Leper' - The Kid Stays in the Picture."}
+nearby: [{"id": "upfiperiod_009231", "title": "The Joyous Pessimism of Barbet Schroeder.", "pages": "pp. 64-75 (12 p)", "here": false}, {"id": "upfiperiod_009232", "title": "Charley with a y.", "pages": "pp. 76-81 (6 p)", "here": false}, {"id": "upfiperiod_009233", "title": "Books. 'Legend to Leper' - The Kid Stays in the Picture.", "pages": "pp. 82-85 (4 p)", "here": false}, {"id": "upfiperiod_009234", "title": "Handheld Heaven, Agitprop Purgatory. ", "pages": "pp. 87-88 (2 p)", "here": true}]
+prev: {"id": "upfiperiod_009233", "title": "Books. 'Legend to Leper' - The Kid Stays in the Picture."}
 next: null
 citations: {"chicago": "Dale Thomajan, “Handheld Heaven, Agitprop Purgatory,” <em>Film Comment</em> 31, no. 2 (Mar-Apr 1995): 87–88.", "mla": "Thomajan, Dale. “Handheld Heaven, Agitprop Purgatory.” <em>Film Comment</em>, vol. 31, no. 2, Mar-Apr 1995, pp. 87–88.", "apa": "Thomajan, D. (1995, Mar-Apr). Handheld Heaven, Agitprop Purgatory. <em>Film Comment</em>, <em>31</em>(2), 87–88."}
 location: "Teddy Co Periodical Collection Section"

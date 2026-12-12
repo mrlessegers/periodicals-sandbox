@@ -26,9 +26,9 @@ issue_year: "1996"
 link_external: ""
 position: 2
 issue_total: 46
-nearby: [{"id": "upfiperiod_000889", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_000890", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_000891", "title": "Hollywood Gothic - Use the Force, Lucas.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000892", "title": "Hollywood Gothic - Kevin McCarthy interacts with Sci-Fi CD-Rom.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000893", "title": "Obituaries - Derek Meddings.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000889", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_000890", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_000891", "title": "Hollywood Gothic. Use the Force, Lucas.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000892", "title": "Hollywood Gothic. Kevin McCarthy interacts with Sci-Fi CD-Rom.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000893", "title": "Obituaries. Derek Meddings.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000889", "title": "Editorial."}
-next: {"id": "upfiperiod_000891", "title": "Hollywood Gothic - Use the Force, Lucas."}
+next: {"id": "upfiperiod_000891", "title": "Hollywood Gothic. Use the Force, Lucas."}
 citations: {"chicago": "Jay Stevenson, “Release Schedule,” <em>Cinefantastique</em> 27, no. 6 (Feb 1996): 4.", "mla": "Stevenson, Jay. “Release Schedule.” <em>Cinefantastique</em>, vol. 27, no. 6, Feb 1996, p. 4.", "apa": "Stevenson, J. (1996, Feb). Release Schedule. <em>Cinefantastique</em>, <em>27</em>(6), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - In the heat of the night."
-title_html: "Rushes - In the heat of the night."
+title: "Rushes. In the heat of the night."
+title_html: "Rushes. In the heat of the night."
 permalink: "/articles/upfiperiod_009034.html"
 objectid: "upfiperiod_009034"
 article_identifier: "UPFI-TCC-PER-00130.006"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 6
 issue_total: 89
-nearby: [{"id": "upfiperiod_009031", "title": "Rushes - Animation festivals.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009032", "title": "Rushes - A museum of everyday life: cinephilia and collecting.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009033", "title": "Rushes - London Korean film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009034", "title": "Rushes - In the heat of the night.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_009035", "title": "Rushes - Paris is burning.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009036", "title": "Rushes - Masked and anonymous.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009037", "title": "Rushes - It's all true.", "pages": "p. 13 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009033", "title": "Rushes - London Korean film festival."}
-next: {"id": "upfiperiod_009035", "title": "Rushes - Paris is burning."}
-citations: {"chicago": "“Rushes - In the heat of the night,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 7.", "mla": "“Rushes - In the heat of the night.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 7.", "apa": "(2016, Dec). Rushes - In the heat of the night. <em>Sight and Sound</em>, <em>26</em>(12), 7."}
+nearby: [{"id": "upfiperiod_009031", "title": "Rushes. Animation festivals.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009032", "title": "Rushes. A museum of everyday life: cinephilia and collecting.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009033", "title": "Rushes. London Korean film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009034", "title": "Rushes. In the heat of the night.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_009035", "title": "Rushes. Paris is burning.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009036", "title": "Rushes. Masked and anonymous.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009037", "title": "Rushes. It's all true.", "pages": "p. 13 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009033", "title": "Rushes. London Korean film festival."}
+next: {"id": "upfiperiod_009035", "title": "Rushes. Paris is burning."}
+citations: {"chicago": "“Rushes. In the heat of the night,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 7.", "mla": "“Rushes. In the heat of the night.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 7.", "apa": "(2016, Dec). Rushes. In the heat of the night. <em>Sight and Sound</em>, <em>26</em>(12), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

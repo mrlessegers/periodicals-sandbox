@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Paul Newman: A Celebration."
-title_html: "Books - <em>Paul Newman: A Celebration</em>."
+title: "Books. Paul Newman: A Celebration."
+title_html: "Books. <em>Paul Newman: A Celebration</em>."
 permalink: "/articles/upfiperiod_006781.html"
 objectid: "upfiperiod_006781"
 article_identifier: "UPFI-TCC-PER-00108.055"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 55
 issue_total: 133
-nearby: [{"id": "upfiperiod_006778", "title": "Books - <em>Pix 2</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006779", "title": "Books - <em>The Psychotronic Video Guide</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006780", "title": "Books - <em>The Films of Tom Hanks</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006781", "title": "Books - <em>Paul Newman: A Celebration</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_006782", "title": "Books - <em>Sounds of Movies: Interviews with Creators of Feature Sound Tracks</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006783", "title": "Reviews - <em>Box of Moon Light</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_006784", "title": "Reviews - <em>Cold Comfort Farm</em>.", "pages": "p. 39 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006780", "title": "Books - <em>The Films of Tom Hanks</em>."}
-next: {"id": "upfiperiod_006782", "title": "Books - <em>Sounds of Movies: Interviews with Creators of Feature Sound Tracks</em>."}
-citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books - <em>Paul Newman: A Celebration</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 36.", "mla": "Christie, Ian, et al. “Books - <em>Paul Newman: A Celebration</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 36.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books - Paul Newman: A Celebration. <em>Sight and Sound</em>, <em>7</em>(5), 36."}
+nearby: [{"id": "upfiperiod_006778", "title": "Books. <em>Pix 2</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006779", "title": "Books. <em>The Psychotronic Video Guide</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006780", "title": "Books. <em>The Films of Tom Hanks</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006781", "title": "Books. <em>Paul Newman: A Celebration</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_006782", "title": "Books. <em>Sounds of Movies: Interviews with Creators of Feature Sound Tracks</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006783", "title": "Reviews. <em>Box of Moon Light</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_006784", "title": "Reviews. <em>Cold Comfort Farm</em>.", "pages": "p. 39 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006780", "title": "Books. <em>The Films of Tom Hanks</em>."}
+next: {"id": "upfiperiod_006782", "title": "Books. <em>Sounds of Movies: Interviews with Creators of Feature Sound Tracks</em>."}
+citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books. <em>Paul Newman: A Celebration</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 36.", "mla": "Christie, Ian, et al. “Books. <em>Paul Newman: A Celebration</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 36.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books. Paul Newman: A Celebration. <em>Sight and Sound</em>, <em>7</em>(5), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

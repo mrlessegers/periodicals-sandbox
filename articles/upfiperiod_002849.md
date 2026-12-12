@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - Jean Renoir: A Biography."
-title_html: "Book Reviews - Jean Renoir: A Biography."
+title: "Book Reviews. Jean Renoir: A Biography."
+title_html: "Book Reviews. Jean Renoir: A Biography."
 permalink: "/articles/upfiperiod_002849.html"
 objectid: "upfiperiod_002849"
 article_identifier: "UPFI-TCC-PER-00072.050"
@@ -26,10 +26,10 @@ issue_year: "2017"
 link_external: ""
 position: 50
 issue_total: 61
-nearby: [{"id": "upfiperiod_002846", "title": "Staff Recommendations - The Fortune Cookie.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002847", "title": "Staff Recommendations - Tampopo.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002848", "title": "Staff Recommendations - Women on the Verge of a Nervous Breakdown.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002849", "title": "Book Reviews - Jean Renoir: A Biography.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_002850", "title": "Book Reviews - Hard-Boiled Hollywood: Crime and Punishment in Postwar Los Angeles.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002851", "title": "Book Reviews - We'll Always Have Casablanca: The Life, Legend, and Afterlife of Hollywood's\nMost Beloved Movie.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002852", "title": "Book Reviews - High Noon: The Hollywood Blacklist and the Making of an American Classic.", "pages": "pp. 74-75 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002848", "title": "Staff Recommendations - Women on the Verge of a Nervous Breakdown."}
-next: {"id": "upfiperiod_002850", "title": "Book Reviews - Hard-Boiled Hollywood: Crime and Punishment in Postwar Los Angeles."}
-citations: {"chicago": "Nicholas Macdonald, “Book Reviews - Jean Renoir: A Biography,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 68–69.", "mla": "Macdonald, Nicholas. “Book Reviews - Jean Renoir: A Biography.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 68–69.", "apa": "Macdonald, N. (2017, Fall). Book Reviews - Jean Renoir: A Biography. <em>Cineaste</em>, <em>42</em>(4), 68–69."}
+nearby: [{"id": "upfiperiod_002846", "title": "Staff Recommendations. The Fortune Cookie.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002847", "title": "Staff Recommendations. Tampopo.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002848", "title": "Staff Recommendations. Women on the Verge of a Nervous Breakdown.", "pages": "pp. 67 (1 p)", "here": false}, {"id": "upfiperiod_002849", "title": "Book Reviews. Jean Renoir: A Biography.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_002850", "title": "Book Reviews. Hard-Boiled Hollywood: Crime and Punishment in Postwar Los Angeles.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002851", "title": "Book Reviews. We'll Always Have Casablanca: The Life, Legend, and Afterlife of Hollywood's\nMost Beloved Movie.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002852", "title": "Book Reviews. High Noon: The Hollywood Blacklist and the Making of an American Classic.", "pages": "pp. 74-75 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002848", "title": "Staff Recommendations. Women on the Verge of a Nervous Breakdown."}
+next: {"id": "upfiperiod_002850", "title": "Book Reviews. Hard-Boiled Hollywood: Crime and Punishment in Postwar Los Angeles."}
+citations: {"chicago": "Nicholas Macdonald, “Book Reviews. Jean Renoir: A Biography,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 68–69.", "mla": "Macdonald, Nicholas. “Book Reviews. Jean Renoir: A Biography.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 68–69.", "apa": "Macdonald, N. (2017, Fall). Book Reviews. Jean Renoir: A Biography. <em>Cineaste</em>, <em>42</em>(4), 68–69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

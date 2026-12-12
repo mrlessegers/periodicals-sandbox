@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Homicide."
-title_html: "Video - <em>Homicide</em>."
+title: "Video. Homicide."
+title_html: "Video. <em>Homicide</em>."
 permalink: "/articles/upfiperiod_003789.html"
 objectid: "upfiperiod_003789"
 article_identifier: "UPFI-TCC-PER-00082.114"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 114
 issue_total: 158
-nearby: [{"id": "upfiperiod_003786", "title": "Video - <em>Father of the Bride</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003787", "title": "Video - <em>Flirting</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003788", "title": "Video - <em>Ghosts... of the Civil Dead</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003789", "title": "Video - <em>Homicide</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003790", "title": "Video - <em>Hook</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003791", "title": "Video - <em>Hot Shots</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003792", "title": "Video - <em>Killer Nun (Suor omicide)</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003788", "title": "Video - <em>Ghosts... of the Civil Dead</em>."}
-next: {"id": "upfiperiod_003790", "title": "Video - <em>Hook</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Homicide</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 69.", "mla": "Dean, Peter. “Video - <em>Homicide</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 69.", "apa": "Dean, P. (1993, Apr). Video - Homicide. <em>Sight and Sound</em>, <em>3</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003786", "title": "Video. <em>Father of the Bride</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003787", "title": "Video. <em>Flirting</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003788", "title": "Video. <em>Ghosts... of the Civil Dead</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003789", "title": "Video. <em>Homicide</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003790", "title": "Video. <em>Hook</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003791", "title": "Video. <em>Hot Shots</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003792", "title": "Video. <em>Killer Nun (Suor omicide)</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003788", "title": "Video. <em>Ghosts... of the Civil Dead</em>."}
+next: {"id": "upfiperiod_003790", "title": "Video. <em>Hook</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Homicide</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 69.", "mla": "Dean, Peter. “Video. <em>Homicide</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 69.", "apa": "Dean, P. (1993, Apr). Video. Homicide. <em>Sight and Sound</em>, <em>3</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

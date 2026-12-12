@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Man on the moon."
-title_html: "Video - Man on the moon."
+title: "Video. Man on the moon."
+title_html: "Video. Man on the moon."
 permalink: "/articles/upfiperiod_008300.html"
 objectid: "upfiperiod_008300"
 article_identifier: "UPFI-TCC-PER-00122.056"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 56
 issue_total: 99
-nearby: [{"id": "upfiperiod_008297", "title": "Video - House!", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008298", "title": "Video - Hurlyburly.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008299", "title": "Video - Joan of arc/jeanne d'Arc.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008300", "title": "Video - Man on the moon.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008301", "title": "Video - Mission to Mars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008302", "title": "Video - The ninth gate/la neuvieme porte.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008303", "title": "Video - Stir of echoes.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008299", "title": "Video - Joan of arc/jeanne d'Arc."}
-next: {"id": "upfiperiod_008301", "title": "Video - Mission to Mars."}
-citations: {"chicago": "Danny Leigh, “Video - Man on the moon,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video - Man on the moon.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video - Man on the moon. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
+nearby: [{"id": "upfiperiod_008297", "title": "Video. House!", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008298", "title": "Video. Hurlyburly.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008299", "title": "Video. Joan of arc/jeanne d'Arc.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008300", "title": "Video. Man on the moon.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008301", "title": "Video. Mission to Mars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008302", "title": "Video. The ninth gate/la neuvieme porte.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008303", "title": "Video. Stir of echoes.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008299", "title": "Video. Joan of arc/jeanne d'Arc."}
+next: {"id": "upfiperiod_008301", "title": "Video. Mission to Mars."}
+citations: {"chicago": "Danny Leigh, “Video. Man on the moon,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video. Man on the moon.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video. Man on the moon. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

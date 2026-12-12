@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Directed by Dorothy Arzner."
-title_html: "Books - <em>Directed by Dorothy Arzner</em>."
+title: "Books. Directed by Dorothy Arzner."
+title_html: "Books. <em>Directed by Dorothy Arzner</em>."
 permalink: "/articles/upfiperiod_005895.html"
 objectid: "upfiperiod_005895"
 article_identifier: "UPFI-TCC-PER-00101.020"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 20
 issue_total: 157
-nearby: [{"id": "upfiperiod_005892", "title": "Books - <em>The Cinema of Oliver Stone</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005893", "title": "Books - <em>Dark Alchemy: The Films of Jan Svankmajer</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005894", "title": "Books - <em>Deathtripping: The Cinema of Transgression</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005895", "title": "Books - <em>Directed by Dorothy Arzner</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005896", "title": "Books - <em>Engaging Characters: Fiction, Emotion, and the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005897", "title": "Books - <em>Feminisms in the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005898", "title": "Books - <em>The Film Specter: From Sign to Mind</em>.", "pages": "p. 36 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005894", "title": "Books - <em>Deathtripping: The Cinema of Transgression</em>."}
-next: {"id": "upfiperiod_005896", "title": "Books - <em>Engaging Characters: Fiction, Emotion, and the Cinema</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Directed by Dorothy Arzner</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books - <em>Directed by Dorothy Arzner</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Directed by Dorothy Arzner. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
+nearby: [{"id": "upfiperiod_005892", "title": "Books. <em>The Cinema of Oliver Stone</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005893", "title": "Books. <em>Dark Alchemy: The Films of Jan Svankmajer</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005894", "title": "Books. <em>Deathtripping: The Cinema of Transgression</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005895", "title": "Books. <em>Directed by Dorothy Arzner</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005896", "title": "Books. <em>Engaging Characters: Fiction, Emotion, and the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005897", "title": "Books. <em>Feminisms in the Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005898", "title": "Books. <em>The Film Specter: From Sign to Mind</em>.", "pages": "p. 36 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005894", "title": "Books. <em>Deathtripping: The Cinema of Transgression</em>."}
+next: {"id": "upfiperiod_005896", "title": "Books. <em>Engaging Characters: Fiction, Emotion, and the Cinema</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Directed by Dorothy Arzner</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books. <em>Directed by Dorothy Arzner</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Directed by Dorothy Arzner. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

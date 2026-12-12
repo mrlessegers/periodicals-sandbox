@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - Angel, Back from Hell."
-title_html: "Hollywood Gothic - Angel, Back from Hell."
+title: "Hollywood Gothic. Angel, Back from Hell."
+title_html: "Hollywood Gothic. Angel, Back from Hell."
 permalink: "/articles/upfiperiod_001204.html"
 objectid: "upfiperiod_001204"
 article_identifier: "UPFI-TCC-PER-00028.003"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 3
 issue_total: 59
-nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic - Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic - Long Dark Knight.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001206", "title": "Headless Horseman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001207", "title": "Obituary - Jerome (Jay Lewis) Bixby.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic. Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic. Long Dark Knight.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001206", "title": "Headless Horseman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001207", "title": "Obituary. Jerome (Jay Lewis) Bixby.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001203", "title": "Release Schedule."}
-next: {"id": "upfiperiod_001205", "title": "Hollywood Gothic - Long Dark Knight."}
-citations: {"chicago": "Mitch Persons, “Hollywood Gothic - Angel, Back from Hell,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 5.", "mla": "Persons, Mitch. “Hollywood Gothic - Angel, Back from Hell.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 5.", "apa": "Persons, M. (1998, Oct). Hollywood Gothic - Angel, Back from Hell. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 5."}
+next: {"id": "upfiperiod_001205", "title": "Hollywood Gothic. Long Dark Knight."}
+citations: {"chicago": "Mitch Persons, “Hollywood Gothic. Angel, Back from Hell,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 5.", "mla": "Persons, Mitch. “Hollywood Gothic. Angel, Back from Hell.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 5.", "apa": "Persons, M. (1998, Oct). Hollywood Gothic. Angel, Back from Hell. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

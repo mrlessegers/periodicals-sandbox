@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Clockers."
-title_html: "Reviews - <em>Clockers</em>."
+title: "Reviews. Clockers."
+title_html: "Reviews. <em>Clockers</em>."
 permalink: "/articles/upfiperiod_005802.html"
 objectid: "upfiperiod_005802"
 article_identifier: "UPFI-TCC-PER-00100.022"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 22
 issue_total: 94
-nearby: [{"id": "upfiperiod_005799", "title": "Gunfire.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_005800", "title": "Obsession - Eternal yearning.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005801", "title": "Reviews - <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews - <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_005803", "title": "Reviews - <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005804", "title": "Reviews - <em>Cold Fever</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_005805", "title": "Reviews - <em>Forget Paris</em>.", "pages": "pp. 47-48 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005801", "title": "Reviews - <em>Canadian Bacon</em>."}
-next: {"id": "upfiperiod_005803", "title": "Reviews - <em>Clueless</em>."}
-citations: {"chicago": "Amy Taubin, “Reviews - <em>Clockers</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 45.", "mla": "Taubin, Amy. “Reviews - <em>Clockers</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 45.", "apa": "Taubin, A. (1995, Oct). Reviews - Clockers. <em>Sight and Sound</em>, <em>5</em>(10), 45."}
+nearby: [{"id": "upfiperiod_005799", "title": "Gunfire.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_005800", "title": "Obsession. Eternal yearning.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005801", "title": "Reviews. <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews. <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_005803", "title": "Reviews. <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005804", "title": "Reviews. <em>Cold Fever</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_005805", "title": "Reviews. <em>Forget Paris</em>.", "pages": "pp. 47-48 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005801", "title": "Reviews. <em>Canadian Bacon</em>."}
+next: {"id": "upfiperiod_005803", "title": "Reviews. <em>Clueless</em>."}
+citations: {"chicago": "Amy Taubin, “Reviews. <em>Clockers</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 45.", "mla": "Taubin, Amy. “Reviews. <em>Clockers</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 45.", "apa": "Taubin, A. (1995, Oct). Reviews. Clockers. <em>Sight and Sound</em>, <em>5</em>(10), 45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

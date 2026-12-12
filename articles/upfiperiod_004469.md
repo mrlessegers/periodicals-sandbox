@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Grumpy Old Men."
-title_html: "Reviews - <em>Grumpy Old Men</em>."
+title: "Reviews. Grumpy Old Men."
+title_html: "Reviews. <em>Grumpy Old Men</em>."
 permalink: "/articles/upfiperiod_004469.html"
 objectid: "upfiperiod_004469"
 article_identifier: "UPFI-TCC-PER-00088.023"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 23
 issue_total: 124
-nearby: [{"id": "upfiperiod_004466", "title": "Reviews - <em>A Dangerous Woman</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_004467", "title": "Reviews - <em>Four Weddings and a Funeral</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_004468", "title": "Reviews - <em>Gadael Lenin (Leaving Lenin)</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004469", "title": "Reviews - <em>Grumpy Old Men</em>.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_004470", "title": "Reviews - <em>Hercules Returns</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004471", "title": "Reviews - <em>Hifazaat (In Custody)</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_004472", "title": "Reviews - <em>A Home of Our Own</em>.", "pages": "p. 51 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004468", "title": "Reviews - <em>Gadael Lenin (Leaving Lenin)</em>."}
-next: {"id": "upfiperiod_004470", "title": "Reviews - <em>Hercules Returns</em>."}
-citations: {"chicago": "Louise Gray, “Reviews - <em>Grumpy Old Men</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 48–49.", "mla": "Gray, Louise. “Reviews - <em>Grumpy Old Men</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, pp. 48–49.", "apa": "Gray, L. (1994, June). Reviews - Grumpy Old Men. <em>Sight and Sound</em>, <em>4</em>(6), 48–49."}
+nearby: [{"id": "upfiperiod_004466", "title": "Reviews. <em>A Dangerous Woman</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_004467", "title": "Reviews. <em>Four Weddings and a Funeral</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_004468", "title": "Reviews. <em>Gadael Lenin (Leaving Lenin)</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004469", "title": "Reviews. <em>Grumpy Old Men</em>.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_004470", "title": "Reviews. <em>Hercules Returns</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004471", "title": "Reviews. <em>Hifazaat (In Custody)</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_004472", "title": "Reviews. <em>A Home of Our Own</em>.", "pages": "p. 51 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004468", "title": "Reviews. <em>Gadael Lenin (Leaving Lenin)</em>."}
+next: {"id": "upfiperiod_004470", "title": "Reviews. <em>Hercules Returns</em>."}
+citations: {"chicago": "Louise Gray, “Reviews. <em>Grumpy Old Men</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 48–49.", "mla": "Gray, Louise. “Reviews. <em>Grumpy Old Men</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, pp. 48–49.", "apa": "Gray, L. (1994, June). Reviews. Grumpy Old Men. <em>Sight and Sound</em>, <em>4</em>(6), 48–49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Interface - Culture vs commerce."
-title_html: "Interface - Culture vs commerce."
+title: "Interface. Culture vs commerce."
+title_html: "Interface. Culture vs commerce."
 permalink: "/articles/upfiperiod_008258.html"
 objectid: "upfiperiod_008258"
 article_identifier: "UPFI-TCC-PER-00122.014"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 14
 issue_total: 99
-nearby: [{"id": "upfiperiod_008255", "title": "Festivals - Made in Britain.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008256", "title": "Interface - The producers.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008257", "title": "Interface - Just testing.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008258", "title": "Interface - Culture vs commerce.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_008259", "title": "The goods - For your consideration this month.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008260", "title": "Stealth and duty.", "pages": "pp. 12-15 (4 p)", "here": false}, {"id": "upfiperiod_008261", "title": "Impersonators.", "pages": "pp. 16-18 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_008257", "title": "Interface - Just testing."}
-next: {"id": "upfiperiod_008259", "title": "The goods - For your consideration this month."}
-citations: {"chicago": "Danny Birchall, “Interface - Culture vs commerce,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 10.", "mla": "Birchall, Danny. “Interface - Culture vs commerce.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 10.", "apa": "Birchall, D. (2000, Dec). Interface - Culture vs commerce. <em>Sight and Sound</em>, <em>10</em>(12), 10."}
+nearby: [{"id": "upfiperiod_008255", "title": "Festivals. Made in Britain.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008256", "title": "Interface. The producers.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008257", "title": "Interface. Just testing.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008258", "title": "Interface. Culture vs commerce.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_008259", "title": "The goods. For your consideration this month.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008260", "title": "Stealth and duty.", "pages": "pp. 12-15 (4 p)", "here": false}, {"id": "upfiperiod_008261", "title": "Impersonators.", "pages": "pp. 16-18 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_008257", "title": "Interface. Just testing."}
+next: {"id": "upfiperiod_008259", "title": "The goods. For your consideration this month."}
+citations: {"chicago": "Danny Birchall, “Interface. Culture vs commerce,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 10.", "mla": "Birchall, Danny. “Interface. Culture vs commerce.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 10.", "apa": "Birchall, D. (2000, Dec). Interface. Culture vs commerce. <em>Sight and Sound</em>, <em>10</em>(12), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

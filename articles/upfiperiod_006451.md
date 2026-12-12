@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Little Death."
-title_html: "Video - <em>The Little Death</em>."
+title: "Video. The Little Death."
+title_html: "Video. <em>The Little Death</em>."
 permalink: "/articles/upfiperiod_006451.html"
 objectid: "upfiperiod_006451"
 article_identifier: "UPFI-TCC-PER-00105.059"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 59
 issue_total: 90
-nearby: [{"id": "upfiperiod_006448", "title": "Video - <em>Darkman III: Die, Darkman, Die</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006449", "title": "Video - <em>The Dentist</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006450", "title": "Video - <em>Exit in Bold</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006451", "title": "Video - <em>The Little Death</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006452", "title": "Video - <em>Precious Find</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006453", "title": "Video - <em>Prey of the Jaguar</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006454", "title": "Video - <em>Specimen</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006450", "title": "Video - <em>Exit in Bold</em>."}
-next: {"id": "upfiperiod_006452", "title": "Video - <em>Precious Find</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Little Death</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Little Death</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - The Little Death. <em>Sight and Sound</em>, <em>7</em>(1), 60."}
+nearby: [{"id": "upfiperiod_006448", "title": "Video. <em>Darkman III: Die, Darkman, Die</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006449", "title": "Video. <em>The Dentist</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006450", "title": "Video. <em>Exit in Bold</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006451", "title": "Video. <em>The Little Death</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006452", "title": "Video. <em>Precious Find</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006453", "title": "Video. <em>Prey of the Jaguar</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006454", "title": "Video. <em>Specimen</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006450", "title": "Video. <em>Exit in Bold</em>."}
+next: {"id": "upfiperiod_006452", "title": "Video. <em>Precious Find</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Little Death</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Little Death</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. The Little Death. <em>Sight and Sound</em>, <em>7</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

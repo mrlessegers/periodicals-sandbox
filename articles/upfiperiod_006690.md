@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Private View - Looking back..."
-title_html: "Private View - Looking back..."
+title: "Private View. Looking back..."
+title_html: "Private View. Looking back..."
 permalink: "/articles/upfiperiod_006690.html"
 objectid: "upfiperiod_006690"
 article_identifier: "UPFI-TCC-PER-00107.062"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 62
 issue_total: 97
-nearby: [{"id": "upfiperiod_006687", "title": "Video - <em>Rattled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006688", "title": "Video - <em>Spill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006689", "title": "Video - <em>The Stendhal Syndrome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006690", "title": "Private View - Looking back...", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006691", "title": "Video - <em>To Sir With Love 2</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006692", "title": "Video - <em>The Basketball Diaries</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006693", "title": "Video - <em>Bed Of Roses</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006689", "title": "Video - <em>The Stendhal Syndrome</em>."}
-next: {"id": "upfiperiod_006691", "title": "Video - <em>To Sir With Love 2</em>."}
-citations: {"chicago": "D.A. Pennebaker, “Private View - Looking back,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 61.", "mla": "Pennebaker, D.A.. “Private View - Looking back.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 61.", "apa": "Pennebaker, D. (1997, Apr). Private View - Looking back. <em>Sight and Sound</em>, <em>7</em>(4), 61."}
+nearby: [{"id": "upfiperiod_006687", "title": "Video. <em>Rattled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006688", "title": "Video. <em>Spill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006689", "title": "Video. <em>The Stendhal Syndrome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006690", "title": "Private View. Looking back...", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006691", "title": "Video. <em>To Sir With Love 2</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006692", "title": "Video. <em>The Basketball Diaries</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006693", "title": "Video. <em>Bed Of Roses</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006689", "title": "Video. <em>The Stendhal Syndrome</em>."}
+next: {"id": "upfiperiod_006691", "title": "Video. <em>To Sir With Love 2</em>."}
+citations: {"chicago": "D.A. Pennebaker, “Private View. Looking back,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 61.", "mla": "Pennebaker, D.A.. “Private View. Looking back.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 61.", "apa": "Pennebaker, D. (1997, Apr). Private View. Looking back. <em>Sight and Sound</em>, <em>7</em>(4), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Down market down under - Rupert Murdoch."
-title_html: "Books - Down market down under - <em>Rupert Murdoch</em>."
+title: "Books. Down market down under - Rupert Murdoch."
+title_html: "Books. Down market down under - <em>Rupert Murdoch</em>."
 permalink: "/articles/upfiperiod_003467.html"
 objectid: "upfiperiod_003467"
 article_identifier: "UPFI-TCC-PER-00080.019"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 19
 issue_total: 94
-nearby: [{"id": "upfiperiod_003464", "title": "Books - Out to lunch - <em>Albert Finney In Character</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_003465", "title": "Books - The best years - <em>Done viewing</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003466", "title": "Books - Great and good - <em>Jean Renoir: Projections of Paradise</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003467", "title": "Books - Down market down under - <em>Rupert Murdoch</em>.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_003468", "title": "Books - Readers digest - <em>Reading Ads Socially</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003469", "title": "Books - <em>The Scorsese Picture: The Art and Life of Martin Scorsese</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003470", "title": "Books - <em>West of Everything: The Inner Life of Westerns</em>.", "pages": "p. 38 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003466", "title": "Books - Great and good - <em>Jean Renoir: Projections of Paradise</em>."}
-next: {"id": "upfiperiod_003468", "title": "Books - Readers digest - <em>Reading Ads Socially</em>."}
-citations: {"chicago": "Steven Barnett, “Books - Down market down under - <em>Rupert Murdoch</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 37–38.", "mla": "Barnett, Steven. “Books - Down market down under - <em>Rupert Murdoch</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 37–38.", "apa": "Barnett, S. (1993, Feb). Books - Down market down under - Rupert Murdoch. <em>Sight and Sound</em>, <em>3</em>(2), 37–38."}
+nearby: [{"id": "upfiperiod_003464", "title": "Books. Out to lunch - <em>Albert Finney In Character</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_003465", "title": "Books. The best years - <em>Done viewing</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_003466", "title": "Books. Great and good - <em>Jean Renoir: Projections of Paradise</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003467", "title": "Books. Down market down under - <em>Rupert Murdoch</em>.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_003468", "title": "Books. Readers digest - <em>Reading Ads Socially</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003469", "title": "Books. <em>The Scorsese Picture: The Art and Life of Martin Scorsese</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003470", "title": "Books. <em>West of Everything: The Inner Life of Westerns</em>.", "pages": "p. 38 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003466", "title": "Books. Great and good - <em>Jean Renoir: Projections of Paradise</em>."}
+next: {"id": "upfiperiod_003468", "title": "Books. Readers digest - <em>Reading Ads Socially</em>."}
+citations: {"chicago": "Steven Barnett, “Books. Down market down under - <em>Rupert Murdoch</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 37–38.", "mla": "Barnett, Steven. “Books. Down market down under - <em>Rupert Murdoch</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 37–38.", "apa": "Barnett, S. (1993, Feb). Books. Down market down under - Rupert Murdoch. <em>Sight and Sound</em>, <em>3</em>(2), 37–38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

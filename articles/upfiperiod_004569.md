@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Tabu: A Story of the South Seas."
-title_html: "Video - <em>Tabu: A Story of the South Seas</em>."
+title: "Video. Tabu: A Story of the South Seas."
+title_html: "Video. <em>Tabu: A Story of the South Seas</em>."
 permalink: "/articles/upfiperiod_004569.html"
 objectid: "upfiperiod_004569"
 article_identifier: "UPFI-TCC-PER-00088.123"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 123
 issue_total: 124
-nearby: [{"id": "upfiperiod_004566", "title": "Video - <em>Fascination</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004567", "title": "Video - <em>90 deg South</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004568", "title": "Video - <em>Secrets</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004569", "title": "Video - <em>Tabu: A Story of the South Seas</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_004570", "title": "Video - <em>Tender and Perverse Emmanuelle</em>.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004568", "title": "Video - <em>Secrets</em>."}
-next: {"id": "upfiperiod_004570", "title": "Video - <em>Tender and Perverse Emmanuelle</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Tabu: A Story of the South Seas</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video - <em>Tabu: A Story of the South Seas</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video - Tabu: A Story of the South Seas. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
+nearby: [{"id": "upfiperiod_004566", "title": "Video. <em>Fascination</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004567", "title": "Video. <em>90 deg South</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004568", "title": "Video. <em>Secrets</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004569", "title": "Video. <em>Tabu: A Story of the South Seas</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_004570", "title": "Video. <em>Tender and Perverse Emmanuelle</em>.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004568", "title": "Video. <em>Secrets</em>."}
+next: {"id": "upfiperiod_004570", "title": "Video. <em>Tender and Perverse Emmanuelle</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Tabu: A Story of the South Seas</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video. <em>Tabu: A Story of the South Seas</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video. Tabu: A Story of the South Seas. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

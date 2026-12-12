@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The Hitchcock murders."
-title_html: "Books - The Hitchcock murders."
+title: "Books. The Hitchcock murders."
+title_html: "Books. The Hitchcock murders."
 permalink: "/articles/upfiperiod_008367.html"
 objectid: "upfiperiod_008367"
 article_identifier: "UPFI-TCC-PER-00123.023"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 23
 issue_total: 93
-nearby: [{"id": "upfiperiod_008364", "title": "Books - Encore Hollywood: remaking French cinema.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008365", "title": "Books - Film, television, and the left 1950-1970.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_008366", "title": "Books - John Grierson: life, contributions, influence.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008367", "title": "Books - The Hitchcock murders.", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_008368", "title": "Books - Hollywood gone shopping.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008369", "title": "Books - My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books - Julie Christie.", "pages": "p. 30 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008366", "title": "Books - John Grierson: life, contributions, influence."}
-next: {"id": "upfiperiod_008368", "title": "Books - Hollywood gone shopping."}
-citations: {"chicago": "Peter Matthews, “Books - The Hitchcock murders,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 29.", "mla": "Matthews, Peter. “Books - The Hitchcock murders.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 29.", "apa": "Matthews, P. (2001, Feb). Books - The Hitchcock murders. <em>Sight and Sound</em>, <em>11</em>(2), 29."}
+nearby: [{"id": "upfiperiod_008364", "title": "Books. Encore Hollywood: remaking French cinema.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008365", "title": "Books. Film, television, and the left 1950-1970.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_008366", "title": "Books. John Grierson: life, contributions, influence.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008367", "title": "Books. The Hitchcock murders.", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_008368", "title": "Books. Hollywood gone shopping.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008369", "title": "Books. My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books. Julie Christie.", "pages": "p. 30 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008366", "title": "Books. John Grierson: life, contributions, influence."}
+next: {"id": "upfiperiod_008368", "title": "Books. Hollywood gone shopping."}
+citations: {"chicago": "Peter Matthews, “Books. The Hitchcock murders,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 29.", "mla": "Matthews, Peter. “Books. The Hitchcock murders.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 29.", "apa": "Matthews, P. (2001, Feb). Books. The Hitchcock murders. <em>Sight and Sound</em>, <em>11</em>(2), 29."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

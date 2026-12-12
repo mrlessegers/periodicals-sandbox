@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Informed voices - Oswald Morris."
-title_html: "Informed voices - Oswald Morris."
+title: "Informed voices. Oswald Morris."
+title_html: "Informed voices. Oswald Morris."
 permalink: "/articles/upfiperiod_014643.html"
 objectid: "upfiperiod_014643"
 article_identifier: "UPFI-TCC-PER-00176.016"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 16
 issue_total: 41
-nearby: [{"id": "upfiperiod_014640", "title": "Book review - Just tell me when to cry.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_014641", "title": "Book review - Wide screen cinema: correcting Carr & Hayes.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_014642", "title": "Informed voices - Freddie Young.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_014643", "title": "Informed voices - Oswald Morris.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_014644", "title": "Informed voices - Peter Newbrook.", "pages": "pp. 61-63 (3 p)", "here": false}, {"id": "upfiperiod_014645", "title": "Informed voices - Jack Cardiff.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_014646", "title": "Informed voices - Ronald Neame.", "pages": "pp. 68-70 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_014642", "title": "Informed voices - Freddie Young."}
-next: {"id": "upfiperiod_014644", "title": "Informed voices - Peter Newbrook."}
-citations: {"chicago": "The Perfect Vision, “Informed voices - Oswald Morris,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 58–60.", "mla": "The Perfect Vision. “Informed voices - Oswald Morris.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 58–60.", "apa": "The Perfect Vision (1994, Spring). Informed voices - Oswald Morris. <em>The Perfect Vision</em>, <em>6</em>(21), 58–60."}
+nearby: [{"id": "upfiperiod_014640", "title": "Book review - Just tell me when to cry.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_014641", "title": "Book review - Wide screen cinema: correcting Carr & Hayes.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_014642", "title": "Informed voices. Freddie Young.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_014643", "title": "Informed voices. Oswald Morris.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_014644", "title": "Informed voices. Peter Newbrook.", "pages": "pp. 61-63 (3 p)", "here": false}, {"id": "upfiperiod_014645", "title": "Informed voices. Jack Cardiff.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_014646", "title": "Informed voices. Ronald Neame.", "pages": "pp. 68-70 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_014642", "title": "Informed voices. Freddie Young."}
+next: {"id": "upfiperiod_014644", "title": "Informed voices. Peter Newbrook."}
+citations: {"chicago": "The Perfect Vision, “Informed voices. Oswald Morris,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 58–60.", "mla": "The Perfect Vision. “Informed voices. Oswald Morris.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 58–60.", "apa": "The Perfect Vision (1994, Spring). Informed voices. Oswald Morris. <em>The Perfect Vision</em>, <em>6</em>(21), 58–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

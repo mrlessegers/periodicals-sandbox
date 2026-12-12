@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Vampire circus."
-title_html: "DVDs - Vampire circus."
+title: "DVDs. Vampire circus."
+title_html: "DVDs. Vampire circus."
 permalink: "/articles/upfiperiod_011965.html"
 objectid: "upfiperiod_011965"
 article_identifier: "UPFI-TCC-PER-00169.020"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 20
 issue_total: 28
-nearby: [{"id": "upfiperiod_011962", "title": "DVDs - Never let me go.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011963", "title": "DVDs - Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs - A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011965", "title": "DVDs - Vampire circus.", "pages": "pp. 64-67 (4 p)", "here": true}, {"id": "upfiperiod_011966", "title": "DVDs - Paradox.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_011967", "title": "DVDs - The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_011968", "title": "Ramsey's rambles - Wooden crosses.", "pages": "pp. 72-73 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011964", "title": "DVDs - A Serbian film."}
-next: {"id": "upfiperiod_011966", "title": "DVDs - Paradox."}
-citations: {"chicago": "Heather Drain, “DVDs - Vampire circus,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 64–67.", "mla": "Drain, Heather. “DVDs - Vampire circus.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 64–67.", "apa": "Drain, H. (2012, Mar-Apr). DVDs - Vampire circus. <em>Video Watchdog</em>, <em>1</em>(167), 64–67."}
+nearby: [{"id": "upfiperiod_011962", "title": "DVDs. Never let me go.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011963", "title": "DVDs. Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs. A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011965", "title": "DVDs. Vampire circus.", "pages": "pp. 64-67 (4 p)", "here": true}, {"id": "upfiperiod_011966", "title": "DVDs. Paradox.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_011967", "title": "DVDs. The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_011968", "title": "Ramsey's rambles. Wooden crosses.", "pages": "pp. 72-73 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011964", "title": "DVDs. A Serbian film."}
+next: {"id": "upfiperiod_011966", "title": "DVDs. Paradox."}
+citations: {"chicago": "Heather Drain, “DVDs. Vampire circus,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 64–67.", "mla": "Drain, Heather. “DVDs. Vampire circus.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 64–67.", "apa": "Drain, H. (2012, Mar-Apr). DVDs. Vampire circus. <em>Video Watchdog</em>, <em>1</em>(167), 64–67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

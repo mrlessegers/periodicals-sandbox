@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In the Picture - Venice."
-title_html: "In the Picture - Venice."
+title: "In the Picture. Venice."
+title_html: "In the Picture. Venice."
 permalink: "/articles/upfiperiod_002973.html"
 objectid: "upfiperiod_002973"
 article_identifier: "UPFI-TCC-PER-00076.005"
@@ -26,10 +26,10 @@ issue_year: "1990"
 link_external: ""
 position: 5
 issue_total: 29
-nearby: [{"id": "upfiperiod_002970", "title": "In the Picture - Simon Perry.", "pages": "pp. 2-3 (2 p)", "here": false}, {"id": "upfiperiod_002971", "title": "In the Picture - China.", "pages": "pp. 3-4 (2 p)", "here": false}, {"id": "upfiperiod_002972", "title": "In the Picture - Factual TV.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_002973", "title": "In the Picture - Venice.", "pages": "pp. 5-6 (2 p)", "here": true}, {"id": "upfiperiod_002974", "title": "In the Picture - 1990 Obituary.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_002975", "title": "Swing Shift: A Tale of Hollywood.", "pages": "pp. 8-13 (6 p)", "here": false}, {"id": "upfiperiod_002976", "title": "X Marks the Spot.", "pages": "pp. 14-15 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002972", "title": "In the Picture - Factual TV."}
-next: {"id": "upfiperiod_002974", "title": "In the Picture - 1990 Obituary."}
-citations: {"chicago": "John Pym, “In the Picture - Venice,” <em>Sight and Sound</em> 60, no. 1 (Winter 1990): 5–6.", "mla": "Pym, John. “In the Picture - Venice.” <em>Sight and Sound</em>, vol. 60, no. 1, Winter 1990, pp. 5–6.", "apa": "Pym, J. (1990, Winter). In the Picture - Venice. <em>Sight and Sound</em>, <em>60</em>(1), 5–6."}
+nearby: [{"id": "upfiperiod_002970", "title": "In the Picture. Simon Perry.", "pages": "pp. 2-3 (2 p)", "here": false}, {"id": "upfiperiod_002971", "title": "In the Picture. China.", "pages": "pp. 3-4 (2 p)", "here": false}, {"id": "upfiperiod_002972", "title": "In the Picture. Factual TV.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_002973", "title": "In the Picture. Venice.", "pages": "pp. 5-6 (2 p)", "here": true}, {"id": "upfiperiod_002974", "title": "In the Picture. 1990 Obituary.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_002975", "title": "Swing Shift: A Tale of Hollywood.", "pages": "pp. 8-13 (6 p)", "here": false}, {"id": "upfiperiod_002976", "title": "X Marks the Spot.", "pages": "pp. 14-15 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002972", "title": "In the Picture. Factual TV."}
+next: {"id": "upfiperiod_002974", "title": "In the Picture. 1990 Obituary."}
+citations: {"chicago": "John Pym, “In the Picture. Venice,” <em>Sight and Sound</em> 60, no. 1 (Winter 1990): 5–6.", "mla": "Pym, John. “In the Picture. Venice.” <em>Sight and Sound</em>, vol. 60, no. 1, Winter 1990, pp. 5–6.", "apa": "Pym, J. (1990, Winter). In the Picture. Venice. <em>Sight and Sound</em>, <em>60</em>(1), 5–6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

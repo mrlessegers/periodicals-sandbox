@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Past perfect."
-title_html: "Video - Past perfect."
+title: "Video. Past perfect."
+title_html: "Video. Past perfect."
 permalink: "/articles/upfiperiod_008209.html"
 objectid: "upfiperiod_008209"
 article_identifier: "UPFI-TCC-PER-00121.071"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 71
 issue_total: 105
-nearby: [{"id": "upfiperiod_008206", "title": "Video - Buffalo soldiers.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008207", "title": "Video - McHale's navy.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008208", "title": "Video - The pandoras project.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008209", "title": "Video - Past perfect.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008210", "title": "Video - The spree.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008211", "title": "Video - Stand off.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008212", "title": "Video - Wild America.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008208", "title": "Video - The pandoras project."}
-next: {"id": "upfiperiod_008210", "title": "Video - The spree."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Past perfect,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Past perfect.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - Past perfect. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
+nearby: [{"id": "upfiperiod_008206", "title": "Video. Buffalo soldiers.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008207", "title": "Video. McHale's navy.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008208", "title": "Video. The pandoras project.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008209", "title": "Video. Past perfect.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008210", "title": "Video. The spree.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008211", "title": "Video. Stand off.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008212", "title": "Video. Wild America.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008208", "title": "Video. The pandoras project."}
+next: {"id": "upfiperiod_008210", "title": "Video. The spree."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Past perfect,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Past perfect.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. Past perfect. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

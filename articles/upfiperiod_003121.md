@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Russia House."
-title_html: "Video - <em>The Russia House</em>."
+title: "Video. The Russia House."
+title_html: "Video. <em>The Russia House</em>."
 permalink: "/articles/upfiperiod_003121.html"
 objectid: "upfiperiod_003121"
 article_identifier: "UPFI-TCC-PER-00077.123"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 123
 issue_total: 151
-nearby: [{"id": "upfiperiod_003118", "title": "Video - <em>The Reflecting Skin</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003119", "title": "Video - <em>Return of the Living Dead</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003120", "title": "Video - <em>A Return to Salem's Lot</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003121", "title": "Video - <em>The Russia House</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003122", "title": "Video - <em>Strapless</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003123", "title": "Video - <em>Sweetie</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003124", "title": "Video - <em>Teenage Mutant Ninja Turles II: The Secret of the Ooze</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003120", "title": "Video - <em>A Return to Salem's Lot</em>."}
-next: {"id": "upfiperiod_003122", "title": "Video - <em>Strapless</em>."}
-citations: {"chicago": "William Green, “Video - <em>The Russia House</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video - <em>The Russia House</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video - The Russia House. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003118", "title": "Video. <em>The Reflecting Skin</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003119", "title": "Video. <em>Return of the Living Dead</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003120", "title": "Video. <em>A Return to Salem's Lot</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003121", "title": "Video. <em>The Russia House</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003122", "title": "Video. <em>Strapless</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003123", "title": "Video. <em>Sweetie</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003124", "title": "Video. <em>Teenage Mutant Ninja Turles II: The Secret of the Ooze</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003120", "title": "Video. <em>A Return to Salem's Lot</em>."}
+next: {"id": "upfiperiod_003122", "title": "Video. <em>Strapless</em>."}
+citations: {"chicago": "William Green, “Video. <em>The Russia House</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video. <em>The Russia House</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video. The Russia House. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

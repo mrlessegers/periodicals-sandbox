@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Separate Lives."
-title_html: "Video - <em>Separate Lives</em>."
+title: "Video. Separate Lives."
+title_html: "Video. <em>Separate Lives</em>."
 permalink: "/articles/upfiperiod_005843.html"
 objectid: "upfiperiod_005843"
 article_identifier: "UPFI-TCC-PER-00100.063"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 63
 issue_total: 94
-nearby: [{"id": "upfiperiod_005840", "title": "Video - <em>Night Train to Venice</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005841", "title": "Video - <em>Reckless Kelly</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005842", "title": "Video - <em>Replikator</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005843", "title": "Video - <em>Separate Lives</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005844", "title": "Video - <em>Shrunken Heads</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005845", "title": "Video - <em>Wes Craven Presents Mind Ripper</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005846", "title": "Video - <em>With Honors</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005842", "title": "Video - <em>Replikator</em>."}
-next: {"id": "upfiperiod_005844", "title": "Video - <em>Shrunken Heads</em>."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>Separate Lives</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 66.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>Separate Lives</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 66.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - Separate Lives. <em>Sight and Sound</em>, <em>5</em>(10), 66."}
+nearby: [{"id": "upfiperiod_005840", "title": "Video. <em>Night Train to Venice</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005841", "title": "Video. <em>Reckless Kelly</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005842", "title": "Video. <em>Replikator</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005843", "title": "Video. <em>Separate Lives</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_005844", "title": "Video. <em>Shrunken Heads</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005845", "title": "Video. <em>Wes Craven Presents Mind Ripper</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_005846", "title": "Video. <em>With Honors</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005842", "title": "Video. <em>Replikator</em>."}
+next: {"id": "upfiperiod_005844", "title": "Video. <em>Shrunken Heads</em>."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>Separate Lives</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 66.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>Separate Lives</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 66.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. Separate Lives. <em>Sight and Sound</em>, <em>5</em>(10), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

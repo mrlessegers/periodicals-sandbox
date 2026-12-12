@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - A Serbian film."
-title_html: "DVDs - A Serbian film."
+title: "DVDs. A Serbian film."
+title_html: "DVDs. A Serbian film."
 permalink: "/articles/upfiperiod_011964.html"
 objectid: "upfiperiod_011964"
 article_identifier: "UPFI-TCC-PER-00169.019"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 19
 issue_total: 28
-nearby: [{"id": "upfiperiod_011961", "title": "DVDs - Destroy all monsters.", "pages": "pp. 57-59 (3 p)", "here": false}, {"id": "upfiperiod_011962", "title": "DVDs - Never let me go.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011963", "title": "DVDs - Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs - A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": true}, {"id": "upfiperiod_011965", "title": "DVDs - Vampire circus.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_011966", "title": "DVDs - Paradox.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_011967", "title": "DVDs - The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_011963", "title": "DVDs - Scream 4."}
-next: {"id": "upfiperiod_011965", "title": "DVDs - Vampire circus."}
-citations: {"chicago": "Eric Somer, “DVDs - A Serbian film,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 61–64.", "mla": "Somer, Eric. “DVDs - A Serbian film.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 61–64.", "apa": "Somer, E. (2012, Mar-Apr). DVDs - A Serbian film. <em>Video Watchdog</em>, <em>1</em>(167), 61–64."}
+nearby: [{"id": "upfiperiod_011961", "title": "DVDs. Destroy all monsters.", "pages": "pp. 57-59 (3 p)", "here": false}, {"id": "upfiperiod_011962", "title": "DVDs. Never let me go.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011963", "title": "DVDs. Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs. A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": true}, {"id": "upfiperiod_011965", "title": "DVDs. Vampire circus.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_011966", "title": "DVDs. Paradox.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_011967", "title": "DVDs. The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_011963", "title": "DVDs. Scream 4."}
+next: {"id": "upfiperiod_011965", "title": "DVDs. Vampire circus."}
+citations: {"chicago": "Eric Somer, “DVDs. A Serbian film,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 61–64.", "mla": "Somer, Eric. “DVDs. A Serbian film.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 61–64.", "apa": "Somer, E. (2012, Mar-Apr). DVDs. A Serbian film. <em>Video Watchdog</em>, <em>1</em>(167), 61–64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

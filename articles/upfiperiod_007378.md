@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Documentary film classics."
-title_html: "Books - Documentary film classics."
+title: "Books. Documentary film classics."
+title_html: "Books. Documentary film classics."
 permalink: "/articles/upfiperiod_007378.html"
 objectid: "upfiperiod_007378"
 article_identifier: "UPFI-TCC-PER-00114.015"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 15
 issue_total: 134
-nearby: [{"id": "upfiperiod_007375", "title": "Books - The art of looking in Hitchcock's rear window.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007376", "title": "Books - The Beatles movies.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007377", "title": "Books - The crying game; the right stuff; the thing.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007378", "title": "Books - Documentary film classics.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007379", "title": "Books - Film essys and criticism.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007380", "title": "Books - The films of Jacques Tati.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_007381", "title": "Books - Blade runner.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007377", "title": "Books - The crying game; the right stuff; the thing."}
-next: {"id": "upfiperiod_007379", "title": "Books - Film essys and criticism."}
-citations: {"chicago": "Peter Matthews, “Books - Documentary film classics,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 30.", "mla": "Matthews, Peter. “Books - Documentary film classics.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 30.", "apa": "Matthews, P. (1997, Nov). Books - Documentary film classics. <em>Sight and Sound</em>, <em>7</em>(11), 30."}
+nearby: [{"id": "upfiperiod_007375", "title": "Books. The art of looking in Hitchcock's rear window.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007376", "title": "Books. The Beatles movies.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007377", "title": "Books. The crying game; the right stuff; the thing.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007378", "title": "Books. Documentary film classics.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007379", "title": "Books. Film essys and criticism.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007380", "title": "Books. The films of Jacques Tati.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_007381", "title": "Books. Blade runner.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007377", "title": "Books. The crying game; the right stuff; the thing."}
+next: {"id": "upfiperiod_007379", "title": "Books. Film essys and criticism."}
+citations: {"chicago": "Peter Matthews, “Books. Documentary film classics,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 30.", "mla": "Matthews, Peter. “Books. Documentary film classics.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 30.", "apa": "Matthews, P. (1997, Nov). Books. Documentary film classics. <em>Sight and Sound</em>, <em>7</em>(11), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

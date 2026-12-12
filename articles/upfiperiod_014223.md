@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Elstree."
-title_html: "The Bookshelf - <em>Elstree</em>."
+title: "The Bookshelf. Elstree."
+title_html: "The Bookshelf. <em>Elstree</em>."
 permalink: "/articles/upfiperiod_014223.html"
 objectid: "upfiperiod_014223"
 article_identifier: "UPFI-TCC-PER-00294.003"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 3
 issue_total: 31
-nearby: [{"id": "upfiperiod_014221", "title": "From the Editor", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014222", "title": "New Products", "pages": "pp. 20-30 (11 p)", "here": false}, {"id": "upfiperiod_014223", "title": "The Bookshelf - <em>Elstree</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014224", "title": "The Bookshelf - <em>Tales of the Hollywood Raj</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014225", "title": "The Bookshelf - <em>New German Film: The Displaced Image</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014226", "title": "The Bookshelf - <em>The Epic Film</em>.", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014221", "title": "From the Editor", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014222", "title": "New Products", "pages": "pp. 20-30 (11 p)", "here": false}, {"id": "upfiperiod_014223", "title": "The Bookshelf. <em>Elstree</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014224", "title": "The Bookshelf. <em>Tales of the Hollywood Raj</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014225", "title": "The Bookshelf. <em>New German Film: The Displaced Image</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014226", "title": "The Bookshelf. <em>The Epic Film</em>.", "pages": "p. 32 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014222", "title": "New Products"}
-next: {"id": "upfiperiod_014224", "title": "The Bookshelf - <em>Tales of the Hollywood Raj</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Elstree</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 32.", "mla": "George, George L.. “The Bookshelf - <em>Elstree</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 32.", "apa": "George, G. L. (1984, June). The Bookshelf - Elstree. <em>American Cinematographer</em>, <em>65</em>(6), 32."}
+next: {"id": "upfiperiod_014224", "title": "The Bookshelf. <em>Tales of the Hollywood Raj</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Elstree</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 32.", "mla": "George, George L.. “The Bookshelf. <em>Elstree</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 32.", "apa": "George, G. L. (1984, June). The Bookshelf. Elstree. <em>American Cinematographer</em>, <em>65</em>(6), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

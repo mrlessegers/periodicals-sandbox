@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The straight story."
-title_html: "Video - The straight story."
+title: "Video. The straight story."
+title_html: "Video. The straight story."
 permalink: "/articles/upfiperiod_008329.html"
 objectid: "upfiperiod_008329"
 article_identifier: "UPFI-TCC-PER-00122.085"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 85
 issue_total: 99
-nearby: [{"id": "upfiperiod_008326", "title": "Video - Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008327", "title": "Video - Silkwood.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008328", "title": "Video - Spellbound.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008329", "title": "Video - The straight story.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008330", "title": "Video - With or without you.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008331", "title": "Video - Young Frankenstein.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008332", "title": "Video - Beau travail.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008328", "title": "Video - Spellbound."}
-next: {"id": "upfiperiod_008330", "title": "Video - With or without you."}
-citations: {"chicago": "Geoffrey Macnab, “Video - The straight story,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video - The straight story.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video - The straight story. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
+nearby: [{"id": "upfiperiod_008326", "title": "Video. Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008327", "title": "Video. Silkwood.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008328", "title": "Video. Spellbound.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008329", "title": "Video. The straight story.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008330", "title": "Video. With or without you.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008331", "title": "Video. Young Frankenstein.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008332", "title": "Video. Beau travail.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008328", "title": "Video. Spellbound."}
+next: {"id": "upfiperiod_008330", "title": "Video. With or without you."}
+citations: {"chicago": "Geoffrey Macnab, “Video. The straight story,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video. The straight story.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video. The straight story. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

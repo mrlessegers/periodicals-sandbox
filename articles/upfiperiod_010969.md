@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Box set pick - Out 1 (Carlotta films, $99.95)."
-title_html: "Home movies - Box set pick - Out 1 (Carlotta films, $99.95)."
+title: "Home movies. Box set pick - Out 1 (Carlotta films, $99.95)."
+title_html: "Home movies. Box set pick - Out 1 (Carlotta films, $99.95)."
 permalink: "/articles/upfiperiod_010969.html"
 objectid: "upfiperiod_010969"
 article_identifier: "UPFI-TCC-PER-00160.118"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 118
 issue_total: 132
-nearby: [{"id": "upfiperiod_010966", "title": "Straight to DVD.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010967", "title": "Of interest.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010968", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010969", "title": "Home movies - Box set pick - Out 1 (Carlotta films, $99.95).", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010970", "title": "Home movies - Archive pick - The mad genius (Warner archive, $21.99).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010971", "title": "Home movies - Nonficiton pick - Let there be light: John Huston's wartime documentaries (Olive films, $24.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010972", "title": "Home movies - Counter-cinema pick - Death by hanging (Criterion, $29.95).", "pages": "p. 75 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010966", "title": "Straight to DVD.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010967", "title": "Of interest.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010968", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010969", "title": "Home movies. Box set pick - Out 1 (Carlotta films, $99.95).", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010970", "title": "Home movies. Archive pick - The mad genius (Warner archive, $21.99).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010971", "title": "Home movies. Nonficiton pick - Let there be light: John Huston's wartime documentaries (Olive films, $24.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010972", "title": "Home movies. Counter-cinema pick - Death by hanging (Criterion, $29.95).", "pages": "p. 75 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010968", "title": "Prime-time."}
-next: {"id": "upfiperiod_010970", "title": "Home movies - Archive pick - The mad genius (Warner archive, $21.99)."}
-citations: {"chicago": "Nicholas Elliott, “Home movies - Box set pick - Out 1 (Carlotta films, $99.95),” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 74.", "mla": "Elliott, Nicholas. “Home movies - Box set pick - Out 1 (Carlotta films, $99.95).” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 74.", "apa": "Elliott, N. (2016, Jan-Feb). Home movies - Box set pick - Out 1 (Carlotta films, $99.95). <em>Film Comment</em>, <em>52</em>(1), 74."}
+next: {"id": "upfiperiod_010970", "title": "Home movies. Archive pick - The mad genius (Warner archive, $21.99)."}
+citations: {"chicago": "Nicholas Elliott, “Home movies. Box set pick - Out 1 (Carlotta films, $99.95),” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 74.", "mla": "Elliott, Nicholas. “Home movies. Box set pick - Out 1 (Carlotta films, $99.95).” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 74.", "apa": "Elliott, N. (2016, Jan-Feb). Home movies. Box set pick - Out 1 (Carlotta films, $99.95). <em>Film Comment</em>, <em>52</em>(1), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

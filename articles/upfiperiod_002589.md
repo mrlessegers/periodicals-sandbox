@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - Le Grand jeu."
-title_html: "Staff Recommendations - Le Grand jeu."
+title: "Staff Recommendations. Le Grand jeu."
+title_html: "Staff Recommendations. Le Grand jeu."
 permalink: "/articles/upfiperiod_002589.html"
 objectid: "upfiperiod_002589"
 article_identifier: "UPFI-TCC-PER-00066.022"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 22
 issue_total: 34
-nearby: [{"id": "upfiperiod_002586", "title": "DVD Reviews - Meet John Doe.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_002587", "title": "Staff Recommendations - Cronos.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002588", "title": "Staff Recommendations - Mutum.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002589", "title": "Staff Recommendations - Le Grand jeu.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_002590", "title": "Staff Recommendations - Stars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002591", "title": "Staff Recommendations - Topsy-Turvy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002592", "title": "Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.", "pages": "pp. 62-63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002588", "title": "Staff Recommendations - Mutum."}
-next: {"id": "upfiperiod_002590", "title": "Staff Recommendations - Stars."}
-citations: {"chicago": "Richard Porton, “Staff Recommendations - Le Grand jeu,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 61.", "mla": "Porton, Richard. “Staff Recommendations - Le Grand jeu.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 61.", "apa": "Porton, R. (2011, Summer). Staff Recommendations - Le Grand jeu. <em>Cineaste</em>, <em>36</em>(3), 61."}
+nearby: [{"id": "upfiperiod_002586", "title": "DVD Reviews. Meet John Doe.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_002587", "title": "Staff Recommendations. Cronos.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002588", "title": "Staff Recommendations. Mutum.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002589", "title": "Staff Recommendations. Le Grand jeu.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_002590", "title": "Staff Recommendations. Stars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002591", "title": "Staff Recommendations. Topsy-Turvy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002592", "title": "Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.", "pages": "pp. 62-63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002588", "title": "Staff Recommendations. Mutum."}
+next: {"id": "upfiperiod_002590", "title": "Staff Recommendations. Stars."}
+citations: {"chicago": "Richard Porton, “Staff Recommendations. Le Grand jeu,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 61.", "mla": "Porton, Richard. “Staff Recommendations. Le Grand jeu.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 61.", "apa": "Porton, R. (2011, Summer). Staff Recommendations. Le Grand jeu. <em>Cineaste</em>, <em>36</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

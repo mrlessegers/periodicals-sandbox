@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Terra incognita - Syrakus."
-title_html: "Terra incognita - Syrakus."
+title: "Terra incognita. Syrakus."
+title_html: "Terra incognita. Syrakus."
 permalink: "/articles/upfiperiod_010241.html"
 objectid: "upfiperiod_010241"
 article_identifier: "UPFI-TCC-PER-00152.100"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 100
 issue_total: 146
-nearby: [{"id": "upfiperiod_010238", "title": "Terra incognita - Nightfall.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_010239", "title": "Terra incognita - On the edge (sur la planche).", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010240", "title": "Terra incognita - Rua aperana 52.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010241", "title": "Terra incognita - Syrakus.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_010242", "title": "Terra incognita - Today.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010243", "title": "Terra incognita - The wall.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010244", "title": "Pixel perfect: the year in animation from industrial to DIY.", "pages": "pp. 43-44 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_010240", "title": "Terra incognita - Rua aperana 52."}
-next: {"id": "upfiperiod_010242", "title": "Terra incognita - Today."}
-citations: {"chicago": "Olaf Moller, “Terra incognita - Syrakus,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 42.", "mla": "Moller, Olaf. “Terra incognita - Syrakus.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 42.", "apa": "Moller, O. (2013, Jan-Feb). Terra incognita - Syrakus. <em>Film Comment</em>, <em>49</em>(1), 42."}
+nearby: [{"id": "upfiperiod_010238", "title": "Terra incognita. Nightfall.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_010239", "title": "Terra incognita. On the edge (sur la planche).", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010240", "title": "Terra incognita. Rua aperana 52.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010241", "title": "Terra incognita. Syrakus.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_010242", "title": "Terra incognita. Today.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010243", "title": "Terra incognita. The wall.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010244", "title": "Pixel perfect: the year in animation from industrial to DIY.", "pages": "pp. 43-44 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_010240", "title": "Terra incognita. Rua aperana 52."}
+next: {"id": "upfiperiod_010242", "title": "Terra incognita. Today."}
+citations: {"chicago": "Olaf Moller, “Terra incognita. Syrakus,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 42.", "mla": "Moller, Olaf. “Terra incognita. Syrakus.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 42.", "apa": "Moller, O. (2013, Jan-Feb). Terra incognita. Syrakus. <em>Film Comment</em>, <em>49</em>(1), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

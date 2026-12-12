@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Stefan Zweig: Farewell to Euroupe."
-title_html: "Film Reviews - Stefan Zweig: Farewell to Euroupe."
+title: "Film Reviews. Stefan Zweig: Farewell to Euroupe."
+title_html: "Film Reviews. Stefan Zweig: Farewell to Euroupe."
 permalink: "/articles/upfiperiod_002835.html"
 objectid: "upfiperiod_002835"
 article_identifier: "UPFI-TCC-PER-00072.036"
@@ -26,10 +26,10 @@ issue_year: "2017"
 link_external: ""
 position: 36
 issue_total: 61
-nearby: [{"id": "upfiperiod_002832", "title": "Film Reviews - Lady Macbeth.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002833", "title": "Film Reviews - War Machine.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_002834", "title": "Film Reviews - Their Finest.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002835", "title": "Film Reviews - Stefan Zweig: Farewell to Euroupe.", "pages": "pp. 46-48 (3 p)", "here": true}, {"id": "upfiperiod_002836", "title": "Film Reviews - Manifesto.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002837", "title": "Film Reviews - The Lovers.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002838", "title": "Home Video - Blow-Up.", "pages": "pp. 54-56 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002834", "title": "Film Reviews - Their Finest."}
-next: {"id": "upfiperiod_002836", "title": "Film Reviews - Manifesto."}
-citations: {"chicago": "Darragh O'Donoghue, “Film Reviews - Stefan Zweig: Farewell to Euroupe,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 46–48.", "mla": "O'Donoghue, Darragh. “Film Reviews - Stefan Zweig: Farewell to Euroupe.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 46–48.", "apa": "O'Donoghue, D. (2017, Fall). Film Reviews - Stefan Zweig: Farewell to Euroupe. <em>Cineaste</em>, <em>42</em>(4), 46–48."}
+nearby: [{"id": "upfiperiod_002832", "title": "Film Reviews. Lady Macbeth.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002833", "title": "Film Reviews. War Machine.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_002834", "title": "Film Reviews. Their Finest.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002835", "title": "Film Reviews. Stefan Zweig: Farewell to Euroupe.", "pages": "pp. 46-48 (3 p)", "here": true}, {"id": "upfiperiod_002836", "title": "Film Reviews. Manifesto.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002837", "title": "Film Reviews. The Lovers.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002838", "title": "Home Video. Blow-Up.", "pages": "pp. 54-56 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002834", "title": "Film Reviews. Their Finest."}
+next: {"id": "upfiperiod_002836", "title": "Film Reviews. Manifesto."}
+citations: {"chicago": "Darragh O'Donoghue, “Film Reviews. Stefan Zweig: Farewell to Euroupe,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 46–48.", "mla": "O'Donoghue, Darragh. “Film Reviews. Stefan Zweig: Farewell to Euroupe.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 46–48.", "apa": "O'Donoghue, D. (2017, Fall). Film Reviews. Stefan Zweig: Farewell to Euroupe. <em>Cineaste</em>, <em>42</em>(4), 46–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Avanti!"
-title_html: "Video - Avanti!"
+title: "Video. Avanti!"
+title_html: "Video. Avanti!"
 permalink: "/articles/upfiperiod_007336.html"
 objectid: "upfiperiod_007336"
 article_identifier: "UPFI-TCC-PER-00113.067"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 67
 issue_total: 93
-nearby: [{"id": "upfiperiod_007333", "title": "Video - Welcome to planet Earth.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_007334", "title": "Private view - Three cuts and you're out.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007335", "title": "Video - Angel of vegeance/Ms. 45.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007336", "title": "Video - Avanti!", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_007337", "title": "Video - The birthday party.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007338", "title": "Video - Breaking the waves.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007339", "title": "Video - The cable guy.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007335", "title": "Video - Angel of vegeance/Ms. 45."}
-next: {"id": "upfiperiod_007337", "title": "Video - The birthday party."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Avanti!,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Avanti!.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video - Avanti!. <em>Sight and Sound</em>, <em>7</em>(10), 69."}
+nearby: [{"id": "upfiperiod_007333", "title": "Video. Welcome to planet Earth.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_007334", "title": "Private view. Three cuts and you're out.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007335", "title": "Video. Angel of vegeance/Ms. 45.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007336", "title": "Video. Avanti!", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_007337", "title": "Video. The birthday party.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007338", "title": "Video. Breaking the waves.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007339", "title": "Video. The cable guy.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007335", "title": "Video. Angel of vegeance/Ms. 45."}
+next: {"id": "upfiperiod_007337", "title": "Video. The birthday party."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Avanti!,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Avanti!.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video. Avanti!. <em>Sight and Sound</em>, <em>7</em>(10), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

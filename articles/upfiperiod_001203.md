@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 2
 issue_total: 59
-nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic - Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic - Long Dark Knight.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001206", "title": "Headless Horseman.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic. Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic. Long Dark Knight.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001206", "title": "Headless Horseman.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001202", "title": "Editorial."}
-next: {"id": "upfiperiod_001204", "title": "Hollywood Gothic - Angel, Back from Hell."}
+next: {"id": "upfiperiod_001204", "title": "Hollywood Gothic. Angel, Back from Hell."}
 citations: {"chicago": "Jay Stevenson, “Release Schedule,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 4.", "mla": "Stevenson, Jay. “Release Schedule.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 4.", "apa": "Stevenson, J. (1998, Oct). Release Schedule. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

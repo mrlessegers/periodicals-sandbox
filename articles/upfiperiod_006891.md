@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - La passione."
-title_html: "Reviews - La passione."
+title: "Reviews. La passione."
+title_html: "Reviews. La passione."
 permalink: "/articles/upfiperiod_006891.html"
 objectid: "upfiperiod_006891"
 article_identifier: "UPFI-TCC-PER-00109.031"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 31
 issue_total: 100
-nearby: [{"id": "upfiperiod_006888", "title": "Reviews - Microcosmos/ microcosmos le peuple de l'herbe.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006889", "title": "Reviews - Moll Flanders.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_006890", "title": "Reviews - Mon homme.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006891", "title": "Reviews - La passione.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006892", "title": "Reviews - The relic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006893", "title": "Reviews - See how they fall/ regarde les hommes tomber.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006894", "title": "Reviews - Space truckers.", "pages": "pp. 62-63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006890", "title": "Reviews - Mon homme."}
-next: {"id": "upfiperiod_006892", "title": "Reviews - The relic."}
-citations: {"chicago": "Philip Kemp, “Reviews - La passione,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 60.", "mla": "Kemp, Philip. “Reviews - La passione.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 60.", "apa": "Kemp, P. (1997, June). Reviews - La passione. <em>Sight and Sound</em>, <em>7</em>(6), 60."}
+nearby: [{"id": "upfiperiod_006888", "title": "Reviews. Microcosmos/ microcosmos le peuple de l'herbe.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006889", "title": "Reviews. Moll Flanders.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_006890", "title": "Reviews. Mon homme.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006891", "title": "Reviews. La passione.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006892", "title": "Reviews. The relic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006893", "title": "Reviews. See how they fall/ regarde les hommes tomber.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006894", "title": "Reviews. Space truckers.", "pages": "pp. 62-63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006890", "title": "Reviews. Mon homme."}
+next: {"id": "upfiperiod_006892", "title": "Reviews. The relic."}
+citations: {"chicago": "Philip Kemp, “Reviews. La passione,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 60.", "mla": "Kemp, Philip. “Reviews. La passione.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 60.", "apa": "Kemp, P. (1997, June). Reviews. La passione. <em>Sight and Sound</em>, <em>7</em>(6), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

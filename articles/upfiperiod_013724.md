@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Six Inch Spikes."
-title_html: "Nightmare Library - <em>Six Inch Spikes</em>."
+title: "Nightmare Library. Six Inch Spikes."
+title_html: "Nightmare Library. <em>Six Inch Spikes</em>."
 permalink: "/articles/upfiperiod_013724.html"
 objectid: "upfiperiod_013724"
 article_identifier: "UPFI-TCC-PER-00270.020"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 20
 issue_total: 23
-nearby: [{"id": "upfiperiod_013721", "title": "Sinner and Saint", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_013722", "title": "Drac of All Trades", "pages": "pp. 68-70, 82 (4 p)", "here": false}, {"id": "upfiperiod_013723", "title": "Nightmare Library - <em>The Company: The Story of a Murderer</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013724", "title": "Nightmare Library - <em>Six Inch Spikes</em>.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_013725", "title": "Nightmare Library - <em>Hell on Earth</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013726", "title": "Nightmare Library - <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013727", "title": "Nightmare Library - <em>An Analytical Guide to Television's One Step Beyond, 1959-1961</em>.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013723", "title": "Nightmare Library - <em>The Company: The Story of a Murderer</em>."}
-next: {"id": "upfiperiod_013725", "title": "Nightmare Library - <em>Hell on Earth</em>."}
-citations: {"chicago": "Thomas Deja, “Nightmare Library - <em>Six Inch Spikes</em>,” <em>Fangoria</em> no. 205 (Aug 2001): 72.", "mla": "Deja, Thomas. “Nightmare Library - <em>Six Inch Spikes</em>.” <em>Fangoria</em>, no. 205, Aug 2001, p. 72.", "apa": "Deja, T. (2001, Aug). Nightmare Library - Six Inch Spikes. <em>Fangoria</em>(205), 72."}
+nearby: [{"id": "upfiperiod_013721", "title": "Sinner and Saint", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_013722", "title": "Drac of All Trades", "pages": "pp. 68-70, 82 (4 p)", "here": false}, {"id": "upfiperiod_013723", "title": "Nightmare Library. <em>The Company: The Story of a Murderer</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013724", "title": "Nightmare Library. <em>Six Inch Spikes</em>.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_013725", "title": "Nightmare Library. <em>Hell on Earth</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013726", "title": "Nightmare Library. <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013727", "title": "Nightmare Library. <em>An Analytical Guide to Television's One Step Beyond, 1959-1961</em>.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013723", "title": "Nightmare Library. <em>The Company: The Story of a Murderer</em>."}
+next: {"id": "upfiperiod_013725", "title": "Nightmare Library. <em>Hell on Earth</em>."}
+citations: {"chicago": "Thomas Deja, “Nightmare Library. <em>Six Inch Spikes</em>,” <em>Fangoria</em> no. 205 (Aug 2001): 72.", "mla": "Deja, Thomas. “Nightmare Library. <em>Six Inch Spikes</em>.” <em>Fangoria</em>, no. 205, Aug 2001, p. 72.", "apa": "Deja, T. (2001, Aug). Nightmare Library. Six Inch Spikes. <em>Fangoria</em>(205), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

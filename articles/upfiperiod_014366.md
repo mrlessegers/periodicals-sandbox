@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Alien (1979)."
-title_html: "Software reviews - Alien (1979)."
+title: "Software reviews. Alien (1979)."
+title_html: "Software reviews. Alien (1979)."
 permalink: "/articles/upfiperiod_014366.html"
 objectid: "upfiperiod_014366"
 article_identifier: "UPFI-TCC-PER-00170.028"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 28
 issue_total: 66
-nearby: [{"id": "upfiperiod_014363", "title": "Software reviews - The thing.", "pages": "pp. 118-119 (2 p)", "here": false}, {"id": "upfiperiod_014364", "title": "Software reviews - Dr. Cyclops.", "pages": "p. 119 (1 p)", "here": false}, {"id": "upfiperiod_014365", "title": "Software reviews - 2001: a space odyssey (1968).", "pages": "p. 120 (1 p)", "here": false}, {"id": "upfiperiod_014366", "title": "Software reviews - Alien (1979).", "pages": "p. 121 (1 p)", "here": true}, {"id": "upfiperiod_014367", "title": "Software reviews - Blade runner (1982).", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_014368", "title": "Software reviews - Brainstorm (1982).", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_014369", "title": "Software reviews - THX 1138 (1971).", "pages": "pp. 121-122 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014365", "title": "Software reviews - 2001: a space odyssey (1968)."}
-next: {"id": "upfiperiod_014367", "title": "Software reviews - Blade runner (1982)."}
-citations: {"chicago": "Jim Millick, “Software reviews - Alien (1979),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 121.", "mla": "Millick, Jim. “Software reviews - Alien (1979).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 121.", "apa": "Millick, J. (1991, Fall). Software reviews - Alien (1979). <em>The Perfect Vision</em>, <em>3</em>(11), 121."}
+nearby: [{"id": "upfiperiod_014363", "title": "Software reviews. The thing.", "pages": "pp. 118-119 (2 p)", "here": false}, {"id": "upfiperiod_014364", "title": "Software reviews. Dr. Cyclops.", "pages": "p. 119 (1 p)", "here": false}, {"id": "upfiperiod_014365", "title": "Software reviews. 2001: a space odyssey (1968).", "pages": "p. 120 (1 p)", "here": false}, {"id": "upfiperiod_014366", "title": "Software reviews. Alien (1979).", "pages": "p. 121 (1 p)", "here": true}, {"id": "upfiperiod_014367", "title": "Software reviews. Blade runner (1982).", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_014368", "title": "Software reviews. Brainstorm (1982).", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_014369", "title": "Software reviews. THX 1138 (1971).", "pages": "pp. 121-122 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014365", "title": "Software reviews. 2001: a space odyssey (1968)."}
+next: {"id": "upfiperiod_014367", "title": "Software reviews. Blade runner (1982)."}
+citations: {"chicago": "Jim Millick, “Software reviews. Alien (1979),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 121.", "mla": "Millick, Jim. “Software reviews. Alien (1979).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 121.", "apa": "Millick, J. (1991, Fall). Software reviews. Alien (1979). <em>The Perfect Vision</em>, <em>3</em>(11), 121."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

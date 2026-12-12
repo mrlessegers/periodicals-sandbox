@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Commandments."
-title_html: "Video - Commandments."
+title: "Video. Commandments."
+title_html: "Video. Commandments."
 permalink: "/articles/upfiperiod_008222.html"
 objectid: "upfiperiod_008222"
 article_identifier: "UPFI-TCC-PER-00121.084"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 84
 issue_total: 105
-nearby: [{"id": "upfiperiod_008219", "title": "Video - The big steal.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008220", "title": "Video - The body snatcher.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008221", "title": "Video - The chamber.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008222", "title": "Video - Commandments.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008223", "title": "Video - Farewell my lovely/US murder my street.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008224", "title": "Video - Free Willy 3 the rescue.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008225", "title": "Video - Gothic.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008221", "title": "Video - The chamber."}
-next: {"id": "upfiperiod_008223", "title": "Video - Farewell my lovely/US murder my street."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Commandments,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Commandments.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - Commandments. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
+nearby: [{"id": "upfiperiod_008219", "title": "Video. The big steal.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008220", "title": "Video. The body snatcher.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008221", "title": "Video. The chamber.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008222", "title": "Video. Commandments.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008223", "title": "Video. Farewell my lovely/US murder my street.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008224", "title": "Video. Free Willy 3 the rescue.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008225", "title": "Video. Gothic.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008221", "title": "Video. The chamber."}
+next: {"id": "upfiperiod_008223", "title": "Video. Farewell my lovely/US murder my street."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Commandments,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Commandments.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. Commandments. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Close-up/namayeh nazdik."
-title_html: "Video - Close-up/namayeh nazdik."
+title: "Video. Close-up/namayeh nazdik."
+title_html: "Video. Close-up/namayeh nazdik."
 permalink: "/articles/upfiperiod_008111.html"
 objectid: "upfiperiod_008111"
 article_identifier: "UPFI-TCC-PER-00120.079"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 79
 issue_total: 105
-nearby: [{"id": "upfiperiod_008108", "title": "Video - Big night.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008109", "title": "Video - The blues brothers.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008110", "title": "Video - Cattle queen of Montana.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008111", "title": "Video - Close-up/namayeh nazdik.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008112", "title": "Video - Dangerous ground.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008113", "title": "Video - Dirty dingus mangee.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008114", "title": "Video - Escape to Burma.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008110", "title": "Video - Cattle queen of Montana."}
-next: {"id": "upfiperiod_008112", "title": "Video - Dangerous ground."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Close-up/namayeh nazdik,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Close-up/namayeh nazdik.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - Close-up/namayeh nazdik. <em>Sight and Sound</em>, <em>8</em>(7), 61."}
+nearby: [{"id": "upfiperiod_008108", "title": "Video. Big night.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008109", "title": "Video. The blues brothers.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008110", "title": "Video. Cattle queen of Montana.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008111", "title": "Video. Close-up/namayeh nazdik.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008112", "title": "Video. Dangerous ground.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008113", "title": "Video. Dirty dingus mangee.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008114", "title": "Video. Escape to Burma.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008110", "title": "Video. Cattle queen of Montana."}
+next: {"id": "upfiperiod_008112", "title": "Video. Dangerous ground."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Close-up/namayeh nazdik,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Close-up/namayeh nazdik.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. Close-up/namayeh nazdik. <em>Sight and Sound</em>, <em>8</em>(7), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

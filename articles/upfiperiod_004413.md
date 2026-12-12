@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Indencent Proposal."
-title_html: "Video - <em>Indencent Proposal</em>."
+title: "Video. Indencent Proposal."
+title_html: "Video. <em>Indencent Proposal</em>."
 permalink: "/articles/upfiperiod_004413.html"
 objectid: "upfiperiod_004413"
 article_identifier: "UPFI-TCC-PER-00087.089"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 89
 issue_total: 121
-nearby: [{"id": "upfiperiod_004410", "title": "Video - <em>The Heartbreak Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004411", "title": "Video - <em>Un homme at Une Femme</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004412", "title": "Video - <em>Honeymood in Vegas</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004413", "title": "Video - <em>Indencent Proposal</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004414", "title": "Video - <em>The Iron Petticoat</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004415", "title": "Video - <em>The Lacemaker (La Dentelliere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004416", "title": "Video - <em>Lady Caroline Lamb</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004412", "title": "Video - <em>Honeymood in Vegas</em>."}
-next: {"id": "upfiperiod_004414", "title": "Video - <em>The Iron Petticoat</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Indencent Proposal</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Indencent Proposal</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Indencent Proposal. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+nearby: [{"id": "upfiperiod_004410", "title": "Video. <em>The Heartbreak Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004411", "title": "Video. <em>Un homme at Une Femme</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004412", "title": "Video. <em>Honeymood in Vegas</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004413", "title": "Video. <em>Indencent Proposal</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004414", "title": "Video. <em>The Iron Petticoat</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004415", "title": "Video. <em>The Lacemaker (La Dentelliere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004416", "title": "Video. <em>Lady Caroline Lamb</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004412", "title": "Video. <em>Honeymood in Vegas</em>."}
+next: {"id": "upfiperiod_004414", "title": "Video. <em>The Iron Petticoat</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Indencent Proposal</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Indencent Proposal</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Indencent Proposal. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

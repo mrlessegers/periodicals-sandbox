@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Toronto."
-title_html: "Festivals - Toronto."
+title: "Festivals. Toronto."
+title_html: "Festivals. Toronto."
 permalink: "/articles/upfiperiod_001811.html"
 objectid: "upfiperiod_001811"
 article_identifier: "UPFI-TCC-PER-00041.038"
@@ -26,10 +26,10 @@ issue_year: "1994-1995"
 link_external: ""
 position: 38
 issue_total: 52
-nearby: [{"id": "upfiperiod_001808", "title": "Festivals - Taormina.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_001809", "title": "Festivals - Telluride.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_001810", "title": "Festivals - Tokyo.", "pages": "pp. 92-93 (2 p)", "here": false}, {"id": "upfiperiod_001811", "title": "Festivals - Toronto.", "pages": "pp. 94-95 (2 p)", "here": true}, {"id": "upfiperiod_001812", "title": "Festivals - Vancouver.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001813", "title": "Festivals - San Sebastian.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_001814", "title": "Festivals - Venice.", "pages": "p. 96 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001810", "title": "Festivals - Tokyo."}
-next: {"id": "upfiperiod_001812", "title": "Festivals - Vancouver."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Toronto,” <em>Cinemaya: The Asian Film Quarterly</em> 25 & 26, no. 1 (Autumn-Winter 1994-1995): 94–95.", "mla": "Vasudev, Aruna. “Festivals - Toronto.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 25 & 26, no. 1, Autumn-Winter 1994-1995, pp. 94–95.", "apa": "Vasudev, A. (1994-1995, Autumn-Winter). Festivals - Toronto. <em>Cinemaya: The Asian Film Quarterly</em>, <em>25 & 26</em>(1), 94–95."}
+nearby: [{"id": "upfiperiod_001808", "title": "Festivals. Taormina.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_001809", "title": "Festivals. Telluride.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_001810", "title": "Festivals. Tokyo.", "pages": "pp. 92-93 (2 p)", "here": false}, {"id": "upfiperiod_001811", "title": "Festivals. Toronto.", "pages": "pp. 94-95 (2 p)", "here": true}, {"id": "upfiperiod_001812", "title": "Festivals. Vancouver.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001813", "title": "Festivals. San Sebastian.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_001814", "title": "Festivals. Venice.", "pages": "p. 96 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001810", "title": "Festivals. Tokyo."}
+next: {"id": "upfiperiod_001812", "title": "Festivals. Vancouver."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Toronto,” <em>Cinemaya: The Asian Film Quarterly</em> 25 & 26, no. 1 (Autumn-Winter 1994-1995): 94–95.", "mla": "Vasudev, Aruna. “Festivals. Toronto.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 25 & 26, no. 1, Autumn-Winter 1994-1995, pp. 94–95.", "apa": "Vasudev, A. (1994-1995, Autumn-Winter). Festivals. Toronto. <em>Cinemaya: The Asian Film Quarterly</em>, <em>25 & 26</em>(1), 94–95."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

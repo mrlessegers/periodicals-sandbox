@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pink Narcissus."
-title_html: "Video - <em>Pink Narcissus</em>."
+title: "Video. Pink Narcissus."
+title_html: "Video. <em>Pink Narcissus</em>."
 permalink: "/articles/upfiperiod_003649.html"
 objectid: "upfiperiod_003649"
 article_identifier: "UPFI-TCC-PER-00081.106"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 106
 issue_total: 131
-nearby: [{"id": "upfiperiod_003646", "title": "Video - <em>Meeting Venus</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003647", "title": "Video - <em>The Naked Gun 2 1/2: The Smell of Fear</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003648", "title": "Video - <em>On the Black Hill</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003649", "title": "Video - <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003650", "title": "Video - <em>Point Break</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003651", "title": "Video - <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003652", "title": "Video - <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003648", "title": "Video - <em>On the Black Hill</em>."}
-next: {"id": "upfiperiod_003650", "title": "Video - <em>Point Break</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Pink Narcissus</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>Pink Narcissus</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - Pink Narcissus. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003646", "title": "Video. <em>Meeting Venus</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003647", "title": "Video. <em>The Naked Gun 2 1/2: The Smell of Fear</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003648", "title": "Video. <em>On the Black Hill</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003649", "title": "Video. <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003650", "title": "Video. <em>Point Break</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003651", "title": "Video. <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003652", "title": "Video. <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003648", "title": "Video. <em>On the Black Hill</em>."}
+next: {"id": "upfiperiod_003650", "title": "Video. <em>Point Break</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Pink Narcissus</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>Pink Narcissus</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. Pink Narcissus. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

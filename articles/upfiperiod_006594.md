@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Juror."
-title_html: "Video - <em>The Juror</em>."
+title: "Video. The Juror."
+title_html: "Video. <em>The Juror</em>."
 permalink: "/articles/upfiperiod_006594.html"
 objectid: "upfiperiod_006594"
 article_identifier: "UPFI-TCC-PER-00106.111"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 111
 issue_total: 144
-nearby: [{"id": "upfiperiod_006591", "title": "Video - <em>Hackers</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006592", "title": "Video - <em>Heaven's Prisoners</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006593", "title": "Video - <em>It's My Party</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006594", "title": "Video - <em>The Juror</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_006595", "title": "Video - <em>Mission Impossible</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006596", "title": "Video - <em>Rainbow</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006597", "title": "Video - <em>Screamers</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006593", "title": "Video - <em>It's My Party</em>."}
-next: {"id": "upfiperiod_006595", "title": "Video - <em>Mission Impossible</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Juror</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 66.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Juror</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 66.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - The Juror. <em>Sight and Sound</em>, <em>7</em>(2), 66."}
+nearby: [{"id": "upfiperiod_006591", "title": "Video. <em>Hackers</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006592", "title": "Video. <em>Heaven's Prisoners</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006593", "title": "Video. <em>It's My Party</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006594", "title": "Video. <em>The Juror</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_006595", "title": "Video. <em>Mission Impossible</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006596", "title": "Video. <em>Rainbow</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006597", "title": "Video. <em>Screamers</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006593", "title": "Video. <em>It's My Party</em>."}
+next: {"id": "upfiperiod_006595", "title": "Video. <em>Mission Impossible</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Juror</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 66.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Juror</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 66.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. The Juror. <em>Sight and Sound</em>, <em>7</em>(2), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

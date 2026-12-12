@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The apocalypse now book."
-title_html: "Books - The apocalypse now book."
+title: "Books. The apocalypse now book."
+title_html: "Books. The apocalypse now book."
 permalink: "/articles/upfiperiod_008362.html"
 objectid: "upfiperiod_008362"
 article_identifier: "UPFI-TCC-PER-00123.018"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 18
 issue_total: 93
-nearby: [{"id": "upfiperiod_008359", "title": "Books - American politics in Hollywood.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_008360", "title": "Books - A century of films: personal best.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_008361", "title": "Books - A chorus of raspberries: British film comedy 1929-1939.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_008362", "title": "Books - The apocalypse now book.", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_008363", "title": "Books - Dead man.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008364", "title": "Books - Encore Hollywood: remaking French cinema.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008365", "title": "Books - Film, television, and the left 1950-1970.", "pages": "pp. 29-30 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008361", "title": "Books - A chorus of raspberries: British film comedy 1929-1939."}
-next: {"id": "upfiperiod_008363", "title": "Books - Dead man."}
-citations: {"chicago": "Charlotte O'Sullivan, “Books - The apocalypse now book,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 29.", "mla": "O'Sullivan, Charlotte. “Books - The apocalypse now book.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 29.", "apa": "O'Sullivan, C. (2001, Feb). Books - The apocalypse now book. <em>Sight and Sound</em>, <em>11</em>(2), 29."}
+nearby: [{"id": "upfiperiod_008359", "title": "Books. American politics in Hollywood.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_008360", "title": "Books. A century of films: personal best.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_008361", "title": "Books. A chorus of raspberries: British film comedy 1929-1939.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_008362", "title": "Books. The apocalypse now book.", "pages": "p. 29 (1 p)", "here": true}, {"id": "upfiperiod_008363", "title": "Books. Dead man.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008364", "title": "Books. Encore Hollywood: remaking French cinema.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008365", "title": "Books. Film, television, and the left 1950-1970.", "pages": "pp. 29-30 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008361", "title": "Books. A chorus of raspberries: British film comedy 1929-1939."}
+next: {"id": "upfiperiod_008363", "title": "Books. Dead man."}
+citations: {"chicago": "Charlotte O'Sullivan, “Books. The apocalypse now book,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 29.", "mla": "O'Sullivan, Charlotte. “Books. The apocalypse now book.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 29.", "apa": "O'Sullivan, C. (2001, Feb). Books. The apocalypse now book. <em>Sight and Sound</em>, <em>11</em>(2), 29."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

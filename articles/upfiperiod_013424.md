@@ -26,7 +26,7 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 21
-nearby: [{"id": "upfiperiod_013423", "title": "Gorillas in Her Midst", "pages": "pp. 12-17, 74 (7 p)", "here": false}, {"id": "upfiperiod_013424", "title": "Frankenstein", "pages": "pp. 20-24, 75 (6 p)", "here": true}, {"id": "upfiperiod_013425", "title": "Dellamorte Dellamore", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops - <em>Lurking Fear</em> (PARAMOUNT).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013427", "title": "The Video Eye of Dr. Cyclops - <em>Body Puzzle</em> (TRIBORO).", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013423", "title": "Gorillas in Her Midst", "pages": "pp. 12-17, 74 (7 p)", "here": false}, {"id": "upfiperiod_013424", "title": "Frankenstein", "pages": "pp. 20-24, 75 (6 p)", "here": true}, {"id": "upfiperiod_013425", "title": "Dellamorte Dellamore", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops. <em>Lurking Fear</em> (PARAMOUNT).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013427", "title": "The Video Eye of Dr. Cyclops. <em>Body Puzzle</em> (TRIBORO).", "pages": "p. 32 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013423", "title": "Gorillas in Her Midst"}
 next: {"id": "upfiperiod_013425", "title": "Dellamorte Dellamore"}
 citations: {"chicago": "Ian Spelling, “Frankenstein,” <em>Fangoria</em> no. 137 (Oct 1994): 20–24, 75.", "mla": "Spelling, Ian. “Frankenstein.” <em>Fangoria</em>, no. 137, Oct 1994, pp. 20–24, 75.", "apa": "Spelling, I. (1994, Oct). Frankenstein. <em>Fangoria</em>(137), 20–24, 75."}

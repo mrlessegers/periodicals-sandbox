@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Getaway."
-title_html: "Video - <em>The Getaway</em>."
+title: "Video. The Getaway."
+title_html: "Video. <em>The Getaway</em>."
 permalink: "/articles/upfiperiod_004769.html"
 objectid: "upfiperiod_004769"
 article_identifier: "UPFI-TCC-PER-00090.085"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 85
 issue_total: 112
-nearby: [{"id": "upfiperiod_004766", "title": "Video - <em>The Distinguished Gentleman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004767", "title": "Video - <em>L'Eternel retour (Love Eternal)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004768", "title": "Video - <em>Flipper</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004769", "title": "Video - <em>The Getaway</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004770", "title": "Video - <em>La Gloire de mon pere (My Father's Glory)/Le Chateau de ma mere (My Mother's Castle)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004771", "title": "Video - <em>Gunhead</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004772", "title": "Video - <em>Hoffa</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004768", "title": "Video - <em>Flipper</em>."}
-next: {"id": "upfiperiod_004770", "title": "Video - <em>La Gloire de mon pere (My Father's Glory)/Le Chateau de ma mere (My Mother's Castle)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Getaway</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Getaway</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - The Getaway. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
+nearby: [{"id": "upfiperiod_004766", "title": "Video. <em>The Distinguished Gentleman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004767", "title": "Video. <em>L'Eternel retour (Love Eternal)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004768", "title": "Video. <em>Flipper</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004769", "title": "Video. <em>The Getaway</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004770", "title": "Video. <em>La Gloire de mon pere (My Father's Glory)/Le Chateau de ma mere (My Mother's Castle)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004771", "title": "Video. <em>Gunhead</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004772", "title": "Video. <em>Hoffa</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004768", "title": "Video. <em>Flipper</em>."}
+next: {"id": "upfiperiod_004770", "title": "Video. <em>La Gloire de mon pere (My Father's Glory)/Le Chateau de ma mere (My Mother's Castle)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Getaway</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Getaway</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. The Getaway. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

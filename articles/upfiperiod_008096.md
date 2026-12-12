@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - House arrest."
-title_html: "Video - House arrest."
+title: "Video. House arrest."
+title_html: "Video. House arrest."
 permalink: "/articles/upfiperiod_008096.html"
 objectid: "upfiperiod_008096"
 article_identifier: "UPFI-TCC-PER-00120.064"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 64
 issue_total: 105
-nearby: [{"id": "upfiperiod_008093", "title": "Video - Diary of a serial killer.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008094", "title": "Video - First time felon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008095", "title": "Video - Heist.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008096", "title": "Video - House arrest.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008097", "title": "Video - Killing time.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008098", "title": "Video - Kull the conqueror.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008099", "title": "Video - Let it be me.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008095", "title": "Video - Heist."}
-next: {"id": "upfiperiod_008097", "title": "Video - Killing time."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - House arrest,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - House arrest.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - House arrest. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
+nearby: [{"id": "upfiperiod_008093", "title": "Video. Diary of a serial killer.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008094", "title": "Video. First time felon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008095", "title": "Video. Heist.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008096", "title": "Video. House arrest.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008097", "title": "Video. Killing time.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008098", "title": "Video. Kull the conqueror.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008099", "title": "Video. Let it be me.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008095", "title": "Video. Heist."}
+next: {"id": "upfiperiod_008097", "title": "Video. Killing time."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. House arrest,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. House arrest.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. House arrest. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

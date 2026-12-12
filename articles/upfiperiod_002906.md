@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In the Pictures - San Francisco."
-title_html: "In the Pictures - San Francisco."
+title: "In the Pictures. San Francisco."
+title_html: "In the Pictures. San Francisco."
 permalink: "/articles/upfiperiod_002906.html"
 objectid: "upfiperiod_002906"
 article_identifier: "UPFI-TCC-PER-00074.007"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 7
 issue_total: 32
-nearby: [{"id": "upfiperiod_002903", "title": "In the Pictures - Berlin.", "pages": "p. 152 (1 p)", "here": false}, {"id": "upfiperiod_002904", "title": "In the Pictures - Under the Bed.", "pages": "p. 153 (1 p)", "here": false}, {"id": "upfiperiod_002905", "title": "In the Pictures - Dutch revival.", "pages": "pp. 153-154 (2 p)", "here": false}, {"id": "upfiperiod_002906", "title": "In the Pictures - San Francisco.", "pages": "p. 154 (1 p)", "here": true}, {"id": "upfiperiod_002907", "title": "Director's Rights and Copyright.", "pages": "pp. 156-158 (3 p)", "here": false}, {"id": "upfiperiod_002908", "title": "Take Six Soviets.", "pages": "pp. 159-162 (4 p)", "here": false}, {"id": "upfiperiod_002909", "title": "Shoptalk.", "pages": "pp. 163-169 (7 p)", "here": false}]
-prev: {"id": "upfiperiod_002905", "title": "In the Pictures - Dutch revival."}
+nearby: [{"id": "upfiperiod_002903", "title": "In the Pictures. Berlin.", "pages": "p. 152 (1 p)", "here": false}, {"id": "upfiperiod_002904", "title": "In the Pictures. Under the Bed.", "pages": "p. 153 (1 p)", "here": false}, {"id": "upfiperiod_002905", "title": "In the Pictures. Dutch revival.", "pages": "pp. 153-154 (2 p)", "here": false}, {"id": "upfiperiod_002906", "title": "In the Pictures. San Francisco.", "pages": "p. 154 (1 p)", "here": true}, {"id": "upfiperiod_002907", "title": "Director's Rights and Copyright.", "pages": "pp. 156-158 (3 p)", "here": false}, {"id": "upfiperiod_002908", "title": "Take Six Soviets.", "pages": "pp. 159-162 (4 p)", "here": false}, {"id": "upfiperiod_002909", "title": "Shoptalk.", "pages": "pp. 163-169 (7 p)", "here": false}]
+prev: {"id": "upfiperiod_002905", "title": "In the Pictures. Dutch revival."}
 next: {"id": "upfiperiod_002907", "title": "Director's Rights and Copyright."}
-citations: {"chicago": "Karen Rosenberg, “In the Pictures - San Francisco,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 154.", "mla": "Rosenberg, Karen. “In the Pictures - San Francisco.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, p. 154.", "apa": "Rosenberg, K. (1988, Summer). In the Pictures - San Francisco. <em>Sight and Sound</em>, <em>57</em>(3), 154."}
+citations: {"chicago": "Karen Rosenberg, “In the Pictures. San Francisco,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 154.", "mla": "Rosenberg, Karen. “In the Pictures. San Francisco.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, p. 154.", "apa": "Rosenberg, K. (1988, Summer). In the Pictures. San Francisco. <em>Sight and Sound</em>, <em>57</em>(3), 154."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

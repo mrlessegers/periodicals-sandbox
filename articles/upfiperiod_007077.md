@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Entertaining the third reich: illusions of wholeness in Nazi cinema."
-title_html: "Books - Entertaining the third reich: illusions of wholeness in Nazi cinema."
+title: "Books. Entertaining the third reich: illusions of wholeness in Nazi cinema."
+title_html: "Books. Entertaining the third reich: illusions of wholeness in Nazi cinema."
 permalink: "/articles/upfiperiod_007077.html"
 objectid: "upfiperiod_007077"
 article_identifier: "UPFI-TCC-PER-00111.025"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 25
 issue_total: 125
-nearby: [{"id": "upfiperiod_007074", "title": "Books - A call to action: the films of Ousmane Sembene.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007075", "title": "Books - Family fictions: representations of the family in 1980's Hollywood cinema.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007076", "title": "Books - The films of Jean-Luc Godard.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007077", "title": "Books - Entertaining the third reich: illusions of wholeness in Nazi cinema.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007078", "title": "Books - Feminism and film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007079", "title": "Books - Hibakusha cinema: Hiroshima, Nagasaki, and the nuclear image in Japanese film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007080", "title": "Books - High noon.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007076", "title": "Books - The films of Jean-Luc Godard."}
-next: {"id": "upfiperiod_007078", "title": "Books - Feminism and film."}
-citations: {"chicago": "Peter Matthews, “Books - Entertaining the third reich: illusions of wholeness in Nazi cinema,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 31.", "mla": "Matthews, Peter. “Books - Entertaining the third reich: illusions of wholeness in Nazi cinema.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 31.", "apa": "Matthews, P. (1997, Aug). Books - Entertaining the third reich: illusions of wholeness in Nazi cinema. <em>Sight and Sound</em>, <em>7</em>(8), 31."}
+nearby: [{"id": "upfiperiod_007074", "title": "Books. A call to action: the films of Ousmane Sembene.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007075", "title": "Books. Family fictions: representations of the family in 1980's Hollywood cinema.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007076", "title": "Books. The films of Jean-Luc Godard.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007077", "title": "Books. Entertaining the third reich: illusions of wholeness in Nazi cinema.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007078", "title": "Books. Feminism and film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007079", "title": "Books. Hibakusha cinema: Hiroshima, Nagasaki, and the nuclear image in Japanese film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007080", "title": "Books. High noon.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007076", "title": "Books. The films of Jean-Luc Godard."}
+next: {"id": "upfiperiod_007078", "title": "Books. Feminism and film."}
+citations: {"chicago": "Peter Matthews, “Books. Entertaining the third reich: illusions of wholeness in Nazi cinema,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 31.", "mla": "Matthews, Peter. “Books. Entertaining the third reich: illusions of wholeness in Nazi cinema.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 31.", "apa": "Matthews, P. (1997, Aug). Books. Entertaining the third reich: illusions of wholeness in Nazi cinema. <em>Sight and Sound</em>, <em>7</em>(8), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

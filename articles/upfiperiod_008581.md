@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Duma."
-title_html: "Reviews - Duma."
+title: "Reviews. Duma."
+title_html: "Reviews. Duma."
 permalink: "/articles/upfiperiod_008581.html"
 objectid: "upfiperiod_008581"
 article_identifier: "UPFI-TCC-PER-00125.033"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 33
 issue_total: 91
-nearby: [{"id": "upfiperiod_008578", "title": "Reviews - The cat returns.", "pages": "pp. 46 & 48 (2 p)", "here": false}, {"id": "upfiperiod_008579", "title": "Reviews - Clifford's really big movie.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_008580", "title": "Reviews - A common thread.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_008581", "title": "Reviews - Duma.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_008582", "title": "Reviews - Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews - Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008584", "title": "Reviews - Guerrilla the taking of Patty Hearst.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008580", "title": "Reviews - A common thread."}
-next: {"id": "upfiperiod_008582", "title": "Reviews - Five."}
-citations: {"chicago": "Anna Smith, “Reviews - Duma,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 50.", "mla": "Smith, Anna. “Reviews - Duma.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 50.", "apa": "Smith, A. (2005, June). Reviews - Duma. <em>Sight and Sound</em>, <em>15</em>(6), 50."}
+nearby: [{"id": "upfiperiod_008578", "title": "Reviews. The cat returns.", "pages": "pp. 46 & 48 (2 p)", "here": false}, {"id": "upfiperiod_008579", "title": "Reviews. Clifford's really big movie.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_008580", "title": "Reviews. A common thread.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_008581", "title": "Reviews. Duma.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_008582", "title": "Reviews. Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews. Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008584", "title": "Reviews. Guerrilla the taking of Patty Hearst.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008580", "title": "Reviews. A common thread."}
+next: {"id": "upfiperiod_008582", "title": "Reviews. Five."}
+citations: {"chicago": "Anna Smith, “Reviews. Duma,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 50.", "mla": "Smith, Anna. “Reviews. Duma.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 50.", "apa": "Smith, A. (2005, June). Reviews. Duma. <em>Sight and Sound</em>, <em>15</em>(6), 50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - A call to action: the films of Ousmane Sembene."
-title_html: "Books - A call to action: the films of Ousmane Sembene."
+title: "Books. A call to action: the films of Ousmane Sembene."
+title_html: "Books. A call to action: the films of Ousmane Sembene."
 permalink: "/articles/upfiperiod_007074.html"
 objectid: "upfiperiod_007074"
 article_identifier: "UPFI-TCC-PER-00111.022"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 22
 issue_total: 125
-nearby: [{"id": "upfiperiod_007071", "title": "Books - The world according to Hollywood 1918-1939.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007072", "title": "Books - Man on the flying trapeze: the life and times of W.C. Fields.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007073", "title": "Books - Bazin at work: major essays and reviews from the forties and fifties.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007074", "title": "Books - A call to action: the films of Ousmane Sembene.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007075", "title": "Books - Family fictions: representations of the family in 1980's Hollywood cinema.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007076", "title": "Books - The films of Jean-Luc Godard.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007077", "title": "Books - Entertaining the third reich: illusions of wholeness in Nazi cinema.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007073", "title": "Books - Bazin at work: major essays and reviews from the forties and fifties."}
-next: {"id": "upfiperiod_007075", "title": "Books - Family fictions: representations of the family in 1980's Hollywood cinema."}
-citations: {"chicago": "Ian Christie, “Books - A call to action: the films of Ousmane Sembene,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 31.", "mla": "Christie, Ian. “Books - A call to action: the films of Ousmane Sembene.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 31.", "apa": "Christie, I. (1997, Aug). Books - A call to action: the films of Ousmane Sembene. <em>Sight and Sound</em>, <em>7</em>(8), 31."}
+nearby: [{"id": "upfiperiod_007071", "title": "Books. The world according to Hollywood 1918-1939.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007072", "title": "Books. Man on the flying trapeze: the life and times of W.C. Fields.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007073", "title": "Books. Bazin at work: major essays and reviews from the forties and fifties.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007074", "title": "Books. A call to action: the films of Ousmane Sembene.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007075", "title": "Books. Family fictions: representations of the family in 1980's Hollywood cinema.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007076", "title": "Books. The films of Jean-Luc Godard.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007077", "title": "Books. Entertaining the third reich: illusions of wholeness in Nazi cinema.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007073", "title": "Books. Bazin at work: major essays and reviews from the forties and fifties."}
+next: {"id": "upfiperiod_007075", "title": "Books. Family fictions: representations of the family in 1980's Hollywood cinema."}
+citations: {"chicago": "Ian Christie, “Books. A call to action: the films of Ousmane Sembene,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 31.", "mla": "Christie, Ian. “Books. A call to action: the films of Ousmane Sembene.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 31.", "apa": "Christie, I. (1997, Aug). Books. A call to action: the films of Ousmane Sembene. <em>Sight and Sound</em>, <em>7</em>(8), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

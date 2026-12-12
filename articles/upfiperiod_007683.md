@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The return of the god of gamblers."
-title_html: "Video - The return of the god of gamblers."
+title: "Video. The return of the god of gamblers."
+title_html: "Video. The return of the god of gamblers."
 permalink: "/articles/upfiperiod_007683.html"
 objectid: "upfiperiod_007683"
 article_identifier: "UPFI-TCC-PER-00116.096"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 96
 issue_total: 96
-nearby: [{"id": "upfiperiod_007680", "title": "Video - Unhook the stars/ decroches les etoiles.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007681", "title": "Video - A view to a kill.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007682", "title": "Video - Father Christmas.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007683", "title": "Video - The return of the god of gamblers.", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_007682", "title": "Video - Father Christmas."}
+nearby: [{"id": "upfiperiod_007680", "title": "Video. Unhook the stars/ decroches les etoiles.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007681", "title": "Video. A view to a kill.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007682", "title": "Video. Father Christmas.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007683", "title": "Video. The return of the god of gamblers.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_007682", "title": "Video. Father Christmas."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The return of the god of gamblers,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The return of the god of gamblers.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - The return of the god of gamblers. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The return of the god of gamblers,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The return of the god of gamblers.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. The return of the god of gamblers. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

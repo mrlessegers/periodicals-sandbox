@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Projecting the past: ancient Rome, Cinema and History."
-title_html: "Books - Projecting the past: ancient Rome, Cinema and History."
+title: "Books. Projecting the past: ancient Rome, Cinema and History."
+title_html: "Books. Projecting the past: ancient Rome, Cinema and History."
 permalink: "/articles/upfiperiod_007397.html"
 objectid: "upfiperiod_007397"
 article_identifier: "UPFI-TCC-PER-00114.034"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 34
 issue_total: 134
-nearby: [{"id": "upfiperiod_007394", "title": "Books - The cultural front: the labouring of American culture in the Twentieth century.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007395", "title": "Books - Hollywood blue: the tinseltown pornographers.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007396", "title": "Books - The naked lens: an illustrated history of beat cinema.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007397", "title": "Books - Projecting the past: ancient Rome, Cinema and History.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007398", "title": "Books - New Latin American cinema vol 1: theory, practices and transcontinental articulations.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007399", "title": "Books - Power in the eye: an introduction to contemporary Irish film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007400", "title": "Books - Framed: Interrogating disability in the media.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007396", "title": "Books - The naked lens: an illustrated history of beat cinema."}
-next: {"id": "upfiperiod_007398", "title": "Books - New Latin American cinema vol 1: theory, practices and transcontinental articulations."}
-citations: {"chicago": "Ian Christie, “Books - Projecting the past: ancient Rome, Cinema and History,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 32.", "mla": "Christie, Ian. “Books - Projecting the past: ancient Rome, Cinema and History.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 32.", "apa": "Christie, I. (1997, Nov). Books - Projecting the past: ancient Rome, Cinema and History. <em>Sight and Sound</em>, <em>7</em>(11), 32."}
+nearby: [{"id": "upfiperiod_007394", "title": "Books. The cultural front: the labouring of American culture in the Twentieth century.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007395", "title": "Books. Hollywood blue: the tinseltown pornographers.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007396", "title": "Books. The naked lens: an illustrated history of beat cinema.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007397", "title": "Books. Projecting the past: ancient Rome, Cinema and History.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007398", "title": "Books. New Latin American cinema vol 1: theory, practices and transcontinental articulations.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007399", "title": "Books. Power in the eye: an introduction to contemporary Irish film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007400", "title": "Books. Framed: Interrogating disability in the media.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007396", "title": "Books. The naked lens: an illustrated history of beat cinema."}
+next: {"id": "upfiperiod_007398", "title": "Books. New Latin American cinema vol 1: theory, practices and transcontinental articulations."}
+citations: {"chicago": "Ian Christie, “Books. Projecting the past: ancient Rome, Cinema and History,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 32.", "mla": "Christie, Ian. “Books. Projecting the past: ancient Rome, Cinema and History.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 32.", "apa": "Christie, I. (1997, Nov). Books. Projecting the past: ancient Rome, Cinema and History. <em>Sight and Sound</em>, <em>7</em>(11), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

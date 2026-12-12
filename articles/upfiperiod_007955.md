@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Desperate measures."
-title_html: "Reviews - Desperate measures."
+title: "Reviews. Desperate measures."
+title_html: "Reviews. Desperate measures."
 permalink: "/articles/upfiperiod_007955.html"
 objectid: "upfiperiod_007955"
 article_identifier: "UPFI-TCC-PER-00119.021"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 21
 issue_total: 97
-nearby: [{"id": "upfiperiod_007952", "title": "Docusoap: truth or dare?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007953", "title": "Reviews - Bodily fluids - the river/heliu.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_007954", "title": "Reviews - Best men.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007955", "title": "Reviews - Desperate measures.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_007956", "title": "Reviews - Different for girls.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007957", "title": "Reviews - Gummo.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007958", "title": "Reviews - Jackie Brown.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007954", "title": "Reviews - Best men."}
-next: {"id": "upfiperiod_007956", "title": "Reviews - Different for girls."}
-citations: {"chicago": "Edward Lawrenson, “Reviews - Desperate measures,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 36–37.", "mla": "Lawrenson, Edward. “Reviews - Desperate measures.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 36–37.", "apa": "Lawrenson, E. (1998, Apr). Reviews - Desperate measures. <em>Sight and Sound</em>, <em>8</em>(4), 36–37."}
+nearby: [{"id": "upfiperiod_007952", "title": "Docusoap: truth or dare?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007953", "title": "Reviews. Bodily fluids - the river/heliu.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_007954", "title": "Reviews. Best men.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007955", "title": "Reviews. Desperate measures.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_007956", "title": "Reviews. Different for girls.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007957", "title": "Reviews. Gummo.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007958", "title": "Reviews. Jackie Brown.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007954", "title": "Reviews. Best men."}
+next: {"id": "upfiperiod_007956", "title": "Reviews. Different for girls."}
+citations: {"chicago": "Edward Lawrenson, “Reviews. Desperate measures,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 36–37.", "mla": "Lawrenson, Edward. “Reviews. Desperate measures.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 36–37.", "apa": "Lawrenson, E. (1998, Apr). Reviews. Desperate measures. <em>Sight and Sound</em>, <em>8</em>(4), 36–37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

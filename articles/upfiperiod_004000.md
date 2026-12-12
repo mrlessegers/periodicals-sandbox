@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - Century."
-title_html: "Reviews  - <em>Century</em>."
+title: "Reviews . Century."
+title_html: "Reviews . <em>Century</em>."
 permalink: "/articles/upfiperiod_004000.html"
 objectid: "upfiperiod_004000"
 article_identifier: "UPFI-TCC-PER-00084.022"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 22
 issue_total: 123
-nearby: [{"id": "upfiperiod_003997", "title": "Reviews  - <em>American Heart</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003998", "title": "Reviews  - <em>Ba Wang Bie Ji (Farewell My Concubine)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_003999", "title": "Reviews  - <em>Bound and Gagged: A Love Story</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004000", "title": "Reviews  - <em>Century</em>.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_004001", "title": "Reviews  - <em>Friends</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_004002", "title": "Reviews  - <em>The Good Son</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004003", "title": "Reviews  - <em>Guilty as Sin</em>.", "pages": "pp. 46-47 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003999", "title": "Reviews  - <em>Bound and Gagged: A Love Story</em>."}
-next: {"id": "upfiperiod_004001", "title": "Reviews  - <em>Friends</em>."}
-citations: {"chicago": "Lizzie Francke, “Reviews  - <em>Century</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 43–44.", "mla": "Francke, Lizzie. “Reviews  - <em>Century</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, pp. 43–44.", "apa": "Francke, L. (1994, Jan). Reviews  - Century. <em>Sight and Sound</em>, <em>4</em>(1), 43–44."}
+nearby: [{"id": "upfiperiod_003997", "title": "Reviews . <em>American Heart</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003998", "title": "Reviews . <em>Ba Wang Bie Ji (Farewell My Concubine)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_003999", "title": "Reviews . <em>Bound and Gagged: A Love Story</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004000", "title": "Reviews . <em>Century</em>.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_004001", "title": "Reviews . <em>Friends</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_004002", "title": "Reviews . <em>The Good Son</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004003", "title": "Reviews . <em>Guilty as Sin</em>.", "pages": "pp. 46-47 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003999", "title": "Reviews . <em>Bound and Gagged: A Love Story</em>."}
+next: {"id": "upfiperiod_004001", "title": "Reviews . <em>Friends</em>."}
+citations: {"chicago": "Lizzie Francke, “Reviews . <em>Century</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 43–44.", "mla": "Francke, Lizzie. “Reviews . <em>Century</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, pp. 43–44.", "apa": "Francke, L. (1994, Jan). Reviews . Century. <em>Sight and Sound</em>, <em>4</em>(1), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

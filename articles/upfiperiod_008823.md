@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Films by Radley Metzger."
-title_html: "Reviews - Films by Radley Metzger."
+title: "Reviews. Films by Radley Metzger."
+title_html: "Reviews. Films by Radley Metzger."
 permalink: "/articles/upfiperiod_008823.html"
 objectid: "upfiperiod_008823"
 article_identifier: "UPFI-TCC-PER-00127.088"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 88
 issue_total: 104
-nearby: [{"id": "upfiperiod_008820", "title": "Reviews - King of the hill.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008821", "title": "Reviews - Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008822", "title": "Reviews - Appointment with death: the killers.", "pages": "p. 97 (1 p)", "here": false}, {"id": "upfiperiod_008823", "title": "Reviews - Films by Radley Metzger.", "pages": "p. 98 (1 p)", "here": true}, {"id": "upfiperiod_008824", "title": "Reviews - Mouchette.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_008825", "title": "Reviews - Play it cool.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008826", "title": "Reviews - The poirot collection.", "pages": "p. 99 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008822", "title": "Reviews - Appointment with death: the killers."}
-next: {"id": "upfiperiod_008824", "title": "Reviews - Mouchette."}
-citations: {"chicago": "David Thompson, “Reviews - Films by Radley Metzger,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 98.", "mla": "Thompson, David. “Reviews - Films by Radley Metzger.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 98.", "apa": "Thompson, D. (2014, Apr). Reviews - Films by Radley Metzger. <em>Sight and Sound</em>, <em>24</em>(4), 98."}
+nearby: [{"id": "upfiperiod_008820", "title": "Reviews. King of the hill.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008821", "title": "Reviews. Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008822", "title": "Reviews. Appointment with death: the killers.", "pages": "p. 97 (1 p)", "here": false}, {"id": "upfiperiod_008823", "title": "Reviews. Films by Radley Metzger.", "pages": "p. 98 (1 p)", "here": true}, {"id": "upfiperiod_008824", "title": "Reviews. Mouchette.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_008825", "title": "Reviews. Play it cool.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008826", "title": "Reviews. The poirot collection.", "pages": "p. 99 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008822", "title": "Reviews. Appointment with death: the killers."}
+next: {"id": "upfiperiod_008824", "title": "Reviews. Mouchette."}
+citations: {"chicago": "David Thompson, “Reviews. Films by Radley Metzger,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 98.", "mla": "Thompson, David. “Reviews. Films by Radley Metzger.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 98.", "apa": "Thompson, D. (2014, Apr). Reviews. Films by Radley Metzger. <em>Sight and Sound</em>, <em>24</em>(4), 98."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

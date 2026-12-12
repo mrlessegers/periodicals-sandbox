@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Little Women."
-title_html: "Reviews - Little Women."
+title: "Reviews. Little Women."
+title_html: "Reviews. Little Women."
 permalink: "/articles/upfiperiod_005341.html"
 objectid: "upfiperiod_005341"
 article_identifier: "UPFI-TCC-PER-00096.025"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 25
 issue_total: 108
-nearby: [{"id": "upfiperiod_005338", "title": "Reviews - I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews - Immortal Beloved.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_005340", "title": "Reviews - I.Q..", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005341", "title": "Reviews - Little Women.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_005342", "title": "Reviews - Mrs. Parker and the Vicious Circle.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005343", "title": "Reviews - Natural Born Killers.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005344", "title": "Reviews - Nell.", "pages": "p. 46 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005340", "title": "Reviews - I.Q.."}
-next: {"id": "upfiperiod_005342", "title": "Reviews - Mrs. Parker and the Vicious Circle."}
-citations: {"chicago": "Amanda Lipman, “Reviews - Little Women,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 42–43.", "mla": "Lipman, Amanda. “Reviews - Little Women.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, pp. 42–43.", "apa": "Lipman, A. (1995, Mar). Reviews - Little Women. <em>Sight and Sound</em>, <em>5</em>(3), 42–43."}
+nearby: [{"id": "upfiperiod_005338", "title": "Reviews. I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews. Immortal Beloved.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_005340", "title": "Reviews. I.Q..", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005341", "title": "Reviews. Little Women.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_005342", "title": "Reviews. Mrs. Parker and the Vicious Circle.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005343", "title": "Reviews. Natural Born Killers.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005344", "title": "Reviews. Nell.", "pages": "p. 46 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005340", "title": "Reviews. I.Q.."}
+next: {"id": "upfiperiod_005342", "title": "Reviews. Mrs. Parker and the Vicious Circle."}
+citations: {"chicago": "Amanda Lipman, “Reviews. Little Women,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 42–43.", "mla": "Lipman, Amanda. “Reviews. Little Women.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, pp. 42–43.", "apa": "Lipman, A. (1995, Mar). Reviews. Little Women. <em>Sight and Sound</em>, <em>5</em>(3), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

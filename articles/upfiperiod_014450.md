@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Music."
-title_html: "Software reviews - Music."
+title: "Software reviews. Music."
+title_html: "Software reviews. Music."
 permalink: "/articles/upfiperiod_014450.html"
 objectid: "upfiperiod_014450"
 article_identifier: "UPFI-TCC-PER-00171.046"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 46
 issue_total: 51
-nearby: [{"id": "upfiperiod_014447", "title": "Software reviews - The lemon drop kid.", "pages": "p. 130 (1 p)", "here": false}, {"id": "upfiperiod_014448", "title": "Software reviews - I died a thousand times.", "pages": "pp. 130-131 (2 p)", "here": false}, {"id": "upfiperiod_014449", "title": "Software reviews - The shining.", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014450", "title": "Software reviews - Music.", "pages": "pp. 132-133 (2 p)", "here": true}, {"id": "upfiperiod_014451", "title": "Software reviews - The incomparable Jacqueline du Pre.", "pages": "pp. 134-136 (3 p)", "here": false}, {"id": "upfiperiod_014452", "title": "Software reviews - Chaplin's early years - the essanay films.", "pages": "pp. 137-148 (12 p)", "here": false}, {"id": "upfiperiod_014453", "title": "Software reviews - RCA Columbia and its color scheme glory.", "pages": "pp. 148-150 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_014449", "title": "Software reviews - The shining."}
-next: {"id": "upfiperiod_014451", "title": "Software reviews - The incomparable Jacqueline du Pre."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Music,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 132–133.", "mla": "Bennett, Rad. “Software reviews - Music.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 132–133.", "apa": "Bennett, R. (1991/1992, Winter). Software reviews - Music. <em>The Perfect Vision</em>, <em>3</em>(12), 132–133."}
+nearby: [{"id": "upfiperiod_014447", "title": "Software reviews. The lemon drop kid.", "pages": "p. 130 (1 p)", "here": false}, {"id": "upfiperiod_014448", "title": "Software reviews. I died a thousand times.", "pages": "pp. 130-131 (2 p)", "here": false}, {"id": "upfiperiod_014449", "title": "Software reviews. The shining.", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014450", "title": "Software reviews. Music.", "pages": "pp. 132-133 (2 p)", "here": true}, {"id": "upfiperiod_014451", "title": "Software reviews. The incomparable Jacqueline du Pre.", "pages": "pp. 134-136 (3 p)", "here": false}, {"id": "upfiperiod_014452", "title": "Software reviews. Chaplin's early years - the essanay films.", "pages": "pp. 137-148 (12 p)", "here": false}, {"id": "upfiperiod_014453", "title": "Software reviews. RCA Columbia and its color scheme glory.", "pages": "pp. 148-150 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_014449", "title": "Software reviews. The shining."}
+next: {"id": "upfiperiod_014451", "title": "Software reviews. The incomparable Jacqueline du Pre."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Music,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 132–133.", "mla": "Bennett, Rad. “Software reviews. Music.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 132–133.", "apa": "Bennett, R. (1991/1992, Winter). Software reviews. Music. <em>The Perfect Vision</em>, <em>3</em>(12), 132–133."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

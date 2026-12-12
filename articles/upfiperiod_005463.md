@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Resevoir Dogs."
-title_html: "Video - Resevoir Dogs."
+title: "Video. Resevoir Dogs."
+title_html: "Video. Resevoir Dogs."
 permalink: "/articles/upfiperiod_005463.html"
 objectid: "upfiperiod_005463"
 article_identifier: "UPFI-TCC-PER-00097.038"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 38
 issue_total: 96
-nearby: [{"id": "upfiperiod_005460", "title": "Video - Cold Heaven.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005461", "title": "Video - The Sect.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005462", "title": "Video - Nostradamus.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005463", "title": "Video - Resevoir Dogs.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005464", "title": "Video - Hell is a City.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005465", "title": "Video - Freaked.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005466", "title": "Video - The Life of Oharu.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005462", "title": "Video - Nostradamus."}
-next: {"id": "upfiperiod_005464", "title": "Video - Hell is a City."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Resevoir Dogs,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Resevoir Dogs.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - Resevoir Dogs. <em>Sight and Sound</em>, <em>5</em>(7), 58."}
+nearby: [{"id": "upfiperiod_005460", "title": "Video. Cold Heaven.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005461", "title": "Video. The Sect.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005462", "title": "Video. Nostradamus.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005463", "title": "Video. Resevoir Dogs.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005464", "title": "Video. Hell is a City.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005465", "title": "Video. Freaked.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005466", "title": "Video. The Life of Oharu.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005462", "title": "Video. Nostradamus."}
+next: {"id": "upfiperiod_005464", "title": "Video. Hell is a City."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Resevoir Dogs,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Resevoir Dogs.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. Resevoir Dogs. <em>Sight and Sound</em>, <em>5</em>(7), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Getting Out."
-title_html: "Video - <em>Getting Out</em>."
+title: "Video. Getting Out."
+title_html: "Video. <em>Getting Out</em>."
 permalink: "/articles/upfiperiod_004974.html"
 objectid: "upfiperiod_004974"
 article_identifier: "UPFI-TCC-PER-00092.065"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 65
 issue_total: 112
-nearby: [{"id": "upfiperiod_004971", "title": "Video - <em>The Cisco Kid</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004972", "title": "Video - <em>The Counterfeit Contessa</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004973", "title": "Video - <em>The Dark</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004974", "title": "Video - <em>Getting Out</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004975", "title": "Private View - Cowgirls. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004976", "title": "Video - <em>Ice</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004977", "title": "Video - <em>Judgment Night</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004973", "title": "Video - <em>The Dark</em>."}
-next: {"id": "upfiperiod_004975", "title": "Private View - Cowgirls. "}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Getting Out</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Getting Out</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Getting Out. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
+nearby: [{"id": "upfiperiod_004971", "title": "Video. <em>The Cisco Kid</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004972", "title": "Video. <em>The Counterfeit Contessa</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004973", "title": "Video. <em>The Dark</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004974", "title": "Video. <em>Getting Out</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004975", "title": "Private View. Cowgirls.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004976", "title": "Video. <em>Ice</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004977", "title": "Video. <em>Judgment Night</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004973", "title": "Video. <em>The Dark</em>."}
+next: {"id": "upfiperiod_004975", "title": "Private View. Cowgirls."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Getting Out</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Getting Out</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Getting Out. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Jogho."
-title_html: "On Screen - <em>Jogho</em>."
+title: "On Screen. Jogho."
+title_html: "On Screen. <em>Jogho</em>."
 permalink: "/articles/upfiperiod_002058.html"
 objectid: "upfiperiod_002058"
 article_identifier: "UPFI-TCC-PER-00049.012"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 12
 issue_total: 30
-nearby: [{"id": "upfiperiod_002055", "title": "In the decade of renovation.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_002056", "title": "On Screen - <em>Dr Akagi (Kanzo Sensei)</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_002057", "title": "On Screen - <em>Spring in my Hometown (Arumdaun Sijul)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_002058", "title": "On Screen - <em>Jogho</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_002059", "title": "On Screen - <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002060", "title": "On Screen - <em>Three Corners (Tatsulok)</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_002061", "title": "On Screen - <em>Flowers of Shanghai (Hai Shang Hua)</em>.", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002057", "title": "On Screen - <em>Spring in my Hometown (Arumdaun Sijul)</em>."}
-next: {"id": "upfiperiod_002059", "title": "On Screen - <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>."}
-citations: {"chicago": "Philip Cheah, “On Screen - <em>Jogho</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 40–41.", "mla": "Cheah, Philip. “On Screen - <em>Jogho</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 40–41.", "apa": "Cheah, P. (1998). On Screen - Jogho. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 40–41."}
+nearby: [{"id": "upfiperiod_002055", "title": "In the decade of renovation.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_002056", "title": "On Screen. <em>Dr Akagi (Kanzo Sensei)</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_002057", "title": "On Screen. <em>Spring in my Hometown (Arumdaun Sijul)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_002058", "title": "On Screen. <em>Jogho</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_002059", "title": "On Screen. <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002060", "title": "On Screen. <em>Three Corners (Tatsulok)</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_002061", "title": "On Screen. <em>Flowers of Shanghai (Hai Shang Hua)</em>.", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002057", "title": "On Screen. <em>Spring in my Hometown (Arumdaun Sijul)</em>."}
+next: {"id": "upfiperiod_002059", "title": "On Screen. <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>."}
+citations: {"chicago": "Philip Cheah, “On Screen. <em>Jogho</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 40–41.", "mla": "Cheah, Philip. “On Screen. <em>Jogho</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 40–41.", "apa": "Cheah, P. (1998). On Screen. Jogho. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

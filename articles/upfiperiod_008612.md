@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - For a few dollars more."
-title_html: "Reviews - For a few dollars more."
+title: "Reviews. For a few dollars more."
+title_html: "Reviews. For a few dollars more."
 permalink: "/articles/upfiperiod_008612.html"
 objectid: "upfiperiod_008612"
 article_identifier: "UPFI-TCC-PER-00125.064"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 64
 issue_total: 91
-nearby: [{"id": "upfiperiod_008609", "title": "Reviews - Fistful of dollars.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008610", "title": "Reviews - A fistful dynamite!", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008611", "title": "Reviews - Do the right thing.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008612", "title": "Reviews - For a few dollars more.", "pages": "p. 83 (1 p)", "here": true}, {"id": "upfiperiod_008613", "title": "Reviews - Godard DVD collection.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008614", "title": "Reviews - High and low.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008615", "title": "Reviews - Histoire de Marie et Julien.", "pages": "pp. 83-84 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008611", "title": "Reviews - Do the right thing."}
-next: {"id": "upfiperiod_008613", "title": "Reviews - Godard DVD collection."}
-citations: {"chicago": "Matthew Leyland, “Reviews - For a few dollars more,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 83.", "mla": "Leyland, Matthew. “Reviews - For a few dollars more.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 83.", "apa": "Leyland, M. (2005, June). Reviews - For a few dollars more. <em>Sight and Sound</em>, <em>15</em>(6), 83."}
+nearby: [{"id": "upfiperiod_008609", "title": "Reviews. Fistful of dollars.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008610", "title": "Reviews. A fistful dynamite!", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008611", "title": "Reviews. Do the right thing.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008612", "title": "Reviews. For a few dollars more.", "pages": "p. 83 (1 p)", "here": true}, {"id": "upfiperiod_008613", "title": "Reviews. Godard DVD collection.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008614", "title": "Reviews. High and low.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008615", "title": "Reviews. Histoire de Marie et Julien.", "pages": "pp. 83-84 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008611", "title": "Reviews. Do the right thing."}
+next: {"id": "upfiperiod_008613", "title": "Reviews. Godard DVD collection."}
+citations: {"chicago": "Matthew Leyland, “Reviews. For a few dollars more,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 83.", "mla": "Leyland, Matthew. “Reviews. For a few dollars more.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 83.", "apa": "Leyland, M. (2005, June). Reviews. For a few dollars more. <em>Sight and Sound</em>, <em>15</em>(6), 83."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

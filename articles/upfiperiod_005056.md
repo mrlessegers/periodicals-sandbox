@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The WIngs of Honneamise."
-title_html: "Reviews - <em>The WIngs of Honneamise</em>."
+title: "Reviews. The WIngs of Honneamise."
+title_html: "Reviews. <em>The WIngs of Honneamise</em>."
 permalink: "/articles/upfiperiod_005056.html"
 objectid: "upfiperiod_005056"
 article_identifier: "UPFI-TCC-PER-00093.034"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 34
 issue_total: 109
-nearby: [{"id": "upfiperiod_005053", "title": "Reviews - <em>Tim Burton's The Nightmare Before Christmas</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_005054", "title": "Reviews - <em>To Die For</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_005055", "title": "Reviews - <em>Weekend at Bernie's II</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005056", "title": "Reviews - <em>The WIngs of Honneamise</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_005057", "title": "Reviews - <em>The Black Cat</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005058", "title": "Reviews - <em>Der schonste Busen der Welt (The Most Beautiful Breasts in the World)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005059", "title": "Reviews - <em>Super Grass</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005055", "title": "Reviews - <em>Weekend at Bernie's II</em>."}
-next: {"id": "upfiperiod_005057", "title": "Reviews - <em>The Black Cat</em>."}
-citations: {"chicago": "Kim Newman, “Reviews - <em>The WIngs of Honneamise</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 56.", "mla": "Newman, Kim. “Reviews - <em>The WIngs of Honneamise</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 56.", "apa": "Newman, K. (1994, Dec). Reviews - The WIngs of Honneamise. <em>Sight and Sound</em>, <em>4</em>(12), 56."}
+nearby: [{"id": "upfiperiod_005053", "title": "Reviews. <em>Tim Burton's The Nightmare Before Christmas</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_005054", "title": "Reviews. <em>To Die For</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_005055", "title": "Reviews. <em>Weekend at Bernie's II</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005056", "title": "Reviews. <em>The WIngs of Honneamise</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_005057", "title": "Reviews. <em>The Black Cat</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005058", "title": "Reviews. <em>Der schonste Busen der Welt (The Most Beautiful Breasts in the World)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005059", "title": "Reviews. <em>Super Grass</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005055", "title": "Reviews. <em>Weekend at Bernie's II</em>."}
+next: {"id": "upfiperiod_005057", "title": "Reviews. <em>The Black Cat</em>."}
+citations: {"chicago": "Kim Newman, “Reviews. <em>The WIngs of Honneamise</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 56.", "mla": "Newman, Kim. “Reviews. <em>The WIngs of Honneamise</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 56.", "apa": "Newman, K. (1994, Dec). Reviews. The WIngs of Honneamise. <em>Sight and Sound</em>, <em>4</em>(12), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

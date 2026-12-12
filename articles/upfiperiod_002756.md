@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Kinderblock 66: Return to Buchenwald."
-title_html: "Short Takes - Kinderblock 66: Return to Buchenwald."
+title: "Short Takes. Kinderblock 66: Return to Buchenwald."
+title_html: "Short Takes. Kinderblock 66: Return to Buchenwald."
 permalink: "/articles/upfiperiod_002756.html"
 objectid: "upfiperiod_002756"
 article_identifier: "UPFI-TCC-PER-00070.033"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 33
 issue_total: 36
-nearby: [{"id": "upfiperiod_002753", "title": "Book Reviews - Jerzy Skolimowski: The Cinema of a Nonconformist.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_002754", "title": "Book Reviews - Berlin School Glossary / Christian Petzold / The Counter-Cinema of the Berlin School / The Berlin School: Films of the Berliner Schule.", "pages": "pp. 66-67 (3 p)", "here": false}, {"id": "upfiperiod_002755", "title": "Short Takes - After Tiller.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002756", "title": "Short Takes - Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002757", "title": "Short Takes - My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002758", "title": "Short Takes - People of a Feather.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002759", "title": "Short Takes - The Square.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002755", "title": "Short Takes - After Tiller."}
-next: {"id": "upfiperiod_002757", "title": "Short Takes - My Father and the Man in Black."}
-citations: {"chicago": "Stuart Liebman, “Short Takes - Kinderblock 66: Return to Buchenwald,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Liebman, Stuart. “Short Takes - Kinderblock 66: Return to Buchenwald.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Liebman, S. (2014, Spring). Short Takes - Kinderblock 66: Return to Buchenwald. <em>Cineaste</em>, <em>39</em>(2), 72."}
+nearby: [{"id": "upfiperiod_002753", "title": "Book Reviews. Jerzy Skolimowski: The Cinema of a Nonconformist.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_002754", "title": "Book Reviews. Berlin School Glossary / Christian Petzold / The Counter-Cinema of the Berlin School / The Berlin School: Films of the Berliner Schule.", "pages": "pp. 66-67 (3 p)", "here": false}, {"id": "upfiperiod_002755", "title": "Short Takes. After Tiller.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002756", "title": "Short Takes. Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002757", "title": "Short Takes. My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002758", "title": "Short Takes. People of a Feather.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002759", "title": "Short Takes. The Square.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002755", "title": "Short Takes. After Tiller."}
+next: {"id": "upfiperiod_002757", "title": "Short Takes. My Father and the Man in Black."}
+citations: {"chicago": "Stuart Liebman, “Short Takes. Kinderblock 66: Return to Buchenwald,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Liebman, Stuart. “Short Takes. Kinderblock 66: Return to Buchenwald.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Liebman, S. (2014, Spring). Short Takes. Kinderblock 66: Return to Buchenwald. <em>Cineaste</em>, <em>39</em>(2), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

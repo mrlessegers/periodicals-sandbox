@@ -26,8 +26,8 @@ issue_year: "1996"
 link_external: ""
 position: 162
 issue_total: 162
-nearby: [{"id": "upfiperiod_006388", "title": "Video - <em>The Bedroom</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006389", "title": "Video - <em>City Hunter</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006390", "title": "Video - <em>The Genius of WInsor McCay</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006391", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_006390", "title": "Video - <em>The Genius of WInsor McCay</em>."}
+nearby: [{"id": "upfiperiod_006388", "title": "Video. <em>The Bedroom</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006389", "title": "Video. <em>City Hunter</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006390", "title": "Video. <em>The Genius of WInsor McCay</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006391", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_006390", "title": "Video. <em>The Genius of WInsor McCay</em>."}
 next: null
 citations: {"chicago": "Mark Kermode, “End Notes,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 71.", "mla": "Kermode, Mark. “End Notes.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 71.", "apa": "Kermode, M. (1996, May). End Notes. <em>Sight and Sound</em>, <em>6</em>(5), 71."}
 location: "Teddy Co Periodical Collection Section"

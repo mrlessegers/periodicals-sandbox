@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - news from Asia."
-title_html: "Opening shots - news from Asia. "
+title: "Opening shots. news from Asia."
+title_html: "Opening shots. news from Asia."
 permalink: "/articles/upfiperiod_009406.html"
 objectid: "upfiperiod_009406"
 article_identifier: "UPFI-TCC-PER-00140.006"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 6
 issue_total: 51
-nearby: [{"id": "upfiperiod_009403", "title": "Opening shots - D-Day approaches. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009404", "title": "Opening shots - so long, Dr. Pluggy.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009405", "title": "Chatterbox.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009406", "title": "Opening shots - news from Asia. ", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009407", "title": "Opening shots - frame-up: Grégori Derengere.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009408", "title": "Opening shots - my jolly corner: Guy Maddin's movie treasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009409", "title": "Opening shots - distributor wanted. ", "pages": "p. 8 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009403", "title": "Opening shots. D-Day approaches.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009404", "title": "Opening shots. so long, Dr. Pluggy.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009405", "title": "Chatterbox.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009406", "title": "Opening shots. news from Asia.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009407", "title": "Opening shots. frame-up: Grégori Derengere.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009408", "title": "Opening shots. my jolly corner: Guy Maddin's movie treasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009409", "title": "Opening shots. distributor wanted.", "pages": "p. 8 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009405", "title": "Chatterbox."}
-next: {"id": "upfiperiod_009407", "title": "Opening shots - frame-up: Grégori Derengere."}
-citations: {"chicago": "“Opening shots - news from Asia,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 6.", "mla": "“Opening shots - news from Asia.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 6.", "apa": "(2004, Mar-Apr). Opening shots - news from Asia. <em>Film Comment</em>, <em>40</em>(2), 6."}
+next: {"id": "upfiperiod_009407", "title": "Opening shots. frame-up: Grégori Derengere."}
+citations: {"chicago": "“Opening shots. news from Asia,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 6.", "mla": "“Opening shots. news from Asia.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 6.", "apa": "(2004, Mar-Apr). Opening shots. news from Asia. <em>Film Comment</em>, <em>40</em>(2), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

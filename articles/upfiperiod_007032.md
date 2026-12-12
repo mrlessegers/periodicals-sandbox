@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Brothers in trouble."
-title_html: "Video - Brothers in trouble."
+title: "Video. Brothers in trouble."
+title_html: "Video. Brothers in trouble."
 permalink: "/articles/upfiperiod_007032.html"
 objectid: "upfiperiod_007032"
 article_identifier: "UPFI-TCC-PER-00110.071"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 71
 issue_total: 90
-nearby: [{"id": "upfiperiod_007029", "title": "Video - Raven.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007030", "title": "Video - Whiskey down.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007031", "title": "Video - L'amore molesto.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007032", "title": "Video - Brothers in trouble.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007033", "title": "Video - The day of the beast/el dia de la bestia.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007034", "title": "Video - In the bleak midwinter.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007035", "title": "Video - The invasion of the body snatchers.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007031", "title": "Video - L'amore molesto."}
-next: {"id": "upfiperiod_007033", "title": "Video - The day of the beast/el dia de la bestia."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Brothers in trouble,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Brothers in trouble.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Brothers in trouble. <em>Sight and Sound</em>, <em>7</em>(7), 61."}
+nearby: [{"id": "upfiperiod_007029", "title": "Video. Raven.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007030", "title": "Video. Whiskey down.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007031", "title": "Video. L'amore molesto.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007032", "title": "Video. Brothers in trouble.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007033", "title": "Video. The day of the beast/el dia de la bestia.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007034", "title": "Video. In the bleak midwinter.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007035", "title": "Video. The invasion of the body snatchers.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007031", "title": "Video. L'amore molesto."}
+next: {"id": "upfiperiod_007033", "title": "Video. The day of the beast/el dia de la bestia."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Brothers in trouble,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Brothers in trouble.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. Brothers in trouble. <em>Sight and Sound</em>, <em>7</em>(7), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

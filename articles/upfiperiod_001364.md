@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - Dark Knight 2000."
-title_html: "Hollywood Gothic - Dark Knight 2000."
+title: "Hollywood Gothic. Dark Knight 2000."
+title_html: "Hollywood Gothic. Dark Knight 2000."
 permalink: "/articles/upfiperiod_001364.html"
 objectid: "upfiperiod_001364"
 article_identifier: "UPFI-TCC-PER-00031.003"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 3
 issue_total: 68
-nearby: [{"id": "upfiperiod_001362", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001363", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001364", "title": "Hollywood Gothic - Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001365", "title": "Obituaries - Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries - Jean Marais.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001367", "title": "Obituaries - Roddy McDowall.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001362", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001363", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001364", "title": "Hollywood Gothic. Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001365", "title": "Obituaries. Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries. Jean Marais.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001367", "title": "Obituaries. Roddy McDowall.", "pages": "p. 5 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001363", "title": "Release Schedule."}
-next: {"id": "upfiperiod_001365", "title": "Obituaries - Bob Kane."}
-citations: {"chicago": "Edward Gross, “Hollywood Gothic - Dark Knight 2000,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 5.", "mla": "Gross, Edward. “Hollywood Gothic - Dark Knight 2000.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 5.", "apa": "Gross, E. (1999, Feb). Hollywood Gothic - Dark Knight 2000. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 5."}
+next: {"id": "upfiperiod_001365", "title": "Obituaries. Bob Kane."}
+citations: {"chicago": "Edward Gross, “Hollywood Gothic. Dark Knight 2000,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 5.", "mla": "Gross, Edward. “Hollywood Gothic. Dark Knight 2000.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 5.", "apa": "Gross, E. (1999, Feb). Hollywood Gothic. Dark Knight 2000. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

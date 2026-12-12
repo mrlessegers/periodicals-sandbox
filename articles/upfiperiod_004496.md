@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Violent Cop (Sono otoko, kyobo ni tsuki)."
-title_html: "Video - <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>."
+title: "Video. Violent Cop (Sono otoko, kyobo ni tsuki)."
+title_html: "Video. <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>."
 permalink: "/articles/upfiperiod_004496.html"
 objectid: "upfiperiod_004496"
 article_identifier: "UPFI-TCC-PER-00088.050"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 50
 issue_total: 124
-nearby: [{"id": "upfiperiod_004493", "title": "Video - <em>Naked</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_004494", "title": "Video - <em>Z</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004495", "title": "Video - <em>Celia</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004496", "title": "Video - <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_004497", "title": "Video - <em>Free Cinema - A Compilation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004498", "title": "Video - <em>The Piano</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004499", "title": "Video - <em>Prelud to a Kiss</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004495", "title": "Video - <em>Celia</em>."}
-next: {"id": "upfiperiod_004497", "title": "Video - <em>Free Cinema - A Compilation</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 67.", "mla": "Dean, Peter. “Video - <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 67.", "apa": "Dean, P. (1994, June). Video - Violent Cop (Sono otoko, kyobo ni tsuki). <em>Sight and Sound</em>, <em>4</em>(6), 67."}
+nearby: [{"id": "upfiperiod_004493", "title": "Video. <em>Naked</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_004494", "title": "Video. <em>Z</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004495", "title": "Video. <em>Celia</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004496", "title": "Video. <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_004497", "title": "Video. <em>Free Cinema - A Compilation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004498", "title": "Video. <em>The Piano</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004499", "title": "Video. <em>Prelud to a Kiss</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004495", "title": "Video. <em>Celia</em>."}
+next: {"id": "upfiperiod_004497", "title": "Video. <em>Free Cinema - A Compilation</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 67.", "mla": "Dean, Peter. “Video. <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 67.", "apa": "Dean, P. (1994, June). Video. Violent Cop (Sono otoko, kyobo ni tsuki). <em>Sight and Sound</em>, <em>4</em>(6), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

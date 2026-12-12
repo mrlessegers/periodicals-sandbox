@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discs - Gulliver's travels."
-title_html: "Discs - Gulliver's travels."
+title: "Discs. Gulliver's travels."
+title_html: "Discs. Gulliver's travels."
 permalink: "/articles/upfiperiod_011808.html"
 objectid: "upfiperiod_011808"
 article_identifier: "UPFI-TCC-PER-00164.027"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 27
 issue_total: 43
-nearby: [{"id": "upfiperiod_011805", "title": "Discs - \"Carmen, Baby.\"", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_011806", "title": "Discs - The demoniacs.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_011807", "title": "Discs - Fascination; the living dead girl; requiem for a vampire.", "pages": "pp. 48-51 (3 p)", "here": false}, {"id": "upfiperiod_011808", "title": "Discs - Gulliver's travels.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_011809", "title": "Discs - The hound of the baskervilles.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011810", "title": "Discs - Lips of blood.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011811", "title": "Discs - Night tide.", "pages": "pp. 54-56 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011807", "title": "Discs - Fascination; the living dead girl; requiem for a vampire."}
-next: {"id": "upfiperiod_011809", "title": "Discs - The hound of the baskervilles."}
-citations: {"chicago": "Shane M. Dallmann, “Discs - Gulliver's travels,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 51–52.", "mla": "Dallmann, Shane M.. “Discs - Gulliver's travels.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 51–52.", "apa": "Dallmann, S. M. (2000, Apr). Discs - Gulliver's travels. <em>Video Watchdog</em>, <em>1</em>(58), 51–52."}
+nearby: [{"id": "upfiperiod_011805", "title": "Discs. \"Carmen, Baby.\"", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_011806", "title": "Discs. The demoniacs.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_011807", "title": "Discs. Fascination; the living dead girl; requiem for a vampire.", "pages": "pp. 48-51 (3 p)", "here": false}, {"id": "upfiperiod_011808", "title": "Discs. Gulliver's travels.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_011809", "title": "Discs. The hound of the baskervilles.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011810", "title": "Discs. Lips of blood.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011811", "title": "Discs. Night tide.", "pages": "pp. 54-56 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011807", "title": "Discs. Fascination; the living dead girl; requiem for a vampire."}
+next: {"id": "upfiperiod_011809", "title": "Discs. The hound of the baskervilles."}
+citations: {"chicago": "Shane M. Dallmann, “Discs. Gulliver's travels,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 51–52.", "mla": "Dallmann, Shane M.. “Discs. Gulliver's travels.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 51–52.", "apa": "Dallmann, S. M. (2000, Apr). Discs. Gulliver's travels. <em>Video Watchdog</em>, <em>1</em>(58), 51–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

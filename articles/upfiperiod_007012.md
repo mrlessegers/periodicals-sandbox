@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The first wives club."
-title_html: "Video - The first wives club."
+title: "Video. The first wives club."
+title_html: "Video. The first wives club."
 permalink: "/articles/upfiperiod_007012.html"
 objectid: "upfiperiod_007012"
 article_identifier: "UPFI-TCC-PER-00110.051"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 51
 issue_total: 90
-nearby: [{"id": "upfiperiod_007009", "title": "Video - Billy Madison.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007010", "title": "Video - The craft.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007011", "title": "Video - Felling Minnesota.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007012", "title": "Video - The first wives club.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007013", "title": "Video - THe glimmer man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007014", "title": "Video - The last of the high kings.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007015", "title": "Video - The long kiss goodnight.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007011", "title": "Video - Felling Minnesota."}
-next: {"id": "upfiperiod_007013", "title": "Video - THe glimmer man."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The first wives club,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The first wives club.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - The first wives club. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
+nearby: [{"id": "upfiperiod_007009", "title": "Video. Billy Madison.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007010", "title": "Video. The craft.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007011", "title": "Video. Felling Minnesota.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007012", "title": "Video. The first wives club.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007013", "title": "Video. THe glimmer man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007014", "title": "Video. The last of the high kings.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007015", "title": "Video. The long kiss goodnight.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007011", "title": "Video. Felling Minnesota."}
+next: {"id": "upfiperiod_007013", "title": "Video. THe glimmer man."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The first wives club,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The first wives club.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. The first wives club. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

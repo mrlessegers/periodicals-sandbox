@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)"
-title_html: "Home movies - Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)"
+title: "Home movies. Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)"
+title_html: "Home movies. Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)"
 permalink: "/articles/upfiperiod_010133.html"
 objectid: "upfiperiod_010133"
 article_identifier: "UPFI-TCC-PER-00151.063"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 63
 issue_total: 70
-nearby: [{"id": "upfiperiod_010130", "title": "Home movies - Underground pick - Up all night with Robert Downey St. (Criterion eclipse, $39.95)", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010131", "title": "Home movies - A new leaf (Olive films, $24.95)", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010132", "title": "Home movies - Animation pick - Yellow submarine (Capitol, $21.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010133", "title": "Home movies - Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_010134", "title": "Home movies - Cult pick - Ganja & hess (KIno, $24.95)", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010135", "title": "Home movies - Avant-garde pick - Claudio Caldini: experimental films 1975-1982 (antennae collection, 19", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010136", "title": "Readings - Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx.", "pages": "p. 78 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010132", "title": "Home movies - Animation pick - Yellow submarine (Capitol, $21.98)."}
-next: {"id": "upfiperiod_010134", "title": "Home movies - Cult pick - Ganja & hess (KIno, $24.95)"}
-citations: {"chicago": "Chuck Stephens, “Home movies - Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95),” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 77.", "mla": "Stephens, Chuck. “Home movies - Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95).” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 77.", "apa": "Stephens, C. (2012, July-Aug). Home movies - Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95). <em>Film Comment</em>, <em>48</em>(4), 77."}
+nearby: [{"id": "upfiperiod_010130", "title": "Home movies. Underground pick - Up all night with Robert Downey St. (Criterion eclipse, $39.95)", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010131", "title": "Home movies. A new leaf (Olive films, $24.95)", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010132", "title": "Home movies. Animation pick - Yellow submarine (Capitol, $21.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010133", "title": "Home movies. Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95)", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_010134", "title": "Home movies. Cult pick - Ganja & hess (KIno, $24.95)", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010135", "title": "Home movies. Avant-garde pick - Claudio Caldini: experimental films 1975-1982 (antennae collection, 19", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010136", "title": "Readings. Marxism for dummies: Harpo's silence is golden - the anatomy of Harpo Marx.", "pages": "p. 78 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010132", "title": "Home movies. Animation pick - Yellow submarine (Capitol, $21.98)."}
+next: {"id": "upfiperiod_010134", "title": "Home movies. Cult pick - Ganja & hess (KIno, $24.95)"}
+citations: {"chicago": "Chuck Stephens, “Home movies. Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95),” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 77.", "mla": "Stephens, Chuck. “Home movies. Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95).” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 77.", "apa": "Stephens, C. (2012, July-Aug). Home movies. Golden age pick - Silver city & Denver and Rio Grande (Olive films, $24.95). <em>Film Comment</em>, <em>48</em>(4), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

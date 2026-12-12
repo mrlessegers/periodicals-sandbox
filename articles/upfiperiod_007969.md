@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The postman."
-title_html: "Reviews - The postman."
+title: "Reviews. The postman."
+title_html: "Reviews. The postman."
 permalink: "/articles/upfiperiod_007969.html"
 objectid: "upfiperiod_007969"
 article_identifier: "UPFI-TCC-PER-00119.035"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 35
 issue_total: 97
-nearby: [{"id": "upfiperiod_007966", "title": "Reviews - Mother and son/ mat i syn/ mutter und sohn.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007967", "title": "Reviews - Mousehunt.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007968", "title": "Reviews - Oscar and Lucinda.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007969", "title": "Reviews - The postman.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_007970", "title": "Reviews - The rainmaker.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007971", "title": "Reviews - Rothschild's violin/le violon de Rothschild/Rothschildin viulu.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_007972", "title": "Reviews - The secret agent.", "pages": "pp. 52-53 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007968", "title": "Reviews - Oscar and Lucinda."}
-next: {"id": "upfiperiod_007970", "title": "Reviews - The rainmaker."}
-citations: {"chicago": "Philip Strick, “Reviews - The postman,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 49–50.", "mla": "Strick, Philip. “Reviews - The postman.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 49–50.", "apa": "Strick, P. (1998, Apr). Reviews - The postman. <em>Sight and Sound</em>, <em>8</em>(4), 49–50."}
+nearby: [{"id": "upfiperiod_007966", "title": "Reviews. Mother and son/ mat i syn/ mutter und sohn.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007967", "title": "Reviews. Mousehunt.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007968", "title": "Reviews. Oscar and Lucinda.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007969", "title": "Reviews. The postman.", "pages": "pp. 49-50 (2 p)", "here": true}, {"id": "upfiperiod_007970", "title": "Reviews. The rainmaker.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007971", "title": "Reviews. Rothschild's violin/le violon de Rothschild/Rothschildin viulu.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_007972", "title": "Reviews. The secret agent.", "pages": "pp. 52-53 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007968", "title": "Reviews. Oscar and Lucinda."}
+next: {"id": "upfiperiod_007970", "title": "Reviews. The rainmaker."}
+citations: {"chicago": "Philip Strick, “Reviews. The postman,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 49–50.", "mla": "Strick, Philip. “Reviews. The postman.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 49–50.", "apa": "Strick, P. (1998, Apr). Reviews. The postman. <em>Sight and Sound</em>, <em>8</em>(4), 49–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

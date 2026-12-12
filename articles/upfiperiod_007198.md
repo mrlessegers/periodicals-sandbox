@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The full monty."
-title_html: "Reviews - The full monty."
+title: "Reviews. The full monty."
+title_html: "Reviews. The full monty."
 permalink: "/articles/upfiperiod_007198.html"
 objectid: "upfiperiod_007198"
 article_identifier: "UPFI-TCC-PER-00112.020"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 20
 issue_total: 90
-nearby: [{"id": "upfiperiod_007195", "title": "Reviews - Deep crimson/ profundo carmesi/ carmin profond.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007196", "title": "Reviews - The disappearance of Kevin Johnson.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007197", "title": "Reviews - Frantz Fanon black skin white mask.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007198", "title": "Reviews - The full monty.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_007199", "title": "Reviews - Gallivant.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007200", "title": "Reviews - Head above water.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007201", "title": "Reviews - House of America.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007197", "title": "Reviews - Frantz Fanon black skin white mask."}
-next: {"id": "upfiperiod_007199", "title": "Reviews - Gallivant."}
-citations: {"chicago": "Nina Caplan, “Reviews - The full monty,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 43.", "mla": "Caplan, Nina. “Reviews - The full monty.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 43.", "apa": "Caplan, N. (1997, Sept). Reviews - The full monty. <em>Sight and Sound</em>, <em>7</em>(9), 43."}
+nearby: [{"id": "upfiperiod_007195", "title": "Reviews. Deep crimson/ profundo carmesi/ carmin profond.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007196", "title": "Reviews. The disappearance of Kevin Johnson.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007197", "title": "Reviews. Frantz Fanon black skin white mask.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007198", "title": "Reviews. The full monty.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_007199", "title": "Reviews. Gallivant.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007200", "title": "Reviews. Head above water.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007201", "title": "Reviews. House of America.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007197", "title": "Reviews. Frantz Fanon black skin white mask."}
+next: {"id": "upfiperiod_007199", "title": "Reviews. Gallivant."}
+citations: {"chicago": "Nina Caplan, “Reviews. The full monty,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 43.", "mla": "Caplan, Nina. “Reviews. The full monty.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 43.", "apa": "Caplan, N. (1997, Sept). Reviews. The full monty. <em>Sight and Sound</em>, <em>7</em>(9), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

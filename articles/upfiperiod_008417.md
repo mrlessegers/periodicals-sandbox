@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "HomeMovies - Hells angels on wheels."
-title_html: "HomeMovies - Hells angels on wheels."
+title: "HomeMovies. Hells angels on wheels."
+title_html: "HomeMovies. Hells angels on wheels."
 permalink: "/articles/upfiperiod_008417.html"
 objectid: "upfiperiod_008417"
 article_identifier: "UPFI-TCC-PER-00123.073"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 73
 issue_total: 93
-nearby: [{"id": "upfiperiod_008414", "title": "HomeMovies - Golden balls/nuevos de oro.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008415", "title": "HomeMovies - Puppet love - thunderbirds: the complete series.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008416", "title": "HomeMovies - The haunting.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008417", "title": "HomeMovies - Hells angels on wheels.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008418", "title": "HomeMovies - It's a wonderful life.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008419", "title": "HomeMovies - Jamon, jamon.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008420", "title": "HomeMovies - Manhattan.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008416", "title": "HomeMovies - The haunting."}
-next: {"id": "upfiperiod_008418", "title": "HomeMovies - It's a wonderful life."}
-citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies - Hells angels on wheels,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 61.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies - Hells angels on wheels.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 61.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies - Hells angels on wheels. <em>Sight and Sound</em>, <em>11</em>(2), 61."}
+nearby: [{"id": "upfiperiod_008414", "title": "HomeMovies. Golden balls/nuevos de oro.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008415", "title": "HomeMovies. Puppet love - thunderbirds: the complete series.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008416", "title": "HomeMovies. The haunting.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008417", "title": "HomeMovies. Hells angels on wheels.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008418", "title": "HomeMovies. It's a wonderful life.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008419", "title": "HomeMovies. Jamon, jamon.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008420", "title": "HomeMovies. Manhattan.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008416", "title": "HomeMovies. The haunting."}
+next: {"id": "upfiperiod_008418", "title": "HomeMovies. It's a wonderful life."}
+citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies. Hells angels on wheels,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 61.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies. Hells angels on wheels.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 61.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies. Hells angels on wheels. <em>Sight and Sound</em>, <em>11</em>(2), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

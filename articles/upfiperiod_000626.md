@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Next Generation - Alien Makeups."
-title_html: "The Next Generation - Alien Makeups."
+title: "The Next Generation. Alien Makeups."
+title_html: "The Next Generation. Alien Makeups."
 permalink: "/articles/upfiperiod_000626.html"
 objectid: "upfiperiod_000626"
 article_identifier: "UPFI-TCC-PER-00014.018"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 18
 issue_total: 52
-nearby: [{"id": "upfiperiod_000623", "title": "The Next Generation - Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation - Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_000626", "title": "The Next Generation - Alien Makeups.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000627", "title": "<em>Star Trek</em> - The Board and the Art of the Pitch.", "pages": "pp. 52-55 (4 p)", "here": false}, {"id": "upfiperiod_000628", "title": "The Next Generation - The Making of \"Tapestry\".", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_000629", "title": "The Next Generation - Will Riker, to be or not to be?", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_000625", "title": "The Next Generation - Guess Q's Coming to Dinner?"}
+nearby: [{"id": "upfiperiod_000623", "title": "The Next Generation. Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation. Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_000626", "title": "The Next Generation. Alien Makeups.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000627", "title": "<em>Star Trek</em> - The Board and the Art of the Pitch.", "pages": "pp. 52-55 (4 p)", "here": false}, {"id": "upfiperiod_000628", "title": "The Next Generation. The Making of \"Tapestry\".", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_000629", "title": "The Next Generation. Will Riker, to be or not to be?", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_000625", "title": "The Next Generation. Guess Q's Coming to Dinner?"}
 next: {"id": "upfiperiod_000627", "title": "<em>Star Trek</em> - The Board and the Art of the Pitch."}
-citations: {"chicago": "David Ian Salter, “The Next Generation - Alien Makeups,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 50.", "mla": "Salter, David Ian. “The Next Generation - Alien Makeups.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 50.", "apa": "Salter, D. I. (1993, Oct). The Next Generation - Alien Makeups. <em>Cinefantastique</em>, <em>24</em>(3&4), 50."}
+citations: {"chicago": "David Ian Salter, “The Next Generation. Alien Makeups,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 50.", "mla": "Salter, David Ian. “The Next Generation. Alien Makeups.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 50.", "apa": "Salter, D. I. (1993, Oct). The Next Generation. Alien Makeups. <em>Cinefantastique</em>, <em>24</em>(3&4), 50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

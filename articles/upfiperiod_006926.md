@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The silencers."
-title_html: "Video - The silencers."
+title: "Video. The silencers."
+title_html: "Video. The silencers."
 permalink: "/articles/upfiperiod_006926.html"
 objectid: "upfiperiod_006926"
 article_identifier: "UPFI-TCC-PER-00109.066"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 66
 issue_total: 100
-nearby: [{"id": "upfiperiod_006923", "title": "Video - Nick and Jane.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006924", "title": "Video - Roseanne.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006925", "title": "Video - Sabotage.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006926", "title": "Video - The silencers.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006927", "title": "Video - Before and after.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006928", "title": "Private view - The shock of revelation.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006929", "title": "Video - Le bonheur est dans le pre.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006925", "title": "Video - Sabotage."}
-next: {"id": "upfiperiod_006927", "title": "Video - Before and after."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The silencers,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The silencers.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - The silencers. <em>Sight and Sound</em>, <em>7</em>(6), 68."}
+nearby: [{"id": "upfiperiod_006923", "title": "Video. Nick and Jane.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006924", "title": "Video. Roseanne.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006925", "title": "Video. Sabotage.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006926", "title": "Video. The silencers.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006927", "title": "Video. Before and after.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006928", "title": "Private view. The shock of revelation.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006929", "title": "Video. Le bonheur est dans le pre.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006925", "title": "Video. Sabotage."}
+next: {"id": "upfiperiod_006927", "title": "Video. Before and after."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The silencers,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The silencers.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. The silencers. <em>Sight and Sound</em>, <em>7</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

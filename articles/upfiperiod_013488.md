@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 24
 issue_total: 24
-nearby: [{"id": "upfiperiod_013485", "title": "Nightmare Library - <em>The One Safe Place</em>.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_013486", "title": "Nightmare Library - <em>This Is a Thriller</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_013487", "title": "Nightmare Library - <em>Faster and Furiouser: The Revised and Fattened Fable of American International Pictures</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_013488", "title": "The Fangoria Index: 1996", "pages": "pp. 68-71 (4 p)", "here": true}]
-prev: {"id": "upfiperiod_013487", "title": "Nightmare Library - <em>Faster and Furiouser: The Revised and Fattened Fable of American International Pictures</em>."}
+nearby: [{"id": "upfiperiod_013485", "title": "Nightmare Library. <em>The One Safe Place</em>.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_013486", "title": "Nightmare Library. <em>This Is a Thriller</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_013487", "title": "Nightmare Library. <em>Faster and Furiouser: The Revised and Fattened Fable of American International Pictures</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_013488", "title": "The Fangoria Index: 1996", "pages": "pp. 68-71 (4 p)", "here": true}]
+prev: {"id": "upfiperiod_013487", "title": "Nightmare Library. <em>Faster and Furiouser: The Revised and Fattened Fable of American International Pictures</em>."}
 next: null
 citations: {"chicago": "Michael Gingold, “The Fangoria Index: 1996,” <em>Fangoria</em> no. 160 (Mar 1997): 68–71.", "mla": "Gingold, Michael. “The Fangoria Index: 1996.” <em>Fangoria</em>, no. 160, Mar 1997, pp. 68–71.", "apa": "Gingold, M. (1997, Mar). The Fangoria Index: 1996. <em>Fangoria</em>(160), 68–71."}
 location: "Teddy Co Periodical Collection Section"

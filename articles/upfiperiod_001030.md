@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - Father of Frankenstein."
-title_html: "Hollywood Gothic - Father of Frankenstein."
+title: "Hollywood Gothic. Father of Frankenstein."
+title_html: "Hollywood Gothic. Father of Frankenstein."
 permalink: "/articles/upfiperiod_001030.html"
 objectid: "upfiperiod_001030"
 article_identifier: "UPFI-TCC-PER-00024.003"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 3
 issue_total: 56
-nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic - Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": true}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic - Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001033", "title": "Obituaries - William Hickey.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic. Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": true}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic. Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001033", "title": "Obituaries. William Hickey.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001029", "title": "Release Schedule."}
-next: {"id": "upfiperiod_001031", "title": "Hollywood Gothic - Mighty Marvel Studious."}
-citations: {"chicago": "Steve Biodrowski, “Hollywood Gothic - Father of Frankenstein,” <em>Cinefantastique</em> 29, no. 6 & 7 (Nov 1997): 5–6.", "mla": "Biodrowski, Steve. “Hollywood Gothic - Father of Frankenstein.” <em>Cinefantastique</em>, vol. 29, no. 6 & 7, Nov 1997, pp. 5–6.", "apa": "Biodrowski, S. (1997, Nov). Hollywood Gothic - Father of Frankenstein. <em>Cinefantastique</em>, <em>29</em>(6 & 7), 5–6."}
+next: {"id": "upfiperiod_001031", "title": "Hollywood Gothic. Mighty Marvel Studious."}
+citations: {"chicago": "Steve Biodrowski, “Hollywood Gothic. Father of Frankenstein,” <em>Cinefantastique</em> 29, no. 6 & 7 (Nov 1997): 5–6.", "mla": "Biodrowski, Steve. “Hollywood Gothic. Father of Frankenstein.” <em>Cinefantastique</em>, vol. 29, no. 6 & 7, Nov 1997, pp. 5–6.", "apa": "Biodrowski, S. (1997, Nov). Hollywood Gothic. Father of Frankenstein. <em>Cinefantastique</em>, <em>29</em>(6 & 7), 5–6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

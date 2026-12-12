@@ -26,9 +26,9 @@ issue_year: "2009"
 link_external: ""
 position: 82
 issue_total: 94
-nearby: [{"id": "upfiperiod_008719", "title": "Reviews - If war should come: GPO film unit collection volume 3.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008720", "title": "Reviews - The last days of disco.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008721", "title": "Reviews - Man of violence.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_008723", "title": "Nozone - Love among the ruins.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_008724", "title": "Reviews - Model shop.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008725", "title": "Reviews - Neither the Sea Nor the Sand.", "pages": "p. 89 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008721", "title": "Reviews - Man of violence."}
-next: {"id": "upfiperiod_008723", "title": "Nozone - Love among the ruins."}
+nearby: [{"id": "upfiperiod_008719", "title": "Reviews. If war should come: GPO film unit collection volume 3.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008720", "title": "Reviews. The last days of disco.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008721", "title": "Reviews. Man of violence.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_008723", "title": "Nozone. Love among the ruins.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_008724", "title": "Reviews. Model shop.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008725", "title": "Reviews. Neither the Sea Nor the Sand.", "pages": "p. 89 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008721", "title": "Reviews. Man of violence."}
+next: {"id": "upfiperiod_008723", "title": "Nozone. Love among the ruins."}
 citations: {"chicago": "Tom Charity, “Rediscovery - Bier buddies: Husbands,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 87.", "mla": "Charity, Tom. “Rediscovery - Bier buddies: Husbands.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 87.", "apa": "Charity, T. (2009, Nov). Rediscovery - Bier buddies: Husbands. <em>Sight and Sound</em>, <em>19</em>(11), 87."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Fukuoka."
-title_html: "Festivals - Fukuoka."
+title: "Festivals. Fukuoka."
+title_html: "Festivals. Fukuoka."
 permalink: "/articles/upfiperiod_001674.html"
 objectid: "upfiperiod_001674"
 article_identifier: "UPFI-TCC-PER-00037.029"
@@ -26,10 +26,10 @@ issue_year: "1992-1993"
 link_external: ""
 position: 29
 issue_total: 33
-nearby: [{"id": "upfiperiod_001671", "title": "Hong Kong Under Western Eyes.", "pages": "pp. 84-89 (6 p)", "here": false}, {"id": "upfiperiod_001672", "title": "Bertolucci's <em>The Last Emperor</em>.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_001673", "title": "Coda - Joris Iven's <em>A Tale of the Wind</em>.", "pages": "pp. 92-93 (2 p)", "here": false}, {"id": "upfiperiod_001674", "title": "Festivals - Fukuoka.", "pages": "p. 94 (1 p)", "here": true}, {"id": "upfiperiod_001675", "title": "Festivals - Jerusalem.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001676", "title": "Festivals - Karlovy Vary.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_001677", "title": "Festivals - Locarno.", "pages": "pp. 97-99 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001671", "title": "Hong Kong Under Western Eyes.", "pages": "pp. 84-89 (6 p)", "here": false}, {"id": "upfiperiod_001672", "title": "Bertolucci's <em>The Last Emperor</em>.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_001673", "title": "Coda - Joris Iven's <em>A Tale of the Wind</em>.", "pages": "pp. 92-93 (2 p)", "here": false}, {"id": "upfiperiod_001674", "title": "Festivals. Fukuoka.", "pages": "p. 94 (1 p)", "here": true}, {"id": "upfiperiod_001675", "title": "Festivals. Jerusalem.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_001676", "title": "Festivals. Karlovy Vary.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_001677", "title": "Festivals. Locarno.", "pages": "pp. 97-99 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_001673", "title": "Coda - Joris Iven's <em>A Tale of the Wind</em>."}
-next: {"id": "upfiperiod_001675", "title": "Festivals - Jerusalem."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Fukuoka,” <em>Cinemaya: The Asian Film Quarterly</em> 17 & 18, no. 1 (Autumn-Winter 1992-1993): 94.", "mla": "Vasudev, Aruna. “Festivals - Fukuoka.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 17 & 18, no. 1, Autumn-Winter 1992-1993, p. 94.", "apa": "Vasudev, A. (1992-1993, Autumn-Winter). Festivals - Fukuoka. <em>Cinemaya: The Asian Film Quarterly</em>, <em>17 & 18</em>(1), 94."}
+next: {"id": "upfiperiod_001675", "title": "Festivals. Jerusalem."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Fukuoka,” <em>Cinemaya: The Asian Film Quarterly</em> 17 & 18, no. 1 (Autumn-Winter 1992-1993): 94.", "mla": "Vasudev, Aruna. “Festivals. Fukuoka.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 17 & 18, no. 1, Autumn-Winter 1992-1993, p. 94.", "apa": "Vasudev, A. (1992-1993, Autumn-Winter). Festivals. Fukuoka. <em>Cinemaya: The Asian Film Quarterly</em>, <em>17 & 18</em>(1), 94."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

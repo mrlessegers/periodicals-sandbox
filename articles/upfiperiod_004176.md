@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Faces."
-title_html: "Video - <em>Faces</em>."
+title: "Video. Faces."
+title_html: "Video. <em>Faces</em>."
 permalink: "/articles/upfiperiod_004176.html"
 objectid: "upfiperiod_004176"
 article_identifier: "UPFI-TCC-PER-00085.074"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 74
 issue_total: 104
-nearby: [{"id": "upfiperiod_004173", "title": "Video - <em>The Decline of the American Empire (Le Declin de l'empire americain)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004174", "title": "Video - <em>Deep Red (Profundo rosso)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004175", "title": "Video - <em>The Eagle</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004176", "title": "Video - <em>Faces</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004177", "title": "Video - <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004178", "title": "Video - <em>A Few Good Men</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004179", "title": "Video - <em>Le Fille de l'air</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004175", "title": "Video - <em>The Eagle</em>."}
-next: {"id": "upfiperiod_004177", "title": "Video - <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Faces</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 70.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Faces</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 70.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video - Faces. <em>Sight and Sound</em>, <em>4</em>(2), 70."}
+nearby: [{"id": "upfiperiod_004173", "title": "Video. <em>The Decline of the American Empire (Le Declin de l'empire americain)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004174", "title": "Video. <em>Deep Red (Profundo rosso)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004175", "title": "Video. <em>The Eagle</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004176", "title": "Video. <em>Faces</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004177", "title": "Video. <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004178", "title": "Video. <em>A Few Good Men</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004179", "title": "Video. <em>Le Fille de l'air</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004175", "title": "Video. <em>The Eagle</em>."}
+next: {"id": "upfiperiod_004177", "title": "Video. <em>The Favour, the Watch and the Very Big Fish (Rue Saint-Sulpice)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Faces</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 70.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Faces</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 70.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video. Faces. <em>Sight and Sound</em>, <em>4</em>(2), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

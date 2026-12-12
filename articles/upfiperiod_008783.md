@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The borderlands."
-title_html: "Reviews - The borderlands."
+title: "Reviews. The borderlands."
+title_html: "Reviews. The borderlands."
 permalink: "/articles/upfiperiod_008783.html"
 objectid: "upfiperiod_008783"
 article_identifier: "UPFI-TCC-PER-00127.048"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 48
 issue_total: 104
-nearby: [{"id": "upfiperiod_008780", "title": "Reviews - BAFTA shorts 2014.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_008781", "title": "Reviews - Betsy & Leonard.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008782", "title": "Reviews - Bette Bourne it goes with the shoes.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008783", "title": "Reviews - The borderlands.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008784", "title": "Reviews - The double.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_008785", "title": "Reviews - 8 minutes idle.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008786", "title": "Reviews - Endless love.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008782", "title": "Reviews - Bette Bourne it goes with the shoes."}
-next: {"id": "upfiperiod_008784", "title": "Reviews - The double."}
-citations: {"chicago": "Mar Diestro-Dopido, “Reviews - The borderlands,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 70.", "mla": "Diestro-Dopido, Mar. “Reviews - The borderlands.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 70.", "apa": "Diestro-Dopido, M. (2014, Apr). Reviews - The borderlands. <em>Sight and Sound</em>, <em>24</em>(4), 70."}
+nearby: [{"id": "upfiperiod_008780", "title": "Reviews. BAFTA shorts 2014.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_008781", "title": "Reviews. Betsy & Leonard.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008782", "title": "Reviews. Bette Bourne it goes with the shoes.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008783", "title": "Reviews. The borderlands.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008784", "title": "Reviews. The double.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_008785", "title": "Reviews. 8 minutes idle.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008786", "title": "Reviews. Endless love.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008782", "title": "Reviews. Bette Bourne it goes with the shoes."}
+next: {"id": "upfiperiod_008784", "title": "Reviews. The double."}
+citations: {"chicago": "Mar Diestro-Dopido, “Reviews. The borderlands,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 70.", "mla": "Diestro-Dopido, Mar. “Reviews. The borderlands.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 70.", "apa": "Diestro-Dopido, M. (2014, Apr). Reviews. The borderlands. <em>Sight and Sound</em>, <em>24</em>(4), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

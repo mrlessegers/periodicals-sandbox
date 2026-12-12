@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - A Touch of Spice."
-title_html: "Balkan Films of Note - A Touch of Spice."
+title: "Balkan Films of Note. A Touch of Spice."
+title_html: "Balkan Films of Note. A Touch of Spice."
 permalink: "/articles/upfiperiod_002491.html"
 objectid: "upfiperiod_002491"
 article_identifier: "UPFI-TCC-PER-00064.017"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 17
 issue_total: 56
-nearby: [{"id": "upfiperiod_002488", "title": "Balkan Films of Note - Kolonel Bunker / Magic Eye.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002489", "title": "Balkan Films of Note - Cordon.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note - Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note - A Touch of Spice.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note - Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note - Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note - Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002490", "title": "Balkan Films of Note - Distant / Climates."}
-next: {"id": "upfiperiod_002492", "title": "Balkan Films of Note - Bal-Can-Can."}
-citations: {"chicago": "Lydia Papadimitriou, “Balkan Films of Note - A Touch of Spice,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 56.", "mla": "Papadimitriou, Lydia. “Balkan Films of Note - A Touch of Spice.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 56.", "apa": "Papadimitriou, L. (2007, Summer). Balkan Films of Note - A Touch of Spice. <em>Cineaste</em>, <em>32</em>(3), 56."}
+nearby: [{"id": "upfiperiod_002488", "title": "Balkan Films of Note. Kolonel Bunker / Magic Eye.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002489", "title": "Balkan Films of Note. Cordon.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note. Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note. A Touch of Spice.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note. Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note. Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note. Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002490", "title": "Balkan Films of Note. Distant / Climates."}
+next: {"id": "upfiperiod_002492", "title": "Balkan Films of Note. Bal-Can-Can."}
+citations: {"chicago": "Lydia Papadimitriou, “Balkan Films of Note. A Touch of Spice,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 56.", "mla": "Papadimitriou, Lydia. “Balkan Films of Note. A Touch of Spice.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 56.", "apa": "Papadimitriou, L. (2007, Summer). Balkan Films of Note. A Touch of Spice. <em>Cineaste</em>, <em>32</em>(3), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

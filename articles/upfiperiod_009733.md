@@ -26,7 +26,7 @@ issue_year: "2005"
 link_external: ""
 position: 50
 issue_total: 52
-nearby: [{"id": "upfiperiod_009730", "title": "Homemovies - New DVD Releases - Eastern-Bloc Pick: Bad Luck. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009731", "title": "Cult Corner. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009732", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009733", "title": "Special Editions. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009734", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009735", "title": "Closing shots - Film Society Special Events.", "pages": "p. 80 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009730", "title": "Homemovies. New DVD Releases - Eastern-Bloc Pick: Bad Luck.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009731", "title": "Cult Corner. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009732", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009733", "title": "Special Editions. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009734", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009735", "title": "Closing shots. Film Society Special Events.", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009732", "title": "Hot Docs. "}
 next: {"id": "upfiperiod_009734", "title": "Primetime. "}
 citations: {"chicago": "“Special Editions,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 79.", "mla": "“Special Editions.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 79.", "apa": "(2005, Nov-Dec). Special Editions. <em>Film Comment</em>, <em>41</em>(6), 79."}

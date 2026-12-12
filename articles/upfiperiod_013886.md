@@ -26,9 +26,9 @@ issue_year: "2002"
 link_external: ""
 position: 2
 issue_total: 19
-nearby: [{"id": "upfiperiod_013885", "title": "Lord of the Ring", "pages": "pp. 20-24 (5 p)", "here": false}, {"id": "upfiperiod_013886", "title": "Tallying the Bodies", "pages": "pp. 26-30 (5 p)", "here": true}, {"id": "upfiperiod_013887", "title": "The Video Eye of Dr. Cyclops - <em>Blood Moon</em> (SPARTAN).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013888", "title": "The Video Eye of Dr. Cyclops - <em>Teenage Caveman</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013889", "title": "The Video Eye of Dr. Cyclops - <em>American Psycho II: All American Girl</em> (LIONS GATE).", "pages": "pp. 32-33 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013885", "title": "Lord of the Ring", "pages": "pp. 20-24 (5 p)", "here": false}, {"id": "upfiperiod_013886", "title": "Tallying the Bodies", "pages": "pp. 26-30 (5 p)", "here": true}, {"id": "upfiperiod_013887", "title": "The Video Eye of Dr. Cyclops. <em>Blood Moon</em> (SPARTAN).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013888", "title": "The Video Eye of Dr. Cyclops. <em>Teenage Caveman</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013889", "title": "The Video Eye of Dr. Cyclops. <em>American Psycho II: All American Girl</em> (LIONS GATE).", "pages": "pp. 32-33 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_013885", "title": "Lord of the Ring"}
-next: {"id": "upfiperiod_013887", "title": "The Video Eye of Dr. Cyclops - <em>Blood Moon</em> (SPARTAN)."}
+next: {"id": "upfiperiod_013887", "title": "The Video Eye of Dr. Cyclops. <em>Blood Moon</em> (SPARTAN)."}
 citations: {"chicago": "Ian Grey, “Tallying the Bodies,” <em>Fangoria</em> no. 216 (Sept 2002): 26–30.", "mla": "Grey, Ian. “Tallying the Bodies.” <em>Fangoria</em>, no. 216, Sept 2002, pp. 26–30.", "apa": "Grey, I. (2002, Sept). Tallying the Bodies. <em>Fangoria</em>(216), 26–30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

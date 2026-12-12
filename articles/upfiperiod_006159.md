@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Peeping Tom."
-title_html: "Video - <em>Peeping Tom</em>."
+title: "Video. Peeping Tom."
+title_html: "Video. <em>Peeping Tom</em>."
 permalink: "/articles/upfiperiod_006159.html"
 objectid: "upfiperiod_006159"
 article_identifier: "UPFI-TCC-PER-00103.034"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 34
 issue_total: 103
-nearby: [{"id": "upfiperiod_006156", "title": "Reviews - <em>When Saturday Comes</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006157", "title": "Video - <em>The Big Sleep</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006158", "title": "Video - <em>I Love a Man in Uniform</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006159", "title": "Video - <em>Peeping Tom</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_006160", "title": "Video - <em>The Usual Suspects</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006161", "title": "Video - <em>Red Firecracker, Green Firecracker (Paoda Shuang Deng)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006162", "title": "Video - <em>Forget Paris</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006158", "title": "Video - <em>I Love a Man in Uniform</em>."}
-next: {"id": "upfiperiod_006160", "title": "Video - <em>The Usual Suspects</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Peeping Tom</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 56.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Peeping Tom</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 56.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Video - Peeping Tom. <em>Sight and Sound</em>, <em>6</em>(3), 56."}
+nearby: [{"id": "upfiperiod_006156", "title": "Reviews. <em>When Saturday Comes</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006157", "title": "Video. <em>The Big Sleep</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006158", "title": "Video. <em>I Love a Man in Uniform</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006159", "title": "Video. <em>Peeping Tom</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_006160", "title": "Video. <em>The Usual Suspects</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006161", "title": "Video. <em>Red Firecracker, Green Firecracker (Paoda Shuang Deng)</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006162", "title": "Video. <em>Forget Paris</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006158", "title": "Video. <em>I Love a Man in Uniform</em>."}
+next: {"id": "upfiperiod_006160", "title": "Video. <em>The Usual Suspects</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Peeping Tom</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 56.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Peeping Tom</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 56.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Video. Peeping Tom. <em>Sight and Sound</em>, <em>6</em>(3), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

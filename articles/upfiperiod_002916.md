@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Double Takes - Admiral Ruiz."
-title_html: "Double Takes - Admiral Ruiz."
+title: "Double Takes. Admiral Ruiz."
+title_html: "Double Takes. Admiral Ruiz."
 permalink: "/articles/upfiperiod_002916.html"
 objectid: "upfiperiod_002916"
 article_identifier: "UPFI-TCC-PER-00074.017"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 17
 issue_total: 32
-nearby: [{"id": "upfiperiod_002913", "title": "Eisenstein at 90.", "pages": "pp. 181-188 (8 p)", "here": false}, {"id": "upfiperiod_002914", "title": "Jay Leyda.", "pages": "p. 188 (1 p)", "here": false}, {"id": "upfiperiod_002915", "title": "Double Takes - The Great Juxtaposer.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002916", "title": "Double Takes - Admiral Ruiz.", "pages": "pp. 190-191 (2 p)", "here": true}, {"id": "upfiperiod_002917", "title": "Double Takes - Entente more cordiale.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002918", "title": "Easterners.", "pages": "pp. 192-197 (6 p)", "here": false}, {"id": "upfiperiod_002919", "title": "Blacklist.", "pages": "pp. 198-199 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002915", "title": "Double Takes - The Great Juxtaposer."}
-next: {"id": "upfiperiod_002917", "title": "Double Takes - Entente more cordiale."}
-citations: {"chicago": "Jill Forbes, “Double Takes - Admiral Ruiz,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 190–191.", "mla": "Forbes, Jill. “Double Takes - Admiral Ruiz.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, pp. 190–191.", "apa": "Forbes, J. (1988, Summer). Double Takes - Admiral Ruiz. <em>Sight and Sound</em>, <em>57</em>(3), 190–191."}
+nearby: [{"id": "upfiperiod_002913", "title": "Eisenstein at 90.", "pages": "pp. 181-188 (8 p)", "here": false}, {"id": "upfiperiod_002914", "title": "Jay Leyda.", "pages": "p. 188 (1 p)", "here": false}, {"id": "upfiperiod_002915", "title": "Double Takes. The Great Juxtaposer.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002916", "title": "Double Takes. Admiral Ruiz.", "pages": "pp. 190-191 (2 p)", "here": true}, {"id": "upfiperiod_002917", "title": "Double Takes. Entente more cordiale.", "pages": "pp. 190-191 (2 p)", "here": false}, {"id": "upfiperiod_002918", "title": "Easterners.", "pages": "pp. 192-197 (6 p)", "here": false}, {"id": "upfiperiod_002919", "title": "Blacklist.", "pages": "pp. 198-199 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002915", "title": "Double Takes. The Great Juxtaposer."}
+next: {"id": "upfiperiod_002917", "title": "Double Takes. Entente more cordiale."}
+citations: {"chicago": "Jill Forbes, “Double Takes. Admiral Ruiz,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 190–191.", "mla": "Forbes, Jill. “Double Takes. Admiral Ruiz.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, pp. 190–191.", "apa": "Forbes, J. (1988, Summer). Double Takes. Admiral Ruiz. <em>Sight and Sound</em>, <em>57</em>(3), 190–191."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Ninth Circle - An Analytical Guide to Television's One Step Beyond."
-title_html: "The Ninth Circle - <em>An Analytical Guide to Television's One Step Beyond</em>."
+title: "The Ninth Circle. An Analytical Guide to Television's One Step Beyond."
+title_html: "The Ninth Circle. <em>An Analytical Guide to Television's One Step Beyond</em>."
 permalink: "/articles/upfiperiod_015223.html"
 objectid: "upfiperiod_015223"
 article_identifier: "UPFI-TCC-PER-00507.053"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 53
 issue_total: 66
-nearby: [{"id": "upfiperiod_015220", "title": "Cinemacabre - <em>The Boris Karloff Collection</em> (UNIVERSAL).", "pages": "pp. 104-106 (3 p)", "here": false}, {"id": "upfiperiod_015221", "title": "Schizoid Cinephile", "pages": "pp. 108-109 (2 p)", "here": false}, {"id": "upfiperiod_015222", "title": "Blood in Four Colours", "pages": "pp. 110-112 (3 p)", "here": false}, {"id": "upfiperiod_015223", "title": "The Ninth Circle - <em>An Analytical Guide to Television's One Step Beyond</em>.", "pages": "pp. 113-116 (4 p)", "here": true}, {"id": "upfiperiod_015224", "title": "The Ninth Circle - <em>Count Dracula Goes to the Movies: Stoker's Novel Adapted, 1922-2003</em>.", "pages": "pp. 113-116 (4 p)", "here": false}, {"id": "upfiperiod_015225", "title": "The Ninth Circle - <em>Puns Spooken Here</em>.", "pages": "pp. 113-116 (4 p)", "here": false}, {"id": "upfiperiod_015226", "title": "The Ninth Circle - <em>Halloween Propmaker's Handbook</em>.", "pages": "pp. 113-116 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_015220", "title": "Cinemacabre. <em>The Boris Karloff Collection</em> (UNIVERSAL).", "pages": "pp. 104-106 (3 p)", "here": false}, {"id": "upfiperiod_015221", "title": "Schizoid Cinephile", "pages": "pp. 108-109 (2 p)", "here": false}, {"id": "upfiperiod_015222", "title": "Blood in Four Colours", "pages": "pp. 110-112 (3 p)", "here": false}, {"id": "upfiperiod_015223", "title": "The Ninth Circle. <em>An Analytical Guide to Television's One Step Beyond</em>.", "pages": "pp. 113-116 (4 p)", "here": true}, {"id": "upfiperiod_015224", "title": "The Ninth Circle. <em>Count Dracula Goes to the Movies: Stoker's Novel Adapted, 1922-2003</em>.", "pages": "pp. 113-116 (4 p)", "here": false}, {"id": "upfiperiod_015225", "title": "The Ninth Circle. <em>Puns Spooken Here</em>.", "pages": "pp. 113-116 (4 p)", "here": false}, {"id": "upfiperiod_015226", "title": "The Ninth Circle. <em>Halloween Propmaker's Handbook</em>.", "pages": "pp. 113-116 (4 p)", "here": false}]
 prev: {"id": "upfiperiod_015222", "title": "Blood in Four Colours"}
-next: {"id": "upfiperiod_015224", "title": "The Ninth Circle - <em>Count Dracula Goes to the Movies: Stoker's Novel Adapted, 1922-2003</em>."}
-citations: {"chicago": "Chris Alexander, “The Ninth Circle - <em>An Analytical Guide to Television's One Step Beyond</em>,” <em>Rue Morgue</em> no. 61 (Halloween 2006): 113–116.", "mla": "Alexander, Chris. “The Ninth Circle - <em>An Analytical Guide to Television's One Step Beyond</em>.” <em>Rue Morgue</em>, no. 61, Halloween 2006, pp. 113–116.", "apa": "Alexander, C. (2006, Halloween). The Ninth Circle - An Analytical Guide to Television's One Step Beyond. <em>Rue Morgue</em>(61), 113–116."}
+next: {"id": "upfiperiod_015224", "title": "The Ninth Circle. <em>Count Dracula Goes to the Movies: Stoker's Novel Adapted, 1922-2003</em>."}
+citations: {"chicago": "Chris Alexander, “The Ninth Circle. <em>An Analytical Guide to Television's One Step Beyond</em>,” <em>Rue Morgue</em> no. 61 (Halloween 2006): 113–116.", "mla": "Alexander, Chris. “The Ninth Circle. <em>An Analytical Guide to Television's One Step Beyond</em>.” <em>Rue Morgue</em>, no. 61, Halloween 2006, pp. 113–116.", "apa": "Alexander, C. (2006, Halloween). The Ninth Circle. An Analytical Guide to Television's One Step Beyond. <em>Rue Morgue</em>(61), 113–116."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

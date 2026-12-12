@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - 24 7 TwentyFourSeven."
-title_html: "Reviews - 24 7 TwentyFourSeven."
+title: "Reviews. 24 7 TwentyFourSeven."
+title_html: "Reviews. 24 7 TwentyFourSeven."
 permalink: "/articles/upfiperiod_007975.html"
 objectid: "upfiperiod_007975"
 article_identifier: "UPFI-TCC-PER-00119.041"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 41
 issue_total: 97
-nearby: [{"id": "upfiperiod_007972", "title": "Reviews - The secret agent.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007973", "title": "Reviews - Sphere.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007974", "title": "Reviews - Telling lies in America.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007975", "title": "Reviews - 24 7 TwentyFourSeven.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_007976", "title": "Reviews - Ulee's gold.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007977", "title": "Reviews - Les voleurs/thieves.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007978", "title": "Video - Tom Tunney reveals his own conspiracy theory.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007974", "title": "Reviews - Telling lies in America."}
-next: {"id": "upfiperiod_007976", "title": "Reviews - Ulee's gold."}
-citations: {"chicago": "Xan Brooks, “Reviews - 24 7 TwentyFourSeven,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 55–56.", "mla": "Brooks, Xan. “Reviews - 24 7 TwentyFourSeven.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 55–56.", "apa": "Brooks, X. (1998, Apr). Reviews - 24 7 TwentyFourSeven. <em>Sight and Sound</em>, <em>8</em>(4), 55–56."}
+nearby: [{"id": "upfiperiod_007972", "title": "Reviews. The secret agent.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007973", "title": "Reviews. Sphere.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007974", "title": "Reviews. Telling lies in America.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007975", "title": "Reviews. 24 7 TwentyFourSeven.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_007976", "title": "Reviews. Ulee's gold.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007977", "title": "Reviews. Les voleurs/thieves.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007978", "title": "Video. Tom Tunney reveals his own conspiracy theory.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007974", "title": "Reviews. Telling lies in America."}
+next: {"id": "upfiperiod_007976", "title": "Reviews. Ulee's gold."}
+citations: {"chicago": "Xan Brooks, “Reviews. 24 7 TwentyFourSeven,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 55–56.", "mla": "Brooks, Xan. “Reviews. 24 7 TwentyFourSeven.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 55–56.", "apa": "Brooks, X. (1998, Apr). Reviews. 24 7 TwentyFourSeven. <em>Sight and Sound</em>, <em>8</em>(4), 55–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Local hero (1983)."
-title_html: "Software reviews - Local hero (1983)."
+title: "Software reviews. Local hero (1983)."
+title_html: "Software reviews. Local hero (1983)."
 permalink: "/articles/upfiperiod_014382.html"
 objectid: "upfiperiod_014382"
 article_identifier: "UPFI-TCC-PER-00170.044"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 44
 issue_total: 66
-nearby: [{"id": "upfiperiod_014379", "title": "Software reviews - Fantastic voyage (1966).", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014380", "title": "Software reviews - Dr. Jekyll and Mr. Hyde (1932).", "pages": "pp. 131-132 (2 p)", "here": false}, {"id": "upfiperiod_014381", "title": "Software reviews - The long, long trailer (1954).", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014382", "title": "Software reviews - Local hero (1983).", "pages": "p. 132 (1 p)", "here": true}, {"id": "upfiperiod_014383", "title": "Software reviews - Chicago Joe and the showgirl (1990).", "pages": "pp. 132-133 (2 p)", "here": false}, {"id": "upfiperiod_014384", "title": "Software reviews - The pink panther.", "pages": "p. 133 (1 p)", "here": false}, {"id": "upfiperiod_014385", "title": "Software reviews - Betty Boop 60th anniversary special collector's edition.", "pages": "pp. 133-134 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014381", "title": "Software reviews - The long, long trailer (1954)."}
-next: {"id": "upfiperiod_014383", "title": "Software reviews - Chicago Joe and the showgirl (1990)."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Local hero (1983),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 132.", "mla": "Bennett, Rad. “Software reviews - Local hero (1983).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 132.", "apa": "Bennett, R. (1991, Fall). Software reviews - Local hero (1983). <em>The Perfect Vision</em>, <em>3</em>(11), 132."}
+nearby: [{"id": "upfiperiod_014379", "title": "Software reviews. Fantastic voyage (1966).", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014380", "title": "Software reviews. Dr. Jekyll and Mr. Hyde (1932).", "pages": "pp. 131-132 (2 p)", "here": false}, {"id": "upfiperiod_014381", "title": "Software reviews. The long, long trailer (1954).", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014382", "title": "Software reviews. Local hero (1983).", "pages": "p. 132 (1 p)", "here": true}, {"id": "upfiperiod_014383", "title": "Software reviews. Chicago Joe and the showgirl (1990).", "pages": "pp. 132-133 (2 p)", "here": false}, {"id": "upfiperiod_014384", "title": "Software reviews. The pink panther.", "pages": "p. 133 (1 p)", "here": false}, {"id": "upfiperiod_014385", "title": "Software reviews. Betty Boop 60th anniversary special collector's edition.", "pages": "pp. 133-134 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014381", "title": "Software reviews. The long, long trailer (1954)."}
+next: {"id": "upfiperiod_014383", "title": "Software reviews. Chicago Joe and the showgirl (1990)."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Local hero (1983),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 132.", "mla": "Bennett, Rad. “Software reviews. Local hero (1983).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 132.", "apa": "Bennett, R. (1991, Fall). Software reviews. Local hero (1983). <em>The Perfect Vision</em>, <em>3</em>(11), 132."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

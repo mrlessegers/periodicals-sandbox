@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Get Carter."
-title_html: "Video - <em>Get Carter</em>."
+title: "Video. Get Carter."
+title_html: "Video. <em>Get Carter</em>."
 permalink: "/articles/upfiperiod_003923.html"
 objectid: "upfiperiod_003923"
 article_identifier: "UPFI-TCC-PER-00083.089"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 89
 issue_total: 143
-nearby: [{"id": "upfiperiod_003920", "title": "Video - <em>Les Diaboliques</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003921", "title": "Video - <em>La dolce Vita</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003922", "title": "Video - <em>Enter the Dragon</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003923", "title": "Video - <em>Get Carter</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003924", "title": "Video - <em>Gimmer Shelter</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003925", "title": "Video - <em>Glengarry Glen Ross</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003926", "title": "Video - <em>The Great Rock 'n' Roll Swindle</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003922", "title": "Video - <em>Enter the Dragon</em>."}
-next: {"id": "upfiperiod_003924", "title": "Video - <em>Gimmer Shelter</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Get Carter</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video - <em>Get Carter</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video - Get Carter. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
+nearby: [{"id": "upfiperiod_003920", "title": "Video. <em>Les Diaboliques</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003921", "title": "Video. <em>La dolce Vita</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003922", "title": "Video. <em>Enter the Dragon</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003923", "title": "Video. <em>Get Carter</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003924", "title": "Video. <em>Gimmer Shelter</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003925", "title": "Video. <em>Glengarry Glen Ross</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003926", "title": "Video. <em>The Great Rock 'n' Roll Swindle</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003922", "title": "Video. <em>Enter the Dragon</em>."}
+next: {"id": "upfiperiod_003924", "title": "Video. <em>Gimmer Shelter</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Get Carter</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video. <em>Get Carter</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video. Get Carter. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

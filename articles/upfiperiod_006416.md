@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Shine."
-title_html: "Reviews - <em>Shine</em>."
+title: "Reviews. Shine."
+title_html: "Reviews. <em>Shine</em>."
 permalink: "/articles/upfiperiod_006416.html"
 objectid: "upfiperiod_006416"
 article_identifier: "UPFI-TCC-PER-00105.024"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 24
 issue_total: 90
-nearby: [{"id": "upfiperiod_006413", "title": "Reviews - <em>101 Dalmatians</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006414", "title": "Reviews - <em>Roald Dahl's Mathilda</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006415", "title": "Reviews - <em>Robinson in Space</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006416", "title": "Reviews - <em>Shine</em>.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_006417", "title": "Reviews - <em>Sleepers</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_006418", "title": "Reviews - <em>Some Mother's Son</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006419", "title": "Reviews - <em>The Starmaker / L' uomo delle stelle</em>.", "pages": "pp. 47-48 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006415", "title": "Reviews - <em>Robinson in Space</em>."}
-next: {"id": "upfiperiod_006417", "title": "Reviews - <em>Sleepers</em>."}
-citations: {"chicago": "Lizzie Franke, “Reviews - <em>Shine</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 44–45.", "mla": "Franke, Lizzie. “Reviews - <em>Shine</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, pp. 44–45.", "apa": "Franke, L. (1997, Jan). Reviews - Shine. <em>Sight and Sound</em>, <em>7</em>(1), 44–45."}
+nearby: [{"id": "upfiperiod_006413", "title": "Reviews. <em>101 Dalmatians</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_006414", "title": "Reviews. <em>Roald Dahl's Mathilda</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006415", "title": "Reviews. <em>Robinson in Space</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006416", "title": "Reviews. <em>Shine</em>.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_006417", "title": "Reviews. <em>Sleepers</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_006418", "title": "Reviews. <em>Some Mother's Son</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006419", "title": "Reviews. <em>The Starmaker / L' uomo delle stelle</em>.", "pages": "pp. 47-48 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006415", "title": "Reviews. <em>Robinson in Space</em>."}
+next: {"id": "upfiperiod_006417", "title": "Reviews. <em>Sleepers</em>."}
+citations: {"chicago": "Lizzie Franke, “Reviews. <em>Shine</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 44–45.", "mla": "Franke, Lizzie. “Reviews. <em>Shine</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, pp. 44–45.", "apa": "Franke, L. (1997, Jan). Reviews. Shine. <em>Sight and Sound</em>, <em>7</em>(1), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Rod Serling's Night Gallery: An After-Hours Tour."
-title_html: "Nightmare Library - <em>Rod Serling's Night Gallery: An After-Hours Tour</em>."
+title: "Nightmare Library. Rod Serling's Night Gallery: An After-Hours Tour."
+title_html: "Nightmare Library. <em>Rod Serling's Night Gallery: An After-Hours Tour</em>."
 permalink: "/articles/upfiperiod_013616.html"
 objectid: "upfiperiod_013616"
 article_identifier: "UPFI-TCC-PER-00265.020"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 20
 issue_total: 20
-nearby: [{"id": "upfiperiod_013613", "title": "99.9 Percent Pure Horror", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_013614", "title": "Nightmare Library - <em>Incubus</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013615", "title": "Nightmare Library - <em>Screams & Nightmares: The Films of Wes Craven</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013616", "title": "Nightmare Library - <em>Rod Serling's Night Gallery: An After-Hours Tour</em>.", "pages": "p. 75 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_013615", "title": "Nightmare Library - <em>Screams & Nightmares: The Films of Wes Craven</em>."}
+nearby: [{"id": "upfiperiod_013613", "title": "99.9 Percent Pure Horror", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_013614", "title": "Nightmare Library. <em>Incubus</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013615", "title": "Nightmare Library. <em>Screams & Nightmares: The Films of Wes Craven</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013616", "title": "Nightmare Library. <em>Rod Serling's Night Gallery: An After-Hours Tour</em>.", "pages": "p. 75 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_013615", "title": "Nightmare Library. <em>Screams & Nightmares: The Films of Wes Craven</em>."}
 next: null
-citations: {"chicago": "Tom Weaver, “Nightmare Library - <em>Rod Serling's Night Gallery: An After-Hours Tour</em>,” <em>Fangoria</em> no. 183 (June 1999): 75.", "mla": "Weaver, Tom. “Nightmare Library - <em>Rod Serling's Night Gallery: An After-Hours Tour</em>.” <em>Fangoria</em>, no. 183, June 1999, p. 75.", "apa": "Weaver, T. (1999, June). Nightmare Library - Rod Serling's Night Gallery: An After-Hours Tour. <em>Fangoria</em>(183), 75."}
+citations: {"chicago": "Tom Weaver, “Nightmare Library. <em>Rod Serling's Night Gallery: An After-Hours Tour</em>,” <em>Fangoria</em> no. 183 (June 1999): 75.", "mla": "Weaver, Tom. “Nightmare Library. <em>Rod Serling's Night Gallery: An After-Hours Tour</em>.” <em>Fangoria</em>, no. 183, June 1999, p. 75.", "apa": "Weaver, T. (1999, June). Nightmare Library. Rod Serling's Night Gallery: An After-Hours Tour. <em>Fangoria</em>(183), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

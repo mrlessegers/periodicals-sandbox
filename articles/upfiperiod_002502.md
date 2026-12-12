@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Amazing Grace."
-title_html: "Film Reviews - Amazing Grace."
+title: "Film Reviews. Amazing Grace."
+title_html: "Film Reviews. Amazing Grace."
 permalink: "/articles/upfiperiod_002502.html"
 objectid: "upfiperiod_002502"
 article_identifier: "UPFI-TCC-PER-00064.028"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 28
 issue_total: 56
-nearby: [{"id": "upfiperiod_002499", "title": "Balkan Films of Note - Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note - Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": false}, {"id": "upfiperiod_002502", "title": "Film Reviews - Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": true}, {"id": "upfiperiod_002503", "title": "Film Reviews - The Good Shepherd / Breach.", "pages": "pp. 68-70 (4 p)", "here": false}, {"id": "upfiperiod_002504", "title": "Film Reviews - Into Great Silence.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_002505", "title": "Film Reviews - Zodiac.", "pages": "pp. 73-75 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002499", "title": "Balkan Films of Note. Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note. Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": false}, {"id": "upfiperiod_002502", "title": "Film Reviews. Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": true}, {"id": "upfiperiod_002503", "title": "Film Reviews. The Good Shepherd / Breach.", "pages": "pp. 68-70 (4 p)", "here": false}, {"id": "upfiperiod_002504", "title": "Film Reviews. Into Great Silence.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_002505", "title": "Film Reviews. Zodiac.", "pages": "pp. 73-75 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources."}
-next: {"id": "upfiperiod_002503", "title": "Film Reviews - The Good Shepherd / Breach."}
-citations: {"chicago": "Thomas Doherty, “Film Reviews - Amazing Grace,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 66–68.", "mla": "Doherty, Thomas. “Film Reviews - Amazing Grace.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 66–68.", "apa": "Doherty, T. (2007, Summer). Film Reviews - Amazing Grace. <em>Cineaste</em>, <em>32</em>(3), 66–68."}
+next: {"id": "upfiperiod_002503", "title": "Film Reviews. The Good Shepherd / Breach."}
+citations: {"chicago": "Thomas Doherty, “Film Reviews. Amazing Grace,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 66–68.", "mla": "Doherty, Thomas. “Film Reviews. Amazing Grace.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 66–68.", "apa": "Doherty, T. (2007, Summer). Film Reviews. Amazing Grace. <em>Cineaste</em>, <em>32</em>(3), 66–68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

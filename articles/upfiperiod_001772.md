@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 26
 issue_total: 26
-nearby: [{"id": "upfiperiod_001769", "title": "Festivals - Melbourne.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_001770", "title": "Festivals - Pesaro.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_001771", "title": "Festivals - Singapore.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_001772", "title": "International Izmir Film Festival.", "pages": "p. 63 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_001771", "title": "Festivals - Singapore."}
+nearby: [{"id": "upfiperiod_001769", "title": "Festivals. Melbourne.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_001770", "title": "Festivals. Pesaro.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_001771", "title": "Festivals. Singapore.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_001772", "title": "International Izmir Film Festival.", "pages": "p. 63 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_001771", "title": "Festivals. Singapore."}
 next: null
 citations: {"chicago": "Gönül Dönmez-Colin, “International Izmir Film Festival,” <em>Cinemaya: The Asian Film Quarterly</em> 24, no. 1 (Summer 1994): 63.", "mla": "Dönmez-Colin, Gönül. “International Izmir Film Festival.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 24, no. 1, Summer 1994, p. 63.", "apa": "Dönmez-Colin, G. (1994, Summer). International Izmir Film Festival. <em>Cinemaya: The Asian Film Quarterly</em>, <em>24</em>(1), 63."}
 location: "Teddy Co Periodical Collection Section"

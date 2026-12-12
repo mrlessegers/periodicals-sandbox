@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - My Own Private Idaho."
-title_html: "Video - <em>My Own Private Idaho</em>."
+title: "Video. My Own Private Idaho."
+title_html: "Video. <em>My Own Private Idaho</em>."
 permalink: "/articles/upfiperiod_003364.html"
 objectid: "upfiperiod_003364"
 article_identifier: "UPFI-TCC-PER-00079.068"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 68
 issue_total: 151
-nearby: [{"id": "upfiperiod_003361", "title": "Video - <em>JFK</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003362", "title": "Video - <em>The Last Boy Scout</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003363", "title": "Video - <em>The Man in the Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003364", "title": "Video - <em>My Own Private Idaho</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003365", "title": "Video - <em>The Prince of Tides</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003366", "title": "Video - <em>Baby Snatcher</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003367", "title": "Video - <em>Bikini Island</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003363", "title": "Video - <em>The Man in the Moon</em>."}
-next: {"id": "upfiperiod_003365", "title": "Video - <em>The Prince of Tides</em>."}
-citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video - <em>My Own Private Idaho</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video - <em>My Own Private Idaho</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video - My Own Private Idaho. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
+nearby: [{"id": "upfiperiod_003361", "title": "Video. <em>JFK</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003362", "title": "Video. <em>The Last Boy Scout</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003363", "title": "Video. <em>The Man in the Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003364", "title": "Video. <em>My Own Private Idaho</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003365", "title": "Video. <em>The Prince of Tides</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003366", "title": "Video. <em>Baby Snatcher</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003367", "title": "Video. <em>Bikini Island</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003363", "title": "Video. <em>The Man in the Moon</em>."}
+next: {"id": "upfiperiod_003365", "title": "Video. <em>The Prince of Tides</em>."}
+citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video. <em>My Own Private Idaho</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video. <em>My Own Private Idaho</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video. My Own Private Idaho. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

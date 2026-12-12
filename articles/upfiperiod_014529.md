@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Shadows and fog."
-title_html: "Software reviews - Shadows and fog."
+title: "Software reviews. Shadows and fog."
+title_html: "Software reviews. Shadows and fog."
 permalink: "/articles/upfiperiod_014529.html"
 objectid: "upfiperiod_014529"
 article_identifier: "UPFI-TCC-PER-00173.023"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 23
 issue_total: 31
-nearby: [{"id": "upfiperiod_014526", "title": "Software reviews - Patriot games.", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014527", "title": "Software reviews - Pillow talk.", "pages": "pp. 131-132 (2 p)", "here": false}, {"id": "upfiperiod_014528", "title": "Software reviews - The big knife.", "pages": "pp. 132 & 136 (2 p)", "here": false}, {"id": "upfiperiod_014529", "title": "Software reviews - Shadows and fog.", "pages": "p. 136 (1 p)", "here": true}, {"id": "upfiperiod_014530", "title": "Software reviews - Dirty Harry.", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014531", "title": "Software reviews - Until the end of the world.", "pages": "pp. 138-140 (3 p)", "here": false}, {"id": "upfiperiod_014532", "title": "Software reviews - Beyond justice.", "pages": "p. 140 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014528", "title": "Software reviews - The big knife."}
-next: {"id": "upfiperiod_014530", "title": "Software reviews - Dirty Harry."}
-citations: {"chicago": "Steven Y. Mori, “Software reviews - Shadows and fog,” <em>The Perfect Vision</em> 5, no. 18 (Summer 1993): 136.", "mla": "Mori, Steven Y.. “Software reviews - Shadows and fog.” <em>The Perfect Vision</em>, vol. 5, no. 18, Summer 1993, p. 136.", "apa": "Mori, S. Y. (1993, Summer). Software reviews - Shadows and fog. <em>The Perfect Vision</em>, <em>5</em>(18), 136."}
+nearby: [{"id": "upfiperiod_014526", "title": "Software reviews. Patriot games.", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014527", "title": "Software reviews. Pillow talk.", "pages": "pp. 131-132 (2 p)", "here": false}, {"id": "upfiperiod_014528", "title": "Software reviews. The big knife.", "pages": "pp. 132 & 136 (2 p)", "here": false}, {"id": "upfiperiod_014529", "title": "Software reviews. Shadows and fog.", "pages": "p. 136 (1 p)", "here": true}, {"id": "upfiperiod_014530", "title": "Software reviews. Dirty Harry.", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014531", "title": "Software reviews. Until the end of the world.", "pages": "pp. 138-140 (3 p)", "here": false}, {"id": "upfiperiod_014532", "title": "Software reviews. Beyond justice.", "pages": "p. 140 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014528", "title": "Software reviews. The big knife."}
+next: {"id": "upfiperiod_014530", "title": "Software reviews. Dirty Harry."}
+citations: {"chicago": "Steven Y. Mori, “Software reviews. Shadows and fog,” <em>The Perfect Vision</em> 5, no. 18 (Summer 1993): 136.", "mla": "Mori, Steven Y.. “Software reviews. Shadows and fog.” <em>The Perfect Vision</em>, vol. 5, no. 18, Summer 1993, p. 136.", "apa": "Mori, S. Y. (1993, Summer). Software reviews. Shadows and fog. <em>The Perfect Vision</em>, <em>5</em>(18), 136."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

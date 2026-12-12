@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Ill Effects: The Media/Violence Debate."
-title_html: "Books - <em>Ill Effects: The Media/Violence Debate</em>."
+title: "Books. Ill Effects: The Media/Violence Debate."
+title_html: "Books. <em>Ill Effects: The Media/Violence Debate</em>."
 permalink: "/articles/upfiperiod_006762.html"
 objectid: "upfiperiod_006762"
 article_identifier: "UPFI-TCC-PER-00108.036"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 36
 issue_total: 133
-nearby: [{"id": "upfiperiod_006759", "title": "Books - <em>The Use of Arthurian Legend in Hollywood Flm: From Connecticut Yankees to Fisher Kings</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006760", "title": "Books - <em>After Theory</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006761", "title": "Books - <em>Towards a Postmodern Theory of Narrative</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006762", "title": "Books - <em>Ill Effects: The Media/Violence Debate</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006763", "title": "Books - <em>Studying Audiences: The Shock of the Real</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006764", "title": "Books - <em>Women in the Metropolis: Gender and Modernity in Weimar Culture</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006765", "title": "Books - <em>The Authorized Biography of Dudley Moore</em>.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006761", "title": "Books - <em>Towards a Postmodern Theory of Narrative</em>."}
-next: {"id": "upfiperiod_006763", "title": "Books - <em>Studying Audiences: The Shock of the Real</em>."}
-citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books - <em>Ill Effects: The Media/Violence Debate</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 35.", "mla": "Christie, Ian, et al. “Books - <em>Ill Effects: The Media/Violence Debate</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 35.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books - Ill Effects: The Media/Violence Debate. <em>Sight and Sound</em>, <em>7</em>(5), 35."}
+nearby: [{"id": "upfiperiod_006759", "title": "Books. <em>The Use of Arthurian Legend in Hollywood Flm: From Connecticut Yankees to Fisher Kings</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006760", "title": "Books. <em>After Theory</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006761", "title": "Books. <em>Towards a Postmodern Theory of Narrative</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006762", "title": "Books. <em>Ill Effects: The Media/Violence Debate</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006763", "title": "Books. <em>Studying Audiences: The Shock of the Real</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006764", "title": "Books. <em>Women in the Metropolis: Gender and Modernity in Weimar Culture</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006765", "title": "Books. <em>The Authorized Biography of Dudley Moore</em>.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006761", "title": "Books. <em>Towards a Postmodern Theory of Narrative</em>."}
+next: {"id": "upfiperiod_006763", "title": "Books. <em>Studying Audiences: The Shock of the Real</em>."}
+citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books. <em>Ill Effects: The Media/Violence Debate</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 35.", "mla": "Christie, Ian, et al. “Books. <em>Ill Effects: The Media/Violence Debate</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 35.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books. Ill Effects: The Media/Violence Debate. <em>Sight and Sound</em>, <em>7</em>(5), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

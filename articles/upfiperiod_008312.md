@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Deep blue sea."
-title_html: "Video - Deep blue sea."
+title: "Video. Deep blue sea."
+title_html: "Video. Deep blue sea."
 permalink: "/articles/upfiperiod_008312.html"
 objectid: "upfiperiod_008312"
 article_identifier: "UPFI-TCC-PER-00122.068"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 68
 issue_total: 99
-nearby: [{"id": "upfiperiod_008309", "title": "Video - Butterfly's tongue/la lengua de las mariposas.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008310", "title": "Video - A clockwork orange.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008311", "title": "Video - Complicity.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008312", "title": "Video - Deep blue sea.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008313", "title": "Video - East is east.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008314", "title": "Video - Firestarter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008315", "title": "Video - The general's daughter.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008311", "title": "Video - Complicity."}
-next: {"id": "upfiperiod_008313", "title": "Video - East is east."}
-citations: {"chicago": "Geoffrey Macnab, “Video - Deep blue sea,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 61.", "mla": "Macnab, Geoffrey. “Video - Deep blue sea.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 61.", "apa": "Macnab, G. (2000, Dec). Video - Deep blue sea. <em>Sight and Sound</em>, <em>10</em>(12), 61."}
+nearby: [{"id": "upfiperiod_008309", "title": "Video. Butterfly's tongue/la lengua de las mariposas.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008310", "title": "Video. A clockwork orange.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008311", "title": "Video. Complicity.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008312", "title": "Video. Deep blue sea.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008313", "title": "Video. East is east.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008314", "title": "Video. Firestarter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008315", "title": "Video. The general's daughter.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008311", "title": "Video. Complicity."}
+next: {"id": "upfiperiod_008313", "title": "Video. East is east."}
+citations: {"chicago": "Geoffrey Macnab, “Video. Deep blue sea,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 61.", "mla": "Macnab, Geoffrey. “Video. Deep blue sea.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 61.", "apa": "Macnab, G. (2000, Dec). Video. Deep blue sea. <em>Sight and Sound</em>, <em>10</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

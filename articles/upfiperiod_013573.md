@@ -26,7 +26,7 @@ issue_year: "1999"
 link_external: ""
 position: 1
 issue_total: 24
-nearby: [{"id": "upfiperiod_013573", "title": "Fant-Asia: From Balls to Bloodsuckers", "pages": "pp. 13-14 (2 p)", "here": true}, {"id": "upfiperiod_013574", "title": "Montreal Slays Me", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_013575", "title": "Montreal Movie Madness!", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_013576", "title": "The Video Eye of Dr. Cyclops - <em>Habit</em> (FOX LORBER).", "pages": "p. 18 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013573", "title": "Fant-Asia: From Balls to Bloodsuckers", "pages": "pp. 13-14 (2 p)", "here": true}, {"id": "upfiperiod_013574", "title": "Montreal Slays Me", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_013575", "title": "Montreal Movie Madness!", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_013576", "title": "The Video Eye of Dr. Cyclops. <em>Habit</em> (FOX LORBER).", "pages": "p. 18 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013574", "title": "Montreal Slays Me"}
 citations: {"chicago": "Anthony Timpone, “Fant-Asia: From Balls to Bloodsuckers,” <em>Fangoria</em> no. 181 (Apr 1999): 13–14.", "mla": "Timpone, Anthony. “Fant-Asia: From Balls to Bloodsuckers.” <em>Fangoria</em>, no. 181, Apr 1999, pp. 13–14.", "apa": "Timpone, A. (1999, Apr). Fant-Asia: From Balls to Bloodsuckers. <em>Fangoria</em>(181), 13–14."}

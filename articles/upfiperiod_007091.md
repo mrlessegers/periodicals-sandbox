@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Trash aesthetics: popular culture and its audience."
-title_html: "Books - Trash aesthetics: popular culture and its audience."
+title: "Books. Trash aesthetics: popular culture and its audience."
+title_html: "Books. Trash aesthetics: popular culture and its audience."
 permalink: "/articles/upfiperiod_007091.html"
 objectid: "upfiperiod_007091"
 article_identifier: "UPFI-TCC-PER-00111.039"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 39
 issue_total: 125
-nearby: [{"id": "upfiperiod_007088", "title": "Books - The image in Dispute: Art and cinema in the age of photography.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007089", "title": "Books - The fate of Carmen.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007090", "title": "Books - The reel cowboy: essays on the myth in movies and literature.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007091", "title": "Books - Trash aesthetics: popular culture and its audience.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007092", "title": "Books - In the zone: the twilight world of Rod Serling.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007093", "title": "Books - Narratives in popular culture, media, and everyday life.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007094", "title": "Books - RAF bomber command: in fact, film, and fiction.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007090", "title": "Books - The reel cowboy: essays on the myth in movies and literature."}
-next: {"id": "upfiperiod_007092", "title": "Books - In the zone: the twilight world of Rod Serling."}
-citations: {"chicago": "Nick Roddick, “Books - Trash aesthetics: popular culture and its audience,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 33.", "mla": "Roddick, Nick. “Books - Trash aesthetics: popular culture and its audience.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 33.", "apa": "Roddick, N. (1997, Aug). Books - Trash aesthetics: popular culture and its audience. <em>Sight and Sound</em>, <em>7</em>(8), 33."}
+nearby: [{"id": "upfiperiod_007088", "title": "Books. The image in Dispute: Art and cinema in the age of photography.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007089", "title": "Books. The fate of Carmen.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007090", "title": "Books. The reel cowboy: essays on the myth in movies and literature.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007091", "title": "Books. Trash aesthetics: popular culture and its audience.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007092", "title": "Books. In the zone: the twilight world of Rod Serling.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007093", "title": "Books. Narratives in popular culture, media, and everyday life.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007094", "title": "Books. RAF bomber command: in fact, film, and fiction.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007090", "title": "Books. The reel cowboy: essays on the myth in movies and literature."}
+next: {"id": "upfiperiod_007092", "title": "Books. In the zone: the twilight world of Rod Serling."}
+citations: {"chicago": "Nick Roddick, “Books. Trash aesthetics: popular culture and its audience,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 33.", "mla": "Roddick, Nick. “Books. Trash aesthetics: popular culture and its audience.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 33.", "apa": "Roddick, N. (1997, Aug). Books. Trash aesthetics: popular culture and its audience. <em>Sight and Sound</em>, <em>7</em>(8), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

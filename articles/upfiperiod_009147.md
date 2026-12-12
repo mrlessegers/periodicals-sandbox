@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Glory."
-title_html: "Reviews - Glory."
+title: "Reviews. Glory."
+title_html: "Reviews. Glory."
 permalink: "/articles/upfiperiod_009147.html"
 objectid: "upfiperiod_009147"
 article_identifier: "UPFI-TCC-PER-00131.029"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 29
 issue_total: 72
-nearby: [{"id": "upfiperiod_009144", "title": "Reviews - Eric Claption life in 12 bars.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009145", "title": "Reviews - Ferdinand.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_009146", "title": "Reviews - The final year.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009147", "title": "Reviews - Glory.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_009148", "title": "Reviews - The greatest showman.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009149", "title": "Reviews - Journey's end.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009150", "title": "Reviews - Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009146", "title": "Reviews - The final year."}
-next: {"id": "upfiperiod_009148", "title": "Reviews - The greatest showman."}
-citations: {"chicago": "Nick Pinkerton, “Reviews - Glory,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 61–62.", "mla": "Pinkerton, Nick. “Reviews - Glory.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 61–62.", "apa": "Pinkerton, N. (2018, Feb). Reviews - Glory. <em>Sight and Sound</em>, <em>28</em>(2), 61–62."}
+nearby: [{"id": "upfiperiod_009144", "title": "Reviews. Eric Claption life in 12 bars.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009145", "title": "Reviews. Ferdinand.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_009146", "title": "Reviews. The final year.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009147", "title": "Reviews. Glory.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_009148", "title": "Reviews. The greatest showman.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009149", "title": "Reviews. Journey's end.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009150", "title": "Reviews. Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009146", "title": "Reviews. The final year."}
+next: {"id": "upfiperiod_009148", "title": "Reviews. The greatest showman."}
+citations: {"chicago": "Nick Pinkerton, “Reviews. Glory,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 61–62.", "mla": "Pinkerton, Nick. “Reviews. Glory.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 61–62.", "apa": "Pinkerton, N. (2018, Feb). Reviews. Glory. <em>Sight and Sound</em>, <em>28</em>(2), 61–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

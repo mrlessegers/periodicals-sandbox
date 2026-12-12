@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 121
-nearby: [{"id": "upfiperiod_004325", "title": "Editorial - More, please.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004326", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004327", "title": "Berlin Notes - Down and out.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004328", "title": "In memory of Derek Jarman.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_004329", "title": "Still the Same as They were Before They Were'", "pages": "pp. 8-11 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_004325", "title": "Editorial - More, please."}
+nearby: [{"id": "upfiperiod_004325", "title": "Editorial. More, please.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004326", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004327", "title": "Berlin Notes - Down and out.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004328", "title": "In memory of Derek Jarman.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_004329", "title": "Still the Same as They were Before They Were'", "pages": "pp. 8-11 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_004325", "title": "Editorial. More, please."}
 next: {"id": "upfiperiod_004327", "title": "Berlin Notes - Down and out."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 4–5.", "apa": "(1994, Apr). The Business. <em>Sight and Sound</em>, <em>4</em>(4), 4–5."}
 location: "Teddy Co Periodical Collection Section"

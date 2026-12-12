@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Smiles of a Summer Night."
-title_html: "Video - Smiles of a Summer Night."
+title: "Video. Smiles of a Summer Night."
+title_html: "Video. Smiles of a Summer Night."
 permalink: "/articles/upfiperiod_005508.html"
 objectid: "upfiperiod_005508"
 article_identifier: "UPFI-TCC-PER-00097.083"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 83
 issue_total: 96
-nearby: [{"id": "upfiperiod_005505", "title": "Video - Payroll.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005506", "title": "Video - Pinocchio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005507", "title": "Video - Scenes from a Marriage.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005508", "title": "Video - Smiles of a Summer Night.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005509", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005510", "title": "Video - A Star is Born.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005511", "title": "Video - Street of Shadows.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005507", "title": "Video - Scenes from a Marriage."}
+nearby: [{"id": "upfiperiod_005505", "title": "Video. Payroll.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005506", "title": "Video. Pinocchio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005507", "title": "Video. Scenes from a Marriage.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005508", "title": "Video. Smiles of a Summer Night.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005509", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005510", "title": "Video. A Star is Born.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005511", "title": "Video. Street of Shadows.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005507", "title": "Video. Scenes from a Marriage."}
 next: {"id": "upfiperiod_005509", "title": "Endnotes."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Smiles of a Summer Night,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Smiles of a Summer Night.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - Smiles of a Summer Night. <em>Sight and Sound</em>, <em>5</em>(7), 62."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Smiles of a Summer Night,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Smiles of a Summer Night.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. Smiles of a Summer Night. <em>Sight and Sound</em>, <em>5</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

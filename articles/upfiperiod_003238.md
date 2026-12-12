@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Air America."
-title_html: "Video - <em>Air America</em>."
+title: "Video. Air America."
+title_html: "Video. <em>Air America</em>."
 permalink: "/articles/upfiperiod_003238.html"
 objectid: "upfiperiod_003238"
 article_identifier: "UPFI-TCC-PER-00078.088"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 88
 issue_total: 145
-nearby: [{"id": "upfiperiod_003235", "title": "Video - <em>A Woman Scorned</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003236", "title": "Video - <em>The Abyss</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003237", "title": "Video - <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003238", "title": "Video - <em>Air America</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003239", "title": "Video - <em>La Belle Noiseuse - Divertimento</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003240", "title": "Video - <em>Beyond the Stars</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003241", "title": "Video - <em>Bill of Divorcement</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003237", "title": "Video - <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>."}
-next: {"id": "upfiperiod_003239", "title": "Video - <em>La Belle Noiseuse - Divertimento</em>."}
-citations: {"chicago": "William Green, “Video - <em>Air America</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Green, William. “Video - <em>Air America</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Green, W. (1992, Sept). Video - Air America. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
+nearby: [{"id": "upfiperiod_003235", "title": "Video. <em>A Woman Scorned</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003236", "title": "Video. <em>The Abyss</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003237", "title": "Video. <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003238", "title": "Video. <em>Air America</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003239", "title": "Video. <em>La Belle Noiseuse - Divertimento</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003240", "title": "Video. <em>Beyond the Stars</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003241", "title": "Video. <em>Bill of Divorcement</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003237", "title": "Video. <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>."}
+next: {"id": "upfiperiod_003239", "title": "Video. <em>La Belle Noiseuse - Divertimento</em>."}
+citations: {"chicago": "William Green, “Video. <em>Air America</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Green, William. “Video. <em>Air America</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Green, W. (1992, Sept). Video. Air America. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

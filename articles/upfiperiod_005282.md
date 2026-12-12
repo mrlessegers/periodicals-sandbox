@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Codename: Assassin."
-title_html: "Video - Codename: Assassin."
+title: "Video. Codename: Assassin."
+title_html: "Video. Codename: Assassin."
 permalink: "/articles/upfiperiod_005282.html"
 objectid: "upfiperiod_005282"
 article_identifier: "UPFI-TCC-PER-00095.056"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 56
 issue_total: 89
-nearby: [{"id": "upfiperiod_005279", "title": "Video - My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005280", "title": "Video - Renaissance Man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005281", "title": "Video - Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video - Codename: Assassin.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005283", "title": "Video - Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005284", "title": "Video - Men of War.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005285", "title": "Video - Night Caller.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005281", "title": "Video - Blue Tiger."}
-next: {"id": "upfiperiod_005283", "title": "Video - Harmful Intent."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Codename: Assassin,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Codename: Assassin.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Codename: Assassin. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005279", "title": "Video. My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005280", "title": "Video. Renaissance Man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005281", "title": "Video. Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video. Codename: Assassin.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005283", "title": "Video. Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005284", "title": "Video. Men of War.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005285", "title": "Video. Night Caller.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005281", "title": "Video. Blue Tiger."}
+next: {"id": "upfiperiod_005283", "title": "Video. Harmful Intent."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Codename: Assassin,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Codename: Assassin.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Codename: Assassin. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

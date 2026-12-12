@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Red Scorpion 2."
-title_html: "Video - Red Scorpion 2."
+title: "Video. Red Scorpion 2."
+title_html: "Video. Red Scorpion 2."
 permalink: "/articles/upfiperiod_005198.html"
 objectid: "upfiperiod_005198"
 article_identifier: "UPFI-TCC-PER-00094.066"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 66
 issue_total: 93
-nearby: [{"id": "upfiperiod_005195", "title": "Video - Heart and Souls.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005196", "title": "Video - High Boot Benny.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005197", "title": "Video - No Surrender.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005198", "title": "Video - Red Scorpion 2.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005199", "title": "Video - Scam.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005200", "title": "Private View - Rough humuor. ", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005201", "title": "Video - Silent Hunter.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005197", "title": "Video - No Surrender."}
-next: {"id": "upfiperiod_005199", "title": "Video - Scam."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Red Scorpion 2,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video - Red Scorpion 2.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Red Scorpion 2. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
+nearby: [{"id": "upfiperiod_005195", "title": "Video. Heart and Souls.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005196", "title": "Video. High Boot Benny.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005197", "title": "Video. No Surrender.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005198", "title": "Video. Red Scorpion 2.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005199", "title": "Video. Scam.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005200", "title": "Private View. Rough humuor.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005201", "title": "Video. Silent Hunter.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005197", "title": "Video. No Surrender."}
+next: {"id": "upfiperiod_005199", "title": "Video. Scam."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Red Scorpion 2,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video. Red Scorpion 2.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Red Scorpion 2. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

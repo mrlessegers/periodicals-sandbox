@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Bang."
-title_html: "Reviews - Bang."
+title: "Reviews. Bang."
+title_html: "Reviews. Bang."
 permalink: "/articles/upfiperiod_007104.html"
 objectid: "upfiperiod_007104"
 article_identifier: "UPFI-TCC-PER-00111.052"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 52
 issue_total: 125
-nearby: [{"id": "upfiperiod_007101", "title": "Cybernotes - Dinky and digital.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007102", "title": "Reviews - Albino alligator.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007103", "title": "Reviews - The associate.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_007104", "title": "Reviews - Bang.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_007105", "title": "Reviews - BAPS.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007106", "title": "Reviews - Batman & Robin.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007107", "title": "Reviews - Bean.", "pages": "p. 41 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007103", "title": "Reviews - The associate."}
-next: {"id": "upfiperiod_007105", "title": "Reviews - BAPS."}
-citations: {"chicago": "Andy Richards, “Reviews - Bang,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 38.", "mla": "Richards, Andy. “Reviews - Bang.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 38.", "apa": "Richards, A. (1997, Aug). Reviews - Bang. <em>Sight and Sound</em>, <em>7</em>(8), 38."}
+nearby: [{"id": "upfiperiod_007101", "title": "Cybernotes. Dinky and digital.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007102", "title": "Reviews. Albino alligator.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007103", "title": "Reviews. The associate.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_007104", "title": "Reviews. Bang.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_007105", "title": "Reviews. BAPS.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007106", "title": "Reviews. Batman & Robin.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007107", "title": "Reviews. Bean.", "pages": "p. 41 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007103", "title": "Reviews. The associate."}
+next: {"id": "upfiperiod_007105", "title": "Reviews. BAPS."}
+citations: {"chicago": "Andy Richards, “Reviews. Bang,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 38.", "mla": "Richards, Andy. “Reviews. Bang.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 38.", "apa": "Richards, A. (1997, Aug). Reviews. Bang. <em>Sight and Sound</em>, <em>7</em>(8), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

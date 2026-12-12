@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Terminal Velocity."
-title_html: "Video - <em>Terminal Velocity</em>."
+title: "Video. Terminal Velocity."
+title_html: "Video. <em>Terminal Velocity</em>."
 permalink: "/articles/upfiperiod_006082.html"
 objectid: "upfiperiod_006082"
 article_identifier: "UPFI-TCC-PER-00102.049"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 49
 issue_total: 91
-nearby: [{"id": "upfiperiod_006079", "title": "Video - <em>Outbreak</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006080", "title": "Video - <em>Rob Roy</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006081", "title": "Video - <em>Street Fighter</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006082", "title": "Video - <em>Terminal Velocity</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006083", "title": "Video - <em>As Good as Dead</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006084", "title": "Video - <em>Circumstances Unknown</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006085", "title": "Video - <em>The Cowboy Way</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006081", "title": "Video - <em>Street Fighter</em>."}
-next: {"id": "upfiperiod_006083", "title": "Video - <em>As Good as Dead</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Terminal Velocity</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Terminal Velocity</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - Terminal Velocity. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
+nearby: [{"id": "upfiperiod_006079", "title": "Video. <em>Outbreak</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006080", "title": "Video. <em>Rob Roy</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006081", "title": "Video. <em>Street Fighter</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006082", "title": "Video. <em>Terminal Velocity</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006083", "title": "Video. <em>As Good as Dead</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006084", "title": "Video. <em>Circumstances Unknown</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006085", "title": "Video. <em>The Cowboy Way</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006081", "title": "Video. <em>Street Fighter</em>."}
+next: {"id": "upfiperiod_006083", "title": "Video. <em>As Good as Dead</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Terminal Velocity</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Terminal Velocity</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. Terminal Velocity. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

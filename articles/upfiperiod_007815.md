@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Patronage games."
-title_html: "Editorial - Patronage games."
+title: "Editorial. Patronage games."
+title_html: "Editorial. Patronage games."
 permalink: "/articles/upfiperiod_007815.html"
 objectid: "upfiperiod_007815"
 article_identifier: "UPFI-TCC-PER-00118.001"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 119
-nearby: [{"id": "upfiperiod_007815", "title": "Editorial - Patronage games.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007816", "title": "The deal - Millennium Mickey.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007817", "title": "The deal - Britfilm: Oscar nominations.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007818", "title": "The deal - 'Blade Runner' sequel.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007815", "title": "Editorial. Patronage games.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007816", "title": "The deal. Millennium Mickey.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007817", "title": "The deal. Britfilm: Oscar nominations.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007818", "title": "The deal. 'Blade Runner' sequel.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_007816", "title": "The deal - Millennium Mickey."}
-citations: {"chicago": "Nick James, “Editorial - Patronage games,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 3.", "mla": "James, Nick. “Editorial - Patronage games.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 3.", "apa": "James, N. (1998, Mar). Editorial - Patronage games. <em>Sight and Sound</em>, <em>8</em>(3), 3."}
+next: {"id": "upfiperiod_007816", "title": "The deal. Millennium Mickey."}
+citations: {"chicago": "Nick James, “Editorial. Patronage games,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 3.", "mla": "James, Nick. “Editorial. Patronage games.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 3.", "apa": "James, N. (1998, Mar). Editorial. Patronage games. <em>Sight and Sound</em>, <em>8</em>(3), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Viewpoints - Errata."
-title_html: "Viewpoints - Errata."
+title: "Viewpoints. Errata."
+title_html: "Viewpoints. Errata."
 permalink: "/articles/upfiperiod_014342.html"
 objectid: "upfiperiod_014342"
 article_identifier: "UPFI-TCC-PER-00170.004"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 4
 issue_total: 66
-nearby: [{"id": "upfiperiod_014339", "title": "Viewpoints - Calibrating my monitor: a real life experiences.", "pages": "pp. 4-6 (3 p)", "here": false}, {"id": "upfiperiod_014340", "title": "Viewpoints - One man's view.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_014341", "title": "Viewpoints - High end video - coming to be? the 1991 summer CES.", "pages": "pp. 8-16 (9 p)", "here": false}, {"id": "upfiperiod_014342", "title": "Viewpoints - Errata.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_014343", "title": "Viewpoints - Reference turing in Chicago.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_014344", "title": "LA notes.", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_014345", "title": "Film technology - The widescreen how tide the width.", "pages": "pp. 36-43 (8 p)", "here": false}]
-prev: {"id": "upfiperiod_014341", "title": "Viewpoints - High end video - coming to be? the 1991 summer CES."}
-next: {"id": "upfiperiod_014343", "title": "Viewpoints - Reference turing in Chicago."}
-citations: {"chicago": "Kevin Miller, “Viewpoints - Errata,” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 16.", "mla": "Miller, Kevin. “Viewpoints - Errata.” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 16.", "apa": "Miller, K. (1991, Fall). Viewpoints - Errata. <em>The Perfect Vision</em>, <em>3</em>(11), 16."}
+nearby: [{"id": "upfiperiod_014339", "title": "Viewpoints. Calibrating my monitor: a real life experiences.", "pages": "pp. 4-6 (3 p)", "here": false}, {"id": "upfiperiod_014340", "title": "Viewpoints. One man's view.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_014341", "title": "Viewpoints. High end video - coming to be? the 1991 summer CES.", "pages": "pp. 8-16 (9 p)", "here": false}, {"id": "upfiperiod_014342", "title": "Viewpoints. Errata.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_014343", "title": "Viewpoints. Reference turing in Chicago.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_014344", "title": "LA notes.", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_014345", "title": "Film technology. The widescreen how tide the width.", "pages": "pp. 36-43 (8 p)", "here": false}]
+prev: {"id": "upfiperiod_014341", "title": "Viewpoints. High end video - coming to be? the 1991 summer CES."}
+next: {"id": "upfiperiod_014343", "title": "Viewpoints. Reference turing in Chicago."}
+citations: {"chicago": "Kevin Miller, “Viewpoints. Errata,” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 16.", "mla": "Miller, Kevin. “Viewpoints. Errata.” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 16.", "apa": "Miller, K. (1991, Fall). Viewpoints. Errata. <em>The Perfect Vision</em>, <em>3</em>(11), 16."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Attack of the 50. Ft. Woman."
-title_html: "Video - Attack of the 50. Ft. Woman."
+title: "Video. Attack of the 50. Ft. Woman."
+title_html: "Video. Attack of the 50. Ft. Woman."
 permalink: "/articles/upfiperiod_005388.html"
 objectid: "upfiperiod_005388"
 article_identifier: "UPFI-TCC-PER-00096.072"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 72
 issue_total: 108
-nearby: [{"id": "upfiperiod_005385", "title": "Video - The Revenge of Pumpkinhead II: Blood Wings.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005386", "title": "Video - Ace Ventura Pet Detective.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005387", "title": "Video - The Age of Innocence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005388", "title": "Video - Attack of the 50. Ft. Woman.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005389", "title": "Video - Benny and Joon.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005390", "title": "Video - Carlito's Way.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005391", "title": "Video - Cousin Cousine.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005387", "title": "Video - The Age of Innocence."}
-next: {"id": "upfiperiod_005389", "title": "Video - Benny and Joon."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Attack of the 50. Ft. Woman,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - Attack of the 50. Ft. Woman.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Attack of the 50. Ft. Woman. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
+nearby: [{"id": "upfiperiod_005385", "title": "Video. The Revenge of Pumpkinhead II: Blood Wings.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005386", "title": "Video. Ace Ventura Pet Detective.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005387", "title": "Video. The Age of Innocence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005388", "title": "Video. Attack of the 50. Ft. Woman.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005389", "title": "Video. Benny and Joon.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005390", "title": "Video. Carlito's Way.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005391", "title": "Video. Cousin Cousine.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005387", "title": "Video. The Age of Innocence."}
+next: {"id": "upfiperiod_005389", "title": "Video. Benny and Joon."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Attack of the 50. Ft. Woman,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. Attack of the 50. Ft. Woman.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Attack of the 50. Ft. Woman. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

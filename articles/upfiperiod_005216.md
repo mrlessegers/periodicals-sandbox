@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Rising Sun."
-title_html: "Video - Rising Sun."
+title: "Video. Rising Sun."
+title_html: "Video. Rising Sun."
 permalink: "/articles/upfiperiod_005216.html"
 objectid: "upfiperiod_005216"
 article_identifier: "UPFI-TCC-PER-00094.084"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 84
 issue_total: 93
-nearby: [{"id": "upfiperiod_005213", "title": "Video -  Mother's Boys.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005214", "title": "Video - Oliver Twist.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005215", "title": "Video - Passion Fish.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005216", "title": "Video - Rising Sun.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005217", "title": "Video - The Roller Blade Seven.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005218", "title": "Video - So I Married an Axe Muderer.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005219", "title": "Video - Tobe Hooper's Night Terrors.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005215", "title": "Video - Passion Fish."}
-next: {"id": "upfiperiod_005217", "title": "Video - The Roller Blade Seven."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Rising Sun,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video - Rising Sun.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Rising Sun. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
+nearby: [{"id": "upfiperiod_005213", "title": "Video -  Mother's Boys.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005214", "title": "Video. Oliver Twist.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005215", "title": "Video. Passion Fish.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005216", "title": "Video. Rising Sun.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005217", "title": "Video. The Roller Blade Seven.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005218", "title": "Video. So I Married an Axe Muderer.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005219", "title": "Video. Tobe Hooper's Night Terrors.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005215", "title": "Video. Passion Fish."}
+next: {"id": "upfiperiod_005217", "title": "Video. The Roller Blade Seven."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Rising Sun,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video. Rising Sun.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Rising Sun. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

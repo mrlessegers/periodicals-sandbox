@@ -26,9 +26,9 @@ issue_year: "1990"
 link_external: ""
 position: 2
 issue_total: 40
-nearby: [{"id": "upfiperiod_001571", "title": "Editorial - Frame by Frame.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_001572", "title": "Soviet Asian Republics - Wages of History", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_001573", "title": "The Cinema of the Republics - The Beginnings.", "pages": "pp. 5-9 (5 p)", "here": false}, {"id": "upfiperiod_001574", "title": "The Cinema of the Republics - Armenia.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_001575", "title": "The Cinema of the Republics - Azerbaijan.", "pages": "pp. 11-13 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_001571", "title": "Editorial - Frame by Frame."}
-next: {"id": "upfiperiod_001573", "title": "The Cinema of the Republics - The Beginnings."}
+nearby: [{"id": "upfiperiod_001571", "title": "Editorial. Frame by Frame.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_001572", "title": "Soviet Asian Republics - Wages of History", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_001573", "title": "The Cinema of the Republics. The Beginnings.", "pages": "pp. 5-9 (5 p)", "here": false}, {"id": "upfiperiod_001574", "title": "The Cinema of the Republics. Armenia.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_001575", "title": "The Cinema of the Republics. Azerbaijan.", "pages": "pp. 11-13 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_001571", "title": "Editorial. Frame by Frame."}
+next: {"id": "upfiperiod_001573", "title": "The Cinema of the Republics. The Beginnings."}
 citations: {"chicago": "Kalpana Sahni, “Soviet Asian Republics - Wages of History,” <em>Cinemaya: The Asian Film Quarterly</em> 8, no. 1 (Summer-July-Sept 1990): 4–5.", "mla": "Sahni, Kalpana. “Soviet Asian Republics - Wages of History.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 8, no. 1, Summer-July-Sept 1990, pp. 4–5.", "apa": "Sahni, K. (1990, Summer-July-Sept). Soviet Asian Republics - Wages of History. <em>Cinemaya: The Asian Film Quarterly</em>, <em>8</em>(1), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

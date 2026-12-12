@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Vienna."
-title_html: "Festivals - Vienna."
+title: "Festivals. Vienna."
+title_html: "Festivals. Vienna."
 permalink: "/articles/upfiperiod_001875.html"
 objectid: "upfiperiod_001875"
 article_identifier: "UPFI-TCC-PER-00043.023"
@@ -26,10 +26,10 @@ issue_year: "1995-1996"
 link_external: ""
 position: 23
 issue_total: 38
-nearby: [{"id": "upfiperiod_001872", "title": "Festivals - San Sebastian.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001873", "title": "Festivals - Tokyo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001874", "title": "Festivals - Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001875", "title": "Festivals - Vienna.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_001876", "title": "Festivals - Yamagata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001877", "title": "Newsreel - Antalya Festival.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001878", "title": "Newsreel - Taipe's 'Golden Horse.'", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001874", "title": "Festivals - Vancouver."}
-next: {"id": "upfiperiod_001876", "title": "Festivals - Yamagata."}
-citations: {"chicago": "Michael Omasta, “Festivals - Vienna,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 57–58.", "mla": "Omasta, Michael. “Festivals - Vienna.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, pp. 57–58.", "apa": "Omasta, M. (1995-1996, Winter). Festivals - Vienna. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 57–58."}
+nearby: [{"id": "upfiperiod_001872", "title": "Festivals. San Sebastian.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001873", "title": "Festivals. Tokyo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001874", "title": "Festivals. Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001875", "title": "Festivals. Vienna.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_001876", "title": "Festivals. Yamagata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001877", "title": "Newsreel. Antalya Festival.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001878", "title": "Newsreel. Taipe's 'Golden Horse.'", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001874", "title": "Festivals. Vancouver."}
+next: {"id": "upfiperiod_001876", "title": "Festivals. Yamagata."}
+citations: {"chicago": "Michael Omasta, “Festivals. Vienna,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 57–58.", "mla": "Omasta, Michael. “Festivals. Vienna.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, pp. 57–58.", "apa": "Omasta, M. (1995-1996, Winter). Festivals. Vienna. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 57–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

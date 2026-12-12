@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening Shots - Silent Scream."
-title_html: "Opening Shots - Silent Scream. "
+title: "Opening Shots. Silent Scream."
+title_html: "Opening Shots. Silent Scream."
 permalink: "/articles/upfiperiod_009513.html"
 objectid: "upfiperiod_009513"
 article_identifier: "UPFI-TCC-PER-00142.003"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 3
 issue_total: 48
-nearby: [{"id": "upfiperiod_009511", "title": "Editor's Letter - Out of the Past.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009512", "title": "Opening Shots - Doll Parts.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009513", "title": "Opening Shots - Silent Scream. ", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009514", "title": "Opening Shots - Coldcocked.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009515", "title": "Opening Shots - All I Need Is Love. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009516", "title": "Opening Shots - OutKasting.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009512", "title": "Opening Shots - Doll Parts."}
-next: {"id": "upfiperiod_009514", "title": "Opening Shots - Coldcocked."}
-citations: {"chicago": "“Opening Shots - Silent Scream,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 6.", "mla": "“Opening Shots - Silent Scream.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 6.", "apa": "(2004, Sept-Oct). Opening Shots - Silent Scream. <em>Film Comment</em>, <em>40</em>(5), 6."}
+nearby: [{"id": "upfiperiod_009511", "title": "Editor's Letter. Out of the Past.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009512", "title": "Opening Shots. Doll Parts.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009513", "title": "Opening Shots. Silent Scream.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009514", "title": "Opening Shots. Coldcocked.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009515", "title": "Opening Shots. All I Need Is Love.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009516", "title": "Opening Shots. OutKasting.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009512", "title": "Opening Shots. Doll Parts."}
+next: {"id": "upfiperiod_009514", "title": "Opening Shots. Coldcocked."}
+citations: {"chicago": "“Opening Shots. Silent Scream,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 6.", "mla": "“Opening Shots. Silent Scream.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 6.", "apa": "(2004, Sept-Oct). Opening Shots. Silent Scream. <em>Film Comment</em>, <em>40</em>(5), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

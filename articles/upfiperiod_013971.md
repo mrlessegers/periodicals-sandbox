@@ -26,9 +26,9 @@ issue_year: "2003"
 link_external: ""
 position: 1
 issue_total: 21
-nearby: [{"id": "upfiperiod_013971", "title": "Dream a Little Dreamcatcher", "pages": "pp. 16-20 (5 p)", "here": true}, {"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops - <em>Killer Rats</em> (VELOCITY/DEJ).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops - <em>Psyclops</em> (MTI).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops - <em>Bludgeoned</em> (DEAD ALIVE).", "pages": "pp. 22-23 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013971", "title": "Dream a Little Dreamcatcher", "pages": "pp. 16-20 (5 p)", "here": true}, {"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops. <em>Killer Rats</em> (VELOCITY/DEJ).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops. <em>Psyclops</em> (MTI).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops. <em>Bludgeoned</em> (DEAD ALIVE).", "pages": "pp. 22-23 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops - <em>Killer Rats</em> (VELOCITY/DEJ)."}
+next: {"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops. <em>Killer Rats</em> (VELOCITY/DEJ)."}
 citations: {"chicago": "Milo Flynn, “Dream a Little Dreamcatcher,” <em>Fangoria</em> no. 221 (Apr 2003): 16–20.", "mla": "Flynn, Milo. “Dream a Little Dreamcatcher.” <em>Fangoria</em>, no. 221, Apr 2003, pp. 16–20.", "apa": "Flynn, M. (2003, Apr). Dream a Little Dreamcatcher. <em>Fangoria</em>(221), 16–20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

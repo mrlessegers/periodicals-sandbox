@@ -26,8 +26,8 @@ issue_year: "2012"
 link_external: ""
 position: 2
 issue_total: 34
-nearby: [{"id": "upfiperiod_002654", "title": "Editorial - Silents are Golden.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_002655", "title": "The Silent Treatment: An Interview with Michel Hazanavicius.", "pages": "pp. 6-9 (4 p)", "here": true}, {"id": "upfiperiod_002656", "title": "Lewis Milestone: The Russian Connection.", "pages": "pp. 10-14 (5 p)", "here": false}, {"id": "upfiperiod_002657", "title": "Fathers and Sons: An Interview with Joseph Cedar.", "pages": "pp. 15-17 (3 p)", "here": false}, {"id": "upfiperiod_002658", "title": "Shakespeare's Perennial Political Thriller: An Interview with Ralph Fiennes.", "pages": "pp. 18-23 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_002654", "title": "Editorial - Silents are Golden."}
+nearby: [{"id": "upfiperiod_002654", "title": "Editorial. Silents are Golden.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_002655", "title": "The Silent Treatment: An Interview with Michel Hazanavicius.", "pages": "pp. 6-9 (4 p)", "here": true}, {"id": "upfiperiod_002656", "title": "Lewis Milestone: The Russian Connection.", "pages": "pp. 10-14 (5 p)", "here": false}, {"id": "upfiperiod_002657", "title": "Fathers and Sons: An Interview with Joseph Cedar.", "pages": "pp. 15-17 (3 p)", "here": false}, {"id": "upfiperiod_002658", "title": "Shakespeare's Perennial Political Thriller: An Interview with Ralph Fiennes.", "pages": "pp. 18-23 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_002654", "title": "Editorial. Silents are Golden."}
 next: {"id": "upfiperiod_002656", "title": "Lewis Milestone: The Russian Connection."}
 citations: {"chicago": "Rebecca M. Alvin, “The Silent Treatment: An Interview with Michel Hazanavicius,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 6–9.", "mla": "Alvin, Rebecca M.. “The Silent Treatment: An Interview with Michel Hazanavicius.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, pp. 6–9.", "apa": "Alvin, R. M. (2012, Spring). The Silent Treatment: An Interview with Michel Hazanavicius. <em>Cineaste</em>, <em>37</em>(2), 6–9."}
 location: "Teddy Co Periodical Collection Section"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Preserved for posterity - Leading Ladies."
-title_html: "Books - Preserved for posterity - <em>Leading Ladies</em>."
+title: "Books. Preserved for posterity - Leading Ladies."
+title_html: "Books. Preserved for posterity - <em>Leading Ladies</em>."
 permalink: "/articles/upfiperiod_003317.html"
 objectid: "upfiperiod_003317"
 article_identifier: "UPFI-TCC-PER-00079.021"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 21
 issue_total: 151
-nearby: [{"id": "upfiperiod_003314", "title": "Books - The life of the poet - <em>Jean Cocteau: The Art of Cinema</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003315", "title": "Books - The feminine and the phallus - <em>Male Subjectivity at the Margins</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003316", "title": "Books - Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003317", "title": "Books - Preserved for posterity - <em>Leading Ladies</em>.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_003318", "title": "Books - <em>Doing Rude Things: The History of the British Sex Film 1957-1981.</em>", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003319", "title": "Books - <em>Children in the Movies</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003320", "title": "Books - <em>Assault on Society: Satirical Literature to Film</em>.", "pages": "p. 41 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003316", "title": "Books - Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>."}
-next: {"id": "upfiperiod_003318", "title": "Books - <em>Doing Rude Things: The History of the British Sex Film 1957-1981.</em>"}
-citations: {"chicago": "Geoffrey Macnab, “Books - Preserved for posterity - <em>Leading Ladies</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 41.", "mla": "Macnab, Geoffrey. “Books - Preserved for posterity - <em>Leading Ladies</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 41.", "apa": "Macnab, G. (1992, Oct). Books - Preserved for posterity - Leading Ladies. <em>Sight and Sound</em>, <em>2</em>(6), 41."}
+nearby: [{"id": "upfiperiod_003314", "title": "Books. The life of the poet - <em>Jean Cocteau: The Art of Cinema</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003315", "title": "Books. The feminine and the phallus - <em>Male Subjectivity at the Margins</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003316", "title": "Books. Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003317", "title": "Books. Preserved for posterity - <em>Leading Ladies</em>.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_003318", "title": "Books. <em>Doing Rude Things: The History of the British Sex Film 1957-1981.</em>", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003319", "title": "Books. <em>Children in the Movies</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003320", "title": "Books. <em>Assault on Society: Satirical Literature to Film</em>.", "pages": "p. 41 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003316", "title": "Books. Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>."}
+next: {"id": "upfiperiod_003318", "title": "Books. <em>Doing Rude Things: The History of the British Sex Film 1957-1981.</em>"}
+citations: {"chicago": "Geoffrey Macnab, “Books. Preserved for posterity - <em>Leading Ladies</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 41.", "mla": "Macnab, Geoffrey. “Books. Preserved for posterity - <em>Leading Ladies</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 41.", "apa": "Macnab, G. (1992, Oct). Books. Preserved for posterity - Leading Ladies. <em>Sight and Sound</em>, <em>2</em>(6), 41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

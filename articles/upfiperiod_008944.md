@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - The geography of light."
-title_html: "Rushes - The geography of light."
+title: "Rushes. The geography of light."
+title_html: "Rushes. The geography of light."
 permalink: "/articles/upfiperiod_008944.html"
 objectid: "upfiperiod_008944"
 article_identifier: "UPFI-TCC-PER-00129.012"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 12
 issue_total: 95
-nearby: [{"id": "upfiperiod_008941", "title": "Rushes - Just for the record.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008942", "title": "Rushes - The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008943", "title": "Rushes - Trouble at home.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008944", "title": "Rushes - The geography of light.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_008945", "title": "Rushes - Art imitating life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008946", "title": "The industry - The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry - The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008943", "title": "Rushes - Trouble at home."}
-next: {"id": "upfiperiod_008945", "title": "Rushes - Art imitating life."}
-citations: {"chicago": "Nick Roddick, “Rushes - The geography of light,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 12–13.", "mla": "Roddick, Nick. “Rushes - The geography of light.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 12–13.", "apa": "Roddick, N. (2016, Aug). Rushes - The geography of light. <em>Sight and Sound</em>, <em>26</em>(8), 12–13."}
+nearby: [{"id": "upfiperiod_008941", "title": "Rushes. Just for the record.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008942", "title": "Rushes. The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008943", "title": "Rushes. Trouble at home.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008944", "title": "Rushes. The geography of light.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_008945", "title": "Rushes. Art imitating life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008946", "title": "The industry. The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry. The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008943", "title": "Rushes. Trouble at home."}
+next: {"id": "upfiperiod_008945", "title": "Rushes. Art imitating life."}
+citations: {"chicago": "Nick Roddick, “Rushes. The geography of light,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 12–13.", "mla": "Roddick, Nick. “Rushes. The geography of light.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 12–13.", "apa": "Roddick, N. (2016, Aug). Rushes. The geography of light. <em>Sight and Sound</em>, <em>26</em>(8), 12–13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

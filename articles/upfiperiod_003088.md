@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Batman."
-title_html: "Video - <em>Batman</em>."
+title: "Video. Batman."
+title_html: "Video. <em>Batman</em>."
 permalink: "/articles/upfiperiod_003088.html"
 objectid: "upfiperiod_003088"
 article_identifier: "UPFI-TCC-PER-00077.090"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 90
 issue_total: 151
-nearby: [{"id": "upfiperiod_003085", "title": "Video - <em>An American Tail: Fievel Goes West</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003086", "title": "Video - <em>The Asphalt Jungle</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003087", "title": "Video - <em>Avalon</em>.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_003088", "title": "Video - <em>Batman</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003089", "title": "Video - <em>Betrayal</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003090", "title": "Video - <em>Buddy's Song</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003091", "title": "Video - <em>The Candidate</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003087", "title": "Video - <em>Avalon</em>."}
-next: {"id": "upfiperiod_003089", "title": "Video - <em>Betrayal</em>."}
-citations: {"chicago": "William Green, “Video - <em>Batman</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 68.", "mla": "Green, William. “Video - <em>Batman</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 68.", "apa": "Green, W. (1992, Aug). Video - Batman. <em>Sight and Sound</em>, <em>2</em>(4), 68."}
+nearby: [{"id": "upfiperiod_003085", "title": "Video. <em>An American Tail: Fievel Goes West</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003086", "title": "Video. <em>The Asphalt Jungle</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003087", "title": "Video. <em>Avalon</em>.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_003088", "title": "Video. <em>Batman</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003089", "title": "Video. <em>Betrayal</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003090", "title": "Video. <em>Buddy's Song</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003091", "title": "Video. <em>The Candidate</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003087", "title": "Video. <em>Avalon</em>."}
+next: {"id": "upfiperiod_003089", "title": "Video. <em>Betrayal</em>."}
+citations: {"chicago": "William Green, “Video. <em>Batman</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 68.", "mla": "Green, William. “Video. <em>Batman</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 68.", "apa": "Green, W. (1992, Aug). Video. Batman. <em>Sight and Sound</em>, <em>2</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

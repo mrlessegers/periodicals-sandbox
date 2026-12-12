@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - A thousand acres."
-title_html: "Reviews - A thousand acres."
+title: "Reviews. A thousand acres."
+title_html: "Reviews. A thousand acres."
 permalink: "/articles/upfiperiod_008077.html"
 objectid: "upfiperiod_008077"
 article_identifier: "UPFI-TCC-PER-00120.045"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 45
 issue_total: 105
-nearby: [{"id": "upfiperiod_008074", "title": "Reviews - Sling blade.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008075", "title": "Reviews - Soul food.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008076", "title": "Reviews - Stiff upper lips.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_008077", "title": "Reviews - A thousand acres.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_008078", "title": "Reviews - The wedding singer.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008079", "title": "Reviews - Wild things.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008080", "title": "Video - Tom Tunney overdose on community spirit.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008076", "title": "Reviews - Stiff upper lips."}
-next: {"id": "upfiperiod_008078", "title": "Reviews - The wedding singer."}
-citations: {"chicago": "Peter Matthews, “Reviews - A thousand acres,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 55.", "mla": "Matthews, Peter. “Reviews - A thousand acres.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 55.", "apa": "Matthews, P. (1998, July). Reviews - A thousand acres. <em>Sight and Sound</em>, <em>8</em>(7), 55."}
+nearby: [{"id": "upfiperiod_008074", "title": "Reviews. Sling blade.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008075", "title": "Reviews. Soul food.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008076", "title": "Reviews. Stiff upper lips.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_008077", "title": "Reviews. A thousand acres.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_008078", "title": "Reviews. The wedding singer.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008079", "title": "Reviews. Wild things.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008080", "title": "Video. Tom Tunney overdose on community spirit.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008076", "title": "Reviews. Stiff upper lips."}
+next: {"id": "upfiperiod_008078", "title": "Reviews. The wedding singer."}
+citations: {"chicago": "Peter Matthews, “Reviews. A thousand acres,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 55.", "mla": "Matthews, Peter. “Reviews. A thousand acres.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 55.", "apa": "Matthews, P. (1998, July). Reviews. A thousand acres. <em>Sight and Sound</em>, <em>8</em>(7), 55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Mark of Zorro."
-title_html: "Video - The Mark of Zorro."
+title: "Video. The Mark of Zorro."
+title_html: "Video. The Mark of Zorro."
 permalink: "/articles/upfiperiod_005757.html"
 objectid: "upfiperiod_005757"
 article_identifier: "UPFI-TCC-PER-00099.087"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 87
 issue_total: 109
-nearby: [{"id": "upfiperiod_005754", "title": "Video - Hannie Caulder.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005755", "title": "Video - The Harder They Come.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005756", "title": "Video - The Haunting.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005757", "title": "Video - The Mark of Zorro.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005758", "title": "Video - Mister Ten Percent/The Cracksman.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005759", "title": "Video - Petticoat Pirates/Sands of the Desert.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005760", "title": "Video - Pirates.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005756", "title": "Video - The Haunting."}
-next: {"id": "upfiperiod_005758", "title": "Video - Mister Ten Percent/The Cracksman."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Mark of Zorro,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Mark of Zorro.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - The Mark of Zorro. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
+nearby: [{"id": "upfiperiod_005754", "title": "Video. Hannie Caulder.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005755", "title": "Video. The Harder They Come.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005756", "title": "Video. The Haunting.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005757", "title": "Video. The Mark of Zorro.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005758", "title": "Video. Mister Ten Percent/The Cracksman.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005759", "title": "Video. Petticoat Pirates/Sands of the Desert.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005760", "title": "Video. Pirates.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005756", "title": "Video. The Haunting."}
+next: {"id": "upfiperiod_005758", "title": "Video. Mister Ten Percent/The Cracksman."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Mark of Zorro,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Mark of Zorro.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. The Mark of Zorro. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

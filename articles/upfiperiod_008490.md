@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The little polar bear the mysterious island."
-title_html: "Reviews - The little polar bear the mysterious island."
+title: "Reviews. The little polar bear the mysterious island."
+title_html: "Reviews. The little polar bear the mysterious island."
 permalink: "/articles/upfiperiod_008490.html"
 objectid: "upfiperiod_008490"
 article_identifier: "UPFI-TCC-PER-00124.052"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 52
 issue_total: 109
-nearby: [{"id": "upfiperiod_008487", "title": "Reviews - The ice harvest.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008488", "title": "Reviews - Junebug.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008489", "title": "Reviews - The ketchup effect.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008490", "title": "Reviews - The little polar bear the mysterious island.", "pages": "pp. 64, 65 (2 p)", "here": true}, {"id": "upfiperiod_008491", "title": "Reviews - Manderlay.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008492", "title": "Reviews - Mirrormask.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_008493", "title": "Reviews - Munich.", "pages": "pp. 68, 70 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008489", "title": "Reviews - The ketchup effect."}
-next: {"id": "upfiperiod_008491", "title": "Reviews - Manderlay."}
-citations: {"chicago": "Andrew Osmond, “Reviews - The little polar bear the mysterious island,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 64, 65.", "mla": "Osmond, Andrew. “Reviews - The little polar bear the mysterious island.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 64, 65.", "apa": "Osmond, A. (2005, Mar). Reviews - The little polar bear the mysterious island. <em>Sight and Sound</em>, <em>16</em>(3), 64, 65."}
+nearby: [{"id": "upfiperiod_008487", "title": "Reviews. The ice harvest.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008488", "title": "Reviews. Junebug.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008489", "title": "Reviews. The ketchup effect.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008490", "title": "Reviews. The little polar bear the mysterious island.", "pages": "pp. 64, 65 (2 p)", "here": true}, {"id": "upfiperiod_008491", "title": "Reviews. Manderlay.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008492", "title": "Reviews. Mirrormask.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_008493", "title": "Reviews. Munich.", "pages": "pp. 68, 70 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008489", "title": "Reviews. The ketchup effect."}
+next: {"id": "upfiperiod_008491", "title": "Reviews. Manderlay."}
+citations: {"chicago": "Andrew Osmond, “Reviews. The little polar bear the mysterious island,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 64, 65.", "mla": "Osmond, Andrew. “Reviews. The little polar bear the mysterious island.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 64, 65.", "apa": "Osmond, A. (2005, Mar). Reviews. The little polar bear the mysterious island. <em>Sight and Sound</em>, <em>16</em>(3), 64, 65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

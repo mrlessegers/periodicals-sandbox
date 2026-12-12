@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - City of industry."
-title_html: "Video - City of industry."
+title: "Video. City of industry."
+title_html: "Video. City of industry."
 permalink: "/articles/upfiperiod_007637.html"
 objectid: "upfiperiod_007637"
 article_identifier: "UPFI-TCC-PER-00116.050"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 50
 issue_total: 96
-nearby: [{"id": "upfiperiod_007634", "title": "Video - Geoffrey Macnab looks at Cary Grant's darker side.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007635", "title": "Video - Absolute power.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007636", "title": "Video - Anaconda.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007637", "title": "Video - City of industry.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007638", "title": "Video - Dante's peak.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007639", "title": "Video - Everyone says I love you.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007640", "title": "Video - Fierce creatures.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007636", "title": "Video - Anaconda."}
-next: {"id": "upfiperiod_007638", "title": "Video - Dante's peak."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - City of industry,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - City of industry.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - City of industry. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
+nearby: [{"id": "upfiperiod_007634", "title": "Video. Geoffrey Macnab looks at Cary Grant's darker side.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007635", "title": "Video. Absolute power.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007636", "title": "Video. Anaconda.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007637", "title": "Video. City of industry.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007638", "title": "Video. Dante's peak.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007639", "title": "Video. Everyone says I love you.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007640", "title": "Video. Fierce creatures.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007636", "title": "Video. Anaconda."}
+next: {"id": "upfiperiod_007638", "title": "Video. Dante's peak."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. City of industry,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. City of industry.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. City of industry. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

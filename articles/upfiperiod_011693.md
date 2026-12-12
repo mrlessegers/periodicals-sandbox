@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Watchdog news - Franco with a bullet."
-title_html: "Watchdog news - Franco with a bullet."
+title: "Watchdog news. Franco with a bullet."
+title_html: "Watchdog news. Franco with a bullet."
 permalink: "/articles/upfiperiod_011693.html"
 objectid: "upfiperiod_011693"
 article_identifier: "UPFI-TCC-PER-00162.003"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 3
 issue_total: 51
-nearby: [{"id": "upfiperiod_011691", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011692", "title": "Watchdog news - disque of the red death - incomplete!", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011693", "title": "Watchdog news - Franco with a bullet.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_011694", "title": "Watchdog news - Jacky Cheung on the double.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_011695", "title": "Watchdog news - Remembering men of vision.", "pages": "pp. 5-7 (3 p)", "here": false}, {"id": "upfiperiod_011696", "title": "Watchdog news - Retitlings.", "pages": "p. 7 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011692", "title": "Watchdog news - disque of the red death - incomplete!"}
-next: {"id": "upfiperiod_011694", "title": "Watchdog news - Jacky Cheung on the double."}
-citations: {"chicago": "“Watchdog news - Franco with a bullet,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 5.", "mla": "“Watchdog news - Franco with a bullet.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 5.", "apa": "(1996, Mar-Apr). Watchdog news - Franco with a bullet. <em>Video Watchdog</em>, <em>1</em>(32), 5."}
+nearby: [{"id": "upfiperiod_011691", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011692", "title": "Watchdog news. disque of the red death - incomplete!", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011693", "title": "Watchdog news. Franco with a bullet.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_011694", "title": "Watchdog news. Jacky Cheung on the double.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_011695", "title": "Watchdog news. Remembering men of vision.", "pages": "pp. 5-7 (3 p)", "here": false}, {"id": "upfiperiod_011696", "title": "Watchdog news. Retitlings.", "pages": "p. 7 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011692", "title": "Watchdog news. disque of the red death - incomplete!"}
+next: {"id": "upfiperiod_011694", "title": "Watchdog news. Jacky Cheung on the double."}
+citations: {"chicago": "“Watchdog news. Franco with a bullet,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 5.", "mla": "“Watchdog news. Franco with a bullet.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 5.", "apa": "(1996, Mar-Apr). Watchdog news. Franco with a bullet. <em>Video Watchdog</em>, <em>1</em>(32), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

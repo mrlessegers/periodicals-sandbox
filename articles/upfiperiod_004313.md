@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Triumph of the Will (Triumph des Willens)."
-title_html: "Video - <em>Triumph of the Will (Triumph des Willens)</em>."
+title: "Video. Triumph of the Will (Triumph des Willens)."
+title_html: "Video. <em>Triumph of the Will (Triumph des Willens)</em>."
 permalink: "/articles/upfiperiod_004313.html"
 objectid: "upfiperiod_004313"
 article_identifier: "UPFI-TCC-PER-00086.106"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 106
 issue_total: 116
-nearby: [{"id": "upfiperiod_004310", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004311", "title": "Video - <em>The Story of Qiu Ju (Qiuju Da Guansi)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004312", "title": "Video - <em>Suddenly Last Summer</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004313", "title": "Video - <em>Triumph of the Will (Triumph des Willens)</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004314", "title": "Video - <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004315", "title": "Video - <em>The Voyage (El Viaje)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004316", "title": "Video - <em>White Men Can't Jump</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004312", "title": "Video - <em>Suddenly Last Summer</em>."}
-next: {"id": "upfiperiod_004314", "title": "Video - <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Triumph of the Will (Triumph des Willens)</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Triumph of the Will (Triumph des Willens)</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - Triumph of the Will (Triumph des Willens). <em>Sight and Sound</em>, <em>4</em>(3), 63."}
+nearby: [{"id": "upfiperiod_004310", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004311", "title": "Video. <em>The Story of Qiu Ju (Qiuju Da Guansi)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004312", "title": "Video. <em>Suddenly Last Summer</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004313", "title": "Video. <em>Triumph of the Will (Triumph des Willens)</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004314", "title": "Video. <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004315", "title": "Video. <em>The Voyage (El Viaje)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004316", "title": "Video. <em>White Men Can't Jump</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004312", "title": "Video. <em>Suddenly Last Summer</em>."}
+next: {"id": "upfiperiod_004314", "title": "Video. <em>Valerie and Her Week of Wonders (Valerie a Tyden Divu)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Triumph of the Will (Triumph des Willens)</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Triumph of the Will (Triumph des Willens)</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. Triumph of the Will (Triumph des Willens). <em>Sight and Sound</em>, <em>4</em>(3), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

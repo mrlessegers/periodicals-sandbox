@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Le Donk & Scor-Zay-Zee."
-title_html: "Reviews - Le Donk & Scor-Zay-Zee."
+title: "Reviews. Le Donk & Scor-Zay-Zee."
+title_html: "Reviews. Le Donk & Scor-Zay-Zee."
 permalink: "/articles/upfiperiod_008697.html"
 objectid: "upfiperiod_008697"
 article_identifier: "UPFI-TCC-PER-00126.057"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 57
 issue_total: 94
-nearby: [{"id": "upfiperiod_008694", "title": "Reviews - Ip Man.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008695", "title": "Reviews - Jack Said.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008696", "title": "Reviews - Katalin Varga.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_008697", "title": "Reviews - Le Donk & Scor-Zay-Zee.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008698", "title": "Reviews - Love exposure.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008699", "title": "Reviews - 9.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008700", "title": "Reviews - Ong Bak the beginning.", "pages": "pp. 73-74 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008696", "title": "Reviews - Katalin Varga."}
-next: {"id": "upfiperiod_008698", "title": "Reviews - Love exposure."}
-citations: {"chicago": "Mark Fisher, “Reviews - Le Donk & Scor-Zay-Zee,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 70.", "mla": "Fisher, Mark. “Reviews - Le Donk & Scor-Zay-Zee.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 70.", "apa": "Fisher, M. (2009, Nov). Reviews - Le Donk & Scor-Zay-Zee. <em>Sight and Sound</em>, <em>19</em>(11), 70."}
+nearby: [{"id": "upfiperiod_008694", "title": "Reviews. Ip Man.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008695", "title": "Reviews. Jack Said.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008696", "title": "Reviews. Katalin Varga.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_008697", "title": "Reviews. Le Donk & Scor-Zay-Zee.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008698", "title": "Reviews. Love exposure.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008699", "title": "Reviews. 9.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008700", "title": "Reviews. Ong Bak the beginning.", "pages": "pp. 73-74 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008696", "title": "Reviews. Katalin Varga."}
+next: {"id": "upfiperiod_008698", "title": "Reviews. Love exposure."}
+citations: {"chicago": "Mark Fisher, “Reviews. Le Donk & Scor-Zay-Zee,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 70.", "mla": "Fisher, Mark. “Reviews. Le Donk & Scor-Zay-Zee.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 70.", "apa": "Fisher, M. (2009, Nov). Reviews. Le Donk & Scor-Zay-Zee. <em>Sight and Sound</em>, <em>19</em>(11), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

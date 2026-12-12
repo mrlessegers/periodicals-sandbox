@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - San Demetrio, London."
-title_html: "Video - <em>San Demetrio, London</em>."
+title: "Video. San Demetrio, London."
+title_html: "Video. <em>San Demetrio, London</em>."
 permalink: "/articles/upfiperiod_006068.html"
 objectid: "upfiperiod_006068"
 article_identifier: "UPFI-TCC-PER-00102.035"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 35
 issue_total: 91
-nearby: [{"id": "upfiperiod_006065", "title": "Reviews - <em>L'avventura</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_006066", "title": "Video - <em>The Madness of King George</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006067", "title": "Video - <em>Muriel's Wedding</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006068", "title": "Video - <em>San Demetrio, London</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_006069", "title": "Video - <em>Clockwork Mice</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006070", "title": "Video - <em>The Small Back Room</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006071", "title": "Video - <em>The Stranger</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006067", "title": "Video - <em>Muriel's Wedding</em>."}
-next: {"id": "upfiperiod_006069", "title": "Video - <em>Clockwork Mice</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>San Demetrio, London</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 56.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>San Demetrio, London</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 56.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - San Demetrio, London. <em>Sight and Sound</em>, <em>5</em>(12), 56."}
+nearby: [{"id": "upfiperiod_006065", "title": "Reviews. <em>L'avventura</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_006066", "title": "Video. <em>The Madness of King George</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006067", "title": "Video. <em>Muriel's Wedding</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006068", "title": "Video. <em>San Demetrio, London</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_006069", "title": "Video. <em>Clockwork Mice</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006070", "title": "Video. <em>The Small Back Room</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006071", "title": "Video. <em>The Stranger</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006067", "title": "Video. <em>Muriel's Wedding</em>."}
+next: {"id": "upfiperiod_006069", "title": "Video. <em>Clockwork Mice</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>San Demetrio, London</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 56.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>San Demetrio, London</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 56.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. San Demetrio, London. <em>Sight and Sound</em>, <em>5</em>(12), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

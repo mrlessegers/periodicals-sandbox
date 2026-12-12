@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Masculin femininin 15 faits precis."
-title_html: "Video - Masculin femininin 15 faits precis."
+title: "Video. Masculin femininin 15 faits precis."
+title_html: "Video. Masculin femininin 15 faits precis."
 permalink: "/articles/upfiperiod_008233.html"
 objectid: "upfiperiod_008233"
 article_identifier: "UPFI-TCC-PER-00121.095"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 95
 issue_total: 105
-nearby: [{"id": "upfiperiod_008230", "title": "Video - Kolja.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008231", "title": "Video - The last emperor.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008232", "title": "Video - The magnificent ambersons.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008233", "title": "Video - Masculin femininin 15 faits precis.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008234", "title": "Video - Mrs Brown.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008235", "title": "Video - Mr. & Mrs. Smith.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008236", "title": "Video - Out of the past/UK build my gallows high.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008232", "title": "Video - The magnificent ambersons."}
-next: {"id": "upfiperiod_008234", "title": "Video - Mrs Brown."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Masculin femininin 15 faits precis,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Masculin femininin 15 faits precis.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - Masculin femininin 15 faits precis. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
+nearby: [{"id": "upfiperiod_008230", "title": "Video. Kolja.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008231", "title": "Video. The last emperor.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008232", "title": "Video. The magnificent ambersons.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008233", "title": "Video. Masculin femininin 15 faits precis.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008234", "title": "Video. Mrs Brown.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008235", "title": "Video. Mr. & Mrs. Smith.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008236", "title": "Video. Out of the past/UK build my gallows high.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008232", "title": "Video. The magnificent ambersons."}
+next: {"id": "upfiperiod_008234", "title": "Video. Mrs Brown."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Masculin femininin 15 faits precis,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Masculin femininin 15 faits precis.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. Masculin femininin 15 faits precis. <em>Sight and Sound</em>, <em>8</em>(9), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

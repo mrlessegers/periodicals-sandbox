@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Max Ophils in the Hollywood Studios."
-title_html: "Books - <em>Max Ophils in the Hollywood Studios</em>."
+title: "Books. Max Ophils in the Hollywood Studios."
+title_html: "Books. <em>Max Ophils in the Hollywood Studios</em>."
 permalink: "/articles/upfiperiod_006743.html"
 objectid: "upfiperiod_006743"
 article_identifier: "UPFI-TCC-PER-00108.017"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 17
 issue_total: 133
-nearby: [{"id": "upfiperiod_006740", "title": "Books - <em>British National Cinema</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006741", "title": "Books - <em>Film in Sweden</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006742", "title": "Books - <em>Hollywood's High Noon: Moviemaking & Society before Television</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006743", "title": "Books - <em>Max Ophils in the Hollywood Studios</em>.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_006744", "title": "Books - <em>Movie Makers and Picture Places: A Century of Cinema in Yorkshire 1896-1996</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006745", "title": "Books - <em>Parallel Tracks: The Railroad and Silent Cinema</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006746", "title": "Books - <em>The Third Eye: Race, Cinema, and Ethnographic Spectacle</em>.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006742", "title": "Books - <em>Hollywood's High Noon: Moviemaking & Society before Television</em>."}
-next: {"id": "upfiperiod_006744", "title": "Books - <em>Movie Makers and Picture Places: A Century of Cinema in Yorkshire 1896-1996</em>."}
-citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books - <em>Max Ophils in the Hollywood Studios</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 33.", "mla": "Christie, Ian, et al. “Books - <em>Max Ophils in the Hollywood Studios</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 33.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books - Max Ophils in the Hollywood Studios. <em>Sight and Sound</em>, <em>7</em>(5), 33."}
+nearby: [{"id": "upfiperiod_006740", "title": "Books. <em>British National Cinema</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006741", "title": "Books. <em>Film in Sweden</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006742", "title": "Books. <em>Hollywood's High Noon: Moviemaking & Society before Television</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006743", "title": "Books. <em>Max Ophils in the Hollywood Studios</em>.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_006744", "title": "Books. <em>Movie Makers and Picture Places: A Century of Cinema in Yorkshire 1896-1996</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006745", "title": "Books. <em>Parallel Tracks: The Railroad and Silent Cinema</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006746", "title": "Books. <em>The Third Eye: Race, Cinema, and Ethnographic Spectacle</em>.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006742", "title": "Books. <em>Hollywood's High Noon: Moviemaking & Society before Television</em>."}
+next: {"id": "upfiperiod_006744", "title": "Books. <em>Movie Makers and Picture Places: A Century of Cinema in Yorkshire 1896-1996</em>."}
+citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books. <em>Max Ophils in the Hollywood Studios</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 33.", "mla": "Christie, Ian, et al. “Books. <em>Max Ophils in the Hollywood Studios</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 33.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books. Max Ophils in the Hollywood Studios. <em>Sight and Sound</em>, <em>7</em>(5), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

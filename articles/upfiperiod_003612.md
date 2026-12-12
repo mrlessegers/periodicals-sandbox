@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Prototype."
-title_html: "Video - <em>Prototype</em>."
+title: "Video. Prototype."
+title_html: "Video. <em>Prototype</em>."
 permalink: "/articles/upfiperiod_003612.html"
 objectid: "upfiperiod_003612"
 article_identifier: "UPFI-TCC-PER-00081.069"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 69
 issue_total: 131
-nearby: [{"id": "upfiperiod_003609", "title": "Video - <em>The Opposite Sex</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003610", "title": "Video - <em>The Pamela Principal</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003611", "title": "Video - <em>A Private Matter</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003612", "title": "Video - <em>Prototype</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003613", "title": "Video - <em>Rage and Honour II: Hostile Take-over</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003614", "title": "Video - <em>Sexual Response</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003615", "title": "Video - <em>Tales From The Crypt: Volume III</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003611", "title": "Video - <em>A Private Matter</em>."}
-next: {"id": "upfiperiod_003613", "title": "Video - <em>Rage and Honour II: Hostile Take-over</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Prototype</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60.", "mla": "Kermode, Mark. “Video - <em>Prototype</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 60.", "apa": "Kermode, M. (1993, Mar). Video - Prototype. <em>Sight and Sound</em>, <em>3</em>(3), 60."}
+nearby: [{"id": "upfiperiod_003609", "title": "Video. <em>The Opposite Sex</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003610", "title": "Video. <em>The Pamela Principal</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003611", "title": "Video. <em>A Private Matter</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003612", "title": "Video. <em>Prototype</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003613", "title": "Video. <em>Rage and Honour II: Hostile Take-over</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003614", "title": "Video. <em>Sexual Response</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003615", "title": "Video. <em>Tales From The Crypt: Volume III</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003611", "title": "Video. <em>A Private Matter</em>."}
+next: {"id": "upfiperiod_003613", "title": "Video. <em>Rage and Honour II: Hostile Take-over</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Prototype</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60.", "mla": "Kermode, Mark. “Video. <em>Prototype</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 60.", "apa": "Kermode, M. (1993, Mar). Video. Prototype. <em>Sight and Sound</em>, <em>3</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

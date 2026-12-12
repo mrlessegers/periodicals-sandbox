@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Silverado (1985)."
-title_html: "Software reviews - Silverado (1985)."
+title: "Software reviews. Silverado (1985)."
+title_html: "Software reviews. Silverado (1985)."
 permalink: "/articles/upfiperiod_014378.html"
 objectid: "upfiperiod_014378"
 article_identifier: "UPFI-TCC-PER-00170.040"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 40
 issue_total: 66
-nearby: [{"id": "upfiperiod_014375", "title": "Software reviews - Star trek II: the wrath of khan (1982).", "pages": "pp. 125-127 (3 p)", "here": false}, {"id": "upfiperiod_014376", "title": "Software reviews - The day of the triffids (1963).", "pages": "pp. 127-128 (2 p)", "here": false}, {"id": "upfiperiod_014377", "title": "Software reviews - Arachnophobia (1990).", "pages": "pp. 129-130 (2 p)", "here": false}, {"id": "upfiperiod_014378", "title": "Software reviews - Silverado (1985).", "pages": "pp. 130-131 (2 p)", "here": true}, {"id": "upfiperiod_014379", "title": "Software reviews - Fantastic voyage (1966).", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014380", "title": "Software reviews - Dr. Jekyll and Mr. Hyde (1932).", "pages": "pp. 131-132 (2 p)", "here": false}, {"id": "upfiperiod_014381", "title": "Software reviews - The long, long trailer (1954).", "pages": "p. 132 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014377", "title": "Software reviews - Arachnophobia (1990)."}
-next: {"id": "upfiperiod_014379", "title": "Software reviews - Fantastic voyage (1966)."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Silverado (1985),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 130–131.", "mla": "Bennett, Rad. “Software reviews - Silverado (1985).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 130–131.", "apa": "Bennett, R. (1991, Fall). Software reviews - Silverado (1985). <em>The Perfect Vision</em>, <em>3</em>(11), 130–131."}
+nearby: [{"id": "upfiperiod_014375", "title": "Software reviews. Star trek II: the wrath of khan (1982).", "pages": "pp. 125-127 (3 p)", "here": false}, {"id": "upfiperiod_014376", "title": "Software reviews. The day of the triffids (1963).", "pages": "pp. 127-128 (2 p)", "here": false}, {"id": "upfiperiod_014377", "title": "Software reviews. Arachnophobia (1990).", "pages": "pp. 129-130 (2 p)", "here": false}, {"id": "upfiperiod_014378", "title": "Software reviews. Silverado (1985).", "pages": "pp. 130-131 (2 p)", "here": true}, {"id": "upfiperiod_014379", "title": "Software reviews. Fantastic voyage (1966).", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014380", "title": "Software reviews. Dr. Jekyll and Mr. Hyde (1932).", "pages": "pp. 131-132 (2 p)", "here": false}, {"id": "upfiperiod_014381", "title": "Software reviews. The long, long trailer (1954).", "pages": "p. 132 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014377", "title": "Software reviews. Arachnophobia (1990)."}
+next: {"id": "upfiperiod_014379", "title": "Software reviews. Fantastic voyage (1966)."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Silverado (1985),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 130–131.", "mla": "Bennett, Rad. “Software reviews. Silverado (1985).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 130–131.", "apa": "Bennett, R. (1991, Fall). Software reviews. Silverado (1985). <em>The Perfect Vision</em>, <em>3</em>(11), 130–131."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

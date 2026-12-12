@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Blind Husbands."
-title_html: "DVD Reviews - Blind Husbands."
+title: "DVD Reviews. Blind Husbands."
+title_html: "DVD Reviews. Blind Husbands."
 permalink: "/articles/upfiperiod_002508.html"
 objectid: "upfiperiod_002508"
 article_identifier: "UPFI-TCC-PER-00064.034"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 34
 issue_total: 56
-nearby: [{"id": "upfiperiod_002505", "title": "Film Reviews - Zodiac.", "pages": "pp. 73-75 (3 p)", "here": false}, {"id": "upfiperiod_002506", "title": "DVD Reviews - Reds.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002507", "title": "DVD Reviews - Seduced and Abandonded.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002508", "title": "DVD Reviews - Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": true}, {"id": "upfiperiod_002509", "title": "DVD Reviews - King Lear.", "pages": "pp. 81-80 (2 p)", "here": false}, {"id": "upfiperiod_002510", "title": "DVD Reviews - Gandhi.", "pages": "pp. 82-84 (3 p)", "here": false}, {"id": "upfiperiod_002511", "title": "DVD Reviews - Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002507", "title": "DVD Reviews - Seduced and Abandonded."}
-next: {"id": "upfiperiod_002509", "title": "DVD Reviews - King Lear."}
-citations: {"chicago": "Rahul Hamid, “DVD Reviews - Blind Husbands,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 79–80.", "mla": "Hamid, Rahul. “DVD Reviews - Blind Husbands.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 79–80.", "apa": "Hamid, R. (2007, Summer). DVD Reviews - Blind Husbands. <em>Cineaste</em>, <em>32</em>(3), 79–80."}
+nearby: [{"id": "upfiperiod_002505", "title": "Film Reviews. Zodiac.", "pages": "pp. 73-75 (3 p)", "here": false}, {"id": "upfiperiod_002506", "title": "DVD Reviews. Reds.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002507", "title": "DVD Reviews. Seduced and Abandonded.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002508", "title": "DVD Reviews. Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": true}, {"id": "upfiperiod_002509", "title": "DVD Reviews. King Lear.", "pages": "pp. 81-80 (2 p)", "here": false}, {"id": "upfiperiod_002510", "title": "DVD Reviews. Gandhi.", "pages": "pp. 82-84 (3 p)", "here": false}, {"id": "upfiperiod_002511", "title": "DVD Reviews. Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002507", "title": "DVD Reviews. Seduced and Abandonded."}
+next: {"id": "upfiperiod_002509", "title": "DVD Reviews. King Lear."}
+citations: {"chicago": "Rahul Hamid, “DVD Reviews. Blind Husbands,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 79–80.", "mla": "Hamid, Rahul. “DVD Reviews. Blind Husbands.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 79–80.", "apa": "Hamid, R. (2007, Summer). DVD Reviews. Blind Husbands. <em>Cineaste</em>, <em>32</em>(3), 79–80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

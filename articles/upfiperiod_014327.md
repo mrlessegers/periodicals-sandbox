@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - The Life of Python."
-title_html: "The Bookshelf - <em>The Life of Python</em>."
+title: "The Bookshelf. The Life of Python."
+title_html: "The Bookshelf. <em>The Life of Python</em>."
 permalink: "/articles/upfiperiod_014327.html"
 objectid: "upfiperiod_014327"
 article_identifier: "UPFI-TCC-PER-00297.016"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 16
 issue_total: 27
-nearby: [{"id": "upfiperiod_014324", "title": "The Bookshelf - <em>Jack Nicholson</em>.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014325", "title": "The Bookshelf - <em>Come Together</em>.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014326", "title": "The Bookshelf - <em>Burt Lancaster</em>.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014327", "title": "The Bookshelf - <em>The Life of Python</em>.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_014328", "title": "New Products", "pages": "pp. 20-31 (12 p)", "here": false}, {"id": "upfiperiod_014329", "title": "Color in Early Motion Pictures", "pages": "pp. 35-38 (4 p)", "here": false}, {"id": "upfiperiod_014330", "title": "The Brother From Another Planet", "pages": "pp. 43-48 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_014326", "title": "The Bookshelf - <em>Burt Lancaster</em>."}
+nearby: [{"id": "upfiperiod_014324", "title": "The Bookshelf. <em>Jack Nicholson</em>.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014325", "title": "The Bookshelf. <em>Come Together</em>.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014326", "title": "The Bookshelf. <em>Burt Lancaster</em>.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014327", "title": "The Bookshelf. <em>The Life of Python</em>.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_014328", "title": "New Products", "pages": "pp. 20-31 (12 p)", "here": false}, {"id": "upfiperiod_014329", "title": "Color in Early Motion Pictures", "pages": "pp. 35-38 (4 p)", "here": false}, {"id": "upfiperiod_014330", "title": "The Brother From Another Planet", "pages": "pp. 43-48 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_014326", "title": "The Bookshelf. <em>Burt Lancaster</em>."}
 next: {"id": "upfiperiod_014328", "title": "New Products"}
-citations: {"chicago": "“The Bookshelf - <em>The Life of Python</em>,” <em>American Cinematographer</em> 65, no. 11 (Dec 1984): 18.", "mla": "“The Bookshelf - <em>The Life of Python</em>.” <em>American Cinematographer</em>, vol. 65, no. 11, Dec 1984, p. 18.", "apa": "(1984, Dec). The Bookshelf - The Life of Python. <em>American Cinematographer</em>, <em>65</em>(11), 18."}
+citations: {"chicago": "“The Bookshelf. <em>The Life of Python</em>,” <em>American Cinematographer</em> 65, no. 11 (Dec 1984): 18.", "mla": "“The Bookshelf. <em>The Life of Python</em>.” <em>American Cinematographer</em>, vol. 65, no. 11, Dec 1984, p. 18.", "apa": "(1984, Dec). The Bookshelf. The Life of Python. <em>American Cinematographer</em>, <em>65</em>(11), 18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

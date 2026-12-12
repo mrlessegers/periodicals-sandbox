@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Taxi driver."
-title_html: "Video - Taxi driver."
+title: "Video. Taxi driver."
+title_html: "Video. Taxi driver."
 permalink: "/articles/upfiperiod_007000.html"
 objectid: "upfiperiod_007000"
 article_identifier: "UPFI-TCC-PER-00110.039"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 39
 issue_total: 90
-nearby: [{"id": "upfiperiod_006997", "title": "Reviews  - Unforgettable.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006998", "title": "Reviews  - Unhook the stars/ decroches les etoiles.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006999", "title": "Video - I shot Andy Warhol.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007000", "title": "Video - Taxi driver.", "pages": "p. 58 (1p )", "here": true}, {"id": "upfiperiod_007001", "title": "Video - Ed's next move.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007002", "title": "Video - Frenzy.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007003", "title": "Video - Robinson in space.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006999", "title": "Video - I shot Andy Warhol."}
-next: {"id": "upfiperiod_007001", "title": "Video - Ed's next move."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Taxi driver,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Taxi driver.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Taxi driver. <em>Sight and Sound</em>, <em>7</em>(7), 58."}
+nearby: [{"id": "upfiperiod_006997", "title": "Reviews . Unforgettable.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006998", "title": "Reviews . Unhook the stars/ decroches les etoiles.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006999", "title": "Video. I shot Andy Warhol.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007000", "title": "Video. Taxi driver.", "pages": "p. 58 (1p )", "here": true}, {"id": "upfiperiod_007001", "title": "Video. Ed's next move.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007002", "title": "Video. Frenzy.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007003", "title": "Video. Robinson in space.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006999", "title": "Video. I shot Andy Warhol."}
+next: {"id": "upfiperiod_007001", "title": "Video. Ed's next move."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Taxi driver,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Taxi driver.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. Taxi driver. <em>Sight and Sound</em>, <em>7</em>(7), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

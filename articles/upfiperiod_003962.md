@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Universal Soldier."
-title_html: "Video - <em>Universal Soldier</em>."
+title: "Video. Universal Soldier."
+title_html: "Video. <em>Universal Soldier</em>."
 permalink: "/articles/upfiperiod_003962.html"
 objectid: "upfiperiod_003962"
 article_identifier: "UPFI-TCC-PER-00083.128"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 128
 issue_total: 143
-nearby: [{"id": "upfiperiod_003959", "title": "Video - <em>The Three Musketeers</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003960", "title": "Video - <em>Thunderheart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003961", "title": "Video - <em>Tommy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003962", "title": "Video - <em>Universal Soldier</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003963", "title": "Video - <em>The Westerner</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003964", "title": "Video - <em>Woman Chases Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003965", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003961", "title": "Video - <em>Tommy</em>."}
-next: {"id": "upfiperiod_003963", "title": "Video - <em>The Westerner</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Universal Soldier</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 62.", "mla": "Dean, Peter. “Video - <em>Universal Soldier</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 62.", "apa": "Dean, P. (1993, Dec). Video - Universal Soldier. <em>Sight and Sound</em>, <em>3</em>(12), 62."}
+nearby: [{"id": "upfiperiod_003959", "title": "Video. <em>The Three Musketeers</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003960", "title": "Video. <em>Thunderheart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003961", "title": "Video. <em>Tommy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003962", "title": "Video. <em>Universal Soldier</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003963", "title": "Video. <em>The Westerner</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003964", "title": "Video. <em>Woman Chases Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003965", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003961", "title": "Video. <em>Tommy</em>."}
+next: {"id": "upfiperiod_003963", "title": "Video. <em>The Westerner</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Universal Soldier</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 62.", "mla": "Dean, Peter. “Video. <em>Universal Soldier</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 62.", "apa": "Dean, P. (1993, Dec). Video. Universal Soldier. <em>Sight and Sound</em>, <em>3</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

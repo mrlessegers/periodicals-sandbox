@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "HomeMovies - Any given Sunday."
-title_html: "HomeMovies - Any given Sunday."
+title: "HomeMovies. Any given Sunday."
+title_html: "HomeMovies. Any given Sunday."
 permalink: "/articles/upfiperiod_008404.html"
 objectid: "upfiperiod_008404"
 article_identifier: "UPFI-TCC-PER-00123.060"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 60
 issue_total: 93
-nearby: [{"id": "upfiperiod_008401", "title": "Reviews - Vertical limit.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008402", "title": "Reviews - Woman on top.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008403", "title": "HomeMovies - Annie hall.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008404", "title": "HomeMovies - Any given Sunday.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_008405", "title": "HomeMovies - Asterix & obelix take on Caesar.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008406", "title": "HomeMovies - Class of nuke 'em high.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008407", "title": "HomeMovies - Cliffhanger.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008403", "title": "HomeMovies - Annie hall."}
-next: {"id": "upfiperiod_008405", "title": "HomeMovies - Asterix & obelix take on Caesar."}
-citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies - Any given Sunday,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 58.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies - Any given Sunday.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 58.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies - Any given Sunday. <em>Sight and Sound</em>, <em>11</em>(2), 58."}
+nearby: [{"id": "upfiperiod_008401", "title": "Reviews. Vertical limit.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008402", "title": "Reviews. Woman on top.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008403", "title": "HomeMovies. Annie hall.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008404", "title": "HomeMovies. Any given Sunday.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_008405", "title": "HomeMovies. Asterix & obelix take on Caesar.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008406", "title": "HomeMovies. Class of nuke 'em high.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008407", "title": "HomeMovies. Cliffhanger.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008403", "title": "HomeMovies. Annie hall."}
+next: {"id": "upfiperiod_008405", "title": "HomeMovies. Asterix & obelix take on Caesar."}
+citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies. Any given Sunday,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 58.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies. Any given Sunday.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 58.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies. Any given Sunday. <em>Sight and Sound</em>, <em>11</em>(2), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

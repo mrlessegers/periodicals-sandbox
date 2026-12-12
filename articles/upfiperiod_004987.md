@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Cat's Paw."
-title_html: "Video - <em>The Cat's Paw</em>."
+title: "Video. The Cat's Paw."
+title_html: "Video. <em>The Cat's Paw</em>."
 permalink: "/articles/upfiperiod_004987.html"
 objectid: "upfiperiod_004987"
 article_identifier: "UPFI-TCC-PER-00092.078"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 78
 issue_total: 112
-nearby: [{"id": "upfiperiod_004984", "title": "Video - <em>Angels over Broadway</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004985", "title": "Video - <em>Anne and Muriel (Les Deux anglaisses et le continent)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004986", "title": "Video - <em>Army of Darkness</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004987", "title": "Video - <em>The Cat's Paw</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004988", "title": "Video - <em>Demolition Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004989", "title": "Video - <em>Down to Earth</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004990", "title": "Video - <em>The Draughtsman's Contract</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004986", "title": "Video - <em>Army of Darkness</em>."}
-next: {"id": "upfiperiod_004988", "title": "Video - <em>Demolition Man</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Cat's Paw</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Cat's Paw</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - The Cat's Paw. <em>Sight and Sound</em>, <em>4</em>(10), 62."}
+nearby: [{"id": "upfiperiod_004984", "title": "Video. <em>Angels over Broadway</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004985", "title": "Video. <em>Anne and Muriel (Les Deux anglaisses et le continent)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004986", "title": "Video. <em>Army of Darkness</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004987", "title": "Video. <em>The Cat's Paw</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004988", "title": "Video. <em>Demolition Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004989", "title": "Video. <em>Down to Earth</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004990", "title": "Video. <em>The Draughtsman's Contract</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004986", "title": "Video. <em>Army of Darkness</em>."}
+next: {"id": "upfiperiod_004988", "title": "Video. <em>Demolition Man</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Cat's Paw</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Cat's Paw</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. The Cat's Paw. <em>Sight and Sound</em>, <em>4</em>(10), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

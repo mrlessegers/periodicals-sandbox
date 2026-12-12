@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - Our Man in Tehran."
-title_html: "Staff Recommendations - Our Man in Tehran."
+title: "Staff Recommendations. Our Man in Tehran."
+title_html: "Staff Recommendations. Our Man in Tehran."
 permalink: "/articles/upfiperiod_002784.html"
 objectid: "upfiperiod_002784"
 article_identifier: "UPFI-TCC-PER-00071.024"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 24
 issue_total: 38
-nearby: [{"id": "upfiperiod_002781", "title": "Home Video - Wolf Hall.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002782", "title": "Staff Recommendations - The Friends of Eddie Coyle.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002783", "title": "Staff Recommendations - Limelight.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002784", "title": "Staff Recommendations - Our Man in Tehran.", "pages": "pp. 68 (1 p)", "here": true}, {"id": "upfiperiod_002785", "title": "Staff Recommendations - The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations - That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews - A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002783", "title": "Staff Recommendations - Limelight."}
-next: {"id": "upfiperiod_002785", "title": "Staff Recommendations - The River."}
-citations: {"chicago": "Rahul Hamid, “Staff Recommendations - Our Man in Tehran,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 68.", "mla": "Hamid, Rahul. “Staff Recommendations - Our Man in Tehran.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, p. 68.", "apa": "Hamid, R. (2015, Fall). Staff Recommendations - Our Man in Tehran. <em>Cineaste</em>, <em>40</em>(4), 68."}
+nearby: [{"id": "upfiperiod_002781", "title": "Home Video. Wolf Hall.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002782", "title": "Staff Recommendations. The Friends of Eddie Coyle.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002783", "title": "Staff Recommendations. Limelight.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002784", "title": "Staff Recommendations. Our Man in Tehran.", "pages": "pp. 68 (1 p)", "here": true}, {"id": "upfiperiod_002785", "title": "Staff Recommendations. The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations. That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews. A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002783", "title": "Staff Recommendations. Limelight."}
+next: {"id": "upfiperiod_002785", "title": "Staff Recommendations. The River."}
+citations: {"chicago": "Rahul Hamid, “Staff Recommendations. Our Man in Tehran,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 68.", "mla": "Hamid, Rahul. “Staff Recommendations. Our Man in Tehran.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, p. 68.", "apa": "Hamid, R. (2015, Fall). Staff Recommendations. Our Man in Tehran. <em>Cineaste</em>, <em>40</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

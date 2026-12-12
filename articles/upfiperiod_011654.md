@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - The last vampyre."
-title_html: "Video tapevine - The last vampyre."
+title: "Video tapevine. The last vampyre."
+title_html: "Video tapevine. The last vampyre."
 permalink: "/articles/upfiperiod_011654.html"
 objectid: "upfiperiod_011654"
 article_identifier: "UPFI-TCC-PER-00161.017"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 17
 issue_total: 53
-nearby: [{"id": "upfiperiod_011651", "title": "Video tapevine - Dr. Goldfoot and the bikini machine / Dr. Goldfoot and the girl bombs.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011652", "title": "Video tapevine - 8 man.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_011653", "title": "Video tapevine - Four adventures of Reinette and Mirabelle.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_011654", "title": "Video tapevine - The last vampyre.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_011655", "title": "Video tapevine - Legacy of rage.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011656", "title": "Video tapevine - Mark of the wolfman.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011657", "title": "Video tapevine - The miracle of Marcelino.", "pages": "pp. 17-18 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011653", "title": "Video tapevine - Four adventures of Reinette and Mirabelle."}
-next: {"id": "upfiperiod_011655", "title": "Video tapevine - Legacy of rage."}
-citations: {"chicago": "Tim Lucas, “Video tapevine - The last vampyre,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 14–15.", "mla": "Lucas, Tim. “Video tapevine - The last vampyre.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 14–15.", "apa": "Lucas, T. (1995, Sept-Dec). Video tapevine - The last vampyre. <em>Video Watchdog</em>, <em>1</em>(30), 14–15."}
+nearby: [{"id": "upfiperiod_011651", "title": "Video tapevine. Dr. Goldfoot and the bikini machine / Dr. Goldfoot and the girl bombs.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011652", "title": "Video tapevine. 8 man.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_011653", "title": "Video tapevine. Four adventures of Reinette and Mirabelle.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_011654", "title": "Video tapevine. The last vampyre.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_011655", "title": "Video tapevine. Legacy of rage.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011656", "title": "Video tapevine. Mark of the wolfman.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011657", "title": "Video tapevine. The miracle of Marcelino.", "pages": "pp. 17-18 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011653", "title": "Video tapevine. Four adventures of Reinette and Mirabelle."}
+next: {"id": "upfiperiod_011655", "title": "Video tapevine. Legacy of rage."}
+citations: {"chicago": "Tim Lucas, “Video tapevine. The last vampyre,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 14–15.", "mla": "Lucas, Tim. “Video tapevine. The last vampyre.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 14–15.", "apa": "Lucas, T. (1995, Sept-Dec). Video tapevine. The last vampyre. <em>Video Watchdog</em>, <em>1</em>(30), 14–15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Graphics in Motion."
-title_html: "The Bookshelf - <em>Graphics in Motion</em>."
+title: "The Bookshelf. Graphics in Motion."
+title_html: "The Bookshelf. <em>Graphics in Motion</em>."
 permalink: "/articles/upfiperiod_014290.html"
 objectid: "upfiperiod_014290"
 article_identifier: "UPFI-TCC-PER-00296.008"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 8
 issue_total: 29
-nearby: [{"id": "upfiperiod_014287", "title": "The Bookshelf - <em>Illustrated Guide to Film Directors</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014288", "title": "The Bookshelf - <em>The World of Star Trek</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014289", "title": "The Bookshelf - <em>Union List of Film Periodicals</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014290", "title": "The Bookshelf - <em>Graphics in Motion</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014291", "title": "The Bookshelf - <em>On Film Editing</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014292", "title": "The Bookshelf - <em>Hollywood's Small Towns</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014293", "title": "The Bookshelf - <em>The Hollywood Hall of Shame</em>.", "pages": "p. 20 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014289", "title": "The Bookshelf - <em>Union List of Film Periodicals</em>."}
-next: {"id": "upfiperiod_014291", "title": "The Bookshelf - <em>On Film Editing</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Graphics in Motion</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 20.", "mla": "George, George L.. “The Bookshelf - <em>Graphics in Motion</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 20.", "apa": "George, G. L. (1984, Nov). The Bookshelf - Graphics in Motion. <em>American Cinematographer</em>, <em>65</em>(10), 20."}
+nearby: [{"id": "upfiperiod_014287", "title": "The Bookshelf. <em>Illustrated Guide to Film Directors</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014288", "title": "The Bookshelf. <em>The World of Star Trek</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014289", "title": "The Bookshelf. <em>Union List of Film Periodicals</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014290", "title": "The Bookshelf. <em>Graphics in Motion</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014291", "title": "The Bookshelf. <em>On Film Editing</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014292", "title": "The Bookshelf. <em>Hollywood's Small Towns</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014293", "title": "The Bookshelf. <em>The Hollywood Hall of Shame</em>.", "pages": "p. 20 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014289", "title": "The Bookshelf. <em>Union List of Film Periodicals</em>."}
+next: {"id": "upfiperiod_014291", "title": "The Bookshelf. <em>On Film Editing</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Graphics in Motion</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 20.", "mla": "George, George L.. “The Bookshelf. <em>Graphics in Motion</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 20.", "apa": "George, G. L. (1984, Nov). The Bookshelf. Graphics in Motion. <em>American Cinematographer</em>, <em>65</em>(10), 20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 51
 issue_total: 59
-nearby: [{"id": "upfiperiod_001249", "title": "<em>Art Pupil</em>.", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_001250", "title": "Animation - The Final Assessment.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_001251", "title": "<em>Dr. Dolittle</em>.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_001252", "title": "<em>Armadgeddon</em>.", "pages": "p. 119 (1 p)", "here": true}, {"id": "upfiperiod_001253", "title": "Art House - Magic Kingdom.", "pages": "p. 120 (1 p)", "here": false}, {"id": "upfiperiod_001254", "title": "<em>Insomia</em>.", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_001255", "title": "Revivals - Picnic at Hanging Rock.", "pages": "p. 121 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001249", "title": "<em>Art Pupil</em>.", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_001250", "title": "Animation - The Final Assessment.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_001251", "title": "<em>Dr. Dolittle</em>.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_001252", "title": "<em>Armadgeddon</em>.", "pages": "p. 119 (1 p)", "here": true}, {"id": "upfiperiod_001253", "title": "Art House. Magic Kingdom.", "pages": "p. 120 (1 p)", "here": false}, {"id": "upfiperiod_001254", "title": "<em>Insomia</em>.", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_001255", "title": "Revivals - Picnic at Hanging Rock.", "pages": "p. 121 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001251", "title": "<em>Dr. Dolittle</em>."}
-next: {"id": "upfiperiod_001253", "title": "Art House - Magic Kingdom."}
+next: {"id": "upfiperiod_001253", "title": "Art House. Magic Kingdom."}
 citations: {"chicago": "Steve Biodrowski, “<em>Armadgeddon</em>,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 119.", "mla": "Biodrowski, Steve. “<em>Armadgeddon</em>.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 119.", "apa": "Biodrowski, S. (1998, Oct). Armadgeddon. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 119."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

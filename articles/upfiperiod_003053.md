@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Frankie & Johnny."
-title_html: "Video - <em>Frankie & Johnny</em>."
+title: "Video. Frankie & Johnny."
+title_html: "Video. <em>Frankie & Johnny</em>."
 permalink: "/articles/upfiperiod_003053.html"
 objectid: "upfiperiod_003053"
 article_identifier: "UPFI-TCC-PER-00077.055"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 55
 issue_total: 151
-nearby: [{"id": "upfiperiod_003050", "title": "Video - <em>Don't Tell Her It's Me</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003051", "title": "Video - <em>Double Impact</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003052", "title": "Video - <em>For the Boys</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003053", "title": "Video - <em>Frankie & Johnny</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003054", "title": "Video - <em>The Indian Runner</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003055", "title": "Video - <em>Liebestraum</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003056", "title": "Video - <em>Light Sleeper</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003052", "title": "Video - <em>For the Boys</em>."}
-next: {"id": "upfiperiod_003054", "title": "Video - <em>The Indian Runner</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Frankie & Johnny</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 66.", "mla": "Kermode, Mark. “Video - <em>Frankie & Johnny</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 66.", "apa": "Kermode, M. (1992, Aug). Video - Frankie & Johnny. <em>Sight and Sound</em>, <em>2</em>(4), 66."}
+nearby: [{"id": "upfiperiod_003050", "title": "Video. <em>Don't Tell Her It's Me</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003051", "title": "Video. <em>Double Impact</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003052", "title": "Video. <em>For the Boys</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003053", "title": "Video. <em>Frankie & Johnny</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003054", "title": "Video. <em>The Indian Runner</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003055", "title": "Video. <em>Liebestraum</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003056", "title": "Video. <em>Light Sleeper</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003052", "title": "Video. <em>For the Boys</em>."}
+next: {"id": "upfiperiod_003054", "title": "Video. <em>The Indian Runner</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Frankie & Johnny</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 66.", "mla": "Kermode, Mark. “Video. <em>Frankie & Johnny</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 66.", "apa": "Kermode, M. (1992, Aug). Video. Frankie & Johnny. <em>Sight and Sound</em>, <em>2</em>(4), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 3
 issue_total: 88
-nearby: [{"id": "upfiperiod_007499", "title": "Sam Fuller1911-1997 - Leading fearlessly.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007500", "title": "The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007501", "title": "Paris Notes - Oh-so-French.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007502", "title": "Born again.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007503", "title": "Gypsy time.", "pages": "pp. 10-13 (4 p)", "here": false}, {"id": "upfiperiod_007504", "title": "Falling angel.", "pages": "pp. 14-17 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_007500", "title": "The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."}
+nearby: [{"id": "upfiperiod_007499", "title": "Sam Fuller1911-1997 - Leading fearlessly.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007500", "title": "The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007501", "title": "Paris Notes - Oh-so-French.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007502", "title": "Born again.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007503", "title": "Gypsy time.", "pages": "pp. 10-13 (4 p)", "here": false}, {"id": "upfiperiod_007504", "title": "Falling angel.", "pages": "pp. 14-17 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_007500", "title": "The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."}
 next: {"id": "upfiperiod_007502", "title": "Born again."}
 citations: {"chicago": "B. Ruby Rich, “Paris Notes - Oh-so-French,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 5.", "mla": "Rich, B. Ruby. “Paris Notes - Oh-so-French.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 5.", "apa": "Rich, B. R. (1997, Dec). Paris Notes - Oh-so-French. <em>Sight and Sound</em>, <em>7</em>(12), 5."}
 location: "Teddy Co Periodical Collection Section"

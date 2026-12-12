@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Romper stomper."
-title_html: "Reviews - Romper stomper."
+title: "Reviews. Romper stomper."
+title_html: "Reviews. Romper stomper."
 permalink: "/articles/upfiperiod_008633.html"
 objectid: "upfiperiod_008633"
 article_identifier: "UPFI-TCC-PER-00125.085"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 85
 issue_total: 91
-nearby: [{"id": "upfiperiod_008630", "title": "Television - And englishman abroad.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008631", "title": "Reviews - Panic in the streets.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008632", "title": "Reviews - People on Sunday.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008633", "title": "Reviews - Romper stomper.", "pages": "pp. 86-87 (2 p)", "here": true}, {"id": "upfiperiod_008634", "title": "Reviews - The sixth happiness.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008635", "title": "Reviews - Sullivan's travels.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008636", "title": "Reviews - Toolbox murders.", "pages": "p. 87 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008632", "title": "Reviews - People on Sunday."}
-next: {"id": "upfiperiod_008634", "title": "Reviews - The sixth happiness."}
-citations: {"chicago": "Kate Stables, “Reviews - Romper stomper,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 86–87.", "mla": "Stables, Kate. “Reviews - Romper stomper.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 86–87.", "apa": "Stables, K. (2005, June). Reviews - Romper stomper. <em>Sight and Sound</em>, <em>15</em>(6), 86–87."}
+nearby: [{"id": "upfiperiod_008630", "title": "Television. And englishman abroad.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008631", "title": "Reviews. Panic in the streets.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008632", "title": "Reviews. People on Sunday.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008633", "title": "Reviews. Romper stomper.", "pages": "pp. 86-87 (2 p)", "here": true}, {"id": "upfiperiod_008634", "title": "Reviews. The sixth happiness.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008635", "title": "Reviews. Sullivan's travels.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008636", "title": "Reviews. Toolbox murders.", "pages": "p. 87 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008632", "title": "Reviews. People on Sunday."}
+next: {"id": "upfiperiod_008634", "title": "Reviews. The sixth happiness."}
+citations: {"chicago": "Kate Stables, “Reviews. Romper stomper,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 86–87.", "mla": "Stables, Kate. “Reviews. Romper stomper.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 86–87.", "apa": "Stables, K. (2005, June). Reviews. Romper stomper. <em>Sight and Sound</em>, <em>15</em>(6), 86–87."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

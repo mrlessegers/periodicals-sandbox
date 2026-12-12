@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Field."
-title_html: "Video - <em>The Field</em>."
+title: "Video. The Field."
+title_html: "Video. <em>The Field</em>."
 permalink: "/articles/upfiperiod_003098.html"
 objectid: "upfiperiod_003098"
 article_identifier: "UPFI-TCC-PER-00077.100"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 100
 issue_total: 151
-nearby: [{"id": "upfiperiod_003095", "title": "Video - <em>Criminal Law</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003096", "title": "Video - <em>Dream Machine</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003097", "title": "Video - <em>Father, Master (Padre Padrone)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003098", "title": "Video - <em>The Field</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003099", "title": "Video - <em>The Handmaid's Tale</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003100", "title": "Video - <em>In the Heat of the Night</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003101", "title": "Video - <em>It</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003097", "title": "Video - <em>Father, Master (Padre Padrone)</em>."}
-next: {"id": "upfiperiod_003099", "title": "Video - <em>The Handmaid's Tale</em>."}
-citations: {"chicago": "William Green, “Video - <em>The Field</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 68.", "mla": "Green, William. “Video - <em>The Field</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 68.", "apa": "Green, W. (1992, Aug). Video - The Field. <em>Sight and Sound</em>, <em>2</em>(4), 68."}
+nearby: [{"id": "upfiperiod_003095", "title": "Video. <em>Criminal Law</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003096", "title": "Video. <em>Dream Machine</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003097", "title": "Video. <em>Father, Master (Padre Padrone)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003098", "title": "Video. <em>The Field</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003099", "title": "Video. <em>The Handmaid's Tale</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003100", "title": "Video. <em>In the Heat of the Night</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003101", "title": "Video. <em>It</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003097", "title": "Video. <em>Father, Master (Padre Padrone)</em>."}
+next: {"id": "upfiperiod_003099", "title": "Video. <em>The Handmaid's Tale</em>."}
+citations: {"chicago": "William Green, “Video. <em>The Field</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 68.", "mla": "Green, William. “Video. <em>The Field</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 68.", "apa": "Green, W. (1992, Aug). Video. The Field. <em>Sight and Sound</em>, <em>2</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

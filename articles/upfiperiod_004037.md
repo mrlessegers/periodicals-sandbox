@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Swing Kids."
-title_html: "Video  - <em>Swing Kids</em>."
+title: "Video . Swing Kids."
+title_html: "Video . <em>Swing Kids</em>."
 permalink: "/articles/upfiperiod_004037.html"
 objectid: "upfiperiod_004037"
 article_identifier: "UPFI-TCC-PER-00084.059"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 59
 issue_total: 123
-nearby: [{"id": "upfiperiod_004034", "title": "Video  - <em>Rich in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004035", "title": "Video  - <em>The Snapper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004036", "title": "Video  - <em>South Central</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004037", "title": "Video  - <em>Swing Kids</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004038", "title": "Video  - <em>Teenage Mutant Ninja Turles III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004039", "title": "Video  - <em>Three of Hearts</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004040", "title": "Video  - <em>Blindsided</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004036", "title": "Video  - <em>South Central</em>."}
-next: {"id": "upfiperiod_004038", "title": "Video  - <em>Teenage Mutant Ninja Turles III</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>Swing Kids</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video  - <em>Swing Kids</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video  - Swing Kids. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
+nearby: [{"id": "upfiperiod_004034", "title": "Video . <em>Rich in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004035", "title": "Video . <em>The Snapper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004036", "title": "Video . <em>South Central</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004037", "title": "Video . <em>Swing Kids</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004038", "title": "Video . <em>Teenage Mutant Ninja Turles III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004039", "title": "Video . <em>Three of Hearts</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004040", "title": "Video . <em>Blindsided</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004036", "title": "Video . <em>South Central</em>."}
+next: {"id": "upfiperiod_004038", "title": "Video . <em>Teenage Mutant Ninja Turles III</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>Swing Kids</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video . <em>Swing Kids</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video . Swing Kids. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

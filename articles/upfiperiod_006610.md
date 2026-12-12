@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Private View - Sifting the pieces."
-title_html: "Private View - Sifting the pieces."
+title: "Private View. Sifting the pieces."
+title_html: "Private View. Sifting the pieces."
 permalink: "/articles/upfiperiod_006610.html"
 objectid: "upfiperiod_006610"
 article_identifier: "UPFI-TCC-PER-00106.127"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 127
 issue_total: 144
-nearby: [{"id": "upfiperiod_006607", "title": "Video - <em>Sugartime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006608", "title": "Video - <em>Theodore Rex</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006609", "title": "Video - <em>Timemaster</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006610", "title": "Private View - Sifting the pieces.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006611", "title": "Video - <em>Beaumarchais/Beaumarchais L'insolent</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006612", "title": "Video - <em>Doctor Dolittle</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006613", "title": "Video - <em>Flight of the Navigator</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006609", "title": "Video - <em>Timemaster</em>."}
-next: {"id": "upfiperiod_006611", "title": "Video - <em>Beaumarchais/Beaumarchais L'insolent</em>."}
-citations: {"chicago": "Nicole Holofcener, “Private View - Sifting the pieces,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 67.", "mla": "Holofcener, Nicole. “Private View - Sifting the pieces.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 67.", "apa": "Holofcener, N. (1997, Feb). Private View - Sifting the pieces. <em>Sight and Sound</em>, <em>7</em>(2), 67."}
+nearby: [{"id": "upfiperiod_006607", "title": "Video. <em>Sugartime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006608", "title": "Video. <em>Theodore Rex</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006609", "title": "Video. <em>Timemaster</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006610", "title": "Private View. Sifting the pieces.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006611", "title": "Video. <em>Beaumarchais/Beaumarchais L'insolent</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006612", "title": "Video. <em>Doctor Dolittle</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006613", "title": "Video. <em>Flight of the Navigator</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006609", "title": "Video. <em>Timemaster</em>."}
+next: {"id": "upfiperiod_006611", "title": "Video. <em>Beaumarchais/Beaumarchais L'insolent</em>."}
+citations: {"chicago": "Nicole Holofcener, “Private View. Sifting the pieces,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 67.", "mla": "Holofcener, Nicole. “Private View. Sifting the pieces.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 67.", "apa": "Holofcener, N. (1997, Feb). Private View. Sifting the pieces. <em>Sight and Sound</em>, <em>7</em>(2), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

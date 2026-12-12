@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Duke of Earl."
-title_html: "Reviews - Duke of Earl."
+title: "Reviews. Duke of Earl."
+title_html: "Reviews. Duke of Earl."
 permalink: "/articles/upfiperiod_009094.html"
 objectid: "upfiperiod_009094"
 article_identifier: "UPFI-TCC-PER-00130.066"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 66
 issue_total: 89
-nearby: [{"id": "upfiperiod_009091", "title": "Reviews - The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews - We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_009093", "title": "Reviews - Your name.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009094", "title": "Reviews - Duke of Earl.", "pages": "pp. 94-95 (2 p)", "here": true}, {"id": "upfiperiod_009095", "title": "Reviews - Almayer's folly.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_009096", "title": "Reviews - Assault on precint 13.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_009097", "title": "Reviews - The captive.", "pages": "p. 96 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009093", "title": "Reviews - Your name."}
-next: {"id": "upfiperiod_009095", "title": "Reviews - Almayer's folly."}
-citations: {"chicago": "Philip Kemp, “Reviews - Duke of Earl,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 94–95.", "mla": "Kemp, Philip. “Reviews - Duke of Earl.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 94–95.", "apa": "Kemp, P. (2016, Dec). Reviews - Duke of Earl. <em>Sight and Sound</em>, <em>26</em>(12), 94–95."}
+nearby: [{"id": "upfiperiod_009091", "title": "Reviews. The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews. We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_009093", "title": "Reviews. Your name.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009094", "title": "Reviews. Duke of Earl.", "pages": "pp. 94-95 (2 p)", "here": true}, {"id": "upfiperiod_009095", "title": "Reviews. Almayer's folly.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_009096", "title": "Reviews. Assault on precint 13.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_009097", "title": "Reviews. The captive.", "pages": "p. 96 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009093", "title": "Reviews. Your name."}
+next: {"id": "upfiperiod_009095", "title": "Reviews. Almayer's folly."}
+citations: {"chicago": "Philip Kemp, “Reviews. Duke of Earl,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 94–95.", "mla": "Kemp, Philip. “Reviews. Duke of Earl.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 94–95.", "apa": "Kemp, P. (2016, Dec). Reviews. Duke of Earl. <em>Sight and Sound</em>, <em>26</em>(12), 94–95."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Pierce Brosnan: The Biography."
-title_html: "Books - <em>Pierce Brosnan: The Biography</em>."
+title: "Books. Pierce Brosnan: The Biography."
+title_html: "Books. <em>Pierce Brosnan: The Biography</em>."
 permalink: "/articles/upfiperiod_006770.html"
 objectid: "upfiperiod_006770"
 article_identifier: "UPFI-TCC-PER-00108.044"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 44
 issue_total: 133
-nearby: [{"id": "upfiperiod_006767", "title": "Books - <em>The Memoirs of Alice Guy Blache</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006768", "title": "Books - <em>My Years with Apu</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006769", "title": "Books - <em>What Falls Away: A Memoir</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006770", "title": "Books - <em>Pierce Brosnan: The Biography</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006771", "title": "Books - <em>Total Eclipse</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006772", "title": "Books - <em>The Act of Seeing: Essays and Conversation</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006773", "title": "Books - <em>The BFI Companion to Horror</em>.", "pages": "p. 36 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006769", "title": "Books - <em>What Falls Away: A Memoir</em>."}
-next: {"id": "upfiperiod_006771", "title": "Books - <em>Total Eclipse</em>."}
-citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books - <em>Pierce Brosnan: The Biography</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 35.", "mla": "Christie, Ian, et al. “Books - <em>Pierce Brosnan: The Biography</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 35.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books - Pierce Brosnan: The Biography. <em>Sight and Sound</em>, <em>7</em>(5), 35."}
+nearby: [{"id": "upfiperiod_006767", "title": "Books. <em>The Memoirs of Alice Guy Blache</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006768", "title": "Books. <em>My Years with Apu</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006769", "title": "Books. <em>What Falls Away: A Memoir</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006770", "title": "Books. <em>Pierce Brosnan: The Biography</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006771", "title": "Books. <em>Total Eclipse</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006772", "title": "Books. <em>The Act of Seeing: Essays and Conversation</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006773", "title": "Books. <em>The BFI Companion to Horror</em>.", "pages": "p. 36 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006769", "title": "Books. <em>What Falls Away: A Memoir</em>."}
+next: {"id": "upfiperiod_006771", "title": "Books. <em>Total Eclipse</em>."}
+citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books. <em>Pierce Brosnan: The Biography</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 35.", "mla": "Christie, Ian, et al. “Books. <em>Pierce Brosnan: The Biography</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 35.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books. Pierce Brosnan: The Biography. <em>Sight and Sound</em>, <em>7</em>(5), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

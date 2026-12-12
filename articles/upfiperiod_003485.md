@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Man Trouble."
-title_html: "Reviews - <em>Man Trouble</em>."
+title: "Reviews. Man Trouble."
+title_html: "Reviews. <em>Man Trouble</em>."
 permalink: "/articles/upfiperiod_003485.html"
 objectid: "upfiperiod_003485"
 article_identifier: "UPFI-TCC-PER-00080.037"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 37
 issue_total: 94
-nearby: [{"id": "upfiperiod_003482", "title": "Reviews - <em>Honey, I Blew Up the Kid</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_003483", "title": "Reviews - <em>Laberinto de Pasiones (Labyrinth of Passion)</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_003484", "title": "Reviews - <em>The Living End</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003485", "title": "Reviews - <em>Man Trouble</em>.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_003486", "title": "Reviews - <em>The Muppet Christmas Carol</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003487", "title": "Reviews - <em>Night and the City</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003488", "title": "Reviews - <em>Olivier Olivier</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003484", "title": "Reviews - <em>The Living End</em>."}
-next: {"id": "upfiperiod_003486", "title": "Reviews - <em>The Muppet Christmas Carol</em>."}
-citations: {"chicago": "Henry Sheedan, “Reviews - <em>Man Trouble</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 50–51.", "mla": "Sheedan, Henry. “Reviews - <em>Man Trouble</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 50–51.", "apa": "Sheedan, H. (1993, Feb). Reviews - Man Trouble. <em>Sight and Sound</em>, <em>3</em>(2), 50–51."}
+nearby: [{"id": "upfiperiod_003482", "title": "Reviews. <em>Honey, I Blew Up the Kid</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_003483", "title": "Reviews. <em>Laberinto de Pasiones (Labyrinth of Passion)</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_003484", "title": "Reviews. <em>The Living End</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003485", "title": "Reviews. <em>Man Trouble</em>.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_003486", "title": "Reviews. <em>The Muppet Christmas Carol</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003487", "title": "Reviews. <em>Night and the City</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003488", "title": "Reviews. <em>Olivier Olivier</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003484", "title": "Reviews. <em>The Living End</em>."}
+next: {"id": "upfiperiod_003486", "title": "Reviews. <em>The Muppet Christmas Carol</em>."}
+citations: {"chicago": "Henry Sheedan, “Reviews. <em>Man Trouble</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 50–51.", "mla": "Sheedan, Henry. “Reviews. <em>Man Trouble</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, pp. 50–51.", "apa": "Sheedan, H. (1993, Feb). Reviews. Man Trouble. <em>Sight and Sound</em>, <em>3</em>(2), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

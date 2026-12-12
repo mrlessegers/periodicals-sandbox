@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Things to Do in Denver When You're Dead."
-title_html: "Reviews - <em>Things to Do in Denver When You're Dead</em>."
+title: "Reviews. Things to Do in Denver When You're Dead."
+title_html: "Reviews. <em>Things to Do in Denver When You're Dead</em>."
 permalink: "/articles/upfiperiod_006324.html"
 objectid: "upfiperiod_006324"
 article_identifier: "UPFI-TCC-PER-00104.095"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 95
 issue_total: 162
-nearby: [{"id": "upfiperiod_006321", "title": "Reviews - <em>Sgt. Bilko</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006322", "title": "Reviews - <em>Stonewall</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006323", "title": "Reviews - <em>Sudden Death</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_006324", "title": "Reviews - <em>Things to Do in Denver When You're Dead</em>.", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_006325", "title": "Reviews - <em>White Squall</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006326", "title": "Video - <em>The Switchboard Operator (Ljubavni Slucaj)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006327", "title": "Video - <em>Pie in the Sky</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006323", "title": "Reviews - <em>Sudden Death</em>."}
-next: {"id": "upfiperiod_006325", "title": "Reviews - <em>White Squall</em>."}
-citations: {"chicago": "John Wrathall, “Reviews - <em>Things to Do in Denver When You're Dead</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 63–64.", "mla": "Wrathall, John. “Reviews - <em>Things to Do in Denver When You're Dead</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 63–64.", "apa": "Wrathall, J. (1996, May). Reviews - Things to Do in Denver When You're Dead. <em>Sight and Sound</em>, <em>6</em>(5), 63–64."}
+nearby: [{"id": "upfiperiod_006321", "title": "Reviews. <em>Sgt. Bilko</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006322", "title": "Reviews. <em>Stonewall</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006323", "title": "Reviews. <em>Sudden Death</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_006324", "title": "Reviews. <em>Things to Do in Denver When You're Dead</em>.", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_006325", "title": "Reviews. <em>White Squall</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006326", "title": "Video. <em>The Switchboard Operator (Ljubavni Slucaj)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006327", "title": "Video. <em>Pie in the Sky</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006323", "title": "Reviews. <em>Sudden Death</em>."}
+next: {"id": "upfiperiod_006325", "title": "Reviews. <em>White Squall</em>."}
+citations: {"chicago": "John Wrathall, “Reviews. <em>Things to Do in Denver When You're Dead</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 63–64.", "mla": "Wrathall, John. “Reviews. <em>Things to Do in Denver When You're Dead</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 63–64.", "apa": "Wrathall, J. (1996, May). Reviews. Things to Do in Denver When You're Dead. <em>Sight and Sound</em>, <em>6</em>(5), 63–64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

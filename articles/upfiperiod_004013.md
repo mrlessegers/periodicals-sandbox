@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - Down Among the Big Boys."
-title_html: "Reviews  - <em>Down Among the Big Boys</em>."
+title: "Reviews . Down Among the Big Boys."
+title_html: "Reviews . <em>Down Among the Big Boys</em>."
 permalink: "/articles/upfiperiod_004013.html"
 objectid: "upfiperiod_004013"
 article_identifier: "UPFI-TCC-PER-00084.035"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 35
 issue_total: 123
-nearby: [{"id": "upfiperiod_004010", "title": "Reviews  - <em>The Secret Adventures of Tom Thumb</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004011", "title": "Reviews  - <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004012", "title": "Reviews  - <em>Undercover Blues</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004013", "title": "Reviews  - <em>Down Among the Big Boys</em>.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_004014", "title": "Reviews  - <em>Money For Nothing</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004015", "title": "Reviews  - <em>Royal Celebration</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004016", "title": "Reviews  - <em>Tender Loving Care</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004012", "title": "Reviews  - <em>Undercover Blues</em>."}
-next: {"id": "upfiperiod_004014", "title": "Reviews  - <em>Money For Nothing</em>."}
-citations: {"chicago": "Christopher Bray, “Reviews  - <em>Down Among the Big Boys</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 55.", "mla": "Bray, Christopher. “Reviews  - <em>Down Among the Big Boys</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 55.", "apa": "Bray, C. (1994, Jan). Reviews  - Down Among the Big Boys. <em>Sight and Sound</em>, <em>4</em>(1), 55."}
+nearby: [{"id": "upfiperiod_004010", "title": "Reviews . <em>The Secret Adventures of Tom Thumb</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004011", "title": "Reviews . <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004012", "title": "Reviews . <em>Undercover Blues</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004013", "title": "Reviews . <em>Down Among the Big Boys</em>.", "pages": "p. 55 (1 p)", "here": true}, {"id": "upfiperiod_004014", "title": "Reviews . <em>Money For Nothing</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004015", "title": "Reviews . <em>Royal Celebration</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004016", "title": "Reviews . <em>Tender Loving Care</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004012", "title": "Reviews . <em>Undercover Blues</em>."}
+next: {"id": "upfiperiod_004014", "title": "Reviews . <em>Money For Nothing</em>."}
+citations: {"chicago": "Christopher Bray, “Reviews . <em>Down Among the Big Boys</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 55.", "mla": "Bray, Christopher. “Reviews . <em>Down Among the Big Boys</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 55.", "apa": "Bray, C. (1994, Jan). Reviews . Down Among the Big Boys. <em>Sight and Sound</em>, <em>4</em>(1), 55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

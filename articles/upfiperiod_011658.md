@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Queens of evil."
-title_html: "Video tapevine - Queens of evil."
+title: "Video tapevine. Queens of evil."
+title_html: "Video tapevine. Queens of evil."
 permalink: "/articles/upfiperiod_011658.html"
 objectid: "upfiperiod_011658"
 article_identifier: "UPFI-TCC-PER-00161.021"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 21
 issue_total: 53
-nearby: [{"id": "upfiperiod_011655", "title": "Video tapevine - Legacy of rage.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011656", "title": "Video tapevine - Mark of the wolfman.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011657", "title": "Video tapevine - The miracle of Marcelino.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011658", "title": "Video tapevine - Queens of evil.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_011659", "title": "Video tapevine - Scream of the demon lover.", "pages": "pp. 18-20 (2 p)", "here": false}, {"id": "upfiperiod_011660", "title": "Video tapevine - Screaming yellow theater, volumes 1-5.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_011661", "title": "Video tapevine - She.", "pages": "pp. 21-22 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011657", "title": "Video tapevine - The miracle of Marcelino."}
-next: {"id": "upfiperiod_011659", "title": "Video tapevine - Scream of the demon lover."}
-citations: {"chicago": "Tim Lucas, “Video tapevine - Queens of evil,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 18.", "mla": "Lucas, Tim. “Video tapevine - Queens of evil.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 18.", "apa": "Lucas, T. (1995, Sept-Dec). Video tapevine - Queens of evil. <em>Video Watchdog</em>, <em>1</em>(30), 18."}
+nearby: [{"id": "upfiperiod_011655", "title": "Video tapevine. Legacy of rage.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011656", "title": "Video tapevine. Mark of the wolfman.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011657", "title": "Video tapevine. The miracle of Marcelino.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011658", "title": "Video tapevine. Queens of evil.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_011659", "title": "Video tapevine. Scream of the demon lover.", "pages": "pp. 18-20 (2 p)", "here": false}, {"id": "upfiperiod_011660", "title": "Video tapevine. Screaming yellow theater, volumes 1-5.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_011661", "title": "Video tapevine. She.", "pages": "pp. 21-22 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011657", "title": "Video tapevine. The miracle of Marcelino."}
+next: {"id": "upfiperiod_011659", "title": "Video tapevine. Scream of the demon lover."}
+citations: {"chicago": "Tim Lucas, “Video tapevine. Queens of evil,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 18.", "mla": "Lucas, Tim. “Video tapevine. Queens of evil.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 18.", "apa": "Lucas, T. (1995, Sept-Dec). Video tapevine. Queens of evil. <em>Video Watchdog</em>, <em>1</em>(30), 18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

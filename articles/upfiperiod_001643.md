@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obituary - Satyajit Ray (1921-1992)."
-title_html: "Obituary - Satyajit Ray (1921-1992)."
+title: "Obituary. Satyajit Ray (1921-1992)."
+title_html: "Obituary. Satyajit Ray (1921-1992)."
 permalink: "/articles/upfiperiod_001643.html"
 objectid: "upfiperiod_001643"
 article_identifier: "UPFI-TCC-PER-00036.032"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 32
 issue_total: 33
-nearby: [{"id": "upfiperiod_001640", "title": "Newsreel - Iranian Critics Choose...", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001641", "title": "Newsreel - Indian Photographer's Technical Breakthrough.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001642", "title": "Newsreel - During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world...", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_001643", "title": "Obituary - Satyajit Ray (1921-1992).", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_001644", "title": "Obituary - Shinsuke Ogawa.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001642", "title": "Newsreel - During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world..."}
-next: {"id": "upfiperiod_001644", "title": "Obituary - Shinsuke Ogawa."}
-citations: {"chicago": "Partha Chatterjee, “Obituary - Satyajit Ray (1921-1992),” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 63.", "mla": "Chatterjee, Partha. “Obituary - Satyajit Ray (1921-1992).” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, p. 63.", "apa": "Chatterjee, P. (1992, Spring). Obituary - Satyajit Ray (1921-1992). <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 63."}
+nearby: [{"id": "upfiperiod_001640", "title": "Newsreel. Iranian Critics Choose...", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001641", "title": "Newsreel. Indian Photographer's Technical Breakthrough.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001642", "title": "Newsreel. During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world...", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_001643", "title": "Obituary. Satyajit Ray (1921-1992).", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_001644", "title": "Obituary. Shinsuke Ogawa.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001642", "title": "Newsreel. During the Rotterdam Film Festival a special conference, 'The Limits of Liberty,' was hed with the aim of setting up an active international organisation analogical to PEN, that would analyse various forms of censorship and repression that filmmakers encounter in different parts of the world..."}
+next: {"id": "upfiperiod_001644", "title": "Obituary. Shinsuke Ogawa."}
+citations: {"chicago": "Partha Chatterjee, “Obituary. Satyajit Ray (1921-1992),” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 63.", "mla": "Chatterjee, Partha. “Obituary. Satyajit Ray (1921-1992).” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, p. 63.", "apa": "Chatterjee, P. (1992, Spring). Obituary. Satyajit Ray (1921-1992). <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

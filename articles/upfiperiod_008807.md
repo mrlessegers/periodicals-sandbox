@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - A story of children and film."
-title_html: "Reviews - A story of children and film."
+title: "Reviews. A story of children and film."
+title_html: "Reviews. A story of children and film."
 permalink: "/articles/upfiperiod_008807.html"
 objectid: "upfiperiod_008807"
 article_identifier: "UPFI-TCC-PER-00127.072"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 72
 issue_total: 104
-nearby: [{"id": "upfiperiod_008804", "title": "Reviews - The rocket.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008805", "title": "Reviews - The stag.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008806", "title": "Reviews - Starred up.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008807", "title": "Reviews - A story of children and film.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008808", "title": "Reviews - Suzanne.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008809", "title": "Reviews - Svengali.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008810", "title": "Reviews - Tinker Bell and the pirate fairy.", "pages": "p. 87 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008806", "title": "Reviews - Starred up."}
-next: {"id": "upfiperiod_008808", "title": "Reviews - Suzanne."}
-citations: {"chicago": "Michael Brooke, “Reviews - A story of children and film,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 85.", "mla": "Brooke, Michael. “Reviews - A story of children and film.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 85.", "apa": "Brooke, M. (2014, Apr). Reviews - A story of children and film. <em>Sight and Sound</em>, <em>24</em>(4), 85."}
+nearby: [{"id": "upfiperiod_008804", "title": "Reviews. The rocket.", "pages": "p. 83 (1 p)", "here": false}, {"id": "upfiperiod_008805", "title": "Reviews. The stag.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008806", "title": "Reviews. Starred up.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008807", "title": "Reviews. A story of children and film.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008808", "title": "Reviews. Suzanne.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008809", "title": "Reviews. Svengali.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008810", "title": "Reviews. Tinker Bell and the pirate fairy.", "pages": "p. 87 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008806", "title": "Reviews. Starred up."}
+next: {"id": "upfiperiod_008808", "title": "Reviews. Suzanne."}
+citations: {"chicago": "Michael Brooke, “Reviews. A story of children and film,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 85.", "mla": "Brooke, Michael. “Reviews. A story of children and film.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 85.", "apa": "Brooke, M. (2014, Apr). Reviews. A story of children and film. <em>Sight and Sound</em>, <em>24</em>(4), 85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

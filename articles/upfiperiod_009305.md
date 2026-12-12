@@ -26,7 +26,7 @@ issue_year: "2003"
 link_external: ""
 position: 2
 issue_total: 31
-nearby: [{"id": "upfiperiod_009304", "title": "Editor's Letter: Words in Motion.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009305", "title": "Opening Shots.", "pages": "pp. 6-9 (4 p)", "here": true}, {"id": "upfiperiod_009306", "title": "Buenos Aires Journal. ", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_009307", "title": "First Look: Liberty and Homeland.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009308", "title": "Sound and Vision - Demonlover. ", "pages": "p. 16 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009304", "title": "Editor's Letter: Words in Motion.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009305", "title": "Opening Shots.", "pages": "pp. 6-9 (4 p)", "here": true}, {"id": "upfiperiod_009306", "title": "Buenos Aires Journal. ", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_009307", "title": "First Look: Liberty and Homeland.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009308", "title": "Sound and Vision. Demonlover.", "pages": "p. 16 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009304", "title": "Editor's Letter: Words in Motion."}
 next: {"id": "upfiperiod_009306", "title": "Buenos Aires Journal. "}
 citations: {"chicago": "“Opening Shots,” <em>Film Comment</em> 39, no. 5 (Sept-Oct 2003): 6–9.", "mla": "“Opening Shots.” <em>Film Comment</em>, vol. 39, no. 5, Sept-Oct 2003, pp. 6–9.", "apa": "(2003, Sept-Oct). Opening Shots. <em>Film Comment</em>, <em>39</em>(5), 6–9."}

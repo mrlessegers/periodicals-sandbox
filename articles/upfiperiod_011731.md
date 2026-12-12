@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdiscs - Pulp fiction."
-title_html: "Laserdiscs - Pulp fiction."
+title: "Laserdiscs. Pulp fiction."
+title_html: "Laserdiscs. Pulp fiction."
 permalink: "/articles/upfiperiod_011731.html"
 objectid: "upfiperiod_011731"
 article_identifier: "UPFI-TCC-PER-00162.041"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 41
 issue_total: 51
-nearby: [{"id": "upfiperiod_011728", "title": "Laserdiscs - Master of the world.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011729", "title": "Laserdiscs - Phantasm.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011730", "title": "Laserdiscs - The premature burial/tales of terror.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011731", "title": "Laserdiscs - Pulp fiction.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_011732", "title": "Laserdiscs - The revenge of Frankenstein.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011733", "title": "Laserdiscs - Timecop.", "pages": "pp. 72-74 (3 p)", "here": false}, {"id": "upfiperiod_011734", "title": "Laserdiscs - Vigilante.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011730", "title": "Laserdiscs - The premature burial/tales of terror."}
-next: {"id": "upfiperiod_011732", "title": "Laserdiscs - The revenge of Frankenstein."}
-citations: {"chicago": "Tim Lucas, “Laserdiscs - Pulp fiction,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 69–70.", "mla": "Lucas, Tim. “Laserdiscs - Pulp fiction.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 69–70.", "apa": "Lucas, T. (1996, Mar-Apr). Laserdiscs - Pulp fiction. <em>Video Watchdog</em>, <em>1</em>(32), 69–70."}
+nearby: [{"id": "upfiperiod_011728", "title": "Laserdiscs. Master of the world.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011729", "title": "Laserdiscs. Phantasm.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011730", "title": "Laserdiscs. The premature burial/tales of terror.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011731", "title": "Laserdiscs. Pulp fiction.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_011732", "title": "Laserdiscs. The revenge of Frankenstein.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011733", "title": "Laserdiscs. Timecop.", "pages": "pp. 72-74 (3 p)", "here": false}, {"id": "upfiperiod_011734", "title": "Laserdiscs. Vigilante.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011730", "title": "Laserdiscs. The premature burial/tales of terror."}
+next: {"id": "upfiperiod_011732", "title": "Laserdiscs. The revenge of Frankenstein."}
+citations: {"chicago": "Tim Lucas, “Laserdiscs. Pulp fiction,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 69–70.", "mla": "Lucas, Tim. “Laserdiscs. Pulp fiction.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 69–70.", "apa": "Lucas, T. (1996, Mar-Apr). Laserdiscs. Pulp fiction. <em>Video Watchdog</em>, <em>1</em>(32), 69–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

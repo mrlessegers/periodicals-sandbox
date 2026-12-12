@@ -26,9 +26,9 @@ issue_year: "1989"
 link_external: ""
 position: 1
 issue_total: 35
-nearby: [{"id": "upfiperiod_014068", "title": "What's New", "pages": "pp. 12-24 (13 p)", "here": true}, {"id": "upfiperiod_014069", "title": "The Bookshelf - <em>King Vidor</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014070", "title": "The Bookshelf - <em>The Magic Lantern</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014071", "title": "The Bookshelf - <em>The Ragman's Son</em>.", "pages": "p. 26 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014068", "title": "What's New", "pages": "pp. 12-24 (13 p)", "here": true}, {"id": "upfiperiod_014069", "title": "The Bookshelf. <em>King Vidor</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014070", "title": "The Bookshelf. <em>The Magic Lantern</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014071", "title": "The Bookshelf. <em>The Ragman's Son</em>.", "pages": "p. 26 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014069", "title": "The Bookshelf - <em>King Vidor</em>."}
+next: {"id": "upfiperiod_014069", "title": "The Bookshelf. <em>King Vidor</em>."}
 citations: {"chicago": "“What's New,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 12–24.", "mla": "“What's New.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, pp. 12–24.", "apa": "(1989, Jan). What's New. <em>American Cinematographer</em>, <em>70</em>(1), 12–24."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

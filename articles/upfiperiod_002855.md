@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - Ben Weatley: Confusion and Carnage."
-title_html: "Book Reviews - Ben Weatley: Confusion and Carnage."
+title: "Book Reviews. Ben Weatley: Confusion and Carnage."
+title_html: "Book Reviews. Ben Weatley: Confusion and Carnage."
 permalink: "/articles/upfiperiod_002855.html"
 objectid: "upfiperiod_002855"
 article_identifier: "UPFI-TCC-PER-00072.056"
@@ -26,10 +26,10 @@ issue_year: "2017"
 link_external: ""
 position: 56
 issue_total: 61
-nearby: [{"id": "upfiperiod_002852", "title": "Book Reviews - High Noon: The Hollywood Blacklist and the Making of an American Classic.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002853", "title": "Book Reviews - Cristi Puiu.", "pages": "pp. 75-77 (3 p)", "here": false}, {"id": "upfiperiod_002854", "title": "Book Reviews - The Boys in the Band: Flashpoints of Cinema, History, and Queer Politics.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002855", "title": "Book Reviews - Ben Weatley: Confusion and Carnage.", "pages": "pp. 78 (1 p0", "here": true}, {"id": "upfiperiod_002856", "title": "Short Takes - Almost Sunrise.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002857", "title": "Short Takes - Burden.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002858", "title": "Short Takes - Ludlow.", "pages": "p. 80 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002854", "title": "Book Reviews - The Boys in the Band: Flashpoints of Cinema, History, and Queer Politics."}
-next: {"id": "upfiperiod_002856", "title": "Short Takes - Almost Sunrise."}
-citations: {"chicago": "John Hill, “Book Reviews - Ben Weatley: Confusion and Carnage,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 78 (1 p0.", "mla": "Hill, John. “Book Reviews - Ben Weatley: Confusion and Carnage.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 78 (1 p0.", "apa": "Hill, J. (2017, Fall). Book Reviews - Ben Weatley: Confusion and Carnage. <em>Cineaste</em>, <em>42</em>(4), 78 (1 p0."}
+nearby: [{"id": "upfiperiod_002852", "title": "Book Reviews. High Noon: The Hollywood Blacklist and the Making of an American Classic.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002853", "title": "Book Reviews. Cristi Puiu.", "pages": "pp. 75-77 (3 p)", "here": false}, {"id": "upfiperiod_002854", "title": "Book Reviews. The Boys in the Band: Flashpoints of Cinema, History, and Queer Politics.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002855", "title": "Book Reviews. Ben Weatley: Confusion and Carnage.", "pages": "pp. 78 (1 p0", "here": true}, {"id": "upfiperiod_002856", "title": "Short Takes. Almost Sunrise.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002857", "title": "Short Takes. Burden.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002858", "title": "Short Takes. Ludlow.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002854", "title": "Book Reviews. The Boys in the Band: Flashpoints of Cinema, History, and Queer Politics."}
+next: {"id": "upfiperiod_002856", "title": "Short Takes. Almost Sunrise."}
+citations: {"chicago": "John Hill, “Book Reviews. Ben Weatley: Confusion and Carnage,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 78 (1 p0.", "mla": "Hill, John. “Book Reviews. Ben Weatley: Confusion and Carnage.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 78 (1 p0.", "apa": "Hill, J. (2017, Fall). Book Reviews. Ben Weatley: Confusion and Carnage. <em>Cineaste</em>, <em>42</em>(4), 78 (1 p0."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

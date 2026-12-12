@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Teenage Mutant Ninji Turtles III."
-title_html: "Video - <em>Teenage Mutant Ninji Turtles III</em>."
+title: "Video. Teenage Mutant Ninji Turtles III."
+title_html: "Video. <em>Teenage Mutant Ninji Turtles III</em>."
 permalink: "/articles/upfiperiod_004672.html"
 objectid: "upfiperiod_004672"
 article_identifier: "UPFI-TCC-PER-00089.101"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 101
 issue_total: 112
-nearby: [{"id": "upfiperiod_004669", "title": "Video - <em>Parting Glances</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004670", "title": "Video - <em>Sexual Intent</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004671", "title": "Video - <em>Sliver</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004672", "title": "Video - <em>Teenage Mutant Ninji Turtles III</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004673", "title": "Video - <em>Le Testament d'Orphee ou ne me demandez pas porquoi</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004675", "title": "Video - <em>Turkish Delight</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004671", "title": "Video - <em>Sliver</em>."}
-next: {"id": "upfiperiod_004673", "title": "Video - <em>Le Testament d'Orphee ou ne me demandez pas porquoi</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Teenage Mutant Ninji Turtles III</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Teenage Mutant Ninji Turtles III</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Teenage Mutant Ninji Turtles III. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
+nearby: [{"id": "upfiperiod_004669", "title": "Video. <em>Parting Glances</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004670", "title": "Video. <em>Sexual Intent</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004671", "title": "Video. <em>Sliver</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004672", "title": "Video. <em>Teenage Mutant Ninji Turtles III</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004673", "title": "Video. <em>Le Testament d'Orphee ou ne me demandez pas porquoi</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004675", "title": "Video. <em>Turkish Delight</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004671", "title": "Video. <em>Sliver</em>."}
+next: {"id": "upfiperiod_004673", "title": "Video. <em>Le Testament d'Orphee ou ne me demandez pas porquoi</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Teenage Mutant Ninji Turtles III</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Teenage Mutant Ninji Turtles III</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Teenage Mutant Ninji Turtles III. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Black narcissus."
-title_html: "DVDs - Black narcissus."
+title: "DVDs. Black narcissus."
+title_html: "DVDs. Black narcissus."
 permalink: "/articles/upfiperiod_011883.html"
 objectid: "upfiperiod_011883"
 article_identifier: "UPFI-TCC-PER-00166.029"
@@ -26,10 +26,10 @@ issue_year: "2008"
 link_external: ""
 position: 29
 issue_total: 31
-nearby: [{"id": "upfiperiod_011880", "title": "DVDs - I lunghi capelli della morte.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011881", "title": "DVDs - Sam's song.", "pages": "pp. 72-66* (3 p)", "here": false}, {"id": "upfiperiod_011882", "title": "DVDs - The victim.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011883", "title": "DVDs - Black narcissus.", "pages": "pp. 68-73* (2 p)", "here": true}, {"id": "upfiperiod_011884", "title": "Audio watchdog - Horror All'italiana.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011885", "title": "Biblio watchdog - Orson Welles remembered.", "pages": "pp. 76-77 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011882", "title": "DVDs - The victim."}
-next: {"id": "upfiperiod_011884", "title": "Audio watchdog - Horror All'italiana."}
-citations: {"chicago": "Rebecca Umland and Sam Umland, “DVDs - Black narcissus,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 68–73*.", "mla": "Umland, Rebecca, and Sam Umland. “DVDs - Black narcissus.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 68–73*.", "apa": "Umland, R. & Umland, S. (2008, Sept). DVDs - Black narcissus. <em>Video Watchdog</em>, <em>1</em>(143), 68–73*."}
+nearby: [{"id": "upfiperiod_011880", "title": "DVDs. I lunghi capelli della morte.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011881", "title": "DVDs. Sam's song.", "pages": "pp. 72-66* (3 p)", "here": false}, {"id": "upfiperiod_011882", "title": "DVDs. The victim.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011883", "title": "DVDs. Black narcissus.", "pages": "pp. 68-73* (2 p)", "here": true}, {"id": "upfiperiod_011884", "title": "Audio watchdog. Horror All'italiana.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011885", "title": "Biblio watchdog. Orson Welles remembered.", "pages": "pp. 76-77 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011882", "title": "DVDs. The victim."}
+next: {"id": "upfiperiod_011884", "title": "Audio watchdog. Horror All'italiana."}
+citations: {"chicago": "Rebecca Umland and Sam Umland, “DVDs. Black narcissus,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 68–73*.", "mla": "Umland, Rebecca, and Sam Umland. “DVDs. Black narcissus.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 68–73*.", "apa": "Umland, R. & Umland, S. (2008, Sept). DVDs. Black narcissus. <em>Video Watchdog</em>, <em>1</em>(143), 68–73*."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

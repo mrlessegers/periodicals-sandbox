@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - The women in cages collection."
-title_html: "Dog bytes - The women in cages collection."
+title: "Dog bytes. The women in cages collection."
+title_html: "Dog bytes. The women in cages collection."
 permalink: "/articles/upfiperiod_011952.html"
 objectid: "upfiperiod_011952"
 article_identifier: "UPFI-TCC-PER-00169.007"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 7
 issue_total: 28
-nearby: [{"id": "upfiperiod_011949", "title": "Dog bytes - The Aurora monsters: the model craze that gripped the world.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011950", "title": "Dog bytes - Cobra unknown.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011951", "title": "Dog bytes - Frankenhooker.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011952", "title": "Dog bytes - The women in cages collection.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011953", "title": "What lies behind Tim Burton's Alice in wonderland.", "pages": "pp. 12-25 (13 p)", "here": false}, {"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}, {"id": "upfiperiod_011955", "title": "DVDs - Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_011951", "title": "Dog bytes - Frankenhooker."}
+nearby: [{"id": "upfiperiod_011949", "title": "Dog bytes. The Aurora monsters: the model craze that gripped the world.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011950", "title": "Dog bytes. Cobra unknown.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011951", "title": "Dog bytes. Frankenhooker.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011952", "title": "Dog bytes. The women in cages collection.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011953", "title": "What lies behind Tim Burton's Alice in wonderland.", "pages": "pp. 12-25 (13 p)", "here": false}, {"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}, {"id": "upfiperiod_011955", "title": "DVDs. Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_011951", "title": "Dog bytes. Frankenhooker."}
 next: {"id": "upfiperiod_011953", "title": "What lies behind Tim Burton's Alice in wonderland."}
-citations: {"chicago": "John Charles, “Dog bytes - The women in cages collection,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 10–11.", "mla": "Charles, John. “Dog bytes - The women in cages collection.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 10–11.", "apa": "Charles, J. (2012, Mar-Apr). Dog bytes - The women in cages collection. <em>Video Watchdog</em>, <em>1</em>(167), 10–11."}
+citations: {"chicago": "John Charles, “Dog bytes. The women in cages collection,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 10–11.", "mla": "Charles, John. “Dog bytes. The women in cages collection.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 10–11.", "apa": "Charles, J. (2012, Mar-Apr). Dog bytes. The women in cages collection. <em>Video Watchdog</em>, <em>1</em>(167), 10–11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

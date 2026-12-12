@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Informed voices - Jack Cardiff."
-title_html: "Informed voices - Jack Cardiff."
+title: "Informed voices. Jack Cardiff."
+title_html: "Informed voices. Jack Cardiff."
 permalink: "/articles/upfiperiod_014645.html"
 objectid: "upfiperiod_014645"
 article_identifier: "UPFI-TCC-PER-00176.018"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 18
 issue_total: 41
-nearby: [{"id": "upfiperiod_014642", "title": "Informed voices - Freddie Young.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_014643", "title": "Informed voices - Oswald Morris.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_014644", "title": "Informed voices - Peter Newbrook.", "pages": "pp. 61-63 (3 p)", "here": false}, {"id": "upfiperiod_014645", "title": "Informed voices - Jack Cardiff.", "pages": "pp. 64-67 (4 p)", "here": true}, {"id": "upfiperiod_014646", "title": "Informed voices - Ronald Neame.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_014647", "title": "Film journal - 55 days with Nick Ray.", "pages": "pp. 71-79 (9 p)", "here": false}, {"id": "upfiperiod_014648", "title": "The loss of light as video projectors age - video aspect ratios.", "pages": "pp. 80-83 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014644", "title": "Informed voices - Peter Newbrook."}
-next: {"id": "upfiperiod_014646", "title": "Informed voices - Ronald Neame."}
-citations: {"chicago": "The Perfect Vision, “Informed voices - Jack Cardiff,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 64–67.", "mla": "The Perfect Vision. “Informed voices - Jack Cardiff.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 64–67.", "apa": "The Perfect Vision (1994, Spring). Informed voices - Jack Cardiff. <em>The Perfect Vision</em>, <em>6</em>(21), 64–67."}
+nearby: [{"id": "upfiperiod_014642", "title": "Informed voices. Freddie Young.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_014643", "title": "Informed voices. Oswald Morris.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_014644", "title": "Informed voices. Peter Newbrook.", "pages": "pp. 61-63 (3 p)", "here": false}, {"id": "upfiperiod_014645", "title": "Informed voices. Jack Cardiff.", "pages": "pp. 64-67 (4 p)", "here": true}, {"id": "upfiperiod_014646", "title": "Informed voices. Ronald Neame.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_014647", "title": "Film journal. 55 days with Nick Ray.", "pages": "pp. 71-79 (9 p)", "here": false}, {"id": "upfiperiod_014648", "title": "The loss of light as video projectors age - video aspect ratios.", "pages": "pp. 80-83 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014644", "title": "Informed voices. Peter Newbrook."}
+next: {"id": "upfiperiod_014646", "title": "Informed voices. Ronald Neame."}
+citations: {"chicago": "The Perfect Vision, “Informed voices. Jack Cardiff,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 64–67.", "mla": "The Perfect Vision. “Informed voices. Jack Cardiff.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 64–67.", "apa": "The Perfect Vision (1994, Spring). Informed voices. Jack Cardiff. <em>The Perfect Vision</em>, <em>6</em>(21), 64–67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Zacherley Archives (PS PRODUCTIONS)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Zacherley Archives</em> (PS PRODUCTIONS)."
+title: "The Video Eye of Dr. Cyclops. The Zacherley Archives (PS PRODUCTIONS)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Zacherley Archives</em> (PS PRODUCTIONS)."
 permalink: "/articles/upfiperiod_013602.html"
 objectid: "upfiperiod_013602"
 article_identifier: "UPFI-TCC-PER-00265.006"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 6
 issue_total: 20
-nearby: [{"id": "upfiperiod_013599", "title": "The Video Eye of Dr. Cyclops - <em>Subspecies 4: Bloodstorm</em> (FULL MOON).", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_013600", "title": "The Video Eye of Dr. Cyclops - <em>The Catcher</em> (SPECTRUM).", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_013601", "title": "The Video Eye of Dr. Cyclops - <em>The Beast of Yucca Flats</em> (ENGLEWOOD ENTERTAINMENT).", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_013602", "title": "The Video Eye of Dr. Cyclops - <em>The Zacherley Archives</em> (PS PRODUCTIONS).", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_013603", "title": "Laser & DVD Spotlight", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013604", "title": "The Legend of Hough House", "pages": "pp. 18-23, 78 (7 p)", "here": false}, {"id": "upfiperiod_013605", "title": "\"Modern Vampires\": LA Bites", "pages": "pp. 24-28 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013601", "title": "The Video Eye of Dr. Cyclops - <em>The Beast of Yucca Flats</em> (ENGLEWOOD ENTERTAINMENT)."}
+nearby: [{"id": "upfiperiod_013599", "title": "The Video Eye of Dr. Cyclops. <em>Subspecies 4: Bloodstorm</em> (FULL MOON).", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_013600", "title": "The Video Eye of Dr. Cyclops. <em>The Catcher</em> (SPECTRUM).", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_013601", "title": "The Video Eye of Dr. Cyclops. <em>The Beast of Yucca Flats</em> (ENGLEWOOD ENTERTAINMENT).", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_013602", "title": "The Video Eye of Dr. Cyclops. <em>The Zacherley Archives</em> (PS PRODUCTIONS).", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_013603", "title": "Laser & DVD Spotlight", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013604", "title": "The Legend of Hough House", "pages": "pp. 18-23, 78 (7 p)", "here": false}, {"id": "upfiperiod_013605", "title": "\"Modern Vampires\": LA Bites", "pages": "pp. 24-28 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013601", "title": "The Video Eye of Dr. Cyclops. <em>The Beast of Yucca Flats</em> (ENGLEWOOD ENTERTAINMENT)."}
 next: {"id": "upfiperiod_013603", "title": "Laser & DVD Spotlight"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Zacherley Archives</em> (PS PRODUCTIONS),” <em>Fangoria</em> no. 183 (June 1999): 15.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Zacherley Archives</em> (PS PRODUCTIONS).” <em>Fangoria</em>, no. 183, June 1999, p. 15.", "apa": "(1999, June). The Video Eye of Dr. Cyclops - The Zacherley Archives (PS PRODUCTIONS). <em>Fangoria</em>(183), 15."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Zacherley Archives</em> (PS PRODUCTIONS),” <em>Fangoria</em> no. 183 (June 1999): 15.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Zacherley Archives</em> (PS PRODUCTIONS).” <em>Fangoria</em>, no. 183, June 1999, p. 15.", "apa": "(1999, June). The Video Eye of Dr. Cyclops. The Zacherley Archives (PS PRODUCTIONS). <em>Fangoria</em>(183), 15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

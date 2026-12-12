@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "VideoGram - Hamlet (PARAMOUNT HOME VIDEO)."
-title_html: "VideoGram - <em>Hamlet</em> (PARAMOUNT HOME VIDEO)."
+title: "VideoGram. Hamlet (PARAMOUNT HOME VIDEO)."
+title_html: "VideoGram. <em>Hamlet</em> (PARAMOUNT HOME VIDEO)."
 permalink: "/articles/upfiperiod_014160.html"
 objectid: "upfiperiod_014160"
 article_identifier: "UPFI-TCC-PER-00298.041"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 41
 issue_total: 48
-nearby: [{"id": "upfiperiod_014157", "title": "VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014158", "title": "VideoGram - <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014160", "title": "VideoGram - <em>Hamlet</em> (PARAMOUNT HOME VIDEO).", "pages": "p. 115 (1 p)", "here": true}, {"id": "upfiperiod_014161", "title": "VideoGram - <em>Shadow of a Doubt</em> (MCA HOME VIDEO).", "pages": "pp. 115-116 (2 p)", "here": false}, {"id": "upfiperiod_014162", "title": "VideoGram - <em>Light Years</em> (VIDMARK ENTERTAINMENT).", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_014163", "title": "VideoGram - <em>An Evening With Bobcat Goldthwait</em> (VESTRON VIDEO).", "pages": "p. 116 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014159", "title": "VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO)."}
-next: {"id": "upfiperiod_014161", "title": "VideoGram - <em>Shadow of a Doubt</em> (MCA HOME VIDEO)."}
-citations: {"chicago": "Mike Maginot, “VideoGram - <em>Hamlet</em> (PARAMOUNT HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 115.", "mla": "Maginot, Mike. “VideoGram - <em>Hamlet</em> (PARAMOUNT HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 115.", "apa": "Maginot, M. (1988, Oct). VideoGram - Hamlet (PARAMOUNT HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 115."}
+nearby: [{"id": "upfiperiod_014157", "title": "VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014158", "title": "VideoGram. <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014160", "title": "VideoGram. <em>Hamlet</em> (PARAMOUNT HOME VIDEO).", "pages": "p. 115 (1 p)", "here": true}, {"id": "upfiperiod_014161", "title": "VideoGram. <em>Shadow of a Doubt</em> (MCA HOME VIDEO).", "pages": "pp. 115-116 (2 p)", "here": false}, {"id": "upfiperiod_014162", "title": "VideoGram. <em>Light Years</em> (VIDMARK ENTERTAINMENT).", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_014163", "title": "VideoGram. <em>An Evening With Bobcat Goldthwait</em> (VESTRON VIDEO).", "pages": "p. 116 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014159", "title": "VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO)."}
+next: {"id": "upfiperiod_014161", "title": "VideoGram. <em>Shadow of a Doubt</em> (MCA HOME VIDEO)."}
+citations: {"chicago": "Mike Maginot, “VideoGram. <em>Hamlet</em> (PARAMOUNT HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 115.", "mla": "Maginot, Mike. “VideoGram. <em>Hamlet</em> (PARAMOUNT HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 115.", "apa": "Maginot, M. (1988, Oct). VideoGram. Hamlet (PARAMOUNT HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 115."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

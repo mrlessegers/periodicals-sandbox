@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Nothing But the Best."
-title_html: "Video - <em>Nothing But the Best</em>."
+title: "Video. Nothing But the Best."
+title_html: "Video. <em>Nothing But the Best</em>."
 permalink: "/articles/upfiperiod_006382.html"
 objectid: "upfiperiod_006382"
 article_identifier: "UPFI-TCC-PER-00104.153"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 153
 issue_total: 162
-nearby: [{"id": "upfiperiod_006379", "title": "Video - <em>The Millionairess</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006380", "title": "Video - <em>Nell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006381", "title": "Video - <em>Nightwatch</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006382", "title": "Video - <em>Nothing But the Best</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_006383", "title": "Video - <em>Priest</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006384", "title": "Video - <em>Shanghai Triad</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006385", "title": "Video - <em>The Silences of the Palace (Les Silences du Palais/Saint el qusur)</em>.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006381", "title": "Video - <em>Nightwatch</em>."}
-next: {"id": "upfiperiod_006383", "title": "Video - <em>Priest</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Nothing But the Best</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Nothing But the Best</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 71.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Nothing But the Best. <em>Sight and Sound</em>, <em>6</em>(5), 71."}
+nearby: [{"id": "upfiperiod_006379", "title": "Video. <em>The Millionairess</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006380", "title": "Video. <em>Nell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006381", "title": "Video. <em>Nightwatch</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006382", "title": "Video. <em>Nothing But the Best</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_006383", "title": "Video. <em>Priest</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006384", "title": "Video. <em>Shanghai Triad</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006385", "title": "Video. <em>The Silences of the Palace (Les Silences du Palais/Saint el qusur)</em>.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006381", "title": "Video. <em>Nightwatch</em>."}
+next: {"id": "upfiperiod_006383", "title": "Video. <em>Priest</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Nothing But the Best</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Nothing But the Best</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 71.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. Nothing But the Best. <em>Sight and Sound</em>, <em>6</em>(5), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

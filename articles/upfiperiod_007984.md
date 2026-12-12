@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Conspiracy theory."
-title_html: "Video - Conspiracy theory."
+title: "Video. Conspiracy theory."
+title_html: "Video. Conspiracy theory."
 permalink: "/articles/upfiperiod_007984.html"
 objectid: "upfiperiod_007984"
 article_identifier: "UPFI-TCC-PER-00119.050"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 50
 issue_total: 97
-nearby: [{"id": "upfiperiod_007981", "title": "Video - Albino alligator.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007982", "title": "Video - Bean.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007983", "title": "Video - The chamber.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007984", "title": "Video - Conspiracy theory.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007985", "title": "Video - Contact.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007986", "title": "Video - 8 heads in a duffel bag.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007987", "title": "Video - Event horizon.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007983", "title": "Video - The chamber."}
-next: {"id": "upfiperiod_007985", "title": "Video - Contact."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Conspiracy theory,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Conspiracy theory.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Conspiracy theory. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
+nearby: [{"id": "upfiperiod_007981", "title": "Video. Albino alligator.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007982", "title": "Video. Bean.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007983", "title": "Video. The chamber.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007984", "title": "Video. Conspiracy theory.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007985", "title": "Video. Contact.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007986", "title": "Video. 8 heads in a duffel bag.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007987", "title": "Video. Event horizon.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007983", "title": "Video. The chamber."}
+next: {"id": "upfiperiod_007985", "title": "Video. Contact."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Conspiracy theory,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Conspiracy theory.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Conspiracy theory. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Retail - The Bait (L'Appat)."
-title_html: "Retail - <em>The Bait (L'Appat)</em>."
+title: "Retail. The Bait (L'Appat)."
+title_html: "Retail. <em>The Bait (L'Appat)</em>."
 permalink: "/articles/upfiperiod_006185.html"
 objectid: "upfiperiod_006185"
 article_identifier: "UPFI-TCC-PER-00103.060"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 60
 issue_total: 103
-nearby: [{"id": "upfiperiod_006182", "title": "Retail - <em>Airheads</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006183", "title": "Retail - <em>Bad Girls</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006184", "title": "Private View - The human heart.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006185", "title": "Retail - <em>The Bait (L'Appat)</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006186", "title": "Retail - <em>Camilla</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006187", "title": "Retail - <em>Cops & Robbersons</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006188", "title": "Retail - <em>Death Machine</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006184", "title": "Private View - The human heart."}
-next: {"id": "upfiperiod_006186", "title": "Retail - <em>Camilla</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail - <em>The Bait (L'Appat)</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail - <em>The Bait (L'Appat)</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 59.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail - The Bait (L'Appat). <em>Sight and Sound</em>, <em>6</em>(3), 59."}
+nearby: [{"id": "upfiperiod_006182", "title": "Retail. <em>Airheads</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006183", "title": "Retail. <em>Bad Girls</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006184", "title": "Private View. The human heart.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006185", "title": "Retail. <em>The Bait (L'Appat)</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006186", "title": "Retail. <em>Camilla</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006187", "title": "Retail. <em>Cops & Robbersons</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006188", "title": "Retail. <em>Death Machine</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006184", "title": "Private View. The human heart."}
+next: {"id": "upfiperiod_006186", "title": "Retail. <em>Camilla</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail. <em>The Bait (L'Appat)</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail. <em>The Bait (L'Appat)</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 59.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail. The Bait (L'Appat). <em>Sight and Sound</em>, <em>6</em>(3), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial notes - About town."
-title_html: "Editorial notes - About town."
+title: "Editorial notes. About town."
+title_html: "Editorial notes. About town."
 permalink: "/articles/upfiperiod_014508.html"
 objectid: "upfiperiod_014508"
 article_identifier: "UPFI-TCC-PER-00173.002"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 2
 issue_total: 31
-nearby: [{"id": "upfiperiod_014507", "title": "Editorial notes - Cinema redux.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014508", "title": "Editorial notes - About town.", "pages": "pp. 6-8 (3 p)", "here": true}, {"id": "upfiperiod_014509", "title": "In memorial: Ron Haver.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_014510", "title": "The future of NTSC: an interview with Yves Faroudja.", "pages": "pp. 26-43 (18 p)", "here": false}, {"id": "upfiperiod_014511", "title": "Creating secondary audio tracks on laserdisc.", "pages": "pp. 44-56 (13 p)", "here": false}]
-prev: {"id": "upfiperiod_014507", "title": "Editorial notes - Cinema redux."}
+nearby: [{"id": "upfiperiod_014507", "title": "Editorial notes. Cinema redux.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_014508", "title": "Editorial notes. About town.", "pages": "pp. 6-8 (3 p)", "here": true}, {"id": "upfiperiod_014509", "title": "In memorial: Ron Haver.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_014510", "title": "The future of NTSC: an interview with Yves Faroudja.", "pages": "pp. 26-43 (18 p)", "here": false}, {"id": "upfiperiod_014511", "title": "Creating secondary audio tracks on laserdisc.", "pages": "pp. 44-56 (13 p)", "here": false}]
+prev: {"id": "upfiperiod_014507", "title": "Editorial notes. Cinema redux."}
 next: {"id": "upfiperiod_014509", "title": "In memorial: Ron Haver."}
-citations: {"chicago": "“Editorial notes - About town,” <em>The Perfect Vision</em> 5, no. 18 (Summer 1993): 6–8.", "mla": "“Editorial notes - About town.” <em>The Perfect Vision</em>, vol. 5, no. 18, Summer 1993, pp. 6–8.", "apa": "(1993, Summer). Editorial notes - About town. <em>The Perfect Vision</em>, <em>5</em>(18), 6–8."}
+citations: {"chicago": "“Editorial notes. About town,” <em>The Perfect Vision</em> 5, no. 18 (Summer 1993): 6–8.", "mla": "“Editorial notes. About town.” <em>The Perfect Vision</em>, vol. 5, no. 18, Summer 1993, pp. 6–8.", "apa": "(1993, Summer). Editorial notes. About town. <em>The Perfect Vision</em>, <em>5</em>(18), 6–8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

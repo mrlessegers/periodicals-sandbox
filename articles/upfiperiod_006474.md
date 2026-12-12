@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Santa Clause."
-title_html: "Video - <em>The Santa Clause</em>."
+title: "Video. The Santa Clause."
+title_html: "Video. <em>The Santa Clause</em>."
 permalink: "/articles/upfiperiod_006474.html"
 objectid: "upfiperiod_006474"
 article_identifier: "UPFI-TCC-PER-00105.082"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 82
 issue_total: 90
-nearby: [{"id": "upfiperiod_006471", "title": "Video - <em>Nelly and Mr. Arnaud (Nelly & Monsieur Arnaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006472", "title": "Video - <em>Rocketship Xm</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006473", "title": "Video - <em>The Rutles (All You Need is Cash)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006474", "title": "Video - <em>The Santa Clause</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006475", "title": "Video - <em>The Strangers of Bombay</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006476", "title": "Video - <em>Thirteen Ghosts</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006477", "title": "Video - <em>To Die For</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006473", "title": "Video - <em>The Rutles (All You Need is Cash)</em>."}
-next: {"id": "upfiperiod_006475", "title": "Video - <em>The Strangers of Bombay</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Santa Clause</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Santa Clause</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - The Santa Clause. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
+nearby: [{"id": "upfiperiod_006471", "title": "Video. <em>Nelly and Mr. Arnaud (Nelly & Monsieur Arnaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006472", "title": "Video. <em>Rocketship Xm</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006473", "title": "Video. <em>The Rutles (All You Need is Cash)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006474", "title": "Video. <em>The Santa Clause</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006475", "title": "Video. <em>The Strangers of Bombay</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006476", "title": "Video. <em>Thirteen Ghosts</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006477", "title": "Video. <em>To Die For</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006473", "title": "Video. <em>The Rutles (All You Need is Cash)</em>."}
+next: {"id": "upfiperiod_006475", "title": "Video. <em>The Strangers of Bombay</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Santa Clause</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Santa Clause</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. The Santa Clause. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

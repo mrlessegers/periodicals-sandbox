@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Batman & Robin."
-title_html: "Video - Batman & Robin."
+title: "Video. Batman & Robin."
+title_html: "Video. Batman & Robin."
 permalink: "/articles/upfiperiod_007658.html"
 objectid: "upfiperiod_007658"
 article_identifier: "UPFI-TCC-PER-00116.071"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 71
 issue_total: 96
-nearby: [{"id": "upfiperiod_007655", "title": "Video - Ratchet.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007656", "title": "Video - Ai no borel/ empire of passion.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007657", "title": "Video - Android.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007658", "title": "Video - Batman & Robin.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007659", "title": "Video - Beavis and butt-head do America.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007660", "title": "Video - Brassed off.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007661", "title": "Video - Carousel.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007657", "title": "Video - Android."}
-next: {"id": "upfiperiod_007659", "title": "Video - Beavis and butt-head do America."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Batman & Robin,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Batman & Robin.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - Batman & Robin. <em>Sight and Sound</em>, <em>8</em>(1), 61."}
+nearby: [{"id": "upfiperiod_007655", "title": "Video. Ratchet.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007656", "title": "Video. Ai no borel/ empire of passion.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007657", "title": "Video. Android.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007658", "title": "Video. Batman & Robin.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007659", "title": "Video. Beavis and butt-head do America.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007660", "title": "Video. Brassed off.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007661", "title": "Video. Carousel.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007657", "title": "Video. Android."}
+next: {"id": "upfiperiod_007659", "title": "Video. Beavis and butt-head do America."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Batman & Robin,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Batman & Robin.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. Batman & Robin. <em>Sight and Sound</em>, <em>8</em>(1), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

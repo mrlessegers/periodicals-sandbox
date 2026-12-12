@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Istanbul."
-title_html: "Festivals - Istanbul."
+title: "Festivals. Istanbul."
+title_html: "Festivals. Istanbul."
 permalink: "/articles/upfiperiod_001909.html"
 objectid: "upfiperiod_001909"
 article_identifier: "UPFI-TCC-PER-00044.018"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 18
 issue_total: 28
-nearby: [{"id": "upfiperiod_001906", "title": "Festivals - Cannes.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_001907", "title": "Festivals - Copenhagen.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_001908", "title": "Festivals - Hong Kong.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_001909", "title": "Festivals - Istanbul.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_001910", "title": "Festivals - La Rochelle.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001911", "title": "Festivals - Munich.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001912", "title": "Festivals - Singapore.", "pages": "pp. 57-58 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001908", "title": "Festivals - Hong Kong."}
-next: {"id": "upfiperiod_001910", "title": "Festivals - La Rochelle."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Istanbul,” <em>Cinemaya: The Asian Film Quarterly</em> 33, no. 1 (Summer 1996): 54–55.", "mla": "Vasudev, Aruna. “Festivals - Istanbul.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 33, no. 1, Summer 1996, pp. 54–55.", "apa": "Vasudev, A. (1996, Summer). Festivals - Istanbul. <em>Cinemaya: The Asian Film Quarterly</em>, <em>33</em>(1), 54–55."}
+nearby: [{"id": "upfiperiod_001906", "title": "Festivals. Cannes.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_001907", "title": "Festivals. Copenhagen.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_001908", "title": "Festivals. Hong Kong.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_001909", "title": "Festivals. Istanbul.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_001910", "title": "Festivals. La Rochelle.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001911", "title": "Festivals. Munich.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001912", "title": "Festivals. Singapore.", "pages": "pp. 57-58 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001908", "title": "Festivals. Hong Kong."}
+next: {"id": "upfiperiod_001910", "title": "Festivals. La Rochelle."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Istanbul,” <em>Cinemaya: The Asian Film Quarterly</em> 33, no. 1 (Summer 1996): 54–55.", "mla": "Vasudev, Aruna. “Festivals. Istanbul.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 33, no. 1, Summer 1996, pp. 54–55.", "apa": "Vasudev, A. (1996, Summer). Festivals. Istanbul. <em>Cinemaya: The Asian Film Quarterly</em>, <em>33</em>(1), 54–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

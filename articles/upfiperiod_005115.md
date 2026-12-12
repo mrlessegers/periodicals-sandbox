@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Slaughter of the Innocents."
-title_html: "Video - <em>Slaughter of the Innocents</em>."
+title: "Video. Slaughter of the Innocents."
+title_html: "Video. <em>Slaughter of the Innocents</em>."
 permalink: "/articles/upfiperiod_005115.html"
 objectid: "upfiperiod_005115"
 article_identifier: "UPFI-TCC-PER-00093.093"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 93
 issue_total: 109
-nearby: [{"id": "upfiperiod_005112", "title": "Video - <em>Romper Stomper</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005113", "title": "Video - <em>La scorta</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005114", "title": "Video - <em>The Secret Adventurers of Tom Thumb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005115", "title": "Video - <em>Slaughter of the Innocents</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005116", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005117", "title": "Video - <em>Snow White and the Seven Drawfs</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005118", "title": "Video - <em>Soft Top, Hard Shoulder</em>.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_005114", "title": "Video - <em>The Secret Adventurers of Tom Thumb</em>."}
+nearby: [{"id": "upfiperiod_005112", "title": "Video. <em>Romper Stomper</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005113", "title": "Video. <em>La scorta</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005114", "title": "Video. <em>The Secret Adventurers of Tom Thumb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005115", "title": "Video. <em>Slaughter of the Innocents</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005116", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005117", "title": "Video. <em>Snow White and the Seven Drawfs</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005118", "title": "Video. <em>Soft Top, Hard Shoulder</em>.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_005114", "title": "Video. <em>The Secret Adventurers of Tom Thumb</em>."}
 next: {"id": "upfiperiod_005116", "title": "Endnotes."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Slaughter of the Innocents</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Slaughter of the Innocents</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Slaughter of the Innocents. <em>Sight and Sound</em>, <em>4</em>(12), 62."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Slaughter of the Innocents</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Slaughter of the Innocents</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Slaughter of the Innocents. <em>Sight and Sound</em>, <em>4</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

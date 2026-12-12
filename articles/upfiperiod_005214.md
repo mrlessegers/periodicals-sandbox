@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Oliver Twist."
-title_html: "Video - Oliver Twist."
+title: "Video. Oliver Twist."
+title_html: "Video. Oliver Twist."
 permalink: "/articles/upfiperiod_005214.html"
 objectid: "upfiperiod_005214"
 article_identifier: "UPFI-TCC-PER-00094.082"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 82
 issue_total: 93
-nearby: [{"id": "upfiperiod_005211", "title": "Video - Ma Saison Preferee.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005212", "title": "Video - The Meteor Man .", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005213", "title": "Video -  Mother's Boys.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005214", "title": "Video - Oliver Twist.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005215", "title": "Video - Passion Fish.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005216", "title": "Video - Rising Sun.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005217", "title": "Video - The Roller Blade Seven.", "pages": "p. 69 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005211", "title": "Video. Ma Saison Preferee.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005212", "title": "Video. The Meteor Man .", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005213", "title": "Video -  Mother's Boys.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005214", "title": "Video. Oliver Twist.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005215", "title": "Video. Passion Fish.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005216", "title": "Video. Rising Sun.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005217", "title": "Video. The Roller Blade Seven.", "pages": "p. 69 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_005213", "title": "Video -  Mother's Boys."}
-next: {"id": "upfiperiod_005215", "title": "Video - Passion Fish."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Oliver Twist,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video - Oliver Twist.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Oliver Twist. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
+next: {"id": "upfiperiod_005215", "title": "Video. Passion Fish."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Oliver Twist,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video. Oliver Twist.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Oliver Twist. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

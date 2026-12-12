@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Roselyne and the Lions (Roselyne et les lions)."
-title_html: "Video - <em>Roselyne and the Lions (Roselyne et les lions)</em>."
+title: "Video. Roselyne and the Lions (Roselyne et les lions)."
+title_html: "Video. <em>Roselyne and the Lions (Roselyne et les lions)</em>."
 permalink: "/articles/upfiperiod_004893.html"
 objectid: "upfiperiod_004893"
 article_identifier: "UPFI-TCC-PER-00091.096"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 96
 issue_total: 111
-nearby: [{"id": "upfiperiod_004890", "title": "Video - <em>The Odd Angry Shot</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004891", "title": "Video - <em>The Philadephia Experiment 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004892", "title": "Video - <em>Return of the Evil Dead (El ataque de los muertos sin ojos)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004893", "title": "Video - <em>Roselyne and the Lions (Roselyne et les lions)</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004894", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004895", "title": "Video - <em>The Secret Garden</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004896", "title": "Video - <em>The Terence Davies Trilogy: Children/Madonna and Child/Death and Transfiguration</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004892", "title": "Video - <em>Return of the Evil Dead (El ataque de los muertos sin ojos)</em>."}
+nearby: [{"id": "upfiperiod_004890", "title": "Video. <em>The Odd Angry Shot</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004891", "title": "Video. <em>The Philadephia Experiment 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004892", "title": "Video. <em>Return of the Evil Dead (El ataque de los muertos sin ojos)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004893", "title": "Video. <em>Roselyne and the Lions (Roselyne et les lions)</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004894", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004895", "title": "Video. <em>The Secret Garden</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004896", "title": "Video. <em>The Terence Davies Trilogy: Children/Madonna and Child/Death and Transfiguration</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004892", "title": "Video. <em>Return of the Evil Dead (El ataque de los muertos sin ojos)</em>."}
 next: {"id": "upfiperiod_004894", "title": "Wind Up."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Roselyne and the Lions (Roselyne et les lions)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Roselyne and the Lions (Roselyne et les lions)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Roselyne and the Lions (Roselyne et les lions). <em>Sight and Sound</em>, <em>4</em>(9), 60."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Roselyne and the Lions (Roselyne et les lions)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Roselyne and the Lions (Roselyne et les lions)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Roselyne and the Lions (Roselyne et les lions). <em>Sight and Sound</em>, <em>4</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Change of Habit."
-title_html: "Video - <em>Change of Habit</em>."
+title: "Video. Change of Habit."
+title_html: "Video. <em>Change of Habit</em>."
 permalink: "/articles/upfiperiod_003289.html"
 objectid: "upfiperiod_003289"
 article_identifier: "UPFI-TCC-PER-00078.139"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 139
 issue_total: 145
-nearby: [{"id": "upfiperiod_003286", "title": "Video - <em>South Pacific</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003287", "title": "Video - <em>Any Time Any Play</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003288", "title": "Video - <em>The Bad Sleep Well (Warui Yatsu Hodo Yoku Nemeru)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003289", "title": "Video - <em>Change of Habit</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003290", "title": "Video - <em>Dominion Tank Police: Acts 1 &2</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003291", "title": "Video - <em>Duel of Hearts</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003292", "title": "Video - <em>A Ghost in Monte Carlo</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003288", "title": "Video - <em>The Bad Sleep Well (Warui Yatsu Hodo Yoku Nemeru)</em>."}
-next: {"id": "upfiperiod_003290", "title": "Video - <em>Dominion Tank Police: Acts 1 &2</em>."}
-citations: {"chicago": "William Green, “Video - <em>Change of Habit</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video - <em>Change of Habit</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video - Change of Habit. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
+nearby: [{"id": "upfiperiod_003286", "title": "Video. <em>South Pacific</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003287", "title": "Video. <em>Any Time Any Play</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003288", "title": "Video. <em>The Bad Sleep Well (Warui Yatsu Hodo Yoku Nemeru)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003289", "title": "Video. <em>Change of Habit</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003290", "title": "Video. <em>Dominion Tank Police: Acts 1 &2</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003291", "title": "Video. <em>Duel of Hearts</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003292", "title": "Video. <em>A Ghost in Monte Carlo</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003288", "title": "Video. <em>The Bad Sleep Well (Warui Yatsu Hodo Yoku Nemeru)</em>."}
+next: {"id": "upfiperiod_003290", "title": "Video. <em>Dominion Tank Police: Acts 1 &2</em>."}
+citations: {"chicago": "William Green, “Video. <em>Change of Habit</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video. <em>Change of Habit</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video. Change of Habit. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

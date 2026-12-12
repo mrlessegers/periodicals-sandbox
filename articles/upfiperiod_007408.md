@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The A-Z of horror films."
-title_html: "Books - The A-Z of horror films."
+title: "Books. The A-Z of horror films."
+title_html: "Books. The A-Z of horror films."
 permalink: "/articles/upfiperiod_007408.html"
 objectid: "upfiperiod_007408"
 article_identifier: "UPFI-TCC-PER-00114.045"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 45
 issue_total: 134
-nearby: [{"id": "upfiperiod_007405", "title": "Books - The Sharon Stone story; uncaged: the biography of Nicolas Cage.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007406", "title": "Books - Stanley Kubrick: a biogaphy.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007407", "title": "Books - Hurrell's Hollywood portraits.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007408", "title": "Books - The A-Z of horror films.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007409", "title": "Books - Acting in film: an actor's take on movie making.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007410", "title": "Books - The bent lens: a world guide to gay & lesbian film.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007411", "title": "Books - Hong Kong babylon: an insider's guide tot he cinema of the East.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007407", "title": "Books - Hurrell's Hollywood portraits."}
-next: {"id": "upfiperiod_007409", "title": "Books - Acting in film: an actor's take on movie making."}
-citations: {"chicago": "Peter Matthews, “Books - The A-Z of horror films,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 33.", "mla": "Matthews, Peter. “Books - The A-Z of horror films.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 33.", "apa": "Matthews, P. (1997, Nov). Books - The A-Z of horror films. <em>Sight and Sound</em>, <em>7</em>(11), 33."}
+nearby: [{"id": "upfiperiod_007405", "title": "Books. The Sharon Stone story; uncaged: the biography of Nicolas Cage.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007406", "title": "Books. Stanley Kubrick: a biogaphy.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007407", "title": "Books. Hurrell's Hollywood portraits.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007408", "title": "Books. The A-Z of horror films.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007409", "title": "Books. Acting in film: an actor's take on movie making.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007410", "title": "Books. The bent lens: a world guide to gay & lesbian film.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007411", "title": "Books. Hong Kong babylon: an insider's guide tot he cinema of the East.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007407", "title": "Books. Hurrell's Hollywood portraits."}
+next: {"id": "upfiperiod_007409", "title": "Books. Acting in film: an actor's take on movie making."}
+citations: {"chicago": "Peter Matthews, “Books. The A-Z of horror films,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 33.", "mla": "Matthews, Peter. “Books. The A-Z of horror films.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 33.", "apa": "Matthews, P. (1997, Nov). Books. The A-Z of horror films. <em>Sight and Sound</em>, <em>7</em>(11), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

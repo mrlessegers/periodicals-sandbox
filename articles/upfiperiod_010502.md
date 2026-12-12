@@ -26,8 +26,8 @@ issue_year: "2014"
 link_external: ""
 position: 46
 issue_total: 71
-nearby: [{"id": "upfiperiod_010499", "title": "Short takes - The missing picture.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010500", "title": "Short takes - Under the skin.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010501", "title": "Short takes - Le week-end.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010502", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010503", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010504", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010505", "title": "Top 20 blu-ray.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010501", "title": "Short takes - Le week-end."}
+nearby: [{"id": "upfiperiod_010499", "title": "Short takes. The missing picture.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010500", "title": "Short takes. Under the skin.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010501", "title": "Short takes. Le week-end.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010502", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010503", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010504", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010505", "title": "Top 20 blu-ray.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010501", "title": "Short takes. Le week-end."}
 next: {"id": "upfiperiod_010503", "title": "Recommended."}
 citations: {"chicago": "“Top 10,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 74.", "mla": "“Top 10.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 74.", "apa": "(2014, Mar-Apr). Top 10. <em>Film Comment</em>, <em>50</em>(3), 74."}
 location: "Teddy Co Periodical Collection Section"

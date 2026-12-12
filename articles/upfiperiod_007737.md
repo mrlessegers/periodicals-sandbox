@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Television - Ginger spices BSkyB."
-title_html: "Television - Ginger spices BSkyB."
+title: "Television. Ginger spices BSkyB."
+title_html: "Television. Ginger spices BSkyB."
 permalink: "/articles/upfiperiod_007737.html"
 objectid: "upfiperiod_007737"
 article_identifier: "UPFI-TCC-PER-00117.053"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 53
 issue_total: 129
-nearby: [{"id": "upfiperiod_007734", "title": "Television - Money no object.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007735", "title": "Television - Four looks to itself.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007736", "title": "Television - More television everywhere.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007737", "title": "Television - Ginger spices BSkyB.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_007738", "title": "Television - Controlling Mr Blobby.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007739", "title": "Voyeurs from hell.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007740", "title": "Reviews - Business as useual - in the company of men.", "pages": "pp. 35-36 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007736", "title": "Television - More television everywhere."}
-next: {"id": "upfiperiod_007738", "title": "Television - Controlling Mr Blobby."}
-citations: {"chicago": "Ray Cathode, “Television - Ginger spices BSkyB,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 34.", "mla": "Cathode, Ray. “Television - Ginger spices BSkyB.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 34.", "apa": "Cathode, R. (1998, Feb). Television - Ginger spices BSkyB. <em>Sight and Sound</em>, <em>8</em>(2), 34."}
+nearby: [{"id": "upfiperiod_007734", "title": "Television. Money no object.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007735", "title": "Television. Four looks to itself.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007736", "title": "Television. More television everywhere.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007737", "title": "Television. Ginger spices BSkyB.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_007738", "title": "Television. Controlling Mr Blobby.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007739", "title": "Voyeurs from hell.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007740", "title": "Reviews. Business as useual - in the company of men.", "pages": "pp. 35-36 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007736", "title": "Television. More television everywhere."}
+next: {"id": "upfiperiod_007738", "title": "Television. Controlling Mr Blobby."}
+citations: {"chicago": "Ray Cathode, “Television. Ginger spices BSkyB,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 34.", "mla": "Cathode, Ray. “Television. Ginger spices BSkyB.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 34.", "apa": "Cathode, R. (1998, Feb). Television. Ginger spices BSkyB. <em>Sight and Sound</em>, <em>8</em>(2), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

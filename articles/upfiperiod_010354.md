@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In brief - The orientation of futrue cinema: technology, aesthetics, spectacle."
-title_html: "In brief - The orientation of futrue cinema: technology, aesthetics, spectacle."
+title: "In brief. The orientation of futrue cinema: technology, aesthetics, spectacle."
+title_html: "In brief. The orientation of futrue cinema: technology, aesthetics, spectacle."
 permalink: "/articles/upfiperiod_010354.html"
 objectid: "upfiperiod_010354"
 article_identifier: "UPFI-TCC-PER-00153.066"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 66
 issue_total: 67
-nearby: [{"id": "upfiperiod_010351", "title": "Readings  Like a hurricane: William Friedkin's candid memoir goes easy on the new Hollywood mythmaking.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010352", "title": "In brief - Streaming: movies, media, and instant access.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010353", "title": "In brief - Late Godard and the possibilities of cinema.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010354", "title": "In brief - The orientation of futrue cinema: technology, aesthetics, spectacle.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010355", "title": "Closing shots - The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010353", "title": "In brief - Late Godard and the possibilities of cinema."}
-next: {"id": "upfiperiod_010355", "title": "Closing shots - The Film Society of Lincoln Center special events."}
-citations: {"chicago": "Holly Willis, “In brief - The orientation of futrue cinema: technology, aesthetics, spectacle,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 79.", "mla": "Willis, Holly. “In brief - The orientation of futrue cinema: technology, aesthetics, spectacle.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 79.", "apa": "Willis, H. (2013, Mar-Apr). In brief - The orientation of futrue cinema: technology, aesthetics, spectacle. <em>Film Comment</em>, <em>49</em>(2), 79."}
+nearby: [{"id": "upfiperiod_010351", "title": "Readings  Like a hurricane: William Friedkin's candid memoir goes easy on the new Hollywood mythmaking.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010352", "title": "In brief. Streaming: movies, media, and instant access.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010353", "title": "In brief. Late Godard and the possibilities of cinema.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010354", "title": "In brief. The orientation of futrue cinema: technology, aesthetics, spectacle.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010355", "title": "Closing shots. The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010353", "title": "In brief. Late Godard and the possibilities of cinema."}
+next: {"id": "upfiperiod_010355", "title": "Closing shots. The Film Society of Lincoln Center special events."}
+citations: {"chicago": "Holly Willis, “In brief. The orientation of futrue cinema: technology, aesthetics, spectacle,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 79.", "mla": "Willis, Holly. “In brief. The orientation of futrue cinema: technology, aesthetics, spectacle.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 79.", "apa": "Willis, H. (2013, Mar-Apr). In brief. The orientation of futrue cinema: technology, aesthetics, spectacle. <em>Film Comment</em>, <em>49</em>(2), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

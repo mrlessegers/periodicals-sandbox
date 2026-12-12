@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Personal bests - Geoffrey O'Brien."
-title_html: "Personal bests - Geoffrey O'Brien."
+title: "Personal bests. Geoffrey O'Brien."
+title_html: "Personal bests. Geoffrey O'Brien."
 permalink: "/articles/upfiperiod_010906.html"
 objectid: "upfiperiod_010906"
 article_identifier: "UPFI-TCC-PER-00160.055"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 55
 issue_total: 132
-nearby: [{"id": "upfiperiod_010903", "title": "Personal bests - Wesley Morris.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010904", "title": "Personal bests - Max Nelson.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010905", "title": "Personal bests - Chris Norris.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010906", "title": "Personal bests - Geoffrey O'Brien.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_010907", "title": "Personal bests - Matias Pineiro.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010908", "title": "Personal bests - Nick Pinkerton.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010909", "title": "Personal bests - Tony Rayns.", "pages": "p. 42 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010905", "title": "Personal bests - Chris Norris."}
-next: {"id": "upfiperiod_010907", "title": "Personal bests - Matias Pineiro."}
-citations: {"chicago": "Geoffrey O'Brien, “Personal bests - Geoffrey O'Brien,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 42.", "mla": "O'Brien, Geoffrey. “Personal bests - Geoffrey O'Brien.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 42.", "apa": "O'Brien, G. (2016, Jan-Feb). Personal bests - Geoffrey O'Brien. <em>Film Comment</em>, <em>52</em>(1), 42."}
+nearby: [{"id": "upfiperiod_010903", "title": "Personal bests. Wesley Morris.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010904", "title": "Personal bests. Max Nelson.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010905", "title": "Personal bests. Chris Norris.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010906", "title": "Personal bests. Geoffrey O'Brien.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_010907", "title": "Personal bests. Matias Pineiro.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010908", "title": "Personal bests. Nick Pinkerton.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010909", "title": "Personal bests. Tony Rayns.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010905", "title": "Personal bests. Chris Norris."}
+next: {"id": "upfiperiod_010907", "title": "Personal bests. Matias Pineiro."}
+citations: {"chicago": "Geoffrey O'Brien, “Personal bests. Geoffrey O'Brien,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 42.", "mla": "O'Brien, Geoffrey. “Personal bests. Geoffrey O'Brien.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 42.", "apa": "O'Brien, G. (2016, Jan-Feb). Personal bests. Geoffrey O'Brien. <em>Film Comment</em>, <em>52</em>(1), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

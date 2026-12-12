@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Super 8 1/2."
-title_html: "Video - Super 8 1/2."
+title: "Video. Super 8 1/2."
+title_html: "Video. Super 8 1/2."
 permalink: "/articles/upfiperiod_006955.html"
 objectid: "upfiperiod_006955"
 article_identifier: "UPFI-TCC-PER-00109.095"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 95
 issue_total: 100
-nearby: [{"id": "upfiperiod_006952", "title": "Video - Smoke.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006953", "title": "Video - Spy hard.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006954", "title": "Video - Stand-in.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006955", "title": "Video - Super 8 1/2.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006956", "title": "Video - Things to do in Denver when you're dead.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006957", "title": "Video - Two deaths.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006958", "title": "Video - A boy's life: Dottie gets spanked/ a friend of Dorothy/ Trevor.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006954", "title": "Video - Stand-in."}
-next: {"id": "upfiperiod_006956", "title": "Video - Things to do in Denver when you're dead."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Super 8 1/2,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Super 8 1/2.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - Super 8 1/2. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
+nearby: [{"id": "upfiperiod_006952", "title": "Video. Smoke.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006953", "title": "Video. Spy hard.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006954", "title": "Video. Stand-in.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006955", "title": "Video. Super 8 1/2.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006956", "title": "Video. Things to do in Denver when you're dead.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006957", "title": "Video. Two deaths.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006958", "title": "Video. A boy's life: Dottie gets spanked/ a friend of Dorothy/ Trevor.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006954", "title": "Video. Stand-in."}
+next: {"id": "upfiperiod_006956", "title": "Video. Things to do in Denver when you're dead."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Super 8 1/2,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Super 8 1/2.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. Super 8 1/2. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Into the centre [Istanbul]."
-title_html: "Festivals - Into the centre [Istanbul]."
+title: "Festivals. Into the centre [Istanbul]."
+title_html: "Festivals. Into the centre [Istanbul]."
 permalink: "/articles/upfiperiod_003002.html"
 objectid: "upfiperiod_003002"
 article_identifier: "UPFI-TCC-PER-00077.004"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 4
 issue_total: 151
-nearby: [{"id": "upfiperiod_002999", "title": "Editorial - A single possibility. ", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003000", "title": "Television - Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals - Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003002", "title": "Festivals - Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003003", "title": "Roadside attractions.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_003004", "title": "Home and away.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_003005", "title": "New Times.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003001", "title": "Festivals - Into the centre [Martinique]."}
+nearby: [{"id": "upfiperiod_002999", "title": "Editorial. A single possibility.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003000", "title": "Television. Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals. Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003002", "title": "Festivals. Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003003", "title": "Roadside attractions.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_003004", "title": "Home and away.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_003005", "title": "New Times.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003001", "title": "Festivals. Into the centre [Martinique]."}
 next: {"id": "upfiperiod_003003", "title": "Roadside attractions."}
-citations: {"chicago": "John Gillett, “Festivals - Into the centre [Istanbul],” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 5.", "mla": "Gillett, John. “Festivals - Into the centre [Istanbul].” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 5.", "apa": "Gillett, J. (1992, Aug). Festivals - Into the centre [Istanbul]. <em>Sight and Sound</em>, <em>2</em>(4), 5."}
+citations: {"chicago": "John Gillett, “Festivals. Into the centre [Istanbul],” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 5.", "mla": "Gillett, John. “Festivals. Into the centre [Istanbul].” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 5.", "apa": "Gillett, J. (1992, Aug). Festivals. Into the centre [Istanbul]. <em>Sight and Sound</em>, <em>2</em>(4), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

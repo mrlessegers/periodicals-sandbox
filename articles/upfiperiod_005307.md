@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Seasons of the Witch."
-title_html: "Video - Seasons of the Witch."
+title: "Video. Seasons of the Witch."
+title_html: "Video. Seasons of the Witch."
 permalink: "/articles/upfiperiod_005307.html"
 objectid: "upfiperiod_005307"
 article_identifier: "UPFI-TCC-PER-00095.081"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 81
 issue_total: 89
-nearby: [{"id": "upfiperiod_005304", "title": "Video - The Purple Heart.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005305", "title": "Video - Robin Hood: Med in Tights.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005306", "title": "Video - The Saint of Fort Washington.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005307", "title": "Video - Seasons of the Witch.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005308", "title": "Video - Stalingrad.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005309", "title": "Video - A Wing and a Prayer.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005310", "title": "Video - Winder of Our Dreams.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005306", "title": "Video - The Saint of Fort Washington."}
-next: {"id": "upfiperiod_005308", "title": "Video - Stalingrad."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Seasons of the Witch,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - Seasons of the Witch.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Seasons of the Witch. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
+nearby: [{"id": "upfiperiod_005304", "title": "Video. The Purple Heart.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005305", "title": "Video. Robin Hood: Med in Tights.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005306", "title": "Video. The Saint of Fort Washington.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005307", "title": "Video. Seasons of the Witch.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005308", "title": "Video. Stalingrad.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005309", "title": "Video. A Wing and a Prayer.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005310", "title": "Video. Winder of Our Dreams.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005306", "title": "Video. The Saint of Fort Washington."}
+next: {"id": "upfiperiod_005308", "title": "Video. Stalingrad."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Seasons of the Witch,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. Seasons of the Witch.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Seasons of the Witch. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

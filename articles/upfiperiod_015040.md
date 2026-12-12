@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - Dark Carnival: the secret world of Tod Browning."
-title_html: "Cinema sourcebook - Dark Carnival: the secret world of Tod Browning."
+title: "Cinema sourcebook. Dark Carnival: the secret world of Tod Browning."
+title_html: "Cinema sourcebook. Dark Carnival: the secret world of Tod Browning."
 permalink: "/articles/upfiperiod_015040.html"
 objectid: "upfiperiod_015040"
 article_identifier: "UPFI-TCC-PER-00199.001"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 1
 issue_total: 13
-nearby: [{"id": "upfiperiod_015040", "title": "Cinema sourcebook - Dark Carnival: the secret world of Tod Browning.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_015041", "title": "Cinema sourcebook - Nightwalkers: gothic horror movies, the modern era.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_015042", "title": "Videoscan - Adventures at the center of the earth.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_015043", "title": "Videoscan - Sudden fear.", "pages": "pp. 18, 20, & 24 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_015040", "title": "Cinema sourcebook. Dark Carnival: the secret world of Tod Browning.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_015041", "title": "Cinema sourcebook. Nightwalkers: gothic horror movies, the modern era.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_015042", "title": "Videoscan. Adventures at the center of the earth.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_015043", "title": "Videoscan. Sudden fear.", "pages": "pp. 18, 20, & 24 (3 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_015041", "title": "Cinema sourcebook - Nightwalkers: gothic horror movies, the modern era."}
-citations: {"chicago": "David J. Hogan, “Cinema sourcebook - Dark Carnival: the secret world of Tod Browning,” <em>Filmfax</em> no. 55 (Mar-Apr 1996): 12.", "mla": "Hogan, David J.. “Cinema sourcebook - Dark Carnival: the secret world of Tod Browning.” <em>Filmfax</em>, no. 55, Mar-Apr 1996, p. 12.", "apa": "Hogan, D. J. (1996, Mar-Apr). Cinema sourcebook - Dark Carnival: the secret world of Tod Browning. <em>Filmfax</em>(55), 12."}
+next: {"id": "upfiperiod_015041", "title": "Cinema sourcebook. Nightwalkers: gothic horror movies, the modern era."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook. Dark Carnival: the secret world of Tod Browning,” <em>Filmfax</em> no. 55 (Mar-Apr 1996): 12.", "mla": "Hogan, David J.. “Cinema sourcebook. Dark Carnival: the secret world of Tod Browning.” <em>Filmfax</em>, no. 55, Mar-Apr 1996, p. 12.", "apa": "Hogan, D. J. (1996, Mar-Apr). Cinema sourcebook. Dark Carnival: the secret world of Tod Browning. <em>Filmfax</em>(55), 12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

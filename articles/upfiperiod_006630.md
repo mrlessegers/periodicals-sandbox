@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Business - Young Hitler... 'Top Gun' in a biplane... The Village People..."
-title_html: "The Business - Young Hitler... 'Top Gun' in a biplane... The Village People..."
+title: "The Business. Young Hitler... 'Top Gun' in a biplane... The Village People..."
+title_html: "The Business. Young Hitler... 'Top Gun' in a biplane... The Village People..."
 permalink: "/articles/upfiperiod_006630.html"
 objectid: "upfiperiod_006630"
 article_identifier: "UPFI-TCC-PER-00107.002"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 2
 issue_total: 97
-nearby: [{"id": "upfiperiod_006629", "title": "Editorial - Third force.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006630", "title": "The Business - Young Hitler... 'Top Gun' in a biplane... The Village People...", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_006631", "title": "Berlin Notes - Sensible and sparky.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006632", "title": "Dealing with the Now.", "pages": "pp. 6-9 (3 p)", "here": false}, {"id": "upfiperiod_006633", "title": "Talking Too Much With Men.", "pages": "pp. 10-12 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_006629", "title": "Editorial - Third force."}
+nearby: [{"id": "upfiperiod_006629", "title": "Editorial. Third force.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006630", "title": "The Business. Young Hitler... 'Top Gun' in a biplane... The Village People...", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_006631", "title": "Berlin Notes - Sensible and sparky.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006632", "title": "Dealing with the Now.", "pages": "pp. 6-9 (3 p)", "here": false}, {"id": "upfiperiod_006633", "title": "Talking Too Much With Men.", "pages": "pp. 10-12 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_006629", "title": "Editorial. Third force."}
 next: {"id": "upfiperiod_006631", "title": "Berlin Notes - Sensible and sparky."}
-citations: {"chicago": "“The Business - Young Hitler... 'Top Gun' in a biplane... The Village People,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 4–5.", "mla": "“The Business - Young Hitler... 'Top Gun' in a biplane... The Village People.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, pp. 4–5.", "apa": "(1997, Apr). The Business - Young Hitler... 'Top Gun' in a biplane... The Village People. <em>Sight and Sound</em>, <em>7</em>(4), 4–5."}
+citations: {"chicago": "“The Business. Young Hitler... 'Top Gun' in a biplane... The Village People,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 4–5.", "mla": "“The Business. Young Hitler... 'Top Gun' in a biplane... The Village People.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, pp. 4–5.", "apa": "(1997, Apr). The Business. Young Hitler... 'Top Gun' in a biplane... The Village People. <em>Sight and Sound</em>, <em>7</em>(4), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

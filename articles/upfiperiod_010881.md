@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editor's best - Gavin Smith."
-title_html: "Editor's best - Gavin Smith."
+title: "Editor's best. Gavin Smith."
+title_html: "Editor's best. Gavin Smith."
 permalink: "/articles/upfiperiod_010881.html"
 objectid: "upfiperiod_010881"
 article_identifier: "UPFI-TCC-PER-00160.030"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 30
 issue_total: 132
-nearby: [{"id": "upfiperiod_010878", "title": "20 best films of 2015.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_010879", "title": "20 best films without distribution.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_010880", "title": "Reader's poll: best films of 2015.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010881", "title": "Editor's best - Gavin Smith.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_010882", "title": "Editor's best - Laura Kern.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010883", "title": "Editor's best - Nicolas Rapold.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010884", "title": "Editor's best - Violet Lucca.", "pages": "p. 35 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010878", "title": "20 best films of 2015.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_010879", "title": "20 best films without distribution.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_010880", "title": "Reader's poll: best films of 2015.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010881", "title": "Editor's best. Gavin Smith.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_010882", "title": "Editor's best. Laura Kern.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010883", "title": "Editor's best. Nicolas Rapold.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010884", "title": "Editor's best. Violet Lucca.", "pages": "p. 35 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010880", "title": "Reader's poll: best films of 2015."}
-next: {"id": "upfiperiod_010882", "title": "Editor's best - Laura Kern."}
-citations: {"chicago": "Gavin Smith, “Editor's best - Gavin Smith,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 35.", "mla": "Smith, Gavin. “Editor's best - Gavin Smith.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 35.", "apa": "Smith, G. (2016, Jan-Feb). Editor's best - Gavin Smith. <em>Film Comment</em>, <em>52</em>(1), 35."}
+next: {"id": "upfiperiod_010882", "title": "Editor's best. Laura Kern."}
+citations: {"chicago": "Gavin Smith, “Editor's best. Gavin Smith,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 35.", "mla": "Smith, Gavin. “Editor's best. Gavin Smith.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 35.", "apa": "Smith, G. (2016, Jan-Feb). Editor's best. Gavin Smith. <em>Film Comment</em>, <em>52</em>(1), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

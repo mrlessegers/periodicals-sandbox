@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Istanbul."
-title_html: "Festivals - Istanbul."
+title: "Festivals. Istanbul."
+title_html: "Festivals. Istanbul."
 permalink: "/articles/upfiperiod_001633.html"
 objectid: "upfiperiod_001633"
 article_identifier: "UPFI-TCC-PER-00036.022"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 22
 issue_total: 33
-nearby: [{"id": "upfiperiod_001630", "title": "Festivals - Bombay.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001631", "title": "Festivals - Clermont Ferrand.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_001632", "title": "Festivals - Fribourg.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_001633", "title": "Festivals - Istanbul.", "pages": "pp. 45-47 (3 p)", "here": true}, {"id": "upfiperiod_001634", "title": "Festivals - Rotterdam.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001635", "title": "Festivals - Tehran.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_001636", "title": "Dossier - Lester James Peries: At the Helm of Sri Lankan Cinema.", "pages": "pp. 52-55 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_001632", "title": "Festivals - Fribourg."}
-next: {"id": "upfiperiod_001634", "title": "Festivals - Rotterdam."}
-citations: {"chicago": "Ronald Holloway, “Festivals - Istanbul,” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 45–47.", "mla": "Holloway, Ronald. “Festivals - Istanbul.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, pp. 45–47.", "apa": "Holloway, R. (1992, Spring). Festivals - Istanbul. <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 45–47."}
+nearby: [{"id": "upfiperiod_001630", "title": "Festivals. Bombay.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001631", "title": "Festivals. Clermont Ferrand.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_001632", "title": "Festivals. Fribourg.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_001633", "title": "Festivals. Istanbul.", "pages": "pp. 45-47 (3 p)", "here": true}, {"id": "upfiperiod_001634", "title": "Festivals. Rotterdam.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001635", "title": "Festivals. Tehran.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_001636", "title": "Dossier - Lester James Peries: At the Helm of Sri Lankan Cinema.", "pages": "pp. 52-55 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_001632", "title": "Festivals. Fribourg."}
+next: {"id": "upfiperiod_001634", "title": "Festivals. Rotterdam."}
+citations: {"chicago": "Ronald Holloway, “Festivals. Istanbul,” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 45–47.", "mla": "Holloway, Ronald. “Festivals. Istanbul.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, pp. 45–47.", "apa": "Holloway, R. (1992, Spring). Festivals. Istanbul. <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 45–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

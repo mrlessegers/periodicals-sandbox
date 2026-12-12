@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Merrill's marauders."
-title_html: "Video - Merrill's marauders."
+title: "Video. Merrill's marauders."
+title_html: "Video. Merrill's marauders."
 permalink: "/articles/upfiperiod_007574.html"
 objectid: "upfiperiod_007574"
 article_identifier: "UPFI-TCC-PER-00115.076"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 76
 issue_total: 88
-nearby: [{"id": "upfiperiod_007571", "title": "Video - If these walls could talk.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007572", "title": "Video - In love and war.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007573", "title": "Video - Lost command.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007574", "title": "Video - Merrill's marauders.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007575", "title": "Video - Moonstruck.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007576", "title": "Video - Mother night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007577", "title": "Video - Overboard.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007573", "title": "Video - Lost command."}
-next: {"id": "upfiperiod_007575", "title": "Video - Moonstruck."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Merrill's marauders,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Merrill's marauders.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - Merrill's marauders. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
+nearby: [{"id": "upfiperiod_007571", "title": "Video. If these walls could talk.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007572", "title": "Video. In love and war.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007573", "title": "Video. Lost command.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007574", "title": "Video. Merrill's marauders.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007575", "title": "Video. Moonstruck.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007576", "title": "Video. Mother night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007577", "title": "Video. Overboard.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007573", "title": "Video. Lost command."}
+next: {"id": "upfiperiod_007575", "title": "Video. Moonstruck."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Merrill's marauders,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Merrill's marauders.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. Merrill's marauders. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

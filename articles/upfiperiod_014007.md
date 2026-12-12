@@ -26,9 +26,9 @@ issue_year: "2003"
 link_external: ""
 position: 16
 issue_total: 20
-nearby: [{"id": "upfiperiod_014004", "title": "DVD Dungeon", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_014005", "title": "Giving You the Shaft", "pages": "pp. 57-61, 82 (6 p)", "here": false}, {"id": "upfiperiod_014006", "title": "Spinning Webs and Bugs", "pages": "pp. 62-65 (4 p)", "here": false}, {"id": "upfiperiod_014007", "title": "A Weekend to Dismember", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_014008", "title": "Nightmare Library - <em>Ring</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014009", "title": "Nightmare Library - <em>The Dwelling</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014010", "title": "Nightmare Library - <em>The Blind Mirror</em>.", "pages": "p. 69 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014004", "title": "DVD Dungeon", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_014005", "title": "Giving You the Shaft", "pages": "pp. 57-61, 82 (6 p)", "here": false}, {"id": "upfiperiod_014006", "title": "Spinning Webs and Bugs", "pages": "pp. 62-65 (4 p)", "here": false}, {"id": "upfiperiod_014007", "title": "A Weekend to Dismember", "pages": "pp. 66-67 (2 p)", "here": true}, {"id": "upfiperiod_014008", "title": "Nightmare Library. <em>Ring</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014009", "title": "Nightmare Library. <em>The Dwelling</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014010", "title": "Nightmare Library. <em>The Blind Mirror</em>.", "pages": "p. 69 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014006", "title": "Spinning Webs and Bugs"}
-next: {"id": "upfiperiod_014008", "title": "Nightmare Library - <em>Ring</em>."}
+next: {"id": "upfiperiod_014008", "title": "Nightmare Library. <em>Ring</em>."}
 citations: {"chicago": "“A Weekend to Dismember,” <em>Fangoria</em> no. 223 (June 2003): 66–67.", "mla": "“A Weekend to Dismember.” <em>Fangoria</em>, no. 223, June 2003, pp. 66–67.", "apa": "(2003, June). A Weekend to Dismember. <em>Fangoria</em>(223), 66–67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

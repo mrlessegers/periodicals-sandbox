@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Belle Epoque."
-title_html: "Reviews - <em>Belle Epoque</em>."
+title: "Reviews. Belle Epoque."
+title_html: "Reviews. <em>Belle Epoque</em>."
 permalink: "/articles/upfiperiod_004344.html"
 objectid: "upfiperiod_004344"
 article_identifier: "UPFI-TCC-PER-00087.020"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 20
 issue_total: 121
-nearby: [{"id": "upfiperiod_004341", "title": "Reviews - <em>Backbeat</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_004342", "title": "Reviews - <em>The Ballad of Little Jo</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004343", "title": "Reviews - <em>Beethoven's 2nd</em>.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_004344", "title": "Reviews - <em>Belle Epoque</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_004345", "title": "Reviews - <em>Beltenebros (Prince of Shadows)</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_004346", "title": "Reviews - <em>Cool Runnings</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_004347", "title": "Reviews - <em>La Corsa dell'innocente (Flight of the Innocent)</em>.", "pages": "pp. 40-41 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004343", "title": "Reviews - <em>Beethoven's 2nd</em>."}
-next: {"id": "upfiperiod_004345", "title": "Reviews - <em>Beltenebros (Prince of Shadows)</em>."}
-citations: {"chicago": "Paul Julian Smith, “Reviews - <em>Belle Epoque</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 38.", "mla": "Smith, Paul Julian. “Reviews - <em>Belle Epoque</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 38.", "apa": "Smith, P. J. (1994, Apr). Reviews - Belle Epoque. <em>Sight and Sound</em>, <em>4</em>(4), 38."}
+nearby: [{"id": "upfiperiod_004341", "title": "Reviews. <em>Backbeat</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_004342", "title": "Reviews. <em>The Ballad of Little Jo</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004343", "title": "Reviews. <em>Beethoven's 2nd</em>.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_004344", "title": "Reviews. <em>Belle Epoque</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_004345", "title": "Reviews. <em>Beltenebros (Prince of Shadows)</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_004346", "title": "Reviews. <em>Cool Runnings</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_004347", "title": "Reviews. <em>La Corsa dell'innocente (Flight of the Innocent)</em>.", "pages": "pp. 40-41 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004343", "title": "Reviews. <em>Beethoven's 2nd</em>."}
+next: {"id": "upfiperiod_004345", "title": "Reviews. <em>Beltenebros (Prince of Shadows)</em>."}
+citations: {"chicago": "Paul Julian Smith, “Reviews. <em>Belle Epoque</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 38.", "mla": "Smith, Paul Julian. “Reviews. <em>Belle Epoque</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 38.", "apa": "Smith, P. J. (1994, Apr). Reviews. Belle Epoque. <em>Sight and Sound</em>, <em>4</em>(4), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

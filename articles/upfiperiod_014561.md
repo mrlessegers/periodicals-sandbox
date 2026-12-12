@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Informed voices - Bill Plympton."
-title_html: "Informed voices - Bill Plympton."
+title: "Informed voices. Bill Plympton."
+title_html: "Informed voices. Bill Plympton."
 permalink: "/articles/upfiperiod_014561.html"
 objectid: "upfiperiod_014561"
 article_identifier: "UPFI-TCC-PER-00174.024"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 24
 issue_total: 51
-nearby: [{"id": "upfiperiod_014558", "title": "Informed voices - Ray Harryhausen.", "pages": "pp. 110-112 (3 p)", "here": false}, {"id": "upfiperiod_014559", "title": "Informed voices - Diana Harryhausen.", "pages": "pp. 113-115 (3 p)", "here": false}, {"id": "upfiperiod_014560", "title": "Informed voices - Jim Danforth.", "pages": "pp. 116-120 (5 p)", "here": false}, {"id": "upfiperiod_014561", "title": "Informed voices - Bill Plympton.", "pages": "pp. 121-123 (3 p)", "here": true}, {"id": "upfiperiod_014562", "title": "Informed voices - The Quay brothers.", "pages": "pp. 124-16 (3 p)", "here": false}, {"id": "upfiperiod_014563", "title": "A Child's Garden of OAV (original animated video).", "pages": "pp. 127-134 (8 p)", "here": false}, {"id": "upfiperiod_014564", "title": "Akira: Japanimation's apocalyptic brush strokes.", "pages": "pp. 135-137 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_014560", "title": "Informed voices - Jim Danforth."}
-next: {"id": "upfiperiod_014562", "title": "Informed voices - The Quay brothers."}
-citations: {"chicago": "Roy Frumkes, “Informed voices - Bill Plympton,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 121–123.", "mla": "Frumkes, Roy. “Informed voices - Bill Plympton.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, pp. 121–123.", "apa": "Frumkes, R. (1993, Fall). Informed voices - Bill Plympton. <em>The Perfect Vision</em>, <em>5</em>(19), 121–123."}
+nearby: [{"id": "upfiperiod_014558", "title": "Informed voices. Ray Harryhausen.", "pages": "pp. 110-112 (3 p)", "here": false}, {"id": "upfiperiod_014559", "title": "Informed voices. Diana Harryhausen.", "pages": "pp. 113-115 (3 p)", "here": false}, {"id": "upfiperiod_014560", "title": "Informed voices. Jim Danforth.", "pages": "pp. 116-120 (5 p)", "here": false}, {"id": "upfiperiod_014561", "title": "Informed voices. Bill Plympton.", "pages": "pp. 121-123 (3 p)", "here": true}, {"id": "upfiperiod_014562", "title": "Informed voices. The Quay brothers.", "pages": "pp. 124-16 (3 p)", "here": false}, {"id": "upfiperiod_014563", "title": "A Child's Garden of OAV (original animated video).", "pages": "pp. 127-134 (8 p)", "here": false}, {"id": "upfiperiod_014564", "title": "Akira: Japanimation's apocalyptic brush strokes.", "pages": "pp. 135-137 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_014560", "title": "Informed voices. Jim Danforth."}
+next: {"id": "upfiperiod_014562", "title": "Informed voices. The Quay brothers."}
+citations: {"chicago": "Roy Frumkes, “Informed voices. Bill Plympton,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 121–123.", "mla": "Frumkes, Roy. “Informed voices. Bill Plympton.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, pp. 121–123.", "apa": "Frumkes, R. (1993, Fall). Informed voices. Bill Plympton. <em>The Perfect Vision</em>, <em>5</em>(19), 121–123."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

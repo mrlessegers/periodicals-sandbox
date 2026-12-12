@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The deal - Mr Busy's last stand."
-title_html: "The deal - Mr Busy's last stand."
+title: "The deal. Mr Busy's last stand."
+title_html: "The deal. Mr Busy's last stand."
 permalink: "/articles/upfiperiod_008038.html"
 objectid: "upfiperiod_008038"
 article_identifier: "UPFI-TCC-PER-00120.006"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 6
 issue_total: 105
-nearby: [{"id": "upfiperiod_008035", "title": "The deal - Older and wiser.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008036", "title": "The deal - Guamont on the ball.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008037", "title": "The deal - Cannes conspiracy.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008038", "title": "The deal - Mr Busy's last stand.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008039", "title": "Hong Kong notes - History in the making.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008040", "title": "Lucifer rising.", "pages": "pp. 5-11 (7 p)", "here": false}, {"id": "upfiperiod_008041", "title": "The fear of god' in the making", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008037", "title": "The deal - Cannes conspiracy."}
-next: {"id": "upfiperiod_008039", "title": "Hong Kong notes - History in the making."}
-citations: {"chicago": "“The deal - Mr Busy's last stand,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 5.", "mla": "“The deal - Mr Busy's last stand.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 5.", "apa": "(1998, July). The deal - Mr Busy's last stand. <em>Sight and Sound</em>, <em>8</em>(7), 5."}
+nearby: [{"id": "upfiperiod_008035", "title": "The deal. Older and wiser.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008036", "title": "The deal. Guamont on the ball.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008037", "title": "The deal. Cannes conspiracy.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008038", "title": "The deal. Mr Busy's last stand.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008039", "title": "Hong Kong notes. History in the making.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008040", "title": "Lucifer rising.", "pages": "pp. 5-11 (7 p)", "here": false}, {"id": "upfiperiod_008041", "title": "The fear of god' in the making", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008037", "title": "The deal. Cannes conspiracy."}
+next: {"id": "upfiperiod_008039", "title": "Hong Kong notes. History in the making."}
+citations: {"chicago": "“The deal. Mr Busy's last stand,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 5.", "mla": "“The deal. Mr Busy's last stand.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 5.", "apa": "(1998, July). The deal. Mr Busy's last stand. <em>Sight and Sound</em>, <em>8</em>(7), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

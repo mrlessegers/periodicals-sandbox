@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening Shots - The Fast Runner."
-title_html: "Opening Shots - The Fast Runner."
+title: "Opening Shots. The Fast Runner."
+title_html: "Opening Shots. The Fast Runner."
 permalink: "/articles/upfiperiod_009342.html"
 objectid: "upfiperiod_009342"
 article_identifier: "UPFI-TCC-PER-00139.007"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 7
 issue_total: 64
-nearby: [{"id": "upfiperiod_009339", "title": "Opening Shots - News from France.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009340", "title": "Opening Shots - Police Blotter. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009341", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009342", "title": "Opening Shots - The Fast Runner.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009343", "title": "Opening Shots - I am Ironman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009344", "title": "Opening Shots - Short Ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009345", "title": "Frame-Up: Up-and-Comers to Watch: Shelly Cole.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009339", "title": "Opening Shots. News from France.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009340", "title": "Opening Shots. Police Blotter.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009341", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009342", "title": "Opening Shots. The Fast Runner.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009343", "title": "Opening Shots. I am Ironman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009344", "title": "Opening Shots. Short Ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009345", "title": "Frame-Up: Up-and-Comers to Watch: Shelly Cole.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009341", "title": "Chatterbox. "}
-next: {"id": "upfiperiod_009343", "title": "Opening Shots - I am Ironman."}
-citations: {"chicago": "“Opening Shots - The Fast Runner,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 6.", "mla": "“Opening Shots - The Fast Runner.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 6.", "apa": "(2003, July-Aug). Opening Shots - The Fast Runner. <em>Film Comment</em>, <em>39</em>(4), 6."}
+next: {"id": "upfiperiod_009343", "title": "Opening Shots. I am Ironman."}
+citations: {"chicago": "“Opening Shots. The Fast Runner,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 6.", "mla": "“Opening Shots. The Fast Runner.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 6.", "apa": "(2003, July-Aug). Opening Shots. The Fast Runner. <em>Film Comment</em>, <em>39</em>(4), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

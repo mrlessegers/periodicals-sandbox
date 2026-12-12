@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Star reporter - Star Gazing: Hollywood Cinema and Female Spectatorship."
-title_html: "Books - Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>."
+title: "Books. Star reporter - Star Gazing: Hollywood Cinema and Female Spectatorship."
+title_html: "Books. Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>."
 permalink: "/articles/upfiperiod_004696.html"
 objectid: "upfiperiod_004696"
 article_identifier: "UPFI-TCC-PER-00090.012"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 12
 issue_total: 112
-nearby: [{"id": "upfiperiod_004693", "title": "Writer's block - A white flag?", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_004694", "title": "Obession - Fever pitch.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004695", "title": "Books - Animal Farm - <em>Laughing Screaming: Modern Hollywood Horror and Comedy</em>.", "pages": "pp. 32 (1 p)", "here": false}, {"id": "upfiperiod_004696", "title": "Books - Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>.", "pages": "pp. 32-34 (2 p)", "here": true}, {"id": "upfiperiod_004697", "title": "Books - China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_004698", "title": "Reviews - <em>Appleseed</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_004699", "title": "Reviews - <em>The Beverly Hillbillies</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004695", "title": "Books - Animal Farm - <em>Laughing Screaming: Modern Hollywood Horror and Comedy</em>."}
-next: {"id": "upfiperiod_004697", "title": "Books - China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>."}
-citations: {"chicago": "Lorraine Gamman, “Books - Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 32–34.", "mla": "Gamman, Lorraine. “Books - Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 32–34.", "apa": "Gamman, L. (1994, Aug). Books - Star reporter - Star Gazing: Hollywood Cinema and Female Spectatorship. <em>Sight and Sound</em>, <em>4</em>(8), 32–34."}
+nearby: [{"id": "upfiperiod_004693", "title": "Writer's block. A white flag?", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_004694", "title": "Obession. Fever pitch.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004695", "title": "Books. Animal Farm - <em>Laughing Screaming: Modern Hollywood Horror and Comedy</em>.", "pages": "pp. 32 (1 p)", "here": false}, {"id": "upfiperiod_004696", "title": "Books. Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>.", "pages": "pp. 32-34 (2 p)", "here": true}, {"id": "upfiperiod_004697", "title": "Books. China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_004698", "title": "Reviews. <em>Appleseed</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_004699", "title": "Reviews. <em>The Beverly Hillbillies</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004695", "title": "Books. Animal Farm - <em>Laughing Screaming: Modern Hollywood Horror and Comedy</em>."}
+next: {"id": "upfiperiod_004697", "title": "Books. China syndrome - <em>From May Fourth to June Fourth: Fiction and Film in the Twentieth-Century China</em>."}
+citations: {"chicago": "Lorraine Gamman, “Books. Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 32–34.", "mla": "Gamman, Lorraine. “Books. Star reporter - <em>Star Gazing: Hollywood Cinema and Female Spectatorship</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 32–34.", "apa": "Gamman, L. (1994, Aug). Books. Star reporter - Star Gazing: Hollywood Cinema and Female Spectatorship. <em>Sight and Sound</em>, <em>4</em>(8), 32–34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

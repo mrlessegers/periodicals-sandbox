@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Man Bites Dog (FOX LORBER)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Man Bites Dog</em> (FOX LORBER)."
+title: "The Video Eye of Dr. Cyclops. Man Bites Dog (FOX LORBER)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Man Bites Dog</em> (FOX LORBER)."
 permalink: "/articles/upfiperiod_013383.html"
 objectid: "upfiperiod_013383"
 article_identifier: "UPFI-TCC-PER-00255.005"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 5
 issue_total: 22
-nearby: [{"id": "upfiperiod_013380", "title": "Speak of the Devil...", "pages": "pp. 14-21 (8 p)", "here": false}, {"id": "upfiperiod_013381", "title": "Scanner Cop Joins the Force", "pages": "pp. 22-26 (5 p)", "here": false}, {"id": "upfiperiod_013382", "title": "The Flap Over The Birds II", "pages": "pp. 28-32, 80 (6 p)", "here": false}, {"id": "upfiperiod_013383", "title": "The Video Eye of Dr. Cyclops - <em>Man Bites Dog</em> (FOX LORBER).", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_013384", "title": "The Video Eye of Dr. Cyclops - <em>The Refrigerator</em> (MONARCH).", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_013385", "title": "The Video Eye of Dr. Cyclops - <em>Children of the Corn II: The Final Sacrifice</em> (PARAMOUNT).", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013386", "title": "The Video Eye of Dr. Cyclops - <em>The Return of Dracula</em> (MGM/UA).", "pages": "p. 35 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013380", "title": "Speak of the Devil...", "pages": "pp. 14-21 (8 p)", "here": false}, {"id": "upfiperiod_013381", "title": "Scanner Cop Joins the Force", "pages": "pp. 22-26 (5 p)", "here": false}, {"id": "upfiperiod_013382", "title": "The Flap Over The Birds II", "pages": "pp. 28-32, 80 (6 p)", "here": false}, {"id": "upfiperiod_013383", "title": "The Video Eye of Dr. Cyclops. <em>Man Bites Dog</em> (FOX LORBER).", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_013384", "title": "The Video Eye of Dr. Cyclops. <em>The Refrigerator</em> (MONARCH).", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_013385", "title": "The Video Eye of Dr. Cyclops. <em>Children of the Corn II: The Final Sacrifice</em> (PARAMOUNT).", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013386", "title": "The Video Eye of Dr. Cyclops. <em>The Return of Dracula</em> (MGM/UA).", "pages": "p. 35 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013382", "title": "The Flap Over The Birds II"}
-next: {"id": "upfiperiod_013384", "title": "The Video Eye of Dr. Cyclops - <em>The Refrigerator</em> (MONARCH)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Man Bites Dog</em> (FOX LORBER),” <em>Fangoria</em> no. 130 (Mar 1994): 34.", "mla": "“The Video Eye of Dr. Cyclops - <em>Man Bites Dog</em> (FOX LORBER).” <em>Fangoria</em>, no. 130, Mar 1994, p. 34.", "apa": "(1994, Mar). The Video Eye of Dr. Cyclops - Man Bites Dog (FOX LORBER). <em>Fangoria</em>(130), 34."}
+next: {"id": "upfiperiod_013384", "title": "The Video Eye of Dr. Cyclops. <em>The Refrigerator</em> (MONARCH)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Man Bites Dog</em> (FOX LORBER),” <em>Fangoria</em> no. 130 (Mar 1994): 34.", "mla": "“The Video Eye of Dr. Cyclops. <em>Man Bites Dog</em> (FOX LORBER).” <em>Fangoria</em>, no. 130, Mar 1994, p. 34.", "apa": "(1994, Mar). The Video Eye of Dr. Cyclops. Man Bites Dog (FOX LORBER). <em>Fangoria</em>(130), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

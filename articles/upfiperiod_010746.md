@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In brief - Film and urban space: critical possibilities."
-title_html: "In brief - Film and urban space: critical possibilities."
+title: "In brief. Film and urban space: critical possibilities."
+title_html: "In brief. Film and urban space: critical possibilities."
 permalink: "/articles/upfiperiod_010746.html"
 objectid: "upfiperiod_010746"
 article_identifier: "UPFI-TCC-PER-00158.065"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 65
 issue_total: 67
-nearby: [{"id": "upfiperiod_010743", "title": "Home movies - On demand pick - The cosmopolitans (Amazon, free for Prime members).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010744", "title": "Readings - Experiments in seeing: Godard's pedagogical wam-up for Histoire(s) du cinema.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010745", "title": "In brief - Hou Hsiao-hsien.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010746", "title": "In brief - Film and urban space: critical possibilities.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010747", "title": "In brief - Consumed.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010748", "title": "Graphic detail - Hisamitsu Noguchi.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010745", "title": "In brief - Hou Hsiao-hsien."}
-next: {"id": "upfiperiod_010747", "title": "In brief - Consumed."}
-citations: {"chicago": "Michael Joshua Rowin, “In brief - Film and urban space: critical possibilities,” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 79.", "mla": "Rowin, Michael Joshua. “In brief - Film and urban space: critical possibilities.” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 79.", "apa": "Rowin, M. J. (2014, Sept-Oct). In brief - Film and urban space: critical possibilities. <em>Film Comment</em>, <em>50</em>(5), 79."}
+nearby: [{"id": "upfiperiod_010743", "title": "Home movies. On demand pick - The cosmopolitans (Amazon, free for Prime members).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010744", "title": "Readings. Experiments in seeing: Godard's pedagogical wam-up for Histoire(s) du cinema.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010745", "title": "In brief. Hou Hsiao-hsien.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010746", "title": "In brief. Film and urban space: critical possibilities.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010747", "title": "In brief. Consumed.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010748", "title": "Graphic detail. Hisamitsu Noguchi.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010745", "title": "In brief. Hou Hsiao-hsien."}
+next: {"id": "upfiperiod_010747", "title": "In brief. Consumed."}
+citations: {"chicago": "Michael Joshua Rowin, “In brief. Film and urban space: critical possibilities,” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 79.", "mla": "Rowin, Michael Joshua. “In brief. Film and urban space: critical possibilities.” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 79.", "apa": "Rowin, M. J. (2014, Sept-Oct). In brief. Film and urban space: critical possibilities. <em>Film Comment</em>, <em>50</em>(5), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,8 +26,8 @@ issue_year: "1995"
 link_external: ""
 position: 2
 issue_total: 109
-nearby: [{"id": "upfiperiod_005671", "title": "Editorial - Same old song.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005672", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005673", "title": "London Notes - British Margins.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005674", "title": "Apollo and Newt.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_005675", "title": "Space Looks.", "pages": "pp. 10-11 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005671", "title": "Editorial - Same old song."}
+nearby: [{"id": "upfiperiod_005671", "title": "Editorial. Same old song.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005672", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005673", "title": "London Notes - British Margins.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005674", "title": "Apollo and Newt.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_005675", "title": "Space Looks.", "pages": "pp. 10-11 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005671", "title": "Editorial. Same old song."}
 next: {"id": "upfiperiod_005673", "title": "London Notes - British Margins."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, pp. 4–5.", "apa": "(1995, Sept). The Business. <em>Sight and Sound</em>, <em>5</em>(9), 4–5."}
 location: "Teddy Co Periodical Collection Section"

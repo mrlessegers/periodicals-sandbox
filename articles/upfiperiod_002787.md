@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - A Kim Jong-II Production."
-title_html: "Book Reviews - A Kim Jong-II Production."
+title: "Book Reviews. A Kim Jong-II Production."
+title_html: "Book Reviews. A Kim Jong-II Production."
 permalink: "/articles/upfiperiod_002787.html"
 objectid: "upfiperiod_002787"
 article_identifier: "UPFI-TCC-PER-00071.027"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 27
 issue_total: 38
-nearby: [{"id": "upfiperiod_002784", "title": "Staff Recommendations - Our Man in Tehran.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002785", "title": "Staff Recommendations - The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations - That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews - A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_002788", "title": "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002789", "title": "Book Reviews - Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002790", "title": "Book Reviews - Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002786", "title": "Staff Recommendations - That Man from Rio."}
-next: {"id": "upfiperiod_002788", "title": "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."}
-citations: {"chicago": "Christopher Huber, “Book Reviews - A Kim Jong-II Production,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 69–70.", "mla": "Huber, Christopher. “Book Reviews - A Kim Jong-II Production.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 69–70.", "apa": "Huber, C. (2015, Fall). Book Reviews - A Kim Jong-II Production. <em>Cineaste</em>, <em>40</em>(4), 69–70."}
+nearby: [{"id": "upfiperiod_002784", "title": "Staff Recommendations. Our Man in Tehran.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002785", "title": "Staff Recommendations. The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations. That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews. A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_002788", "title": "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002789", "title": "Book Reviews. Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002790", "title": "Book Reviews. Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002786", "title": "Staff Recommendations. That Man from Rio."}
+next: {"id": "upfiperiod_002788", "title": "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."}
+citations: {"chicago": "Christopher Huber, “Book Reviews. A Kim Jong-II Production,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 69–70.", "mla": "Huber, Christopher. “Book Reviews. A Kim Jong-II Production.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 69–70.", "apa": "Huber, C. (2015, Fall). Book Reviews. A Kim Jong-II Production. <em>Cineaste</em>, <em>40</em>(4), 69–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

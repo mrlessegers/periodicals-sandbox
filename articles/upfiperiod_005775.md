@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Wild One."
-title_html: "Video - The Wild One."
+title: "Video. The Wild One."
+title_html: "Video. The Wild One."
 permalink: "/articles/upfiperiod_005775.html"
 objectid: "upfiperiod_005775"
 article_identifier: "UPFI-TCC-PER-00099.105"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 105
 issue_total: 109
-nearby: [{"id": "upfiperiod_005772", "title": "Video - Till Death Us Do Part.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005773", "title": "Video - Totally F***ed Up.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005774", "title": "Video - True Lies.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005775", "title": "Video - The Wild One.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_005776", "title": "Video - The Woman Next Door.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005777", "title": "Video - Clive Barker's Salome/The Forbidden.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005778", "title": "Video - Halfaouine.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005774", "title": "Video - True Lies."}
-next: {"id": "upfiperiod_005776", "title": "Video - The Woman Next Door."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Wild One,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Wild One.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 71.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - The Wild One. <em>Sight and Sound</em>, <em>5</em>(9), 71."}
+nearby: [{"id": "upfiperiod_005772", "title": "Video. Till Death Us Do Part.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005773", "title": "Video. Totally F***ed Up.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005774", "title": "Video. True Lies.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005775", "title": "Video. The Wild One.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_005776", "title": "Video. The Woman Next Door.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005777", "title": "Video. Clive Barker's Salome/The Forbidden.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005778", "title": "Video. Halfaouine.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005774", "title": "Video. True Lies."}
+next: {"id": "upfiperiod_005776", "title": "Video. The Woman Next Door."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Wild One,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Wild One.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 71.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. The Wild One. <em>Sight and Sound</em>, <em>5</em>(9), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

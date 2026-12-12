@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Bardot Collection: And God Create Woman/Don Juan."
-title_html: "Video - The Bardot Collection: And God Create Woman/Don Juan."
+title: "Video. The Bardot Collection: And God Create Woman/Don Juan."
+title_html: "Video. The Bardot Collection: And God Create Woman/Don Juan."
 permalink: "/articles/upfiperiod_005487.html"
 objectid: "upfiperiod_005487"
 article_identifier: "UPFI-TCC-PER-00097.062"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 62
 issue_total: 96
-nearby: [{"id": "upfiperiod_005484", "title": "Video - All Quiet on the Western Front.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005485", "title": "Private View - Small Temptations.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005486", "title": "Video - The Atomic Cafe.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005487", "title": "Video - The Bardot Collection: And God Create Woman/Don Juan.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005488", "title": "Video - Best Boy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005489", "title": "Video - Bonnie and Clyde.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005490", "title": "Video - Cyrano de Bergerac.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005486", "title": "Video - The Atomic Cafe."}
-next: {"id": "upfiperiod_005488", "title": "Video - Best Boy."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Bardot Collection: And God Create Woman/Don Juan,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 61.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Bardot Collection: And God Create Woman/Don Juan.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 61.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - The Bardot Collection: And God Create Woman/Don Juan. <em>Sight and Sound</em>, <em>5</em>(7), 61."}
+nearby: [{"id": "upfiperiod_005484", "title": "Video. All Quiet on the Western Front.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005485", "title": "Private View. Small Temptations.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005486", "title": "Video. The Atomic Cafe.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005487", "title": "Video. The Bardot Collection: And God Create Woman/Don Juan.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005488", "title": "Video. Best Boy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005489", "title": "Video. Bonnie and Clyde.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005490", "title": "Video. Cyrano de Bergerac.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005486", "title": "Video. The Atomic Cafe."}
+next: {"id": "upfiperiod_005488", "title": "Video. Best Boy."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Bardot Collection: And God Create Woman/Don Juan,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 61.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Bardot Collection: And God Create Woman/Don Juan.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 61.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. The Bardot Collection: And God Create Woman/Don Juan. <em>Sight and Sound</em>, <em>5</em>(7), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

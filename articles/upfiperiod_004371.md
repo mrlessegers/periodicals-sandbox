@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Glitterbug."
-title_html: "Video - <em>Glitterbug</em>."
+title: "Video. Glitterbug."
+title_html: "Video. <em>Glitterbug</em>."
 permalink: "/articles/upfiperiod_004371.html"
 objectid: "upfiperiod_004371"
 article_identifier: "UPFI-TCC-PER-00087.047"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 47
 issue_total: 121
-nearby: [{"id": "upfiperiod_004368", "title": "Video - <em>Beyond Gravity</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004369", "title": "Video - <em>Three Shorts by Hal Hartley (Ambition/Theory of Archivement/Surviving Desire)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004370", "title": "Video - <em>Passion Fish</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004371", "title": "Video - <em>Glitterbug</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004372", "title": "Video - <em>Les Amants (The Lovers)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004373", "title": "Video - <em>This Boy's Life</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004374", "title": "Video - <em>The Thing Called Love</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004370", "title": "Video - <em>Passion Fish</em>."}
-next: {"id": "upfiperiod_004372", "title": "Video - <em>Les Amants (The Lovers)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Glitterbug</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Glitterbug</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Glitterbug. <em>Sight and Sound</em>, <em>4</em>(4), 59."}
+nearby: [{"id": "upfiperiod_004368", "title": "Video. <em>Beyond Gravity</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004369", "title": "Video. <em>Three Shorts by Hal Hartley (Ambition/Theory of Archivement/Surviving Desire)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004370", "title": "Video. <em>Passion Fish</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004371", "title": "Video. <em>Glitterbug</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004372", "title": "Video. <em>Les Amants (The Lovers)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004373", "title": "Video. <em>This Boy's Life</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004374", "title": "Video. <em>The Thing Called Love</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004370", "title": "Video. <em>Passion Fish</em>."}
+next: {"id": "upfiperiod_004372", "title": "Video. <em>Les Amants (The Lovers)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Glitterbug</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Glitterbug</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Glitterbug. <em>Sight and Sound</em>, <em>4</em>(4), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

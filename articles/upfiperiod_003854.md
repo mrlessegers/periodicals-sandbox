@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Reframing Culture: The Case of the Vitagraph Quality Films."
-title_html: "Books - <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>."
+title: "Books. Reframing Culture: The Case of the Vitagraph Quality Films."
+title_html: "Books. <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>."
 permalink: "/articles/upfiperiod_003854.html"
 objectid: "upfiperiod_003854"
 article_identifier: "UPFI-TCC-PER-00083.020"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 20
 issue_total: 143
-nearby: [{"id": "upfiperiod_003851", "title": "Books - <em>The Vampire Film: From Nosferatu to Bram Stoker's Dracula</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003852", "title": "Books - <em>The Films of Amos Gitai: A Montage</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003853", "title": "Books - <em>British Cinema in Pictures: The British Film Collection</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003854", "title": "Books - <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_003855", "title": "Reviews - <em>Aladdin</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_003856", "title": "Reviews - <em>Amongst Friends</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003857", "title": "Reviews - <em>Assassin of the Tsar</em>.", "pages": "pp. 40-41 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003853", "title": "Books - <em>British Cinema in Pictures: The British Film Collection</em>."}
-next: {"id": "upfiperiod_003855", "title": "Reviews - <em>Aladdin</em>."}
-citations: {"chicago": "“Books - <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 37.", "mla": "“Books - <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 37.", "apa": "(1993, Dec). Books - Reframing Culture: The Case of the Vitagraph Quality Films. <em>Sight and Sound</em>, <em>3</em>(12), 37."}
+nearby: [{"id": "upfiperiod_003851", "title": "Books. <em>The Vampire Film: From Nosferatu to Bram Stoker's Dracula</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003852", "title": "Books. <em>The Films of Amos Gitai: A Montage</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003853", "title": "Books. <em>British Cinema in Pictures: The British Film Collection</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_003854", "title": "Books. <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_003855", "title": "Reviews. <em>Aladdin</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_003856", "title": "Reviews. <em>Amongst Friends</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003857", "title": "Reviews. <em>Assassin of the Tsar</em>.", "pages": "pp. 40-41 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003853", "title": "Books. <em>British Cinema in Pictures: The British Film Collection</em>."}
+next: {"id": "upfiperiod_003855", "title": "Reviews. <em>Aladdin</em>."}
+citations: {"chicago": "“Books. <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 37.", "mla": "“Books. <em>Reframing Culture: The Case of the Vitagraph Quality Films</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 37.", "apa": "(1993, Dec). Books. Reframing Culture: The Case of the Vitagraph Quality Films. <em>Sight and Sound</em>, <em>3</em>(12), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Dark Side of Love (Fotografando Patrizia)."
-title_html: "Video - <em>The Dark Side of Love (Fotografando Patrizia)</em>."
+title: "Video. The Dark Side of Love (Fotografando Patrizia)."
+title_html: "Video. <em>The Dark Side of Love (Fotografando Patrizia)</em>."
 permalink: "/articles/upfiperiod_005125.html"
 objectid: "upfiperiod_005125"
 article_identifier: "UPFI-TCC-PER-00093.103"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 103
 issue_total: 109
-nearby: [{"id": "upfiperiod_005122", "title": "Video - <em>We Don't Want to Talk About it (De eso no se habla)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005123", "title": "Video - <em>Wild Target (Cible emouvante)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005124", "title": "Video - <em>A Better Tomorrow II</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005125", "title": "Video - <em>The Dark Side of Love (Fotografando Patrizia)</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005126", "title": "Video - <em>Drunken Master (Tsui Chuan)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005127", "title": "Video - <em>Five Venoms</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005128", "title": "Video - <em>Mississippi Blues</em>.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_005124", "title": "Video - <em>A Better Tomorrow II</em>."}
-next: {"id": "upfiperiod_005126", "title": "Video - <em>Drunken Master (Tsui Chuan)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Dark Side of Love (Fotografando Patrizia)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Dark Side of Love (Fotografando Patrizia)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - The Dark Side of Love (Fotografando Patrizia). <em>Sight and Sound</em>, <em>4</em>(12)."}
+nearby: [{"id": "upfiperiod_005122", "title": "Video. <em>We Don't Want to Talk About it (De eso no se habla)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005123", "title": "Video. <em>Wild Target (Cible emouvante)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005124", "title": "Video. <em>A Better Tomorrow II</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005125", "title": "Video. <em>The Dark Side of Love (Fotografando Patrizia)</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005126", "title": "Video. <em>Drunken Master (Tsui Chuan)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005127", "title": "Video. <em>Five Venoms</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005128", "title": "Video. <em>Mississippi Blues</em>.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_005124", "title": "Video. <em>A Better Tomorrow II</em>."}
+next: {"id": "upfiperiod_005126", "title": "Video. <em>Drunken Master (Tsui Chuan)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Dark Side of Love (Fotografando Patrizia)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Dark Side of Love (Fotografando Patrizia)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. The Dark Side of Love (Fotografando Patrizia). <em>Sight and Sound</em>, <em>4</em>(12)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

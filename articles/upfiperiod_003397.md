@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dances with Wolves."
-title_html: "Video - <em>Dances with Wolves</em>."
+title: "Video. Dances with Wolves."
+title_html: "Video. <em>Dances with Wolves</em>."
 permalink: "/articles/upfiperiod_003397.html"
 objectid: "upfiperiod_003397"
 article_identifier: "UPFI-TCC-PER-00079.101"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 101
 issue_total: 151
-nearby: [{"id": "upfiperiod_003394", "title": "Video - <em>The Blue Angel (Der Blaue Engel)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003395", "title": "Video - <em>Casablanca</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003396", "title": "Video - <em>Cyrano de Bergerac</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003397", "title": "Video - <em>Dances with Wolves</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003398", "title": "Video - <em>Dolly Dearest</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003399", "title": "Video - <em>Dressed to Kill (aka Sherlock Holmes and the Secret Code)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003400", "title": "Video - <em>Eat a Bowl of Tea</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003396", "title": "Video - <em>Cyrano de Bergerac</em>."}
-next: {"id": "upfiperiod_003398", "title": "Video - <em>Dolly Dearest</em>."}
-citations: {"chicago": "William Green, “Video - <em>Dances with Wolves</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 68.", "mla": "Green, William. “Video - <em>Dances with Wolves</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 68.", "apa": "Green, W. (1992, Oct). Video - Dances with Wolves. <em>Sight and Sound</em>, <em>2</em>(6), 68."}
+nearby: [{"id": "upfiperiod_003394", "title": "Video. <em>The Blue Angel (Der Blaue Engel)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003395", "title": "Video. <em>Casablanca</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003396", "title": "Video. <em>Cyrano de Bergerac</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003397", "title": "Video. <em>Dances with Wolves</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003398", "title": "Video. <em>Dolly Dearest</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003399", "title": "Video. <em>Dressed to Kill (aka Sherlock Holmes and the Secret Code)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003400", "title": "Video. <em>Eat a Bowl of Tea</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003396", "title": "Video. <em>Cyrano de Bergerac</em>."}
+next: {"id": "upfiperiod_003398", "title": "Video. <em>Dolly Dearest</em>."}
+citations: {"chicago": "William Green, “Video. <em>Dances with Wolves</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 68.", "mla": "Green, William. “Video. <em>Dances with Wolves</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 68.", "apa": "Green, W. (1992, Oct). Video. Dances with Wolves. <em>Sight and Sound</em>, <em>2</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

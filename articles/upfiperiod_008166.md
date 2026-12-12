@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Character/ karakter."
-title_html: "Reviews - Character/ karakter."
+title: "Reviews. Character/ karakter."
+title_html: "Reviews. Character/ karakter."
 permalink: "/articles/upfiperiod_008166.html"
 objectid: "upfiperiod_008166"
 article_identifier: "UPFI-TCC-PER-00121.028"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 28
 issue_total: 105
-nearby: [{"id": "upfiperiod_008163", "title": "Reviews - Armageddon.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_008164", "title": "Reviews - Babymother.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008165", "title": "Reviews - Le bossu/ on guard!", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_008166", "title": "Reviews - Character/ karakter.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_008167", "title": "Reviews - Cousin Bette.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_008168", "title": "Reviews - Hands/ ladoni.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008169", "title": "Reviews - The horse whisperer.", "pages": "pp. 42-43 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008165", "title": "Reviews - Le bossu/ on guard!"}
-next: {"id": "upfiperiod_008167", "title": "Reviews - Cousin Bette."}
-citations: {"chicago": "Philip Horne, “Reviews - Character/ karakter,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 40–41.", "mla": "Horne, Philip. “Reviews - Character/ karakter.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, pp. 40–41.", "apa": "Horne, P. (1998, Sept). Reviews - Character/ karakter. <em>Sight and Sound</em>, <em>8</em>(9), 40–41."}
+nearby: [{"id": "upfiperiod_008163", "title": "Reviews. Armageddon.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_008164", "title": "Reviews. Babymother.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008165", "title": "Reviews. Le bossu/ on guard!", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_008166", "title": "Reviews. Character/ karakter.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_008167", "title": "Reviews. Cousin Bette.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_008168", "title": "Reviews. Hands/ ladoni.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008169", "title": "Reviews. The horse whisperer.", "pages": "pp. 42-43 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008165", "title": "Reviews. Le bossu/ on guard!"}
+next: {"id": "upfiperiod_008167", "title": "Reviews. Cousin Bette."}
+citations: {"chicago": "Philip Horne, “Reviews. Character/ karakter,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 40–41.", "mla": "Horne, Philip. “Reviews. Character/ karakter.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, pp. 40–41.", "apa": "Horne, P. (1998, Sept). Reviews. Character/ karakter. <em>Sight and Sound</em>, <em>8</em>(9), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

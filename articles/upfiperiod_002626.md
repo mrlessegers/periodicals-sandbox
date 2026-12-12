@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Shame."
-title_html: "Film Reviews - Shame."
+title: "Film Reviews. Shame."
+title_html: "Film Reviews. Shame."
 permalink: "/articles/upfiperiod_002626.html"
 objectid: "upfiperiod_002626"
 article_identifier: "UPFI-TCC-PER-00067.024"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 24
 issue_total: 50
-nearby: [{"id": "upfiperiod_002623", "title": "Bringing History into the Present through Film: An Historian in the Archives of Nuremberg.", "pages": "pp. 34-39 (6 p)", "here": false}, {"id": "upfiperiod_002624", "title": "Freedom and Its Discontents: An Interview with Asghar Farhadi.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_002625", "title": "The Birth of an Empire: An Interview with John Sayles.", "pages": "pp. 44-48 (5 p)", "here": false}, {"id": "upfiperiod_002626", "title": "Film Reviews - Shame.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_002627", "title": "Film Reviews - The Autobiography of Nicolae Ceausescu.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002628", "title": "Film Reviews - Moneyball.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002629", "title": "Film Reviews - Granito: How to Nail a Dictator.", "pages": "pp. 55-57 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002623", "title": "Bringing History into the Present through Film: An Historian in the Archives of Nuremberg.", "pages": "pp. 34-39 (6 p)", "here": false}, {"id": "upfiperiod_002624", "title": "Freedom and Its Discontents: An Interview with Asghar Farhadi.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_002625", "title": "The Birth of an Empire: An Interview with John Sayles.", "pages": "pp. 44-48 (5 p)", "here": false}, {"id": "upfiperiod_002626", "title": "Film Reviews. Shame.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_002627", "title": "Film Reviews. The Autobiography of Nicolae Ceausescu.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002628", "title": "Film Reviews. Moneyball.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002629", "title": "Film Reviews. Granito: How to Nail a Dictator.", "pages": "pp. 55-57 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_002625", "title": "The Birth of an Empire: An Interview with John Sayles."}
-next: {"id": "upfiperiod_002627", "title": "Film Reviews - The Autobiography of Nicolae Ceausescu."}
-citations: {"chicago": "Adam Nayman, “Film Reviews - Shame,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 50–51.", "mla": "Nayman, Adam. “Film Reviews - Shame.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 50–51.", "apa": "Nayman, A. (2011, Winter). Film Reviews - Shame. <em>Cineaste</em>, <em>37</em>(1), 50–51."}
+next: {"id": "upfiperiod_002627", "title": "Film Reviews. The Autobiography of Nicolae Ceausescu."}
+citations: {"chicago": "Adam Nayman, “Film Reviews. Shame,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 50–51.", "mla": "Nayman, Adam. “Film Reviews. Shame.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 50–51.", "apa": "Nayman, A. (2011, Winter). Film Reviews. Shame. <em>Cineaste</em>, <em>37</em>(1), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

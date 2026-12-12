@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Good Marriage (Le Beau Mariage)."
-title_html: "Video - <em>A Good Marriage (Le Beau Mariage)</em>."
+title: "Video. A Good Marriage (Le Beau Mariage)."
+title_html: "Video. <em>A Good Marriage (Le Beau Mariage)</em>."
 permalink: "/articles/upfiperiod_003632.html"
 objectid: "upfiperiod_003632"
 article_identifier: "UPFI-TCC-PER-00081.089"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 89
 issue_total: 131
-nearby: [{"id": "upfiperiod_003629", "title": "Video - <em>Django</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003630", "title": "Video - <em>Doc Hollywood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003631", "title": "Video - <em>Double Impact</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003632", "title": "Video - <em>A Good Marriage (Le Beau Mariage)</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003633", "title": "Video - <em>Guilty by Suspicion</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003634", "title": "Video - <em>Hellraiser</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003635", "title": "Video - <em>An Impudent Girl (L'Effrontee)</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003631", "title": "Video - <em>Double Impact</em>."}
-next: {"id": "upfiperiod_003633", "title": "Video - <em>Guilty by Suspicion</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>A Good Marriage (Le Beau Mariage)</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>A Good Marriage (Le Beau Mariage)</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - A Good Marriage (Le Beau Mariage). <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003629", "title": "Video. <em>Django</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003630", "title": "Video. <em>Doc Hollywood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003631", "title": "Video. <em>Double Impact</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003632", "title": "Video. <em>A Good Marriage (Le Beau Mariage)</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003633", "title": "Video. <em>Guilty by Suspicion</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003634", "title": "Video. <em>Hellraiser</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003635", "title": "Video. <em>An Impudent Girl (L'Effrontee)</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003631", "title": "Video. <em>Double Impact</em>."}
+next: {"id": "upfiperiod_003633", "title": "Video. <em>Guilty by Suspicion</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>A Good Marriage (Le Beau Mariage)</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>A Good Marriage (Le Beau Mariage)</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. A Good Marriage (Le Beau Mariage). <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

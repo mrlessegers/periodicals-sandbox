@@ -26,7 +26,7 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 20
-nearby: [{"id": "upfiperiod_013512", "title": "The \"Boggy\" Man", "pages": "pp. 13-18, 71 (7 p)", "here": true}, {"id": "upfiperiod_013513", "title": "Horrorcade: Shivers and Crypts", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013514", "title": "To Hell and Back with Spawn", "pages": "pp. 20-26, 75 (8 p)", "here": false}, {"id": "upfiperiod_013515", "title": "The Video Eye of Dr. Cyclops - <em>The Stepford Wives</em> (ANCHOR BAY).", "pages": "p. 28 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013512", "title": "The \"Boggy\" Man", "pages": "pp. 13-18, 71 (7 p)", "here": true}, {"id": "upfiperiod_013513", "title": "Horrorcade: Shivers and Crypts", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013514", "title": "To Hell and Back with Spawn", "pages": "pp. 20-26, 75 (8 p)", "here": false}, {"id": "upfiperiod_013515", "title": "The Video Eye of Dr. Cyclops. <em>The Stepford Wives</em> (ANCHOR BAY).", "pages": "p. 28 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013513", "title": "Horrorcade: Shivers and Crypts"}
 citations: {"chicago": "John Wooley, “The \"Boggy\" Man,” <em>Fangoria</em> no. 165 (Aug 1997): 13–18, 71.", "mla": "Wooley, John. “The \"Boggy\" Man.” <em>Fangoria</em>, no. 165, Aug 1997, pp. 13–18, 71.", "apa": "Wooley, J. (1997, Aug). The \"Boggy\" Man. <em>Fangoria</em>(165), 13–18, 71."}

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - A personal journey with Martin Scorsese through American movies."
-title_html: "Books - A personal journey with Martin Scorsese through American movies."
+title: "Books. A personal journey with Martin Scorsese through American movies."
+title_html: "Books. A personal journey with Martin Scorsese through American movies."
 permalink: "/articles/upfiperiod_007717.html"
 objectid: "upfiperiod_007717"
 article_identifier: "UPFI-TCC-PER-00117.033"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 33
 issue_total: 129
-nearby: [{"id": "upfiperiod_007714", "title": "Books - The beginning of the cinema in England, 1894-1901. Vo. 5, 1900.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007715", "title": "Books - Edison's kinetoscope and its films: a history to 1986.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007716", "title": "Books - The movie game: the film business in Britain, Europe, and America.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007717", "title": "Books - A personal journey with Martin Scorsese through American movies.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007718", "title": "Books - The avengers.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007719", "title": "Books - The godfather book.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007720", "title": "Books - Back to reality? social experience and cultural studies.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007716", "title": "Books - The movie game: the film business in Britain, Europe, and America."}
-next: {"id": "upfiperiod_007718", "title": "Books - The avengers."}
-citations: {"chicago": "Ian Christie, “Books - A personal journey with Martin Scorsese through American movies,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 32.", "mla": "Christie, Ian. “Books - A personal journey with Martin Scorsese through American movies.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 32.", "apa": "Christie, I. (1998, Feb). Books - A personal journey with Martin Scorsese through American movies. <em>Sight and Sound</em>, <em>8</em>(2), 32."}
+nearby: [{"id": "upfiperiod_007714", "title": "Books. The beginning of the cinema in England, 1894-1901. Vo. 5, 1900.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007715", "title": "Books. Edison's kinetoscope and its films: a history to 1986.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007716", "title": "Books. The movie game: the film business in Britain, Europe, and America.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007717", "title": "Books. A personal journey with Martin Scorsese through American movies.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007718", "title": "Books. The avengers.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007719", "title": "Books. The godfather book.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007720", "title": "Books. Back to reality? social experience and cultural studies.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007716", "title": "Books. The movie game: the film business in Britain, Europe, and America."}
+next: {"id": "upfiperiod_007718", "title": "Books. The avengers."}
+citations: {"chicago": "Ian Christie, “Books. A personal journey with Martin Scorsese through American movies,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 32.", "mla": "Christie, Ian. “Books. A personal journey with Martin Scorsese through American movies.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 32.", "apa": "Christie, I. (1998, Feb). Books. A personal journey with Martin Scorsese through American movies. <em>Sight and Sound</em>, <em>8</em>(2), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

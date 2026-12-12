@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - John Woo's Violent Tradition."
-title_html: "Video - <em>John Woo's Violent Tradition</em>."
+title: "Video. John Woo's Violent Tradition."
+title_html: "Video. <em>John Woo's Violent Tradition</em>."
 permalink: "/articles/upfiperiod_006605.html"
 objectid: "upfiperiod_006605"
 article_identifier: "UPFI-TCC-PER-00106.122"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 122
 issue_total: 144
-nearby: [{"id": "upfiperiod_006602", "title": "Video - <em>Crossworlds</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006603", "title": "Video - <em>Dark Breed</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006604", "title": "Video - <em>Firestorm</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006605", "title": "Video - <em>John Woo's Violent Tradition</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_006606", "title": "Video - <em>Savage Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006607", "title": "Video - <em>Sugartime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006608", "title": "Video - <em>Theodore Rex</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006604", "title": "Video - <em>Firestorm</em>."}
-next: {"id": "upfiperiod_006606", "title": "Video - <em>Savage Hearts</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>John Woo's Violent Tradition</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 66.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>John Woo's Violent Tradition</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 66.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - John Woo's Violent Tradition. <em>Sight and Sound</em>, <em>7</em>(2), 66."}
+nearby: [{"id": "upfiperiod_006602", "title": "Video. <em>Crossworlds</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006603", "title": "Video. <em>Dark Breed</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006604", "title": "Video. <em>Firestorm</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006605", "title": "Video. <em>John Woo's Violent Tradition</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_006606", "title": "Video. <em>Savage Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006607", "title": "Video. <em>Sugartime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006608", "title": "Video. <em>Theodore Rex</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006604", "title": "Video. <em>Firestorm</em>."}
+next: {"id": "upfiperiod_006606", "title": "Video. <em>Savage Hearts</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>John Woo's Violent Tradition</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 66.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>John Woo's Violent Tradition</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 66.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. John Woo's Violent Tradition. <em>Sight and Sound</em>, <em>7</em>(2), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

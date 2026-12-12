@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dallas Doll."
-title_html: "Video - Dallas Doll."
+title: "Video. Dallas Doll."
+title_html: "Video. Dallas Doll."
 permalink: "/articles/upfiperiod_005471.html"
 objectid: "upfiperiod_005471"
 article_identifier: "UPFI-TCC-PER-00097.046"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 46
 issue_total: 96
-nearby: [{"id": "upfiperiod_005468", "title": "Video - Greed.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005469", "title": "Video - Amateur.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005470", "title": "Video - Bad Boy Bubby.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005471", "title": "Video - Dallas Doll.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005472", "title": "Video - It Could Happen to You.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005473", "title": "Video - Junior.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005474", "title": "Video - Ladybird Ladybird.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005470", "title": "Video - Bad Boy Bubby."}
-next: {"id": "upfiperiod_005472", "title": "Video - It Could Happen to You."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Dallas Doll,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Dallas Doll.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - Dallas Doll. <em>Sight and Sound</em>, <em>5</em>(7), 60."}
+nearby: [{"id": "upfiperiod_005468", "title": "Video. Greed.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005469", "title": "Video. Amateur.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005470", "title": "Video. Bad Boy Bubby.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005471", "title": "Video. Dallas Doll.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005472", "title": "Video. It Could Happen to You.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005473", "title": "Video. Junior.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005474", "title": "Video. Ladybird Ladybird.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005470", "title": "Video. Bad Boy Bubby."}
+next: {"id": "upfiperiod_005472", "title": "Video. It Could Happen to You."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Dallas Doll,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Dallas Doll.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. Dallas Doll. <em>Sight and Sound</em>, <em>5</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

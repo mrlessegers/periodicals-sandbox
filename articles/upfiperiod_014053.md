@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - John Carpenter: The Prince of Darkness."
-title_html: "Nightmare Library - <em>John Carpenter: The Prince of Darkness</em>."
+title: "Nightmare Library. John Carpenter: The Prince of Darkness."
+title_html: "Nightmare Library. <em>John Carpenter: The Prince of Darkness</em>."
 permalink: "/articles/upfiperiod_014053.html"
 objectid: "upfiperiod_014053"
 article_identifier: "UPFI-TCC-PER-00285.020"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 20
 issue_total: 20
-nearby: [{"id": "upfiperiod_014050", "title": "Nightmare Library - <em>The Policy</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_014051", "title": "Nightmare Library - <em>The Baby Squad</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_014052", "title": "Nightmare Library - <em>Midnight Harvest</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_014053", "title": "Nightmare Library - <em>John Carpenter: The Prince of Darkness</em>.", "pages": "p. 75 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_014052", "title": "Nightmare Library - <em>Midnight Harvest</em>."}
+nearby: [{"id": "upfiperiod_014050", "title": "Nightmare Library. <em>The Policy</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_014051", "title": "Nightmare Library. <em>The Baby Squad</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_014052", "title": "Nightmare Library. <em>Midnight Harvest</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_014053", "title": "Nightmare Library. <em>John Carpenter: The Prince of Darkness</em>.", "pages": "p. 75 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_014052", "title": "Nightmare Library. <em>Midnight Harvest</em>."}
 next: null
-citations: {"chicago": "Steve Swires, “Nightmare Library - <em>John Carpenter: The Prince of Darkness</em>,” <em>Fangoria</em> no. 228 (Nov 2003): 75.", "mla": "Swires, Steve. “Nightmare Library - <em>John Carpenter: The Prince of Darkness</em>.” <em>Fangoria</em>, no. 228, Nov 2003, p. 75.", "apa": "Swires, S. (2003, Nov). Nightmare Library - John Carpenter: The Prince of Darkness. <em>Fangoria</em>(228), 75."}
+citations: {"chicago": "Steve Swires, “Nightmare Library. <em>John Carpenter: The Prince of Darkness</em>,” <em>Fangoria</em> no. 228 (Nov 2003): 75.", "mla": "Swires, Steve. “Nightmare Library. <em>John Carpenter: The Prince of Darkness</em>.” <em>Fangoria</em>, no. 228, Nov 2003, p. 75.", "apa": "Swires, S. (2003, Nov). Nightmare Library. John Carpenter: The Prince of Darkness. <em>Fangoria</em>(228), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

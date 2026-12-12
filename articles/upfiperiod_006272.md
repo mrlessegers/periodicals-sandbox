@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Fractal Dreams: New Media in Social Context."
-title_html: "Books - <em>Fractal Dreams: New Media in Social Context</em>."
+title: "Books. Fractal Dreams: New Media in Social Context."
+title_html: "Books. <em>Fractal Dreams: New Media in Social Context</em>."
 permalink: "/articles/upfiperiod_006272.html"
 objectid: "upfiperiod_006272"
 article_identifier: "UPFI-TCC-PER-00104.043"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 43
 issue_total: 162
-nearby: [{"id": "upfiperiod_006269", "title": "Books - <em>Cinema and Painting: How Art is Used in Film</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006270", "title": "Books - <em>Crime and the Media: The Post-modern Spectacle</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006271", "title": "Books - <em>Cultural Studies Goes to School: Reading adn Teaching Popular Media</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006272", "title": "Books - <em>Fractal Dreams: New Media in Social Context</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_006273", "title": "Books - <em>Media Marathon</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006274", "title": "Books - <em>Moving Images: Understanding Children's Emotional Responses to Television</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006275", "title": "Books - <em>Pop Out: Queer Warhol</em>.", "pages": "p. 44 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006271", "title": "Books - <em>Cultural Studies Goes to School: Reading adn Teaching Popular Media</em>."}
-next: {"id": "upfiperiod_006273", "title": "Books - <em>Media Marathon</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Fractal Dreams: New Media in Social Context</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 43.", "mla": "Christie, Ian, et al. “Books - <em>Fractal Dreams: New Media in Social Context</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 43.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Fractal Dreams: New Media in Social Context. <em>Sight and Sound</em>, <em>6</em>(5), 43."}
+nearby: [{"id": "upfiperiod_006269", "title": "Books. <em>Cinema and Painting: How Art is Used in Film</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006270", "title": "Books. <em>Crime and the Media: The Post-modern Spectacle</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006271", "title": "Books. <em>Cultural Studies Goes to School: Reading adn Teaching Popular Media</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006272", "title": "Books. <em>Fractal Dreams: New Media in Social Context</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_006273", "title": "Books. <em>Media Marathon</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006274", "title": "Books. <em>Moving Images: Understanding Children's Emotional Responses to Television</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006275", "title": "Books. <em>Pop Out: Queer Warhol</em>.", "pages": "p. 44 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006271", "title": "Books. <em>Cultural Studies Goes to School: Reading adn Teaching Popular Media</em>."}
+next: {"id": "upfiperiod_006273", "title": "Books. <em>Media Marathon</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Fractal Dreams: New Media in Social Context</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 43.", "mla": "Christie, Ian, et al. “Books. <em>Fractal Dreams: New Media in Social Context</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 43.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books. Fractal Dreams: New Media in Social Context. <em>Sight and Sound</em>, <em>6</em>(5), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

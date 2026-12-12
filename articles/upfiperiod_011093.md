@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The M.D.."
-title_html: "Nightmare Library - <em>The M.D.</em>."
+title: "Nightmare Library. The M.D.."
+title_html: "Nightmare Library. <em>The M.D.</em>."
 permalink: "/articles/upfiperiod_011093.html"
 objectid: "upfiperiod_011093"
 article_identifier: "UPFI-TCC-PER-00251.019"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 19
 issue_total: 22
-nearby: [{"id": "upfiperiod_011090", "title": "Revenge of the Monster Model Kits. ", "pages": "pp. 46-49, 67 (5 p)", "here": false}, {"id": "upfiperiod_011091", "title": "The Mark of Naschy - Part One.", "pages": "pp. 50-55, 61 (7 p)", "here": false}, {"id": "upfiperiod_011092", "title": "Nightmare Library - <em>American Psycho</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_011093", "title": "Nightmare Library - <em>The M.D.</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_011094", "title": "Nightmare Library - <em>Nightlife</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011095", "title": "Nightmare Library - <em>Psycho-Paths</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_011096", "title": "Nightmare Library - <em>Specters</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011092", "title": "Nightmare Library - <em>American Psycho</em>."}
-next: {"id": "upfiperiod_011094", "title": "Nightmare Library - <em>Nightlife</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>The M.D.</em>,” <em>Fangoria</em> no. 103 (June 1991): 56.", "mla": "Marotta, Linda. “Nightmare Library - <em>The M.D.</em>.” <em>Fangoria</em>, no. 103, June 1991, p. 56.", "apa": "Marotta, L. (1991, June). Nightmare Library - The M.D.. <em>Fangoria</em>(103), 56."}
+nearby: [{"id": "upfiperiod_011090", "title": "Revenge of the Monster Model Kits. ", "pages": "pp. 46-49, 67 (5 p)", "here": false}, {"id": "upfiperiod_011091", "title": "The Mark of Naschy - Part One.", "pages": "pp. 50-55, 61 (7 p)", "here": false}, {"id": "upfiperiod_011092", "title": "Nightmare Library. <em>American Psycho</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_011093", "title": "Nightmare Library. <em>The M.D.</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_011094", "title": "Nightmare Library. <em>Nightlife</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011095", "title": "Nightmare Library. <em>Psycho-Paths</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_011096", "title": "Nightmare Library. <em>Specters</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011092", "title": "Nightmare Library. <em>American Psycho</em>."}
+next: {"id": "upfiperiod_011094", "title": "Nightmare Library. <em>Nightlife</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>The M.D.</em>,” <em>Fangoria</em> no. 103 (June 1991): 56.", "mla": "Marotta, Linda. “Nightmare Library. <em>The M.D.</em>.” <em>Fangoria</em>, no. 103, June 1991, p. 56.", "apa": "Marotta, L. (1991, June). Nightmare Library. The M.D.. <em>Fangoria</em>(103), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

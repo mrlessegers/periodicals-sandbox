@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Split Second."
-title_html: "Video - <em>Split Second</em>."
+title: "Video. Split Second."
+title_html: "Video. <em>Split Second</em>."
 permalink: "/articles/upfiperiod_003654.html"
 objectid: "upfiperiod_003654"
 article_identifier: "UPFI-TCC-PER-00081.111"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 111
 issue_total: 131
-nearby: [{"id": "upfiperiod_003651", "title": "Video - <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003652", "title": "Video - <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003653", "title": "Video - <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video - <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003655", "title": "Video - <em>State of Grade</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003656", "title": "Video - <em>Stepfather III</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003657", "title": "Video - <em>The Terminal Man</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003653", "title": "Video - <em>Sir Henry at Rawlinson's End</em>."}
-next: {"id": "upfiperiod_003655", "title": "Video - <em>State of Grade</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Split Second</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>Split Second</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - Split Second. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003651", "title": "Video. <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003652", "title": "Video. <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003653", "title": "Video. <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video. <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003655", "title": "Video. <em>State of Grade</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003656", "title": "Video. <em>Stepfather III</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003657", "title": "Video. <em>The Terminal Man</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003653", "title": "Video. <em>Sir Henry at Rawlinson's End</em>."}
+next: {"id": "upfiperiod_003655", "title": "Video. <em>State of Grade</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Split Second</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>Split Second</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. Split Second. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

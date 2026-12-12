@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Prospects for Political Cinema Today - Travis Wilkerson."
-title_html: "The Prospects for Political Cinema Today - Travis Wilkerson."
+title: "The Prospects for Political Cinema Today. Travis Wilkerson."
+title_html: "The Prospects for Political Cinema Today. Travis Wilkerson."
 permalink: "/articles/upfiperiod_002618.html"
 objectid: "upfiperiod_002618"
 article_identifier: "UPFI-TCC-PER-00067.016"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 16
 issue_total: 50
-nearby: [{"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today - Sally Potter.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002616", "title": "The Prospects for Political Cinema Today - Kelly Reichardt.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today - John Sayles.", "pages": "pp. 15-16 (1 p)", "here": false}, {"id": "upfiperiod_002618", "title": "The Prospects for Political Cinema Today - Travis Wilkerson.", "pages": "pp. 16-17 (2 p)", "here": true}, {"id": "upfiperiod_002619", "title": "Filming Dengerously: An Interview with David Cronenberg.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_002620", "title": "Life Gone MOD.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_002621", "title": "MOD Man: An Interview with George Feltenstein.", "pages": "pp. 28-29 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today - John Sayles."}
+nearby: [{"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today. Sally Potter.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002616", "title": "The Prospects for Political Cinema Today. Kelly Reichardt.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today. John Sayles.", "pages": "pp. 15-16 (1 p)", "here": false}, {"id": "upfiperiod_002618", "title": "The Prospects for Political Cinema Today. Travis Wilkerson.", "pages": "pp. 16-17 (2 p)", "here": true}, {"id": "upfiperiod_002619", "title": "Filming Dengerously: An Interview with David Cronenberg.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_002620", "title": "Life Gone MOD.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_002621", "title": "MOD Man: An Interview with George Feltenstein.", "pages": "pp. 28-29 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today. John Sayles."}
 next: {"id": "upfiperiod_002619", "title": "Filming Dengerously: An Interview with David Cronenberg."}
-citations: {"chicago": "Travis Wilkerson, “The Prospects for Political Cinema Today - Travis Wilkerson,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 16–17.", "mla": "Wilkerson, Travis. “The Prospects for Political Cinema Today - Travis Wilkerson.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 16–17.", "apa": "Wilkerson, T. (2011, Winter). The Prospects for Political Cinema Today - Travis Wilkerson. <em>Cineaste</em>, <em>37</em>(1), 16–17."}
+citations: {"chicago": "Travis Wilkerson, “The Prospects for Political Cinema Today. Travis Wilkerson,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 16–17.", "mla": "Wilkerson, Travis. “The Prospects for Political Cinema Today. Travis Wilkerson.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 16–17.", "apa": "Wilkerson, T. (2011, Winter). The Prospects for Political Cinema Today. Travis Wilkerson. <em>Cineaste</em>, <em>37</em>(1), 16–17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

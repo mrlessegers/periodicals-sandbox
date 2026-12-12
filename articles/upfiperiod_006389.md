@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - City Hunter."
-title_html: "Video - <em>City Hunter</em>."
+title: "Video. City Hunter."
+title_html: "Video. <em>City Hunter</em>."
 permalink: "/articles/upfiperiod_006389.html"
 objectid: "upfiperiod_006389"
 article_identifier: "UPFI-TCC-PER-00104.160"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 160
 issue_total: 162
-nearby: [{"id": "upfiperiod_006386", "title": "Video - <em>State Secret</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006387", "title": "Video - <em>Suture</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006388", "title": "Video - <em>The Bedroom</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006389", "title": "Video - <em>City Hunter</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_006390", "title": "Video - <em>The Genius of WInsor McCay</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006391", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006388", "title": "Video - <em>The Bedroom</em>."}
-next: {"id": "upfiperiod_006390", "title": "Video - <em>The Genius of WInsor McCay</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>City Hunter</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>City Hunter</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 71.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - City Hunter. <em>Sight and Sound</em>, <em>6</em>(5), 71."}
+nearby: [{"id": "upfiperiod_006386", "title": "Video. <em>State Secret</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006387", "title": "Video. <em>Suture</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006388", "title": "Video. <em>The Bedroom</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006389", "title": "Video. <em>City Hunter</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_006390", "title": "Video. <em>The Genius of WInsor McCay</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006391", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006388", "title": "Video. <em>The Bedroom</em>."}
+next: {"id": "upfiperiod_006390", "title": "Video. <em>The Genius of WInsor McCay</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>City Hunter</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>City Hunter</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 71.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. City Hunter. <em>Sight and Sound</em>, <em>6</em>(5), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinemacabre - Grace."
-title_html: "Cinemacabre - <em>Grace</em>."
+title: "Cinemacabre. Grace."
+title_html: "Cinemacabre. <em>Grace</em>."
 permalink: "/articles/upfiperiod_015200.html"
 objectid: "upfiperiod_015200"
 article_identifier: "UPFI-TCC-PER-00507.030"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 30
 issue_total: 66
-nearby: [{"id": "upfiperiod_015197", "title": "Cinemacabre - <em>Blood Reaper</em> (SILVER NITRATE).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015198", "title": "Cinemacabre - <em>Bloodline</em> (LIONSGATE).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015199", "title": "Cinemacabre - [Shock-O-Rama: Brett Piper and Misty Mundae]", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_015200", "title": "Cinemacabre - <em>Grace</em>.", "pages": "p. 82 (1 p)", "here": true}, {"id": "upfiperiod_015201", "title": "Cinemacabre - <em>Home Delivery</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015202", "title": "Cinemacabre - <em>The Resurrection Apprentice</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015203", "title": "Cinemacabre - <em>Celluloid Horror</em>.", "pages": "pp. 83-84 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_015199", "title": "Cinemacabre - [Shock-O-Rama: Brett Piper and Misty Mundae]"}
-next: {"id": "upfiperiod_015201", "title": "Cinemacabre - <em>Home Delivery</em>."}
-citations: {"chicago": "“Cinemacabre - <em>Grace</em>,” <em>Rue Morgue</em> no. 61 (Halloween 2006): 82.", "mla": "“Cinemacabre - <em>Grace</em>.” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 82.", "apa": "(2006, Halloween). Cinemacabre - Grace. <em>Rue Morgue</em>(61), 82."}
+nearby: [{"id": "upfiperiod_015197", "title": "Cinemacabre. <em>Blood Reaper</em> (SILVER NITRATE).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015198", "title": "Cinemacabre. <em>Bloodline</em> (LIONSGATE).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015199", "title": "Cinemacabre. [Shock-O-Rama: Brett Piper and Misty Mundae]", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_015200", "title": "Cinemacabre. <em>Grace</em>.", "pages": "p. 82 (1 p)", "here": true}, {"id": "upfiperiod_015201", "title": "Cinemacabre. <em>Home Delivery</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015202", "title": "Cinemacabre. <em>The Resurrection Apprentice</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015203", "title": "Cinemacabre. <em>Celluloid Horror</em>.", "pages": "pp. 83-84 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_015199", "title": "Cinemacabre. [Shock-O-Rama: Brett Piper and Misty Mundae]"}
+next: {"id": "upfiperiod_015201", "title": "Cinemacabre. <em>Home Delivery</em>."}
+citations: {"chicago": "“Cinemacabre. <em>Grace</em>,” <em>Rue Morgue</em> no. 61 (Halloween 2006): 82.", "mla": "“Cinemacabre. <em>Grace</em>.” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 82.", "apa": "(2006, Halloween). Cinemacabre. Grace. <em>Rue Morgue</em>(61), 82."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

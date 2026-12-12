@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Frame by Frame."
-title_html: "Editorial - Frame by Frame."
+title: "Editorial. Frame by Frame."
+title_html: "Editorial. Frame by Frame."
 permalink: "/articles/upfiperiod_001747.html"
 objectid: "upfiperiod_001747"
 article_identifier: "UPFI-TCC-PER-00040.001"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 26
-nearby: [{"id": "upfiperiod_001747", "title": "Editorial - Frame by Frame.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_001748", "title": "Tran Anh Hung and the Scents of Vietnam.", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_001749", "title": "Philippine Independence and National Cinema.", "pages": "pp. 8-21 (14 p)", "here": false}, {"id": "upfiperiod_001750", "title": "Mitsuo Yanagimachi: The Maker of Myths.", "pages": "pp. 22-28 (7 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001747", "title": "Editorial. Frame by Frame.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_001748", "title": "Tran Anh Hung and the Scents of Vietnam.", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_001749", "title": "Philippine Independence and National Cinema.", "pages": "pp. 8-21 (14 p)", "here": false}, {"id": "upfiperiod_001750", "title": "Mitsuo Yanagimachi: The Maker of Myths.", "pages": "pp. 22-28 (7 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001748", "title": "Tran Anh Hung and the Scents of Vietnam."}
-citations: {"chicago": "Aruna Vasudev, “Editorial - Frame by Frame,” <em>Cinemaya: The Asian Film Quarterly</em> 24, no. 1 (Summer 1994): 1.", "mla": "Vasudev, Aruna. “Editorial - Frame by Frame.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 24, no. 1, Summer 1994, p. 1.", "apa": "Vasudev, A. (1994, Summer). Editorial - Frame by Frame. <em>Cinemaya: The Asian Film Quarterly</em>, <em>24</em>(1), 1."}
+citations: {"chicago": "Aruna Vasudev, “Editorial. Frame by Frame,” <em>Cinemaya: The Asian Film Quarterly</em> 24, no. 1 (Summer 1994): 1.", "mla": "Vasudev, Aruna. “Editorial. Frame by Frame.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 24, no. 1, Summer 1994, p. 1.", "apa": "Vasudev, A. (1994, Summer). Editorial. Frame by Frame. <em>Cinemaya: The Asian Film Quarterly</em>, <em>24</em>(1), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

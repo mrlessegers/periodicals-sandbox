@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Underground/It etait une fois un pays."
-title_html: "Reviews - <em>Underground/It etait une fois un pays</em>."
+title: "Reviews. Underground/It etait une fois un pays."
+title_html: "Reviews. <em>Underground/It etait une fois un pays</em>."
 permalink: "/articles/upfiperiod_006154.html"
 objectid: "upfiperiod_006154"
 article_identifier: "UPFI-TCC-PER-00103.029"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 29
 issue_total: 103
-nearby: [{"id": "upfiperiod_006151", "title": "Reviews - <em>Sense and Sensibility</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006152", "title": "Reviews - <em>Toy Story</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006153", "title": "Reviews - <em>Trainspotting</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006154", "title": "Reviews - <em>Underground/It etait une fois un pays</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_006155", "title": "Reviews - <em>The Underneath</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006156", "title": "Reviews - <em>When Saturday Comes</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006157", "title": "Video - <em>The Big Sleep</em>.", "pages": "p. 56 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006153", "title": "Reviews - <em>Trainspotting</em>."}
-next: {"id": "upfiperiod_006155", "title": "Reviews - <em>The Underneath</em>."}
-citations: {"chicago": "Tony Rayns, “Reviews - <em>Underground/It etait une fois un pays</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 53–54.", "mla": "Rayns, Tony. “Reviews - <em>Underground/It etait une fois un pays</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 53–54.", "apa": "Rayns, T. (1996, Mar). Reviews - Underground/It etait une fois un pays. <em>Sight and Sound</em>, <em>6</em>(3), 53–54."}
+nearby: [{"id": "upfiperiod_006151", "title": "Reviews. <em>Sense and Sensibility</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006152", "title": "Reviews. <em>Toy Story</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006153", "title": "Reviews. <em>Trainspotting</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006154", "title": "Reviews. <em>Underground/It etait une fois un pays</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_006155", "title": "Reviews. <em>The Underneath</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006156", "title": "Reviews. <em>When Saturday Comes</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006157", "title": "Video. <em>The Big Sleep</em>.", "pages": "p. 56 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006153", "title": "Reviews. <em>Trainspotting</em>."}
+next: {"id": "upfiperiod_006155", "title": "Reviews. <em>The Underneath</em>."}
+citations: {"chicago": "Tony Rayns, “Reviews. <em>Underground/It etait une fois un pays</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 53–54.", "mla": "Rayns, Tony. “Reviews. <em>Underground/It etait une fois un pays</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 53–54.", "apa": "Rayns, T. (1996, Mar). Reviews. Underground/It etait une fois un pays. <em>Sight and Sound</em>, <em>6</em>(3), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

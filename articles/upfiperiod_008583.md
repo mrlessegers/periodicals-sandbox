@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Friday night lights."
-title_html: "Reviews - Friday night lights."
+title: "Reviews. Friday night lights."
+title_html: "Reviews. Friday night lights."
 permalink: "/articles/upfiperiod_008583.html"
 objectid: "upfiperiod_008583"
 article_identifier: "UPFI-TCC-PER-00125.035"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 35
 issue_total: 91
-nearby: [{"id": "upfiperiod_008580", "title": "Reviews - A common thread.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_008581", "title": "Reviews - Duma.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008582", "title": "Reviews - Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews - Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_008584", "title": "Reviews - Guerrilla the taking of Patty Hearst.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008585", "title": "Reviews - Guess who.", "pages": "pp. 54 & 56 (2 p)", "here": false}, {"id": "upfiperiod_008586", "title": "Reviews - Heimat 3 a chronicle of endings and beginnings .", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008582", "title": "Reviews - Five."}
-next: {"id": "upfiperiod_008584", "title": "Reviews - Guerrilla the taking of Patty Hearst."}
-citations: {"chicago": "Ali Jaafar, “Reviews - Friday night lights,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 52–53.", "mla": "Jaafar, Ali. “Reviews - Friday night lights.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 52–53.", "apa": "Jaafar, A. (2005, June). Reviews - Friday night lights. <em>Sight and Sound</em>, <em>15</em>(6), 52–53."}
+nearby: [{"id": "upfiperiod_008580", "title": "Reviews. A common thread.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_008581", "title": "Reviews. Duma.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008582", "title": "Reviews. Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews. Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_008584", "title": "Reviews. Guerrilla the taking of Patty Hearst.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008585", "title": "Reviews. Guess who.", "pages": "pp. 54 & 56 (2 p)", "here": false}, {"id": "upfiperiod_008586", "title": "Reviews. Heimat 3 a chronicle of endings and beginnings .", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008582", "title": "Reviews. Five."}
+next: {"id": "upfiperiod_008584", "title": "Reviews. Guerrilla the taking of Patty Hearst."}
+citations: {"chicago": "Ali Jaafar, “Reviews. Friday night lights,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 52–53.", "mla": "Jaafar, Ali. “Reviews. Friday night lights.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 52–53.", "apa": "Jaafar, A. (2005, June). Reviews. Friday night lights. <em>Sight and Sound</em>, <em>15</em>(6), 52–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

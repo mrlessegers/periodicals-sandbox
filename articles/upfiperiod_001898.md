@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In Profile - Rentaro Mikuni: Outsider in a Conformist Land."
-title_html: "In Profile - Rentaro Mikuni: Outsider in a Conformist Land."
+title: "In Profile. Rentaro Mikuni: Outsider in a Conformist Land."
+title_html: "In Profile. Rentaro Mikuni: Outsider in a Conformist Land."
 permalink: "/articles/upfiperiod_001898.html"
 objectid: "upfiperiod_001898"
 article_identifier: "UPFI-TCC-PER-00044.007"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 7
 issue_total: 28
-nearby: [{"id": "upfiperiod_001895", "title": "Outrageous Fortune: China's Film Industry Takes a Roller-Coaster Ride.", "pages": "pp. 17-19 (3 p)", "here": false}, {"id": "upfiperiod_001896", "title": "In Memoriam - Call him Ishmael.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_001897", "title": "Edward Yang - Mahjong: Urban Travails.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_001898", "title": "In Profile - Rentaro Mikuni: Outsider in a Conformist Land.", "pages": "pp. 28-34 (7 p)", "here": true}, {"id": "upfiperiod_001899", "title": "On Screen - <em>Floating Life</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_001900", "title": "On Screen - <em>Ri Guang Xia Gu (Sun Valley)</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_001901", "title": "On Screen - <em>Kavkazski Plennik (The Prisoner of the Caucasus)</em>.", "pages": "pp. 37-39 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001895", "title": "Outrageous Fortune: China's Film Industry Takes a Roller-Coaster Ride.", "pages": "pp. 17-19 (3 p)", "here": false}, {"id": "upfiperiod_001896", "title": "In Memoriam - Call him Ishmael.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_001897", "title": "Edward Yang - Mahjong: Urban Travails.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_001898", "title": "In Profile. Rentaro Mikuni: Outsider in a Conformist Land.", "pages": "pp. 28-34 (7 p)", "here": true}, {"id": "upfiperiod_001899", "title": "On Screen. <em>Floating Life</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_001900", "title": "On Screen. <em>Ri Guang Xia Gu (Sun Valley)</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_001901", "title": "On Screen. <em>Kavkazski Plennik (The Prisoner of the Caucasus)</em>.", "pages": "pp. 37-39 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_001897", "title": "Edward Yang - Mahjong: Urban Travails."}
-next: {"id": "upfiperiod_001899", "title": "On Screen - <em>Floating Life</em>."}
-citations: {"chicago": "Max Tessier, “In Profile - Rentaro Mikuni: Outsider in a Conformist Land,” <em>Cinemaya: The Asian Film Quarterly</em> 33, no. 1 (Summer 1996): 28–34.", "mla": "Tessier, Max. “In Profile - Rentaro Mikuni: Outsider in a Conformist Land.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 33, no. 1, Summer 1996, pp. 28–34.", "apa": "Tessier, M. (1996, Summer). In Profile - Rentaro Mikuni: Outsider in a Conformist Land. <em>Cinemaya: The Asian Film Quarterly</em>, <em>33</em>(1), 28–34."}
+next: {"id": "upfiperiod_001899", "title": "On Screen. <em>Floating Life</em>."}
+citations: {"chicago": "Max Tessier, “In Profile. Rentaro Mikuni: Outsider in a Conformist Land,” <em>Cinemaya: The Asian Film Quarterly</em> 33, no. 1 (Summer 1996): 28–34.", "mla": "Tessier, Max. “In Profile. Rentaro Mikuni: Outsider in a Conformist Land.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 33, no. 1, Summer 1996, pp. 28–34.", "apa": "Tessier, M. (1996, Summer). In Profile. Rentaro Mikuni: Outsider in a Conformist Land. <em>Cinemaya: The Asian Film Quarterly</em>, <em>33</em>(1), 28–34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

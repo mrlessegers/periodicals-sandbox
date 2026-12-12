@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Triangle."
-title_html: "Reviews - Triangle."
+title: "Reviews. Triangle."
+title_html: "Reviews. Triangle."
 permalink: "/articles/upfiperiod_008708.html"
 objectid: "upfiperiod_008708"
 article_identifier: "UPFI-TCC-PER-00126.068"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 68
 issue_total: 94
-nearby: [{"id": "upfiperiod_008705", "title": "Reviews - Sorority Row.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008706", "title": "Reviews - Tales from the golden age.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_008707", "title": "Reviews - Thirst.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008708", "title": "Reviews - Triangle.", "pages": "p. 80 (1 p)", "here": true}, {"id": "upfiperiod_008709", "title": "Reviews - Welcome.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008710", "title": "Reviews - Whiteout.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008711", "title": "Close-up - England expects: that Hamilton woman; Alexander Korda's private lies.", "pages": "p. 84 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008707", "title": "Reviews - Thirst."}
-next: {"id": "upfiperiod_008709", "title": "Reviews - Welcome."}
-citations: {"chicago": "Anton Bitel, “Reviews - Triangle,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 80.", "mla": "Bitel, Anton. “Reviews - Triangle.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 80.", "apa": "Bitel, A. (2009, Nov). Reviews - Triangle. <em>Sight and Sound</em>, <em>19</em>(11), 80."}
+nearby: [{"id": "upfiperiod_008705", "title": "Reviews. Sorority Row.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008706", "title": "Reviews. Tales from the golden age.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_008707", "title": "Reviews. Thirst.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008708", "title": "Reviews. Triangle.", "pages": "p. 80 (1 p)", "here": true}, {"id": "upfiperiod_008709", "title": "Reviews. Welcome.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008710", "title": "Reviews. Whiteout.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008711", "title": "Close-up - England expects: that Hamilton woman; Alexander Korda's private lies.", "pages": "p. 84 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008707", "title": "Reviews. Thirst."}
+next: {"id": "upfiperiod_008709", "title": "Reviews. Welcome."}
+citations: {"chicago": "Anton Bitel, “Reviews. Triangle,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 80.", "mla": "Bitel, Anton. “Reviews. Triangle.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 80.", "apa": "Bitel, A. (2009, Nov). Reviews. Triangle. <em>Sight and Sound</em>, <em>19</em>(11), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

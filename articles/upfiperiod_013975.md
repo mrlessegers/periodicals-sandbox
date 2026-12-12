@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Barber (VELOCITY)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Barber</em> (VELOCITY)."
+title: "The Video Eye of Dr. Cyclops. The Barber (VELOCITY)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Barber</em> (VELOCITY)."
 permalink: "/articles/upfiperiod_013975.html"
 objectid: "upfiperiod_013975"
 article_identifier: "UPFI-TCC-PER-00282.005"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 5
 issue_total: 21
-nearby: [{"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops - <em>Killer Rats</em> (VELOCITY/DEJ).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops - <em>Psyclops</em> (MTI).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops - <em>Bludgeoned</em> (DEAD ALIVE).", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_013975", "title": "The Video Eye of Dr. Cyclops - <em>The Barber</em> (VELOCITY).", "pages": "p. 23 (1 p)", "here": true}, {"id": "upfiperiod_013976", "title": "The Video Eye of Dr. Cyclops - <em>Python 2</em> (FOX).", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_013977", "title": "Willard: The New Rat Pack", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_013978", "title": "A Confederacy of Corpses", "pages": "pp. 30-33 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops - <em>Bludgeoned</em> (DEAD ALIVE)."}
-next: {"id": "upfiperiod_013976", "title": "The Video Eye of Dr. Cyclops - <em>Python 2</em> (FOX)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Barber</em> (VELOCITY),” <em>Fangoria</em> no. 221 (Apr 2003): 23.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Barber</em> (VELOCITY).” <em>Fangoria</em>, no. 221, Apr 2003, p. 23.", "apa": "(2003, Apr). The Video Eye of Dr. Cyclops - The Barber (VELOCITY). <em>Fangoria</em>(221), 23."}
+nearby: [{"id": "upfiperiod_013972", "title": "The Video Eye of Dr. Cyclops. <em>Killer Rats</em> (VELOCITY/DEJ).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013973", "title": "The Video Eye of Dr. Cyclops. <em>Psyclops</em> (MTI).", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops. <em>Bludgeoned</em> (DEAD ALIVE).", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_013975", "title": "The Video Eye of Dr. Cyclops. <em>The Barber</em> (VELOCITY).", "pages": "p. 23 (1 p)", "here": true}, {"id": "upfiperiod_013976", "title": "The Video Eye of Dr. Cyclops. <em>Python 2</em> (FOX).", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_013977", "title": "Willard: The New Rat Pack", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_013978", "title": "A Confederacy of Corpses", "pages": "pp. 30-33 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013974", "title": "The Video Eye of Dr. Cyclops. <em>Bludgeoned</em> (DEAD ALIVE)."}
+next: {"id": "upfiperiod_013976", "title": "The Video Eye of Dr. Cyclops. <em>Python 2</em> (FOX)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Barber</em> (VELOCITY),” <em>Fangoria</em> no. 221 (Apr 2003): 23.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Barber</em> (VELOCITY).” <em>Fangoria</em>, no. 221, Apr 2003, p. 23.", "apa": "(2003, Apr). The Video Eye of Dr. Cyclops. The Barber (VELOCITY). <em>Fangoria</em>(221), 23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

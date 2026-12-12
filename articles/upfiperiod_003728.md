@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Book of Love."
-title_html: "Video - <em>Book of Love</em>."
+title: "Video. Book of Love."
+title_html: "Video. <em>Book of Love</em>."
 permalink: "/articles/upfiperiod_003728.html"
 objectid: "upfiperiod_003728"
 article_identifier: "UPFI-TCC-PER-00082.053"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 53
 issue_total: 158
-nearby: [{"id": "upfiperiod_003725", "title": "Reviews - <em>Mean Streets</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003726", "title": "Reviews - <em>The Attendant</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_003727", "title": "Reviews - <em>Now That It's Morning</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_003728", "title": "Video - <em>Book of Love</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003729", "title": "Video - <em>The Bridge</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003730", "title": "Video - <em>Buffy the Vampire Slayer</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003731", "title": "Video - <em>California Man</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003727", "title": "Reviews - <em>Now That It's Morning</em>."}
-next: {"id": "upfiperiod_003729", "title": "Video - <em>The Bridge</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Book of Love</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 66.", "mla": "Kermode, Mark. “Video - <em>Book of Love</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 66.", "apa": "Kermode, M. (1993, Apr). Video - Book of Love. <em>Sight and Sound</em>, <em>3</em>(4), 66."}
+nearby: [{"id": "upfiperiod_003725", "title": "Reviews. <em>Mean Streets</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003726", "title": "Reviews. <em>The Attendant</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_003727", "title": "Reviews. <em>Now That It's Morning</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_003728", "title": "Video. <em>Book of Love</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003729", "title": "Video. <em>The Bridge</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003730", "title": "Video. <em>Buffy the Vampire Slayer</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003731", "title": "Video. <em>California Man</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003727", "title": "Reviews. <em>Now That It's Morning</em>."}
+next: {"id": "upfiperiod_003729", "title": "Video. <em>The Bridge</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Book of Love</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 66.", "mla": "Kermode, Mark. “Video. <em>Book of Love</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 66.", "apa": "Kermode, M. (1993, Apr). Video. Book of Love. <em>Sight and Sound</em>, <em>3</em>(4), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

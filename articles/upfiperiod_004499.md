@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Prelud to a Kiss."
-title_html: "Video - <em>Prelud to a Kiss</em>."
+title: "Video. Prelud to a Kiss."
+title_html: "Video. <em>Prelud to a Kiss</em>."
 permalink: "/articles/upfiperiod_004499.html"
 objectid: "upfiperiod_004499"
 article_identifier: "UPFI-TCC-PER-00088.053"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 53
 issue_total: 124
-nearby: [{"id": "upfiperiod_004496", "title": "Video - <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004497", "title": "Video - <em>Free Cinema - A Compilation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004498", "title": "Video - <em>The Piano</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004499", "title": "Video - <em>Prelud to a Kiss</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_004500", "title": "Video - <em>The Concierge (US Title: For Love or Money)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004501", "title": "Video - <em>Dave</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004502", "title": "Video - <em>Hocus Pocus</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004498", "title": "Video - <em>The Piano</em>."}
-next: {"id": "upfiperiod_004500", "title": "Video - <em>The Concierge (US Title: For Love or Money)</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Prelud to a Kiss</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 67.", "mla": "Dean, Peter. “Video - <em>Prelud to a Kiss</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 67.", "apa": "Dean, P. (1994, June). Video - Prelud to a Kiss. <em>Sight and Sound</em>, <em>4</em>(6), 67."}
+nearby: [{"id": "upfiperiod_004496", "title": "Video. <em>Violent Cop (Sono otoko, kyobo ni tsuki)</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004497", "title": "Video. <em>Free Cinema - A Compilation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004498", "title": "Video. <em>The Piano</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_004499", "title": "Video. <em>Prelud to a Kiss</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_004500", "title": "Video. <em>The Concierge (US Title: For Love or Money)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004501", "title": "Video. <em>Dave</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004502", "title": "Video. <em>Hocus Pocus</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004498", "title": "Video. <em>The Piano</em>."}
+next: {"id": "upfiperiod_004500", "title": "Video. <em>The Concierge (US Title: For Love or Money)</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Prelud to a Kiss</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 67.", "mla": "Dean, Peter. “Video. <em>Prelud to a Kiss</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 67.", "apa": "Dean, P. (1994, June). Video. Prelud to a Kiss. <em>Sight and Sound</em>, <em>4</em>(6), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

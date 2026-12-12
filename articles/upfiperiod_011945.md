@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Biblio watchdog - Jamie Lee Curtis: scream queen."
-title_html: "Biblio watchdog - Jamie Lee Curtis: scream queen."
+title: "Biblio watchdog. Jamie Lee Curtis: scream queen."
+title_html: "Biblio watchdog. Jamie Lee Curtis: scream queen."
 permalink: "/articles/upfiperiod_011945.html"
 objectid: "upfiperiod_011945"
 article_identifier: "UPFI-TCC-PER-00168.031"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 31
 issue_total: 31
-nearby: [{"id": "upfiperiod_011942", "title": "Biblio watchdog - Horror! 333 films to scare you death.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011943", "title": "Biblio watchdog - Horror noir: where cinema's dark sisters meet.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011944", "title": "Biblio watchdog - Ingrid pitt, queen of horror: the complete career.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_011945", "title": "Biblio watchdog - Jamie Lee Curtis: scream queen.", "pages": "p. 78 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_011944", "title": "Biblio watchdog - Ingrid pitt, queen of horror: the complete career."}
+nearby: [{"id": "upfiperiod_011942", "title": "Biblio watchdog. Horror! 333 films to scare you death.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011943", "title": "Biblio watchdog. Horror noir: where cinema's dark sisters meet.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011944", "title": "Biblio watchdog. Ingrid pitt, queen of horror: the complete career.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_011945", "title": "Biblio watchdog. Jamie Lee Curtis: scream queen.", "pages": "p. 78 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_011944", "title": "Biblio watchdog. Ingrid pitt, queen of horror: the complete career."}
 next: null
-citations: {"chicago": "Tim Lucas, “Biblio watchdog - Jamie Lee Curtis: scream queen,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 78.", "mla": "Lucas, Tim. “Biblio watchdog - Jamie Lee Curtis: scream queen.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, p. 78.", "apa": "Lucas, T. (2011, Mar-Apr). Biblio watchdog - Jamie Lee Curtis: scream queen. <em>Video Watchdog</em>, <em>1</em>(161), 78."}
+citations: {"chicago": "Tim Lucas, “Biblio watchdog. Jamie Lee Curtis: scream queen,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 78.", "mla": "Lucas, Tim. “Biblio watchdog. Jamie Lee Curtis: scream queen.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, p. 78.", "apa": "Lucas, T. (2011, Mar-Apr). Biblio watchdog. Jamie Lee Curtis: scream queen. <em>Video Watchdog</em>, <em>1</em>(161), 78."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

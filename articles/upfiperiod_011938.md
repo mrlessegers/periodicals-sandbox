@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Audio watchdog - Nine inch network."
-title_html: "Audio watchdog - Nine inch network."
+title: "Audio watchdog. Nine inch network."
+title_html: "Audio watchdog. Nine inch network."
 permalink: "/articles/upfiperiod_011938.html"
 objectid: "upfiperiod_011938"
 article_identifier: "UPFI-TCC-PER-00168.024"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 24
 issue_total: 31
-nearby: [{"id": "upfiperiod_011935", "title": "DVDs - TCM spotlight: Charlie Chan collection.", "pages": "pp. 62-65 (4 p)", "here": false}, {"id": "upfiperiod_011936", "title": "DVDs - Urban action collection: 4 film favorites.", "pages": "pp. 66-69 (4 p)", "here": false}, {"id": "upfiperiod_011937", "title": "AVI watchdog - The original OSS 117.", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_011938", "title": "Audio watchdog - Nine inch network.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_011939", "title": "Audio watchdog - Mondo cane.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011940", "title": "Audio watchdog - Big boss man.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011941", "title": "Audio watchdog - Left freedom ring.", "pages": "p. 75 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011935", "title": "DVDs. TCM spotlight: Charlie Chan collection.", "pages": "pp. 62-65 (4 p)", "here": false}, {"id": "upfiperiod_011936", "title": "DVDs. Urban action collection: 4 film favorites.", "pages": "pp. 66-69 (4 p)", "here": false}, {"id": "upfiperiod_011937", "title": "AVI watchdog - The original OSS 117.", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_011938", "title": "Audio watchdog. Nine inch network.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_011939", "title": "Audio watchdog. Mondo cane.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011940", "title": "Audio watchdog. Big boss man.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011941", "title": "Audio watchdog. Left freedom ring.", "pages": "p. 75 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_011937", "title": "AVI watchdog - The original OSS 117."}
-next: {"id": "upfiperiod_011939", "title": "Audio watchdog - Mondo cane."}
-citations: {"chicago": "Douglas E. Winter, “Audio watchdog - Nine inch network,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 74.", "mla": "Winter, Douglas E.. “Audio watchdog - Nine inch network.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, p. 74.", "apa": "Winter, D. E. (2011, Mar-Apr). Audio watchdog - Nine inch network. <em>Video Watchdog</em>, <em>1</em>(161), 74."}
+next: {"id": "upfiperiod_011939", "title": "Audio watchdog. Mondo cane."}
+citations: {"chicago": "Douglas E. Winter, “Audio watchdog. Nine inch network,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 74.", "mla": "Winter, Douglas E.. “Audio watchdog. Nine inch network.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, p. 74.", "apa": "Winter, D. E. (2011, Mar-Apr). Audio watchdog. Nine inch network. <em>Video Watchdog</em>, <em>1</em>(161), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

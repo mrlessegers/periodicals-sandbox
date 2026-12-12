@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Screenings - Love & Mercy."
-title_html: "Screenings - Love & Mercy."
+title: "Screenings. Love & Mercy."
+title_html: "Screenings. Love & Mercy."
 permalink: "/articles/upfiperiod_010818.html"
 objectid: "upfiperiod_010818"
 article_identifier: "UPFI-TCC-PER-00159.069"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 69
 issue_total: 101
-nearby: [{"id": "upfiperiod_010815", "title": "Festivals - Berlin - Lost horizons: at Berlin this year, you could feel the push and pull between idealism and disillusionment.", "pages": "pp. 62-65 (4 p)", "here": false}, {"id": "upfiperiod_010816", "title": "Screenings - Far from the madding crowd.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_010817", "title": "Screenings - Eden.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_010818", "title": "Screenings - Love & Mercy.", "pages": "pp. 68-70 (3 p)", "here": true}, {"id": "upfiperiod_010819", "title": "Screenings - Results.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_010820", "title": "Short takes - Good kill.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010821", "title": "Short takes  - In the name of my daughter.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010817", "title": "Screenings - Eden."}
-next: {"id": "upfiperiod_010819", "title": "Screenings - Results."}
-citations: {"chicago": "Chuck Norris, “Screenings - Love & Mercy,” <em>Film Comment</em> 51, no. 5 (May-June 2015): 68–70.", "mla": "Norris, Chuck. “Screenings - Love & Mercy.” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, pp. 68–70.", "apa": "Norris, C. (2015, May-June). Screenings - Love & Mercy. <em>Film Comment</em>, <em>51</em>(5), 68–70."}
+nearby: [{"id": "upfiperiod_010815", "title": "Festivals. Berlin - Lost horizons: at Berlin this year, you could feel the push and pull between idealism and disillusionment.", "pages": "pp. 62-65 (4 p)", "here": false}, {"id": "upfiperiod_010816", "title": "Screenings. Far from the madding crowd.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_010817", "title": "Screenings. Eden.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_010818", "title": "Screenings. Love & Mercy.", "pages": "pp. 68-70 (3 p)", "here": true}, {"id": "upfiperiod_010819", "title": "Screenings. Results.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_010820", "title": "Short takes. Good kill.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010821", "title": "Short takes . In the name of my daughter.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010817", "title": "Screenings. Eden."}
+next: {"id": "upfiperiod_010819", "title": "Screenings. Results."}
+citations: {"chicago": "Chuck Norris, “Screenings. Love & Mercy,” <em>Film Comment</em> 51, no. 5 (May-June 2015): 68–70.", "mla": "Norris, Chuck. “Screenings. Love & Mercy.” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, pp. 68–70.", "apa": "Norris, C. (2015, May-June). Screenings. Love & Mercy. <em>Film Comment</em>, <em>51</em>(5), 68–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

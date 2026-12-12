@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Wild Bunch."
-title_html: "Video - <em>The Wild Bunch</em>."
+title: "Video. The Wild Bunch."
+title_html: "Video. <em>The Wild Bunch</em>."
 permalink: "/articles/upfiperiod_006334.html"
 objectid: "upfiperiod_006334"
 article_identifier: "UPFI-TCC-PER-00104.105"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 105
 issue_total: 162
-nearby: [{"id": "upfiperiod_006331", "title": "Video - <em>The Quick and the Dead</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006332", "title": "Video - <em>While You Were Sleeping</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006333", "title": "Video - <em>Bad Company</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006334", "title": "Video - <em>The Wild Bunch</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006335", "title": "Video - <em>The Beast with Five Fingers</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006336", "title": "Video - <em>Blue Juice</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006337", "title": "Video - <em>Butterfly Kiss</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006333", "title": "Video - <em>Bad Company</em>."}
-next: {"id": "upfiperiod_006335", "title": "Video - <em>The Beast with Five Fingers</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Wild Bunch</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 67.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Wild Bunch</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 67.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - The Wild Bunch. <em>Sight and Sound</em>, <em>6</em>(5), 67."}
+nearby: [{"id": "upfiperiod_006331", "title": "Video. <em>The Quick and the Dead</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006332", "title": "Video. <em>While You Were Sleeping</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006333", "title": "Video. <em>Bad Company</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006334", "title": "Video. <em>The Wild Bunch</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006335", "title": "Video. <em>The Beast with Five Fingers</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006336", "title": "Video. <em>Blue Juice</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006337", "title": "Video. <em>Butterfly Kiss</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006333", "title": "Video. <em>Bad Company</em>."}
+next: {"id": "upfiperiod_006335", "title": "Video. <em>The Beast with Five Fingers</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Wild Bunch</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 67.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Wild Bunch</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 67.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. The Wild Bunch. <em>Sight and Sound</em>, <em>6</em>(5), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

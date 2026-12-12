@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Beverly Hillbillies."
-title_html: "Video - The Beverly Hillbillies."
+title: "Video. The Beverly Hillbillies."
+title_html: "Video. The Beverly Hillbillies."
 permalink: "/articles/upfiperiod_005273.html"
 objectid: "upfiperiod_005273"
 article_identifier: "UPFI-TCC-PER-00095.047"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 47
 issue_total: 89
-nearby: [{"id": "upfiperiod_005270", "title": "Video - Full Eclipse. ", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005271", "title": "Video - Fortress. ", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005272", "title": "Video - Killing Machine. ", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005273", "title": "Video - The Beverly Hillbillies.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005274", "title": "Video - Fixing the Shadow.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005275", "title": "Video - The Getaway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005276", "title": "Video - Hostille Hostages.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005272", "title": "Video - Killing Machine. "}
-next: {"id": "upfiperiod_005274", "title": "Video - Fixing the Shadow."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - The Beverly Hillbillies,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - The Beverly Hillbillies.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - The Beverly Hillbillies. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005270", "title": "Video. Full Eclipse.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005271", "title": "Video. Fortress.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005272", "title": "Video. Killing Machine.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005273", "title": "Video. The Beverly Hillbillies.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005274", "title": "Video. Fixing the Shadow.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005275", "title": "Video. The Getaway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005276", "title": "Video. Hostille Hostages.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005272", "title": "Video. Killing Machine."}
+next: {"id": "upfiperiod_005274", "title": "Video. Fixing the Shadow."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. The Beverly Hillbillies,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. The Beverly Hillbillies.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. The Beverly Hillbillies. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

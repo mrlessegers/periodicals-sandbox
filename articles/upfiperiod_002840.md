@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home Video - Death in Garden."
-title_html: "Home Video - Death in Garden."
+title: "Home Video. Death in Garden."
+title_html: "Home Video. Death in Garden."
 permalink: "/articles/upfiperiod_002840.html"
 objectid: "upfiperiod_002840"
 article_identifier: "UPFI-TCC-PER-00072.041"
@@ -26,10 +26,10 @@ issue_year: "2017"
 link_external: ""
 position: 41
 issue_total: 61
-nearby: [{"id": "upfiperiod_002837", "title": "Film Reviews - The Lovers.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002838", "title": "Home Video - Blow-Up.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002839", "title": "Home Video - His Girl Friday /  The Front Page.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002840", "title": "Home Video - Death in Garden.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_002841", "title": "Home Video - Drunken Master.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002842", "title": "Home Video - Three Brothers.", "pages": "pp. 62-64 (3 p)", "here": false}, {"id": "upfiperiod_002843", "title": "Home Video - The Young Pope.", "pages": "pp. 64-66 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002839", "title": "Home Video - His Girl Friday /  The Front Page."}
-next: {"id": "upfiperiod_002841", "title": "Home Video - Drunken Master."}
-citations: {"chicago": "Julie Jones, “Home Video - Death in Garden,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 58–60.", "mla": "Jones, Julie. “Home Video - Death in Garden.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 58–60.", "apa": "Jones, J. (2017, Fall). Home Video - Death in Garden. <em>Cineaste</em>, <em>42</em>(4), 58–60."}
+nearby: [{"id": "upfiperiod_002837", "title": "Film Reviews. The Lovers.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002838", "title": "Home Video. Blow-Up.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002839", "title": "Home Video. His Girl Friday /  The Front Page.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002840", "title": "Home Video. Death in Garden.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_002841", "title": "Home Video. Drunken Master.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002842", "title": "Home Video. Three Brothers.", "pages": "pp. 62-64 (3 p)", "here": false}, {"id": "upfiperiod_002843", "title": "Home Video. The Young Pope.", "pages": "pp. 64-66 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002839", "title": "Home Video. His Girl Friday /  The Front Page."}
+next: {"id": "upfiperiod_002841", "title": "Home Video. Drunken Master."}
+citations: {"chicago": "Julie Jones, “Home Video. Death in Garden,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 58–60.", "mla": "Jones, Julie. “Home Video. Death in Garden.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 58–60.", "apa": "Jones, J. (2017, Fall). Home Video. Death in Garden. <em>Cineaste</em>, <em>42</em>(4), 58–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

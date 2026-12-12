@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - To Sir With Love 2."
-title_html: "Video - <em>To Sir With Love 2</em>."
+title: "Video. To Sir With Love 2."
+title_html: "Video. <em>To Sir With Love 2</em>."
 permalink: "/articles/upfiperiod_006691.html"
 objectid: "upfiperiod_006691"
 article_identifier: "UPFI-TCC-PER-00107.063"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 63
 issue_total: 97
-nearby: [{"id": "upfiperiod_006688", "title": "Video - <em>Spill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006689", "title": "Video - <em>The Stendhal Syndrome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006690", "title": "Private View - Looking back...", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006691", "title": "Video - <em>To Sir With Love 2</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006692", "title": "Video - <em>The Basketball Diaries</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006693", "title": "Video - <em>Bed Of Roses</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006694", "title": "Video - <em>Une belle fille comme moi</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006690", "title": "Private View - Looking back..."}
-next: {"id": "upfiperiod_006692", "title": "Video - <em>The Basketball Diaries</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>To Sir With Love 2</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>To Sir With Love 2</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - To Sir With Love 2. <em>Sight and Sound</em>, <em>7</em>(4), 61."}
+nearby: [{"id": "upfiperiod_006688", "title": "Video. <em>Spill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006689", "title": "Video. <em>The Stendhal Syndrome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006690", "title": "Private View. Looking back...", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006691", "title": "Video. <em>To Sir With Love 2</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006692", "title": "Video. <em>The Basketball Diaries</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006693", "title": "Video. <em>Bed Of Roses</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006694", "title": "Video. <em>Une belle fille comme moi</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006690", "title": "Private View. Looking back..."}
+next: {"id": "upfiperiod_006692", "title": "Video. <em>The Basketball Diaries</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>To Sir With Love 2</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>To Sir With Love 2</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. To Sir With Love 2. <em>Sight and Sound</em>, <em>7</em>(4), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

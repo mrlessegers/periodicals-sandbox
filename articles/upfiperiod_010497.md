@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Cheap thrills."
-title_html: "Short takes - Cheap thrills."
+title: "Short takes. Cheap thrills."
+title_html: "Short takes. Cheap thrills."
 permalink: "/articles/upfiperiod_010497.html"
 objectid: "upfiperiod_010497"
 article_identifier: "UPFI-TCC-PER-00155.041"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 41
 issue_total: 71
-nearby: [{"id": "upfiperiod_010494", "title": "Screenings - Enemy.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_010495", "title": "Screenings - Only lovers left alive.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010496", "title": "Short takes - Blue ruin.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010497", "title": "Short takes - Cheap thrills.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010498", "title": "Short takes - It felt like love.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010499", "title": "Short takes - The missing picture.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010500", "title": "Short takes - Under the skin.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010496", "title": "Short takes - Blue ruin."}
-next: {"id": "upfiperiod_010498", "title": "Short takes - It felt like love."}
-citations: {"chicago": "Violet Lucca, “Short takes - Cheap thrills,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 72.", "mla": "Lucca, Violet. “Short takes - Cheap thrills.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 72.", "apa": "Lucca, V. (2014, Mar-Apr). Short takes - Cheap thrills. <em>Film Comment</em>, <em>50</em>(3), 72."}
+nearby: [{"id": "upfiperiod_010494", "title": "Screenings. Enemy.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_010495", "title": "Screenings. Only lovers left alive.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010496", "title": "Short takes. Blue ruin.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010497", "title": "Short takes. Cheap thrills.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010498", "title": "Short takes. It felt like love.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010499", "title": "Short takes. The missing picture.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010500", "title": "Short takes. Under the skin.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010496", "title": "Short takes. Blue ruin."}
+next: {"id": "upfiperiod_010498", "title": "Short takes. It felt like love."}
+citations: {"chicago": "Violet Lucca, “Short takes. Cheap thrills,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 72.", "mla": "Lucca, Violet. “Short takes. Cheap thrills.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 72.", "apa": "Lucca, V. (2014, Mar-Apr). Short takes. Cheap thrills. <em>Film Comment</em>, <em>50</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

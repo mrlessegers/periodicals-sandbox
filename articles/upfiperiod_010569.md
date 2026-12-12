@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Made in Hong Kong II - Hong kong's prime movers - Wilson Yip."
-title_html: "Made in Hong Kong II - Hong kong's prime movers - Wilson Yip."
+title: "Made in Hong Kong II. Hong kong's prime movers - Wilson Yip."
+title_html: "Made in Hong Kong II. Hong kong's prime movers - Wilson Yip."
 permalink: "/articles/upfiperiod_010569.html"
 objectid: "upfiperiod_010569"
 article_identifier: "UPFI-TCC-PER-00156.041"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 41
 issue_total: 84
-nearby: [{"id": "upfiperiod_010566", "title": "Made in Hong Kong II - Hong kong's prime movers - Herman Tau.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_010567", "title": "Made in Hong Kong II - Hong kong's prime movers - Donnie Yen.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_010568", "title": "Made in Hong Kong II - Hong kong's prime movers - Miriam Yeung.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010569", "title": "Made in Hong Kong II - Hong kong's prime movers - Wilson Yip.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_010570", "title": "Made in Hong Kong II - Milestones: Key Hong Kong movies 1996-2013.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_010571", "title": "Made in Hong Kong II - Last artisan standing.", "pages": "pp. 44-50 (6 p)", "here": false}, {"id": "upfiperiod_010572", "title": "Made in Hong Kong II - A better tomorrow?", "pages": "pp. 51-53 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_010568", "title": "Made in Hong Kong II - Hong kong's prime movers - Miriam Yeung."}
-next: {"id": "upfiperiod_010570", "title": "Made in Hong Kong II - Milestones: Key Hong Kong movies 1996-2013."}
-citations: {"chicago": "Ross Chen, “Made in Hong Kong II - Hong kong's prime movers - Wilson Yip,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 40–41.", "mla": "Chen, Ross. “Made in Hong Kong II - Hong kong's prime movers - Wilson Yip.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, pp. 40–41.", "apa": "Chen, R. (2014, May-June). Made in Hong Kong II - Hong kong's prime movers - Wilson Yip. <em>Film Comment</em>, <em>50</em>(3), 40–41."}
+nearby: [{"id": "upfiperiod_010566", "title": "Made in Hong Kong II. Hong kong's prime movers - Herman Tau.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_010567", "title": "Made in Hong Kong II. Hong kong's prime movers - Donnie Yen.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_010568", "title": "Made in Hong Kong II. Hong kong's prime movers - Miriam Yeung.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010569", "title": "Made in Hong Kong II. Hong kong's prime movers - Wilson Yip.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_010570", "title": "Made in Hong Kong II. Milestones: Key Hong Kong movies 1996-2013.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_010571", "title": "Made in Hong Kong II. Last artisan standing.", "pages": "pp. 44-50 (6 p)", "here": false}, {"id": "upfiperiod_010572", "title": "Made in Hong Kong II. A better tomorrow?", "pages": "pp. 51-53 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_010568", "title": "Made in Hong Kong II. Hong kong's prime movers - Miriam Yeung."}
+next: {"id": "upfiperiod_010570", "title": "Made in Hong Kong II. Milestones: Key Hong Kong movies 1996-2013."}
+citations: {"chicago": "Ross Chen, “Made in Hong Kong II. Hong kong's prime movers - Wilson Yip,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 40–41.", "mla": "Chen, Ross. “Made in Hong Kong II. Hong kong's prime movers - Wilson Yip.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, pp. 40–41.", "apa": "Chen, R. (2014, May-June). Made in Hong Kong II. Hong kong's prime movers - Wilson Yip. <em>Film Comment</em>, <em>50</em>(3), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

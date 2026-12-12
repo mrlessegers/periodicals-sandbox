@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Housesitter."
-title_html: "Video - <em>Housesitter</em>."
+title: "Video. Housesitter."
+title_html: "Video. <em>Housesitter</em>."
 permalink: "/articles/upfiperiod_003735.html"
 objectid: "upfiperiod_003735"
 article_identifier: "UPFI-TCC-PER-00082.060"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 60
 issue_total: 158
-nearby: [{"id": "upfiperiod_003732", "title": "Video - <em>Carry On Columbus</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003733", "title": "Video - <em>Cool World</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003734", "title": "Video - <em>1492: Conquest of Paradise</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003735", "title": "Video - <em>Housesitter</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003736", "title": "Video - <em>Knight Moves</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003737", "title": "Video - <em>A League of Their Own</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003738", "title": "Video - <em>The Long Day Closes</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003734", "title": "Video - <em>1492: Conquest of Paradise</em>."}
-next: {"id": "upfiperiod_003736", "title": "Video - <em>Knight Moves</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Housesitter</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 66.", "mla": "Kermode, Mark. “Video - <em>Housesitter</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 66.", "apa": "Kermode, M. (1993, Apr). Video - Housesitter. <em>Sight and Sound</em>, <em>3</em>(4), 66."}
+nearby: [{"id": "upfiperiod_003732", "title": "Video. <em>Carry On Columbus</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003733", "title": "Video. <em>Cool World</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003734", "title": "Video. <em>1492: Conquest of Paradise</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003735", "title": "Video. <em>Housesitter</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003736", "title": "Video. <em>Knight Moves</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003737", "title": "Video. <em>A League of Their Own</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003738", "title": "Video. <em>The Long Day Closes</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003734", "title": "Video. <em>1492: Conquest of Paradise</em>."}
+next: {"id": "upfiperiod_003736", "title": "Video. <em>Knight Moves</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Housesitter</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 66.", "mla": "Kermode, Mark. “Video. <em>Housesitter</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 66.", "apa": "Kermode, M. (1993, Apr). Video. Housesitter. <em>Sight and Sound</em>, <em>3</em>(4), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

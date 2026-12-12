@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The quest."
-title_html: "Video - The quest."
+title: "Video. The quest."
+title_html: "Video. The quest."
 permalink: "/articles/upfiperiod_007881.html"
 objectid: "upfiperiod_007881"
 article_identifier: "UPFI-TCC-PER-00118.067"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 67
 issue_total: 119
-nearby: [{"id": "upfiperiod_007878", "title": "Video - Grosse pointe blank.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007879", "title": "Video - Murder at 1600.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007880", "title": "Video - One fine day.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007881", "title": "Video - The quest.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007882", "title": "Video - Romy and Michele's high school reunion.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007883", "title": "Video - Unforgettable.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007884", "title": "Video - Commandments.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007880", "title": "Video - One fine day."}
-next: {"id": "upfiperiod_007882", "title": "Video - Romy and Michele's high school reunion."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The quest,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The quest.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - The quest. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
+nearby: [{"id": "upfiperiod_007878", "title": "Video. Grosse pointe blank.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007879", "title": "Video. Murder at 1600.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007880", "title": "Video. One fine day.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007881", "title": "Video. The quest.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007882", "title": "Video. Romy and Michele's high school reunion.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007883", "title": "Video. Unforgettable.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007884", "title": "Video. Commandments.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007880", "title": "Video. One fine day."}
+next: {"id": "upfiperiod_007882", "title": "Video. Romy and Michele's high school reunion."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The quest,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The quest.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. The quest. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

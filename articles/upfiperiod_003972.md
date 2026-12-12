@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Night of the Deamon."
-title_html: "Video - <em>Night of the Deamon</em>."
+title: "Video. Night of the Deamon."
+title_html: "Video. <em>Night of the Deamon</em>."
 permalink: "/articles/upfiperiod_003972.html"
 objectid: "upfiperiod_003972"
 article_identifier: "UPFI-TCC-PER-00083.138"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 138
 issue_total: 143
-nearby: [{"id": "upfiperiod_003969", "title": "Video - <em>Daughter of Darkness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003970", "title": "Video - <em>The Devil to Pay</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003971", "title": "Video - <em>Meantime</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003972", "title": "Video - <em>Night of the Deamon</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_003973", "title": "Video - <em>Prozzie</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003974", "title": "Video - <em>Raffles</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003975", "title": "Video - <em>The Warning</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003971", "title": "Video - <em>Meantime</em>."}
-next: {"id": "upfiperiod_003973", "title": "Video - <em>Prozzie</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Night of the Deamon</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 63.", "mla": "Dean, Peter. “Video - <em>Night of the Deamon</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 63.", "apa": "Dean, P. (1993, Dec). Video - Night of the Deamon. <em>Sight and Sound</em>, <em>3</em>(12), 63."}
+nearby: [{"id": "upfiperiod_003969", "title": "Video. <em>Daughter of Darkness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003970", "title": "Video. <em>The Devil to Pay</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003971", "title": "Video. <em>Meantime</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003972", "title": "Video. <em>Night of the Deamon</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_003973", "title": "Video. <em>Prozzie</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003974", "title": "Video. <em>Raffles</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003975", "title": "Video. <em>The Warning</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003971", "title": "Video. <em>Meantime</em>."}
+next: {"id": "upfiperiod_003973", "title": "Video. <em>Prozzie</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Night of the Deamon</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 63.", "mla": "Dean, Peter. “Video. <em>Night of the Deamon</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 63.", "apa": "Dean, P. (1993, Dec). Video. Night of the Deamon. <em>Sight and Sound</em>, <em>3</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Watchdog news - A beauty of a beast."
-title_html: "Watchdog news - A beauty of a beast."
+title: "Watchdog news. A beauty of a beast."
+title_html: "Watchdog news. A beauty of a beast."
 permalink: "/articles/upfiperiod_011826.html"
 objectid: "upfiperiod_011826"
 article_identifier: "UPFI-TCC-PER-00165.002"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 2
 issue_total: 30
-nearby: [{"id": "upfiperiod_011825", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011826", "title": "Watchdog news - A beauty of a beast.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_011827", "title": "Watchdog news - Kinowelt does it better: German DVDs go a step further.", "pages": "pp. 5-11 (7 p)", "here": false}, {"id": "upfiperiod_011828", "title": "Video tapevine - It's a way out teddy bear happenin'!", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_011829", "title": "Video tapevine - It's a haunted hppenin'!", "pages": "pp. 12-13 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011825", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011826", "title": "Watchdog news. A beauty of a beast.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_011827", "title": "Watchdog news. Kinowelt does it better: German DVDs go a step further.", "pages": "pp. 5-11 (7 p)", "here": false}, {"id": "upfiperiod_011828", "title": "Video tapevine. It's a way out teddy bear happenin'!", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_011829", "title": "Video tapevine. It's a haunted hppenin'!", "pages": "pp. 12-13 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_011825", "title": "The watchdog barks."}
-next: {"id": "upfiperiod_011827", "title": "Watchdog news - Kinowelt does it better: German DVDs go a step further."}
-citations: {"chicago": "Tim Lucas, “Watchdog news - A beauty of a beast,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 4–5.", "mla": "Lucas, Tim. “Watchdog news - A beauty of a beast.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 4–5.", "apa": "Lucas, T. (2003, May). Watchdog news - A beauty of a beast. <em>Video Watchdog</em>, <em>1</em>(95), 4–5."}
+next: {"id": "upfiperiod_011827", "title": "Watchdog news. Kinowelt does it better: German DVDs go a step further."}
+citations: {"chicago": "Tim Lucas, “Watchdog news. A beauty of a beast,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 4–5.", "mla": "Lucas, Tim. “Watchdog news. A beauty of a beast.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 4–5.", "apa": "Lucas, T. (2003, May). Watchdog news. A beauty of a beast. <em>Video Watchdog</em>, <em>1</em>(95), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Kingdom of heaven."
-title_html: "Reviews - Kingdom of heaven."
+title: "Reviews. Kingdom of heaven."
+title_html: "Reviews. Kingdom of heaven."
 permalink: "/articles/upfiperiod_008593.html"
 objectid: "upfiperiod_008593"
 article_identifier: "UPFI-TCC-PER-00125.045"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 45
 issue_total: 91
-nearby: [{"id": "upfiperiod_008590", "title": "Reviews - The hitchhiker's guide to the galaxy.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008591", "title": "Reviews - Inside deep throat.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_008592", "title": "Reviews - It's all gone Pete Tong.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008593", "title": "Reviews - Kingdom of heaven.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_008594", "title": "Reviews - The league of gentlemen's apocalypse.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_008595", "title": "Reviews - Man of the house.", "pages": "pp. 66-68 (2 p)", "here": false}, {"id": "upfiperiod_008596", "title": "Reviews - Mondays in the sun.", "pages": "pp. 68-69 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008592", "title": "Reviews - It's all gone Pete Tong."}
-next: {"id": "upfiperiod_008594", "title": "Reviews - The league of gentlemen's apocalypse."}
-citations: {"chicago": "Nick James, “Reviews - Kingdom of heaven,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 64–65.", "mla": "James, Nick. “Reviews - Kingdom of heaven.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 64–65.", "apa": "James, N. (2005, June). Reviews - Kingdom of heaven. <em>Sight and Sound</em>, <em>15</em>(6), 64–65."}
+nearby: [{"id": "upfiperiod_008590", "title": "Reviews. The hitchhiker's guide to the galaxy.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_008591", "title": "Reviews. Inside deep throat.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_008592", "title": "Reviews. It's all gone Pete Tong.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008593", "title": "Reviews. Kingdom of heaven.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_008594", "title": "Reviews. The league of gentlemen's apocalypse.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_008595", "title": "Reviews. Man of the house.", "pages": "pp. 66-68 (2 p)", "here": false}, {"id": "upfiperiod_008596", "title": "Reviews. Mondays in the sun.", "pages": "pp. 68-69 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008592", "title": "Reviews. It's all gone Pete Tong."}
+next: {"id": "upfiperiod_008594", "title": "Reviews. The league of gentlemen's apocalypse."}
+citations: {"chicago": "Nick James, “Reviews. Kingdom of heaven,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 64–65.", "mla": "James, Nick. “Reviews. Kingdom of heaven.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 64–65.", "apa": "James, N. (2005, June). Reviews. Kingdom of heaven. <em>Sight and Sound</em>, <em>15</em>(6), 64–65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

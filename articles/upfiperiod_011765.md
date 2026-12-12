@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdisc/DVD - Executioners; Wing chun."
-title_html: "Laserdisc/DVD - Executioners; Wing chun."
+title: "Laserdisc/DVD. Executioners; Wing chun."
+title_html: "Laserdisc/DVD. Executioners; Wing chun."
 permalink: "/articles/upfiperiod_011765.html"
 objectid: "upfiperiod_011765"
 article_identifier: "UPFI-TCC-PER-00163.024"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 24
 issue_total: 40
-nearby: [{"id": "upfiperiod_011762", "title": "Laserdisc/DVD - A Chinese ghost story: the Tsui Hark animation.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011763", "title": "Laserdisc/DVD - Darkman.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_011764", "title": "Laserdisc/DVD - The devil's advocate.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011765", "title": "Laserdisc/DVD - Executioners; Wing chun.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_011766", "title": "Laserdisc/DVD - Flubber.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011767", "title": "Laserdisc/DVD - Full alert.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_011768", "title": "Laserdisc/DVD - Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror.", "pages": "pp. 60-63 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_011764", "title": "Laserdisc/DVD - The devil's advocate."}
-next: {"id": "upfiperiod_011766", "title": "Laserdisc/DVD - Flubber."}
-citations: {"chicago": "John Charles, “Laserdisc/DVD - Executioners; Wing chun,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 58.", "mla": "Charles, John. “Laserdisc/DVD - Executioners; Wing chun.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 58.", "apa": "Charles, J. (1998, July-Aug). Laserdisc/DVD - Executioners; Wing chun. <em>Video Watchdog</em>, <em>1</em>(46), 58."}
+nearby: [{"id": "upfiperiod_011762", "title": "Laserdisc/DVD. A Chinese ghost story: the Tsui Hark animation.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011763", "title": "Laserdisc/DVD. Darkman.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_011764", "title": "Laserdisc/DVD. The devil's advocate.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011765", "title": "Laserdisc/DVD. Executioners; Wing chun.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_011766", "title": "Laserdisc/DVD. Flubber.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011767", "title": "Laserdisc/DVD. Full alert.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_011768", "title": "Laserdisc/DVD. Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror.", "pages": "pp. 60-63 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_011764", "title": "Laserdisc/DVD. The devil's advocate."}
+next: {"id": "upfiperiod_011766", "title": "Laserdisc/DVD. Flubber."}
+citations: {"chicago": "John Charles, “Laserdisc/DVD. Executioners; Wing chun,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 58.", "mla": "Charles, John. “Laserdisc/DVD. Executioners; Wing chun.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 58.", "apa": "Charles, J. (1998, July-Aug). Laserdisc/DVD. Executioners; Wing chun. <em>Video Watchdog</em>, <em>1</em>(46), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

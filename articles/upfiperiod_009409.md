@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - distributor wanted."
-title_html: "Opening shots - distributor wanted. "
+title: "Opening shots. distributor wanted."
+title_html: "Opening shots. distributor wanted."
 permalink: "/articles/upfiperiod_009409.html"
 objectid: "upfiperiod_009409"
 article_identifier: "UPFI-TCC-PER-00140.009"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 9
 issue_total: 51
-nearby: [{"id": "upfiperiod_009406", "title": "Opening shots - news from Asia. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009407", "title": "Opening shots - frame-up: Grégori Derengere.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009408", "title": "Opening shots - my jolly corner: Guy Maddin's movie treasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009409", "title": "Opening shots - distributor wanted. ", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009410", "title": "Opening shots - strange bedfellows. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009411", "title": "Opening shots - couch potato heads.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009412", "title": "Opening shots - short ends.", "pages": "pp. 8-9 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009408", "title": "Opening shots - my jolly corner: Guy Maddin's movie treasures."}
-next: {"id": "upfiperiod_009410", "title": "Opening shots - strange bedfellows. "}
-citations: {"chicago": "Kent Jones, “Opening shots - distributor wanted,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 8.", "mla": "Jones, Kent. “Opening shots - distributor wanted.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 8.", "apa": "Jones, K. (2004, Mar-Apr). Opening shots - distributor wanted. <em>Film Comment</em>, <em>40</em>(2), 8."}
+nearby: [{"id": "upfiperiod_009406", "title": "Opening shots. news from Asia.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009407", "title": "Opening shots. frame-up: Grégori Derengere.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009408", "title": "Opening shots. my jolly corner: Guy Maddin's movie treasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009409", "title": "Opening shots. distributor wanted.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009410", "title": "Opening shots. strange bedfellows.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009411", "title": "Opening shots. couch potato heads.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009412", "title": "Opening shots. short ends.", "pages": "pp. 8-9 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009408", "title": "Opening shots. my jolly corner: Guy Maddin's movie treasures."}
+next: {"id": "upfiperiod_009410", "title": "Opening shots. strange bedfellows."}
+citations: {"chicago": "Kent Jones, “Opening shots. distributor wanted,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 8.", "mla": "Jones, Kent. “Opening shots. distributor wanted.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 8.", "apa": "Jones, K. (2004, Mar-Apr). Opening shots. distributor wanted. <em>Film Comment</em>, <em>40</em>(2), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

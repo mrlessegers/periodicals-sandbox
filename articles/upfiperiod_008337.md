@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Orphans."
-title_html: "Video - Orphans."
+title: "Video. Orphans."
+title_html: "Video. Orphans."
 permalink: "/articles/upfiperiod_008337.html"
 objectid: "upfiperiod_008337"
 article_identifier: "UPFI-TCC-PER-00122.093"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 93
 issue_total: 99
-nearby: [{"id": "upfiperiod_008334", "title": "Video - Donald Cammell's wild side.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008335", "title": "Video - The Manchurian candidate.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008336", "title": "Video - Notorious.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008337", "title": "Video - Orphans.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008338", "title": "Video - The paradine case.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008339", "title": "Video - Raging bull.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008340", "title": "Video - Rebecca.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008336", "title": "Video - Notorious."}
-next: {"id": "upfiperiod_008338", "title": "Video - The paradine case."}
-citations: {"chicago": "Geoffrey Macnab, “Video - Orphans,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video - Orphans.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video - Orphans. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
+nearby: [{"id": "upfiperiod_008334", "title": "Video. Donald Cammell's wild side.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008335", "title": "Video. The Manchurian candidate.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008336", "title": "Video. Notorious.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008337", "title": "Video. Orphans.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_008338", "title": "Video. The paradine case.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008339", "title": "Video. Raging bull.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008340", "title": "Video. Rebecca.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008336", "title": "Video. Notorious."}
+next: {"id": "upfiperiod_008338", "title": "Video. The paradine case."}
+citations: {"chicago": "Geoffrey Macnab, “Video. Orphans,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 63.", "mla": "Macnab, Geoffrey. “Video. Orphans.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 63.", "apa": "Macnab, G. (2000, Dec). Video. Orphans. <em>Sight and Sound</em>, <em>10</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Down to you."
-title_html: "Video - Down to you."
+title: "Video. Down to you."
+title_html: "Video. Down to you."
 permalink: "/articles/upfiperiod_008293.html"
 objectid: "upfiperiod_008293"
 article_identifier: "UPFI-TCC-PER-00122.049"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 49
 issue_total: 99
-nearby: [{"id": "upfiperiod_008290", "title": "Reviews - The yards.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008291", "title": "Video - Any given Sunday.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008292", "title": "Video - Deuce Bigalow: male gigolo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008293", "title": "Video - Down to you.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008294", "title": "Video - Stuart Little.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008295", "title": "Video - Final destination.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008296", "title": "Video - Hanging up.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008292", "title": "Video - Deuce Bigalow: male gigolo."}
-next: {"id": "upfiperiod_008294", "title": "Video - Stuart Little."}
-citations: {"chicago": "Danny Leigh, “Video - Down to you,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video - Down to you.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video - Down to you. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
+nearby: [{"id": "upfiperiod_008290", "title": "Reviews. The yards.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008291", "title": "Video. Any given Sunday.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008292", "title": "Video. Deuce Bigalow: male gigolo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008293", "title": "Video. Down to you.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008294", "title": "Video. Stuart Little.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008295", "title": "Video. Final destination.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008296", "title": "Video. Hanging up.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008292", "title": "Video. Deuce Bigalow: male gigolo."}
+next: {"id": "upfiperiod_008294", "title": "Video. Stuart Little."}
+citations: {"chicago": "Danny Leigh, “Video. Down to you,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video. Down to you.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video. Down to you. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

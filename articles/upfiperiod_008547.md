@@ -26,8 +26,8 @@ issue_year: "2005"
 link_external: ""
 position: 109
 issue_total: 109
-nearby: [{"id": "upfiperiod_008544", "title": "Reviews - Wolf creek.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008545", "title": "Reviews - Yes.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008546", "title": "Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_008547", "title": "Reivews - Altman on Altman.", "pages": "p. 94 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_008546", "title": "Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north."}
+nearby: [{"id": "upfiperiod_008544", "title": "Reviews. Wolf creek.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008545", "title": "Reviews. Yes.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008546", "title": "Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_008547", "title": "Reivews - Altman on Altman.", "pages": "p. 94 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_008546", "title": "Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north."}
 next: null
 citations: {"chicago": "Philip Kemp, “Reivews - Altman on Altman,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 94.", "mla": "Kemp, Philip. “Reivews - Altman on Altman.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 94.", "apa": "Kemp, P. (2005, Mar). Reivews - Altman on Altman. <em>Sight and Sound</em>, <em>16</em>(3), 94."}
 location: "Teddy Co Periodical Collection Section"

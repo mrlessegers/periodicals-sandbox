@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Carnage."
-title_html: "Short takes - Carnage."
+title: "Short takes. Carnage."
+title_html: "Short takes. Carnage."
 permalink: "/articles/upfiperiod_009969.html"
 objectid: "upfiperiod_009969"
 article_identifier: "UPFI-TCC-PER-00149.036"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 36
 issue_total: 66
-nearby: [{"id": "upfiperiod_009966", "title": "Screenings - The artist.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009967", "title": "Screenings - Pariah. ", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009968", "title": "Screenings - The skin I live in.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009969", "title": "Short takes - Carnage.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009970", "title": "Short takes - Eames: the architect & the painter.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009971", "title": "Short takes - Into the abyss.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009972", "title": "Short takes - Shame.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009968", "title": "Screenings - The skin I live in."}
-next: {"id": "upfiperiod_009970", "title": "Short takes - Eames: the architect & the painter."}
-citations: {"chicago": "Nicolas Rapold, “Short takes - Carnage,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 72.", "mla": "Rapold, Nicolas. “Short takes - Carnage.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 72.", "apa": "Rapold, N. (2011, Nov-Dec). Short takes - Carnage. <em>Film Comment</em>, <em>47</em>(6), 72."}
+nearby: [{"id": "upfiperiod_009966", "title": "Screenings. The artist.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009967", "title": "Screenings. Pariah.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009968", "title": "Screenings. The skin I live in.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009969", "title": "Short takes. Carnage.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009970", "title": "Short takes. Eames: the architect & the painter.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009971", "title": "Short takes. Into the abyss.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009972", "title": "Short takes. Shame.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009968", "title": "Screenings. The skin I live in."}
+next: {"id": "upfiperiod_009970", "title": "Short takes. Eames: the architect & the painter."}
+citations: {"chicago": "Nicolas Rapold, “Short takes. Carnage,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 72.", "mla": "Rapold, Nicolas. “Short takes. Carnage.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 72.", "apa": "Rapold, N. (2011, Nov-Dec). Short takes. Carnage. <em>Film Comment</em>, <em>47</em>(6), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

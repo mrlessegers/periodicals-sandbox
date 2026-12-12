@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 3
 issue_total: 125
-nearby: [{"id": "upfiperiod_007053", "title": "Editorial - An even break.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007054", "title": "The business - Kubrick countdown... Eszterwho?... Tarantino's back.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007055", "title": "Midnight sun notes - tango lessons.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007056", "title": "Voodoo road.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_007057", "title": "Angels to Earth.", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_007058", "title": "Million man mouthpiece.", "pages": "pp. 16-18 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_007054", "title": "The business - Kubrick countdown... Eszterwho?... Tarantino's back."}
+nearby: [{"id": "upfiperiod_007053", "title": "Editorial. An even break.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007054", "title": "The business. Kubrick countdown... Eszterwho?... Tarantino's back.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007055", "title": "Midnight sun notes - tango lessons.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007056", "title": "Voodoo road.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_007057", "title": "Angels to Earth.", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_007058", "title": "Million man mouthpiece.", "pages": "pp. 16-18 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_007054", "title": "The business. Kubrick countdown... Eszterwho?... Tarantino's back."}
 next: {"id": "upfiperiod_007056", "title": "Voodoo road."}
 citations: {"chicago": "Jonathan Romney, “Midnight sun notes - tango lessons,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 5.", "mla": "Romney, Jonathan. “Midnight sun notes - tango lessons.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 5.", "apa": "Romney, J. (1997, Aug). Midnight sun notes - tango lessons. <em>Sight and Sound</em>, <em>7</em>(8), 5."}
 location: "Teddy Co Periodical Collection Section"

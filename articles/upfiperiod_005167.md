@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Trial By Jury."
-title_html: "Reviews - Trial By Jury. "
+title: "Reviews. Trial By Jury."
+title_html: "Reviews. Trial By Jury."
 permalink: "/articles/upfiperiod_005167.html"
 objectid: "upfiperiod_005167"
 article_identifier: "UPFI-TCC-PER-00094.035"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 35
 issue_total: 93
-nearby: [{"id": "upfiperiod_005164", "title": "Reviews - Shallow Grave. ", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005165", "title": "Reviews - The Specialist. ", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews - Timecop. ", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_005167", "title": "Reviews - Trial By Jury. ", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005168", "title": "Reviews - Vanya on 42nd Street. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005169", "title": "Reviews - Wes Craven's New Nightmare. ", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_005170", "title": "Reviews - Yinshi Nan Nu (Eat Drink Man Woman). ", "pages": "pp. 63-66 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005166", "title": "Reviews - Timecop. "}
-next: {"id": "upfiperiod_005168", "title": "Reviews - Vanya on 42nd Street. "}
-citations: {"chicago": "Woody Hart, “Reviews - Trial By Jury,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 60.", "mla": "Hart, Woody. “Reviews - Trial By Jury.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 60.", "apa": "Hart, W. (1995, Jan). Reviews - Trial By Jury. <em>Sight and Sound</em>, <em>5</em>(1), 60."}
+nearby: [{"id": "upfiperiod_005164", "title": "Reviews. Shallow Grave.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005165", "title": "Reviews. The Specialist.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews. Timecop.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_005167", "title": "Reviews. Trial By Jury.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005168", "title": "Reviews. Vanya on 42nd Street.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005169", "title": "Reviews. Wes Craven's New Nightmare.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_005170", "title": "Reviews. Yinshi Nan Nu (Eat Drink Man Woman).", "pages": "pp. 63-66 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005166", "title": "Reviews. Timecop."}
+next: {"id": "upfiperiod_005168", "title": "Reviews. Vanya on 42nd Street."}
+citations: {"chicago": "Woody Hart, “Reviews. Trial By Jury,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 60.", "mla": "Hart, Woody. “Reviews. Trial By Jury.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 60.", "apa": "Hart, W. (1995, Jan). Reviews. Trial By Jury. <em>Sight and Sound</em>, <em>5</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

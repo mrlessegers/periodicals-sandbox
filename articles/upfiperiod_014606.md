@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Informed voices - Curt Siodmak."
-title_html: "Informed voices - Curt Siodmak."
+title: "Informed voices. Curt Siodmak."
+title_html: "Informed voices. Curt Siodmak."
 permalink: "/articles/upfiperiod_014606.html"
 objectid: "upfiperiod_014606"
 article_identifier: "UPFI-TCC-PER-00175.018"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 18
 issue_total: 39
-nearby: [{"id": "upfiperiod_014603", "title": "Informed voices - Simone Simon.", "pages": "pp. 79-86 (8 p)", "here": false}, {"id": "upfiperiod_014604", "title": "Informed voices - Ray Bradbury.", "pages": "pp. 87-89 (3 p)", "here": false}, {"id": "upfiperiod_014605", "title": "Informed voices - Robert Wise.", "pages": "pp. 90-92 (3 p)", "here": false}, {"id": "upfiperiod_014606", "title": "Informed voices - Curt Siodmak.", "pages": "pp. 93-95 (3 p)", "here": true}, {"id": "upfiperiod_014607", "title": "Informed voices - Kevin McCarthy.", "pages": "pp. 96-99 (4 p)", "here": false}, {"id": "upfiperiod_014608", "title": "Software reviews - Dark planet an exploration of Sci-Fi noir.", "pages": "pp. 100-105 (6 p)", "here": false}, {"id": "upfiperiod_014609", "title": "Software reviews - Availability and condition of Sci-Fi titles on video.", "pages": "p. 106 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014605", "title": "Informed voices - Robert Wise."}
-next: {"id": "upfiperiod_014607", "title": "Informed voices - Kevin McCarthy."}
-citations: {"chicago": "The Perfect Vision, “Informed voices - Curt Siodmak,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 93–95.", "mla": "The Perfect Vision. “Informed voices - Curt Siodmak.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, pp. 93–95.", "apa": "The Perfect Vision (1994, Winter). Informed voices - Curt Siodmak. <em>The Perfect Vision</em>, <em>5</em>(20), 93–95."}
+nearby: [{"id": "upfiperiod_014603", "title": "Informed voices. Simone Simon.", "pages": "pp. 79-86 (8 p)", "here": false}, {"id": "upfiperiod_014604", "title": "Informed voices. Ray Bradbury.", "pages": "pp. 87-89 (3 p)", "here": false}, {"id": "upfiperiod_014605", "title": "Informed voices. Robert Wise.", "pages": "pp. 90-92 (3 p)", "here": false}, {"id": "upfiperiod_014606", "title": "Informed voices. Curt Siodmak.", "pages": "pp. 93-95 (3 p)", "here": true}, {"id": "upfiperiod_014607", "title": "Informed voices. Kevin McCarthy.", "pages": "pp. 96-99 (4 p)", "here": false}, {"id": "upfiperiod_014608", "title": "Software reviews. Dark planet an exploration of Sci-Fi noir.", "pages": "pp. 100-105 (6 p)", "here": false}, {"id": "upfiperiod_014609", "title": "Software reviews. Availability and condition of Sci-Fi titles on video.", "pages": "p. 106 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014605", "title": "Informed voices. Robert Wise."}
+next: {"id": "upfiperiod_014607", "title": "Informed voices. Kevin McCarthy."}
+citations: {"chicago": "The Perfect Vision, “Informed voices. Curt Siodmak,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 93–95.", "mla": "The Perfect Vision. “Informed voices. Curt Siodmak.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, pp. 93–95.", "apa": "The Perfect Vision (1994, Winter). Informed voices. Curt Siodmak. <em>The Perfect Vision</em>, <em>5</em>(20), 93–95."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

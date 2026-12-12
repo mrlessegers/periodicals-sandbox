@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Warriors of virtue."
-title_html: "Video - Warriors of virtue."
+title: "Video. Warriors of virtue."
+title_html: "Video. Warriors of virtue."
 permalink: "/articles/upfiperiod_007996.html"
 objectid: "upfiperiod_007996"
 article_identifier: "UPFI-TCC-PER-00119.062"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 62
 issue_total: 97
-nearby: [{"id": "upfiperiod_007993", "title": "Video - Spawn.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007994", "title": "Video - Speed 2 cruise control.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007995", "title": "Video - That old feeling.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007996", "title": "Video - Warriors of virtue.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007997", "title": "Video - Armageddon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007998", "title": "Video - Beverly hills ninja.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007999", "title": "Video - A Brooklyn state of mind.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007995", "title": "Video - That old feeling."}
-next: {"id": "upfiperiod_007997", "title": "Video - Armageddon."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Warriors of virtue,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Warriors of virtue.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Warriors of virtue. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
+nearby: [{"id": "upfiperiod_007993", "title": "Video. Spawn.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007994", "title": "Video. Speed 2 cruise control.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007995", "title": "Video. That old feeling.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007996", "title": "Video. Warriors of virtue.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007997", "title": "Video. Armageddon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007998", "title": "Video. Beverly hills ninja.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007999", "title": "Video. A Brooklyn state of mind.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007995", "title": "Video. That old feeling."}
+next: {"id": "upfiperiod_007997", "title": "Video. Armageddon."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Warriors of virtue,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Warriors of virtue.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Warriors of virtue. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Things to Come."
-title_html: "Books - <em>Things to Come</em>."
+title: "Books. Things to Come."
+title_html: "Books. <em>Things to Come</em>."
 permalink: "/articles/upfiperiod_005913.html"
 objectid: "upfiperiod_005913"
 article_identifier: "UPFI-TCC-PER-00101.038"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 38
 issue_total: 157
-nearby: [{"id": "upfiperiod_005910", "title": "Books - <em>Queen of the 'B's: Ida Lupino Behind the Camera</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005911", "title": "Books - <em>Wild Strawberries</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005912", "title": "Books - <em>The Biograph in Battle</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005913", "title": "Books - <em>Things to Come</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005914", "title": "Books - <em>Hillbillyland: What the Movies Did to the Mountain & What the Mountains Did to the Movies</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005915", "title": "Books - <em>Main Street Amusements: Movies and Commercial Entertainment in a Southern City, 1896-1930</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005916", "title": "Books - <em>The Mexican Cinema Project</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005912", "title": "Books - <em>The Biograph in Battle</em>."}
-next: {"id": "upfiperiod_005914", "title": "Books - <em>Hillbillyland: What the Movies Did to the Mountain & What the Mountains Did to the Movies</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Things to Come</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 37.", "mla": "Christie, Ian, et al. “Books - <em>Things to Come</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Things to Come. <em>Sight and Sound</em>, <em>5</em>(11), 37."}
+nearby: [{"id": "upfiperiod_005910", "title": "Books. <em>Queen of the 'B's: Ida Lupino Behind the Camera</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005911", "title": "Books. <em>Wild Strawberries</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005912", "title": "Books. <em>The Biograph in Battle</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005913", "title": "Books. <em>Things to Come</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005914", "title": "Books. <em>Hillbillyland: What the Movies Did to the Mountain & What the Mountains Did to the Movies</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005915", "title": "Books. <em>Main Street Amusements: Movies and Commercial Entertainment in a Southern City, 1896-1930</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005916", "title": "Books. <em>The Mexican Cinema Project</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005912", "title": "Books. <em>The Biograph in Battle</em>."}
+next: {"id": "upfiperiod_005914", "title": "Books. <em>Hillbillyland: What the Movies Did to the Mountain & What the Mountains Did to the Movies</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Things to Come</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 37.", "mla": "Christie, Ian, et al. “Books. <em>Things to Come</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Things to Come. <em>Sight and Sound</em>, <em>5</em>(11), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

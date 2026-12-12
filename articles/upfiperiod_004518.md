@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Samurai Cowboy."
-title_html: "Video - <em>Samurai Cowboy</em>."
+title: "Video. Samurai Cowboy."
+title_html: "Video. <em>Samurai Cowboy</em>."
 permalink: "/articles/upfiperiod_004518.html"
 objectid: "upfiperiod_004518"
 article_identifier: "UPFI-TCC-PER-00088.072"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 72
 issue_total: 124
-nearby: [{"id": "upfiperiod_004515", "title": "Video - <em>Motherhood</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004516", "title": "Video - <em>Resort to Kill</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004517", "title": "Video - <em>Roadside Prophets</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004518", "title": "Video - <em>Samurai Cowboy</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004519", "title": "Video - <em>Ticks</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004520", "title": "Video - <em>Vampire Cop</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004521", "title": "Video - <em>Watch It!</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004517", "title": "Video - <em>Roadside Prophets</em>."}
-next: {"id": "upfiperiod_004519", "title": "Video - <em>Ticks</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Samurai Cowboy</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 68.", "mla": "Dean, Peter. “Video - <em>Samurai Cowboy</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 68.", "apa": "Dean, P. (1994, June). Video - Samurai Cowboy. <em>Sight and Sound</em>, <em>4</em>(6), 68."}
+nearby: [{"id": "upfiperiod_004515", "title": "Video. <em>Motherhood</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004516", "title": "Video. <em>Resort to Kill</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004517", "title": "Video. <em>Roadside Prophets</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004518", "title": "Video. <em>Samurai Cowboy</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004519", "title": "Video. <em>Ticks</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004520", "title": "Video. <em>Vampire Cop</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004521", "title": "Video. <em>Watch It!</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004517", "title": "Video. <em>Roadside Prophets</em>."}
+next: {"id": "upfiperiod_004519", "title": "Video. <em>Ticks</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Samurai Cowboy</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 68.", "mla": "Dean, Peter. “Video. <em>Samurai Cowboy</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 68.", "apa": "Dean, P. (1994, June). Video. Samurai Cowboy. <em>Sight and Sound</em>, <em>4</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

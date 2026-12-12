@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Age of Consent."
-title_html: "Video - <em>Age of Consent</em>."
+title: "Video. Age of Consent."
+title_html: "Video. <em>Age of Consent</em>."
 permalink: "/articles/upfiperiod_004983.html"
 objectid: "upfiperiod_004983"
 article_identifier: "UPFI-TCC-PER-00092.074"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 74
 issue_total: 112
-nearby: [{"id": "upfiperiod_004980", "title": "Video - <em>Police Story 3: Supercop</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004981", "title": "Video - <em>Return to Two Moon Junction</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004982", "title": "Video - <em>Skeeter</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004983", "title": "Video - <em>Age of Consent</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004984", "title": "Video - <em>Angels over Broadway</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004985", "title": "Video - <em>Anne and Muriel (Les Deux anglaisses et le continent)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004986", "title": "Video - <em>Army of Darkness</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004982", "title": "Video - <em>Skeeter</em>."}
-next: {"id": "upfiperiod_004984", "title": "Video - <em>Angels over Broadway</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Age of Consent</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Age of Consent</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Age of Consent. <em>Sight and Sound</em>, <em>4</em>(10), 62."}
+nearby: [{"id": "upfiperiod_004980", "title": "Video. <em>Police Story 3: Supercop</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004981", "title": "Video. <em>Return to Two Moon Junction</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004982", "title": "Video. <em>Skeeter</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004983", "title": "Video. <em>Age of Consent</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004984", "title": "Video. <em>Angels over Broadway</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004985", "title": "Video. <em>Anne and Muriel (Les Deux anglaisses et le continent)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004986", "title": "Video. <em>Army of Darkness</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004982", "title": "Video. <em>Skeeter</em>."}
+next: {"id": "upfiperiod_004984", "title": "Video. <em>Angels over Broadway</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Age of Consent</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Age of Consent</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Age of Consent. <em>Sight and Sound</em>, <em>4</em>(10), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

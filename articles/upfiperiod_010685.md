@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Short ends."
-title_html: "Opening shots - Short ends."
+title: "Opening shots. Short ends."
+title_html: "Opening shots. Short ends."
 permalink: "/articles/upfiperiod_010685.html"
 objectid: "upfiperiod_010685"
 article_identifier: "UPFI-TCC-PER-00158.004"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 4
 issue_total: 67
-nearby: [{"id": "upfiperiod_010682", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010683", "title": "Opening shots - Art preservation.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010684", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010685", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": true}, {"id": "upfiperiod_010686", "title": "Opening shots - Hot property - Heart of the country.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010687", "title": "Opening shots - Command performance.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010688", "title": "Opening shots - Comming full circle.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010684", "title": "Opening shots - Must-see movies."}
-next: {"id": "upfiperiod_010686", "title": "Opening shots - Hot property - Heart of the country."}
-citations: {"chicago": "“Opening shots - Short ends,” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 6–10.", "mla": "“Opening shots - Short ends.” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, pp. 6–10.", "apa": "(2014, Sept-Oct). Opening shots - Short ends. <em>Film Comment</em>, <em>50</em>(5), 6–10."}
+nearby: [{"id": "upfiperiod_010682", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010683", "title": "Opening shots. Art preservation.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010684", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010685", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": true}, {"id": "upfiperiod_010686", "title": "Opening shots. Hot property - Heart of the country.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010687", "title": "Opening shots. Command performance.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010688", "title": "Opening shots. Comming full circle.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010684", "title": "Opening shots. Must-see movies."}
+next: {"id": "upfiperiod_010686", "title": "Opening shots. Hot property - Heart of the country."}
+citations: {"chicago": "“Opening shots. Short ends,” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 6–10.", "mla": "“Opening shots. Short ends.” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, pp. 6–10.", "apa": "(2014, Sept-Oct). Opening shots. Short ends. <em>Film Comment</em>, <em>50</em>(5), 6–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

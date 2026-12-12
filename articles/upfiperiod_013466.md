@@ -26,7 +26,7 @@ issue_year: "1997"
 link_external: ""
 position: 2
 issue_total: 24
-nearby: [{"id": "upfiperiod_013465", "title": "The Deadly Blees", "pages": "pp. 12-18 (7 p)", "here": false}, {"id": "upfiperiod_013466", "title": "One Last Scream", "pages": "pp. 19-23, 72 (6 p)", "here": true}, {"id": "upfiperiod_013467", "title": "A Place to Crash", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_013468", "title": "Horrorcade: Shaky \"Quake\"", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_013469", "title": "The Video Eye of Dr. Cyclops - <em>Bugged</em> (TROMA).", "pages": "p. 30 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013465", "title": "The Deadly Blees", "pages": "pp. 12-18 (7 p)", "here": false}, {"id": "upfiperiod_013466", "title": "One Last Scream", "pages": "pp. 19-23, 72 (6 p)", "here": true}, {"id": "upfiperiod_013467", "title": "A Place to Crash", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_013468", "title": "Horrorcade: Shaky \"Quake\"", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_013469", "title": "The Video Eye of Dr. Cyclops. <em>Bugged</em> (TROMA).", "pages": "p. 30 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013465", "title": "The Deadly Blees"}
 next: {"id": "upfiperiod_013467", "title": "A Place to Crash"}
 citations: {"chicago": "Chris Garcia, “One Last Scream,” <em>Fangoria</em> no. 160 (Mar 1997): 19–23, 72.", "mla": "Garcia, Chris. “One Last Scream.” <em>Fangoria</em>, no. 160, Mar 1997, pp. 19–23, 72.", "apa": "Garcia, C. (1997, Mar). One Last Scream. <em>Fangoria</em>(160), 19–23, 72."}

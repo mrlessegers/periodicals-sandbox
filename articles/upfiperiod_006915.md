@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - True blue."
-title_html: "Video - True blue."
+title: "Video. True blue."
+title_html: "Video. True blue."
 permalink: "/articles/upfiperiod_006915.html"
 objectid: "upfiperiod_006915"
 article_identifier: "UPFI-TCC-PER-00109.055"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 55
 issue_total: 100
-nearby: [{"id": "upfiperiod_006912", "title": "Video - Last dance.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006913", "title": "Video - Rough magic.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006914", "title": "Video - Striptease.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006915", "title": "Video - True blue.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006916", "title": "Video - Two much/loco de amor.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006917", "title": "Video - Blue rodeo.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006918", "title": "Video - Bounty hunters.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006914", "title": "Video - Striptease."}
-next: {"id": "upfiperiod_006916", "title": "Video - Two much/loco de amor."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - True blue,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - True blue.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - True blue. <em>Sight and Sound</em>, <em>7</em>(6), 68."}
+nearby: [{"id": "upfiperiod_006912", "title": "Video. Last dance.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006913", "title": "Video. Rough magic.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006914", "title": "Video. Striptease.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006915", "title": "Video. True blue.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006916", "title": "Video. Two much/loco de amor.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006917", "title": "Video. Blue rodeo.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006918", "title": "Video. Bounty hunters.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006914", "title": "Video. Striptease."}
+next: {"id": "upfiperiod_006916", "title": "Video. Two much/loco de amor."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. True blue,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. True blue.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. True blue. <em>Sight and Sound</em>, <em>7</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

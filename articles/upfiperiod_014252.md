@@ -26,9 +26,9 @@ issue_year: "1984"
 link_external: ""
 position: 1
 issue_total: 31
-nearby: [{"id": "upfiperiod_014252", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014253", "title": "The Bookshelf - <em>Zanuck</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014254", "title": "The Bookshelf - <em>The Movies Go to College</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014255", "title": "The Bookshelf - <em>White Heat</em>.", "pages": "p. 20 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014252", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_014253", "title": "The Bookshelf. <em>Zanuck</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014254", "title": "The Bookshelf. <em>The Movies Go to College</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014255", "title": "The Bookshelf. <em>White Heat</em>.", "pages": "p. 20 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014253", "title": "The Bookshelf - <em>Zanuck</em>."}
+next: {"id": "upfiperiod_014253", "title": "The Bookshelf. <em>Zanuck</em>."}
 citations: {"chicago": "Richard Patterson, “From the Editor,” <em>American Cinematographer</em> 65, no. 9 (Oct 1984): 7.", "mla": "Patterson, Richard. “From the Editor.” <em>American Cinematographer</em>, vol. 65, no. 9, Oct 1984, p. 7.", "apa": "Patterson, R. (1984, Oct). From the Editor. <em>American Cinematographer</em>, <em>65</em>(9), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

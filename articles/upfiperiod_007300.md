@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - SubUrbia."
-title_html: "Reviews - SubUrbia."
+title: "Reviews. SubUrbia."
+title_html: "Reviews. SubUrbia."
 permalink: "/articles/upfiperiod_007300.html"
 objectid: "upfiperiod_007300"
 article_identifier: "UPFI-TCC-PER-00113.031"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 31
 issue_total: 93
-nearby: [{"id": "upfiperiod_007297", "title": "Reviews - Pusher.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007298", "title": "Reviews - Shooting fish.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_007299", "title": "Reviews - Spawn.", "pages": "pp. 57-59 (2 p)", "here": false}, {"id": "upfiperiod_007300", "title": "Reviews - SubUrbia.", "pages": "pp. 59-60 (2 p)", "here": true}, {"id": "upfiperiod_007301", "title": "Reviews - The sweet hereafter.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_007302", "title": "Reviews - Temptress moon/fengyue.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_007303", "title": "Reviews - Volcano.", "pages": "pp. 62-63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007299", "title": "Reviews - Spawn."}
-next: {"id": "upfiperiod_007301", "title": "Reviews - The sweet hereafter."}
-citations: {"chicago": "Claire Monk, “Reviews - SubUrbia,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 59–60.", "mla": "Monk, Claire. “Reviews - SubUrbia.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 59–60.", "apa": "Monk, C. (1997, Oct). Reviews - SubUrbia. <em>Sight and Sound</em>, <em>7</em>(10), 59–60."}
+nearby: [{"id": "upfiperiod_007297", "title": "Reviews. Pusher.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007298", "title": "Reviews. Shooting fish.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_007299", "title": "Reviews. Spawn.", "pages": "pp. 57-59 (2 p)", "here": false}, {"id": "upfiperiod_007300", "title": "Reviews. SubUrbia.", "pages": "pp. 59-60 (2 p)", "here": true}, {"id": "upfiperiod_007301", "title": "Reviews. The sweet hereafter.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_007302", "title": "Reviews. Temptress moon/fengyue.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_007303", "title": "Reviews. Volcano.", "pages": "pp. 62-63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007299", "title": "Reviews. Spawn."}
+next: {"id": "upfiperiod_007301", "title": "Reviews. The sweet hereafter."}
+citations: {"chicago": "Claire Monk, “Reviews. SubUrbia,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 59–60.", "mla": "Monk, Claire. “Reviews. SubUrbia.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 59–60.", "apa": "Monk, C. (1997, Oct). Reviews. SubUrbia. <em>Sight and Sound</em>, <em>7</em>(10), 59–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

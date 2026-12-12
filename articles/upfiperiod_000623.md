@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Next Generation - Brent Spiner on Data"
-title_html: "The Next Generation - Brent Spiner on Data"
+title: "The Next Generation. Brent Spiner on Data"
+title_html: "The Next Generation. Brent Spiner on Data"
 permalink: "/articles/upfiperiod_000623.html"
 objectid: "upfiperiod_000623"
 article_identifier: "UPFI-TCC-PER-00014.015"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 15
 issue_total: 52
-nearby: [{"id": "upfiperiod_000620", "title": "The Next Generation - Heading to the Big Screen", "pages": "pp. 31-34 (4 p)", "here": false}, {"id": "upfiperiod_000621", "title": "<em>Star Trek</em> -Jeri Taylor, Script Supervisor.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_000622", "title": "The Next Generation - Chain of Command.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_000623", "title": "The Next Generation - Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation - Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_000626", "title": "The Next Generation - Alien Makeups.", "pages": "p. 50 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_000622", "title": "The Next Generation - Chain of Command."}
+nearby: [{"id": "upfiperiod_000620", "title": "The Next Generation. Heading to the Big Screen", "pages": "pp. 31-34 (4 p)", "here": false}, {"id": "upfiperiod_000621", "title": "<em>Star Trek</em> -Jeri Taylor, Script Supervisor.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_000622", "title": "The Next Generation. Chain of Command.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_000623", "title": "The Next Generation. Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation. Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_000626", "title": "The Next Generation. Alien Makeups.", "pages": "p. 50 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_000622", "title": "The Next Generation. Chain of Command."}
 next: {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble."}
-citations: {"chicago": "Mark A. Altman, “The Next Generation - Brent Spiner on Data,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 42.", "mla": "Altman, Mark A.. “The Next Generation - Brent Spiner on Data.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 42.", "apa": "Altman, M. A. (1993, Oct). The Next Generation - Brent Spiner on Data. <em>Cinefantastique</em>, <em>24</em>(3&4), 42."}
+citations: {"chicago": "Mark A. Altman, “The Next Generation. Brent Spiner on Data,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 42.", "mla": "Altman, Mark A.. “The Next Generation. Brent Spiner on Data.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 42.", "apa": "Altman, M. A. (1993, Oct). The Next Generation. Brent Spiner on Data. <em>Cinefantastique</em>, <em>24</em>(3&4), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

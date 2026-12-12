@@ -26,8 +26,8 @@ issue_year: "2002"
 link_external: ""
 position: 23
 issue_total: 23
-nearby: [{"id": "upfiperiod_013882", "title": "Nightmare Library - <em>Wounds</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013883", "title": "Nightmare Library - <em>Caliban and Other Tales</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013884", "title": "Nightmare Library - <em>Going to Pieces: The Rise and Fall of the Slasher Film 1978-1986</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013926", "title": "Casting the Web", "pages": "pp. 18-22 (5 p)", "here": true}]
-prev: {"id": "upfiperiod_013884", "title": "Nightmare Library - <em>Going to Pieces: The Rise and Fall of the Slasher Film 1978-1986</em>."}
+nearby: [{"id": "upfiperiod_013882", "title": "Nightmare Library. <em>Wounds</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013883", "title": "Nightmare Library. <em>Caliban and Other Tales</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013884", "title": "Nightmare Library. <em>Going to Pieces: The Rise and Fall of the Slasher Film 1978-1986</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013926", "title": "Casting the Web", "pages": "pp. 18-22 (5 p)", "here": true}]
+prev: {"id": "upfiperiod_013884", "title": "Nightmare Library. <em>Going to Pieces: The Rise and Fall of the Slasher Film 1978-1986</em>."}
 next: null
 citations: {"chicago": "Abbie Bernstein, “Casting the Web,” <em>Fangoria</em> no. 215 (Aug 2002): 18–22.", "mla": "Bernstein, Abbie. “Casting the Web.” <em>Fangoria</em>, no. 215, Aug 2002, pp. 18–22.", "apa": "Bernstein, A. (2002, Aug). Casting the Web. <em>Fangoria</em>(215), 18–22."}
 location: "Teddy Co Periodical Collection Section"

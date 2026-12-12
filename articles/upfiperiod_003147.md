@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lean on Me."
-title_html: "Video - <em>Lean on Me</em>."
+title: "Video. Lean on Me."
+title_html: "Video. <em>Lean on Me</em>."
 permalink: "/articles/upfiperiod_003147.html"
 objectid: "upfiperiod_003147"
 article_identifier: "UPFI-TCC-PER-00077.149"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 149
 issue_total: 151
-nearby: [{"id": "upfiperiod_003144", "title": "Video - <em>Dream a Little Dream</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003145", "title": "Video - <em>Fast Gateway</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003146", "title": "Video - <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video - <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003148", "title": "Video - <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003149", "title": "If... - Virtual Berlin.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003146", "title": "Video - <em>Hust-a-bye Baby</em>."}
-next: {"id": "upfiperiod_003148", "title": "Video - <em>Wildcats</em>."}
-citations: {"chicago": "William Green, “Video - <em>Lean on Me</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video - <em>Lean on Me</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video - Lean on Me. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003144", "title": "Video. <em>Dream a Little Dream</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003145", "title": "Video. <em>Fast Gateway</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003146", "title": "Video. <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video. <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003148", "title": "Video. <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003149", "title": "If.... Virtual Berlin.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003146", "title": "Video. <em>Hust-a-bye Baby</em>."}
+next: {"id": "upfiperiod_003148", "title": "Video. <em>Wildcats</em>."}
+citations: {"chicago": "William Green, “Video. <em>Lean on Me</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video. <em>Lean on Me</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video. Lean on Me. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

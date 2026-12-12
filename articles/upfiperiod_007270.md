@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Hall of mirror."
-title_html: "Editorial - Hall of mirror."
+title: "Editorial. Hall of mirror."
+title_html: "Editorial. Hall of mirror."
 permalink: "/articles/upfiperiod_007270.html"
 objectid: "upfiperiod_007270"
 article_identifier: "UPFI-TCC-PER-00113.001"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 93
-nearby: [{"id": "upfiperiod_007270", "title": "Editorial - Hall of mirror.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007271", "title": "The business - Versions of Robbins... No Wacko cameo... Altman recut.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007272", "title": "Edinburgh and Venice notes - Rolling renaissance.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007273", "title": "Being there.", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007270", "title": "Editorial. Hall of mirror.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007271", "title": "The business. Versions of Robbins... No Wacko cameo... Altman recut.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007272", "title": "Edinburgh and Venice notes - Rolling renaissance.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007273", "title": "Being there.", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_007271", "title": "The business - Versions of Robbins... No Wacko cameo... Altman recut."}
-citations: {"chicago": "Nick James, “Editorial - Hall of mirror,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 3.", "mla": "James, Nick. “Editorial - Hall of mirror.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 3.", "apa": "James, N. (1997, Oct). Editorial - Hall of mirror. <em>Sight and Sound</em>, <em>7</em>(10), 3."}
+next: {"id": "upfiperiod_007271", "title": "The business. Versions of Robbins... No Wacko cameo... Altman recut."}
+citations: {"chicago": "Nick James, “Editorial. Hall of mirror,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 3.", "mla": "James, Nick. “Editorial. Hall of mirror.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 3.", "apa": "James, N. (1997, Oct). Editorial. Hall of mirror. <em>Sight and Sound</em>, <em>7</em>(10), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

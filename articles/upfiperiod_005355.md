@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Schindler's List."
-title_html: "Video - Schindler's List."
+title: "Video. Schindler's List."
+title_html: "Video. Schindler's List."
 permalink: "/articles/upfiperiod_005355.html"
 objectid: "upfiperiod_005355"
 article_identifier: "UPFI-TCC-PER-00096.039"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 39
 issue_total: 108
-nearby: [{"id": "upfiperiod_005352", "title": "Reviews - Silent Tongue.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_005353", "title": "Reviews - Star Trek: Generations.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005354", "title": "Reviews - The Heroic Trio (Dongfang San Xia).", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_005355", "title": "Video - Schindler's List.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005356", "title": "Video - When the Party's Over.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005357", "title": "Video - Against the Wall.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005358", "title": "Video - Edvard Munch.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005354", "title": "Reviews - The Heroic Trio (Dongfang San Xia)."}
-next: {"id": "upfiperiod_005356", "title": "Video - When the Party's Over."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Schindler's List,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - Schindler's List.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Schindler's List. <em>Sight and Sound</em>, <em>5</em>(3), 58."}
+nearby: [{"id": "upfiperiod_005352", "title": "Reviews. Silent Tongue.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_005353", "title": "Reviews. Star Trek: Generations.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_005354", "title": "Reviews. The Heroic Trio (Dongfang San Xia).", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_005355", "title": "Video. Schindler's List.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005356", "title": "Video. When the Party's Over.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005357", "title": "Video. Against the Wall.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005358", "title": "Video. Edvard Munch.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005354", "title": "Reviews. The Heroic Trio (Dongfang San Xia)."}
+next: {"id": "upfiperiod_005356", "title": "Video. When the Party's Over."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Schindler's List,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. Schindler's List.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Schindler's List. <em>Sight and Sound</em>, <em>5</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

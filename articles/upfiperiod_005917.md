@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Pirandello and Film."
-title_html: "Books - <em>Pirandello and Film</em>."
+title: "Books. Pirandello and Film."
+title_html: "Books. <em>Pirandello and Film</em>."
 permalink: "/articles/upfiperiod_005917.html"
 objectid: "upfiperiod_005917"
 article_identifier: "UPFI-TCC-PER-00101.042"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 42
 issue_total: 157
-nearby: [{"id": "upfiperiod_005914", "title": "Books - <em>Hillbillyland: What the Movies Did to the Mountain & What the Mountains Did to the Movies</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005915", "title": "Books - <em>Main Street Amusements: Movies and Commercial Entertainment in a Southern City, 1896-1930</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005916", "title": "Books - <em>The Mexican Cinema Project</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005917", "title": "Books - <em>Pirandello and Film</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005918", "title": "Books - <em>Psycho: Behind the Scenes of the Classic Chiller</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005919", "title": "Books - <em>Reel Families: A Social History of Amateur Film</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005920", "title": "Books - <em>Sets in Motion: Art Direction and Film Narrative</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005916", "title": "Books - <em>The Mexican Cinema Project</em>."}
-next: {"id": "upfiperiod_005918", "title": "Books - <em>Psycho: Behind the Scenes of the Classic Chiller</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Pirandello and Film</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 37.", "mla": "Christie, Ian, et al. “Books - <em>Pirandello and Film</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Pirandello and Film. <em>Sight and Sound</em>, <em>5</em>(11), 37."}
+nearby: [{"id": "upfiperiod_005914", "title": "Books. <em>Hillbillyland: What the Movies Did to the Mountain & What the Mountains Did to the Movies</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005915", "title": "Books. <em>Main Street Amusements: Movies and Commercial Entertainment in a Southern City, 1896-1930</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005916", "title": "Books. <em>The Mexican Cinema Project</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005917", "title": "Books. <em>Pirandello and Film</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005918", "title": "Books. <em>Psycho: Behind the Scenes of the Classic Chiller</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005919", "title": "Books. <em>Reel Families: A Social History of Amateur Film</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005920", "title": "Books. <em>Sets in Motion: Art Direction and Film Narrative</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005916", "title": "Books. <em>The Mexican Cinema Project</em>."}
+next: {"id": "upfiperiod_005918", "title": "Books. <em>Psycho: Behind the Scenes of the Classic Chiller</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Pirandello and Film</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 37.", "mla": "Christie, Ian, et al. “Books. <em>Pirandello and Film</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Pirandello and Film. <em>Sight and Sound</em>, <em>5</em>(11), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

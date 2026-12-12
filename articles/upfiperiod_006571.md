@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Ransom."
-title_html: "Reviews - <em>Ransom</em>."
+title: "Reviews. Ransom."
+title_html: "Reviews. <em>Ransom</em>."
 permalink: "/articles/upfiperiod_006571.html"
 objectid: "upfiperiod_006571"
 article_identifier: "UPFI-TCC-PER-00106.088"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 88
 issue_total: 144
-nearby: [{"id": "upfiperiod_006568", "title": "Reviews - <em>The Phantom</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006569", "title": "Reviews - <em>Picture Bride</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006570", "title": "Reviews - <em>The Proprietor/La Proprietaire</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006571", "title": "Reviews - <em>Ransom</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_006572", "title": "Reviews - <em>Ridicule</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006573", "title": "Reviews - <em>She's the One</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_006574", "title": "Reviews - <em>The Thing You Do!</em>.", "pages": "pp. 57-58 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006570", "title": "Reviews - <em>The Proprietor/La Proprietaire</em>."}
-next: {"id": "upfiperiod_006572", "title": "Reviews - <em>Ridicule</em>."}
-citations: {"chicago": "John Wrathall, “Reviews - <em>Ransom</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 54–55.", "mla": "Wrathall, John. “Reviews - <em>Ransom</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 54–55.", "apa": "Wrathall, J. (1997, Feb). Reviews - Ransom. <em>Sight and Sound</em>, <em>7</em>(2), 54–55."}
+nearby: [{"id": "upfiperiod_006568", "title": "Reviews. <em>The Phantom</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006569", "title": "Reviews. <em>Picture Bride</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006570", "title": "Reviews. <em>The Proprietor/La Proprietaire</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006571", "title": "Reviews. <em>Ransom</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_006572", "title": "Reviews. <em>Ridicule</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006573", "title": "Reviews. <em>She's the One</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_006574", "title": "Reviews. <em>The Thing You Do!</em>.", "pages": "pp. 57-58 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006570", "title": "Reviews. <em>The Proprietor/La Proprietaire</em>."}
+next: {"id": "upfiperiod_006572", "title": "Reviews. <em>Ridicule</em>."}
+citations: {"chicago": "John Wrathall, “Reviews. <em>Ransom</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 54–55.", "mla": "Wrathall, John. “Reviews. <em>Ransom</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 54–55.", "apa": "Wrathall, J. (1997, Feb). Reviews. Ransom. <em>Sight and Sound</em>, <em>7</em>(2), 54–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Funny Bones."
-title_html: "Reviews - <em>Funny Bones</em>."
+title: "Reviews. Funny Bones."
+title_html: "Reviews. <em>Funny Bones</em>."
 permalink: "/articles/upfiperiod_005806.html"
 objectid: "upfiperiod_005806"
 article_identifier: "UPFI-TCC-PER-00100.026"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 26
 issue_total: 94
-nearby: [{"id": "upfiperiod_005803", "title": "Reviews - <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005804", "title": "Reviews - <em>Cold Fever</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_005805", "title": "Reviews - <em>Forget Paris</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005806", "title": "Reviews - <em>Funny Bones</em>.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_005807", "title": "Reviews - <em>Higher Learning</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_005808", "title": "Reviews - <em>Land of Freedom</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_005809", "title": "Reviews - <em>A Low Down Dirty Shame</em>.", "pages": "p. 52 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005805", "title": "Reviews - <em>Forget Paris</em>."}
-next: {"id": "upfiperiod_005807", "title": "Reviews - <em>Higher Learning</em>."}
-citations: {"chicago": "Louise Gray, “Reviews - <em>Funny Bones</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 49.", "mla": "Gray, Louise. “Reviews - <em>Funny Bones</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 49.", "apa": "Gray, L. (1995, Oct). Reviews - Funny Bones. <em>Sight and Sound</em>, <em>5</em>(10), 49."}
+nearby: [{"id": "upfiperiod_005803", "title": "Reviews. <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_005804", "title": "Reviews. <em>Cold Fever</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_005805", "title": "Reviews. <em>Forget Paris</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005806", "title": "Reviews. <em>Funny Bones</em>.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_005807", "title": "Reviews. <em>Higher Learning</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_005808", "title": "Reviews. <em>Land of Freedom</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_005809", "title": "Reviews. <em>A Low Down Dirty Shame</em>.", "pages": "p. 52 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005805", "title": "Reviews. <em>Forget Paris</em>."}
+next: {"id": "upfiperiod_005807", "title": "Reviews. <em>Higher Learning</em>."}
+citations: {"chicago": "Louise Gray, “Reviews. <em>Funny Bones</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 49.", "mla": "Gray, Louise. “Reviews. <em>Funny Bones</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 49.", "apa": "Gray, L. (1995, Oct). Reviews. Funny Bones. <em>Sight and Sound</em>, <em>5</em>(10), 49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Father of the Bride."
-title_html: "Video - <em>Father of the Bride</em>."
+title: "Video. Father of the Bride."
+title_html: "Video. <em>Father of the Bride</em>."
 permalink: "/articles/upfiperiod_003355.html"
 objectid: "upfiperiod_003355"
 article_identifier: "UPFI-TCC-PER-00079.059"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 59
 issue_total: 151
-nearby: [{"id": "upfiperiod_003352", "title": "Video - <em>Black Robe</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003353", "title": "Video - <em>Bugsy</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003354", "title": "Video - <em>Coup de Ville</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003355", "title": "Video - <em>Father of the Bride</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003356", "title": "Video - <em>The Five Heartbeats</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003357", "title": "Video - <em>Freddy's Dead: The Final Nightmare</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003358", "title": "Video - <em>Freejack</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003354", "title": "Video - <em>Coup de Ville</em>."}
-next: {"id": "upfiperiod_003356", "title": "Video - <em>The Five Heartbeats</em>."}
-citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video - <em>Father of the Bride</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video - <em>Father of the Bride</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video - Father of the Bride. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
+nearby: [{"id": "upfiperiod_003352", "title": "Video. <em>Black Robe</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003353", "title": "Video. <em>Bugsy</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003354", "title": "Video. <em>Coup de Ville</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003355", "title": "Video. <em>Father of the Bride</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003356", "title": "Video. <em>The Five Heartbeats</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003357", "title": "Video. <em>Freddy's Dead: The Final Nightmare</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003358", "title": "Video. <em>Freejack</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003354", "title": "Video. <em>Coup de Ville</em>."}
+next: {"id": "upfiperiod_003356", "title": "Video. <em>The Five Heartbeats</em>."}
+citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video. <em>Father of the Bride</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video. <em>Father of the Bride</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video. Father of the Bride. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

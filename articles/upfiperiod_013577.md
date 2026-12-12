@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Encounter of the Spooky Kind (TAI SENG)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Encounter of the Spooky Kind</em> (TAI SENG)."
+title: "The Video Eye of Dr. Cyclops. Encounter of the Spooky Kind (TAI SENG)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Encounter of the Spooky Kind</em> (TAI SENG)."
 permalink: "/articles/upfiperiod_013577.html"
 objectid: "upfiperiod_013577"
 article_identifier: "UPFI-TCC-PER-00264.005"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 5
 issue_total: 24
-nearby: [{"id": "upfiperiod_013574", "title": "Montreal Slays Me", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_013575", "title": "Montreal Movie Madness!", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_013576", "title": "The Video Eye of Dr. Cyclops - <em>Habit</em> (FOX LORBER).", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_013577", "title": "The Video Eye of Dr. Cyclops - <em>Encounter of the Spooky Kind</em> (TAI SENG).", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_013578", "title": "The Video Eye of Dr. Cyclops - <em>Dracula, Father and Son</em> (WATER BEARER).", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_013579", "title": "The Video Eye of Dr. Cyclops - <em>The Black Cat</em> (MCA).", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013580", "title": "The Video Eye of Dr. Cyclops - <em>Jungle Woman</em> (MCA).", "pages": "p. 19 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013576", "title": "The Video Eye of Dr. Cyclops - <em>Habit</em> (FOX LORBER)."}
-next: {"id": "upfiperiod_013578", "title": "The Video Eye of Dr. Cyclops - <em>Dracula, Father and Son</em> (WATER BEARER)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Encounter of the Spooky Kind</em> (TAI SENG),” <em>Fangoria</em> no. 181 (Apr 1999): 18.", "mla": "“The Video Eye of Dr. Cyclops - <em>Encounter of the Spooky Kind</em> (TAI SENG).” <em>Fangoria</em>, no. 181, Apr 1999, p. 18.", "apa": "(1999, Apr). The Video Eye of Dr. Cyclops - Encounter of the Spooky Kind (TAI SENG). <em>Fangoria</em>(181), 18."}
+nearby: [{"id": "upfiperiod_013574", "title": "Montreal Slays Me", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_013575", "title": "Montreal Movie Madness!", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_013576", "title": "The Video Eye of Dr. Cyclops. <em>Habit</em> (FOX LORBER).", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_013577", "title": "The Video Eye of Dr. Cyclops. <em>Encounter of the Spooky Kind</em> (TAI SENG).", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_013578", "title": "The Video Eye of Dr. Cyclops. <em>Dracula, Father and Son</em> (WATER BEARER).", "pages": "pp. 18-19 (2 p)", "here": false}, {"id": "upfiperiod_013579", "title": "The Video Eye of Dr. Cyclops. <em>The Black Cat</em> (MCA).", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_013580", "title": "The Video Eye of Dr. Cyclops. <em>Jungle Woman</em> (MCA).", "pages": "p. 19 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013576", "title": "The Video Eye of Dr. Cyclops. <em>Habit</em> (FOX LORBER)."}
+next: {"id": "upfiperiod_013578", "title": "The Video Eye of Dr. Cyclops. <em>Dracula, Father and Son</em> (WATER BEARER)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Encounter of the Spooky Kind</em> (TAI SENG),” <em>Fangoria</em> no. 181 (Apr 1999): 18.", "mla": "“The Video Eye of Dr. Cyclops. <em>Encounter of the Spooky Kind</em> (TAI SENG).” <em>Fangoria</em>, no. 181, Apr 1999, p. 18.", "apa": "(1999, Apr). The Video Eye of Dr. Cyclops. Encounter of the Spooky Kind (TAI SENG). <em>Fangoria</em>(181), 18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

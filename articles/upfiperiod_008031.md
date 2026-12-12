@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dragon Lord/long shaoye."
-title_html: "Video - Dragon Lord/long shaoye. "
+title: "Video. Dragon Lord/long shaoye."
+title_html: "Video. Dragon Lord/long shaoye."
 permalink: "/articles/upfiperiod_008031.html"
 objectid: "upfiperiod_008031"
 article_identifier: "UPFI-TCC-PER-00119.097"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 97
 issue_total: 97
-nearby: [{"id": "upfiperiod_008028", "title": "Video - To have and have not.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008029", "title": "Video - Turbulence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008030", "title": "Video - Craving desire.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008031", "title": "Video - Dragon Lord/long shaoye. ", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_008030", "title": "Video - Craving desire."}
+nearby: [{"id": "upfiperiod_008028", "title": "Video. To have and have not.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008029", "title": "Video. Turbulence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008030", "title": "Video. Craving desire.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008031", "title": "Video. Dragon Lord/long shaoye.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_008030", "title": "Video. Craving desire."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Dragon Lord/long shaoye,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Dragon Lord/long shaoye.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Dragon Lord/long shaoye. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Dragon Lord/long shaoye,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Dragon Lord/long shaoye.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Dragon Lord/long shaoye. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

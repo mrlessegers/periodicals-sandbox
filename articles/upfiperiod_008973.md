@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Bayou Maharajah."
-title_html: "Reviews - Bayou Maharajah."
+title: "Reviews. Bayou Maharajah."
+title_html: "Reviews. Bayou Maharajah."
 permalink: "/articles/upfiperiod_008973.html"
 objectid: "upfiperiod_008973"
 article_identifier: "UPFI-TCC-PER-00129.041"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 41
 issue_total: 95
-nearby: [{"id": "upfiperiod_008970", "title": "Reviews - Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008971", "title": "Reviews - Aferim!", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008972", "title": "Reviews - Author The JT LeRoy story.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008973", "title": "Reviews - Bayou Maharajah.", "pages": "pp. 71-72 (2 p)", "here": true}, {"id": "upfiperiod_008974", "title": "Reviews - The BFG.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_008975", "title": "Reviews - Born to be blue.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008976", "title": "Reviews - Brahman Naman.", "pages": "pp. 72-73 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008972", "title": "Reviews - Author The JT LeRoy story."}
-next: {"id": "upfiperiod_008974", "title": "Reviews - The BFG."}
-citations: {"chicago": "Trevor Johnston, “Reviews - Bayou Maharajah,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 71–72.", "mla": "Johnston, Trevor. “Reviews - Bayou Maharajah.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 71–72.", "apa": "Johnston, T. (2016, Aug). Reviews - Bayou Maharajah. <em>Sight and Sound</em>, <em>26</em>(8), 71–72."}
+nearby: [{"id": "upfiperiod_008970", "title": "Reviews. Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008971", "title": "Reviews. Aferim!", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008972", "title": "Reviews. Author The JT LeRoy story.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008973", "title": "Reviews. Bayou Maharajah.", "pages": "pp. 71-72 (2 p)", "here": true}, {"id": "upfiperiod_008974", "title": "Reviews. The BFG.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_008975", "title": "Reviews. Born to be blue.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008976", "title": "Reviews. Brahman Naman.", "pages": "pp. 72-73 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008972", "title": "Reviews. Author The JT LeRoy story."}
+next: {"id": "upfiperiod_008974", "title": "Reviews. The BFG."}
+citations: {"chicago": "Trevor Johnston, “Reviews. Bayou Maharajah,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 71–72.", "mla": "Johnston, Trevor. “Reviews. Bayou Maharajah.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 71–72.", "apa": "Johnston, T. (2016, Aug). Reviews. Bayou Maharajah. <em>Sight and Sound</em>, <em>26</em>(8), 71–72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

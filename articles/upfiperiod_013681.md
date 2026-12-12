@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Innocence."
-title_html: "Nightmare Library - <em>Innocence</em>."
+title: "Nightmare Library. Innocence."
+title_html: "Nightmare Library. <em>Innocence</em>."
 permalink: "/articles/upfiperiod_013681.html"
 objectid: "upfiperiod_013681"
 article_identifier: "UPFI-TCC-PER-00268.019"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 19
 issue_total: 21
-nearby: [{"id": "upfiperiod_013678", "title": "Jenny's Got a Gun", "pages": "pp. 72-74, 82 (4 p)", "here": false}, {"id": "upfiperiod_013679", "title": "Nightmare Library - <em>Magic Terror</em>.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_013680", "title": "Nightmare Library - <em>Voodoo Moon</em>.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_013681", "title": "Nightmare Library - <em>Innocence</em>.", "pages": "pp. 78-79 (2 p)", "here": true}, {"id": "upfiperiod_013682", "title": "Nightmare Library - <em>Cutting Edge: Art-Horror and the Horrific Avant-Garde</em>.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_013683", "title": "Nightmare Library - <em>Inside The Wicker Man: The Morbid Ingenuities</em>.", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013680", "title": "Nightmare Library - <em>Voodoo Moon</em>."}
-next: {"id": "upfiperiod_013682", "title": "Nightmare Library - <em>Cutting Edge: Art-Horror and the Horrific Avant-Garde</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>Innocence</em>,” <em>Fangoria</em> no. 196 (Sept 2000): 78–79.", "mla": "Marotta, Linda. “Nightmare Library - <em>Innocence</em>.” <em>Fangoria</em>, no. 196, Sept 2000, pp. 78–79.", "apa": "Marotta, L. (2000, Sept). Nightmare Library - Innocence. <em>Fangoria</em>(196), 78–79."}
+nearby: [{"id": "upfiperiod_013678", "title": "Jenny's Got a Gun", "pages": "pp. 72-74, 82 (4 p)", "here": false}, {"id": "upfiperiod_013679", "title": "Nightmare Library. <em>Magic Terror</em>.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_013680", "title": "Nightmare Library. <em>Voodoo Moon</em>.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_013681", "title": "Nightmare Library. <em>Innocence</em>.", "pages": "pp. 78-79 (2 p)", "here": true}, {"id": "upfiperiod_013682", "title": "Nightmare Library. <em>Cutting Edge: Art-Horror and the Horrific Avant-Garde</em>.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_013683", "title": "Nightmare Library. <em>Inside The Wicker Man: The Morbid Ingenuities</em>.", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013680", "title": "Nightmare Library. <em>Voodoo Moon</em>."}
+next: {"id": "upfiperiod_013682", "title": "Nightmare Library. <em>Cutting Edge: Art-Horror and the Horrific Avant-Garde</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>Innocence</em>,” <em>Fangoria</em> no. 196 (Sept 2000): 78–79.", "mla": "Marotta, Linda. “Nightmare Library. <em>Innocence</em>.” <em>Fangoria</em>, no. 196, Sept 2000, pp. 78–79.", "apa": "Marotta, L. (2000, Sept). Nightmare Library. Innocence. <em>Fangoria</em>(196), 78–79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

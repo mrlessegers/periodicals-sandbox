@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Home alone 3."
-title_html: "Reviews - Home alone 3."
+title: "Reviews. Home alone 3."
+title_html: "Reviews. Home alone 3."
 permalink: "/articles/upfiperiod_007619.html"
 objectid: "upfiperiod_007619"
 article_identifier: "UPFI-TCC-PER-00116.032"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 32
 issue_total: 96
-nearby: [{"id": "upfiperiod_007616", "title": "Reviews - A further gesture.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007617", "title": "Reviews - George of the jungle.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007618", "title": "Reviews - Hard eight.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007619", "title": "Reviews - Home alone 3.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_007620", "title": "Reviews - I know what you did last summer.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007621", "title": "Reviews - Incognito.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007622", "title": "Reviews - Kissed.", "pages": "pp. 47-48 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007618", "title": "Reviews - Hard eight."}
-next: {"id": "upfiperiod_007620", "title": "Reviews - I know what you did last summer."}
-citations: {"chicago": "Jamie Graham, “Reviews - Home alone 3,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 44–45.", "mla": "Graham, Jamie. “Reviews - Home alone 3.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, pp. 44–45.", "apa": "Graham, J. (1998, Jan). Reviews - Home alone 3. <em>Sight and Sound</em>, <em>8</em>(1), 44–45."}
+nearby: [{"id": "upfiperiod_007616", "title": "Reviews. A further gesture.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007617", "title": "Reviews. George of the jungle.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007618", "title": "Reviews. Hard eight.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007619", "title": "Reviews. Home alone 3.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_007620", "title": "Reviews. I know what you did last summer.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007621", "title": "Reviews. Incognito.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007622", "title": "Reviews. Kissed.", "pages": "pp. 47-48 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007618", "title": "Reviews. Hard eight."}
+next: {"id": "upfiperiod_007620", "title": "Reviews. I know what you did last summer."}
+citations: {"chicago": "Jamie Graham, “Reviews. Home alone 3,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 44–45.", "mla": "Graham, Jamie. “Reviews. Home alone 3.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, pp. 44–45.", "apa": "Graham, J. (1998, Jan). Reviews. Home alone 3. <em>Sight and Sound</em>, <em>8</em>(1), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

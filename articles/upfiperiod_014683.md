@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - A word about LCD technology."
-title_html: "Hardware reviews - A word about LCD technology."
+title: "Hardware reviews. A word about LCD technology."
+title_html: "Hardware reviews. A word about LCD technology."
 permalink: "/articles/upfiperiod_014683.html"
 objectid: "upfiperiod_014683"
 article_identifier: "UPFI-TCC-PER-00177.015"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 15
 issue_total: 37
-nearby: [{"id": "upfiperiod_014680", "title": "The Chaparral MC 115 international stereo satellite receiver.", "pages": "pp. 62-66 (5 p)", "here": false}, {"id": "upfiperiod_014681", "title": "Satellite sources.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_014682", "title": "Hardware reviews - The Vidikron crystal one projector.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_014683", "title": "Hardware reviews - A word about LCD technology.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_014684", "title": "Hardware reviews - The JVC super VHS HR-S6900U: .", "pages": "pp. 73-78 (6 p)", "here": false}, {"id": "upfiperiod_014685", "title": "Hardware reviews - The NewTek video toaster 4000 workstation: personal video production comes to your desktop.", "pages": "pp. 79-82 (4 p)", "here": false}, {"id": "upfiperiod_014686", "title": "Hardware reviews - Nerd alert.", "pages": "p. 81 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014682", "title": "Hardware reviews - The Vidikron crystal one projector."}
-next: {"id": "upfiperiod_014684", "title": "Hardware reviews - The JVC super VHS HR-S6900U: ."}
-citations: {"chicago": "Richard Seaby, “Hardware reviews - A word about LCD technology,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 72.", "mla": "Seaby, Richard. “Hardware reviews - A word about LCD technology.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, p. 72.", "apa": "Seaby, R. (1994, July). Hardware reviews - A word about LCD technology. <em>The Perfect Vision</em>, <em>6</em>(22), 72."}
+nearby: [{"id": "upfiperiod_014680", "title": "The Chaparral MC 115 international stereo satellite receiver.", "pages": "pp. 62-66 (5 p)", "here": false}, {"id": "upfiperiod_014681", "title": "Satellite sources.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_014682", "title": "Hardware reviews. The Vidikron crystal one projector.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_014683", "title": "Hardware reviews. A word about LCD technology.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_014684", "title": "Hardware reviews. The JVC super VHS HR-S6900U: .", "pages": "pp. 73-78 (6 p)", "here": false}, {"id": "upfiperiod_014685", "title": "Hardware reviews. The NewTek video toaster 4000 workstation: personal video production comes to your desktop.", "pages": "pp. 79-82 (4 p)", "here": false}, {"id": "upfiperiod_014686", "title": "Hardware reviews. Nerd alert.", "pages": "p. 81 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014682", "title": "Hardware reviews. The Vidikron crystal one projector."}
+next: {"id": "upfiperiod_014684", "title": "Hardware reviews. The JVC super VHS HR-S6900U: ."}
+citations: {"chicago": "Richard Seaby, “Hardware reviews. A word about LCD technology,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 72.", "mla": "Seaby, Richard. “Hardware reviews. A word about LCD technology.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, p. 72.", "apa": "Seaby, R. (1994, July). Hardware reviews. A word about LCD technology. <em>The Perfect Vision</em>, <em>6</em>(22), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

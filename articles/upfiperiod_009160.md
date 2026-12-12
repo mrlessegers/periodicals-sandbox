@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Roman J. Israel, Esq."
-title_html: "Reviews - Roman J. Israel, Esq."
+title: "Reviews. Roman J. Israel, Esq."
+title_html: "Reviews. Roman J. Israel, Esq."
 permalink: "/articles/upfiperiod_009160.html"
 objectid: "upfiperiod_009160"
 article_identifier: "UPFI-TCC-PER-00131.042"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 42
 issue_total: 72
-nearby: [{"id": "upfiperiod_009157", "title": "Reviews - The post.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009158", "title": "Reviews - Renegades.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009159", "title": "Reviews - Rey.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009160", "title": "Reviews - Roman J. Israel, Esq.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009161", "title": "Reviews - Song of granite.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009162", "title": "Reviews - Star Wars episode VIII the last jedi.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009163", "title": "Reviews - Tempestad.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009159", "title": "Reviews - Rey."}
-next: {"id": "upfiperiod_009161", "title": "Reviews - Song of granite."}
-citations: {"chicago": "Jason Anderson, “Reviews - Roman J. Israel, Esq,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 72.", "mla": "Anderson, Jason. “Reviews - Roman J. Israel, Esq.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 72.", "apa": "Anderson, J. (2018, Feb). Reviews - Roman J. Israel, Esq. <em>Sight and Sound</em>, <em>28</em>(2), 72."}
+nearby: [{"id": "upfiperiod_009157", "title": "Reviews. The post.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009158", "title": "Reviews. Renegades.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009159", "title": "Reviews. Rey.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009160", "title": "Reviews. Roman J. Israel, Esq.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009161", "title": "Reviews. Song of granite.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009162", "title": "Reviews. Star Wars episode VIII the last jedi.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009163", "title": "Reviews. Tempestad.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009159", "title": "Reviews. Rey."}
+next: {"id": "upfiperiod_009161", "title": "Reviews. Song of granite."}
+citations: {"chicago": "Jason Anderson, “Reviews. Roman J. Israel, Esq,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 72.", "mla": "Anderson, Jason. “Reviews. Roman J. Israel, Esq.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 72.", "apa": "Anderson, J. (2018, Feb). Reviews. Roman J. Israel, Esq. <em>Sight and Sound</em>, <em>28</em>(2), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

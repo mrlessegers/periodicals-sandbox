@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The Wars We Took to Vietnam: Cultural Conflict and Storytelling."
-title_html: "Books - <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>."
+title: "Books. The Wars We Took to Vietnam: Cultural Conflict and Storytelling."
+title_html: "Books. <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>."
 permalink: "/articles/upfiperiod_006537.html"
 objectid: "upfiperiod_006537"
 article_identifier: "UPFI-TCC-PER-00106.054"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 54
 issue_total: 144
-nearby: [{"id": "upfiperiod_006534", "title": "Books - <em>Action! The Action Movie A-Z</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006535", "title": "Books - <em>American Film Personnel and Company Credits, 1908-1920</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006536", "title": "Books - <em>The Land of Nam: The Vietnam War in American Film</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006537", "title": "Books - <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_006538", "title": "Books - <em>Film & Video on the Internet: The Top 500 Sites</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006539", "title": "Books - <em>Future Noir: The Making of Blad Runner</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006540", "title": "Books - <em>Hammer Films: An Exhaustive Filmmograph</em>.", "pages": "pp. 36-37 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006536", "title": "Books - <em>The Land of Nam: The Vietnam War in American Film</em>."}
-next: {"id": "upfiperiod_006538", "title": "Books - <em>Film & Video on the Internet: The Top 500 Sites</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 36.", "mla": "Christie, Ian, et al. “Books - <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - The Wars We Took to Vietnam: Cultural Conflict and Storytelling. <em>Sight and Sound</em>, <em>7</em>(2), 36."}
+nearby: [{"id": "upfiperiod_006534", "title": "Books. <em>Action! The Action Movie A-Z</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006535", "title": "Books. <em>American Film Personnel and Company Credits, 1908-1920</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006536", "title": "Books. <em>The Land of Nam: The Vietnam War in American Film</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006537", "title": "Books. <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_006538", "title": "Books. <em>Film & Video on the Internet: The Top 500 Sites</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006539", "title": "Books. <em>Future Noir: The Making of Blad Runner</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_006540", "title": "Books. <em>Hammer Films: An Exhaustive Filmmograph</em>.", "pages": "pp. 36-37 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006536", "title": "Books. <em>The Land of Nam: The Vietnam War in American Film</em>."}
+next: {"id": "upfiperiod_006538", "title": "Books. <em>Film & Video on the Internet: The Top 500 Sites</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 36.", "mla": "Christie, Ian, et al. “Books. <em>The Wars We Took to Vietnam: Cultural Conflict and Storytelling</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. The Wars We Took to Vietnam: Cultural Conflict and Storytelling. <em>Sight and Sound</em>, <em>7</em>(2), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

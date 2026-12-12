@@ -26,9 +26,9 @@ issue_year: "1984"
 link_external: ""
 position: 28
 issue_total: 29
-nearby: [{"id": "upfiperiod_014307", "title": "Last Night at the Alamo", "pages": "pp. 92-96 (5 p)", "here": false}, {"id": "upfiperiod_014308", "title": "Restoring <em>Becky Sharp</em>", "pages": "pp. 99-106 (8 p)", "here": false}, {"id": "upfiperiod_014309", "title": "Improved Color For Process Projection Dupes", "pages": "pp. 109-114 (6 p)", "here": false}, {"id": "upfiperiod_014310", "title": "Filming Practical Monitors", "pages": "pp. 117-135 (19 p)", "here": true}, {"id": "upfiperiod_014311", "title": "Personal Favorite - <em>Fanny and Alexander</em>.", "pages": "p. 144 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014307", "title": "Last Night at the Alamo", "pages": "pp. 92-96 (5 p)", "here": false}, {"id": "upfiperiod_014308", "title": "Restoring <em>Becky Sharp</em>", "pages": "pp. 99-106 (8 p)", "here": false}, {"id": "upfiperiod_014309", "title": "Improved Color For Process Projection Dupes", "pages": "pp. 109-114 (6 p)", "here": false}, {"id": "upfiperiod_014310", "title": "Filming Practical Monitors", "pages": "pp. 117-135 (19 p)", "here": true}, {"id": "upfiperiod_014311", "title": "Personal Favorite. <em>Fanny and Alexander</em>.", "pages": "p. 144 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014309", "title": "Improved Color For Process Projection Dupes"}
-next: {"id": "upfiperiod_014311", "title": "Personal Favorite - <em>Fanny and Alexander</em>."}
+next: {"id": "upfiperiod_014311", "title": "Personal Favorite. <em>Fanny and Alexander</em>."}
 citations: {"chicago": "Kirk E. Paulsen and William C. Nusbaum, “Filming Practical Monitors,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 117–135.", "mla": "Paulsen, Kirk E., and William C. Nusbaum. “Filming Practical Monitors.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, pp. 117–135.", "apa": "Paulsen, K. E. & Nusbaum, W. C. (1984, Nov). Filming Practical Monitors. <em>American Cinematographer</em>, <em>65</em>(10), 117–135."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - If Chins Could Kill: Confessions of a B-Movie Actor."
-title_html: "Nightmare Library - <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>."
+title: "Nightmare Library. If Chins Could Kill: Confessions of a B-Movie Actor."
+title_html: "Nightmare Library. <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>."
 permalink: "/articles/upfiperiod_013726.html"
 objectid: "upfiperiod_013726"
 article_identifier: "UPFI-TCC-PER-00270.022"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 22
 issue_total: 23
-nearby: [{"id": "upfiperiod_013723", "title": "Nightmare Library - <em>The Company: The Story of a Murderer</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013724", "title": "Nightmare Library - <em>Six Inch Spikes</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013725", "title": "Nightmare Library - <em>Hell on Earth</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013726", "title": "Nightmare Library - <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_013727", "title": "Nightmare Library - <em>An Analytical Guide to Television's One Step Beyond, 1959-1961</em>.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013725", "title": "Nightmare Library - <em>Hell on Earth</em>."}
-next: {"id": "upfiperiod_013727", "title": "Nightmare Library - <em>An Analytical Guide to Television's One Step Beyond, 1959-1961</em>."}
-citations: {"chicago": "Christine Allen, “Nightmare Library - <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>,” <em>Fangoria</em> no. 205 (Aug 2001): 73.", "mla": "Allen, Christine. “Nightmare Library - <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>.” <em>Fangoria</em>, no. 205, Aug 2001, p. 73.", "apa": "Allen, C. (2001, Aug). Nightmare Library - If Chins Could Kill: Confessions of a B-Movie Actor. <em>Fangoria</em>(205), 73."}
+nearby: [{"id": "upfiperiod_013723", "title": "Nightmare Library. <em>The Company: The Story of a Murderer</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013724", "title": "Nightmare Library. <em>Six Inch Spikes</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013725", "title": "Nightmare Library. <em>Hell on Earth</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013726", "title": "Nightmare Library. <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_013727", "title": "Nightmare Library. <em>An Analytical Guide to Television's One Step Beyond, 1959-1961</em>.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013725", "title": "Nightmare Library. <em>Hell on Earth</em>."}
+next: {"id": "upfiperiod_013727", "title": "Nightmare Library. <em>An Analytical Guide to Television's One Step Beyond, 1959-1961</em>."}
+citations: {"chicago": "Christine Allen, “Nightmare Library. <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>,” <em>Fangoria</em> no. 205 (Aug 2001): 73.", "mla": "Allen, Christine. “Nightmare Library. <em>If Chins Could Kill: Confessions of a B-Movie Actor</em>.” <em>Fangoria</em>, no. 205, Aug 2001, p. 73.", "apa": "Allen, C. (2001, Aug). Nightmare Library. If Chins Could Kill: Confessions of a B-Movie Actor. <em>Fangoria</em>(205), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

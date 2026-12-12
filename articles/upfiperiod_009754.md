@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Playbill - Her Royal Highness."
-title_html: "Playbill - Her Royal Highness. "
+title: "Playbill. Her Royal Highness."
+title_html: "Playbill. Her Royal Highness."
 permalink: "/articles/upfiperiod_009754.html"
 objectid: "upfiperiod_009754"
 article_identifier: "UPFI-TCC-PER-00146.018"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 18
 issue_total: 65
-nearby: [{"id": "upfiperiod_009751", "title": "Guilty pleasures - Simpsons ceator Matt Groening's fearless favorites. ", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009752", "title": "Art of the real - The first Iraq documentary to give us the big picture: On the War Path.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009753", "title": "Playbill - Pole Position. ", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009754", "title": "Playbill - Her Royal Highness. ", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_009755", "title": "Sound - Reanimatrix: Linda Linda Linda and the quest to repeat the past. ", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009756", "title": "Vision - Broken Home: Gordon Matta-Clark's appetite for reconstruction. ", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009757", "title": "Olaf's world - Undefeated.", "pages": "pp. 18-19 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009753", "title": "Playbill - Pole Position. "}
-next: {"id": "upfiperiod_009755", "title": "Sound - Reanimatrix: Linda Linda Linda and the quest to repeat the past. "}
-citations: {"chicago": "Lorenzo Buj, “Playbill - Her Royal Highness,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 15.", "mla": "Buj, Lorenzo. “Playbill - Her Royal Highness.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 15.", "apa": "Buj, L. (2007, July-Aug). Playbill - Her Royal Highness. <em>Film Comment</em>, <em>43</em>(4), 15."}
+nearby: [{"id": "upfiperiod_009751", "title": "Guilty pleasures - Simpsons ceator Matt Groening's fearless favorites. ", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009752", "title": "Art of the real - The first Iraq documentary to give us the big picture: On the War Path.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009753", "title": "Playbill. Pole Position.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009754", "title": "Playbill. Her Royal Highness.", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_009755", "title": "Sound. Reanimatrix: Linda Linda Linda and the quest to repeat the past.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009756", "title": "Vision. Broken Home: Gordon Matta-Clark's appetite for reconstruction.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009757", "title": "Olaf's world. Undefeated.", "pages": "pp. 18-19 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009753", "title": "Playbill. Pole Position."}
+next: {"id": "upfiperiod_009755", "title": "Sound. Reanimatrix: Linda Linda Linda and the quest to repeat the past."}
+citations: {"chicago": "Lorenzo Buj, “Playbill. Her Royal Highness,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 15.", "mla": "Buj, Lorenzo. “Playbill. Her Royal Highness.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 15.", "apa": "Buj, L. (2007, July-Aug). Playbill. Her Royal Highness. <em>Film Comment</em>, <em>43</em>(4), 15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

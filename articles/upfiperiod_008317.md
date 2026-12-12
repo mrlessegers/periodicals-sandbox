@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The haunting."
-title_html: "Video - The haunting."
+title: "Video. The haunting."
+title_html: "Video. The haunting."
 permalink: "/articles/upfiperiod_008317.html"
 objectid: "upfiperiod_008317"
 article_identifier: "UPFI-TCC-PER-00122.073"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 73
 issue_total: 99
-nearby: [{"id": "upfiperiod_008314", "title": "Video - Firestarter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008315", "title": "Video - The general's daughter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008316", "title": "Video - The girl on the bridge/ la fille sur le pont.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008317", "title": "Video - The haunting.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008318", "title": "Video - Kevin & Perry go large.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008319", "title": "Video - The virgin suicides.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008320", "title": "Video - The last September.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008316", "title": "Video - The girl on the bridge/ la fille sur le pont."}
-next: {"id": "upfiperiod_008318", "title": "Video - Kevin & Perry go large."}
-citations: {"chicago": "Geoffrey Macnab, “Video - The haunting,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 61.", "mla": "Macnab, Geoffrey. “Video - The haunting.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 61.", "apa": "Macnab, G. (2000, Dec). Video - The haunting. <em>Sight and Sound</em>, <em>10</em>(12), 61."}
+nearby: [{"id": "upfiperiod_008314", "title": "Video. Firestarter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008315", "title": "Video. The general's daughter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008316", "title": "Video. The girl on the bridge/ la fille sur le pont.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008317", "title": "Video. The haunting.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008318", "title": "Video. Kevin & Perry go large.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008319", "title": "Video. The virgin suicides.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008320", "title": "Video. The last September.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008316", "title": "Video. The girl on the bridge/ la fille sur le pont."}
+next: {"id": "upfiperiod_008318", "title": "Video. Kevin & Perry go large."}
+citations: {"chicago": "Geoffrey Macnab, “Video. The haunting,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 61.", "mla": "Macnab, Geoffrey. “Video. The haunting.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 61.", "apa": "Macnab, G. (2000, Dec). Video. The haunting. <em>Sight and Sound</em>, <em>10</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

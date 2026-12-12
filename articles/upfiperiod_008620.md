@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The iron giant."
-title_html: "Reviews - The iron giant."
+title: "Reviews. The iron giant."
+title_html: "Reviews. The iron giant."
 permalink: "/articles/upfiperiod_008620.html"
 objectid: "upfiperiod_008620"
 article_identifier: "UPFI-TCC-PER-00125.072"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 72
 issue_total: 91
-nearby: [{"id": "upfiperiod_008617", "title": "Close-up - Waiting for Godard.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008618", "title": "Reviews - I live in fear.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008619", "title": "Reviews - I'll sleep when I'm dead.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008620", "title": "Reviews - The iron giant.", "pages": "pp. 84-85 (2 p)", "here": true}, {"id": "upfiperiod_008621", "title": "Reviews - Johnny Guitar.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008622", "title": "Reviews - Mahler.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008623", "title": "Reviews - Nobody knows.", "pages": "p. 85 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008619", "title": "Reviews - I'll sleep when I'm dead."}
-next: {"id": "upfiperiod_008621", "title": "Reviews - Johnny Guitar."}
-citations: {"chicago": "Kate Stables, “Reviews - The iron giant,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 84–85.", "mla": "Stables, Kate. “Reviews - The iron giant.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 84–85.", "apa": "Stables, K. (2005, June). Reviews - The iron giant. <em>Sight and Sound</em>, <em>15</em>(6), 84–85."}
+nearby: [{"id": "upfiperiod_008617", "title": "Close-up - Waiting for Godard.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008618", "title": "Reviews. I live in fear.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008619", "title": "Reviews. I'll sleep when I'm dead.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008620", "title": "Reviews. The iron giant.", "pages": "pp. 84-85 (2 p)", "here": true}, {"id": "upfiperiod_008621", "title": "Reviews. Johnny Guitar.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008622", "title": "Reviews. Mahler.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008623", "title": "Reviews. Nobody knows.", "pages": "p. 85 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008619", "title": "Reviews. I'll sleep when I'm dead."}
+next: {"id": "upfiperiod_008621", "title": "Reviews. Johnny Guitar."}
+citations: {"chicago": "Kate Stables, “Reviews. The iron giant,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 84–85.", "mla": "Stables, Kate. “Reviews. The iron giant.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 84–85.", "apa": "Stables, K. (2005, June). Reviews. The iron giant. <em>Sight and Sound</em>, <em>15</em>(6), 84–85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

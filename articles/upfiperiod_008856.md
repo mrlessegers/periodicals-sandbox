@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Cannes: hall of mirror."
-title_html: "Festivals - Cannes: hall of mirror."
+title: "Festivals. Cannes: hall of mirror."
+title_html: "Festivals. Cannes: hall of mirror."
 permalink: "/articles/upfiperiod_008856.html"
 objectid: "upfiperiod_008856"
 article_identifier: "UPFI-TCC-PER-00128.016"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 16
 issue_total: 91
-nearby: [{"id": "upfiperiod_008853", "title": "Rushes - Concerning violence.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_008854", "title": "The industry - Ghostbusters.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008855", "title": "The industry - The numbers: Mustang.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008856", "title": "Festivals - Cannes: hall of mirror.", "pages": "pp. 18-22 (5 p)", "here": true}, {"id": "upfiperiod_008857", "title": "Festivals - Cannes: high times.", "pages": "pp. 23-25 (3 p)", "here": false}, {"id": "upfiperiod_008858", "title": "The beauty myth.", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_008859", "title": "House of the spirits.", "pages": "pp. 32-34 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_008855", "title": "The industry - The numbers: Mustang."}
-next: {"id": "upfiperiod_008857", "title": "Festivals - Cannes: high times."}
-citations: {"chicago": "Nick James, “Festivals - Cannes: hall of mirror,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 18–22.", "mla": "James, Nick. “Festivals - Cannes: hall of mirror.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 18–22.", "apa": "James, N. (2016, July). Festivals - Cannes: hall of mirror. <em>Sight and Sound</em>, <em>26</em>(7), 18–22."}
+nearby: [{"id": "upfiperiod_008853", "title": "Rushes. Concerning violence.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_008854", "title": "The industry. Ghostbusters.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008855", "title": "The industry. The numbers: Mustang.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008856", "title": "Festivals. Cannes: hall of mirror.", "pages": "pp. 18-22 (5 p)", "here": true}, {"id": "upfiperiod_008857", "title": "Festivals. Cannes: high times.", "pages": "pp. 23-25 (3 p)", "here": false}, {"id": "upfiperiod_008858", "title": "The beauty myth.", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_008859", "title": "House of the spirits.", "pages": "pp. 32-34 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_008855", "title": "The industry. The numbers: Mustang."}
+next: {"id": "upfiperiod_008857", "title": "Festivals. Cannes: high times."}
+citations: {"chicago": "Nick James, “Festivals. Cannes: hall of mirror,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 18–22.", "mla": "James, Nick. “Festivals. Cannes: hall of mirror.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 18–22.", "apa": "James, N. (2016, July). Festivals. Cannes: hall of mirror. <em>Sight and Sound</em>, <em>26</em>(7), 18–22."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

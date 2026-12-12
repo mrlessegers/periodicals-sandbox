@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - American Film and Society Since 1945."
-title_html: "Book Reviews - American Film and Society Since 1945."
+title: "Book Reviews. American Film and Society Since 1945."
+title_html: "Book Reviews. American Film and Society Since 1945."
 permalink: "/articles/upfiperiod_002682.html"
 objectid: "upfiperiod_002682"
 article_identifier: "UPFI-TCC-PER-00068.029"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 29
 issue_total: 34
-nearby: [{"id": "upfiperiod_002679", "title": "Book Reviews - Scripting Hitchcock: Psycho, The Birds, and Marnie.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002680", "title": "Book Reviews - The Hollywood Romantic Comedy.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_002681", "title": "Book Reviews - Steven Soderbergh.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_002682", "title": "Book Reviews - American Film and Society Since 1945.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_002683", "title": "Short Takes - A Boatload of Irishmen.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002684", "title": "Short Takes - Addiction Incorporated.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002685", "title": "Short Takes - Khodorkovsky.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002681", "title": "Book Reviews - Steven Soderbergh."}
-next: {"id": "upfiperiod_002683", "title": "Short Takes - A Boatload of Irishmen."}
-citations: {"chicago": "Andrew Schenker, “Book Reviews - American Film and Society Since 1945,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 69–70.", "mla": "Schenker, Andrew. “Book Reviews - American Film and Society Since 1945.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, pp. 69–70.", "apa": "Schenker, A. (2012, Spring). Book Reviews - American Film and Society Since 1945. <em>Cineaste</em>, <em>37</em>(2), 69–70."}
+nearby: [{"id": "upfiperiod_002679", "title": "Book Reviews. Scripting Hitchcock: Psycho, The Birds, and Marnie.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002680", "title": "Book Reviews. The Hollywood Romantic Comedy.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_002681", "title": "Book Reviews. Steven Soderbergh.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_002682", "title": "Book Reviews. American Film and Society Since 1945.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_002683", "title": "Short Takes. A Boatload of Irishmen.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002684", "title": "Short Takes. Addiction Incorporated.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002685", "title": "Short Takes. Khodorkovsky.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002681", "title": "Book Reviews. Steven Soderbergh."}
+next: {"id": "upfiperiod_002683", "title": "Short Takes. A Boatload of Irishmen."}
+citations: {"chicago": "Andrew Schenker, “Book Reviews. American Film and Society Since 1945,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 69–70.", "mla": "Schenker, Andrew. “Book Reviews. American Film and Society Since 1945.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, pp. 69–70.", "apa": "Schenker, A. (2012, Spring). Book Reviews. American Film and Society Since 1945. <em>Cineaste</em>, <em>37</em>(2), 69–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

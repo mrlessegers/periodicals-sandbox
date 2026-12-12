@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - District 13 Ultimatum."
-title_html: "Reviews - District 13 Ultimatum."
+title: "Reviews. District 13 Ultimatum."
+title_html: "Reviews. District 13 Ultimatum."
 permalink: "/articles/upfiperiod_008683.html"
 objectid: "upfiperiod_008683"
 article_identifier: "UPFI-TCC-PER-00126.043"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 43
 issue_total: 94
-nearby: [{"id": "upfiperiod_008680", "title": "Reviews - The cove.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008681", "title": "Reviews - Dead man running.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008682", "title": "Reviews - Died young stayed pretty.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_008683", "title": "Reviews - District 13 Ultimatum.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_008684", "title": "Reviews - Driving aphrodite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008685", "title": "Reviews - Fantastic Mr. Fox.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008686", "title": "Reviews - The final destination.", "pages": "pp. 59-60 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008682", "title": "Reviews - Died young stayed pretty."}
-next: {"id": "upfiperiod_008684", "title": "Reviews - Driving aphrodite."}
-citations: {"chicago": "Catherine Wheatley, “Reviews - District 13 Ultimatum,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 55–56.", "mla": "Wheatley, Catherine. “Reviews - District 13 Ultimatum.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 55–56.", "apa": "Wheatley, C. (2009, Nov). Reviews - District 13 Ultimatum. <em>Sight and Sound</em>, <em>19</em>(11), 55–56."}
+nearby: [{"id": "upfiperiod_008680", "title": "Reviews. The cove.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008681", "title": "Reviews. Dead man running.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008682", "title": "Reviews. Died young stayed pretty.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_008683", "title": "Reviews. District 13 Ultimatum.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_008684", "title": "Reviews. Driving aphrodite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008685", "title": "Reviews. Fantastic Mr. Fox.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008686", "title": "Reviews. The final destination.", "pages": "pp. 59-60 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008682", "title": "Reviews. Died young stayed pretty."}
+next: {"id": "upfiperiod_008684", "title": "Reviews. Driving aphrodite."}
+citations: {"chicago": "Catherine Wheatley, “Reviews. District 13 Ultimatum,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 55–56.", "mla": "Wheatley, Catherine. “Reviews. District 13 Ultimatum.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 55–56.", "apa": "Wheatley, C. (2009, Nov). Reviews. District 13 Ultimatum. <em>Sight and Sound</em>, <em>19</em>(11), 55–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

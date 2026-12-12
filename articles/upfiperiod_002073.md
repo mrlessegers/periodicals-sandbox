@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Singapore."
-title_html: "Festivals - Singapore."
+title: "Festivals. Singapore."
+title_html: "Festivals. Singapore."
 permalink: "/articles/upfiperiod_002073.html"
 objectid: "upfiperiod_002073"
 article_identifier: "UPFI-TCC-PER-00049.027"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 27
 issue_total: 30
-nearby: [{"id": "upfiperiod_002070", "title": "Festivals - Istanbul.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002071", "title": "Festivals - MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals - Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals - Singapore.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_002074", "title": "Festivals - Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_002076", "title": "Musings - On Being in the Movies.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002072", "title": "Festivals - Rotterdam."}
-next: {"id": "upfiperiod_002074", "title": "Festivals - Trivandrum."}
-citations: {"chicago": "Wong Tuck Cheong, “Festivals - Singapore,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 61–62.", "mla": "Cheong, Wong Tuck. “Festivals - Singapore.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 61–62.", "apa": "Cheong, W. T. (1998). Festivals - Singapore. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 61–62."}
+nearby: [{"id": "upfiperiod_002070", "title": "Festivals. Istanbul.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002071", "title": "Festivals. MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals. Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals. Singapore.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_002074", "title": "Festivals. Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_002076", "title": "Musings - On Being in the Movies.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002072", "title": "Festivals. Rotterdam."}
+next: {"id": "upfiperiod_002074", "title": "Festivals. Trivandrum."}
+citations: {"chicago": "Wong Tuck Cheong, “Festivals. Singapore,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 61–62.", "mla": "Cheong, Wong Tuck. “Festivals. Singapore.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 61–62.", "apa": "Cheong, W. T. (1998). Festivals. Singapore. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 61–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

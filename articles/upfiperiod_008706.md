@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Tales from the golden age."
-title_html: "Reviews - Tales from the golden age."
+title: "Reviews. Tales from the golden age."
+title_html: "Reviews. Tales from the golden age."
 permalink: "/articles/upfiperiod_008706.html"
 objectid: "upfiperiod_008706"
 article_identifier: "UPFI-TCC-PER-00126.066"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 66
 issue_total: 94
-nearby: [{"id": "upfiperiod_008703", "title": "Reviews - The red baron.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_008704", "title": "Reviews - Shooting Robert King.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_008705", "title": "Reviews - Sorority Row.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008706", "title": "Reviews - Tales from the golden age.", "pages": "pp. 78-79 (2 p)", "here": true}, {"id": "upfiperiod_008707", "title": "Reviews - Thirst.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008708", "title": "Reviews - Triangle.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008709", "title": "Reviews - Welcome.", "pages": "p. 81 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008705", "title": "Reviews - Sorority Row."}
-next: {"id": "upfiperiod_008707", "title": "Reviews - Thirst."}
-citations: {"chicago": "Nick Roddick, “Reviews - Tales from the golden age,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 78–79.", "mla": "Roddick, Nick. “Reviews - Tales from the golden age.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 78–79.", "apa": "Roddick, N. (2009, Nov). Reviews - Tales from the golden age. <em>Sight and Sound</em>, <em>19</em>(11), 78–79."}
+nearby: [{"id": "upfiperiod_008703", "title": "Reviews. The red baron.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_008704", "title": "Reviews. Shooting Robert King.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_008705", "title": "Reviews. Sorority Row.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008706", "title": "Reviews. Tales from the golden age.", "pages": "pp. 78-79 (2 p)", "here": true}, {"id": "upfiperiod_008707", "title": "Reviews. Thirst.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008708", "title": "Reviews. Triangle.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008709", "title": "Reviews. Welcome.", "pages": "p. 81 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008705", "title": "Reviews. Sorority Row."}
+next: {"id": "upfiperiod_008707", "title": "Reviews. Thirst."}
+citations: {"chicago": "Nick Roddick, “Reviews. Tales from the golden age,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 78–79.", "mla": "Roddick, Nick. “Reviews. Tales from the golden age.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 78–79.", "apa": "Roddick, N. (2009, Nov). Reviews. Tales from the golden age. <em>Sight and Sound</em>, <em>19</em>(11), 78–79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

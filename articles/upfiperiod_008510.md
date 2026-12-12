@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The business."
-title_html: "Reviews - The business."
+title: "Reviews. The business."
+title_html: "Reviews. The business."
 permalink: "/articles/upfiperiod_008510.html"
 objectid: "upfiperiod_008510"
 article_identifier: "UPFI-TCC-PER-00124.072"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 72
 issue_total: 109
-nearby: [{"id": "upfiperiod_008507", "title": "Reviews - Force of evil.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008508", "title": "Reviews - Baadasssss!", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008509", "title": "Reviews - Body and soul.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008510", "title": "Reviews - The business.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_008511", "title": "Reviews - Call northside 777.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008512", "title": "Reviews - Castle of cagliostro.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008513", "title": "Reviews - Charlie chaplin the mutual films volume 2.", "pages": "pp. 86-87 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008509", "title": "Reviews - Body and soul."}
-next: {"id": "upfiperiod_008511", "title": "Reviews - Call northside 777."}
-citations: {"chicago": "Matthew Leyland, “Reviews - The business,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 86.", "mla": "Leyland, Matthew. “Reviews - The business.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 86.", "apa": "Leyland, M. (2005, Mar). Reviews - The business. <em>Sight and Sound</em>, <em>16</em>(3), 86."}
+nearby: [{"id": "upfiperiod_008507", "title": "Reviews. Force of evil.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008508", "title": "Reviews. Baadasssss!", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008509", "title": "Reviews. Body and soul.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008510", "title": "Reviews. The business.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_008511", "title": "Reviews. Call northside 777.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008512", "title": "Reviews. Castle of cagliostro.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008513", "title": "Reviews. Charlie chaplin the mutual films volume 2.", "pages": "pp. 86-87 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008509", "title": "Reviews. Body and soul."}
+next: {"id": "upfiperiod_008511", "title": "Reviews. Call northside 777."}
+citations: {"chicago": "Matthew Leyland, “Reviews. The business,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 86.", "mla": "Leyland, Matthew. “Reviews. The business.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 86.", "apa": "Leyland, M. (2005, Mar). Reviews. The business. <em>Sight and Sound</em>, <em>16</em>(3), 86."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

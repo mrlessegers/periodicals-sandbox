@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Curse of the Werewolf."
-title_html: "Video - <em>Curse of the Werewolf</em>."
+title: "Video. Curse of the Werewolf."
+title_html: "Video. <em>Curse of the Werewolf</em>."
 permalink: "/articles/upfiperiod_005856.html"
 objectid: "upfiperiod_005856"
 article_identifier: "UPFI-TCC-PER-00100.076"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 76
 issue_total: 94
-nearby: [{"id": "upfiperiod_005853", "title": "Video - <em>Au Pair Girls</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005854", "title": "Video - <em>The Client</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005855", "title": "Video - <em>Color of Night</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005856", "title": "Video - <em>Curse of the Werewolf</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005857", "title": "Video - <em>The Hunger</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005858", "title": "Video - <em>Island of Terror</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005859", "title": "Video - <em>Last Tango in Paris</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005855", "title": "Video - <em>Color of Night</em>."}
-next: {"id": "upfiperiod_005857", "title": "Video - <em>The Hunger</em>."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>Curse of the Werewolf</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 68.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>Curse of the Werewolf</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 68.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - Curse of the Werewolf. <em>Sight and Sound</em>, <em>5</em>(10), 68."}
+nearby: [{"id": "upfiperiod_005853", "title": "Video. <em>Au Pair Girls</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005854", "title": "Video. <em>The Client</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005855", "title": "Video. <em>Color of Night</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005856", "title": "Video. <em>Curse of the Werewolf</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005857", "title": "Video. <em>The Hunger</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005858", "title": "Video. <em>Island of Terror</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005859", "title": "Video. <em>Last Tango in Paris</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005855", "title": "Video. <em>Color of Night</em>."}
+next: {"id": "upfiperiod_005857", "title": "Video. <em>The Hunger</em>."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>Curse of the Werewolf</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 68.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>Curse of the Werewolf</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 68.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. Curse of the Werewolf. <em>Sight and Sound</em>, <em>5</em>(10), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

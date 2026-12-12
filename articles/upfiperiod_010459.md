@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Hot property - Divine intervention."
-title_html: "Opening shots - Hot property - Divine intervention."
+title: "Opening shots. Hot property - Divine intervention."
+title_html: "Opening shots. Hot property - Divine intervention."
 permalink: "/articles/upfiperiod_010459.html"
 objectid: "upfiperiod_010459"
 article_identifier: "UPFI-TCC-PER-00155.003"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 3
 issue_total: 71
-nearby: [{"id": "upfiperiod_010457", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010458", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010459", "title": "Opening shots - Hot property - Divine intervention.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010460", "title": "Opening shots - Swan song.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010461", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010462", "title": "Opening shots - Floating casino.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010458", "title": "Opening shots - Must-see movies."}
-next: {"id": "upfiperiod_010460", "title": "Opening shots - Swan song."}
-citations: {"chicago": "Nicolas Rapold, “Opening shots - Hot property - Divine intervention,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 6.", "mla": "Rapold, Nicolas. “Opening shots - Hot property - Divine intervention.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 6.", "apa": "Rapold, N. (2014, Mar-Apr). Opening shots - Hot property - Divine intervention. <em>Film Comment</em>, <em>50</em>(3), 6."}
+nearby: [{"id": "upfiperiod_010457", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010458", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010459", "title": "Opening shots. Hot property - Divine intervention.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010460", "title": "Opening shots. Swan song.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010461", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010462", "title": "Opening shots. Floating casino.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010458", "title": "Opening shots. Must-see movies."}
+next: {"id": "upfiperiod_010460", "title": "Opening shots. Swan song."}
+citations: {"chicago": "Nicolas Rapold, “Opening shots. Hot property - Divine intervention,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 6.", "mla": "Rapold, Nicolas. “Opening shots. Hot property - Divine intervention.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 6.", "apa": "Rapold, N. (2014, Mar-Apr). Opening shots. Hot property - Divine intervention. <em>Film Comment</em>, <em>50</em>(3), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

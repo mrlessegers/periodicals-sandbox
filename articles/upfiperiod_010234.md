@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Terra incognita - Japan's tragedy."
-title_html: "Terra incognita - Japan's tragedy."
+title: "Terra incognita. Japan's tragedy."
+title_html: "Terra incognita. Japan's tragedy."
 permalink: "/articles/upfiperiod_010234.html"
 objectid: "upfiperiod_010234"
 article_identifier: "UPFI-TCC-PER-00152.093"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 93
 issue_total: 146
-nearby: [{"id": "upfiperiod_010231", "title": "Terra incognita - Florentina Hubaldo, CTE.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010232", "title": "Terra incognita - The forgotten space.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010233", "title": "Terra incognita - January, 2012 (or the apotheosis of Isabel the Catholic).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010234", "title": "Terra incognita - Japan's tragedy.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_010235", "title": "Terra incognita - Jiseul.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010236", "title": "Terra incognita - Kuichisan.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010237", "title": "Terra incognita - The millennial rapture.", "pages": "p. 41 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010233", "title": "Terra incognita - January, 2012 (or the apotheosis of Isabel the Catholic)."}
-next: {"id": "upfiperiod_010235", "title": "Terra incognita - Jiseul."}
-citations: {"chicago": "Haden Guest, “Terra incognita - Japan's tragedy,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 41.", "mla": "Guest, Haden. “Terra incognita - Japan's tragedy.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 41.", "apa": "Guest, H. (2013, Jan-Feb). Terra incognita - Japan's tragedy. <em>Film Comment</em>, <em>49</em>(1), 41."}
+nearby: [{"id": "upfiperiod_010231", "title": "Terra incognita. Florentina Hubaldo, CTE.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010232", "title": "Terra incognita. The forgotten space.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010233", "title": "Terra incognita. January, 2012 (or the apotheosis of Isabel the Catholic).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010234", "title": "Terra incognita. Japan's tragedy.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_010235", "title": "Terra incognita. Jiseul.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010236", "title": "Terra incognita. Kuichisan.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010237", "title": "Terra incognita. The millennial rapture.", "pages": "p. 41 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010233", "title": "Terra incognita. January, 2012 (or the apotheosis of Isabel the Catholic)."}
+next: {"id": "upfiperiod_010235", "title": "Terra incognita. Jiseul."}
+citations: {"chicago": "Haden Guest, “Terra incognita. Japan's tragedy,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 41.", "mla": "Guest, Haden. “Terra incognita. Japan's tragedy.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 41.", "apa": "Guest, H. (2013, Jan-Feb). Terra incognita. Japan's tragedy. <em>Film Comment</em>, <em>49</em>(1), 41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

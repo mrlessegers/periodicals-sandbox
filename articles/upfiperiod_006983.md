@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - Intimate relations."
-title_html: "Reviews  - Intimate relations."
+title: "Reviews . Intimate relations."
+title_html: "Reviews . Intimate relations."
 permalink: "/articles/upfiperiod_006983.html"
 objectid: "upfiperiod_006983"
 article_identifier: "UPFI-TCC-PER-00110.022"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 22
 issue_total: 90
-nearby: [{"id": "upfiperiod_006980", "title": "Reviews  - The fifth element/ le cinquieme element.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_006981", "title": "Reviews  - Get on the bus.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006982", "title": "Reviews  - High school high.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006983", "title": "Reviews  - Intimate relations.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_006984", "title": "Reviews  - Kama sutra a tale of love.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006985", "title": "Reviews  - The lost world jurassic park.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_006986", "title": "Reviews  - love jones.", "pages": "pp. 46-47 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006982", "title": "Reviews  - High school high."}
-next: {"id": "upfiperiod_006984", "title": "Reviews  - Kama sutra a tale of love."}
-citations: {"chicago": "Claire Monk, “Reviews  - Intimate relations,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 42–43.", "mla": "Monk, Claire. “Reviews  - Intimate relations.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, pp. 42–43.", "apa": "Monk, C. (1997, July). Reviews  - Intimate relations. <em>Sight and Sound</em>, <em>7</em>(7), 42–43."}
+nearby: [{"id": "upfiperiod_006980", "title": "Reviews . The fifth element/ le cinquieme element.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_006981", "title": "Reviews . Get on the bus.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006982", "title": "Reviews . High school high.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006983", "title": "Reviews . Intimate relations.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_006984", "title": "Reviews . Kama sutra a tale of love.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006985", "title": "Reviews . The lost world jurassic park.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_006986", "title": "Reviews . love jones.", "pages": "pp. 46-47 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006982", "title": "Reviews . High school high."}
+next: {"id": "upfiperiod_006984", "title": "Reviews . Kama sutra a tale of love."}
+citations: {"chicago": "Claire Monk, “Reviews . Intimate relations,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 42–43.", "mla": "Monk, Claire. “Reviews . Intimate relations.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, pp. 42–43.", "apa": "Monk, C. (1997, July). Reviews . Intimate relations. <em>Sight and Sound</em>, <em>7</em>(7), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

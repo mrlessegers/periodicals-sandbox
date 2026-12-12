@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Brassed off."
-title_html: "Video - Brassed off."
+title: "Video. Brassed off."
+title_html: "Video. Brassed off."
 permalink: "/articles/upfiperiod_006905.html"
 objectid: "upfiperiod_006905"
 article_identifier: "UPFI-TCC-PER-00109.045"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 45
 issue_total: 100
-nearby: [{"id": "upfiperiod_006902", "title": "Video - Blood simple.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006903", "title": "Video - Dead presidents.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006904", "title": "Video - When the cat's away.../ chacun cherche son chat.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006905", "title": "Video - Brassed off.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006906", "title": "Video - Freeway.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006907", "title": "Video - Lone star.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006908", "title": "Video - Alaska.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006904", "title": "Video - When the cat's away.../ chacun cherche son chat."}
-next: {"id": "upfiperiod_006906", "title": "Video - Freeway."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Brassed off,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 67.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Brassed off.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 67.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - Brassed off. <em>Sight and Sound</em>, <em>7</em>(6), 67."}
+nearby: [{"id": "upfiperiod_006902", "title": "Video. Blood simple.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006903", "title": "Video. Dead presidents.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006904", "title": "Video. When the cat's away.../ chacun cherche son chat.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006905", "title": "Video. Brassed off.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006906", "title": "Video. Freeway.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006907", "title": "Video. Lone star.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006908", "title": "Video. Alaska.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006904", "title": "Video. When the cat's away.../ chacun cherche son chat."}
+next: {"id": "upfiperiod_006906", "title": "Video. Freeway."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Brassed off,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 67.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Brassed off.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 67.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. Brassed off. <em>Sight and Sound</em>, <em>7</em>(6), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

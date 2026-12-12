@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Masked and anonymous."
-title_html: "Rushes - Masked and anonymous."
+title: "Rushes. Masked and anonymous."
+title_html: "Rushes. Masked and anonymous."
 permalink: "/articles/upfiperiod_009036.html"
 objectid: "upfiperiod_009036"
 article_identifier: "UPFI-TCC-PER-00130.008"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 8
 issue_total: 89
-nearby: [{"id": "upfiperiod_009033", "title": "Rushes - London Korean film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009034", "title": "Rushes - In the heat of the night.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009035", "title": "Rushes - Paris is burning.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009036", "title": "Rushes - Masked and anonymous.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_009037", "title": "Rushes - It's all true.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009038", "title": "The industry - Bleed for this.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009039", "title": "The industry - The numbers: my scientology movie.", "pages": "p. 15 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009035", "title": "Rushes - Paris is burning."}
-next: {"id": "upfiperiod_009037", "title": "Rushes - It's all true."}
-citations: {"chicago": "Hannah McGill, “Rushes - Masked and anonymous,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 11.", "mla": "McGill, Hannah. “Rushes - Masked and anonymous.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 11.", "apa": "McGill, H. (2016, Dec). Rushes - Masked and anonymous. <em>Sight and Sound</em>, <em>26</em>(12), 11."}
+nearby: [{"id": "upfiperiod_009033", "title": "Rushes. London Korean film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009034", "title": "Rushes. In the heat of the night.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009035", "title": "Rushes. Paris is burning.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009036", "title": "Rushes. Masked and anonymous.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_009037", "title": "Rushes. It's all true.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009038", "title": "The industry. Bleed for this.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009039", "title": "The industry. The numbers: my scientology movie.", "pages": "p. 15 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009035", "title": "Rushes. Paris is burning."}
+next: {"id": "upfiperiod_009037", "title": "Rushes. It's all true."}
+citations: {"chicago": "Hannah McGill, “Rushes. Masked and anonymous,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 11.", "mla": "McGill, Hannah. “Rushes. Masked and anonymous.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 11.", "apa": "McGill, H. (2016, Dec). Rushes. Masked and anonymous. <em>Sight and Sound</em>, <em>26</em>(12), 11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

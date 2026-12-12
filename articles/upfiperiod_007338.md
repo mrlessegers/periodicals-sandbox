@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Breaking the waves."
-title_html: "Video - Breaking the waves."
+title: "Video. Breaking the waves."
+title_html: "Video. Breaking the waves."
 permalink: "/articles/upfiperiod_007338.html"
 objectid: "upfiperiod_007338"
 article_identifier: "UPFI-TCC-PER-00113.069"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 69
 issue_total: 93
-nearby: [{"id": "upfiperiod_007335", "title": "Video - Angel of vegeance/Ms. 45.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007336", "title": "Video - Avanti!", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007337", "title": "Video - The birthday party.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007338", "title": "Video - Breaking the waves.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_007339", "title": "Video - The cable guy.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007340", "title": "Video - Chain reaction.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007341", "title": "Video - Close encounters of the third kind.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007337", "title": "Video - The birthday party."}
-next: {"id": "upfiperiod_007339", "title": "Video - The cable guy."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Breaking the waves,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Breaking the waves.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video - Breaking the waves. <em>Sight and Sound</em>, <em>7</em>(10), 69."}
+nearby: [{"id": "upfiperiod_007335", "title": "Video. Angel of vegeance/Ms. 45.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007336", "title": "Video. Avanti!", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007337", "title": "Video. The birthday party.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007338", "title": "Video. Breaking the waves.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_007339", "title": "Video. The cable guy.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007340", "title": "Video. Chain reaction.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_007341", "title": "Video. Close encounters of the third kind.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007337", "title": "Video. The birthday party."}
+next: {"id": "upfiperiod_007339", "title": "Video. The cable guy."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Breaking the waves,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Breaking the waves.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video. Breaking the waves. <em>Sight and Sound</em>, <em>7</em>(10), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

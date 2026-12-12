@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening Shots - Battle of the Auteurs."
-title_html: "Opening Shots - Battle of the Auteurs. "
+title: "Opening Shots. Battle of the Auteurs."
+title_html: "Opening Shots. Battle of the Auteurs."
 permalink: "/articles/upfiperiod_009337.html"
 objectid: "upfiperiod_009337"
 article_identifier: "UPFI-TCC-PER-00139.002"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 2
 issue_total: 64
-nearby: [{"id": "upfiperiod_009336", "title": "Editor's Letter: Hors competition.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009337", "title": "Opening Shots - Battle of the Auteurs. ", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009338", "title": "Opening Shots - Surreality TV.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009339", "title": "Opening Shots - News from France.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009340", "title": "Opening Shots - Police Blotter. ", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009336", "title": "Editor's Letter: Hors competition.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009337", "title": "Opening Shots. Battle of the Auteurs.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009338", "title": "Opening Shots. Surreality TV.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009339", "title": "Opening Shots. News from France.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009340", "title": "Opening Shots. Police Blotter.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009336", "title": "Editor's Letter: Hors competition."}
-next: {"id": "upfiperiod_009338", "title": "Opening Shots - Surreality TV."}
-citations: {"chicago": "“Opening Shots - Battle of the Auteurs,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 6.", "mla": "“Opening Shots - Battle of the Auteurs.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 6.", "apa": "(2003, July-Aug). Opening Shots - Battle of the Auteurs. <em>Film Comment</em>, <em>39</em>(4), 6."}
+next: {"id": "upfiperiod_009338", "title": "Opening Shots. Surreality TV."}
+citations: {"chicago": "“Opening Shots. Battle of the Auteurs,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 6.", "mla": "“Opening Shots. Battle of the Auteurs.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 6.", "apa": "(2003, July-Aug). Opening Shots. Battle of the Auteurs. <em>Film Comment</em>, <em>39</em>(4), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Clockers."
-title_html: "Video - <em>Clockers</em>."
+title: "Video. Clockers."
+title_html: "Video. <em>Clockers</em>."
 permalink: "/articles/upfiperiod_006835.html"
 objectid: "upfiperiod_006835"
 article_identifier: "UPFI-TCC-PER-00108.109"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 109
 issue_total: 133
-nearby: [{"id": "upfiperiod_006832", "title": "Video - <em>Boyfriends</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006833", "title": "Video - <em>Brazil</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006834", "title": "Video - <em>Carrie</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006835", "title": "Video - <em>Clockers</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006836", "title": "Video - <em>Darling</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006837", "title": "Private View - The fear of being normal.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006838", "title": "Video - <em>The Day of the Triffids</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006834", "title": "Video - <em>Carrie</em>."}
-next: {"id": "upfiperiod_006836", "title": "Video - <em>Darling</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Clockers</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Clockers</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - Clockers. <em>Sight and Sound</em>, <em>7</em>(5), 61."}
+nearby: [{"id": "upfiperiod_006832", "title": "Video. <em>Boyfriends</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006833", "title": "Video. <em>Brazil</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006834", "title": "Video. <em>Carrie</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006835", "title": "Video. <em>Clockers</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006836", "title": "Video. <em>Darling</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006837", "title": "Private View. The fear of being normal.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006838", "title": "Video. <em>The Day of the Triffids</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006834", "title": "Video. <em>Carrie</em>."}
+next: {"id": "upfiperiod_006836", "title": "Video. <em>Darling</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Clockers</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Clockers</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. Clockers. <em>Sight and Sound</em>, <em>7</em>(5), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

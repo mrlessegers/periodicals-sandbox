@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books in Review - Movie Talk from the Front Lines."
-title_html: "Books in Review - <em>Movie Talk from the Front Lines</em>."
+title: "Books in Review. Movie Talk from the Front Lines."
+title_html: "Books in Review. <em>Movie Talk from the Front Lines</em>."
 permalink: "/articles/upfiperiod_014175.html"
 objectid: "upfiperiod_014175"
 article_identifier: "UPFI-TCC-PER-00311.016"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 16
 issue_total: 16
-nearby: [{"id": "upfiperiod_014172", "title": "New Products", "pages": "pp. 83-91 (9 p)", "here": false}, {"id": "upfiperiod_014173", "title": "Books in Review - <em>What an Art Director Does</em>.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_014174", "title": "Books in Review - <em>Fearing the Dark</em>.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_014175", "title": "Books in Review - <em>Movie Talk from the Front Lines</em>.", "pages": "pp. 94-95 (2 p)", "here": true}]
-prev: {"id": "upfiperiod_014174", "title": "Books in Review - <em>Fearing the Dark</em>."}
+nearby: [{"id": "upfiperiod_014172", "title": "New Products", "pages": "pp. 83-91 (9 p)", "here": false}, {"id": "upfiperiod_014173", "title": "Books in Review. <em>What an Art Director Does</em>.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_014174", "title": "Books in Review. <em>Fearing the Dark</em>.", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_014175", "title": "Books in Review. <em>Movie Talk from the Front Lines</em>.", "pages": "pp. 94-95 (2 p)", "here": true}]
+prev: {"id": "upfiperiod_014174", "title": "Books in Review. <em>Fearing the Dark</em>."}
 next: null
-citations: {"chicago": "George Turner, “Books in Review - <em>Movie Talk from the Front Lines</em>,” <em>American Cinematographer</em> 76, no. 5 (May 1995): 94–95.", "mla": "Turner, George. “Books in Review - <em>Movie Talk from the Front Lines</em>.” <em>American Cinematographer</em>, vol. 76, no. 5, May 1995, pp. 94–95.", "apa": "Turner, G. (1995, May). Books in Review - Movie Talk from the Front Lines. <em>American Cinematographer</em>, <em>76</em>(5), 94–95."}
+citations: {"chicago": "George Turner, “Books in Review. <em>Movie Talk from the Front Lines</em>,” <em>American Cinematographer</em> 76, no. 5 (May 1995): 94–95.", "mla": "Turner, George. “Books in Review. <em>Movie Talk from the Front Lines</em>.” <em>American Cinematographer</em>, vol. 76, no. 5, May 1995, pp. 94–95.", "apa": "Turner, G. (1995, May). Books in Review. Movie Talk from the Front Lines. <em>American Cinematographer</em>, <em>76</em>(5), 94–95."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Blue Juice."
-title_html: "Video - <em>Blue Juice</em>."
+title: "Video. Blue Juice."
+title_html: "Video. <em>Blue Juice</em>."
 permalink: "/articles/upfiperiod_006336.html"
 objectid: "upfiperiod_006336"
 article_identifier: "UPFI-TCC-PER-00104.107"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 107
 issue_total: 162
-nearby: [{"id": "upfiperiod_006333", "title": "Video - <em>Bad Company</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006334", "title": "Video - <em>The Wild Bunch</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006335", "title": "Video - <em>The Beast with Five Fingers</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006336", "title": "Video - <em>Blue Juice</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006337", "title": "Video - <em>Butterfly Kiss</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006338", "title": "Video - <em>Clueless</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006339", "title": "Video - <em>High Learning</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006335", "title": "Video - <em>The Beast with Five Fingers</em>."}
-next: {"id": "upfiperiod_006337", "title": "Video - <em>Butterfly Kiss</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Blue Juice</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Blue Juice</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 68.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Blue Juice. <em>Sight and Sound</em>, <em>6</em>(5), 68."}
+nearby: [{"id": "upfiperiod_006333", "title": "Video. <em>Bad Company</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006334", "title": "Video. <em>The Wild Bunch</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006335", "title": "Video. <em>The Beast with Five Fingers</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006336", "title": "Video. <em>Blue Juice</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006337", "title": "Video. <em>Butterfly Kiss</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006338", "title": "Video. <em>Clueless</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006339", "title": "Video. <em>High Learning</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006335", "title": "Video. <em>The Beast with Five Fingers</em>."}
+next: {"id": "upfiperiod_006337", "title": "Video. <em>Butterfly Kiss</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Blue Juice</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Blue Juice</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 68.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. Blue Juice. <em>Sight and Sound</em>, <em>6</em>(5), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

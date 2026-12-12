@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Hollywood blue: the tinseltown pornographers."
-title_html: "Books - Hollywood blue: the tinseltown pornographers."
+title: "Books. Hollywood blue: the tinseltown pornographers."
+title_html: "Books. Hollywood blue: the tinseltown pornographers."
 permalink: "/articles/upfiperiod_007395.html"
 objectid: "upfiperiod_007395"
 article_identifier: "UPFI-TCC-PER-00114.032"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 32
 issue_total: 134
-nearby: [{"id": "upfiperiod_007392", "title": "Books - Bright darkness: the lost art of the supernatural horror film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007393", "title": "Books - Cinema and the great war.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007394", "title": "Books - The cultural front: the labouring of American culture in the Twentieth century.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007395", "title": "Books - Hollywood blue: the tinseltown pornographers.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007396", "title": "Books - The naked lens: an illustrated history of beat cinema.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007397", "title": "Books - Projecting the past: ancient Rome, Cinema and History.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007398", "title": "Books - New Latin American cinema vol 1: theory, practices and transcontinental articulations.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007394", "title": "Books - The cultural front: the labouring of American culture in the Twentieth century."}
-next: {"id": "upfiperiod_007396", "title": "Books - The naked lens: an illustrated history of beat cinema."}
-citations: {"chicago": "Peter Matthews, “Books - Hollywood blue: the tinseltown pornographers,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 32.", "mla": "Matthews, Peter. “Books - Hollywood blue: the tinseltown pornographers.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 32.", "apa": "Matthews, P. (1997, Nov). Books - Hollywood blue: the tinseltown pornographers. <em>Sight and Sound</em>, <em>7</em>(11), 32."}
+nearby: [{"id": "upfiperiod_007392", "title": "Books. Bright darkness: the lost art of the supernatural horror film.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007393", "title": "Books. Cinema and the great war.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007394", "title": "Books. The cultural front: the labouring of American culture in the Twentieth century.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007395", "title": "Books. Hollywood blue: the tinseltown pornographers.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_007396", "title": "Books. The naked lens: an illustrated history of beat cinema.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007397", "title": "Books. Projecting the past: ancient Rome, Cinema and History.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007398", "title": "Books. New Latin American cinema vol 1: theory, practices and transcontinental articulations.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007394", "title": "Books. The cultural front: the labouring of American culture in the Twentieth century."}
+next: {"id": "upfiperiod_007396", "title": "Books. The naked lens: an illustrated history of beat cinema."}
+citations: {"chicago": "Peter Matthews, “Books. Hollywood blue: the tinseltown pornographers,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 32.", "mla": "Matthews, Peter. “Books. Hollywood blue: the tinseltown pornographers.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 32.", "apa": "Matthews, P. (1997, Nov). Books. Hollywood blue: the tinseltown pornographers. <em>Sight and Sound</em>, <em>7</em>(11), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

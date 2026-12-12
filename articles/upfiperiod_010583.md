@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Filth."
-title_html: "Short takes - Filth."
+title: "Short takes. Filth."
+title_html: "Short takes. Filth."
 permalink: "/articles/upfiperiod_010583.html"
 objectid: "upfiperiod_010583"
 article_identifier: "UPFI-TCC-PER-00156.055"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 55
 issue_total: 84
-nearby: [{"id": "upfiperiod_010580", "title": "Screenings - Ida.", "pages": "p. 71 (2 p)", "here": false}, {"id": "upfiperiod_010581", "title": "Short takes - Borgman.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010582", "title": "Short takes - Cold in July.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010583", "title": "Short takes - Filth.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010584", "title": "Short takes - The immigrant.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010585", "title": "Short takes - 2 autumns, 3 winters.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010586", "title": "Short takes - We are the best!", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010582", "title": "Short takes - Cold in July."}
-next: {"id": "upfiperiod_010584", "title": "Short takes - The immigrant."}
-citations: {"chicago": "Violet Lucca, “Short takes - Filth,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 72.", "mla": "Lucca, Violet. “Short takes - Filth.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 72.", "apa": "Lucca, V. (2014, May-June). Short takes - Filth. <em>Film Comment</em>, <em>50</em>(3), 72."}
+nearby: [{"id": "upfiperiod_010580", "title": "Screenings. Ida.", "pages": "p. 71 (2 p)", "here": false}, {"id": "upfiperiod_010581", "title": "Short takes. Borgman.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010582", "title": "Short takes. Cold in July.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010583", "title": "Short takes. Filth.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010584", "title": "Short takes. The immigrant.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010585", "title": "Short takes. 2 autumns, 3 winters.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010586", "title": "Short takes. We are the best!", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010582", "title": "Short takes. Cold in July."}
+next: {"id": "upfiperiod_010584", "title": "Short takes. The immigrant."}
+citations: {"chicago": "Violet Lucca, “Short takes. Filth,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 72.", "mla": "Lucca, Violet. “Short takes. Filth.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 72.", "apa": "Lucca, V. (2014, May-June). Short takes. Filth. <em>Film Comment</em>, <em>50</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

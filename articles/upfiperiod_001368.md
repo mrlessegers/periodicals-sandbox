@@ -26,8 +26,8 @@ issue_year: "1999"
 link_external: ""
 position: 7
 issue_total: 68
-nearby: [{"id": "upfiperiod_001365", "title": "Obituaries - Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries - Jean Marais.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001367", "title": "Obituaries - Roddy McDowall.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001368", "title": "Lavander Castle.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_001369", "title": "Land of the Lost.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001370", "title": "Genre Alive & Well.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001371", "title": "<em>Wild Wild West</em>.", "pages": "p. 7 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001367", "title": "Obituaries - Roddy McDowall."}
+nearby: [{"id": "upfiperiod_001365", "title": "Obituaries. Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries. Jean Marais.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001367", "title": "Obituaries. Roddy McDowall.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001368", "title": "Lavander Castle.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_001369", "title": "Land of the Lost.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001370", "title": "Genre Alive & Well.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001371", "title": "<em>Wild Wild West</em>.", "pages": "p. 7 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001367", "title": "Obituaries. Roddy McDowall."}
 next: {"id": "upfiperiod_001369", "title": "Land of the Lost."}
 citations: {"chicago": "Neil Pettigrew, “Lavander Castle,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 6.", "mla": "Pettigrew, Neil. “Lavander Castle.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 6.", "apa": "Pettigrew, N. (1999, Feb). Lavander Castle. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 6."}
 location: "Teddy Co Periodical Collection Section"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Summer with Monika (Sommaren med Monika)."
-title_html: "Video - <em>Summer with Monika (Sommaren med Monika)</em>."
+title: "Video. Summer with Monika (Sommaren med Monika)."
+title_html: "Video. <em>Summer with Monika (Sommaren med Monika)</em>."
 permalink: "/articles/upfiperiod_004839.html"
 objectid: "upfiperiod_004839"
 article_identifier: "UPFI-TCC-PER-00091.042"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 42
 issue_total: 111
-nearby: [{"id": "upfiperiod_004836", "title": "Video - <em>Blink</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004837", "title": "Video - <em>Someone's Watching</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004838", "title": "Video - <em>Summer Interlude (Sommarlek)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004839", "title": "Video - <em>Summer with Monika (Sommaren med Monika)</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_004840", "title": "Video - <em>Aladdin</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004841", "title": "Video - <em>Liebelei</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004842", "title": "Video - <em>The Falls</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004838", "title": "Video - <em>Summer Interlude (Sommarlek)</em>."}
-next: {"id": "upfiperiod_004840", "title": "Video - <em>Aladdin</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Summer with Monika (Sommaren med Monika)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 57.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Summer with Monika (Sommaren med Monika)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 57.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Summer with Monika (Sommaren med Monika). <em>Sight and Sound</em>, <em>4</em>(9), 57."}
+nearby: [{"id": "upfiperiod_004836", "title": "Video. <em>Blink</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004837", "title": "Video. <em>Someone's Watching</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004838", "title": "Video. <em>Summer Interlude (Sommarlek)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004839", "title": "Video. <em>Summer with Monika (Sommaren med Monika)</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_004840", "title": "Video. <em>Aladdin</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004841", "title": "Video. <em>Liebelei</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004842", "title": "Video. <em>The Falls</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004838", "title": "Video. <em>Summer Interlude (Sommarlek)</em>."}
+next: {"id": "upfiperiod_004840", "title": "Video. <em>Aladdin</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Summer with Monika (Sommaren med Monika)</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 57.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Summer with Monika (Sommaren med Monika)</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 57.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Summer with Monika (Sommaren med Monika). <em>Sight and Sound</em>, <em>4</em>(9), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

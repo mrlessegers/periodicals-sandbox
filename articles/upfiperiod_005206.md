@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Boiling Point."
-title_html: "Video - Boiling Point."
+title: "Video. Boiling Point."
+title_html: "Video. Boiling Point."
 permalink: "/articles/upfiperiod_005206.html"
 objectid: "upfiperiod_005206"
 article_identifier: "UPFI-TCC-PER-00094.074"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 74
 issue_total: 93
-nearby: [{"id": "upfiperiod_005203", "title": "Video - Amos & Andrew.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005204", "title": "Video - Amongst Friends.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005205", "title": "Video - Blood Wedding (Bodas de sangre).", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005206", "title": "Video - Boiling Point.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005207", "title": "Video - Fausto.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005208", "title": "Wind Up", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005209", "title": "Video - Kika.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005205", "title": "Video - Blood Wedding (Bodas de sangre)."}
-next: {"id": "upfiperiod_005207", "title": "Video - Fausto."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Boiling Point,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video - Boiling Point.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Boiling Point. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
+nearby: [{"id": "upfiperiod_005203", "title": "Video. Amos & Andrew.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005204", "title": "Video. Amongst Friends.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005205", "title": "Video. Blood Wedding (Bodas de sangre).", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005206", "title": "Video. Boiling Point.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005207", "title": "Video. Fausto.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005208", "title": "Wind Up", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005209", "title": "Video. Kika.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005205", "title": "Video. Blood Wedding (Bodas de sangre)."}
+next: {"id": "upfiperiod_005207", "title": "Video. Fausto."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Boiling Point,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video. Boiling Point.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Boiling Point. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

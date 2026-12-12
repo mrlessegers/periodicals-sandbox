@@ -26,7 +26,7 @@ issue_year: "2001"
 link_external: ""
 position: 24
 issue_total: 24
-nearby: [{"id": "upfiperiod_013771", "title": "Nightmare Library - <em>The Essential Stephen King</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013772", "title": "Nightmare Library - <em>The Peter Cushing Companion</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013773", "title": "Terror Tour 2000: The Final Chapter (?)", "pages": "pp. 76-80 (5 p)", "here": false}, {"id": "upfiperiod_013774", "title": "The X Files: Eighth Season Episode Guide", "pages": "pp. 82-91 (10 p)", "here": true}]
+nearby: [{"id": "upfiperiod_013771", "title": "Nightmare Library. <em>The Essential Stephen King</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013772", "title": "Nightmare Library. <em>The Peter Cushing Companion</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013773", "title": "Terror Tour 2000: The Final Chapter (?)", "pages": "pp. 76-80 (5 p)", "here": false}, {"id": "upfiperiod_013774", "title": "The X Files: Eighth Season Episode Guide", "pages": "pp. 82-91 (10 p)", "here": true}]
 prev: {"id": "upfiperiod_013773", "title": "Terror Tour 2000: The Final Chapter (?)"}
 next: null
 citations: {"chicago": "Thomas Deja, “The X Files: Eighth Season Episode Guide,” <em>Fangoria</em> no. 207 (Oct 2001): 82–91.", "mla": "Deja, Thomas. “The X Files: Eighth Season Episode Guide.” <em>Fangoria</em>, no. 207, Oct 2001, pp. 82–91.", "apa": "Deja, T. (2001, Oct). The X Files: Eighth Season Episode Guide. <em>Fangoria</em>(207), 82–91."}

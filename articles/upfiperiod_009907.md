@@ -26,8 +26,8 @@ issue_year: "2009"
 link_external: ""
 position: 46
 issue_total: 71
-nearby: [{"id": "upfiperiod_009904", "title": "Screenings - Me and Orson Welles.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009905", "title": "Screenings - A town called panic.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009906", "title": "Screenings - Until the light takes us.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009907", "title": "Top 10.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_009908", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009909", "title": "Top 10 on demand.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009910", "title": "Cult corner.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009906", "title": "Screenings - Until the light takes us."}
+nearby: [{"id": "upfiperiod_009904", "title": "Screenings. Me and Orson Welles.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009905", "title": "Screenings. A town called panic.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009906", "title": "Screenings. Until the light takes us.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009907", "title": "Top 10.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_009908", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009909", "title": "Top 10 on demand.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009910", "title": "Cult corner.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009906", "title": "Screenings. Until the light takes us."}
 next: {"id": "upfiperiod_009908", "title": "Recommended."}
 citations: {"chicago": "“Top 10,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 74.", "mla": "“Top 10.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 74.", "apa": "(2009, Nov-Dec). Top 10. <em>Film Comment</em>, <em>45</em>(6), 74."}
 location: "Teddy Co Periodical Collection Section"

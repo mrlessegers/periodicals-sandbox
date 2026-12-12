@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rental Premiere - The Glass Shield."
-title_html: "Rental Premiere - <em>The Glass Shield</em>."
+title: "Rental Premiere. The Glass Shield."
+title_html: "Rental Premiere. <em>The Glass Shield</em>."
 permalink: "/articles/upfiperiod_006175.html"
 objectid: "upfiperiod_006175"
 article_identifier: "UPFI-TCC-PER-00103.050"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 50
 issue_total: 103
-nearby: [{"id": "upfiperiod_006172", "title": "Rental - <em>A Simple Twist of Fate</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006173", "title": "Rental Premiere - <em>The Birds II: Lands End</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006174", "title": "Rental Premiere - <em>Deconstructing Sarah</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006175", "title": "Rental Premiere - <em>The Glass Shield</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006176", "title": "Rental Premiere - <em>Halloween: The Curse of Michael Myers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006177", "title": "Rental Premiere - <em>New Jersey Drive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006178", "title": "Rental Premiere - <em>Poison Ivy 2</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006174", "title": "Rental Premiere - <em>Deconstructing Sarah</em>."}
-next: {"id": "upfiperiod_006176", "title": "Rental Premiere - <em>Halloween: The Curse of Michael Myers</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Rental Premiere - <em>The Glass Shield</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Rental Premiere - <em>The Glass Shield</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 58.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Rental Premiere - The Glass Shield. <em>Sight and Sound</em>, <em>6</em>(3), 58."}
+nearby: [{"id": "upfiperiod_006172", "title": "Rental. <em>A Simple Twist of Fate</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006173", "title": "Rental Premiere. <em>The Birds II: Lands End</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006174", "title": "Rental Premiere. <em>Deconstructing Sarah</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006175", "title": "Rental Premiere. <em>The Glass Shield</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006176", "title": "Rental Premiere. <em>Halloween: The Curse of Michael Myers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006177", "title": "Rental Premiere. <em>New Jersey Drive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006178", "title": "Rental Premiere. <em>Poison Ivy 2</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006174", "title": "Rental Premiere. <em>Deconstructing Sarah</em>."}
+next: {"id": "upfiperiod_006176", "title": "Rental Premiere. <em>Halloween: The Curse of Michael Myers</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Rental Premiere. <em>The Glass Shield</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Rental Premiere. <em>The Glass Shield</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 58.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Rental Premiere. The Glass Shield. <em>Sight and Sound</em>, <em>6</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

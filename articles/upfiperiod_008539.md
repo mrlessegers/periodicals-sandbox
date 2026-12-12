@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Sweet sweetback's baad asssss song."
-title_html: "Reviews - Sweet sweetback's baad asssss song."
+title: "Reviews. Sweet sweetback's baad asssss song."
+title_html: "Reviews. Sweet sweetback's baad asssss song."
 permalink: "/articles/upfiperiod_008539.html"
 objectid: "upfiperiod_008539"
 article_identifier: "UPFI-TCC-PER-00124.101"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 101
 issue_total: 109
-nearby: [{"id": "upfiperiod_008536", "title": "Reviews - Shadowlands.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008537", "title": "Reviews - Sky blue.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008538", "title": "Reviews - A slightly pregnant man.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008539", "title": "Reviews - Sweet sweetback's baad asssss song.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008540", "title": "Reviews - 3-iron.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008541", "title": "Reviews - The tit and the moon.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008542", "title": "Close-up - Origins of the species: Godzilla/ the mysterians.", "pages": "p. 92 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008538", "title": "Reviews - A slightly pregnant man."}
-next: {"id": "upfiperiod_008540", "title": "Reviews - 3-iron."}
-citations: {"chicago": "Matthew Leyland, “Reviews - Sweet sweetback's baad asssss song,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 91.", "mla": "Leyland, Matthew. “Reviews - Sweet sweetback's baad asssss song.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 91.", "apa": "Leyland, M. (2005, Mar). Reviews - Sweet sweetback's baad asssss song. <em>Sight and Sound</em>, <em>16</em>(3), 91."}
+nearby: [{"id": "upfiperiod_008536", "title": "Reviews. Shadowlands.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008537", "title": "Reviews. Sky blue.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008538", "title": "Reviews. A slightly pregnant man.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008539", "title": "Reviews. Sweet sweetback's baad asssss song.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008540", "title": "Reviews. 3-iron.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008541", "title": "Reviews. The tit and the moon.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008542", "title": "Close-up - Origins of the species: Godzilla/ the mysterians.", "pages": "p. 92 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008538", "title": "Reviews. A slightly pregnant man."}
+next: {"id": "upfiperiod_008540", "title": "Reviews. 3-iron."}
+citations: {"chicago": "Matthew Leyland, “Reviews. Sweet sweetback's baad asssss song,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 91.", "mla": "Leyland, Matthew. “Reviews. Sweet sweetback's baad asssss song.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 91.", "apa": "Leyland, M. (2005, Mar). Reviews. Sweet sweetback's baad asssss song. <em>Sight and Sound</em>, <em>16</em>(3), 91."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

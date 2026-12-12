@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Critic's choice - Eight film critics rate recent and upcoming releases."
-title_html: "Critic's choice - Eight film critics rate recent and upcoming releases. "
+title: "Critic's choice. Eight film critics rate recent and upcoming releases."
+title_html: "Critic's choice. Eight film critics rate recent and upcoming releases."
 permalink: "/articles/upfiperiod_010161.html"
 objectid: "upfiperiod_010161"
 article_identifier: "UPFI-TCC-PER-00152.020"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 20
 issue_total: 146
-nearby: [{"id": "upfiperiod_010158", "title": "Sound - Rock in a hard place: Leviathan plumbs the sonic depths.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_010159", "title": "Vision - Bright carnage: Martha Colburn's short films fight the good fight.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_010160", "title": "A face in the crowd - Scarlet nights and lavender days: Ona Munson's tricks of the trade.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_010161", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_010162", "title": "A king of infinite space: Steven Spielberg's Lincoln addresses the American past, present, and future.", "pages": "pp. 20-25 (6 p)", "here": false}, {"id": "upfiperiod_010163", "title": "Mine eyes have seen the glories of the face.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_010164", "title": "The shock of the old.", "pages": "pp. 26-29 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_010160", "title": "A face in the crowd - Scarlet nights and lavender days: Ona Munson's tricks of the trade."}
+nearby: [{"id": "upfiperiod_010158", "title": "Sound. Rock in a hard place: Leviathan plumbs the sonic depths.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_010159", "title": "Vision. Bright carnage: Martha Colburn's short films fight the good fight.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_010160", "title": "A face in the crowd. Scarlet nights and lavender days: Ona Munson's tricks of the trade.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_010161", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_010162", "title": "A king of infinite space: Steven Spielberg's Lincoln addresses the American past, present, and future.", "pages": "pp. 20-25 (6 p)", "here": false}, {"id": "upfiperiod_010163", "title": "Mine eyes have seen the glories of the face.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_010164", "title": "The shock of the old.", "pages": "pp. 26-29 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_010160", "title": "A face in the crowd. Scarlet nights and lavender days: Ona Munson's tricks of the trade."}
 next: {"id": "upfiperiod_010162", "title": "A king of infinite space: Steven Spielberg's Lincoln addresses the American past, present, and future."}
-citations: {"chicago": "“Critic's choice - Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 19.", "mla": "“Critic's choice - Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 19.", "apa": "(2013, Jan-Feb). Critic's choice - Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>49</em>(1), 19."}
+citations: {"chicago": "“Critic's choice. Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 19.", "mla": "“Critic's choice. Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 19.", "apa": "(2013, Jan-Feb). Critic's choice. Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>49</em>(1), 19."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

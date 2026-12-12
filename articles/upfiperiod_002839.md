@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home Video - His Girl Friday /  The Front Page."
-title_html: "Home Video - His Girl Friday /  The Front Page."
+title: "Home Video. His Girl Friday /  The Front Page."
+title_html: "Home Video. His Girl Friday /  The Front Page."
 permalink: "/articles/upfiperiod_002839.html"
 objectid: "upfiperiod_002839"
 article_identifier: "UPFI-TCC-PER-00072.040"
@@ -26,10 +26,10 @@ issue_year: "2017"
 link_external: ""
 position: 40
 issue_total: 61
-nearby: [{"id": "upfiperiod_002836", "title": "Film Reviews - Manifesto.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002837", "title": "Film Reviews - The Lovers.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002838", "title": "Home Video - Blow-Up.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002839", "title": "Home Video - His Girl Friday /  The Front Page.", "pages": "pp. 56-58 (3 p)", "here": true}, {"id": "upfiperiod_002840", "title": "Home Video - Death in Garden.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_002841", "title": "Home Video - Drunken Master.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002842", "title": "Home Video - Three Brothers.", "pages": "pp. 62-64 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002838", "title": "Home Video - Blow-Up."}
-next: {"id": "upfiperiod_002840", "title": "Home Video - Death in Garden."}
-citations: {"chicago": "David Sterritt, “Home Video - His Girl Friday /  The Front Page,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 56–58.", "mla": "Sterritt, David. “Home Video - His Girl Friday /  The Front Page.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 56–58.", "apa": "Sterritt, D. (2017, Fall). Home Video - His Girl Friday /  The Front Page. <em>Cineaste</em>, <em>42</em>(4), 56–58."}
+nearby: [{"id": "upfiperiod_002836", "title": "Film Reviews. Manifesto.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002837", "title": "Film Reviews. The Lovers.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002838", "title": "Home Video. Blow-Up.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002839", "title": "Home Video. His Girl Friday /  The Front Page.", "pages": "pp. 56-58 (3 p)", "here": true}, {"id": "upfiperiod_002840", "title": "Home Video. Death in Garden.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_002841", "title": "Home Video. Drunken Master.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002842", "title": "Home Video. Three Brothers.", "pages": "pp. 62-64 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002838", "title": "Home Video. Blow-Up."}
+next: {"id": "upfiperiod_002840", "title": "Home Video. Death in Garden."}
+citations: {"chicago": "David Sterritt, “Home Video. His Girl Friday /  The Front Page,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 56–58.", "mla": "Sterritt, David. “Home Video. His Girl Friday /  The Front Page.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, pp. 56–58.", "apa": "Sterritt, D. (2017, Fall). Home Video. His Girl Friday /  The Front Page. <em>Cineaste</em>, <em>42</em>(4), 56–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

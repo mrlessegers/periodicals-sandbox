@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Ways of seeing - Keep it in the community."
-title_html: "Ways of seeing - Keep it in the community."
+title: "Ways of seeing. Keep it in the community."
+title_html: "Ways of seeing. Keep it in the community."
 permalink: "/articles/upfiperiod_008959.html"
 objectid: "upfiperiod_008959"
 article_identifier: "UPFI-TCC-PER-00129.027"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 27
 issue_total: 95
-nearby: [{"id": "upfiperiod_008956", "title": "Funny Games.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008957", "title": "Blue valentine.", "pages": "pp. 36-37 (3 p)", "here": false}, {"id": "upfiperiod_008958", "title": "Ways of seeing - The changing shape of cinema distribution.", "pages": "pp. 38-43 (6 p)", "here": false}, {"id": "upfiperiod_008959", "title": "Ways of seeing - Keep it in the community.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_008960", "title": "Ways of seeing - The great levelling.", "pages": "pp. 46-47 (3 p)", "here": false}, {"id": "upfiperiod_008961", "title": "Ways of seeing - Up on the barricades.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008962", "title": "D.A. Pennebaker and Chris Hegedus.", "pages": "pp. 50-54 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_008958", "title": "Ways of seeing - The changing shape of cinema distribution."}
-next: {"id": "upfiperiod_008960", "title": "Ways of seeing - The great levelling."}
-citations: {"chicago": "Amanda Randall, “Ways of seeing - Keep it in the community,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 44–45.", "mla": "Randall, Amanda. “Ways of seeing - Keep it in the community.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 44–45.", "apa": "Randall, A. (2016, Aug). Ways of seeing - Keep it in the community. <em>Sight and Sound</em>, <em>26</em>(8), 44–45."}
+nearby: [{"id": "upfiperiod_008956", "title": "Funny Games.", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_008957", "title": "Blue valentine.", "pages": "pp. 36-37 (3 p)", "here": false}, {"id": "upfiperiod_008958", "title": "Ways of seeing. The changing shape of cinema distribution.", "pages": "pp. 38-43 (6 p)", "here": false}, {"id": "upfiperiod_008959", "title": "Ways of seeing. Keep it in the community.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_008960", "title": "Ways of seeing. The great levelling.", "pages": "pp. 46-47 (3 p)", "here": false}, {"id": "upfiperiod_008961", "title": "Ways of seeing. Up on the barricades.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008962", "title": "D.A. Pennebaker and Chris Hegedus.", "pages": "pp. 50-54 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_008958", "title": "Ways of seeing. The changing shape of cinema distribution."}
+next: {"id": "upfiperiod_008960", "title": "Ways of seeing. The great levelling."}
+citations: {"chicago": "Amanda Randall, “Ways of seeing. Keep it in the community,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 44–45.", "mla": "Randall, Amanda. “Ways of seeing. Keep it in the community.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 44–45.", "apa": "Randall, A. (2016, Aug). Ways of seeing. Keep it in the community. <em>Sight and Sound</em>, <em>26</em>(8), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

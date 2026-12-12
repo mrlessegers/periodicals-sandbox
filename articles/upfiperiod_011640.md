@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Watchdog news - Night of the living dead."
-title_html: "Watchdog news - Night of the living dead."
+title: "Watchdog news. Night of the living dead."
+title_html: "Watchdog news. Night of the living dead."
 permalink: "/articles/upfiperiod_011640.html"
 objectid: "upfiperiod_011640"
 article_identifier: "UPFI-TCC-PER-00161.003"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 3
 issue_total: 53
-nearby: [{"id": "upfiperiod_011638", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011639", "title": "Watchdog news - Films that mega-bite! a look at fantastic CD-ROM", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011640", "title": "Watchdog news - Night of the living dead.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_011641", "title": "Watchdog news - Godzilla vs Megalon.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_011642", "title": "Watchdog news - The three stooges.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011643", "title": "Watchdog news - Reefer madness.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011639", "title": "Watchdog news - Films that mega-bite! a look at fantastic CD-ROM"}
-next: {"id": "upfiperiod_011641", "title": "Watchdog news - Godzilla vs Megalon."}
-citations: {"chicago": "Brian Thomas, “Watchdog news - Night of the living dead,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 5.", "mla": "Thomas, Brian. “Watchdog news - Night of the living dead.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 5.", "apa": "Thomas, B. (1995, Sept-Dec). Watchdog news - Night of the living dead. <em>Video Watchdog</em>, <em>1</em>(30), 5."}
+nearby: [{"id": "upfiperiod_011638", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011639", "title": "Watchdog news. Films that mega-bite! a look at fantastic CD-ROM", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011640", "title": "Watchdog news. Night of the living dead.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_011641", "title": "Watchdog news. Godzilla vs Megalon.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_011642", "title": "Watchdog news. The three stooges.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011643", "title": "Watchdog news. Reefer madness.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011639", "title": "Watchdog news. Films that mega-bite! a look at fantastic CD-ROM"}
+next: {"id": "upfiperiod_011641", "title": "Watchdog news. Godzilla vs Megalon."}
+citations: {"chicago": "Brian Thomas, “Watchdog news. Night of the living dead,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 5.", "mla": "Thomas, Brian. “Watchdog news. Night of the living dead.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 5.", "apa": "Thomas, B. (1995, Sept-Dec). Watchdog news. Night of the living dead. <em>Video Watchdog</em>, <em>1</em>(30), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

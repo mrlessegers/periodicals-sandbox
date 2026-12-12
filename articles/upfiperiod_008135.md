@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet."
-title_html: "Video - Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet."
+title: "Video. Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet."
+title_html: "Video. Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet."
 permalink: "/articles/upfiperiod_008135.html"
 objectid: "upfiperiod_008135"
 article_identifier: "UPFI-TCC-PER-00120.103"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 103
 issue_total: 105
-nearby: [{"id": "upfiperiod_008132", "title": "Video - San Antonio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008133", "title": "Video - Sergeant Rutledge.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008134", "title": "Video - Tribute to a bad man.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008135", "title": "Video - Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008136", "title": "Video - Winstanley.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008137", "title": "Video - Evil instinct.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008134", "title": "Video - Tribute to a bad man."}
-next: {"id": "upfiperiod_008136", "title": "Video - Winstanley."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet. <em>Sight and Sound</em>, <em>8</em>(7), 62."}
+nearby: [{"id": "upfiperiod_008132", "title": "Video. San Antonio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008133", "title": "Video. Sergeant Rutledge.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008134", "title": "Video. Tribute to a bad man.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008135", "title": "Video. Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008136", "title": "Video. Winstanley.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008137", "title": "Video. Evil instinct.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008134", "title": "Video. Tribute to a bad man."}
+next: {"id": "upfiperiod_008136", "title": "Video. Winstanley."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. Terror of Mechagodzilla/Mekagojira no Gyakushu/ aka monsters fro an unknown planet. <em>Sight and Sound</em>, <em>8</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

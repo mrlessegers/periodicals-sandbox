@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dealers in death."
-title_html: "Video - Dealers in death."
+title: "Video. Dealers in death."
+title_html: "Video. Dealers in death."
 permalink: "/articles/upfiperiod_007497.html"
 objectid: "upfiperiod_007497"
 article_identifier: "UPFI-TCC-PER-00114.134"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 134
 issue_total: 134
-nearby: [{"id": "upfiperiod_007494", "title": "Video - 2 days in the valley.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007495", "title": "Video - When we were kings.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007496", "title": "Video - The wind in the willows.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007497", "title": "Video - Dealers in death.", "pages": "p. 61 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_007496", "title": "Video - The wind in the willows."}
+nearby: [{"id": "upfiperiod_007494", "title": "Video. 2 days in the valley.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007495", "title": "Video. When we were kings.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007496", "title": "Video. The wind in the willows.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007497", "title": "Video. Dealers in death.", "pages": "p. 61 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_007496", "title": "Video. The wind in the willows."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Dealers in death,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Dealers in death.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - Dealers in death. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Dealers in death,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Dealers in death.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. Dealers in death. <em>Sight and Sound</em>, <em>7</em>(11), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

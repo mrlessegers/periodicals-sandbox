@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Last flag flying."
-title_html: "Reviews - Last flag flying."
+title: "Reviews. Last flag flying."
+title_html: "Reviews. Last flag flying."
 permalink: "/articles/upfiperiod_009152.html"
 objectid: "upfiperiod_009152"
 article_identifier: "UPFI-TCC-PER-00131.034"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 34
 issue_total: 72
-nearby: [{"id": "upfiperiod_009149", "title": "Reviews - Journey's end.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009150", "title": "Reviews - Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009151", "title": "Reviews - Jupiter's moon.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009152", "title": "Reviews - Last flag flying.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_009153", "title": "Reviews - Lies we tell.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_009154", "title": "Reviews - Love is thicker than water.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_009155", "title": "Reviews - Makala.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009151", "title": "Reviews - Jupiter's moon."}
-next: {"id": "upfiperiod_009153", "title": "Reviews - Lies we tell."}
-citations: {"chicago": "Ryan Gilbey, “Reviews - Last flag flying,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 66.", "mla": "Gilbey, Ryan. “Reviews - Last flag flying.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 66.", "apa": "Gilbey, R. (2018, Feb). Reviews - Last flag flying. <em>Sight and Sound</em>, <em>28</em>(2), 66."}
+nearby: [{"id": "upfiperiod_009149", "title": "Reviews. Journey's end.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009150", "title": "Reviews. Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009151", "title": "Reviews. Jupiter's moon.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009152", "title": "Reviews. Last flag flying.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_009153", "title": "Reviews. Lies we tell.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_009154", "title": "Reviews. Love is thicker than water.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_009155", "title": "Reviews. Makala.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009151", "title": "Reviews. Jupiter's moon."}
+next: {"id": "upfiperiod_009153", "title": "Reviews. Lies we tell."}
+citations: {"chicago": "Ryan Gilbey, “Reviews. Last flag flying,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 66.", "mla": "Gilbey, Ryan. “Reviews. Last flag flying.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 66.", "apa": "Gilbey, R. (2018, Feb). Reviews. Last flag flying. <em>Sight and Sound</em>, <em>28</em>(2), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

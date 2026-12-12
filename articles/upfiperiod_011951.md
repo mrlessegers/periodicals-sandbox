@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - Frankenhooker."
-title_html: "Dog bytes - Frankenhooker."
+title: "Dog bytes. Frankenhooker."
+title_html: "Dog bytes. Frankenhooker."
 permalink: "/articles/upfiperiod_011951.html"
 objectid: "upfiperiod_011951"
 article_identifier: "UPFI-TCC-PER-00169.006"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 6
 issue_total: 28
-nearby: [{"id": "upfiperiod_011948", "title": "Dog bytes - Act of vengeance.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011949", "title": "Dog bytes - The Aurora monsters: the model craze that gripped the world.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011950", "title": "Dog bytes - Cobra unknown.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011951", "title": "Dog bytes - Frankenhooker.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011952", "title": "Dog bytes - The women in cages collection.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011953", "title": "What lies behind Tim Burton's Alice in wonderland.", "pages": "pp. 12-25 (13 p)", "here": false}, {"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}]
-prev: {"id": "upfiperiod_011950", "title": "Dog bytes - Cobra unknown."}
-next: {"id": "upfiperiod_011952", "title": "Dog bytes - The women in cages collection."}
-citations: {"chicago": "John Charles, “Dog bytes - Frankenhooker,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 9–10.", "mla": "Charles, John. “Dog bytes - Frankenhooker.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 9–10.", "apa": "Charles, J. (2012, Mar-Apr). Dog bytes - Frankenhooker. <em>Video Watchdog</em>, <em>1</em>(167), 9–10."}
+nearby: [{"id": "upfiperiod_011948", "title": "Dog bytes. Act of vengeance.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011949", "title": "Dog bytes. The Aurora monsters: the model craze that gripped the world.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011950", "title": "Dog bytes. Cobra unknown.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011951", "title": "Dog bytes. Frankenhooker.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011952", "title": "Dog bytes. The women in cages collection.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011953", "title": "What lies behind Tim Burton's Alice in wonderland.", "pages": "pp. 12-25 (13 p)", "here": false}, {"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}]
+prev: {"id": "upfiperiod_011950", "title": "Dog bytes. Cobra unknown."}
+next: {"id": "upfiperiod_011952", "title": "Dog bytes. The women in cages collection."}
+citations: {"chicago": "John Charles, “Dog bytes. Frankenhooker,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 9–10.", "mla": "Charles, John. “Dog bytes. Frankenhooker.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 9–10.", "apa": "Charles, J. (2012, Mar-Apr). Dog bytes. Frankenhooker. <em>Video Watchdog</em>, <em>1</em>(167), 9–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

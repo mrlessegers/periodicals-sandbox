@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Body Snatchers."
-title_html: "Video - <em>Body Snatchers</em>."
+title: "Video. Body Snatchers."
+title_html: "Video. <em>Body Snatchers</em>."
 permalink: "/articles/upfiperiod_004758.html"
 objectid: "upfiperiod_004758"
 article_identifier: "UPFI-TCC-PER-00090.074"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 74
 issue_total: 112
-nearby: [{"id": "upfiperiod_004755", "title": "Video - <em>With Harmful Intent</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004756", "title": "Video - <em>Alexander's Ragtime Band</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004757", "title": "Video - <em>Allegro non troppo</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004758", "title": "Video - <em>Body Snatchers</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004759", "title": "Video - <em>Boudu Saved from Drowning (Boudu sauve des eaux)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004760", "title": "Video - <em>Christopher Columbus: The Discovery</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004761", "title": "Video - <em>Circus Boys (Ni ju-seiki Shonen Dokuhon)</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004757", "title": "Video - <em>Allegro non troppo</em>."}
-next: {"id": "upfiperiod_004759", "title": "Video - <em>Boudu Saved from Drowning (Boudu sauve des eaux)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Body Snatchers</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Body Snatchers</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Body Snatchers. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
+nearby: [{"id": "upfiperiod_004755", "title": "Video. <em>With Harmful Intent</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004756", "title": "Video. <em>Alexander's Ragtime Band</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004757", "title": "Video. <em>Allegro non troppo</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004758", "title": "Video. <em>Body Snatchers</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004759", "title": "Video. <em>Boudu Saved from Drowning (Boudu sauve des eaux)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004760", "title": "Video. <em>Christopher Columbus: The Discovery</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004761", "title": "Video. <em>Circus Boys (Ni ju-seiki Shonen Dokuhon)</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004757", "title": "Video. <em>Allegro non troppo</em>."}
+next: {"id": "upfiperiod_004759", "title": "Video. <em>Boudu Saved from Drowning (Boudu sauve des eaux)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Body Snatchers</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Body Snatchers</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Body Snatchers. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

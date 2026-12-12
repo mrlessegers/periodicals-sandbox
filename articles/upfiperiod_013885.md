@@ -26,7 +26,7 @@ issue_year: "2002"
 link_external: ""
 position: 1
 issue_total: 19
-nearby: [{"id": "upfiperiod_013885", "title": "Lord of the Ring", "pages": "pp. 20-24 (5 p)", "here": true}, {"id": "upfiperiod_013886", "title": "Tallying the Bodies", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_013887", "title": "The Video Eye of Dr. Cyclops - <em>Blood Moon</em> (SPARTAN).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013888", "title": "The Video Eye of Dr. Cyclops - <em>Teenage Caveman</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013885", "title": "Lord of the Ring", "pages": "pp. 20-24 (5 p)", "here": true}, {"id": "upfiperiod_013886", "title": "Tallying the Bodies", "pages": "pp. 26-30 (5 p)", "here": false}, {"id": "upfiperiod_013887", "title": "The Video Eye of Dr. Cyclops. <em>Blood Moon</em> (SPARTAN).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013888", "title": "The Video Eye of Dr. Cyclops. <em>Teenage Caveman</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013886", "title": "Tallying the Bodies"}
 citations: {"chicago": "Lisa Maccarillo, “Lord of the Ring,” <em>Fangoria</em> no. 216 (Sept 2002): 20–24.", "mla": "Maccarillo, Lisa. “Lord of the Ring.” <em>Fangoria</em>, no. 216, Sept 2002, pp. 20–24.", "apa": "Maccarillo, L. (2002, Sept). Lord of the Ring. <em>Fangoria</em>(216), 20–24."}

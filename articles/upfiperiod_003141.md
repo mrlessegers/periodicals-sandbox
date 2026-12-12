@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Protocol."
-title_html: "Video - <em>Protocol</em>."
+title: "Video. Protocol."
+title_html: "Video. <em>Protocol</em>."
 permalink: "/articles/upfiperiod_003141.html"
 objectid: "upfiperiod_003141"
 article_identifier: "UPFI-TCC-PER-00077.143"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 143
 issue_total: 151
-nearby: [{"id": "upfiperiod_003138", "title": "Video - <em>Meet John Doe</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003139", "title": "Video - <em>Overboard</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003140", "title": "Video - <em>Private Benjamin</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003141", "title": "Video - <em>Protocol</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003142", "title": "Video - <em>Swing Shift</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003143", "title": "Video - <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003144", "title": "Video - <em>Dream a Little Dream</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003140", "title": "Video - <em>Private Benjamin</em>."}
-next: {"id": "upfiperiod_003142", "title": "Video - <em>Swing Shift</em>."}
-citations: {"chicago": "William Green, “Video - <em>Protocol</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video - <em>Protocol</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video - Protocol. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003138", "title": "Video. <em>Meet John Doe</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003139", "title": "Video. <em>Overboard</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003140", "title": "Video. <em>Private Benjamin</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003141", "title": "Video. <em>Protocol</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003142", "title": "Video. <em>Swing Shift</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003143", "title": "Video. <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003144", "title": "Video. <em>Dream a Little Dream</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003140", "title": "Video. <em>Private Benjamin</em>."}
+next: {"id": "upfiperiod_003142", "title": "Video. <em>Swing Shift</em>."}
+citations: {"chicago": "William Green, “Video. <em>Protocol</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video. <em>Protocol</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video. Protocol. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

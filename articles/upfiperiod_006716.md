@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Messenger/Il messagero."
-title_html: "Video - <em>The Messenger/Il messagero</em>."
+title: "Video. The Messenger/Il messagero."
+title_html: "Video. <em>The Messenger/Il messagero</em>."
 permalink: "/articles/upfiperiod_006716.html"
 objectid: "upfiperiod_006716"
 article_identifier: "UPFI-TCC-PER-00107.088"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 88
 issue_total: 97
-nearby: [{"id": "upfiperiod_006713", "title": "Video - <em>The Wizard Of Oz</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006714", "title": "Video - <em>Yesterday, Today and Tomorrow/legi, oggi domani</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006715", "title": "Video - <em>Black Cobra</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006716", "title": "Video - <em>The Messenger/Il messagero</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006717", "title": "Video - <em>The War Room</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006718", "title": "Insert: Eyeline: Newsletter of the British Film Institute no. 13 (April 1997) - New Plans for 41st London Film Festival.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006719", "title": "Insert: Eyeline: Newsletter of the British Film Institute no. 13 (April 1997) - Carry On Conserving.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006715", "title": "Video - <em>Black Cobra</em>."}
-next: {"id": "upfiperiod_006717", "title": "Video - <em>The War Room</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Messenger/Il messagero</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Messenger/Il messagero</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - The Messenger/Il messagero. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
+nearby: [{"id": "upfiperiod_006713", "title": "Video. <em>The Wizard Of Oz</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006714", "title": "Video. <em>Yesterday, Today and Tomorrow/legi, oggi domani</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006715", "title": "Video. <em>Black Cobra</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006716", "title": "Video. <em>The Messenger/Il messagero</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006717", "title": "Video. <em>The War Room</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006718", "title": "Insert: Eyeline: Newsletter of the British Film Institute no. 13 (April 1997) - New Plans for 41st London Film Festival.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006719", "title": "Insert: Eyeline: Newsletter of the British Film Institute no. 13 (April 1997) - Carry On Conserving.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006715", "title": "Video. <em>Black Cobra</em>."}
+next: {"id": "upfiperiod_006717", "title": "Video. <em>The War Room</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Messenger/Il messagero</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Messenger/Il messagero</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. The Messenger/Il messagero. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - That Night."
-title_html: "Reviews - <em>That Night</em>."
+title: "Reviews. That Night."
+title_html: "Reviews. <em>That Night</em>."
 permalink: "/articles/upfiperiod_004485.html"
 objectid: "upfiperiod_004485"
 article_identifier: "UPFI-TCC-PER-00088.039"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 39
 issue_total: 124
-nearby: [{"id": "upfiperiod_004482", "title": "Reviews - <em>The Secret Rapture</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004483", "title": "Reviews - <em>Serial Mom</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_004484", "title": "Reviews - <em>Svart Lucia (The Premonition)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_004485", "title": "Reviews - <em>That Night</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004486", "title": "Reviews - <em>Trois Couleurs: Blanc (Three Colours: White)</em>.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_004487", "title": "Reviews - <em>Henri</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004488", "title": "Reviews - <em>Men of the Month</em>.", "pages": "pp. 64-65 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004484", "title": "Reviews - <em>Svart Lucia (The Premonition)</em>."}
-next: {"id": "upfiperiod_004486", "title": "Reviews - <em>Trois Couleurs: Blanc (Three Colours: White)</em>."}
-citations: {"chicago": "Andrew Pulver, “Reviews - <em>That Night</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 62.", "mla": "Pulver, Andrew. “Reviews - <em>That Night</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 62.", "apa": "Pulver, A. (1994, June). Reviews - That Night. <em>Sight and Sound</em>, <em>4</em>(6), 62."}
+nearby: [{"id": "upfiperiod_004482", "title": "Reviews. <em>The Secret Rapture</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004483", "title": "Reviews. <em>Serial Mom</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_004484", "title": "Reviews. <em>Svart Lucia (The Premonition)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_004485", "title": "Reviews. <em>That Night</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004486", "title": "Reviews. <em>Trois Couleurs: Blanc (Three Colours: White)</em>.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_004487", "title": "Reviews. <em>Henri</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004488", "title": "Reviews. <em>Men of the Month</em>.", "pages": "pp. 64-65 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004484", "title": "Reviews. <em>Svart Lucia (The Premonition)</em>."}
+next: {"id": "upfiperiod_004486", "title": "Reviews. <em>Trois Couleurs: Blanc (Three Colours: White)</em>."}
+citations: {"chicago": "Andrew Pulver, “Reviews. <em>That Night</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 62.", "mla": "Pulver, Andrew. “Reviews. <em>That Night</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 62.", "apa": "Pulver, A. (1994, June). Reviews. That Night. <em>Sight and Sound</em>, <em>4</em>(6), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

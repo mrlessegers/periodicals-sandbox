@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The big melt."
-title_html: "Reviews - The big melt."
+title: "Reviews. The big melt."
+title_html: "Reviews. The big melt."
 permalink: "/articles/upfiperiod_008818.html"
 objectid: "upfiperiod_008818"
 article_identifier: "UPFI-TCC-PER-00127.083"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 83
 issue_total: 104
-nearby: [{"id": "upfiperiod_008815", "title": "Reviews - Winter's tale.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008816", "title": "Reviews - The zero theorem .", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008817", "title": "Reviews - It's a Mann's man's world: thief", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_008818", "title": "Reviews - The big melt.", "pages": "p. 96 (1 p)", "here": true}, {"id": "upfiperiod_008819", "title": "Reviews - Classe tous riques.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008820", "title": "Reviews - King of the hill.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008821", "title": "Reviews - Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921.", "pages": "p. 96 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008817", "title": "Reviews - It's a Mann's man's world: thief"}
-next: {"id": "upfiperiod_008819", "title": "Reviews - Classe tous riques."}
-citations: {"chicago": "Michael Brooke, “Reviews - The big melt,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 96.", "mla": "Brooke, Michael. “Reviews - The big melt.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 96.", "apa": "Brooke, M. (2014, Apr). Reviews - The big melt. <em>Sight and Sound</em>, <em>24</em>(4), 96."}
+nearby: [{"id": "upfiperiod_008815", "title": "Reviews. Winter's tale.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008816", "title": "Reviews. The zero theorem .", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008817", "title": "Reviews. It's a Mann's man's world: thief", "pages": "pp. 94-95 (2 p)", "here": false}, {"id": "upfiperiod_008818", "title": "Reviews. The big melt.", "pages": "p. 96 (1 p)", "here": true}, {"id": "upfiperiod_008819", "title": "Reviews. Classe tous riques.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008820", "title": "Reviews. King of the hill.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008821", "title": "Reviews. Lubitsch in Berlin: six films by Ernst Lubitsch 1918-1921.", "pages": "p. 96 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008817", "title": "Reviews. It's a Mann's man's world: thief"}
+next: {"id": "upfiperiod_008819", "title": "Reviews. Classe tous riques."}
+citations: {"chicago": "Michael Brooke, “Reviews. The big melt,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 96.", "mla": "Brooke, Michael. “Reviews. The big melt.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 96.", "apa": "Brooke, M. (2014, Apr). Reviews. The big melt. <em>Sight and Sound</em>, <em>24</em>(4), 96."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,7 +26,7 @@ issue_year: "2001"
 link_external: ""
 position: 2
 issue_total: 24
-nearby: [{"id": "upfiperiod_013751", "title": "Featuring Jack the Ripper", "pages": "pp. 16-21, 96 (7 p)", "here": false}, {"id": "upfiperiod_013752", "title": "Ripper's Regards from Hell", "pages": "pp. 22-25, 96 (5 p)", "here": true}, {"id": "upfiperiod_013753", "title": "Hands of the Ripper", "pages": "pp. 26-29 (4 p)", "here": false}, {"id": "upfiperiod_013754", "title": "Bad Karma: Rainy Days and Murders", "pages": "pp. 30-33 (4 p)", "here": false}, {"id": "upfiperiod_013755", "title": "The Video Eye of Dr. Cyclops - <em>Parasite Eve</em> (A.D. VISION).", "pages": "p. 34 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013751", "title": "Featuring Jack the Ripper", "pages": "pp. 16-21, 96 (7 p)", "here": false}, {"id": "upfiperiod_013752", "title": "Ripper's Regards from Hell", "pages": "pp. 22-25, 96 (5 p)", "here": true}, {"id": "upfiperiod_013753", "title": "Hands of the Ripper", "pages": "pp. 26-29 (4 p)", "here": false}, {"id": "upfiperiod_013754", "title": "Bad Karma: Rainy Days and Murders", "pages": "pp. 30-33 (4 p)", "here": false}, {"id": "upfiperiod_013755", "title": "The Video Eye of Dr. Cyclops. <em>Parasite Eve</em> (A.D. VISION).", "pages": "p. 34 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013751", "title": "Featuring Jack the Ripper"}
 next: {"id": "upfiperiod_013753", "title": "Hands of the Ripper"}
 citations: {"chicago": "Mark Salisbury, “Ripper's Regards from Hell,” <em>Fangoria</em> no. 207 (Oct 2001): 22–25, 96.", "mla": "Salisbury, Mark. “Ripper's Regards from Hell.” <em>Fangoria</em>, no. 207, Oct 2001, pp. 22–25, 96.", "apa": "Salisbury, M. (2001, Oct). Ripper's Regards from Hell. <em>Fangoria</em>(207), 22–25, 96."}

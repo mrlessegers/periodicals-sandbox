@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fortunes of War."
-title_html: "Video - <em>Fortunes of War</em>."
+title: "Video. Fortunes of War."
+title_html: "Video. <em>Fortunes of War</em>."
 permalink: "/articles/upfiperiod_004858.html"
 objectid: "upfiperiod_004858"
 article_identifier: "UPFI-TCC-PER-00091.061"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 61
 issue_total: 111
-nearby: [{"id": "upfiperiod_004855", "title": "Video - <em>Babewatch</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004856", "title": "Video - <em>Dark Tide</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004857", "title": "Video - <em>Fatal Instinct</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004858", "title": "Video - <em>Fortunes of War</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004859", "title": "Video - <em>Ghoulies IV</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004860", "title": "Video - <em>Gunmen</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004861", "title": "Private View - The child within. ", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004857", "title": "Video - <em>Fatal Instinct</em>."}
-next: {"id": "upfiperiod_004859", "title": "Video - <em>Ghoulies IV</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Fortunes of War</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Fortunes of War</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Fortunes of War. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
+nearby: [{"id": "upfiperiod_004855", "title": "Video. <em>Babewatch</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004856", "title": "Video. <em>Dark Tide</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004857", "title": "Video. <em>Fatal Instinct</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004858", "title": "Video. <em>Fortunes of War</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004859", "title": "Video. <em>Ghoulies IV</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004860", "title": "Video. <em>Gunmen</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004861", "title": "Private View. The child within.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004857", "title": "Video. <em>Fatal Instinct</em>."}
+next: {"id": "upfiperiod_004859", "title": "Video. <em>Ghoulies IV</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Fortunes of War</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Fortunes of War</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Fortunes of War. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

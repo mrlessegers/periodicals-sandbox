@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Daniel in the lion's den."
-title_html: "Editorial - Daniel in the lion's den."
+title: "Editorial. Daniel in the lion's den."
+title_html: "Editorial. Daniel in the lion's den."
 permalink: "/articles/upfiperiod_009029.html"
 objectid: "upfiperiod_009029"
 article_identifier: "UPFI-TCC-PER-00130.001"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 1
 issue_total: 89
-nearby: [{"id": "upfiperiod_009029", "title": "Editorial - Daniel in the lion's den.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_009030", "title": "Rushes - Black in the union jack.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_009031", "title": "Rushes - Animation festivals.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009032", "title": "Rushes - A museum of everyday life: cinephilia and collecting.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009029", "title": "Editorial. Daniel in the lion's den.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_009030", "title": "Rushes. Black in the union jack.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_009031", "title": "Rushes. Animation festivals.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009032", "title": "Rushes. A museum of everyday life: cinephilia and collecting.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009030", "title": "Rushes - Black in the union jack."}
-citations: {"chicago": "Nick James, “Editorial - Daniel in the lion's den,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 5.", "mla": "James, Nick. “Editorial - Daniel in the lion's den.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 5.", "apa": "James, N. (2016, Dec). Editorial - Daniel in the lion's den. <em>Sight and Sound</em>, <em>26</em>(12), 5."}
+next: {"id": "upfiperiod_009030", "title": "Rushes. Black in the union jack."}
+citations: {"chicago": "Nick James, “Editorial. Daniel in the lion's den,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 5.", "mla": "James, Nick. “Editorial. Daniel in the lion's den.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 5.", "apa": "James, N. (2016, Dec). Editorial. Daniel in the lion's den. <em>Sight and Sound</em>, <em>26</em>(12), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

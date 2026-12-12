@@ -26,8 +26,8 @@ issue_year: "1986"
 link_external: ""
 position: 3
 issue_total: 37
-nearby: [{"id": "upfiperiod_002862", "title": "In the Picture - Russell's Romantics.", "pages": "p. 222 (1 p)", "here": false}, {"id": "upfiperiod_002863", "title": "In the Picture - An Antibes affair.", "pages": "pp. 222-223 (2 p)", "here": false}, {"id": "upfiperiod_002864", "title": "In the Picture -  L.A. graft.", "pages": "pp. 223-224 (2 p)", "here": true}, {"id": "upfiperiod_002865", "title": "In the Picture -  Cinematheque.", "pages": "p. 224 (1 p)", "here": false}, {"id": "upfiperiod_002866", "title": "In the Picture - Polish perspectives.", "pages": "pp. 224-225 (2 p)", "here": false}, {"id": "upfiperiod_002867", "title": "In the Picture - D-Day.", "pages": "p. 225 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002863", "title": "In the Picture - An Antibes affair."}
+nearby: [{"id": "upfiperiod_002862", "title": "In the Picture. Russell's Romantics.", "pages": "p. 222 (1 p)", "here": false}, {"id": "upfiperiod_002863", "title": "In the Picture. An Antibes affair.", "pages": "pp. 222-223 (2 p)", "here": false}, {"id": "upfiperiod_002864", "title": "In the Picture -  L.A. graft.", "pages": "pp. 223-224 (2 p)", "here": true}, {"id": "upfiperiod_002865", "title": "In the Picture -  Cinematheque.", "pages": "p. 224 (1 p)", "here": false}, {"id": "upfiperiod_002866", "title": "In the Picture. Polish perspectives.", "pages": "pp. 224-225 (2 p)", "here": false}, {"id": "upfiperiod_002867", "title": "In the Picture. D-Day.", "pages": "p. 225 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002863", "title": "In the Picture. An Antibes affair."}
 next: {"id": "upfiperiod_002865", "title": "In the Picture -  Cinematheque."}
 citations: {"chicago": "Richard Trainor, “In the Picture -  L.A. graft,” <em>Sight and Sound</em> 55, no. 4 (Autumn 1986): 223–224.", "mla": "Trainor, Richard. “In the Picture -  L.A. graft.” <em>Sight and Sound</em>, vol. 55, no. 4, Autumn 1986, pp. 223–224.", "apa": "Trainor, R. (1986, Autumn). In the Picture -  L.A. graft. <em>Sight and Sound</em>, <em>55</em>(4), 223–224."}
 location: "Teddy Co Periodical Collection Section"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Phoenix."
-title_html: "Film Reviews - Phoenix."
+title: "Film Reviews. Phoenix."
+title_html: "Film Reviews. Phoenix."
 permalink: "/articles/upfiperiod_002772.html"
 objectid: "upfiperiod_002772"
 article_identifier: "UPFI-TCC-PER-00071.012"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 12
 issue_total: 38
-nearby: [{"id": "upfiperiod_002769", "title": "Vidal versus Buckley and the End \"Balanced\" News: An Interview with Robert Gordon.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_002770", "title": "Action Verite Comes to Cartel Land: An Interview with Matthew Heineman.", "pages": "pp. 40-43 (4 p)", "here": false}, {"id": "upfiperiod_002771", "title": "Film Reviews - The New Girlfriend.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002772", "title": "Film Reviews - Phoenix.", "pages": "pp. 46-48 (3 p)", "here": true}, {"id": "upfiperiod_002773", "title": "Film Reviews - Taxi.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_002774", "title": "Film Reviews - Merchants of Doubts.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002775", "title": "Film Reviews - Court.", "pages": "pp. 52-54 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002771", "title": "Film Reviews - The New Girlfriend."}
-next: {"id": "upfiperiod_002773", "title": "Film Reviews - Taxi."}
-citations: {"chicago": "Jonathan Murray, “Film Reviews - Phoenix,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 46–48.", "mla": "Murray, Jonathan. “Film Reviews - Phoenix.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 46–48.", "apa": "Murray, J. (2015, Fall). Film Reviews - Phoenix. <em>Cineaste</em>, <em>40</em>(4), 46–48."}
+nearby: [{"id": "upfiperiod_002769", "title": "Vidal versus Buckley and the End \"Balanced\" News: An Interview with Robert Gordon.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_002770", "title": "Action Verite Comes to Cartel Land: An Interview with Matthew Heineman.", "pages": "pp. 40-43 (4 p)", "here": false}, {"id": "upfiperiod_002771", "title": "Film Reviews. The New Girlfriend.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002772", "title": "Film Reviews. Phoenix.", "pages": "pp. 46-48 (3 p)", "here": true}, {"id": "upfiperiod_002773", "title": "Film Reviews. Taxi.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_002774", "title": "Film Reviews. Merchants of Doubts.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002775", "title": "Film Reviews. Court.", "pages": "pp. 52-54 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002771", "title": "Film Reviews. The New Girlfriend."}
+next: {"id": "upfiperiod_002773", "title": "Film Reviews. Taxi."}
+citations: {"chicago": "Jonathan Murray, “Film Reviews. Phoenix,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 46–48.", "mla": "Murray, Jonathan. “Film Reviews. Phoenix.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 46–48.", "apa": "Murray, J. (2015, Fall). Film Reviews. Phoenix. <em>Cineaste</em>, <em>40</em>(4), 46–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

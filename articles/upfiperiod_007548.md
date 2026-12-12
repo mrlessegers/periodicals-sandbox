@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Liar liar."
-title_html: "Video - Liar liar."
+title: "Video. Liar liar."
+title_html: "Video. Liar liar."
 permalink: "/articles/upfiperiod_007548.html"
 objectid: "upfiperiod_007548"
 article_identifier: "UPFI-TCC-PER-00115.050"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 50
 issue_total: 88
-nearby: [{"id": "upfiperiod_007545", "title": "Video - It takes two.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007546", "title": "Video - Killer a journal of murder.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007547", "title": "Video - Larger than life.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007548", "title": "Video - Liar liar.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007549", "title": "Video - Moll Flanders.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007550", "title": "Video - Never talk to strangers.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007551", "title": "Video - No way home.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007547", "title": "Video - Larger than life."}
-next: {"id": "upfiperiod_007549", "title": "Video - Moll Flanders."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Liar liar,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Liar liar.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - Liar liar. <em>Sight and Sound</em>, <em>7</em>(12), 60."}
+nearby: [{"id": "upfiperiod_007545", "title": "Video. It takes two.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007546", "title": "Video. Killer a journal of murder.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007547", "title": "Video. Larger than life.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007548", "title": "Video. Liar liar.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007549", "title": "Video. Moll Flanders.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007550", "title": "Video. Never talk to strangers.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007551", "title": "Video. No way home.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007547", "title": "Video. Larger than life."}
+next: {"id": "upfiperiod_007549", "title": "Video. Moll Flanders."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Liar liar,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Liar liar.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. Liar liar. <em>Sight and Sound</em>, <em>7</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

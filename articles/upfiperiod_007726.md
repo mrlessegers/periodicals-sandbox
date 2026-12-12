@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Climbing the mountain: my search for meaning."
-title_html: "Books - Climbing the mountain: my search for meaning."
+title: "Books. Climbing the mountain: my search for meaning."
+title_html: "Books. Climbing the mountain: my search for meaning."
 permalink: "/articles/upfiperiod_007726.html"
 objectid: "upfiperiod_007726"
 article_identifier: "UPFI-TCC-PER-00117.042"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 42
 issue_total: 129
-nearby: [{"id": "upfiperiod_007723", "title": "Books - Media and mental distress; shocking entertainment: viewer response to violent movies.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007724", "title": "Books - The media studies reader.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007725", "title": "Books - The revolution wasn't televised: sixties television and social conflict.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007726", "title": "Books - Climbing the mountain: my search for meaning.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007727", "title": "Books - Eisenstein: a life in conflict.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007728", "title": "Books - Julie Andrews: a life on stage and screen.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007729", "title": "Books - King of comedy: the life and art of Jerry Lewis.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007725", "title": "Books - The revolution wasn't televised: sixties television and social conflict."}
-next: {"id": "upfiperiod_007727", "title": "Books - Eisenstein: a life in conflict."}
-citations: {"chicago": "Nick Roddick, “Books - Climbing the mountain: my search for meaning,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 33.", "mla": "Roddick, Nick. “Books - Climbing the mountain: my search for meaning.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 33.", "apa": "Roddick, N. (1998, Feb). Books - Climbing the mountain: my search for meaning. <em>Sight and Sound</em>, <em>8</em>(2), 33."}
+nearby: [{"id": "upfiperiod_007723", "title": "Books. Media and mental distress; shocking entertainment: viewer response to violent movies.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007724", "title": "Books. The media studies reader.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007725", "title": "Books. The revolution wasn't televised: sixties television and social conflict.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007726", "title": "Books. Climbing the mountain: my search for meaning.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007727", "title": "Books. Eisenstein: a life in conflict.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007728", "title": "Books. Julie Andrews: a life on stage and screen.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007729", "title": "Books. King of comedy: the life and art of Jerry Lewis.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007725", "title": "Books. The revolution wasn't televised: sixties television and social conflict."}
+next: {"id": "upfiperiod_007727", "title": "Books. Eisenstein: a life in conflict."}
+citations: {"chicago": "Nick Roddick, “Books. Climbing the mountain: my search for meaning,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 33.", "mla": "Roddick, Nick. “Books. Climbing the mountain: my search for meaning.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 33.", "apa": "Roddick, N. (1998, Feb). Books. Climbing the mountain: my search for meaning. <em>Sight and Sound</em>, <em>8</em>(2), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Made in Hong Kong II - Last artisan standing."
-title_html: "Made in Hong Kong II - Last artisan standing."
+title: "Made in Hong Kong II. Last artisan standing."
+title_html: "Made in Hong Kong II. Last artisan standing."
 permalink: "/articles/upfiperiod_010571.html"
 objectid: "upfiperiod_010571"
 article_identifier: "UPFI-TCC-PER-00156.043"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 43
 issue_total: 84
-nearby: [{"id": "upfiperiod_010568", "title": "Made in Hong Kong II - Hong kong's prime movers - Miriam Yeung.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010569", "title": "Made in Hong Kong II - Hong kong's prime movers - Wilson Yip.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_010570", "title": "Made in Hong Kong II - Milestones: Key Hong Kong movies 1996-2013.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_010571", "title": "Made in Hong Kong II - Last artisan standing.", "pages": "pp. 44-50 (6 p)", "here": true}, {"id": "upfiperiod_010572", "title": "Made in Hong Kong II - A better tomorrow?", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_010573", "title": "Keeping the faith: from the prophet Mohammed to Michael Myers and beyond: the unlikely two-track career of director-producer Moustapha Akkad.", "pages": "pp. 54-57 (4 p)", "here": false}, {"id": "upfiperiod_010574", "title": "Watching John Wayne: the acting craft and careful calculation behind an indelible screen presence.", "pages": "pp. 58-61 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_010570", "title": "Made in Hong Kong II - Milestones: Key Hong Kong movies 1996-2013."}
-next: {"id": "upfiperiod_010572", "title": "Made in Hong Kong II - A better tomorrow?"}
-citations: {"chicago": "Howard Hampton, “Made in Hong Kong II - Last artisan standing,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 44–50.", "mla": "Hampton, Howard. “Made in Hong Kong II - Last artisan standing.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, pp. 44–50.", "apa": "Hampton, H. (2014, May-June). Made in Hong Kong II - Last artisan standing. <em>Film Comment</em>, <em>50</em>(3), 44–50."}
+nearby: [{"id": "upfiperiod_010568", "title": "Made in Hong Kong II. Hong kong's prime movers - Miriam Yeung.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010569", "title": "Made in Hong Kong II. Hong kong's prime movers - Wilson Yip.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_010570", "title": "Made in Hong Kong II. Milestones: Key Hong Kong movies 1996-2013.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_010571", "title": "Made in Hong Kong II. Last artisan standing.", "pages": "pp. 44-50 (6 p)", "here": true}, {"id": "upfiperiod_010572", "title": "Made in Hong Kong II. A better tomorrow?", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_010573", "title": "Keeping the faith: from the prophet Mohammed to Michael Myers and beyond: the unlikely two-track career of director-producer Moustapha Akkad.", "pages": "pp. 54-57 (4 p)", "here": false}, {"id": "upfiperiod_010574", "title": "Watching John Wayne: the acting craft and careful calculation behind an indelible screen presence.", "pages": "pp. 58-61 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_010570", "title": "Made in Hong Kong II. Milestones: Key Hong Kong movies 1996-2013."}
+next: {"id": "upfiperiod_010572", "title": "Made in Hong Kong II. A better tomorrow?"}
+citations: {"chicago": "Howard Hampton, “Made in Hong Kong II. Last artisan standing,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 44–50.", "mla": "Hampton, Howard. “Made in Hong Kong II. Last artisan standing.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, pp. 44–50.", "apa": "Hampton, H. (2014, May-June). Made in Hong Kong II. Last artisan standing. <em>Film Comment</em>, <em>50</em>(3), 44–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

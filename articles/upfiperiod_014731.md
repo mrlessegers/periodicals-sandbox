@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - El topo."
-title_html: "Software reviews - El topo."
+title: "Software reviews. El topo."
+title_html: "Software reviews. El topo."
 permalink: "/articles/upfiperiod_014731.html"
 objectid: "upfiperiod_014731"
 article_identifier: "UPFI-TCC-PER-00178.026"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 26
 issue_total: 36
-nearby: [{"id": "upfiperiod_014728", "title": "Software reviews - Blade runner the director's cut that nearly wasn't.", "pages": "pp. 120-125 (6 p)", "here": false}, {"id": "upfiperiod_014729", "title": "Software reviews - Shoot-out on the yellow brick road: the wizard of Oz.", "pages": "pp. 126-129 (4 p)", "here": false}, {"id": "upfiperiod_014730", "title": "Software reviews - Dark star.", "pages": "pp. 130-131 (2 p)", "here": false}, {"id": "upfiperiod_014731", "title": "Software reviews - El topo.", "pages": "pp. 132-133 (2 p)", "here": true}, {"id": "upfiperiod_014732", "title": "Software reviews - Santa sangre (Saint blood).", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014733", "title": "Software reviews - Black Sunday.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014734", "title": "Software reviews - More (the collected works of mimsy).", "pages": "pp. 135-136 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014730", "title": "Software reviews - Dark star."}
-next: {"id": "upfiperiod_014732", "title": "Software reviews - Santa sangre (Saint blood)."}
-citations: {"chicago": "Edward Summer, “Software reviews - El topo,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 132–133.", "mla": "Summer, Edward. “Software reviews - El topo.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 132–133.", "apa": "Summer, E. (1994, Oct). Software reviews - El topo. <em>The Perfect Vision</em>, <em>6</em>(23), 132–133."}
+nearby: [{"id": "upfiperiod_014728", "title": "Software reviews. Blade runner the director's cut that nearly wasn't.", "pages": "pp. 120-125 (6 p)", "here": false}, {"id": "upfiperiod_014729", "title": "Software reviews. Shoot-out on the yellow brick road: the wizard of Oz.", "pages": "pp. 126-129 (4 p)", "here": false}, {"id": "upfiperiod_014730", "title": "Software reviews. Dark star.", "pages": "pp. 130-131 (2 p)", "here": false}, {"id": "upfiperiod_014731", "title": "Software reviews. El topo.", "pages": "pp. 132-133 (2 p)", "here": true}, {"id": "upfiperiod_014732", "title": "Software reviews. Santa sangre (Saint blood).", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014733", "title": "Software reviews. Black Sunday.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014734", "title": "Software reviews. More (the collected works of mimsy).", "pages": "pp. 135-136 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014730", "title": "Software reviews. Dark star."}
+next: {"id": "upfiperiod_014732", "title": "Software reviews. Santa sangre (Saint blood)."}
+citations: {"chicago": "Edward Summer, “Software reviews. El topo,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 132–133.", "mla": "Summer, Edward. “Software reviews. El topo.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 132–133.", "apa": "Summer, E. (1994, Oct). Software reviews. El topo. <em>The Perfect Vision</em>, <em>6</em>(23), 132–133."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

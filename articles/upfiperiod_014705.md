@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 37
 issue_total: 37
-nearby: [{"id": "upfiperiod_014702", "title": "Software reviews - Solomon and Sheba.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014703", "title": "Software reviews - Those magnificent men in their flying machines.", "pages": "pp. 150-153 (4 p)", "here": false}, {"id": "upfiperiod_014704", "title": "Software reviews - Mutiny on the bounty.", "pages": "pp. 153-154 (2 p)", "here": false}, {"id": "upfiperiod_014705", "title": "Also-rans.", "pages": "pp. 155-157 (3 p)", "here": true}]
-prev: {"id": "upfiperiod_014704", "title": "Software reviews - Mutiny on the bounty."}
+nearby: [{"id": "upfiperiod_014702", "title": "Software reviews. Solomon and Sheba.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014703", "title": "Software reviews. Those magnificent men in their flying machines.", "pages": "pp. 150-153 (4 p)", "here": false}, {"id": "upfiperiod_014704", "title": "Software reviews. Mutiny on the bounty.", "pages": "pp. 153-154 (2 p)", "here": false}, {"id": "upfiperiod_014705", "title": "Also-rans.", "pages": "pp. 155-157 (3 p)", "here": true}]
+prev: {"id": "upfiperiod_014704", "title": "Software reviews. Mutiny on the bounty."}
 next: null
 citations: {"chicago": "Harry Peason, “Also-rans,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 155–157.", "mla": "Peason, Harry. “Also-rans.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 155–157.", "apa": "Peason, H. (1994, July). Also-rans. <em>The Perfect Vision</em>, <em>6</em>(22), 155–157."}
 location: "Teddy Co Periodical Collection Section"

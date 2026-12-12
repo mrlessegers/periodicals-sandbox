@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Stanley Kubrick: a biogaphy."
-title_html: "Books - Stanley Kubrick: a biogaphy."
+title: "Books. Stanley Kubrick: a biogaphy."
+title_html: "Books. Stanley Kubrick: a biogaphy."
 permalink: "/articles/upfiperiod_007406.html"
 objectid: "upfiperiod_007406"
 article_identifier: "UPFI-TCC-PER-00114.043"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 43
 issue_total: 134
-nearby: [{"id": "upfiperiod_007403", "title": "Books - Joyce and Ginnie: the letters of Joyce Grenfell and Virginia Graham.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007404", "title": "Books - Lee: a romance.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007405", "title": "Books - The Sharon Stone story; uncaged: the biography of Nicolas Cage.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007406", "title": "Books - Stanley Kubrick: a biogaphy.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007407", "title": "Books - Hurrell's Hollywood portraits.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007408", "title": "Books - The A-Z of horror films.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007409", "title": "Books - Acting in film: an actor's take on movie making.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007405", "title": "Books - The Sharon Stone story; uncaged: the biography of Nicolas Cage."}
-next: {"id": "upfiperiod_007407", "title": "Books - Hurrell's Hollywood portraits."}
-citations: {"chicago": "Leslie Felperin, “Books - Stanley Kubrick: a biogaphy,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 33.", "mla": "Felperin, Leslie. “Books - Stanley Kubrick: a biogaphy.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 33.", "apa": "Felperin, L. (1997, Nov). Books - Stanley Kubrick: a biogaphy. <em>Sight and Sound</em>, <em>7</em>(11), 33."}
+nearby: [{"id": "upfiperiod_007403", "title": "Books. Joyce and Ginnie: the letters of Joyce Grenfell and Virginia Graham.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007404", "title": "Books. Lee: a romance.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007405", "title": "Books. The Sharon Stone story; uncaged: the biography of Nicolas Cage.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007406", "title": "Books. Stanley Kubrick: a biogaphy.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007407", "title": "Books. Hurrell's Hollywood portraits.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007408", "title": "Books. The A-Z of horror films.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007409", "title": "Books. Acting in film: an actor's take on movie making.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007405", "title": "Books. The Sharon Stone story; uncaged: the biography of Nicolas Cage."}
+next: {"id": "upfiperiod_007407", "title": "Books. Hurrell's Hollywood portraits."}
+citations: {"chicago": "Leslie Felperin, “Books. Stanley Kubrick: a biogaphy,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 33.", "mla": "Felperin, Leslie. “Books. Stanley Kubrick: a biogaphy.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 33.", "apa": "Felperin, L. (1997, Nov). Books. Stanley Kubrick: a biogaphy. <em>Sight and Sound</em>, <em>7</em>(11), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "2005"
 link_external: ""
 position: 1
 issue_total: 91
-nearby: [{"id": "upfiperiod_008549", "title": "Obituary - Sir John Mills.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008550", "title": "Rushes - Out of the arthouse.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008551", "title": "Rushes - The bigger picture: the full Stanley.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008552", "title": "Rushes - Preview: art of seduction.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008549", "title": "Obituary - Sir John Mills.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008550", "title": "Rushes. Out of the arthouse.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008551", "title": "Rushes. The bigger picture: the full Stanley.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008552", "title": "Rushes. Preview: art of seduction.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_008550", "title": "Rushes - Out of the arthouse."}
+next: {"id": "upfiperiod_008550", "title": "Rushes. Out of the arthouse."}
 citations: {"chicago": "Brian McFarlane, “Obituary - Sir John Mills,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 3.", "mla": "McFarlane, Brian. “Obituary - Sir John Mills.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 3.", "apa": "McFarlane, B. (2005, June). Obituary - Sir John Mills. <em>Sight and Sound</em>, <em>15</em>(6), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Ken & Em: The Biography of Kenneth Branagh and Emma Thompson."
-title_html: "Books - Ken & Em: The Biography of Kenneth Branagh and Emma Thompson."
+title: "Books. Ken & Em: The Biography of Kenneth Branagh and Emma Thompson."
+title_html: "Books. Ken & Em: The Biography of Kenneth Branagh and Emma Thompson."
 permalink: "/articles/upfiperiod_005537.html"
 objectid: "upfiperiod_005537"
 article_identifier: "UPFI-TCC-PER-00098.015"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 15
 issue_total: 147
-nearby: [{"id": "upfiperiod_005534", "title": "Books - Burt Lancaster: The Terrible-Tempered Charmer.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005535", "title": "Books - Garbo: A Biography.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005536", "title": "Books - A Haunted Life: A Biography of Anthony Perkins.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005537", "title": "Books - Ken & Em: The Biography of Kenneth Branagh and Emma Thompson.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_005538", "title": "Books - Michael Redgrave: My Father.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005539", "title": "Books - Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005540", "title": "Books - Orson Welles: The Road to Xanadu.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005536", "title": "Books - A Haunted Life: A Biography of Anthony Perkins."}
-next: {"id": "upfiperiod_005538", "title": "Books - Michael Redgrave: My Father."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Ken & Em: The Biography of Kenneth Branagh and Emma Thompson,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 32.", "mla": "Christie, Ian, et al. “Books - Ken & Em: The Biography of Kenneth Branagh and Emma Thompson.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 32.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Ken & Em: The Biography of Kenneth Branagh and Emma Thompson. <em>Sight and Sound</em>, <em>5</em>(8), 32."}
+nearby: [{"id": "upfiperiod_005534", "title": "Books. Burt Lancaster: The Terrible-Tempered Charmer.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005535", "title": "Books. Garbo: A Biography.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005536", "title": "Books. A Haunted Life: A Biography of Anthony Perkins.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005537", "title": "Books. Ken & Em: The Biography of Kenneth Branagh and Emma Thompson.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_005538", "title": "Books. Michael Redgrave: My Father.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005539", "title": "Books. Nightmare of Ecstasy: The Life and Art of Edward D. Wood, Jr.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005540", "title": "Books. Orson Welles: The Road to Xanadu.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005536", "title": "Books. A Haunted Life: A Biography of Anthony Perkins."}
+next: {"id": "upfiperiod_005538", "title": "Books. Michael Redgrave: My Father."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Ken & Em: The Biography of Kenneth Branagh and Emma Thompson,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 32.", "mla": "Christie, Ian, et al. “Books. Ken & Em: The Biography of Kenneth Branagh and Emma Thompson.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 32.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Ken & Em: The Biography of Kenneth Branagh and Emma Thompson. <em>Sight and Sound</em>, <em>5</em>(8), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

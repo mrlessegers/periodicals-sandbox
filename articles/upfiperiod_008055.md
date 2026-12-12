@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Blues brothers 2000."
-title_html: "Reviews - Blues brothers 2000."
+title: "Reviews. Blues brothers 2000."
+title_html: "Reviews. Blues brothers 2000."
 permalink: "/articles/upfiperiod_008055.html"
 objectid: "upfiperiod_008055"
 article_identifier: "UPFI-TCC-PER-00120.023"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 23
 issue_total: 105
-nearby: [{"id": "upfiperiod_008052", "title": "Television - 100 tribe nation.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_008053", "title": "Reviews - Eye travel - journey to the beginning of the world/ viagem ao principio do mundo/ voyage au debut du monde.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_008054", "title": "Reviews - Barney's great adventure.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_008055", "title": "Reviews - Blues brothers 2000.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_008056", "title": "Reviews - City of angels.", "pages": "pp. 36-38 (2 p)", "here": false}, {"id": "upfiperiod_008057", "title": "Reviews - Dad savage.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008058", "title": "Reviews - Deep impact.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008054", "title": "Reviews - Barney's great adventure."}
-next: {"id": "upfiperiod_008056", "title": "Reviews - City of angels."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - Blues brothers 2000,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 36–37.", "mla": "Macnab, Geoffrey. “Reviews - Blues brothers 2000.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, pp. 36–37.", "apa": "Macnab, G. (1998, July). Reviews - Blues brothers 2000. <em>Sight and Sound</em>, <em>8</em>(7), 36–37."}
+nearby: [{"id": "upfiperiod_008052", "title": "Television. 100 tribe nation.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_008053", "title": "Reviews. Eye travel - journey to the beginning of the world/ viagem ao principio do mundo/ voyage au debut du monde.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_008054", "title": "Reviews. Barney's great adventure.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_008055", "title": "Reviews. Blues brothers 2000.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_008056", "title": "Reviews. City of angels.", "pages": "pp. 36-38 (2 p)", "here": false}, {"id": "upfiperiod_008057", "title": "Reviews. Dad savage.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_008058", "title": "Reviews. Deep impact.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008054", "title": "Reviews. Barney's great adventure."}
+next: {"id": "upfiperiod_008056", "title": "Reviews. City of angels."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. Blues brothers 2000,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 36–37.", "mla": "Macnab, Geoffrey. “Reviews. Blues brothers 2000.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, pp. 36–37.", "apa": "Macnab, G. (1998, July). Reviews. Blues brothers 2000. <em>Sight and Sound</em>, <em>8</em>(7), 36–37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

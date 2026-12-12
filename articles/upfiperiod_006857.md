@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Up Close & Personal."
-title_html: "Video - <em>Up Close & Personal</em>."
+title: "Video. Up Close & Personal."
+title_html: "Video. <em>Up Close & Personal</em>."
 permalink: "/articles/upfiperiod_006857.html"
 objectid: "upfiperiod_006857"
 article_identifier: "UPFI-TCC-PER-00108.131"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 131
 issue_total: 133
-nearby: [{"id": "upfiperiod_006854", "title": "Video - <em>Suspicion</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006855", "title": "Video - <em>The Third Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006856", "title": "Video - <em>12 Monkeys</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006857", "title": "Video - <em>Up Close & Personal</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006858", "title": "Video - <em>Destination Moon</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006859", "title": "Video - <em>John Ford's American West</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006856", "title": "Video - <em>12 Monkeys</em>."}
-next: {"id": "upfiperiod_006858", "title": "Video - <em>Destination Moon</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Up Close & Personal</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Up Close & Personal</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - Up Close & Personal. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
+nearby: [{"id": "upfiperiod_006854", "title": "Video. <em>Suspicion</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006855", "title": "Video. <em>The Third Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006856", "title": "Video. <em>12 Monkeys</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006857", "title": "Video. <em>Up Close & Personal</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006858", "title": "Video. <em>Destination Moon</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006859", "title": "Video. <em>John Ford's American West</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006856", "title": "Video. <em>12 Monkeys</em>."}
+next: {"id": "upfiperiod_006858", "title": "Video. <em>Destination Moon</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Up Close & Personal</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Up Close & Personal</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. Up Close & Personal. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

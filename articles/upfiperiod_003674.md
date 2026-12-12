@@ -26,8 +26,8 @@ issue_year: "1993"
 link_external: ""
 position: 131
 issue_total: 131
-nearby: [{"id": "upfiperiod_003671", "title": "Video - <em>Prince of Darkness</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003672", "title": "Video - <em>Rambo Trilogy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003673", "title": "Video - <em>Volere, Volare</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_003673", "title": "Video - <em>Volere, Volare</em>."}
+nearby: [{"id": "upfiperiod_003671", "title": "Video. <em>Prince of Darkness</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003672", "title": "Video. <em>Rambo Trilogy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003673", "title": "Video. <em>Volere, Volare</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_003673", "title": "Video. <em>Volere, Volare</em>."}
 next: null
 citations: {"chicago": "Peter Dean and Mark Kermode, “Wind Up,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 62.", "mla": "Dean, Peter, and Mark Kermode. “Wind Up.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 62.", "apa": "Dean, P. & Kermode, M. (1993, Mar). Wind Up. <em>Sight and Sound</em>, <em>3</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lethal Weapon 3."
-title_html: "Video - <em>Lethal Weapon 3</em>."
+title: "Video. Lethal Weapon 3."
+title_html: "Video. <em>Lethal Weapon 3</em>."
 permalink: "/articles/upfiperiod_003639.html"
 objectid: "upfiperiod_003639"
 article_identifier: "UPFI-TCC-PER-00081.096"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 96
 issue_total: 131
-nearby: [{"id": "upfiperiod_003636", "title": "Video - <em>Inseminoid</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003637", "title": "Video - <em>K2</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003638", "title": "Video - <em>Lesbian Lykra Shorts: Can't You Take a Joke/Reservaat/Domestic/Bliss/She Don't Fade/Dangerous to Know</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003639", "title": "Video - <em>Lethal Weapon 3</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003640", "title": "Video - <em>Lisa and the Devil</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003641", "title": "Video - <em>The Mad Monkey</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003642", "title": "Video - <em>Madonna of the Seven Moons</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003638", "title": "Video - <em>Lesbian Lykra Shorts: Can't You Take a Joke/Reservaat/Domestic/Bliss/She Don't Fade/Dangerous to Know</em>."}
-next: {"id": "upfiperiod_003640", "title": "Video - <em>Lisa and the Devil</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Lethal Weapon 3</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>Lethal Weapon 3</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - Lethal Weapon 3. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003636", "title": "Video. <em>Inseminoid</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003637", "title": "Video. <em>K2</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003638", "title": "Video. <em>Lesbian Lykra Shorts: Can't You Take a Joke/Reservaat/Domestic/Bliss/She Don't Fade/Dangerous to Know</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003639", "title": "Video. <em>Lethal Weapon 3</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003640", "title": "Video. <em>Lisa and the Devil</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003641", "title": "Video. <em>The Mad Monkey</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003642", "title": "Video. <em>Madonna of the Seven Moons</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003638", "title": "Video. <em>Lesbian Lykra Shorts: Can't You Take a Joke/Reservaat/Domestic/Bliss/She Don't Fade/Dangerous to Know</em>."}
+next: {"id": "upfiperiod_003640", "title": "Video. <em>Lisa and the Devil</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Lethal Weapon 3</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>Lethal Weapon 3</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. Lethal Weapon 3. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

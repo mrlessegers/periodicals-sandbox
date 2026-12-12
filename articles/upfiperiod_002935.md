@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In the Picture - Cartagena."
-title_html: "In the Picture - <em>Cartagena</em>."
+title: "In the Picture. Cartagena."
+title_html: "In the Picture. <em>Cartagena</em>."
 permalink: "/articles/upfiperiod_002935.html"
 objectid: "upfiperiod_002935"
 article_identifier: "UPFI-TCC-PER-00075.003"
@@ -26,10 +26,10 @@ issue_year: "1990"
 link_external: ""
 position: 3
 issue_total: 35
-nearby: [{"id": "upfiperiod_002933", "title": "In the Picture - Feiffer.", "pages": "p. 146 (1 p)", "here": false}, {"id": "upfiperiod_002934", "title": "In the Picture - <em>L'Atalante</em>.", "pages": "pp. 146-147 (2 p)", "here": false}, {"id": "upfiperiod_002935", "title": "In the Picture - <em>Cartagena</em>.", "pages": "pp. 147-148 (2 p)", "here": true}, {"id": "upfiperiod_002936", "title": "In the Picture - <em>Hong Kong</em>.", "pages": "pp. 148-149 (2 p)", "here": false}, {"id": "upfiperiod_002937", "title": "In the Picture - <em>Saving Grace</em>.", "pages": "p. 149 (1 p)", "here": false}, {"id": "upfiperiod_002938", "title": "In the Picture - <em>Imagfic 90</em>.", "pages": "pp. 149-150 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002934", "title": "In the Picture - <em>L'Atalante</em>."}
-next: {"id": "upfiperiod_002936", "title": "In the Picture - <em>Hong Kong</em>."}
-citations: {"chicago": "Derek Malcolm, “In the Picture - <em>Cartagena</em>,” <em>Sight and Sound</em> 59, no. 3 (Summer 1990): 147–148.", "mla": "Malcolm, Derek. “In the Picture - <em>Cartagena</em>.” <em>Sight and Sound</em>, vol. 59, no. 3, Summer 1990, pp. 147–148.", "apa": "Malcolm, D. (1990, Summer). In the Picture - Cartagena. <em>Sight and Sound</em>, <em>59</em>(3), 147–148."}
+nearby: [{"id": "upfiperiod_002933", "title": "In the Picture. Feiffer.", "pages": "p. 146 (1 p)", "here": false}, {"id": "upfiperiod_002934", "title": "In the Picture. <em>L'Atalante</em>.", "pages": "pp. 146-147 (2 p)", "here": false}, {"id": "upfiperiod_002935", "title": "In the Picture. <em>Cartagena</em>.", "pages": "pp. 147-148 (2 p)", "here": true}, {"id": "upfiperiod_002936", "title": "In the Picture. <em>Hong Kong</em>.", "pages": "pp. 148-149 (2 p)", "here": false}, {"id": "upfiperiod_002937", "title": "In the Picture. <em>Saving Grace</em>.", "pages": "p. 149 (1 p)", "here": false}, {"id": "upfiperiod_002938", "title": "In the Picture. <em>Imagfic 90</em>.", "pages": "pp. 149-150 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002934", "title": "In the Picture. <em>L'Atalante</em>."}
+next: {"id": "upfiperiod_002936", "title": "In the Picture. <em>Hong Kong</em>."}
+citations: {"chicago": "Derek Malcolm, “In the Picture. <em>Cartagena</em>,” <em>Sight and Sound</em> 59, no. 3 (Summer 1990): 147–148.", "mla": "Malcolm, Derek. “In the Picture. <em>Cartagena</em>.” <em>Sight and Sound</em>, vol. 59, no. 3, Summer 1990, pp. 147–148.", "apa": "Malcolm, D. (1990, Summer). In the Picture. Cartagena. <em>Sight and Sound</em>, <em>59</em>(3), 147–148."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

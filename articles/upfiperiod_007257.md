@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Love me tender."
-title_html: "Video - Love me tender."
+title: "Video. Love me tender."
+title_html: "Video. Love me tender."
 permalink: "/articles/upfiperiod_007257.html"
 objectid: "upfiperiod_007257"
 article_identifier: "UPFI-TCC-PER-00112.079"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 79
 issue_total: 90
-nearby: [{"id": "upfiperiod_007254", "title": "Video - Girl 6.", "pages": "", "here": false}, {"id": "upfiperiod_007255", "title": "Video - The great white hype.", "pages": "", "here": false}, {"id": "upfiperiod_007256", "title": "Video - Lady from Louisiana.", "pages": "", "here": false}, {"id": "upfiperiod_007257", "title": "Video - Love me tender.", "pages": "", "here": true}, {"id": "upfiperiod_007258", "title": "Video - Phenomenon.", "pages": "", "here": false}, {"id": "upfiperiod_007259", "title": "Video - The rock.", "pages": "", "here": false}, {"id": "upfiperiod_007260", "title": "Video - 101 dalmatians.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007256", "title": "Video - Lady from Louisiana."}
-next: {"id": "upfiperiod_007258", "title": "Video - Phenomenon."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Love me tender,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Love me tender.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Love me tender. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007254", "title": "Video. Girl 6.", "pages": "", "here": false}, {"id": "upfiperiod_007255", "title": "Video. The great white hype.", "pages": "", "here": false}, {"id": "upfiperiod_007256", "title": "Video. Lady from Louisiana.", "pages": "", "here": false}, {"id": "upfiperiod_007257", "title": "Video. Love me tender.", "pages": "", "here": true}, {"id": "upfiperiod_007258", "title": "Video. Phenomenon.", "pages": "", "here": false}, {"id": "upfiperiod_007259", "title": "Video. The rock.", "pages": "", "here": false}, {"id": "upfiperiod_007260", "title": "Video. 101 dalmatians.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007256", "title": "Video. Lady from Louisiana."}
+next: {"id": "upfiperiod_007258", "title": "Video. Phenomenon."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Love me tender,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Love me tender.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Love me tender. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Hear No Evil."
-title_html: "Reviews - <em>Hear No Evil</em>."
+title: "Reviews. Hear No Evil."
+title_html: "Reviews. <em>Hear No Evil</em>."
 permalink: "/articles/upfiperiod_004228.html"
 objectid: "upfiperiod_004228"
 article_identifier: "UPFI-TCC-PER-00086.021"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 21
 issue_total: 116
-nearby: [{"id": "upfiperiod_004225", "title": "Reviews - <em>A Bronx Tale</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004226", "title": "Reviews - <em>La Crise</em>.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_004227", "title": "Reviews - <em>Free Willy</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_004228", "title": "Reviews - <em>Hear No Evil</em>.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_004229", "title": "Reviews - <em>Heaven & Earth</em>.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_004230", "title": "Reviews - <em>In the Name of the Father</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_004231", "title": "Reviews - <em>Kafka</em>.", "pages": "pp. 42-43 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004227", "title": "Reviews - <em>Free Willy</em>."}
-next: {"id": "upfiperiod_004229", "title": "Reviews - <em>Heaven & Earth</em>."}
-citations: {"chicago": "Olly Blackburn, “Reviews - <em>Hear No Evil</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 39.", "mla": "Blackburn, Olly. “Reviews - <em>Hear No Evil</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 39.", "apa": "Blackburn, O. (1994, Mar). Reviews - Hear No Evil. <em>Sight and Sound</em>, <em>4</em>(3), 39."}
+nearby: [{"id": "upfiperiod_004225", "title": "Reviews. <em>A Bronx Tale</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004226", "title": "Reviews. <em>La Crise</em>.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_004227", "title": "Reviews. <em>Free Willy</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_004228", "title": "Reviews. <em>Hear No Evil</em>.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_004229", "title": "Reviews. <em>Heaven & Earth</em>.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_004230", "title": "Reviews. <em>In the Name of the Father</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_004231", "title": "Reviews. <em>Kafka</em>.", "pages": "pp. 42-43 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004227", "title": "Reviews. <em>Free Willy</em>."}
+next: {"id": "upfiperiod_004229", "title": "Reviews. <em>Heaven & Earth</em>."}
+citations: {"chicago": "Olly Blackburn, “Reviews. <em>Hear No Evil</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 39.", "mla": "Blackburn, Olly. “Reviews. <em>Hear No Evil</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 39.", "apa": "Blackburn, O. (1994, Mar). Reviews. Hear No Evil. <em>Sight and Sound</em>, <em>4</em>(3), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

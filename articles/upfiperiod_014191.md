@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books in Review - Hammer, House of Horror."
-title_html: "Books in Review - <em>Hammer, House of Horror</em>."
+title: "Books in Review. Hammer, House of Horror."
+title_html: "Books in Review. <em>Hammer, House of Horror</em>."
 permalink: "/articles/upfiperiod_014191.html"
 objectid: "upfiperiod_014191"
 article_identifier: "UPFI-TCC-PER-00317.023"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 23
 issue_total: 24
-nearby: [{"id": "upfiperiod_014188", "title": "New Products", "pages": "pp. 91-98 (8 p)", "here": false}, {"id": "upfiperiod_014189", "title": "Books in Review - <em>Max Ophuls in the Hollywood Studios</em>.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_014190", "title": "Books in Review - <em>The Dream That Kicks</em>.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_014191", "title": "Books in Review - <em>Hammer, House of Horror</em>.", "pages": "pp. 101-102 (2 p)", "here": true}, {"id": "upfiperiod_014192", "title": "Books in Review - <em>Music from the House of Hammer</em>.", "pages": "pp. 101-102 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014190", "title": "Books in Review - <em>The Dream That Kicks</em>."}
-next: {"id": "upfiperiod_014192", "title": "Books in Review - <em>Music from the House of Hammer</em>."}
-citations: {"chicago": "George Turner, “Books in Review - <em>Hammer, House of Horror</em>,” <em>American Cinematographer</em> 78, no. 1 (Jan 1997): 101–102.", "mla": "Turner, George. “Books in Review - <em>Hammer, House of Horror</em>.” <em>American Cinematographer</em>, vol. 78, no. 1, Jan 1997, pp. 101–102.", "apa": "Turner, G. (1997, Jan). Books in Review - Hammer, House of Horror. <em>American Cinematographer</em>, <em>78</em>(1), 101–102."}
+nearby: [{"id": "upfiperiod_014188", "title": "New Products", "pages": "pp. 91-98 (8 p)", "here": false}, {"id": "upfiperiod_014189", "title": "Books in Review. <em>Max Ophuls in the Hollywood Studios</em>.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_014190", "title": "Books in Review. <em>The Dream That Kicks</em>.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_014191", "title": "Books in Review. <em>Hammer, House of Horror</em>.", "pages": "pp. 101-102 (2 p)", "here": true}, {"id": "upfiperiod_014192", "title": "Books in Review. <em>Music from the House of Hammer</em>.", "pages": "pp. 101-102 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014190", "title": "Books in Review. <em>The Dream That Kicks</em>."}
+next: {"id": "upfiperiod_014192", "title": "Books in Review. <em>Music from the House of Hammer</em>."}
+citations: {"chicago": "George Turner, “Books in Review. <em>Hammer, House of Horror</em>,” <em>American Cinematographer</em> 78, no. 1 (Jan 1997): 101–102.", "mla": "Turner, George. “Books in Review. <em>Hammer, House of Horror</em>.” <em>American Cinematographer</em>, vol. 78, no. 1, Jan 1997, pp. 101–102.", "apa": "Turner, G. (1997, Jan). Books in Review. Hammer, House of Horror. <em>American Cinematographer</em>, <em>78</em>(1), 101–102."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
