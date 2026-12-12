@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots. Hot property - Closed system."
-title_html: "Opening shots. Hot property - Closed system."
+title: "Opening shots. Hot property. Closed system."
+title_html: "Opening shots. Hot property. Closed system."
 permalink: "/articles/upfiperiod_010531.html"
 objectid: "upfiperiod_010531"
 article_identifier: "UPFI-TCC-PER-00156.003"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 3
 issue_total: 84
-nearby: [{"id": "upfiperiod_010529", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010530", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010531", "title": "Opening shots. Hot property - Closed system.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010532", "title": "Opening shots. Reverse angle.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010533", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (6 p)", "here": false}, {"id": "upfiperiod_010534", "title": "Opening shots. Next of kin.", "pages": "p. 8 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010529", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010530", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010531", "title": "Opening shots. Hot property. Closed system.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010532", "title": "Opening shots. Reverse angle.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010533", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (6 p)", "here": false}, {"id": "upfiperiod_010534", "title": "Opening shots. Next of kin.", "pages": "p. 8 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010530", "title": "Opening shots. Must-see movies."}
 next: {"id": "upfiperiod_010532", "title": "Opening shots. Reverse angle."}
-citations: {"chicago": "Nicolas Rapold, “Opening shots. Hot property - Closed system,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 6.", "mla": "Rapold, Nicolas. “Opening shots. Hot property - Closed system.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 6.", "apa": "Rapold, N. (2014, May-June). Opening shots. Hot property - Closed system. <em>Film Comment</em>, <em>50</em>(3), 6."}
+citations: {"chicago": "Nicolas Rapold, “Opening shots. Hot property. Closed system,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 6.", "mla": "Rapold, Nicolas. “Opening shots. Hot property. Closed system.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 6.", "apa": "Rapold, N. (2014, May-June). Opening shots. Hot property. Closed system. <em>Film Comment</em>, <em>50</em>(3), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

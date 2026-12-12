@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Readings. in brief - digital filmmaking."
-title_html: "Readings. in brief - digital filmmaking."
+title: "Readings. in brief. digital filmmaking."
+title_html: "Readings. in brief. digital filmmaking."
 permalink: "/articles/upfiperiod_009857.html"
 objectid: "upfiperiod_009857"
 article_identifier: "UPFI-TCC-PER-00147.055"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 55
 issue_total: 58
-nearby: [{"id": "upfiperiod_009854", "title": "Remasters & special editions.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009855", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009856", "title": "Readings. an incurable cinephile.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009857", "title": "Readings. in brief - digital filmmaking.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009858", "title": "Readings. in brief - freedom to offend: how New York remade movie culture.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009859", "title": "Readings. in brief - don't you forget about me: contemporary writers on the films of John Hughes.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009860", "title": "Closing shots: film society of Lincold center special events.", "pages": "p. 80 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009854", "title": "Remasters & special editions.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009855", "title": "Prime-time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009856", "title": "Readings. an incurable cinephile.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009857", "title": "Readings. in brief. digital filmmaking.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009858", "title": "Readings. in brief. freedom to offend: how New York remade movie culture.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009859", "title": "Readings. in brief. don't you forget about me: contemporary writers on the films of John Hughes.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009860", "title": "Closing shots: film society of Lincold center special events.", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009856", "title": "Readings. an incurable cinephile."}
-next: {"id": "upfiperiod_009858", "title": "Readings. in brief - freedom to offend: how New York remade movie culture."}
-citations: {"chicago": "Holly Willis, “Readings. in brief - digital filmmaking,” <em>Film Comment</em> 43, no. 3 (May-June 2007): 79.", "mla": "Willis, Holly. “Readings. in brief - digital filmmaking.” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, p. 79.", "apa": "Willis, H. (2007, May-June). Readings. in brief - digital filmmaking. <em>Film Comment</em>, <em>43</em>(3), 79."}
+next: {"id": "upfiperiod_009858", "title": "Readings. in brief. freedom to offend: how New York remade movie culture."}
+citations: {"chicago": "Holly Willis, “Readings. in brief. digital filmmaking,” <em>Film Comment</em> 43, no. 3 (May-June 2007): 79.", "mla": "Willis, Holly. “Readings. in brief. digital filmmaking.” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, p. 79.", "apa": "Willis, H. (2007, May-June). Readings. in brief. digital filmmaking. <em>Film Comment</em>, <em>43</em>(3), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

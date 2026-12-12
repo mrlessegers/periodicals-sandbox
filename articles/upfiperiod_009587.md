@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals. Toronto - Northern Exposure."
-title_html: "Festivals. Toronto - Northern Exposure."
+title: "Festivals. Toronto. Northern Exposure."
+title_html: "Festivals. Toronto. Northern Exposure."
 permalink: "/articles/upfiperiod_009587.html"
 objectid: "upfiperiod_009587"
 article_identifier: "UPFI-TCC-PER-00143.028"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 28
 issue_total: 53
-nearby: [{"id": "upfiperiod_009584", "title": "Korea Prospects: Inside an Asian cinema powerhouse - Romance - Seoul Mates. ", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009585", "title": "Korea Prospects: Inside an Asian cinema powerhouse -  Kim Ki-Duk - Sexual Terrorism: The Strange Case of Kim Ki-Duk.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_009586", "title": "Festivals. Venice - Going Global.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009587", "title": "Festivals. Toronto - Northern Exposure.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_009588", "title": "Festivals. Toronto - Soul Survivors.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_009589", "title": "Festivals. Toronto - Too Close for Comfort.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_009590", "title": "Festivals. New York - House of Flying Auteurs.", "pages": "pp. 62-63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009586", "title": "Festivals. Venice - Going Global."}
-next: {"id": "upfiperiod_009588", "title": "Festivals. Toronto - Soul Survivors."}
-citations: {"chicago": "Mark Olsen, “Festivals. Toronto - Northern Exposure,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 57–58.", "mla": "Olsen, Mark. “Festivals. Toronto - Northern Exposure.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, pp. 57–58.", "apa": "Olsen, M. (2004, Nov-Dec). Festivals. Toronto - Northern Exposure. <em>Film Comment</em>, <em>40</em>(6), 57–58."}
+nearby: [{"id": "upfiperiod_009584", "title": "Korea Prospects: Inside an Asian cinema powerhouse - Romance - Seoul Mates. ", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009585", "title": "Korea Prospects: Inside an Asian cinema powerhouse -  Kim Ki-Duk - Sexual Terrorism: The Strange Case of Kim Ki-Duk.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_009586", "title": "Festivals. Venice. Going Global.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009587", "title": "Festivals. Toronto. Northern Exposure.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_009588", "title": "Festivals. Toronto. Soul Survivors.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_009589", "title": "Festivals. Toronto. Too Close for Comfort.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_009590", "title": "Festivals. New York - House of Flying Auteurs.", "pages": "pp. 62-63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009586", "title": "Festivals. Venice. Going Global."}
+next: {"id": "upfiperiod_009588", "title": "Festivals. Toronto. Soul Survivors."}
+citations: {"chicago": "Mark Olsen, “Festivals. Toronto. Northern Exposure,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 57–58.", "mla": "Olsen, Mark. “Festivals. Toronto. Northern Exposure.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, pp. 57–58.", "apa": "Olsen, M. (2004, Nov-Dec). Festivals. Toronto. Northern Exposure. <em>Film Comment</em>, <em>40</em>(6), 57–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots. Site specifics - Free assembly."
-title_html: "Opening shots. Site specifics - Free assembly."
+title: "Opening shots. Site specifics. Free assembly."
+title_html: "Opening shots. Site specifics. Free assembly."
 permalink: "/articles/upfiperiod_010012.html"
 objectid: "upfiperiod_010012"
 article_identifier: "UPFI-TCC-PER-00150.012"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 12
 issue_total: 69
-nearby: [{"id": "upfiperiod_010009", "title": "Opening shots. The last 10 films I've seen: Joachim Trier.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010010", "title": "Opening shots. By any other chance.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010011", "title": "Opening shots. Global reach.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010012", "title": "Opening shots. Site specifics - Free assembly.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010013", "title": "Opening shots. The last 10 films I've seen: Bobcat Goldthwait.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010014", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010015", "title": "Opening shots. Running on empty - no ideas? no problem.", "pages": "p. 11 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010009", "title": "Opening shots. The last 10 films I've seen: Joachim Trier.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010010", "title": "Opening shots. By any other chance.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010011", "title": "Opening shots. Global reach.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010012", "title": "Opening shots. Site specifics. Free assembly.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_010013", "title": "Opening shots. The last 10 films I've seen: Bobcat Goldthwait.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010014", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010015", "title": "Opening shots. Running on empty. no ideas? no problem.", "pages": "p. 11 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010011", "title": "Opening shots. Global reach."}
 next: {"id": "upfiperiod_010013", "title": "Opening shots. The last 10 films I've seen: Bobcat Goldthwait."}
-citations: {"chicago": "Jesse P. Finnegan, “Opening shots. Site specifics - Free assembly,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 10.", "mla": "Finnegan, Jesse P.. “Opening shots. Site specifics - Free assembly.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 10.", "apa": "Finnegan, J. P. (2012, May-June). Opening shots. Site specifics - Free assembly. <em>Film Comment</em>, <em>47</em>(3), 10."}
+citations: {"chicago": "Jesse P. Finnegan, “Opening shots. Site specifics. Free assembly,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 10.", "mla": "Finnegan, Jesse P.. “Opening shots. Site specifics. Free assembly.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 10.", "apa": "Finnegan, J. P. (2012, May-June). Opening shots. Site specifics. Free assembly. <em>Film Comment</em>, <em>47</em>(3), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

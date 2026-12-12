@@ -26,7 +26,7 @@ issue_year: "2012"
 link_external: ""
 position: 2
 issue_total: 70
-nearby: [{"id": "upfiperiod_010071", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010072", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010073", "title": "Opening shots. JLG:3-D.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010074", "title": "Opening shots. Hot property - under control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010075", "title": "Opening shots. Short ends.", "pages": "pp. 6-11 (6 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010071", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010072", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010073", "title": "Opening shots. JLG:3-D.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010074", "title": "Opening shots. Hot property. under control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010075", "title": "Opening shots. Short ends.", "pages": "pp. 6-11 (6 p)", "here": false}]
 prev: {"id": "upfiperiod_010071", "title": "Editor's letter. "}
 next: {"id": "upfiperiod_010073", "title": "Opening shots. JLG:3-D."}
 citations: {"chicago": "“Opening shots. Must-see movies,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 6.", "mla": "“Opening shots. Must-see movies.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, p. 6.", "apa": "(2012, July-Aug). Opening shots. Must-see movies. <em>Film Comment</em>, <em>48</em>(4), 6."}

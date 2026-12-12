@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies. New DVD Releases - SIlent Cinema Pick: Michael."
-title_html: "Homemovies. New DVD Releases - SIlent Cinema Pick: Michael."
+title: "Homemovies. New DVD Releases. SIlent Cinema Pick: Michael."
+title_html: "Homemovies. New DVD Releases. SIlent Cinema Pick: Michael."
 permalink: "/articles/upfiperiod_009678.html"
 objectid: "upfiperiod_009678"
 article_identifier: "UPFI-TCC-PER-00144.065"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 65
 issue_total: 69
-nearby: [{"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases - Recommended: La Ciénaga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases - Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases - SIlent Cinema Pick: Michael.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009679", "title": "Remasters & Special Editions. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009680", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009681", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9."}
+nearby: [{"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases. Recommended: La Ciénaga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases. Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases. SIlent Cinema Pick: Michael.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009679", "title": "Remasters & Special Editions. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009680", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009681", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9."}
 next: {"id": "upfiperiod_009679", "title": "Remasters & Special Editions. "}
-citations: {"chicago": "Chris Chang, “Homemovies. New DVD Releases - SIlent Cinema Pick: Michael,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 79.", "mla": "Chang, Chris. “Homemovies. New DVD Releases - SIlent Cinema Pick: Michael.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 79.", "apa": "Chang, C. (2005, Jan-Feb). Homemovies. New DVD Releases - SIlent Cinema Pick: Michael. <em>Film Comment</em>, <em>41</em>(1), 79."}
+citations: {"chicago": "Chris Chang, “Homemovies. New DVD Releases. SIlent Cinema Pick: Michael,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 79.", "mla": "Chang, Chris. “Homemovies. New DVD Releases. SIlent Cinema Pick: Michael.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 79.", "apa": "Chang, C. (2005, Jan-Feb). Homemovies. New DVD Releases. SIlent Cinema Pick: Michael. <em>Film Comment</em>, <em>41</em>(1), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

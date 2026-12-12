@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books. Shorts - The Incredible World of 007: An Authorised Celebration of James Bond."
-title_html: "Books. Shorts - <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>."
+title: "Books. Shorts. The Incredible World of 007: An Authorised Celebration of James Bond."
+title_html: "Books. Shorts. <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>."
 permalink: "/articles/upfiperiod_003024.html"
 objectid: "upfiperiod_003024"
 article_identifier: "UPFI-TCC-PER-00077.026"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 26
 issue_total: 151
-nearby: [{"id": "upfiperiod_003021", "title": "Books. Shorts - <em>A Modest Pageant: Children, Madonna & Child, Death & Trasnfiguration, Distant Voices, Still Lives, The Long Day Closes</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003022", "title": "Books. Shorts - <em>The Hollywood Story: Everything you ever wanted to know about the American Movie Business</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003023", "title": "Books. Shorts - <em>Casablanca: Script and Legend: The Fiftieth Anniversary Edition</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003024", "title": "Books. Shorts - <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_003025", "title": "Books. Shorts - <em>Guillotine: Its Legend and Lore</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003026", "title": "Reviews. <em>Alien 3</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_003027", "title": "Reviews. <em>Batman Returns</em>.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003023", "title": "Books. Shorts - <em>Casablanca: Script and Legend: The Fiftieth Anniversary Edition</em>."}
-next: {"id": "upfiperiod_003025", "title": "Books. Shorts - <em>Guillotine: Its Legend and Lore</em>."}
-citations: {"chicago": "“Books. Shorts - <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 45.", "mla": "“Books. Shorts - <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 45.", "apa": "(1992, Aug). Books. Shorts - The Incredible World of 007: An Authorised Celebration of James Bond. <em>Sight and Sound</em>, <em>2</em>(4), 45."}
+nearby: [{"id": "upfiperiod_003021", "title": "Books. Shorts. <em>A Modest Pageant: Children, Madonna & Child, Death & Trasnfiguration, Distant Voices, Still Lives, The Long Day Closes</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003022", "title": "Books. Shorts. <em>The Hollywood Story: Everything you ever wanted to know about the American Movie Business</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003023", "title": "Books. Shorts. <em>Casablanca: Script and Legend: The Fiftieth Anniversary Edition</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003024", "title": "Books. Shorts. <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_003025", "title": "Books. Shorts. <em>Guillotine: Its Legend and Lore</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_003026", "title": "Reviews. <em>Alien 3</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_003027", "title": "Reviews. <em>Batman Returns</em>.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003023", "title": "Books. Shorts. <em>Casablanca: Script and Legend: The Fiftieth Anniversary Edition</em>."}
+next: {"id": "upfiperiod_003025", "title": "Books. Shorts. <em>Guillotine: Its Legend and Lore</em>."}
+citations: {"chicago": "“Books. Shorts. <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 45.", "mla": "“Books. Shorts. <em>The Incredible World of 007: An Authorised Celebration of James Bond</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 45.", "apa": "(1992, Aug). Books. Shorts. The Incredible World of 007: An Authorised Celebration of James Bond. <em>Sight and Sound</em>, <em>2</em>(4), 45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Readings. In Brief - The Cinema, or The Imaginary Man."
-title_html: "Readings. In Brief - The Cinema, or The Imaginary Man. "
+title: "Readings. In Brief. The Cinema, or The Imaginary Man."
+title_html: "Readings. In Brief. The Cinema, or The Imaginary Man. "
 permalink: "/articles/upfiperiod_009722.html"
 objectid: "upfiperiod_009722"
 article_identifier: "UPFI-TCC-PER-00145.039"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 39
 issue_total: 52
-nearby: [{"id": "upfiperiod_009719", "title": "Readings. Her Majesty's Secret Service.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009720", "title": "Readings. In Brief - Film as a Subversive Art.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009721", "title": "Readings. In Brief - Roman Polanski: Interviews.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009722", "title": "Readings. In Brief - The Cinema, or The Imaginary Man. ", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009723", "title": "Top 10 New Titles. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009724", "title": "Recommended. ", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009725", "title": "Homemovies. New DVD Releases - Editor's Pick: Millions.", "pages": "p. 78 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009721", "title": "Readings. In Brief - Roman Polanski: Interviews."}
+nearby: [{"id": "upfiperiod_009719", "title": "Readings. Her Majesty's Secret Service.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009720", "title": "Readings. In Brief. Film as a Subversive Art.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009721", "title": "Readings. In Brief. Roman Polanski: Interviews.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009722", "title": "Readings. In Brief. The Cinema, or The Imaginary Man. ", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009723", "title": "Top 10 New Titles. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009724", "title": "Recommended. ", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009725", "title": "Homemovies. New DVD Releases. Editor's Pick: Millions.", "pages": "p. 78 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009721", "title": "Readings. In Brief. Roman Polanski: Interviews."}
 next: {"id": "upfiperiod_009723", "title": "Top 10 New Titles. "}
-citations: {"chicago": "Henry K. Miller, “Readings. In Brief - The Cinema, or The Imaginary Man,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 77.", "mla": "Miller, Henry K.. “Readings. In Brief - The Cinema, or The Imaginary Man.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 77.", "apa": "Miller, H. K. (2005, Nov-Dec). Readings. In Brief - The Cinema, or The Imaginary Man. <em>Film Comment</em>, <em>41</em>(6), 77."}
+citations: {"chicago": "Henry K. Miller, “Readings. In Brief. The Cinema, or The Imaginary Man,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 77.", "mla": "Miller, Henry K.. “Readings. In Brief. The Cinema, or The Imaginary Man.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, p. 77.", "apa": "Miller, H. K. (2005, Nov-Dec). Readings. In Brief. The Cinema, or The Imaginary Man. <em>Film Comment</em>, <em>41</em>(6), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

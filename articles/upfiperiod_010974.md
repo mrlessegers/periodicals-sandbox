@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies. Cult pick - Thundercrack! (Synapse, $24.99)."
-title_html: "Home movies. Cult pick - Thundercrack! (Synapse, $24.99)."
+title: "Home movies. Cult pick. Thundercrack! (Synapse, $24.99)."
+title_html: "Home movies. Cult pick. Thundercrack! (Synapse, $24.99)."
 permalink: "/articles/upfiperiod_010974.html"
 objectid: "upfiperiod_010974"
 article_identifier: "UPFI-TCC-PER-00160.123"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 123
 issue_total: 132
-nearby: [{"id": "upfiperiod_010971", "title": "Home movies. Nonficiton pick - Let there be light: John Huston's wartime documentaries (Olive films, $24.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010972", "title": "Home movies. Counter-cinema pick - Death by hanging (Criterion, $29.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010973", "title": "Home movies. Docudrama pick - Fatherland (Twilight time, $24.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010974", "title": "Home movies. Cult pick - Thundercrack! (Synapse, $24.99).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010975", "title": "Home movies. Animation pick - Shaun the sheep movie (Lionsgate, $29.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010976", "title": "Home movies. Art-house pick - The emigrants & the new land (Criterion, $39.95).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010977", "title": "Home movies. Autuer pick - Wind across the everglades (Warner archive, $21.99).", "pages": "p. 77 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010971", "title": "Home movies. Nonficiton pick - Let there be light: John Huston's wartime documentaries (Olive films, $24.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010972", "title": "Home movies. Counter-cinema pick - Death by hanging (Criterion, $29.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010973", "title": "Home movies. Docudrama pick - Fatherland (Twilight time, $24.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010974", "title": "Home movies. Cult pick. Thundercrack! (Synapse, $24.99).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010975", "title": "Home movies. Animation pick. Shaun the sheep movie (Lionsgate, $29.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010976", "title": "Home movies. Art-house pick - The emigrants & the new land (Criterion, $39.95).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010977", "title": "Home movies. Autuer pick - Wind across the everglades (Warner archive, $21.99).", "pages": "p. 77 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010973", "title": "Home movies. Docudrama pick - Fatherland (Twilight time, $24.95)."}
-next: {"id": "upfiperiod_010975", "title": "Home movies. Animation pick - Shaun the sheep movie (Lionsgate, $29.95)."}
-citations: {"chicago": "Marc Walkow, “Home movies. Cult pick - Thundercrack! (Synapse, $24.99),” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 76.", "mla": "Walkow, Marc. “Home movies. Cult pick - Thundercrack! (Synapse, $24.99).” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 76.", "apa": "Walkow, M. (2016, Jan-Feb). Home movies. Cult pick - Thundercrack! (Synapse, $24.99). <em>Film Comment</em>, <em>52</em>(1), 76."}
+next: {"id": "upfiperiod_010975", "title": "Home movies. Animation pick. Shaun the sheep movie (Lionsgate, $29.95)."}
+citations: {"chicago": "Marc Walkow, “Home movies. Cult pick. Thundercrack! (Synapse, $24.99),” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 76.", "mla": "Walkow, Marc. “Home movies. Cult pick. Thundercrack! (Synapse, $24.99).” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 76.", "apa": "Walkow, M. (2016, Jan-Feb). Home movies. Cult pick. Thundercrack! (Synapse, $24.99). <em>Film Comment</em>, <em>52</em>(1), 76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

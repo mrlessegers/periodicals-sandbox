@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9."
-title_html: "Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9."
+title: "Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9."
+title_html: "Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9."
 permalink: "/articles/upfiperiod_009677.html"
 objectid: "upfiperiod_009677"
 article_identifier: "UPFI-TCC-PER-00144.064"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 64
 issue_total: 69
-nearby: [{"id": "upfiperiod_009674", "title": "Homemovies. New DVD Releases - Editor's Pick: Avant-garde roundup.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases - Recommended: La Ciénaga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases - Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases - SIlent Cinema Pick: Michael.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009679", "title": "Remasters & Special Editions. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009680", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases - Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. "}
-next: {"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases - SIlent Cinema Pick: Michael."}
-citations: {"chicago": "Chuck Stephens, “Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 79.", "mla": "Stephens, Chuck. “Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 79.", "apa": "Stephens, C. (2005, Jan-Feb). Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9. <em>Film Comment</em>, <em>41</em>(1), 79."}
+nearby: [{"id": "upfiperiod_009674", "title": "Homemovies. New DVD Releases. Editor's Pick: Avant-garde roundup.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases. Recommended: La Ciénaga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases. Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases. SIlent Cinema Pick: Michael.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009679", "title": "Remasters & Special Editions. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009680", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases. Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. "}
+next: {"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases. SIlent Cinema Pick: Michael."}
+citations: {"chicago": "Chuck Stephens, “Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 79.", "mla": "Stephens, Chuck. “Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 79.", "apa": "Stephens, C. (2005, Jan-Feb). Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9. <em>Film Comment</em>, <em>41</em>(1), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
