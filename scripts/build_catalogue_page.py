@@ -37,11 +37,12 @@ HEAD_EXTRA = """<meta name="viewport" content="width=device-width, initial-scale
   header .back:hover { color: #fff; }
   .filmstrip { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, #3a332c 10px 18px); }
   .catbar { padding: 0 max(18px, calc((100vw - 1100px) / 2)); background: var(--paper2); border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-  .catbar a.tab { padding: 12px 14px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
+  .catbar a.tab { padding: 12px 11px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
   .catbar a.tab:hover { color: var(--crimson); }
   .catbar a.tab.on { border-bottom-color: var(--crimson); color: var(--crimson); }
-  .catbar .key { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
+  .catbar .key { margin-left: auto; white-space: nowrap; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
   .catbar .key input { width: 190px; padding: 5px 8px; }
+  .catbar .key .adm { background: #e7dfd0; color: #4a443d; border-radius: 9px; padding: 0 7px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
   .catbar .key .who { color: #2f6b4f; font-weight: 600; }
   .catbar .key .bad { color: var(--crimson); font-weight: 600; }
   .catbar .key button { font: inherit; font-size: 12px; padding: 5px 10px; border: 1px solid #cfc5b5; background: #fff; cursor: pointer; border-radius: 2px; }
@@ -108,8 +109,8 @@ KEY_UI = """<script>
   var box = document.getElementById('keybox');
   function draw(s) {
     if (!s) return;
-    box.innerHTML = 'Signed in: <span class="who">' + String(s.name).replace(/[<>&]/g, '') + '</span>' +
-      (s.role === 'admin' ? ' <span>(admin)</span>' : '') +
+    box.innerHTML = '<span class="who" title="Signed in">' + String(s.name).replace(/[<>&]/g, '') + '</span>' +
+      (s.role === 'admin' ? ' <span class="adm">admin</span>' : '') +
       '<button type="button" id="kOut">Sign out</button>';
     document.getElementById('kOut').onclick = function () { location.href = UPFI_STAFF.signOutUrl; };
   }
