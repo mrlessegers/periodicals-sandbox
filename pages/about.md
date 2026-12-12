@@ -105,6 +105,18 @@ Monday to Friday, 8 AM to 5 PM
 </div>
 </div>
 
+## Privacy {#privacy}
+
+The UPFI Film Archives & Library runs this site. We collect as little personal information as we can, use it only for the purpose stated below, and handle it in line with the Philippine Data Privacy Act of 2012 (Republic Act No. 10173).
+
+**Browsing the index.** You can search and browse without an account. The site does not use analytics, advertising or tracking cookies. Your request list (the issues you pick to consult) is kept only in your own browser until you send it or clear it. The site is hosted on GitHub Pages, which may keep standard server logs, such as IP addresses, under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Some cover images are served from Google Drive.
+
+**Access requests.** When you send a [reading-room access request]({{ '/request-access.html' | relative_url }}), we collect your name, email address, phone number, affiliation, UP student or employee number (if you have one), organisation, the periodicals you want to consult, your research purpose, your preferred visit dates and whether you need copies. Before you send it, you agree to this use. The request is emailed to the UPFI research and archives inboxes and saved in a private UPFI spreadsheet that only reading-room staff can open. We use these details only to handle your request: to reply to you, schedule your visit and keep a record of reading-room use. We do not share them with anyone outside UPFI or use them for mailing lists. <span class="todo">To confirm: how long requests are kept before they are deleted</span>
+
+**Staff sign-in.** UPFI indexers and staff sign in to the cataloguing pages with their Google account. The site receives only the account's name and email address from Google. These are used to check the email against UPFI's staff list and to record who catalogued or edited each record. A sign-in lasts 14 days in that browser and ends when the person signs out. No other Google account data is accessed. Visitors who do not sign in are not affected.
+
+**Your rights.** You may ask to see, correct or delete the personal information we hold about you, or withdraw your consent, by writing to [upfi.research.upd@up.edu.ph](mailto:upfi.research.upd@up.edu.ph) or [upfi.archives.upd@up.edu.ph](mailto:upfi.archives.upd@up.edu.ph). You may also contact the University of the Philippines Diliman Data Protection Officer. <span class="todo">To confirm: UP Diliman DPO contact to link here</span>
+
 ## Credits
 
 **Indexing.** A. Mendizabal (indexing and checking), A. Aquino and K. C. Rodrin. Each record's history shows who created and checked it. <span class="todo">To add: project lead or supervising archivist, and any other contributors</span>
