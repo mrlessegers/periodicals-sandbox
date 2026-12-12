@@ -23,6 +23,13 @@
   textarea { min-height: 96px; resize: vertical; }
   .row { display: flex; gap: 8px; } .row > * { flex: 1; } .row .narrow { flex: 0 0 110px; }
   .hint { color: var(--muted); font-size: 12px; margin-top: 3px; }
+  /* title-case hint (FIAF: sentence case) */
+  .tchint { margin-top: 6px; border-left: 4px solid var(--amber); background: #fff6dc; padding: 8px 10px; font-size: 13px; border-radius: 3px; }
+  .tchint b { display: block; margin-bottom: 2px; }
+  .tchint .sug { font-family: Georgia, serif; font-size: 14px; margin: 4px 0 7px; }
+  .tchint .btn { padding: 3px 10px; font-size: 12px; margin-right: 6px; }
+  .tchint .note { color: var(--muted); font-size: 12px; }
+  table.bulk td.tc { box-shadow: inset 0 0 0 1px rgba(217,162,27,.9); background: #fffaf0; }
   /* heading picker */
   .picker { position: relative; }
   .chips { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 5px; }
@@ -178,6 +185,117 @@ var LABELS = { persons: 'Biographical heading', corporate: 'Corporate name headi
 var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sept','Oct','Nov','Dec','Spring','Summer','Autumn','Winter'];
 
 function $(id) { return document.getElementById(id); }
+/* ---------------- title case hint ----------------
+   FIAF Procedures v1.4: article titles in sentence case (capitals only for the first word and
+   proper nouns; lower case after a colon). The word list (assets/data/title-case.json) holds
+   ordinary words seen in the index; any other capitalised word is treated as a name and kept.
+   Same logic as scripts/title_case.py. */
+var TC_URL = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/assets/data/title-case.json';
+var TC = null, TC_KEPT = {};
+try { fetch(TC_URL).then(function (r) { return r.json(); }).then(function (d) {
+  TC = { common: {}, small: {} };
+  d.common.forEach(function (w) { TC.common[w] = 1; }); d.small.forEach(function (w) { TC.small[w] = 1; });
+  tcRefreshAll();
+}).catch(function () {}); } catch (e) {}
+var TC_WORD = /[A-Za-z\u00C0-\u00FF][A-Za-z\u00C0-\u00FF'\u2019\-]*/g;
+function tcParts(title) { return String(title).split(/(<em>[\s\S]*?<\/em>|<[^>]+>)/); }
+function tcIsTitleCase(title) {
+  if (!TC) return false;
+  var caps = 0, lowers = 0, first = true;
+  tcParts(title).forEach(function (part) {
+    if (part.charAt(0) === '<') { if (part.indexOf('<em>') === 0) first = false; return; }
+    part.split(/(?<=[.?!])\s/).forEach(function (piece, i) {
+      var ws = piece.match(TC_WORD) || [];
+      if ((first || i > 0) && ws.length) ws = ws.slice(1);
+      first = false;
+      ws.forEach(function (w) {
+        if (w.length > 1 && w === w.toUpperCase()) return;
+        if (w.charAt(0) !== w.charAt(0).toLowerCase()) caps++;
+        else if (!TC.small[w.toLowerCase()]) lowers++;
+      });
+    });
+  });
+  return caps >= 3 && !lowers;
+}
+function tcCommon(w) {
+  if ((w.length > 1 && w === w.toUpperCase()) || /[A-Z]/.test(w.slice(1)) || w.toLowerCase() === 'i') return false;
+  return !!TC.common[w.toLowerCase()];
+}
+function tcSuggest(title) {
+  var start = true;
+  return tcParts(title).map(function (part) {
+    if (part.charAt(0) === '<') { if (part.indexOf('<em>') === 0) start = false; return part; }
+    return part.split(/(?<=[.?!])\s/).map(function (piece, i) {
+      if (i > 0) start = true;
+      return piece.replace(TC_WORD, function (w) {
+        if (start) { start = false; return w; }
+        return (w.charAt(0) !== w.charAt(0).toLowerCase() && tcCommon(w)) ? w.charAt(0).toLowerCase() + w.slice(1) : w;
+      });
+    }).join(' ');
+  }).join('');
+}
+function tcHintHtml(title, id) {
+  var s = tcSuggest(title);
+  if (s === title) return '';
+  return '<div class="tchint" id="' + id + '"><b>This title looks like it is in Title Case.</b>FIAF uses sentence case: capitals only for the first word and names. Suggested:' +
+    '<div class="sug">' + esc(s) + '</div><button type="button" class="btn" data-tc="use">Use suggestion</button>' +
+    '<button type="button" class="btn ghost" data-tc="keep">Keep as typed</button><span class="note">Check names and film titles before using it.</span></div>';
+}
+/* single title field (new / edit article) */
+function tcWatch(input) {
+  if (!input || input.dataset.tc) return;
+  input.dataset.tc = 1;
+  var box = document.createElement('div'); input.parentNode.insertBefore(box, input.nextSibling);
+  function upd() {
+    var v = input.value.trim();
+    box.innerHTML = (v && !TC_KEPT[v] && tcIsTitleCase(v)) ? tcHintHtml(v, input.id + '_tc') : '';
+  }
+  input.addEventListener('input', upd); input.addEventListener('change', upd); input._tcUpdate = upd;
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-tc]'); if (!b) return;
+    var v = input.value.trim();
+    if (b.dataset.tc === 'use') { input.value = tcSuggest(v); input.dispatchEvent(new Event('input')); }
+    else { TC_KEPT[v] = 1; upd(); }
+  });
+  upd();
+}
+/* batch table: mark title cells, and show the hint for the row being edited */
+function tcWatchBulk() {
+  var body = $('bulkBody'), ex = $('bulkExisting'), wrap = body && body.closest('.bulkwrap');
+  if (!wrap || wrap.dataset.tc) return;
+  wrap.dataset.tc = 1;
+  var box = document.createElement('div'); wrap.parentNode.insertBefore(box, wrap.nextSibling);
+  var cur = null;
+  function mark(el) {
+    var v = el.value.trim(), on = !!(v && !TC_KEPT[v] && tcIsTitleCase(v));
+    el.parentNode.classList.toggle('tc', on);
+    if (on) el.parentNode.title = 'Title Case? Suggested: ' + tcSuggest(v); else el.parentNode.removeAttribute('title');
+    return on;
+  }
+  function show(el) {
+    cur = el;
+    var tr = el.closest('tr'), n = tr && tr.cells[0] ? tr.cells[0].textContent.trim() : '';
+    box.innerHTML = mark(el) ? tcHintHtml(el.value.trim(), 'bulk_tc').replace('<b>This title', '<b>Row ' + esc(n) + ': this title') : '';
+  }
+  [body, ex].forEach(function (tb) {
+    if (!tb) return;
+    tb.addEventListener('input', function (e) { if (e.target.dataset.k === 'title') show(e.target); });
+    tb.addEventListener('focusin', function (e) { if (e.target.dataset.k === 'title') show(e.target); });
+  });
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-tc]'); if (!b || !cur) return;
+    var v = cur.value.trim();
+    if (b.dataset.tc === 'use') { cur.value = tcSuggest(v); cur.dispatchEvent(new Event('input', { bubbles: true })); }
+    else TC_KEPT[v] = 1;
+    show(cur);
+  });
+  wrap._tcMarkAll = function () { wrap.querySelectorAll('[data-k=title]').forEach(mark); };
+}
+function tcRefreshAll() {
+  var t = $('a_title'); if (t && t._tcUpdate) t._tcUpdate();
+  var w = document.querySelector('.bulkwrap'); if (w && w._tcMarkAll) w._tcMarkAll();
+}
+
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 function msg(text, cls) { var m = $('msg'); m.textContent = text || ''; m.className = cls || ''; }
 function opts(list, sel, blank) { return (blank !== undefined ? '<option value="">' + esc(blank) + '</option>' : '') + list.map(function (o) { var v = Array.isArray(o) ? o[0] : o, l = Array.isArray(o) ? o[1] : o; return '<option value="' + esc(v) + '"' + (v === sel ? ' selected' : '') + '>' + esc(l) + '</option>'; }).join(''); }
@@ -297,7 +415,7 @@ function renderArticle() {
     row('Page', '<input type="text" id="a_pages" placeholder="pp. 117-135 (19 p)  or  p. 12 (1 p)">', 'req') +
     '<tr class="group"><th colspan="2">Description</th></tr>' +
     row('Author heading', pickerHtml('authors', 'Type a surname: pick an existing author or add a new one'), '', 'Surname, Forename. Add each author.') +
-    row('Article title', '<input type="text" id="a_title" placeholder="As printed. Put film titles in <em>…</em> for italics.">', 'req') +
+    row('Article title', '<input type="text" id="a_title" placeholder="As printed. Put film titles in <em>…</em> for italics.">', 'req', 'Sentence case: capitals only for the first word and names') +
     row('Nature 1 heading', '<select id="a_n1">' + opts(D.nature1.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), '', 'Choose the article type…') + '</select>', 'req') +
     row('Nature 2 heading', '<div class="chips" id="chips_nature2"></div><select id="a_n2">' + opts(D.nature2.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), '', 'Add content type (illustrations, filmography…)') + '</select>') +
     row('Abstract', '<textarea id="a_abstract" placeholder="A short summary, or a quoted extract in double quotes."></textarea>') +
@@ -333,6 +451,7 @@ function renderArticle() {
     this.value = ''; drawChips('nature2'); preview();
   });
   ['a_pages', 'a_title', 'a_abstract', 'a_n1'].forEach(function (id) { $(id).addEventListener('input', preview); $(id).addEventListener('change', preview); });
+  tcWatch($('a_title'));
   if (!$('fiafCountries')) { var dl = document.createElement('datalist'); dl.id = 'fiafCountries'; dl.innerHTML = D.countries.map(function (c) { return '<option value="' + esc(c[0]) + '">' + esc(c[1]) + '</option>'; }).join(''); document.body.appendChild(dl); }
   ['authors', 'persons', 'corporate', 'films', 'tv', 'subjects'].forEach(setupPicker);
   setupLcsh();
@@ -854,6 +973,7 @@ function renderBulk() {
     '<span class="tip">Creator: Surname, Forename; separate several with “;”. Pages: type 117-135 and it becomes pp. 117-135 (19 p). You can paste cells copied from a spreadsheet.</span></div>' +
     '<div class="bulkcount" id="bulkCount"></div>';
   bulkAdd(5);
+  tcWatchBulk();
   $('b_mag').addEventListener('change', function () {
     var name = this.value, sel = $('b_issue'), its = D.issues.filter(function (i) { return i.mag === name; });
     var mag = D.periodicals.filter(function (p) { return p.name === name; })[0] || {};
@@ -940,6 +1060,7 @@ function bulkExisting(i) {
       bulkFixOption(tr.querySelector('[data-k=nature2]'), a.nature2 || '');
       bulkFixOption(tr.querySelector('[data-k=language]'), a.language || '');
       tr.querySelector('[data-k=title]').value = a.title || '';
+      setTimeout(tcRefreshAll, 0);
       tr.dataset.orig = JSON.stringify(bulkOldVals(tr));
       tr.querySelectorAll('textarea').forEach(growArea);
       if (!BULK_EDITABLE) tr.querySelectorAll('input,select,textarea').forEach(function (el) { el.disabled = true; });
@@ -1129,7 +1250,7 @@ function fillRecord(r) {
     setVal('a_mag', iss.mag); $('a_mag').dispatchEvent(new Event('change')); setVal('a_issue', r.issue_id);
     $('a_mag').disabled = true; $('a_issue').disabled = true;
     $('a_issueinfo').textContent = r.article_identifier + ' · ' + (iss.heading || r.source_heading);
-    setVal('a_pages', r.pages); setVal('a_title', r.title); setVal('a_n1', r.nature1_heading); setVal('a_abstract', r.abstract); setVal('a_file', r.filename);
+    setVal('a_pages', r.pages); setVal('a_title', r.title); if ($('a_title')._tcUpdate) $('a_title')._tcUpdate(); setVal('a_n1', r.nature1_heading); setVal('a_abstract', r.abstract); setVal('a_file', r.filename);
     STATE = { authors: [], persons: splitList(r.biographical_heading), corporate: splitList(r.corporate_name_heading), films: splitList(r.film_description_heading),
       tv: splitList(r.TV_description_heading), subjects: splitList(r.subject), lcsh: splitList(r.lcsh_subject), nature2: splitList(r.nature2_heading), newHeadings: [] };
     splitList(r.creator).forEach(function (h) { var p = h.split(/\s*,\s*/); STATE.authors.push({ heading: h, last: p[0], first: p.slice(1).join(', ') }); });
