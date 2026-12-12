@@ -23,7 +23,7 @@ The build also writes a page for every magazine (`magazines/<name>.md`, listing 
 
 ## Editing in Google Sheets
 
-Indexers edit the [cataloguing workbook](https://docs.google.com/spreadsheets/d/1lh6cm1p5jBTre3AcBNxtWycF-Obe1z7JY3CG1HRpQUU/edit). The **Sync from Google Sheet** action downloads it every day at 02:00 Manila time (or when run by hand from the Actions tab), runs the FIAF check, and if there are no errors rebuilds the site. If the check finds errors, nothing is published and the run summary lists them. The Sheet must be shared as "Anyone with the link: Viewer". Tab IDs are in `sheets/source.json`.
+Indexers edit the [cataloguing workbook](https://docs.google.com/spreadsheets/d/1lh6cm1p5jBTre3AcBNxtWycF-Obe1z7JY3CG1HRpQUU/edit). The **Sync from Google Sheet** action downloads it on an hourly schedule (in practice GitHub runs it a few times a day; run it by hand from the Actions tab to publish at once), runs the FIAF check, and if there are no errors rebuilds the site. If the check finds errors, nothing is published and the run summary lists them. The Sheet must be shared as "Anyone with the link: Viewer". Tab IDs are in `sheets/source.json`.
 
 ## Scripts
 

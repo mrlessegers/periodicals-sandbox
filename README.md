@@ -1,71 +1,97 @@
-# CollectionBuilder-GH
+# UPFI Film Periodical Index (sandbox)
 
-A project to generate a free and simple digital collection site using [GitHub Pages](https://pages.github.com/) given:
+A searchable index to the film magazines, journals and newsletters held by the **UP Film Institute (UPFI) Film Archives & Library**, University of the Philippines Diliman. Each issue gets a catalogue record, and each article in it gets its own record: source and pages, author, title as printed, type of article, an abstract where one has been written, and index headings for the people, organisations, films and subjects it discusses.
 
-- a CSV of collection metadata
-- a folder of JPEG images, PDF documents, MP3s, or links to videos hosted on YouTube or Vimeo
+Records follow the indexing standards of the International Federation of Film Archives (FIAF): the *P.I.P. Indexing Rules* and *FIAFCat Procedures* (v1.4, 2016), with FIAF country codes.
 
-Visit the [demo site](https://collectionbuilder.github.io/collectionbuilder-gh/).
+**Site:** <https://mrlessegers.github.io/periodicals-sandbox/>
 
-## Build a Digital Collection
+> This repository is the **sandbox** for the redesign. It is where changes are tried before they reach the live index at [upfifilmarchives/periodicals](https://github.com/upfifilmarchives/periodicals). Nothing here changes the live site.
 
-Gather your digital objects together and create your metadata using the [CollectionBuilder-GH Metadata Template](https://docs.google.com/spreadsheets/d/1Uv9ytll0hysMOH1j-VL1lZx6PWvc1zf3L35sK_4IuzI/copy) and [metadata docs](https://collectionbuilder.github.io/cb-docs/docs/metadata/gh_metadata/). 
+## What the site offers
 
-Then click the green "use this template" button to create your repository, and add your metadata and configure the repository to fit your collection and settings following the [CollectionBuilder Docs](https://collectionbuilder.github.io/cb-docs/). 
+- **Magazines**: a cover wall of every title. Each magazine page lists its issues by year and lets you search all of its articles.
+- **Issue and article pages**: the contents of each issue, with abstracts and headings. Every article has its own page with a citation.
+- **Browse**: filters for magazine, year, type of article, people, films, subjects and LC subject headings.
+- **Search**: plain words or fielded queries such as `author:"Lumbera"`, `film:Himala`, `subject:censorship`, `year:1985`, with `OR` and `-` (NOT).
+- **Indexes**: A–Z lists of subjects, LC subjects, film personalities, organisations and film titles, with *see* and *see also* references.
+- **Request access**: readers add issues or articles to a request list and send it as one reading-room request. Staff manage requests on the Requests page.
+- **Catalogue**: forms for cataloguers to add or edit magazines, issues and articles, in batches if needed, and to upload covers. Saving needs a cataloguer key.
 
-Please feel free to ask questions in the main [CollectionBuilder discussion forum](https://github.com/CollectionBuilder/collectionbuilder.github.io/discussions).
+## How it works
 
-**Note:** 
-Since CollectionBuilder-GH uses [GitHub Pages](https://pages.github.com/), it is only suitable for small collections, with lower resolution images. 
-GitHub repositories are limited to 1GB.
-For larger collections or those that require more customization, check out the [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) template.
+```
+Google Sheet (cataloguing workbook)
+   │  hourly "Sync from Google Sheet" Action
+   ▼
+sheets/*.csv ──► validate.py (FIAF + UPFI rules; errors stop the sync)
+   │
+   ▼
+build_site_data.py ──► _data/, magazines/, issues/, articles/, indexes/, assets/data/
+   │
+   ▼
+GitHub Pages (Jekyll) publishes the site
+```
 
-## CollectionBuilder-GH Quick Tutorial
+1. Cataloguers work in the **[cataloguing workbook](https://docs.google.com/spreadsheets/d/1lh6cm1p5jBTre3AcBNxtWycF-Obe1z7JY3CG1HRpQUU/edit)**, directly or through the site's Catalogue page. The Sheet's **UPFI Index** menu and the Catalogue page both run on the Apps Script in `apps-script/`.
+2. The **Sync from Google Sheet** Action downloads the Sheet, checks it and rebuilds the site. It is scheduled hourly, but GitHub usually runs it only a few times a day. To publish straight away, run it from the **Actions** tab.
+3. The Sheet must stay shared as "Anyone with the link: Viewer" so the sync can read it.
 
-Follow the [CollectionBuilder-GH Walkthrough](https://collectionbuilder.github.io/cb-docs/docs/walkthroughs/gh-walkthrough/) to set up a collection quickly using demo metadata and objects. 
+Generated files (`_data/upfifilmperiodical-index.csv`, `magazines/`, `issues/`, `articles/`, `indexes/`, `assets/data/`) are rebuilt on every sync. **Edit the Sheet, not these files.**
 
-- [Demo Metadata](https://docs.google.com/spreadsheets/d/1x48Te3duPAxh53foEihQVKTfCKUjaCCbH7TrMMd_yU4/copy)
-- [Demo Objects](https://www.lib.uidaho.edu/collectionbuilder/demo-objects.zip)
+## How the data is organised
 
-## Teaching and Learning with CollectionBuilder-GH
+| Sheet tab | File | One row per |
+| --- | --- | --- |
+| Periodicals | `sheets/periodicals.csv` | magazine or journal title |
+| Issues | `sheets/issues.csv` | issue (linked to its periodical by name) |
+| Articles | `sheets/articles.csv` | article (linked to its issue by `issue_id`) |
+| Countries, Nature 1, Nature 2 | `sheets/authorities/` | FIAF code |
+| Persons, corporate bodies, films, TV titles, subjects | `sheets/authorities/` | approved heading (`use_for` holds other forms) |
 
-CollectionBuilder-GH is intended as a simple template for hands-on teaching about digital libraries.
-It can be used in a workshop setting to take participants through digitization and metadata creation, to having a live collection site hosted on GitHub.
+Year, periodical, publisher, volume, number and month are entered once on the issue and copied onto each of its articles when the site is built. FIAF subject and corporate-name lists are in `data/fiaf/`, and the list of indexers is in `data/indexers.csv`.
 
-CollectionBuilder-GH aims to be well documented and easy to configure by following the documentation, with the potential to scaffold learning of a multitude of transferable digital and data skills.
-A project in "minimal computing", it provides a depth of learning opportunities, allowing users to take complete ownership over the project and make their work open to the world.
+## Cover images
 
-Learn about:
+Covers are served from small WebP copies in `objects/web/`. Each is about 50 KB, so 787 covers take about 41 MB instead of 328 MB. `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new covers automatically. Full-resolution master scans are kept outside GitHub. More detail is in [SANDBOX.md](SANDBOX.md).
 
-- Git and GitHub basics
-- [Markdown](https://guides.github.com/features/mastering-markdown/), plaintext writing and content creation
-- HTML, CSS, and JavaScript literacy
-- command line literacy
-- GitHub collaboration and project management
-- [Jekyll](https://jekyllrb.com/) basics
-- working in the Open, open source and open data
-- digital libraries concepts such as "collections as data", minimal computing, data-driven design
+## Scripts
 
-> We prefer commonly understood formats (such as CSV spreadsheets over YAML), and convention over configuration (follow the example over learn all the options).
+| Script | What it does |
+| --- | --- |
+| `scripts/pull_sheet.py` | Downloads the Sheet's tabs into `sheets/` |
+| `scripts/validate.py` | Checks the tabs against FIAF and UPFI rules. Errors block publishing; warnings are a to-do list |
+| `scripts/build_site_data.py` | Builds the site data and all generated pages (calls `build_pages`, `build_articles`, `build_browse`, `build_heading_index`) |
+| `scripts/make_web_images.py` | Makes web-size WebP copies of covers (`--pages` for article page scans too) |
+| `scripts/build_catalogue_page.py` | Builds `catalogue.html` from `apps-script/Form.html` |
+| `scripts/checking.py` | Works out which articles and issues have been checked |
+| `scripts/fetch_crossref_drafts.py`, `scripts/fetch_web_drafts.py` | Draft article lists for uncatalogued issues from Crossref and publishers' sites |
+| `scripts/migrate_legacy.py` | One-time conversion from the live site's single CSV (see `migration-report.md`) |
 
-----------
+GitHub Actions (in `.github/workflows/`):
 
-## CollectionBuilder 
+- **Sync from Google Sheet**: hourly, or run by hand.
+- **Validate index**: runs on every change to `sheets/` or `scripts/`.
+- **Draft articles from Crossref** and **Draft articles from the web**: run by hand. Drafts go to `drafts/` and are imported into the Sheet's Draft articles tab for checking.
 
-<https://collectionbuilder.github.io/>
+## Building the site locally
 
-CollectionBuilder is a project of University of Idaho Library's [Digital Initiatives](https://www.lib.uidaho.edu/digital/) and the [Center for Digital Inquiry and Learning](https://cdil.lib.uidaho.edu) (CDIL) following the [Lib-Static](https://lib-static.github.io/) methodology. 
-Powered by the open source static site generator [Jekyll](https://jekyllrb.com/) and a modern static web stack, it puts collection metadata to work building beautiful sites.
+```sh
+bundle install
+python3 scripts/build_site_data.py   # after changing sheets/ or the scripts
+bundle exec jekyll serve
+```
 
-The basic theme is created using [Bootstrap](https://getbootstrap.com/).
-Metadata visualizations are built using open source libraries such as [DataTables](https://datatables.net/), [Leafletjs](http://leafletjs.com/), [Spotlight gallery](https://github.com/nextapps-de/spotlight), [lazysizes](https://github.com/aFarkas/lazysizes), and [Lunr.js](https://lunrjs.com/).
-Object metadata is exposed using [Schema.org](http://schema.org) and [Open Graph protocol](http://ogp.me/) standards.
+A full build takes about 4–5 minutes because the site has over 14,000 article pages.
 
-Questions can be directed to **collectionbuilder.team@gmail.com**
+## UPFI local rules
 
-## License
+These are deliberate departures from FIAF:
 
-CollectionBuilder documentation and general web content is licensed [Creative Commons Attribution-ShareAlike 4.0 International](http://creativecommons.org/licenses/by-sa/4.0/). 
-This license does *NOT* include any objects or images used in digital collections, which may have individually applied licenses described by a "rights" field.
-CollectionBuilder code is licensed [MIT](https://github.com/CollectionBuilder/collectionbuilder-csv/blob/master/LICENSE). 
-This license does not include external dependencies included in the `assets/lib` directory, which are covered by their individual licenses.
+- Each short review (Nature 1 `S`) is indexed as its own entry, instead of grouping up to six.
+
+## Credits and licence
+
+Compiled by the UPFI Film Archives & Library. Indexers and project credits are on the site's [About page](https://mrlessegers.github.io/periodicals-sandbox/about.html).
+
+The site is built on [CollectionBuilder-GH](https://github.com/CollectionBuilder/collectionbuilder-gh) from the University of Idaho Library, with [Jekyll](https://jekyllrb.com/) and [Bootstrap](https://getbootstrap.com/). The code is under the [MIT licence](LICENSE). Libraries in `assets/lib/` keep their own licences. Cover images and index records belong to the UPFI Film Archives & Library.
