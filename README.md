@@ -91,11 +91,11 @@ These are deliberate departures from FIAF:
 - Each short review (Nature 1 `S`) is indexed as its own entry, instead of grouping up to six.
 - **Section names in article titles** (adopted 2026-12-12, following RDA 2.3.1.7 and the FIAF rules on short reviews and book reviews):
   1. If the article has a title of its own that makes sense alone, use it. The section or column name can go in the abstract.
-  2. If the title only makes sense with the section name, give the section name, a spaced hyphen, then the article's title: *Opening shots - Must-see movies.* (RDA uses a full stop here; UPFI keeps ` - `, already used in about 8,900 entries.)
+  2. If the title only makes sense with the section name, give the section name, a full stop, then the article's title: *Opening shots. Must-see movies.* (The 8,935 older entries written "Section - Title" were converted on 2026-12-12.)
   3. If the section name is the only title printed, use it alone: *Cult corner.*
-  4. Short reviews: since each is its own entry, give the section name, ` - `, then the film title, so entries stay distinct: *Reviews - An American Tail.* (film title in italics) Use the section name as printed on the page.
+  4. Short reviews: since each is its own entry, give the section name, a full stop, then the film title, so entries stay distinct: *Reviews. An American Tail.* (film title in italics) Use the section name as printed on the page.
 
-  The checker warns about short reviews titled with the film only.
+  The checker warns about short reviews titled with the film only, and about a section name joined with ` - ` when that section recurs in the magazine.
 
 ## Credits and licence
 
