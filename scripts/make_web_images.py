@@ -29,7 +29,6 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
@@ -107,6 +106,7 @@ def wanted():
 
 
 def convert(data, cover):
+    from PIL import Image, ImageOps  # imported here so build_site_data.py runs without Pillow
     box, quality = (COVER_BOX, COVER_QUALITY) if cover else (PAGE_BOX, PAGE_QUALITY)
     im = Image.open(io.BytesIO(data))
     im = ImageOps.exif_transpose(im)
