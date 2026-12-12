@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Indecent Proposal."
-title_html: "Video - <em>Indecent Proposal</em>."
+title: "Video. Indecent Proposal."
+title_html: "Video. <em>Indecent Proposal</em>."
 permalink: "/articles/upfiperiod_003881.html"
 objectid: "upfiperiod_003881"
 article_identifier: "UPFI-TCC-PER-00083.047"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 47
 issue_total: 143
-nearby: [{"id": "upfiperiod_003878", "title": "Video - <em>Bad Behaviour</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003879", "title": "Video - <em>Boxing Helena</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003880", "title": "Video - <em>Frauds</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003881", "title": "Video - <em>Indecent Proposal</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003882", "title": "Video - <em>The Last Days of Chez Nous</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003883", "title": "Video - <em>Nowhere to Run</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003884", "title": "Video - <em>Orlando</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003880", "title": "Video - <em>Frauds</em>."}
-next: {"id": "upfiperiod_003882", "title": "Video - <em>The Last Days of Chez Nous</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Indecent Proposal</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video - <em>Indecent Proposal</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video - Indecent Proposal. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
+nearby: [{"id": "upfiperiod_003878", "title": "Video. <em>Bad Behaviour</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003879", "title": "Video. <em>Boxing Helena</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003880", "title": "Video. <em>Frauds</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003881", "title": "Video. <em>Indecent Proposal</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003882", "title": "Video. <em>The Last Days of Chez Nous</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003883", "title": "Video. <em>Nowhere to Run</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003884", "title": "Video. <em>Orlando</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003880", "title": "Video. <em>Frauds</em>."}
+next: {"id": "upfiperiod_003882", "title": "Video. <em>The Last Days of Chez Nous</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Indecent Proposal</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video. <em>Indecent Proposal</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video. Indecent Proposal. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

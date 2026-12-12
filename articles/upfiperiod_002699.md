@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Prometheus."
-title_html: "Film Reviews - Prometheus."
+title: "Film Reviews. Prometheus."
+title_html: "Film Reviews. Prometheus."
 permalink: "/articles/upfiperiod_002699.html"
 objectid: "upfiperiod_002699"
 article_identifier: "UPFI-TCC-PER-00069.011"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 11
 issue_total: 34
-nearby: [{"id": "upfiperiod_002696", "title": "Film Reviews - The Invisible War.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002697", "title": "Film Reviews - Ai Weiwei: Never Sorry.", "pages": "pp. 49-51 (2 p)", "here": false}, {"id": "upfiperiod_002698", "title": "Film Reviews - Farewell, My Queen.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002699", "title": "Film Reviews - Prometheus.", "pages": "pp. 53-55 (3 p)", "here": true}, {"id": "upfiperiod_002700", "title": "Film Reviews - Compliance.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_002701", "title": "DVD Reviews - Summer with Monika.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002702", "title": "DVD Reviews - Harakiri.", "pages": "pp. 59-61 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002698", "title": "Film Reviews - Farewell, My Queen."}
-next: {"id": "upfiperiod_002700", "title": "Film Reviews - Compliance."}
-citations: {"chicago": "Thomas Doherty, “Film Reviews - Prometheus,” <em>Cineaste</em> 37, no. 4 (Fall 2012): 53–55.", "mla": "Doherty, Thomas. “Film Reviews - Prometheus.” <em>Cineaste</em>, vol. 37, no. 4, Fall 2012, pp. 53–55.", "apa": "Doherty, T. (2012, Fall). Film Reviews - Prometheus. <em>Cineaste</em>, <em>37</em>(4), 53–55."}
+nearby: [{"id": "upfiperiod_002696", "title": "Film Reviews. The Invisible War.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002697", "title": "Film Reviews. Ai Weiwei: Never Sorry.", "pages": "pp. 49-51 (2 p)", "here": false}, {"id": "upfiperiod_002698", "title": "Film Reviews. Farewell, My Queen.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002699", "title": "Film Reviews. Prometheus.", "pages": "pp. 53-55 (3 p)", "here": true}, {"id": "upfiperiod_002700", "title": "Film Reviews. Compliance.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_002701", "title": "DVD Reviews. Summer with Monika.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002702", "title": "DVD Reviews. Harakiri.", "pages": "pp. 59-61 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002698", "title": "Film Reviews. Farewell, My Queen."}
+next: {"id": "upfiperiod_002700", "title": "Film Reviews. Compliance."}
+citations: {"chicago": "Thomas Doherty, “Film Reviews. Prometheus,” <em>Cineaste</em> 37, no. 4 (Fall 2012): 53–55.", "mla": "Doherty, Thomas. “Film Reviews. Prometheus.” <em>Cineaste</em>, vol. 37, no. 4, Fall 2012, pp. 53–55.", "apa": "Doherty, T. (2012, Fall). Film Reviews. Prometheus. <em>Cineaste</em>, <em>37</em>(4), 53–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

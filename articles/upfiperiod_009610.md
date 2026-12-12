@@ -26,7 +26,7 @@ issue_year: "2004"
 link_external: ""
 position: 51
 issue_total: 53
-nearby: [{"id": "upfiperiod_009607", "title": "Homemovies - New DVD Releases - Indie Pick: Swoon. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009608", "title": "Cult Corner.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009609", "title": "Experimental. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009610", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009611", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009612", "title": "Closing shots - The New York Film Festival", "pages": "p. 80 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009607", "title": "Homemovies. New DVD Releases - Indie Pick: Swoon.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009608", "title": "Cult Corner.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009609", "title": "Experimental. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009610", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009611", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009612", "title": "Closing shots. The New York Film Festival", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009609", "title": "Experimental. "}
 next: {"id": "upfiperiod_009611", "title": "Primetime. "}
 citations: {"chicago": "“Hot Docs,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 79.", "mla": "“Hot Docs.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 79.", "apa": "(2004, Nov-Dec). Hot Docs. <em>Film Comment</em>, <em>40</em>(6), 79."}

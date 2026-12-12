@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dennis."
-title_html: "Video - <em>Dennis</em>."
+title: "Video. Dennis."
+title_html: "Video. <em>Dennis</em>."
 permalink: "/articles/upfiperiod_004379.html"
 objectid: "upfiperiod_004379"
 article_identifier: "UPFI-TCC-PER-00087.055"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 55
 issue_total: 121
-nearby: [{"id": "upfiperiod_004376", "title": "Video - <em>Century</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004377", "title": "Video - <em>Champions: The Mighty Duck</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004378", "title": "Video - <em>The Crush</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004379", "title": "Video - <em>Dennis</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004380", "title": "Video - <em>The Firm</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004381", "title": "Video - <em>The Hawk</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004382", "title": "Video - <em>The Secret Garden</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004378", "title": "Video - <em>The Crush</em>."}
-next: {"id": "upfiperiod_004380", "title": "Video - <em>The Firm</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Dennis</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Dennis</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Dennis. <em>Sight and Sound</em>, <em>4</em>(4), 60."}
+nearby: [{"id": "upfiperiod_004376", "title": "Video. <em>Century</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004377", "title": "Video. <em>Champions: The Mighty Duck</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004378", "title": "Video. <em>The Crush</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004379", "title": "Video. <em>Dennis</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004380", "title": "Video. <em>The Firm</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004381", "title": "Video. <em>The Hawk</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004382", "title": "Video. <em>The Secret Garden</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004378", "title": "Video. <em>The Crush</em>."}
+next: {"id": "upfiperiod_004380", "title": "Video. <em>The Firm</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Dennis</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Dennis</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Dennis. <em>Sight and Sound</em>, <em>4</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

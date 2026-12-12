@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Strangler of the Swamp (IMAGE)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Strangler of the Swamp</em> (IMAGE)."
+title: "The Video Eye of Dr. Cyclops. Strangler of the Swamp (IMAGE)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Strangler of the Swamp</em> (IMAGE)."
 permalink: "/articles/upfiperiod_013645.html"
 objectid: "upfiperiod_013645"
 article_identifier: "UPFI-TCC-PER-00267.007"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 7
 issue_total: 24
-nearby: [{"id": "upfiperiod_013642", "title": "The Video Eye of Dr. Cyclops - <em>Erotic Ghost Story</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013643", "title": "The Video Eye of Dr. Cyclops - <em>Warlock: The End of Innocence</em> (TRIMARK).", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_013644", "title": "The Video Eye of Dr. Cyclops - <em>Kolobos</em> (YORK).", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_013645", "title": "The Video Eye of Dr. Cyclops - <em>Strangler of the Swamp</em> (IMAGE).", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_013646", "title": "Joining the Scream Team", "pages": "pp. 19-22 (4 p)", "here": false}, {"id": "upfiperiod_013647", "title": "\"Final Destination\" Dates with Death", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_013648", "title": "Shedding Light on Pitch Black", "pages": "pp. 30-34, 67 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_013644", "title": "The Video Eye of Dr. Cyclops - <em>Kolobos</em> (YORK)."}
+nearby: [{"id": "upfiperiod_013642", "title": "The Video Eye of Dr. Cyclops. <em>Erotic Ghost Story</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013643", "title": "The Video Eye of Dr. Cyclops. <em>Warlock: The End of Innocence</em> (TRIMARK).", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_013644", "title": "The Video Eye of Dr. Cyclops. <em>Kolobos</em> (YORK).", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_013645", "title": "The Video Eye of Dr. Cyclops. <em>Strangler of the Swamp</em> (IMAGE).", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_013646", "title": "Joining the Scream Team", "pages": "pp. 19-22 (4 p)", "here": false}, {"id": "upfiperiod_013647", "title": "\"Final Destination\" Dates with Death", "pages": "pp. 24-28 (5 p)", "here": false}, {"id": "upfiperiod_013648", "title": "Shedding Light on Pitch Black", "pages": "pp. 30-34, 67 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_013644", "title": "The Video Eye of Dr. Cyclops. <em>Kolobos</em> (YORK)."}
 next: {"id": "upfiperiod_013646", "title": "Joining the Scream Team"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Strangler of the Swamp</em> (IMAGE),” <em>Fangoria</em> no. 190 (Mar 2000): 17.", "mla": "“The Video Eye of Dr. Cyclops - <em>Strangler of the Swamp</em> (IMAGE).” <em>Fangoria</em>, no. 190, Mar 2000, p. 17.", "apa": "(2000, Mar). The Video Eye of Dr. Cyclops - Strangler of the Swamp (IMAGE). <em>Fangoria</em>(190), 17."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Strangler of the Swamp</em> (IMAGE),” <em>Fangoria</em> no. 190 (Mar 2000): 17.", "mla": "“The Video Eye of Dr. Cyclops. <em>Strangler of the Swamp</em> (IMAGE).” <em>Fangoria</em>, no. 190, Mar 2000, p. 17.", "apa": "(2000, Mar). The Video Eye of Dr. Cyclops. Strangler of the Swamp (IMAGE). <em>Fangoria</em>(190), 17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

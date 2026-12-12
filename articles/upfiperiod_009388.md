@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews in Brief - Cremaster 3."
-title_html: "Reviews in Brief - Cremaster 3. "
+title: "Reviews in Brief. Cremaster 3."
+title_html: "Reviews in Brief. Cremaster 3."
 permalink: "/articles/upfiperiod_009388.html"
 objectid: "upfiperiod_009388"
 article_identifier: "UPFI-TCC-PER-00139.053"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 53
 issue_total: 64
-nearby: [{"id": "upfiperiod_009385", "title": "Reviews in Brief - Cinemania. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009386", "title": "Reviews in Brief - The Nazi Officer's Wife.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009387", "title": "Reviews in Brief - Buffalo Soldiers. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009388", "title": "Reviews in Brief - Cremaster 3. ", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009389", "title": "Reviews in Brief - The Holy Land. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009390", "title": "Reviews in Brief - Suddenly. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009391", "title": "DVD Pick. ", "pages": "p. 76 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009387", "title": "Reviews in Brief - Buffalo Soldiers. "}
-next: {"id": "upfiperiod_009389", "title": "Reviews in Brief - The Holy Land. "}
-citations: {"chicago": "Chris Chang, “Reviews in Brief - Cremaster 3,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 75.", "mla": "Chang, Chris. “Reviews in Brief - Cremaster 3.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 75.", "apa": "Chang, C. (2003, July-Aug). Reviews in Brief - Cremaster 3. <em>Film Comment</em>, <em>39</em>(4), 75."}
+nearby: [{"id": "upfiperiod_009385", "title": "Reviews in Brief. Cinemania.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009386", "title": "Reviews in Brief. The Nazi Officer's Wife.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009387", "title": "Reviews in Brief. Buffalo Soldiers.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009388", "title": "Reviews in Brief. Cremaster 3.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009389", "title": "Reviews in Brief. The Holy Land.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009390", "title": "Reviews in Brief. Suddenly.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009391", "title": "DVD Pick. ", "pages": "p. 76 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009387", "title": "Reviews in Brief. Buffalo Soldiers."}
+next: {"id": "upfiperiod_009389", "title": "Reviews in Brief. The Holy Land."}
+citations: {"chicago": "Chris Chang, “Reviews in Brief. Cremaster 3,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 75.", "mla": "Chang, Chris. “Reviews in Brief. Cremaster 3.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 75.", "apa": "Chang, C. (2003, July-Aug). Reviews in Brief. Cremaster 3. <em>Film Comment</em>, <em>39</em>(4), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

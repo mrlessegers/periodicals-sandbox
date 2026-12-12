@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books in Review - Fritz Lang: Nature of the Beast."
-title_html: "Books in Review - <em>Fritz Lang: Nature of the Beast</em>."
+title: "Books in Review. Fritz Lang: Nature of the Beast."
+title_html: "Books in Review. <em>Fritz Lang: Nature of the Beast</em>."
 permalink: "/articles/upfiperiod_014218.html"
 objectid: "upfiperiod_014218"
 article_identifier: "UPFI-TCC-PER-00318.020"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 20
 issue_total: 22
-nearby: [{"id": "upfiperiod_014215", "title": "Amazing Amazon", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_014216", "title": "New Products", "pages": "pp. 99-108 (10 p)", "here": false}, {"id": "upfiperiod_014217", "title": "View Askew Lines Up its Sights", "pages": "pp. 108-109 (2 p)", "here": false}, {"id": "upfiperiod_014218", "title": "Books in Review - <em>Fritz Lang: Nature of the Beast</em>.", "pages": "p. 110 (1 p)", "here": true}, {"id": "upfiperiod_014219", "title": "Books in Review - <em>Lois Weber</em>.", "pages": "pp. 110-111 (2 p)", "here": false}, {"id": "upfiperiod_014220", "title": "Books in Review - <em>Emeric Pressburger</em>.", "pages": "p. 111 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014215", "title": "Amazing Amazon", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_014216", "title": "New Products", "pages": "pp. 99-108 (10 p)", "here": false}, {"id": "upfiperiod_014217", "title": "View Askew Lines Up its Sights", "pages": "pp. 108-109 (2 p)", "here": false}, {"id": "upfiperiod_014218", "title": "Books in Review. <em>Fritz Lang: Nature of the Beast</em>.", "pages": "p. 110 (1 p)", "here": true}, {"id": "upfiperiod_014219", "title": "Books in Review. <em>Lois Weber</em>.", "pages": "pp. 110-111 (2 p)", "here": false}, {"id": "upfiperiod_014220", "title": "Books in Review. <em>Emeric Pressburger</em>.", "pages": "p. 111 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014217", "title": "View Askew Lines Up its Sights"}
-next: {"id": "upfiperiod_014219", "title": "Books in Review - <em>Lois Weber</em>."}
-citations: {"chicago": "George Turner, “Books in Review - <em>Fritz Lang: Nature of the Beast</em>,” <em>American Cinematographer</em> 78, no. 8 (Aug 1997): 110.", "mla": "Turner, George. “Books in Review - <em>Fritz Lang: Nature of the Beast</em>.” <em>American Cinematographer</em>, vol. 78, no. 8, Aug 1997, p. 110.", "apa": "Turner, G. (1997, Aug). Books in Review - Fritz Lang: Nature of the Beast. <em>American Cinematographer</em>, <em>78</em>(8), 110."}
+next: {"id": "upfiperiod_014219", "title": "Books in Review. <em>Lois Weber</em>."}
+citations: {"chicago": "George Turner, “Books in Review. <em>Fritz Lang: Nature of the Beast</em>,” <em>American Cinematographer</em> 78, no. 8 (Aug 1997): 110.", "mla": "Turner, George. “Books in Review. <em>Fritz Lang: Nature of the Beast</em>.” <em>American Cinematographer</em>, vol. 78, no. 8, Aug 1997, p. 110.", "apa": "Turner, G. (1997, Aug). Books in Review. Fritz Lang: Nature of the Beast. <em>American Cinematographer</em>, <em>78</em>(8), 110."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

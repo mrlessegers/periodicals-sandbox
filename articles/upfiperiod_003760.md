@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Overkill."
-title_html: "Video - <em>Overkill</em>."
+title: "Video. Overkill."
+title_html: "Video. <em>Overkill</em>."
 permalink: "/articles/upfiperiod_003760.html"
 objectid: "upfiperiod_003760"
 article_identifier: "UPFI-TCC-PER-00082.085"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 85
 issue_total: 158
-nearby: [{"id": "upfiperiod_003757", "title": "Video - <em>The Linguini Incident</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003758", "title": "Video - <em>Mission of Justice</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003759", "title": "Video - <em>Night Visions</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003760", "title": "Video - <em>Overkill</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003761", "title": "Video - <em>Over the Hill</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003762", "title": "Video - <em>Poison by</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003763", "title": "Video - <em>Prey of the Chameleon</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003759", "title": "Video - <em>Night Visions</em>."}
-next: {"id": "upfiperiod_003761", "title": "Video - <em>Over the Hill</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Overkill</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 68.", "mla": "Kermode, Mark. “Video - <em>Overkill</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 68.", "apa": "Kermode, M. (1993, Apr). Video - Overkill. <em>Sight and Sound</em>, <em>3</em>(4), 68."}
+nearby: [{"id": "upfiperiod_003757", "title": "Video. <em>The Linguini Incident</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003758", "title": "Video. <em>Mission of Justice</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003759", "title": "Video. <em>Night Visions</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003760", "title": "Video. <em>Overkill</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003761", "title": "Video. <em>Over the Hill</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003762", "title": "Video. <em>Poison by</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003763", "title": "Video. <em>Prey of the Chameleon</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003759", "title": "Video. <em>Night Visions</em>."}
+next: {"id": "upfiperiod_003761", "title": "Video. <em>Over the Hill</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Overkill</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 68.", "mla": "Kermode, Mark. “Video. <em>Overkill</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 68.", "apa": "Kermode, M. (1993, Apr). Video. Overkill. <em>Sight and Sound</em>, <em>3</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

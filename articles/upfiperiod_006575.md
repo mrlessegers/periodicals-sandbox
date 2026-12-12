@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Trees Lounge."
-title_html: "Reviews - <em>Trees Lounge</em>."
+title: "Reviews. Trees Lounge."
+title_html: "Reviews. <em>Trees Lounge</em>."
 permalink: "/articles/upfiperiod_006575.html"
 objectid: "upfiperiod_006575"
 article_identifier: "UPFI-TCC-PER-00106.092"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 92
 issue_total: 144
-nearby: [{"id": "upfiperiod_006572", "title": "Reviews - <em>Ridicule</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006573", "title": "Reviews - <em>She's the One</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_006574", "title": "Reviews - <em>The Thing You Do!</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_006575", "title": "Reviews - <em>Trees Lounge</em>.", "pages": "pp. 58-59 (2 p)", "here": true}, {"id": "upfiperiod_006576", "title": "Reviews - <em>Welcome to the Dollhouse</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006577", "title": "Reviews - <em>White Man's Burden</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006578", "title": "Reviews - <em>Your Beating Heart/Un Coeur qui bat</em>.", "pages": "pp. 61-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006574", "title": "Reviews - <em>The Thing You Do!</em>."}
-next: {"id": "upfiperiod_006576", "title": "Reviews - <em>Welcome to the Dollhouse</em>."}
-citations: {"chicago": "Nick James, “Reviews - <em>Trees Lounge</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 58–59.", "mla": "James, Nick. “Reviews - <em>Trees Lounge</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 58–59.", "apa": "James, N. (1997, Feb). Reviews - Trees Lounge. <em>Sight and Sound</em>, <em>7</em>(2), 58–59."}
+nearby: [{"id": "upfiperiod_006572", "title": "Reviews. <em>Ridicule</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006573", "title": "Reviews. <em>She's the One</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_006574", "title": "Reviews. <em>The Thing You Do!</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_006575", "title": "Reviews. <em>Trees Lounge</em>.", "pages": "pp. 58-59 (2 p)", "here": true}, {"id": "upfiperiod_006576", "title": "Reviews. <em>Welcome to the Dollhouse</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006577", "title": "Reviews. <em>White Man's Burden</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006578", "title": "Reviews. <em>Your Beating Heart/Un Coeur qui bat</em>.", "pages": "pp. 61-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006574", "title": "Reviews. <em>The Thing You Do!</em>."}
+next: {"id": "upfiperiod_006576", "title": "Reviews. <em>Welcome to the Dollhouse</em>."}
+citations: {"chicago": "Nick James, “Reviews. <em>Trees Lounge</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 58–59.", "mla": "James, Nick. “Reviews. <em>Trees Lounge</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 58–59.", "apa": "James, N. (1997, Feb). Reviews. Trees Lounge. <em>Sight and Sound</em>, <em>7</em>(2), 58–59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

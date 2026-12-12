@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Zathura a space adventure."
-title_html: "Reviews - Zathura a space adventure."
+title: "Reviews. Zathura a space adventure."
+title_html: "Reviews. Zathura a space adventure."
 permalink: "/articles/upfiperiod_008506.html"
 objectid: "upfiperiod_008506"
 article_identifier: "UPFI-TCC-PER-00124.068"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 68
 issue_total: 109
-nearby: [{"id": "upfiperiod_008503", "title": "Reviews - The weather man.", "pages": "pp. 80, 82 (2 p)", "here": false}, {"id": "upfiperiod_008504", "title": "Reviews - Wild country.", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008505", "title": "Reviews - The world's fastest Indian.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008506", "title": "Reviews - Zathura a space adventure.", "pages": "p. 84 (1 p)", "here": true}, {"id": "upfiperiod_008507", "title": "Reviews - Force of evil.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008508", "title": "Reviews - Baadasssss!", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008509", "title": "Reviews - Body and soul.", "pages": "p. 86 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008505", "title": "Reviews - The world's fastest Indian."}
-next: {"id": "upfiperiod_008507", "title": "Reviews - Force of evil."}
-citations: {"chicago": "Matthew Taylor, “Reviews - Zathura a space adventure,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 84.", "mla": "Taylor, Matthew. “Reviews - Zathura a space adventure.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 84.", "apa": "Taylor, M. (2005, Mar). Reviews - Zathura a space adventure. <em>Sight and Sound</em>, <em>16</em>(3), 84."}
+nearby: [{"id": "upfiperiod_008503", "title": "Reviews. The weather man.", "pages": "pp. 80, 82 (2 p)", "here": false}, {"id": "upfiperiod_008504", "title": "Reviews. Wild country.", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008505", "title": "Reviews. The world's fastest Indian.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_008506", "title": "Reviews. Zathura a space adventure.", "pages": "p. 84 (1 p)", "here": true}, {"id": "upfiperiod_008507", "title": "Reviews. Force of evil.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008508", "title": "Reviews. Baadasssss!", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008509", "title": "Reviews. Body and soul.", "pages": "p. 86 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008505", "title": "Reviews. The world's fastest Indian."}
+next: {"id": "upfiperiod_008507", "title": "Reviews. Force of evil."}
+citations: {"chicago": "Matthew Taylor, “Reviews. Zathura a space adventure,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 84.", "mla": "Taylor, Matthew. “Reviews. Zathura a space adventure.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 84.", "apa": "Taylor, M. (2005, Mar). Reviews. Zathura a space adventure. <em>Sight and Sound</em>, <em>16</em>(3), 84."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

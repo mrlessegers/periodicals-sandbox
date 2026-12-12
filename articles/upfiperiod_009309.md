@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Sound and Vision - Manhatta."
-title_html: "Sound and Vision - Manhatta. "
+title: "Sound and Vision. Manhatta."
+title_html: "Sound and Vision. Manhatta."
 permalink: "/articles/upfiperiod_009309.html"
 objectid: "upfiperiod_009309"
 article_identifier: "UPFI-TCC-PER-00138.006"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 6
 issue_total: 31
-nearby: [{"id": "upfiperiod_009306", "title": "Buenos Aires Journal. ", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_009307", "title": "First Look: Liberty and Homeland.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009308", "title": "Sound and Vision - Demonlover. ", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009309", "title": "Sound and Vision - Manhatta. ", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009310", "title": "Critics Choice.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009311", "title": "Discovery: Diego Lerman.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009312", "title": "Movie of the Moment: Demonlover.", "pages": "pp. 22-25 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_009308", "title": "Sound and Vision - Demonlover. "}
+nearby: [{"id": "upfiperiod_009306", "title": "Buenos Aires Journal. ", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_009307", "title": "First Look: Liberty and Homeland.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009308", "title": "Sound and Vision. Demonlover.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009309", "title": "Sound and Vision. Manhatta.", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009310", "title": "Critics Choice.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009311", "title": "Discovery: Diego Lerman.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009312", "title": "Movie of the Moment: Demonlover.", "pages": "pp. 22-25 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_009308", "title": "Sound and Vision. Demonlover."}
 next: {"id": "upfiperiod_009310", "title": "Critics Choice."}
-citations: {"chicago": "Chris Chang, “Sound and Vision - Manhatta,” <em>Film Comment</em> 39, no. 5 (Sept-Oct 2003): 17.", "mla": "Chang, Chris. “Sound and Vision - Manhatta.” <em>Film Comment</em>, vol. 39, no. 5, Sept-Oct 2003, p. 17.", "apa": "Chang, C. (2003, Sept-Oct). Sound and Vision - Manhatta. <em>Film Comment</em>, <em>39</em>(5), 17."}
+citations: {"chicago": "Chris Chang, “Sound and Vision. Manhatta,” <em>Film Comment</em> 39, no. 5 (Sept-Oct 2003): 17.", "mla": "Chang, Chris. “Sound and Vision. Manhatta.” <em>Film Comment</em>, vol. 39, no. 5, Sept-Oct 2003, p. 17.", "apa": "Chang, C. (2003, Sept-Oct). Sound and Vision. Manhatta. <em>Film Comment</em>, <em>39</em>(5), 17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Gandhi."
-title_html: "DVD Reviews - Gandhi."
+title: "DVD Reviews. Gandhi."
+title_html: "DVD Reviews. Gandhi."
 permalink: "/articles/upfiperiod_002510.html"
 objectid: "upfiperiod_002510"
 article_identifier: "UPFI-TCC-PER-00064.036"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 36
 issue_total: 56
-nearby: [{"id": "upfiperiod_002507", "title": "DVD Reviews - Seduced and Abandonded.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002508", "title": "DVD Reviews - Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_002509", "title": "DVD Reviews - King Lear.", "pages": "pp. 81-80 (2 p)", "here": false}, {"id": "upfiperiod_002510", "title": "DVD Reviews - Gandhi.", "pages": "pp. 82-84 (3 p)", "here": true}, {"id": "upfiperiod_002511", "title": "DVD Reviews - Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_002512", "title": "Staff Recommendations - Animated Soviet Propaganda.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002513", "title": "Staff Recommendations - The Films of Kenneth Anger, Volume One.", "pages": "p. 86 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002509", "title": "DVD Reviews - King Lear."}
-next: {"id": "upfiperiod_002511", "title": "DVD Reviews - Alexander Revisited: The Final Cut."}
-citations: {"chicago": "Udayan Gupta, “DVD Reviews - Gandhi,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 82–84.", "mla": "Gupta, Udayan. “DVD Reviews - Gandhi.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 82–84.", "apa": "Gupta, U. (2007, Summer). DVD Reviews - Gandhi. <em>Cineaste</em>, <em>32</em>(3), 82–84."}
+nearby: [{"id": "upfiperiod_002507", "title": "DVD Reviews. Seduced and Abandonded.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002508", "title": "DVD Reviews. Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_002509", "title": "DVD Reviews. King Lear.", "pages": "pp. 81-80 (2 p)", "here": false}, {"id": "upfiperiod_002510", "title": "DVD Reviews. Gandhi.", "pages": "pp. 82-84 (3 p)", "here": true}, {"id": "upfiperiod_002511", "title": "DVD Reviews. Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_002512", "title": "Staff Recommendations. Animated Soviet Propaganda.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002513", "title": "Staff Recommendations. The Films of Kenneth Anger, Volume One.", "pages": "p. 86 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002509", "title": "DVD Reviews. King Lear."}
+next: {"id": "upfiperiod_002511", "title": "DVD Reviews. Alexander Revisited: The Final Cut."}
+citations: {"chicago": "Udayan Gupta, “DVD Reviews. Gandhi,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 82–84.", "mla": "Gupta, Udayan. “DVD Reviews. Gandhi.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 82–84.", "apa": "Gupta, U. (2007, Summer). DVD Reviews. Gandhi. <em>Cineaste</em>, <em>32</em>(3), 82–84."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

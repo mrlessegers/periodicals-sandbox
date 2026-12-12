@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Miner's Massacre (DEJ)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Miner's Massacre</em> (DEJ)."
+title: "The Video Eye of Dr. Cyclops. Miner's Massacre (DEJ)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Miner's Massacre</em> (DEJ)."
 permalink: "/articles/upfiperiod_014039.html"
 objectid: "upfiperiod_014039"
 article_identifier: "UPFI-TCC-PER-00285.006"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 6
 issue_total: 20
-nearby: [{"id": "upfiperiod_014036", "title": "The Video Eye of Dr. Cyclops - <em>The Shunned House</em> (BRAIN DAMAGE).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014037", "title": "The Video Eye of Dr. Cyclops - <em>Killer Buzz</em> (DEJ).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014038", "title": "The Video Eye of Dr. Cyclops - <em>The Greenskeeper</em> (NEW CONCORDE).", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014039", "title": "The Video Eye of Dr. Cyclops - <em>Miner's Massacre</em> (DEJ).", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_014040", "title": "The Video Eye of Dr. Cyclops - <em>Shark Zone</em> (DEJ).", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014041", "title": "Caution: Visitors", "pages": "pp. 32-35, 82 (5 p)", "here": false}, {"id": "upfiperiod_014042", "title": "Suspended Animation: Cannibal Hangup", "pages": "pp. 36-39 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014038", "title": "The Video Eye of Dr. Cyclops - <em>The Greenskeeper</em> (NEW CONCORDE)."}
-next: {"id": "upfiperiod_014040", "title": "The Video Eye of Dr. Cyclops - <em>Shark Zone</em> (DEJ)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Miner's Massacre</em> (DEJ),” <em>Fangoria</em> no. 228 (Nov 2003): 31.", "mla": "“The Video Eye of Dr. Cyclops - <em>Miner's Massacre</em> (DEJ).” <em>Fangoria</em>, no. 228, Nov 2003, p. 31.", "apa": "(2003, Nov). The Video Eye of Dr. Cyclops - Miner's Massacre (DEJ). <em>Fangoria</em>(228), 31."}
+nearby: [{"id": "upfiperiod_014036", "title": "The Video Eye of Dr. Cyclops. <em>The Shunned House</em> (BRAIN DAMAGE).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014037", "title": "The Video Eye of Dr. Cyclops. <em>Killer Buzz</em> (DEJ).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014038", "title": "The Video Eye of Dr. Cyclops. <em>The Greenskeeper</em> (NEW CONCORDE).", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014039", "title": "The Video Eye of Dr. Cyclops. <em>Miner's Massacre</em> (DEJ).", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_014040", "title": "The Video Eye of Dr. Cyclops. <em>Shark Zone</em> (DEJ).", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014041", "title": "Caution: Visitors", "pages": "pp. 32-35, 82 (5 p)", "here": false}, {"id": "upfiperiod_014042", "title": "Suspended Animation: Cannibal Hangup", "pages": "pp. 36-39 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014038", "title": "The Video Eye of Dr. Cyclops. <em>The Greenskeeper</em> (NEW CONCORDE)."}
+next: {"id": "upfiperiod_014040", "title": "The Video Eye of Dr. Cyclops. <em>Shark Zone</em> (DEJ)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Miner's Massacre</em> (DEJ),” <em>Fangoria</em> no. 228 (Nov 2003): 31.", "mla": "“The Video Eye of Dr. Cyclops. <em>Miner's Massacre</em> (DEJ).” <em>Fangoria</em>, no. 228, Nov 2003, p. 31.", "apa": "(2003, Nov). The Video Eye of Dr. Cyclops. Miner's Massacre (DEJ). <em>Fangoria</em>(228), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

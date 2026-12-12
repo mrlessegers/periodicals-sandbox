@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The thing from another world."
-title_html: "Video - The thing from another world."
+title: "Video. The thing from another world."
+title_html: "Video. The thing from another world."
 permalink: "/articles/upfiperiod_007045.html"
 objectid: "upfiperiod_007045"
 article_identifier: "UPFI-TCC-PER-00110.084"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 84
 issue_total: 90
-nearby: [{"id": "upfiperiod_007042", "title": "Video - Stalag 17.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007043", "title": "Video - The substitute.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007044", "title": "Video - They call me trinity/lo chiamavano trinita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007045", "title": "Video - The thing from another world.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007046", "title": "Video - Through the olive trees/ zir-e darakhtan-e zeyton/ under the olive trees.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007047", "title": "Video - Trinity is still my name/ ... continuavano a chiamarlo trinita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007048", "title": "Video - The trouble with Harry.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007044", "title": "Video - They call me trinity/lo chiamavano trinita."}
-next: {"id": "upfiperiod_007046", "title": "Video - Through the olive trees/ zir-e darakhtan-e zeyton/ under the olive trees."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The thing from another world,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The thing from another world.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - The thing from another world. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
+nearby: [{"id": "upfiperiod_007042", "title": "Video. Stalag 17.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007043", "title": "Video. The substitute.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007044", "title": "Video. They call me trinity/lo chiamavano trinita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007045", "title": "Video. The thing from another world.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007046", "title": "Video. Through the olive trees/ zir-e darakhtan-e zeyton/ under the olive trees.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007047", "title": "Video. Trinity is still my name/ ... continuavano a chiamarlo trinita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007048", "title": "Video. The trouble with Harry.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007044", "title": "Video. They call me trinity/lo chiamavano trinita."}
+next: {"id": "upfiperiod_007046", "title": "Video. Through the olive trees/ zir-e darakhtan-e zeyton/ under the olive trees."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The thing from another world,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The thing from another world.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. The thing from another world. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

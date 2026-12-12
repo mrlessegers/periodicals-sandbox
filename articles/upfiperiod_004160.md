@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Martial Outlaw."
-title_html: "Video - <em>Martial Outlaw</em>."
+title: "Video. Martial Outlaw."
+title_html: "Video. <em>Martial Outlaw</em>."
 permalink: "/articles/upfiperiod_004160.html"
 objectid: "upfiperiod_004160"
 article_identifier: "UPFI-TCC-PER-00085.058"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 58
 issue_total: 104
-nearby: [{"id": "upfiperiod_004157", "title": "Video - <em>Illegal Entry</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004158", "title": "Video - <em>The Last Mafia Marriage</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004159", "title": "Video - <em>Love Potion No. 9</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004160", "title": "Video - <em>Martial Outlaw</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004161", "title": "Video - <em>Rage: King of Fire II</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004162", "title": "Video - <em>Remote Control</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004163", "title": "Video - <em>12:01</em>.", "pages": "pp. 68-69 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004159", "title": "Video - <em>Love Potion No. 9</em>."}
-next: {"id": "upfiperiod_004161", "title": "Video - <em>Rage: King of Fire II</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Martial Outlaw</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Martial Outlaw</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 68.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video - Martial Outlaw. <em>Sight and Sound</em>, <em>4</em>(2), 68."}
+nearby: [{"id": "upfiperiod_004157", "title": "Video. <em>Illegal Entry</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004158", "title": "Video. <em>The Last Mafia Marriage</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004159", "title": "Video. <em>Love Potion No. 9</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004160", "title": "Video. <em>Martial Outlaw</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004161", "title": "Video. <em>Rage: King of Fire II</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004162", "title": "Video. <em>Remote Control</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004163", "title": "Video. <em>12:01</em>.", "pages": "pp. 68-69 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004159", "title": "Video. <em>Love Potion No. 9</em>."}
+next: {"id": "upfiperiod_004161", "title": "Video. <em>Rage: King of Fire II</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Martial Outlaw</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Martial Outlaw</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 68.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video. Martial Outlaw. <em>Sight and Sound</em>, <em>4</em>(2), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

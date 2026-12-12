@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Retail - Ladybird Ladybird."
-title_html: "Retail - <em>Ladybird Ladybird</em>."
+title: "Retail. Ladybird Ladybird."
+title_html: "Retail. <em>Ladybird Ladybird</em>."
 permalink: "/articles/upfiperiod_006199.html"
 objectid: "upfiperiod_006199"
 article_identifier: "UPFI-TCC-PER-00103.074"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 74
 issue_total: 103
-nearby: [{"id": "upfiperiod_006196", "title": "Retail - <em>I.Q.</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006197", "title": "Retail - <em>Key Lagro</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006198", "title": "Retail - <em>Killing Zoe</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006199", "title": "Retail - <em>Ladybird Ladybird</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006200", "title": "Retail - <em>Leon</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006201", "title": "Retail - <em>Love Affair</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006202", "title": "Retail - <em>The Maltese Falcon</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006198", "title": "Retail - <em>Killing Zoe</em>."}
-next: {"id": "upfiperiod_006200", "title": "Retail - <em>Leon</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail - <em>Ladybird Ladybird</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail - <em>Ladybird Ladybird</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 60.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail - Ladybird Ladybird. <em>Sight and Sound</em>, <em>6</em>(3), 60."}
+nearby: [{"id": "upfiperiod_006196", "title": "Retail. <em>I.Q.</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006197", "title": "Retail. <em>Key Lagro</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006198", "title": "Retail. <em>Killing Zoe</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006199", "title": "Retail. <em>Ladybird Ladybird</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006200", "title": "Retail. <em>Leon</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006201", "title": "Retail. <em>Love Affair</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006202", "title": "Retail. <em>The Maltese Falcon</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006198", "title": "Retail. <em>Killing Zoe</em>."}
+next: {"id": "upfiperiod_006200", "title": "Retail. <em>Leon</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail. <em>Ladybird Ladybird</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail. <em>Ladybird Ladybird</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 60.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail. Ladybird Ladybird. <em>Sight and Sound</em>, <em>6</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

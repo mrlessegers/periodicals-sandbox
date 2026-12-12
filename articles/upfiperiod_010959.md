@@ -26,8 +26,8 @@ issue_year: "2016"
 link_external: ""
 position: 108
 issue_total: 132
-nearby: [{"id": "upfiperiod_010956", "title": "Short takes - Southbound.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010957", "title": "Short takes - The treasure.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010958", "title": "Short takes - Where to invade next.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010959", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010960", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010961", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010962", "title": "Top 20 blu-ray.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010958", "title": "Short takes - Where to invade next."}
+nearby: [{"id": "upfiperiod_010956", "title": "Short takes. Southbound.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010957", "title": "Short takes. The treasure.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010958", "title": "Short takes. Where to invade next.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010959", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010960", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010961", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010962", "title": "Top 20 blu-ray.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010958", "title": "Short takes. Where to invade next."}
 next: {"id": "upfiperiod_010960", "title": "Recommended."}
 citations: {"chicago": "“Top 10,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 74.", "mla": "“Top 10.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 74.", "apa": "(2016, Jan-Feb). Top 10. <em>Film Comment</em>, <em>52</em>(1), 74."}
 location: "Teddy Co Periodical Collection Section"

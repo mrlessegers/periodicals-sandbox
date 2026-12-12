@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Deep Down."
-title_html: "Video - <em>Deep Down</em>."
+title: "Video. Deep Down."
+title_html: "Video. <em>Deep Down</em>."
 permalink: "/articles/upfiperiod_004387.html"
 objectid: "upfiperiod_004387"
 article_identifier: "UPFI-TCC-PER-00087.063"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 63
 issue_total: 121
-nearby: [{"id": "upfiperiod_004384", "title": "Video - <em>The Wedding Banquet (Xiyan)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004385", "title": "Video - <em>Back in Action</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004386", "title": "Video - <em>Bounty Tracker</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004387", "title": "Video - <em>Deep Down</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004388", "title": "Video - <em>Double Suspicion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004389", "title": "Video - <em>The Mommy Market</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004390", "title": "Video - <em>Save Me</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004386", "title": "Video - <em>Bounty Tracker</em>."}
-next: {"id": "upfiperiod_004388", "title": "Video - <em>Double Suspicion</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Deep Down</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Deep Down</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Deep Down. <em>Sight and Sound</em>, <em>4</em>(4), 60."}
+nearby: [{"id": "upfiperiod_004384", "title": "Video. <em>The Wedding Banquet (Xiyan)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004385", "title": "Video. <em>Back in Action</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004386", "title": "Video. <em>Bounty Tracker</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004387", "title": "Video. <em>Deep Down</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004388", "title": "Video. <em>Double Suspicion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004389", "title": "Video. <em>The Mommy Market</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004390", "title": "Video. <em>Save Me</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004386", "title": "Video. <em>Bounty Tracker</em>."}
+next: {"id": "upfiperiod_004388", "title": "Video. <em>Double Suspicion</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Deep Down</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Deep Down</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Deep Down. <em>Sight and Sound</em>, <em>4</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

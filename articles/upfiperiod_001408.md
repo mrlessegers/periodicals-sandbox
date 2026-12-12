@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserblast - The Wonder of Stop-Motion on Cav&DVD."
-title_html: "Laserblast - The Wonder of Stop-Motion on Cav&DVD."
+title: "Laserblast. The Wonder of Stop-Motion on Cav&DVD."
+title_html: "Laserblast. The Wonder of Stop-Motion on Cav&DVD."
 permalink: "/articles/upfiperiod_001408.html"
 objectid: "upfiperiod_001408"
 article_identifier: "UPFI-TCC-PER-00031.047"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 47
 issue_total: 68
-nearby: [{"id": "upfiperiod_001405", "title": "Creating Animagic.", "pages": "pp. 102-105 (4 p)", "here": false}, {"id": "upfiperiod_001406", "title": "Toho Stop-Motion.", "pages": "pp. 106-107, 125 (3 p)", "here": false}, {"id": "upfiperiod_001407", "title": "Restoration - Rediscovering the Lost World.", "pages": "pp. 108-109 (2 p)", "here": false}, {"id": "upfiperiod_001408", "title": "Laserblast - The Wonder of Stop-Motion on Cav&DVD.", "pages": "pp. 110-111 (2 p)", "here": true}, {"id": "upfiperiod_001409", "title": "Animation auteur Mark Osborne gets MORE stop-motion on the IMAX screen.", "pages": "p. 112 (1 p)", "here": false}, {"id": "upfiperiod_001410", "title": "<em>More</em>.", "pages": "p. 113 (1 p)", "here": false}, {"id": "upfiperiod_001411", "title": "Cinema - Over the Rainbow.", "pages": "p. 113 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001405", "title": "Creating Animagic.", "pages": "pp. 102-105 (4 p)", "here": false}, {"id": "upfiperiod_001406", "title": "Toho Stop-Motion.", "pages": "pp. 106-107, 125 (3 p)", "here": false}, {"id": "upfiperiod_001407", "title": "Restoration - Rediscovering the Lost World.", "pages": "pp. 108-109 (2 p)", "here": false}, {"id": "upfiperiod_001408", "title": "Laserblast. The Wonder of Stop-Motion on Cav&DVD.", "pages": "pp. 110-111 (2 p)", "here": true}, {"id": "upfiperiod_001409", "title": "Animation auteur Mark Osborne gets MORE stop-motion on the IMAX screen.", "pages": "p. 112 (1 p)", "here": false}, {"id": "upfiperiod_001410", "title": "<em>More</em>.", "pages": "p. 113 (1 p)", "here": false}, {"id": "upfiperiod_001411", "title": "Cinema. Over the Rainbow.", "pages": "p. 113 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001407", "title": "Restoration - Rediscovering the Lost World."}
 next: {"id": "upfiperiod_001409", "title": "Animation auteur Mark Osborne gets MORE stop-motion on the IMAX screen."}
-citations: {"chicago": "Dennis K. Fisher, “Laserblast - The Wonder of Stop-Motion on Cav&DVD,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 110–111.", "mla": "Fisher, Dennis K.. “Laserblast - The Wonder of Stop-Motion on Cav&DVD.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, pp. 110–111.", "apa": "Fisher, D. K. (1999, Feb). Laserblast - The Wonder of Stop-Motion on Cav&DVD. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 110–111."}
+citations: {"chicago": "Dennis K. Fisher, “Laserblast. The Wonder of Stop-Motion on Cav&DVD,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 110–111.", "mla": "Fisher, Dennis K.. “Laserblast. The Wonder of Stop-Motion on Cav&DVD.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, pp. 110–111.", "apa": "Fisher, D. K. (1999, Feb). Laserblast. The Wonder of Stop-Motion on Cav&DVD. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 110–111."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

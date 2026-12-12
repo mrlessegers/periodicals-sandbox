@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Heavenly Creatures."
-title_html: "Video - <em>Heavenly Creatures</em>."
+title: "Video. Heavenly Creatures."
+title_html: "Video. <em>Heavenly Creatures</em>."
 permalink: "/articles/upfiperiod_005820.html"
 objectid: "upfiperiod_005820"
 article_identifier: "UPFI-TCC-PER-00100.040"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 40
 issue_total: 94
-nearby: [{"id": "upfiperiod_005817", "title": "Reviews - <em>La Separation</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005818", "title": "Reviews - <em>Species</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_005819", "title": "Reviews - <em>The Wild Bunch</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005820", "title": "Video - <em>Heavenly Creatures</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_005821", "title": "Video - <em>The Puppet Masters</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005822", "title": "Video - <em>Blue Sky</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005823", "title": "Video - <em>Hue and Cry</em>.", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005819", "title": "Reviews - <em>The Wild Bunch</em>."}
-next: {"id": "upfiperiod_005821", "title": "Video - <em>The Puppet Masters</em>."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>Heavenly Creatures</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 64.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>Heavenly Creatures</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 64.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - Heavenly Creatures. <em>Sight and Sound</em>, <em>5</em>(10), 64."}
+nearby: [{"id": "upfiperiod_005817", "title": "Reviews. <em>La Separation</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005818", "title": "Reviews. <em>Species</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_005819", "title": "Reviews. <em>The Wild Bunch</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005820", "title": "Video. <em>Heavenly Creatures</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_005821", "title": "Video. <em>The Puppet Masters</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005822", "title": "Video. <em>Blue Sky</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005823", "title": "Video. <em>Hue and Cry</em>.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005819", "title": "Reviews. <em>The Wild Bunch</em>."}
+next: {"id": "upfiperiod_005821", "title": "Video. <em>The Puppet Masters</em>."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>Heavenly Creatures</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 64.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>Heavenly Creatures</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 64.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. Heavenly Creatures. <em>Sight and Sound</em>, <em>5</em>(10), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

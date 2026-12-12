@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fled."
-title_html: "Video - Fled."
+title: "Video. Fled."
+title_html: "Video. Fled."
 permalink: "/articles/upfiperiod_007795.html"
 objectid: "upfiperiod_007795"
 article_identifier: "UPFI-TCC-PER-00117.111"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 111
 issue_total: 129
-nearby: [{"id": "upfiperiod_007792", "title": "Video - The birdman of Alcatraz.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007793", "title": "Video - Drifiting clouds/ kauas pilvet karkaavat/ au loin s'en vont les nuages.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007794", "title": "Video - The fastest gun alive.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007795", "title": "Video - Fled.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007796", "title": "Video - A generation (pokolenie).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007797", "title": "Video - Goodbye, Mr. Chips.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007798", "title": "Video - It's a wonderful life.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007794", "title": "Video - The fastest gun alive."}
-next: {"id": "upfiperiod_007796", "title": "Video - A generation (pokolenie)."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Fled,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Fled.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Fled. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
+nearby: [{"id": "upfiperiod_007792", "title": "Video. The birdman of Alcatraz.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007793", "title": "Video. Drifiting clouds/ kauas pilvet karkaavat/ au loin s'en vont les nuages.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007794", "title": "Video. The fastest gun alive.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007795", "title": "Video. Fled.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007796", "title": "Video. A generation (pokolenie).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007797", "title": "Video. Goodbye, Mr. Chips.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007798", "title": "Video. It's a wonderful life.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007794", "title": "Video. The fastest gun alive."}
+next: {"id": "upfiperiod_007796", "title": "Video. A generation (pokolenie)."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Fled,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Fled.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Fled. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

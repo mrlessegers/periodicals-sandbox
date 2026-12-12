@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Paper."
-title_html: "Video - The Paper."
+title: "Video. The Paper."
+title_html: "Video. The Paper."
 permalink: "/articles/upfiperiod_005504.html"
 objectid: "upfiperiod_005504"
 article_identifier: "UPFI-TCC-PER-00097.079"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 79
 issue_total: 96
-nearby: [{"id": "upfiperiod_005501", "title": "Video - A Matter of Life and Death.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005502", "title": "Video - The Paul Newman Collection: Cool Hand Luke/The Drowning Pool/Harper/The Young Philadelphians.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005503", "title": "Video - Night of the Living Dead/Return of the Living Dead.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005504", "title": "Video - The Paper.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005505", "title": "Video - Payroll.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005506", "title": "Video - Pinocchio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005507", "title": "Video - Scenes from a Marriage.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005503", "title": "Video - Night of the Living Dead/Return of the Living Dead."}
-next: {"id": "upfiperiod_005505", "title": "Video - Payroll."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Paper,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Paper.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - The Paper. <em>Sight and Sound</em>, <em>5</em>(7), 62."}
+nearby: [{"id": "upfiperiod_005501", "title": "Video. A Matter of Life and Death.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005502", "title": "Video. The Paul Newman Collection: Cool Hand Luke/The Drowning Pool/Harper/The Young Philadelphians.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005503", "title": "Video. Night of the Living Dead/Return of the Living Dead.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005504", "title": "Video. The Paper.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005505", "title": "Video. Payroll.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005506", "title": "Video. Pinocchio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005507", "title": "Video. Scenes from a Marriage.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005503", "title": "Video. Night of the Living Dead/Return of the Living Dead."}
+next: {"id": "upfiperiod_005505", "title": "Video. Payroll."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Paper,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Paper.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. The Paper. <em>Sight and Sound</em>, <em>5</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

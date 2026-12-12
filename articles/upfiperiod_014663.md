@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Beneath the 12-mile reef."
-title_html: "Software reviews - Beneath the 12-mile reef."
+title: "Software reviews. Beneath the 12-mile reef."
+title_html: "Software reviews. Beneath the 12-mile reef."
 permalink: "/articles/upfiperiod_014663.html"
 objectid: "upfiperiod_014663"
 article_identifier: "UPFI-TCC-PER-00176.036"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 36
 issue_total: 41
-nearby: [{"id": "upfiperiod_014660", "title": "Software reviews - The night of the hunter.", "pages": "pp. 132-134 (3 p)", "here": false}, {"id": "upfiperiod_014661", "title": "Software reviews - Polyester.", "pages": "pp. 134-136 (3 p)", "here": false}, {"id": "upfiperiod_014662", "title": "Software reviews - True romance.", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014663", "title": "Software reviews - Beneath the 12-mile reef.", "pages": "p. 138 (1 p)", "here": true}, {"id": "upfiperiod_014664", "title": "Software reviews - The science fiction collection.", "pages": "pp. 138-142 (5 p)", "here": false}, {"id": "upfiperiod_014665", "title": "Software reviews - Phantom of the rue morgue.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014666", "title": "Software reviews - Mickey mouse: the black and white years.", "pages": "p. 144 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014662", "title": "Software reviews - True romance."}
-next: {"id": "upfiperiod_014664", "title": "Software reviews - The science fiction collection."}
-citations: {"chicago": "Steven Y. Mori, “Software reviews - Beneath the 12-mile reef,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 138.", "mla": "Mori, Steven Y.. “Software reviews - Beneath the 12-mile reef.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, p. 138.", "apa": "Mori, S. Y. (1994, Spring). Software reviews - Beneath the 12-mile reef. <em>The Perfect Vision</em>, <em>6</em>(21), 138."}
+nearby: [{"id": "upfiperiod_014660", "title": "Software reviews. The night of the hunter.", "pages": "pp. 132-134 (3 p)", "here": false}, {"id": "upfiperiod_014661", "title": "Software reviews. Polyester.", "pages": "pp. 134-136 (3 p)", "here": false}, {"id": "upfiperiod_014662", "title": "Software reviews. True romance.", "pages": "p. 136 (1 p)", "here": false}, {"id": "upfiperiod_014663", "title": "Software reviews. Beneath the 12-mile reef.", "pages": "p. 138 (1 p)", "here": true}, {"id": "upfiperiod_014664", "title": "Software reviews. The science fiction collection.", "pages": "pp. 138-142 (5 p)", "here": false}, {"id": "upfiperiod_014665", "title": "Software reviews. Phantom of the rue morgue.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014666", "title": "Software reviews. Mickey mouse: the black and white years.", "pages": "p. 144 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014662", "title": "Software reviews. True romance."}
+next: {"id": "upfiperiod_014664", "title": "Software reviews. The science fiction collection."}
+citations: {"chicago": "Steven Y. Mori, “Software reviews. Beneath the 12-mile reef,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 138.", "mla": "Mori, Steven Y.. “Software reviews. Beneath the 12-mile reef.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, p. 138.", "apa": "Mori, S. Y. (1994, Spring). Software reviews. Beneath the 12-mile reef. <em>The Perfect Vision</em>, <em>6</em>(21), 138."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

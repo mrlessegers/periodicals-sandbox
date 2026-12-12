@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Clearcut."
-title_html: "Video - <em>Clearcut</em>."
+title: "Video. Clearcut."
+title_html: "Video. <em>Clearcut</em>."
 permalink: "/articles/upfiperiod_003063.html"
 objectid: "upfiperiod_003063"
 article_identifier: "UPFI-TCC-PER-00077.065"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 65
 issue_total: 151
-nearby: [{"id": "upfiperiod_003060", "title": "Video - <em>Split Second</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003061", "title": "Video - <em>And You Thought Your Parents Were Weird!</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003062", "title": "Video - <em>Brother Future</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003063", "title": "Video - <em>Clearcut</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003064", "title": "Video - <em>Dance with Death</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003065", "title": "Video - <em>Demonic Toys</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003066", "title": "Video - <em>Dollman</em>.", "pages": "pp. 66-67 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003062", "title": "Video - <em>Brother Future</em>."}
-next: {"id": "upfiperiod_003064", "title": "Video - <em>Dance with Death</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Clearcut</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 66.", "mla": "Kermode, Mark. “Video - <em>Clearcut</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 66.", "apa": "Kermode, M. (1992, Aug). Video - Clearcut. <em>Sight and Sound</em>, <em>2</em>(4), 66."}
+nearby: [{"id": "upfiperiod_003060", "title": "Video. <em>Split Second</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003061", "title": "Video. <em>And You Thought Your Parents Were Weird!</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003062", "title": "Video. <em>Brother Future</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003063", "title": "Video. <em>Clearcut</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003064", "title": "Video. <em>Dance with Death</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003065", "title": "Video. <em>Demonic Toys</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003066", "title": "Video. <em>Dollman</em>.", "pages": "pp. 66-67 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003062", "title": "Video. <em>Brother Future</em>."}
+next: {"id": "upfiperiod_003064", "title": "Video. <em>Dance with Death</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Clearcut</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 66.", "mla": "Kermode, Mark. “Video. <em>Clearcut</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 66.", "apa": "Kermode, M. (1992, Aug). Video. Clearcut. <em>Sight and Sound</em>, <em>2</em>(4), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

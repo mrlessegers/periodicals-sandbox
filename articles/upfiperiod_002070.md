@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Istanbul."
-title_html: "Festivals - Istanbul."
+title: "Festivals. Istanbul."
+title_html: "Festivals. Istanbul."
 permalink: "/articles/upfiperiod_002070.html"
 objectid: "upfiperiod_002070"
 article_identifier: "UPFI-TCC-PER-00049.024"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 24
 issue_total: 30
-nearby: [{"id": "upfiperiod_002067", "title": "Festivals - Fajr.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002068", "title": "Festivals - Fribourg.", "pages": "pp. 54-56 (2 p)", "here": false}, {"id": "upfiperiod_002069", "title": "Festivals - Hong Kong.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002070", "title": "Festivals - Istanbul.", "pages": "pp. 58-59 (2 p)", "here": true}, {"id": "upfiperiod_002071", "title": "Festivals - MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals - Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals - Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002069", "title": "Festivals - Hong Kong."}
-next: {"id": "upfiperiod_002071", "title": "Festivals - MIFF."}
-citations: {"chicago": "Indu Shrikent, “Festivals - Istanbul,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 58–59.", "mla": "Shrikent, Indu. “Festivals - Istanbul.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 58–59.", "apa": "Shrikent, I. (1998). Festivals - Istanbul. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 58–59."}
+nearby: [{"id": "upfiperiod_002067", "title": "Festivals. Fajr.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002068", "title": "Festivals. Fribourg.", "pages": "pp. 54-56 (2 p)", "here": false}, {"id": "upfiperiod_002069", "title": "Festivals. Hong Kong.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002070", "title": "Festivals. Istanbul.", "pages": "pp. 58-59 (2 p)", "here": true}, {"id": "upfiperiod_002071", "title": "Festivals. MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals. Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals. Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002069", "title": "Festivals. Hong Kong."}
+next: {"id": "upfiperiod_002071", "title": "Festivals. MIFF."}
+citations: {"chicago": "Indu Shrikent, “Festivals. Istanbul,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 58–59.", "mla": "Shrikent, Indu. “Festivals. Istanbul.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 58–59.", "apa": "Shrikent, I. (1998). Festivals. Istanbul. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 58–59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

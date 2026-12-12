@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Gilda."
-title_html: "Reviews - Gilda."
+title: "Reviews. Gilda."
+title_html: "Reviews. Gilda."
 permalink: "/articles/upfiperiod_009013.html"
 objectid: "upfiperiod_009013"
 article_identifier: "UPFI-TCC-PER-00129.081"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 81
 issue_total: 95
-nearby: [{"id": "upfiperiod_009010", "title": "Reviews - Absolute beginnings.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009011", "title": "Reviews - The chase.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009012", "title": "Reviews - Dead pigeon on Beethoven street.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009013", "title": "Reviews - Gilda.", "pages": "pp. 98 & 101 (2 p)", "here": true}, {"id": "upfiperiod_009014", "title": "Reviews - The Oppenheimer project: Joshua Oppenheimer early works: a collection of 12 films.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009015", "title": "Reviews - Tales of mystery and imagination: Mysterious object at noon.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009016", "title": "Reviews - Here comes Mr. Jordan.", "pages": "p. 101 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009012", "title": "Reviews - Dead pigeon on Beethoven street."}
-next: {"id": "upfiperiod_009014", "title": "Reviews - The Oppenheimer project: Joshua Oppenheimer early works: a collection of 12 films."}
-citations: {"chicago": "Kate Stables, “Reviews - Gilda,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 98 & 101.", "mla": "Stables, Kate. “Reviews - Gilda.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 98 & 101.", "apa": "Stables, K. (2016, Aug). Reviews - Gilda. <em>Sight and Sound</em>, <em>26</em>(8), 98 & 101."}
+nearby: [{"id": "upfiperiod_009010", "title": "Reviews. Absolute beginnings.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009011", "title": "Reviews. The chase.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009012", "title": "Reviews. Dead pigeon on Beethoven street.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_009013", "title": "Reviews. Gilda.", "pages": "pp. 98 & 101 (2 p)", "here": true}, {"id": "upfiperiod_009014", "title": "Reviews. The Oppenheimer project: Joshua Oppenheimer early works: a collection of 12 films.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009015", "title": "Reviews. Tales of mystery and imagination: Mysterious object at noon.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009016", "title": "Reviews. Here comes Mr. Jordan.", "pages": "p. 101 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009012", "title": "Reviews. Dead pigeon on Beethoven street."}
+next: {"id": "upfiperiod_009014", "title": "Reviews. The Oppenheimer project: Joshua Oppenheimer early works: a collection of 12 films."}
+citations: {"chicago": "Kate Stables, “Reviews. Gilda,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 98 & 101.", "mla": "Stables, Kate. “Reviews. Gilda.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 98 & 101.", "apa": "Stables, K. (2016, Aug). Reviews. Gilda. <em>Sight and Sound</em>, <em>26</em>(8), 98 & 101."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

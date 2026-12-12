@@ -26,8 +26,8 @@ issue_year: "2001"
 link_external: ""
 position: 27
 issue_total: 34
-nearby: [{"id": "upfiperiod_002170", "title": "Festivals - Montreal.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002171", "title": "Festivals - Moscow.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_002172", "title": "Festivals - Singapore.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002173", "title": "Awards.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_002174", "title": "Forthcoming Festivals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_002175", "title": "Far East Films at Udine.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002176", "title": "International Istanbul Film Festival.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002172", "title": "Festivals - Singapore."}
+nearby: [{"id": "upfiperiod_002170", "title": "Festivals. Montreal.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002171", "title": "Festivals. Moscow.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_002172", "title": "Festivals. Singapore.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002173", "title": "Awards.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_002174", "title": "Forthcoming Festivals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_002175", "title": "Far East Films at Udine.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002176", "title": "International Istanbul Film Festival.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002172", "title": "Festivals. Singapore."}
 next: {"id": "upfiperiod_002174", "title": "Forthcoming Festivals."}
 citations: {"chicago": "No byline., “Awards,” <em>Cinemaya: The Asian Film Quarterly</em> 53, no. 1 (Autumn 2001): 59.", "mla": "No byline.. “Awards.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 53, no. 1, Autumn 2001, p. 59.", "apa": "No byline. (2001, Autumn). Awards. <em>Cinemaya: The Asian Film Quarterly</em>, <em>53</em>(1), 59."}
 location: "Teddy Co Periodical Collection Section"

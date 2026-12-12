@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Geronimo: An American Legend."
-title_html: "Video - Geronimo: An American Legend."
+title: "Video. Geronimo: An American Legend."
+title_html: "Video. Geronimo: An American Legend."
 permalink: "/articles/upfiperiod_005372.html"
 objectid: "upfiperiod_005372"
 article_identifier: "UPFI-TCC-PER-00096.056"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 56
 issue_total: 108
-nearby: [{"id": "upfiperiod_005369", "title": "Video - Beverly Hills Cop III.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005370", "title": "Video - Brainscan.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005371", "title": "Video - Getting Even with Dad.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005372", "title": "Video - Geronimo: An American Legend.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005373", "title": "Video - The Innocent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005374", "title": "Video - Love and Human Remains.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005375", "title": "Video - Mr Jones.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005371", "title": "Video - Getting Even with Dad."}
-next: {"id": "upfiperiod_005373", "title": "Video - The Innocent."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Geronimo: An American Legend,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Geronimo: An American Legend.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Geronimo: An American Legend. <em>Sight and Sound</em>, <em>5</em>(3), 60."}
+nearby: [{"id": "upfiperiod_005369", "title": "Video. Beverly Hills Cop III.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005370", "title": "Video. Brainscan.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005371", "title": "Video. Getting Even with Dad.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005372", "title": "Video. Geronimo: An American Legend.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005373", "title": "Video. The Innocent.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005374", "title": "Video. Love and Human Remains.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005375", "title": "Video. Mr Jones.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005371", "title": "Video. Getting Even with Dad."}
+next: {"id": "upfiperiod_005373", "title": "Video. The Innocent."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Geronimo: An American Legend,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Geronimo: An American Legend.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Geronimo: An American Legend. <em>Sight and Sound</em>, <em>5</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

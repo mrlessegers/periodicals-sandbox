@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Def jam's how to be a player."
-title_html: "Reviews - Def jam's how to be a player."
+title: "Reviews. Def jam's how to be a player."
+title_html: "Reviews. Def jam's how to be a player."
 permalink: "/articles/upfiperiod_007611.html"
 objectid: "upfiperiod_007611"
 article_identifier: "UPFI-TCC-PER-00116.024"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 24
 issue_total: 96
-nearby: [{"id": "upfiperiod_007608", "title": "Drama not crisis.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007609", "title": "Reviews - To live and die in L.A. - The end of violence.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_007610", "title": "Reviews - Boggie nights..", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007611", "title": "Reviews - Def jam's how to be a player.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_007612", "title": "Reviews - The devil's advocate.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007613", "title": "Reviews - Devil's island/djoflaeyjan.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007614", "title": "Reviews - Frisk.", "pages": "pp. 40-41 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007610", "title": "Reviews - Boggie nights.."}
-next: {"id": "upfiperiod_007612", "title": "Reviews - The devil's advocate."}
-citations: {"chicago": "Andrew O'hehir, “Reviews - Def jam's how to be a player,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 37.", "mla": "O'hehir, Andrew. “Reviews - Def jam's how to be a player.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 37.", "apa": "O'hehir, A. (1998, Jan). Reviews - Def jam's how to be a player. <em>Sight and Sound</em>, <em>8</em>(1), 37."}
+nearby: [{"id": "upfiperiod_007608", "title": "Drama not crisis.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007609", "title": "Reviews. To live and die in L.A. - The end of violence.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_007610", "title": "Reviews. Boggie nights..", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007611", "title": "Reviews. Def jam's how to be a player.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_007612", "title": "Reviews. The devil's advocate.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007613", "title": "Reviews. Devil's island/djoflaeyjan.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007614", "title": "Reviews. Frisk.", "pages": "pp. 40-41 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007610", "title": "Reviews. Boggie nights.."}
+next: {"id": "upfiperiod_007612", "title": "Reviews. The devil's advocate."}
+citations: {"chicago": "Andrew O'hehir, “Reviews. Def jam's how to be a player,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 37.", "mla": "O'hehir, Andrew. “Reviews. Def jam's how to be a player.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 37.", "apa": "O'hehir, A. (1998, Jan). Reviews. Def jam's how to be a player. <em>Sight and Sound</em>, <em>8</em>(1), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1999"
 link_external: ""
 position: 1
 issue_total: 20
-nearby: [{"id": "upfiperiod_013597", "title": "Mayhem in New York", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_013598", "title": "The Video Eye of Dr. Cyclops - <em>The Clown at Midnight</em> (ARTISAN).", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_013599", "title": "The Video Eye of Dr. Cyclops - <em>Subspecies 4: Bloodstorm</em> (FULL MOON).", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_013600", "title": "The Video Eye of Dr. Cyclops - <em>The Catcher</em> (SPECTRUM).", "pages": "pp. 14-15 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013597", "title": "Mayhem in New York", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_013598", "title": "The Video Eye of Dr. Cyclops. <em>The Clown at Midnight</em> (ARTISAN).", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_013599", "title": "The Video Eye of Dr. Cyclops. <em>Subspecies 4: Bloodstorm</em> (FULL MOON).", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_013600", "title": "The Video Eye of Dr. Cyclops. <em>The Catcher</em> (SPECTRUM).", "pages": "pp. 14-15 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_013598", "title": "The Video Eye of Dr. Cyclops - <em>The Clown at Midnight</em> (ARTISAN)."}
+next: {"id": "upfiperiod_013598", "title": "The Video Eye of Dr. Cyclops. <em>The Clown at Midnight</em> (ARTISAN)."}
 citations: {"chicago": "Keith Bearden, “Mayhem in New York,” <em>Fangoria</em> no. 183 (June 1999): 12–13.", "mla": "Bearden, Keith. “Mayhem in New York.” <em>Fangoria</em>, no. 183, June 1999, pp. 12–13.", "apa": "Bearden, K. (1999, June). Mayhem in New York. <em>Fangoria</em>(183), 12–13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

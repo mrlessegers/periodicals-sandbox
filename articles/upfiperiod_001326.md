@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 3
 issue_total: 37
-nearby: [{"id": "upfiperiod_001324", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_001325", "title": "<em>Psycho</em> - Desecrating a Masterpiece?", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001326", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001327", "title": "Hollywood Gothic - Before Dusk Till Dawn.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001328", "title": "Hollywood Gothic - \"Beowulf\" to the Max.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001329", "title": "A New Millennium.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001324", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_001325", "title": "<em>Psycho</em> - Desecrating a Masterpiece?", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001326", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001327", "title": "Hollywood Gothic. Before Dusk Till Dawn.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001328", "title": "Hollywood Gothic. \"Beowulf\" to the Max.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001329", "title": "A New Millennium.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001325", "title": "<em>Psycho</em> - Desecrating a Masterpiece?"}
-next: {"id": "upfiperiod_001327", "title": "Hollywood Gothic - Before Dusk Till Dawn."}
+next: {"id": "upfiperiod_001327", "title": "Hollywood Gothic. Before Dusk Till Dawn."}
 citations: {"chicago": "Jay Stevenson, “Release Schedule,” <em>Cinefantastique</em> 30, no. 11 (Dec 1998): 4.", "mla": "Stevenson, Jay. “Release Schedule.” <em>Cinefantastique</em>, vol. 30, no. 11, Dec 1998, p. 4.", "apa": "Stevenson, J. (1998, Dec). Release Schedule. <em>Cinefantastique</em>, <em>30</em>(11), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

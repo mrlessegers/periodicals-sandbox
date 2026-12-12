@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Jump the Gun."
-title_html: "Reviews - Jump the Gun."
+title: "Reviews. Jump the Gun."
+title_html: "Reviews. Jump the Gun."
 permalink: "/articles/upfiperiod_007202.html"
 objectid: "upfiperiod_007202"
 article_identifier: "UPFI-TCC-PER-00112.024"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 24
 issue_total: 90
-nearby: [{"id": "upfiperiod_007199", "title": "Reviews - Gallivant.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007200", "title": "Reviews - Head above water.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007201", "title": "Reviews - House of America.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007202", "title": "Reviews - Jump the Gun.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_007203", "title": "Reviews - The leading man.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007204", "title": "Reviews - Lost highway.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007205", "title": "Reviews - Love! valour! compassion!", "pages": "p. 49 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007201", "title": "Reviews - House of America."}
-next: {"id": "upfiperiod_007203", "title": "Reviews - The leading man."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - Jump the Gun,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 46–47.", "mla": "Macnab, Geoffrey. “Reviews - Jump the Gun.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 46–47.", "apa": "Macnab, G. (1997, Sept). Reviews - Jump the Gun. <em>Sight and Sound</em>, <em>7</em>(9), 46–47."}
+nearby: [{"id": "upfiperiod_007199", "title": "Reviews. Gallivant.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007200", "title": "Reviews. Head above water.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007201", "title": "Reviews. House of America.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007202", "title": "Reviews. Jump the Gun.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_007203", "title": "Reviews. The leading man.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007204", "title": "Reviews. Lost highway.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007205", "title": "Reviews. Love! valour! compassion!", "pages": "p. 49 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007201", "title": "Reviews. House of America."}
+next: {"id": "upfiperiod_007203", "title": "Reviews. The leading man."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. Jump the Gun,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 46–47.", "mla": "Macnab, Geoffrey. “Reviews. Jump the Gun.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 46–47.", "apa": "Macnab, G. (1997, Sept). Reviews. Jump the Gun. <em>Sight and Sound</em>, <em>7</em>(9), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

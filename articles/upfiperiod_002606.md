@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Prospects for Political Cinema Today - Oliver Assayas."
-title_html: "The Prospects for Political Cinema Today - Oliver Assayas."
+title: "The Prospects for Political Cinema Today. Oliver Assayas."
+title_html: "The Prospects for Political Cinema Today. Oliver Assayas."
 permalink: "/articles/upfiperiod_002606.html"
 objectid: "upfiperiod_002606"
 article_identifier: "UPFI-TCC-PER-00067.004"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 4
 issue_total: 50
-nearby: [{"id": "upfiperiod_002603", "title": "Editorial - The Prospects for Political Cinema Today.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_002604", "title": "The Prospects for Political Cinema Today: A Critical Symposium featuring commentary by Gianni Amelio, Olivier Assayas, Costa-Gavras, John Gianvito, Amos Gitai, Robert Greenwald, Rajko Grlic, Robert Guédeguian, John Hughes, Pere Portabella, Sally Potter, Kelly Reichardt, John Sayles, and Travis Wilkerson.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_002605", "title": "The Prospects for Political Cinema Today - Gianni Amelio.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_002606", "title": "The Prospects for Political Cinema Today - Oliver Assayas.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_002607", "title": "The Prospects for Political Cinema Today - Costa-Gavras.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_002608", "title": "The Prospects for Political Cinema Today - John Gianvito.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_002609", "title": "The Prospects for Political Cinema Today - Amos Gitai.", "pages": "pp. 9-10 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002605", "title": "The Prospects for Political Cinema Today - Gianni Amelio."}
-next: {"id": "upfiperiod_002607", "title": "The Prospects for Political Cinema Today - Costa-Gavras."}
-citations: {"chicago": "Oliver Assayas, “The Prospects for Political Cinema Today - Oliver Assayas,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 8.", "mla": "Assayas, Oliver. “The Prospects for Political Cinema Today - Oliver Assayas.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, p. 8.", "apa": "Assayas, O. (2011, Winter). The Prospects for Political Cinema Today - Oliver Assayas. <em>Cineaste</em>, <em>37</em>(1), 8."}
+nearby: [{"id": "upfiperiod_002603", "title": "Editorial. The Prospects for Political Cinema Today.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_002604", "title": "The Prospects for Political Cinema Today: A Critical Symposium featuring commentary by Gianni Amelio, Olivier Assayas, Costa-Gavras, John Gianvito, Amos Gitai, Robert Greenwald, Rajko Grlic, Robert Guédeguian, John Hughes, Pere Portabella, Sally Potter, Kelly Reichardt, John Sayles, and Travis Wilkerson.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_002605", "title": "The Prospects for Political Cinema Today. Gianni Amelio.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_002606", "title": "The Prospects for Political Cinema Today. Oliver Assayas.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_002607", "title": "The Prospects for Political Cinema Today. Costa-Gavras.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_002608", "title": "The Prospects for Political Cinema Today. John Gianvito.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_002609", "title": "The Prospects for Political Cinema Today. Amos Gitai.", "pages": "pp. 9-10 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002605", "title": "The Prospects for Political Cinema Today. Gianni Amelio."}
+next: {"id": "upfiperiod_002607", "title": "The Prospects for Political Cinema Today. Costa-Gavras."}
+citations: {"chicago": "Oliver Assayas, “The Prospects for Political Cinema Today. Oliver Assayas,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 8.", "mla": "Assayas, Oliver. “The Prospects for Political Cinema Today. Oliver Assayas.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, p. 8.", "apa": "Assayas, O. (2011, Winter). The Prospects for Political Cinema Today. Oliver Assayas. <em>Cineaste</em>, <em>37</em>(1), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

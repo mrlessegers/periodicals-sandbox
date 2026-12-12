@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Matinee."
-title_html: "Video  - <em>Matinee</em>."
+title: "Video . Matinee."
+title_html: "Video . <em>Matinee</em>."
 permalink: "/articles/upfiperiod_004017.html"
 objectid: "upfiperiod_004017"
 article_identifier: "UPFI-TCC-PER-00084.039"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 39
 issue_total: 123
-nearby: [{"id": "upfiperiod_004014", "title": "Reviews  - <em>Money For Nothing</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004015", "title": "Reviews  - <em>Royal Celebration</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004016", "title": "Reviews  - <em>Tender Loving Care</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004017", "title": "Video  - <em>Matinee</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004018", "title": "Video  - <em>Body Snatchers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004019", "title": "Video  - <em>Map of the Human Heart</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004020", "title": "Video  - <em>La Vie est Belle</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004016", "title": "Reviews  - <em>Tender Loving Care</em>."}
-next: {"id": "upfiperiod_004018", "title": "Video  - <em>Body Snatchers</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>Matinee</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 58.", "mla": "Kermode, Mark. “Video  - <em>Matinee</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 58.", "apa": "Kermode, M. (1994, Jan). Video  - Matinee. <em>Sight and Sound</em>, <em>4</em>(1), 58."}
+nearby: [{"id": "upfiperiod_004014", "title": "Reviews . <em>Money For Nothing</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004015", "title": "Reviews . <em>Royal Celebration</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004016", "title": "Reviews . <em>Tender Loving Care</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004017", "title": "Video . <em>Matinee</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004018", "title": "Video . <em>Body Snatchers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004019", "title": "Video . <em>Map of the Human Heart</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004020", "title": "Video . <em>La Vie est Belle</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004016", "title": "Reviews . <em>Tender Loving Care</em>."}
+next: {"id": "upfiperiod_004018", "title": "Video . <em>Body Snatchers</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>Matinee</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 58.", "mla": "Kermode, Mark. “Video . <em>Matinee</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 58.", "apa": "Kermode, M. (1994, Jan). Video . Matinee. <em>Sight and Sound</em>, <em>4</em>(1), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

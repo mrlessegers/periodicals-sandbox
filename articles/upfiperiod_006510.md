@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Conversations with Pauline Kael."
-title_html: "Books - <em>Conversations with Pauline Kael</em>."
+title: "Books. Conversations with Pauline Kael."
+title_html: "Books. <em>Conversations with Pauline Kael</em>."
 permalink: "/articles/upfiperiod_006510.html"
 objectid: "upfiperiod_006510"
 article_identifier: "UPFI-TCC-PER-00106.027"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 27
 issue_total: 144
-nearby: [{"id": "upfiperiod_006507", "title": "Books - <em>Cinematernity: Film, Motherhood, Genre</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006508", "title": "Books - <em>Contemporary French Cinema: An Introduction</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006509", "title": "Books - <em>French Films, 1945-93: A Critical Filmography of the 400 Most Important Releases</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006510", "title": "Books - <em>Conversations with Pauline Kael</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006511", "title": "Books - <em>Dada and Surrealist Film</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006512", "title": "Books - <em>Derek Jarman: Dreams of England</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006513", "title": "Books - <em>John Ford's Westerns. A Thematic Analysis, with a Filmography.</em>.", "pages": "p. 34 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006509", "title": "Books - <em>French Films, 1945-93: A Critical Filmography of the 400 Most Important Releases</em>."}
-next: {"id": "upfiperiod_006511", "title": "Books - <em>Dada and Surrealist Film</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Conversations with Pauline Kael</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 34.", "mla": "Christie, Ian, et al. “Books - <em>Conversations with Pauline Kael</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Conversations with Pauline Kael. <em>Sight and Sound</em>, <em>7</em>(2), 34."}
+nearby: [{"id": "upfiperiod_006507", "title": "Books. <em>Cinematernity: Film, Motherhood, Genre</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006508", "title": "Books. <em>Contemporary French Cinema: An Introduction</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006509", "title": "Books. <em>French Films, 1945-93: A Critical Filmography of the 400 Most Important Releases</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006510", "title": "Books. <em>Conversations with Pauline Kael</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006511", "title": "Books. <em>Dada and Surrealist Film</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006512", "title": "Books. <em>Derek Jarman: Dreams of England</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006513", "title": "Books. <em>John Ford's Westerns. A Thematic Analysis, with a Filmography.</em>.", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006509", "title": "Books. <em>French Films, 1945-93: A Critical Filmography of the 400 Most Important Releases</em>."}
+next: {"id": "upfiperiod_006511", "title": "Books. <em>Dada and Surrealist Film</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Conversations with Pauline Kael</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 34.", "mla": "Christie, Ian, et al. “Books. <em>Conversations with Pauline Kael</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Conversations with Pauline Kael. <em>Sight and Sound</em>, <em>7</em>(2), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Sound and Vision - Omer Fast."
-title_html: "Sound and Vision - Omer Fast. "
+title: "Sound and Vision. Omer Fast."
+title_html: "Sound and Vision. Omer Fast."
 permalink: "/articles/upfiperiod_009357.html"
 objectid: "upfiperiod_009357"
 article_identifier: "UPFI-TCC-PER-00139.022"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 22
 issue_total: 64
-nearby: [{"id": "upfiperiod_009354", "title": "Journal - Copenhagen.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009355", "title": "Discovery - Robert Parigi.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009356", "title": "Sound and Vision - The Death of Klinghoffer. ", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009357", "title": "Sound and Vision - Omer Fast. ", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009358", "title": "Critics Choice.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009359", "title": "Clean, Well-Lighted Places. ", "pages": "pp. 20 (1 p)", "here": false}, {"id": "upfiperiod_009360", "title": "Best in Show.", "pages": "pp. 22-24 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_009356", "title": "Sound and Vision - The Death of Klinghoffer. "}
+nearby: [{"id": "upfiperiod_009354", "title": "Journal. Copenhagen.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009355", "title": "Discovery - Robert Parigi.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009356", "title": "Sound and Vision. The Death of Klinghoffer.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009357", "title": "Sound and Vision. Omer Fast.", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009358", "title": "Critics Choice.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009359", "title": "Clean, Well-Lighted Places. ", "pages": "pp. 20 (1 p)", "here": false}, {"id": "upfiperiod_009360", "title": "Best in Show.", "pages": "pp. 22-24 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_009356", "title": "Sound and Vision. The Death of Klinghoffer."}
 next: {"id": "upfiperiod_009358", "title": "Critics Choice."}
-citations: {"chicago": "Chris Chang, “Sound and Vision - Omer Fast,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 17.", "mla": "Chang, Chris. “Sound and Vision - Omer Fast.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 17.", "apa": "Chang, C. (2003, July-Aug). Sound and Vision - Omer Fast. <em>Film Comment</em>, <em>39</em>(4), 17."}
+citations: {"chicago": "Chris Chang, “Sound and Vision. Omer Fast,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 17.", "mla": "Chang, Chris. “Sound and Vision. Omer Fast.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 17.", "apa": "Chang, C. (2003, July-Aug). Sound and Vision. Omer Fast. <em>Film Comment</em>, <em>39</em>(4), 17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

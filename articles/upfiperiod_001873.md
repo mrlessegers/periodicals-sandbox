@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Tokyo."
-title_html: "Festivals - Tokyo."
+title: "Festivals. Tokyo."
+title_html: "Festivals. Tokyo."
 permalink: "/articles/upfiperiod_001873.html"
 objectid: "upfiperiod_001873"
 article_identifier: "UPFI-TCC-PER-00043.021"
@@ -26,10 +26,10 @@ issue_year: "1995-1996"
 link_external: ""
 position: 21
 issue_total: 38
-nearby: [{"id": "upfiperiod_001870", "title": "Festivals - Leipzig.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001871", "title": "Festivals - Mannheim-Heidelberg.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_001872", "title": "Festivals - San Sebastian.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001873", "title": "Festivals - Tokyo.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_001874", "title": "Festivals - Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001875", "title": "Festivals - Vienna.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_001876", "title": "Festivals - Yamagata.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001872", "title": "Festivals - San Sebastian."}
-next: {"id": "upfiperiod_001874", "title": "Festivals - Vancouver."}
-citations: {"chicago": "Ken'Ichi Okubo, “Festivals - Tokyo,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 55–56.", "mla": "Okubo, Ken'Ichi. “Festivals - Tokyo.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, pp. 55–56.", "apa": "Okubo, K. (1995-1996, Winter). Festivals - Tokyo. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 55–56."}
+nearby: [{"id": "upfiperiod_001870", "title": "Festivals. Leipzig.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001871", "title": "Festivals. Mannheim-Heidelberg.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_001872", "title": "Festivals. San Sebastian.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001873", "title": "Festivals. Tokyo.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_001874", "title": "Festivals. Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001875", "title": "Festivals. Vienna.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_001876", "title": "Festivals. Yamagata.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001872", "title": "Festivals. San Sebastian."}
+next: {"id": "upfiperiod_001874", "title": "Festivals. Vancouver."}
+citations: {"chicago": "Ken'Ichi Okubo, “Festivals. Tokyo,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 55–56.", "mla": "Okubo, Ken'Ichi. “Festivals. Tokyo.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, pp. 55–56.", "apa": "Okubo, K. (1995-1996, Winter). Festivals. Tokyo. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 55–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

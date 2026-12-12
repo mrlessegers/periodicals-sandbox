@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema."
-title_html: "Books - Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema."
+title: "Books. Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema."
+title_html: "Books. Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema."
 permalink: "/articles/upfiperiod_007710.html"
 objectid: "upfiperiod_007710"
 article_identifier: "UPFI-TCC-PER-00117.026"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 26
 issue_total: 129
-nearby: [{"id": "upfiperiod_007707", "title": "Books - Refiguring Spain: cinema/media/representation.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007708", "title": "Books - Representing blackness: Issues in film and video.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007709", "title": "Books - The road movie book.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007710", "title": "Books - Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007711", "title": "Books - Shakespeare, the movie: popularizing the plays on film, TV, and video.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007712", "title": "Books - All pals together: the story of Children's cinema.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007713", "title": "Books - Australian national cinema.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007709", "title": "Books - The road movie book."}
-next: {"id": "upfiperiod_007711", "title": "Books - Shakespeare, the movie: popularizing the plays on film, TV, and video."}
-citations: {"chicago": "Ian Christie, “Books - Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 31.", "mla": "Christie, Ian. “Books - Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 31.", "apa": "Christie, I. (1998, Feb). Books - Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema. <em>Sight and Sound</em>, <em>8</em>(2), 31."}
+nearby: [{"id": "upfiperiod_007707", "title": "Books. Refiguring Spain: cinema/media/representation.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007708", "title": "Books. Representing blackness: Issues in film and video.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007709", "title": "Books. The road movie book.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007710", "title": "Books. Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007711", "title": "Books. Shakespeare, the movie: popularizing the plays on film, TV, and video.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007712", "title": "Books. All pals together: the story of Children's cinema.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007713", "title": "Books. Australian national cinema.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007709", "title": "Books. The road movie book."}
+next: {"id": "upfiperiod_007711", "title": "Books. Shakespeare, the movie: popularizing the plays on film, TV, and video."}
+citations: {"chicago": "Ian Christie, “Books. Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 31.", "mla": "Christie, Ian. “Books. Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 31.", "apa": "Christie, I. (1998, Feb). Books. Chinese modernism in the era of reforms: cultural fever, avant-garde fiction, and the new Chinese cinema. <em>Sight and Sound</em>, <em>8</em>(2), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

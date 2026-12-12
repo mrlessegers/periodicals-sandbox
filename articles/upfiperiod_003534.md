@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Pierrot le fou."
-title_html: "Video - <em>Pierrot le fou</em>."
+title: "Video. Pierrot le fou."
+title_html: "Video. <em>Pierrot le fou</em>."
 permalink: "/articles/upfiperiod_003534.html"
 objectid: "upfiperiod_003534"
 article_identifier: "UPFI-TCC-PER-00080.086"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 86
 issue_total: 94
-nearby: [{"id": "upfiperiod_003531", "title": "Video - <em>Lola</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003532", "title": "Video - <em>Marked for Death </em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003533", "title": "Video - <em>Peter Kelly's Blues</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003534", "title": "Video - <em>Pierrot le fou</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003535", "title": "Video - <em>A Strange Place to Meet (Drole d'endroit pour une rencontre)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003536", "title": "Video - <em>Volere, Volare</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003537", "title": "Video - <em>The Charlie Chapline Collection</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003533", "title": "Video - <em>Peter Kelly's Blues</em>."}
-next: {"id": "upfiperiod_003535", "title": "Video - <em>A Strange Place to Meet (Drole d'endroit pour une rencontre)</em>."}
-citations: {"chicago": "William Green, “Video - <em>Pierrot le fou</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 62.", "mla": "Green, William. “Video - <em>Pierrot le fou</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 62.", "apa": "Green, W. (1993, Feb). Video - Pierrot le fou. <em>Sight and Sound</em>, <em>3</em>(2), 62."}
+nearby: [{"id": "upfiperiod_003531", "title": "Video. <em>Lola</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003532", "title": "Video. <em>Marked for Death </em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003533", "title": "Video. <em>Peter Kelly's Blues</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003534", "title": "Video. <em>Pierrot le fou</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003535", "title": "Video. <em>A Strange Place to Meet (Drole d'endroit pour une rencontre)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003536", "title": "Video. <em>Volere, Volare</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003537", "title": "Video. <em>The Charlie Chapline Collection</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003533", "title": "Video. <em>Peter Kelly's Blues</em>."}
+next: {"id": "upfiperiod_003535", "title": "Video. <em>A Strange Place to Meet (Drole d'endroit pour une rencontre)</em>."}
+citations: {"chicago": "William Green, “Video. <em>Pierrot le fou</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 62.", "mla": "Green, William. “Video. <em>Pierrot le fou</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 62.", "apa": "Green, W. (1993, Feb). Video. Pierrot le fou. <em>Sight and Sound</em>, <em>3</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

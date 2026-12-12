@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Against the sky."
-title_html: "Editorial - Against the sky."
+title: "Editorial. Against the sky."
+title_html: "Editorial. Against the sky."
 permalink: "/articles/upfiperiod_008245.html"
 objectid: "upfiperiod_008245"
 article_identifier: "UPFI-TCC-PER-00122.001"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 1
 issue_total: 99
-nearby: [{"id": "upfiperiod_008245", "title": "Editorial - Against the sky.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008246", "title": "Rushes - Across the absent divide.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008247", "title": "Rushes - Life in the fast line.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008248", "title": "Rushes - Corporate cuddles.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008245", "title": "Editorial. Against the sky.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008246", "title": "Rushes. Across the absent divide.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008247", "title": "Rushes. Life in the fast line.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008248", "title": "Rushes. Corporate cuddles.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_008246", "title": "Rushes - Across the absent divide."}
-citations: {"chicago": "Nick James, “Editorial - Against the sky,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 3.", "mla": "James, Nick. “Editorial - Against the sky.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 3.", "apa": "James, N. (2000, Dec). Editorial - Against the sky. <em>Sight and Sound</em>, <em>10</em>(12), 3."}
+next: {"id": "upfiperiod_008246", "title": "Rushes. Across the absent divide."}
+citations: {"chicago": "Nick James, “Editorial. Against the sky,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 3.", "mla": "James, Nick. “Editorial. Against the sky.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 3.", "apa": "James, N. (2000, Dec). Editorial. Against the sky. <em>Sight and Sound</em>, <em>10</em>(12), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

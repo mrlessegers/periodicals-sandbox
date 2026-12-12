@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Robin Hood: Med in Tights."
-title_html: "Video - Robin Hood: Med in Tights."
+title: "Video. Robin Hood: Med in Tights."
+title_html: "Video. Robin Hood: Med in Tights."
 permalink: "/articles/upfiperiod_005305.html"
 objectid: "upfiperiod_005305"
 article_identifier: "UPFI-TCC-PER-00095.079"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 79
 issue_total: 89
-nearby: [{"id": "upfiperiod_005302", "title": "Video - Posse.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005303", "title": "Video - Prelude to a Kiss.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005304", "title": "Video - The Purple Heart.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005305", "title": "Video - Robin Hood: Med in Tights.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005306", "title": "Video - The Saint of Fort Washington.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005307", "title": "Video - Seasons of the Witch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005308", "title": "Video - Stalingrad.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005304", "title": "Video - The Purple Heart."}
-next: {"id": "upfiperiod_005306", "title": "Video - The Saint of Fort Washington."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Robin Hood: Med in Tights,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - Robin Hood: Med in Tights.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Robin Hood: Med in Tights. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
+nearby: [{"id": "upfiperiod_005302", "title": "Video. Posse.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005303", "title": "Video. Prelude to a Kiss.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005304", "title": "Video. The Purple Heart.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005305", "title": "Video. Robin Hood: Med in Tights.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005306", "title": "Video. The Saint of Fort Washington.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005307", "title": "Video. Seasons of the Witch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005308", "title": "Video. Stalingrad.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005304", "title": "Video. The Purple Heart."}
+next: {"id": "upfiperiod_005306", "title": "Video. The Saint of Fort Washington."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Robin Hood: Med in Tights,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. Robin Hood: Med in Tights.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Robin Hood: Med in Tights. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

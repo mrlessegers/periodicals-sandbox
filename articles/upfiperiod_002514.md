@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - Intimate Lighting."
-title_html: "Staff Recommendations - Intimate Lighting."
+title: "Staff Recommendations. Intimate Lighting."
+title_html: "Staff Recommendations. Intimate Lighting."
 permalink: "/articles/upfiperiod_002514.html"
 objectid: "upfiperiod_002514"
 article_identifier: "UPFI-TCC-PER-00064.040"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 40
 issue_total: 56
-nearby: [{"id": "upfiperiod_002511", "title": "DVD Reviews - Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_002512", "title": "Staff Recommendations - Animated Soviet Propaganda.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002513", "title": "Staff Recommendations - The Films of Kenneth Anger, Volume One.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002514", "title": "Staff Recommendations - Intimate Lighting.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_002515", "title": "Staff Recommendations - Un chant d'amour.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002516", "title": "Staff Recommendations - Guard Dog and Guide Dog.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002517", "title": "Staff Recommendations - The Jackal of Nauheltoro.", "pages": "p. 86 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002513", "title": "Staff Recommendations - The Films of Kenneth Anger, Volume One."}
-next: {"id": "upfiperiod_002515", "title": "Staff Recommendations - Un chant d'amour."}
-citations: {"chicago": "Quart Leonard, “Staff Recommendations - Intimate Lighting,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 86.", "mla": "Leonard, Quart. “Staff Recommendations - Intimate Lighting.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 86.", "apa": "Leonard, Q. (2007, Summer). Staff Recommendations - Intimate Lighting. <em>Cineaste</em>, <em>32</em>(3), 86."}
+nearby: [{"id": "upfiperiod_002511", "title": "DVD Reviews. Alexander Revisited: The Final Cut.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_002512", "title": "Staff Recommendations. Animated Soviet Propaganda.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002513", "title": "Staff Recommendations. The Films of Kenneth Anger, Volume One.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002514", "title": "Staff Recommendations. Intimate Lighting.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_002515", "title": "Staff Recommendations. Un chant d'amour.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002516", "title": "Staff Recommendations. Guard Dog and Guide Dog.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_002517", "title": "Staff Recommendations. The Jackal of Nauheltoro.", "pages": "p. 86 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002513", "title": "Staff Recommendations. The Films of Kenneth Anger, Volume One."}
+next: {"id": "upfiperiod_002515", "title": "Staff Recommendations. Un chant d'amour."}
+citations: {"chicago": "Quart Leonard, “Staff Recommendations. Intimate Lighting,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 86.", "mla": "Leonard, Quart. “Staff Recommendations. Intimate Lighting.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 86.", "apa": "Leonard, Q. (2007, Summer). Staff Recommendations. Intimate Lighting. <em>Cineaste</em>, <em>32</em>(3), 86."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

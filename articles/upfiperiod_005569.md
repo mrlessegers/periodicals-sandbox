@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Barcelon and Metropolitan: Tales of Two Cities."
-title_html: "Books - Barcelon and Metropolitan: Tales of Two Cities."
+title: "Books. Barcelon and Metropolitan: Tales of Two Cities."
+title_html: "Books. Barcelon and Metropolitan: Tales of Two Cities."
 permalink: "/articles/upfiperiod_005569.html"
 objectid: "upfiperiod_005569"
 article_identifier: "UPFI-TCC-PER-00098.047"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 47
 issue_total: 147
-nearby: [{"id": "upfiperiod_005566", "title": "Books - Television, Ethnicity, and Cultural Change.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005567", "title": "Books - White Guys: Studies in Postmodern Domination & Difference.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005568", "title": "Books - Science Fiction Audiences: Watching Doctor Who and Star Trek.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005569", "title": "Books - Barcelon and Metropolitan: Tales of Two Cities.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005570", "title": "Books - Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books - Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005572", "title": "Books - Naked and Other Screenplays.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005568", "title": "Books - Science Fiction Audiences: Watching Doctor Who and Star Trek."}
-next: {"id": "upfiperiod_005570", "title": "Books - Don Juan De Marco."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Barcelon and Metropolitan: Tales of Two Cities,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books - Barcelon and Metropolitan: Tales of Two Cities.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Barcelon and Metropolitan: Tales of Two Cities. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
+nearby: [{"id": "upfiperiod_005566", "title": "Books. Television, Ethnicity, and Cultural Change.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005567", "title": "Books. White Guys: Studies in Postmodern Domination & Difference.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005568", "title": "Books. Science Fiction Audiences: Watching Doctor Who and Star Trek.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005569", "title": "Books. Barcelon and Metropolitan: Tales of Two Cities.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005570", "title": "Books. Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books. Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005572", "title": "Books. Naked and Other Screenplays.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005568", "title": "Books. Science Fiction Audiences: Watching Doctor Who and Star Trek."}
+next: {"id": "upfiperiod_005570", "title": "Books. Don Juan De Marco."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Barcelon and Metropolitan: Tales of Two Cities,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books. Barcelon and Metropolitan: Tales of Two Cities.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Barcelon and Metropolitan: Tales of Two Cities. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

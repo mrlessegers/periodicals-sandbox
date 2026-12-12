@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - 9/11 Dust and Deceit at the WTC."
-title_html: "Short Takes - 9/11 Dust and Deceit at the WTC."
+title: "Short Takes. 9/11 Dust and Deceit at the WTC."
+title_html: "Short Takes. 9/11 Dust and Deceit at the WTC."
 permalink: "/articles/upfiperiod_002526.html"
 objectid: "upfiperiod_002526"
 article_identifier: "UPFI-TCC-PER-00064.052"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 52
 issue_total: 56
-nearby: [{"id": "upfiperiod_002523", "title": "Book Reviews - Film Fables.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_002524", "title": "Book Reviews - On Strike and On Film: Mexican American Families and Blacklisted Filmmakers\nin Cold War America.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_002525", "title": "Communique - The International Film Festival Rotterdam.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_002526", "title": "Short Takes - 9/11 Dust and Deceit at the WTC.", "pages": "p. 104 (1 p)", "here": true}, {"id": "upfiperiod_002527", "title": "Short Takes - Home Front.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002528", "title": "Short Takes - Investigation of a Flame.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002529", "title": "Short Takes - Iran: A Cinematographic Revolution.", "pages": "p. 104 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002523", "title": "Book Reviews. Film Fables.", "pages": "pp. 95-96 (2 p)", "here": false}, {"id": "upfiperiod_002524", "title": "Book Reviews. On Strike and On Film: Mexican American Families and Blacklisted Filmmakers\nin Cold War America.", "pages": "pp. 96-97 (2 p)", "here": false}, {"id": "upfiperiod_002525", "title": "Communique - The International Film Festival Rotterdam.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_002526", "title": "Short Takes. 9/11 Dust and Deceit at the WTC.", "pages": "p. 104 (1 p)", "here": true}, {"id": "upfiperiod_002527", "title": "Short Takes. Home Front.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002528", "title": "Short Takes. Investigation of a Flame.", "pages": "p. 104 (1 p)", "here": false}, {"id": "upfiperiod_002529", "title": "Short Takes. Iran: A Cinematographic Revolution.", "pages": "p. 104 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_002525", "title": "Communique - The International Film Festival Rotterdam."}
-next: {"id": "upfiperiod_002527", "title": "Short Takes - Home Front."}
-citations: {"chicago": "Penina Wiesman, “Short Takes - 9/11 Dust and Deceit at the WTC,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 104.", "mla": "Wiesman, Penina. “Short Takes - 9/11 Dust and Deceit at the WTC.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 104.", "apa": "Wiesman, P. (2007, Summer). Short Takes - 9/11 Dust and Deceit at the WTC. <em>Cineaste</em>, <em>32</em>(3), 104."}
+next: {"id": "upfiperiod_002527", "title": "Short Takes. Home Front."}
+citations: {"chicago": "Penina Wiesman, “Short Takes. 9/11 Dust and Deceit at the WTC,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 104.", "mla": "Wiesman, Penina. “Short Takes. 9/11 Dust and Deceit at the WTC.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 104.", "apa": "Wiesman, P. (2007, Summer). Short Takes. 9/11 Dust and Deceit at the WTC. <em>Cineaste</em>, <em>32</em>(3), 104."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

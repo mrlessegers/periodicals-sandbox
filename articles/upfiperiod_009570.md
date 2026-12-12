@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Short Ends."
-title_html: "Opening shots - Short Ends. "
+title: "Opening shots. Short Ends."
+title_html: "Opening shots. Short Ends."
 permalink: "/articles/upfiperiod_009570.html"
 objectid: "upfiperiod_009570"
 article_identifier: "UPFI-TCC-PER-00143.011"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 11
 issue_total: 53
-nearby: [{"id": "upfiperiod_009567", "title": "Chatterbox. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009568", "title": "Opening shots - Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots - Newer Testament.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009570", "title": "Opening shots - Short Ends. ", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009571", "title": "Critics Choice.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009572", "title": "Journal: Tightrope. ", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_009573", "title": "Sound & vision - Call It Anything. ", "pages": "p. 16 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009569", "title": "Opening shots - Newer Testament."}
+nearby: [{"id": "upfiperiod_009567", "title": "Chatterbox. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009568", "title": "Opening shots. Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots. Newer Testament.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009570", "title": "Opening shots. Short Ends.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009571", "title": "Critics Choice.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009572", "title": "Journal: Tightrope. ", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_009573", "title": "Sound & vision. Call It Anything.", "pages": "p. 16 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009569", "title": "Opening shots. Newer Testament."}
 next: {"id": "upfiperiod_009571", "title": "Critics Choice."}
-citations: {"chicago": "“Opening shots - Short Ends,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 8.", "mla": "“Opening shots - Short Ends.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 8.", "apa": "(2004, Nov-Dec). Opening shots - Short Ends. <em>Film Comment</em>, <em>40</em>(6), 8."}
+citations: {"chicago": "“Opening shots. Short Ends,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 8.", "mla": "“Opening shots. Short Ends.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 8.", "apa": "(2004, Nov-Dec). Opening shots. Short Ends. <em>Film Comment</em>, <em>40</em>(6), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

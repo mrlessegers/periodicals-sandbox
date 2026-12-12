@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Udaipur."
-title_html: "Festivals - Udaipur."
+title: "Festivals. Udaipur."
+title_html: "Festivals. Udaipur."
 permalink: "/articles/upfiperiod_001737.html"
 objectid: "upfiperiod_001737"
 article_identifier: "UPFI-TCC-PER-00039.020"
@@ -26,10 +26,10 @@ issue_year: "1993-1994"
 link_external: ""
 position: 20
 issue_total: 28
-nearby: [{"id": "upfiperiod_001734", "title": "Festivals - Shanghai.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001735", "title": "Festivals - Turin.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001736", "title": "Festivals - Tamagata.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_001737", "title": "Festivals - Udaipur.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_001738", "title": "The Third International Netpac Conference.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001739", "title": "Syrian Cinema: A Difficult Self-Assertion.", "pages": "pp. 48-50 (2 p)", "here": false}, {"id": "upfiperiod_001740", "title": "Iranian New Wave - Beyond the Shadow of a Doubt.", "pages": "pp. 52-56 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_001736", "title": "Festivals - Tamagata."}
+nearby: [{"id": "upfiperiod_001734", "title": "Festivals. Shanghai.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001735", "title": "Festivals. Turin.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001736", "title": "Festivals. Tamagata.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_001737", "title": "Festivals. Udaipur.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_001738", "title": "The Third International Netpac Conference.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001739", "title": "Syrian Cinema: A Difficult Self-Assertion.", "pages": "pp. 48-50 (2 p)", "here": false}, {"id": "upfiperiod_001740", "title": "Iranian New Wave. Beyond the Shadow of a Doubt.", "pages": "pp. 52-56 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_001736", "title": "Festivals. Tamagata."}
 next: {"id": "upfiperiod_001738", "title": "The Third International Netpac Conference."}
-citations: {"chicago": "Rashmi Doraiswamy, “Festivals - Udaipur,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 45.", "mla": "Doraiswamy, Rashmi. “Festivals - Udaipur.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, p. 45.", "apa": "Doraiswamy, R. (1993-1994, Winter). Festivals - Udaipur. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 45."}
+citations: {"chicago": "Rashmi Doraiswamy, “Festivals. Udaipur,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 45.", "mla": "Doraiswamy, Rashmi. “Festivals. Udaipur.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, p. 45.", "apa": "Doraiswamy, R. (1993-1994, Winter). Festivals. Udaipur. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

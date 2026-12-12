@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Tom Tunney overdose on community spirit."
-title_html: "Video - Tom Tunney overdose on community spirit."
+title: "Video. Tom Tunney overdose on community spirit."
+title_html: "Video. Tom Tunney overdose on community spirit."
 permalink: "/articles/upfiperiod_008080.html"
 objectid: "upfiperiod_008080"
 article_identifier: "UPFI-TCC-PER-00120.048"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 48
 issue_total: 105
-nearby: [{"id": "upfiperiod_008077", "title": "Reviews - A thousand acres.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_008078", "title": "Reviews - The wedding singer.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008079", "title": "Reviews - Wild things.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008080", "title": "Video - Tom Tunney overdose on community spirit.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_008081", "title": "Video - Geoffrey Macnab reviews two different courtroom dramas.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008082", "title": "Video - An American werewolf in Paris.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008083", "title": "Video - Crash.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008079", "title": "Reviews - Wild things."}
-next: {"id": "upfiperiod_008081", "title": "Video - Geoffrey Macnab reviews two different courtroom dramas."}
-citations: {"chicago": "Tom Tunney, “Video - Tom Tunney overdose on community spirit,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 58.", "mla": "Tunney, Tom. “Video - Tom Tunney overdose on community spirit.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 58.", "apa": "Tunney, T. (1998, July). Video - Tom Tunney overdose on community spirit. <em>Sight and Sound</em>, <em>8</em>(7), 58."}
+nearby: [{"id": "upfiperiod_008077", "title": "Reviews. A thousand acres.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_008078", "title": "Reviews. The wedding singer.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008079", "title": "Reviews. Wild things.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_008080", "title": "Video. Tom Tunney overdose on community spirit.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_008081", "title": "Video. Geoffrey Macnab reviews two different courtroom dramas.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008082", "title": "Video. An American werewolf in Paris.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008083", "title": "Video. Crash.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008079", "title": "Reviews. Wild things."}
+next: {"id": "upfiperiod_008081", "title": "Video. Geoffrey Macnab reviews two different courtroom dramas."}
+citations: {"chicago": "Tom Tunney, “Video. Tom Tunney overdose on community spirit,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 58.", "mla": "Tunney, Tom. “Video. Tom Tunney overdose on community spirit.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 58.", "apa": "Tunney, T. (1998, July). Video. Tom Tunney overdose on community spirit. <em>Sight and Sound</em>, <em>8</em>(7), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Screenings - The skin I live in."
-title_html: "Screenings - The skin I live in."
+title: "Screenings. The skin I live in."
+title_html: "Screenings. The skin I live in."
 permalink: "/articles/upfiperiod_009968.html"
 objectid: "upfiperiod_009968"
 article_identifier: "UPFI-TCC-PER-00149.035"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 35
 issue_total: 66
-nearby: [{"id": "upfiperiod_009965", "title": "Screenings - Corialanus.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_009966", "title": "Screenings - The artist.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009967", "title": "Screenings - Pariah. ", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009968", "title": "Screenings - The skin I live in.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_009969", "title": "Short takes - Carnage.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009970", "title": "Short takes - Eames: the architect & the painter.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009971", "title": "Short takes - Into the abyss.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009967", "title": "Screenings - Pariah. "}
-next: {"id": "upfiperiod_009969", "title": "Short takes - Carnage."}
-citations: {"chicago": "Jose Teodoro, “Screenings - The skin I live in,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 71.", "mla": "Teodoro, Jose. “Screenings - The skin I live in.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 71.", "apa": "Teodoro, J. (2011, Nov-Dec). Screenings - The skin I live in. <em>Film Comment</em>, <em>47</em>(6), 71."}
+nearby: [{"id": "upfiperiod_009965", "title": "Screenings. Corialanus.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_009966", "title": "Screenings. The artist.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009967", "title": "Screenings. Pariah.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009968", "title": "Screenings. The skin I live in.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_009969", "title": "Short takes. Carnage.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009970", "title": "Short takes. Eames: the architect & the painter.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009971", "title": "Short takes. Into the abyss.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009967", "title": "Screenings. Pariah."}
+next: {"id": "upfiperiod_009969", "title": "Short takes. Carnage."}
+citations: {"chicago": "Jose Teodoro, “Screenings. The skin I live in,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 71.", "mla": "Teodoro, Jose. “Screenings. The skin I live in.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 71.", "apa": "Teodoro, J. (2011, Nov-Dec). Screenings. The skin I live in. <em>Film Comment</em>, <em>47</em>(6), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The violators."
-title_html: "Reviews - The violators."
+title: "Reviews. The violators."
+title_html: "Reviews. The violators."
 permalink: "/articles/upfiperiod_008906.html"
 objectid: "upfiperiod_008906"
 article_identifier: "UPFI-TCC-PER-00128.066"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 66
 issue_total: 91
-nearby: [{"id": "upfiperiod_008903", "title": "Reviews - The silent form.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008904", "title": "Reviews - Tale of tales.", "pages": "pp. 87-88 (2 p)", "here": false}, {"id": "upfiperiod_008905", "title": "Reviews - Versus the life and films of Ken Loach.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008906", "title": "Reviews - The violators.", "pages": "pp. 89-90 (2 p)", "here": true}, {"id": "upfiperiod_008907", "title": "Reviews - When Marnie was here.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_008908", "title": "Reviews - Where to invade next.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_008909", "title": "Reviews - X-men apocalypse.", "pages": "p. 92 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008905", "title": "Reviews - Versus the life and films of Ken Loach."}
-next: {"id": "upfiperiod_008907", "title": "Reviews - When Marnie was here."}
-citations: {"chicago": "Hannah McGill, “Reviews - The violators,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 89–90.", "mla": "McGill, Hannah. “Reviews - The violators.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 89–90.", "apa": "McGill, H. (2016, July). Reviews - The violators. <em>Sight and Sound</em>, <em>26</em>(7), 89–90."}
+nearby: [{"id": "upfiperiod_008903", "title": "Reviews. The silent form.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008904", "title": "Reviews. Tale of tales.", "pages": "pp. 87-88 (2 p)", "here": false}, {"id": "upfiperiod_008905", "title": "Reviews. Versus the life and films of Ken Loach.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008906", "title": "Reviews. The violators.", "pages": "pp. 89-90 (2 p)", "here": true}, {"id": "upfiperiod_008907", "title": "Reviews. When Marnie was here.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_008908", "title": "Reviews. Where to invade next.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_008909", "title": "Reviews. X-men apocalypse.", "pages": "p. 92 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008905", "title": "Reviews. Versus the life and films of Ken Loach."}
+next: {"id": "upfiperiod_008907", "title": "Reviews. When Marnie was here."}
+citations: {"chicago": "Hannah McGill, “Reviews. The violators,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 89–90.", "mla": "McGill, Hannah. “Reviews. The violators.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 89–90.", "apa": "McGill, H. (2016, July). Reviews. The violators. <em>Sight and Sound</em>, <em>26</em>(7), 89–90."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

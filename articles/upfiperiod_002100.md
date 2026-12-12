@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Yamagata."
-title_html: "Festivals - Yamagata."
+title: "Festivals. Yamagata."
+title_html: "Festivals. Yamagata."
 permalink: "/articles/upfiperiod_002100.html"
 objectid: "upfiperiod_002100"
 article_identifier: "UPFI-TCC-PER-00050.023"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 23
 issue_total: 38
-nearby: [{"id": "upfiperiod_002097", "title": "Festivals - Toronto.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002098", "title": "Festivals - Vancouver.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_002099", "title": "Festivals - Venice.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002100", "title": "Festivals - Yamagata.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_002101", "title": "Awards.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_002102", "title": "Forthcoming Festivals.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002103", "title": "Transfest 5: Singapore.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002099", "title": "Festivals - Venice."}
+nearby: [{"id": "upfiperiod_002097", "title": "Festivals. Toronto.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002098", "title": "Festivals. Vancouver.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_002099", "title": "Festivals. Venice.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002100", "title": "Festivals. Yamagata.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_002101", "title": "Awards.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_002102", "title": "Forthcoming Festivals.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002103", "title": "Transfest 5: Singapore.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002099", "title": "Festivals. Venice."}
 next: {"id": "upfiperiod_002101", "title": "Awards."}
-citations: {"chicago": "Rashmi Doraiswamy, “Festivals - Yamagata,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 53–54.", "mla": "Doraiswamy, Rashmi. “Festivals - Yamagata.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 53–54.", "apa": "Doraiswamy, R. (1999, Winter). Festivals - Yamagata. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 53–54."}
+citations: {"chicago": "Rashmi Doraiswamy, “Festivals. Yamagata,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 53–54.", "mla": "Doraiswamy, Rashmi. “Festivals. Yamagata.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 53–54.", "apa": "Doraiswamy, R. (1999, Winter). Festivals. Yamagata. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Sully."
-title_html: "Reviews - Sully."
+title: "Reviews. Sully."
+title_html: "Reviews. Sully."
 permalink: "/articles/upfiperiod_009087.html"
 objectid: "upfiperiod_009087"
 article_identifier: "UPFI-TCC-PER-00130.059"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 59
 issue_total: 89
-nearby: [{"id": "upfiperiod_009084", "title": "Reviews - Sky Ladder: The art of Cai Guo-Qiang.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_009085", "title": "Reviews - Storks.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_009086", "title": "Reviews - A street cat named Bob.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_009087", "title": "Reviews - Sully.", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_009088", "title": "Reviews - 13th.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009089", "title": "Reviews - A United Kingdom.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_009090", "title": "Reviews - The unknown girl.", "pages": "p. 90 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009086", "title": "Reviews - A street cat named Bob."}
-next: {"id": "upfiperiod_009088", "title": "Reviews - 13th."}
-citations: {"chicago": "Philip Kemp, “Reviews - Sully,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 87.", "mla": "Kemp, Philip. “Reviews - Sully.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 87.", "apa": "Kemp, P. (2016, Dec). Reviews - Sully. <em>Sight and Sound</em>, <em>26</em>(12), 87."}
+nearby: [{"id": "upfiperiod_009084", "title": "Reviews. Sky Ladder: The art of Cai Guo-Qiang.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_009085", "title": "Reviews. Storks.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_009086", "title": "Reviews. A street cat named Bob.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_009087", "title": "Reviews. Sully.", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_009088", "title": "Reviews. 13th.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009089", "title": "Reviews. A United Kingdom.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_009090", "title": "Reviews. The unknown girl.", "pages": "p. 90 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009086", "title": "Reviews. A street cat named Bob."}
+next: {"id": "upfiperiod_009088", "title": "Reviews. 13th."}
+citations: {"chicago": "Philip Kemp, “Reviews. Sully,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 87.", "mla": "Kemp, Philip. “Reviews. Sully.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 87.", "apa": "Kemp, P. (2016, Dec). Reviews. Sully. <em>Sight and Sound</em>, <em>26</em>(12), 87."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

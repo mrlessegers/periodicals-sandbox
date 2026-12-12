@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinemacabre - The Resurrection Apprentice."
-title_html: "Cinemacabre - <em>The Resurrection Apprentice</em>."
+title: "Cinemacabre. The Resurrection Apprentice."
+title_html: "Cinemacabre. <em>The Resurrection Apprentice</em>."
 permalink: "/articles/upfiperiod_015202.html"
 objectid: "upfiperiod_015202"
 article_identifier: "UPFI-TCC-PER-00507.032"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 32
 issue_total: 66
-nearby: [{"id": "upfiperiod_015199", "title": "Cinemacabre - [Shock-O-Rama: Brett Piper and Misty Mundae]", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_015200", "title": "Cinemacabre - <em>Grace</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015201", "title": "Cinemacabre - <em>Home Delivery</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015202", "title": "Cinemacabre - <em>The Resurrection Apprentice</em>.", "pages": "p. 82 (1 p)", "here": true}, {"id": "upfiperiod_015203", "title": "Cinemacabre - <em>Celluloid Horror</em>.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_015204", "title": "Cinemacabre - <em>Horror Business</em>.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_015205", "title": "Cinemacabre - <em>Generation Fear</em>.", "pages": "pp. 83-84 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_015201", "title": "Cinemacabre - <em>Home Delivery</em>."}
-next: {"id": "upfiperiod_015203", "title": "Cinemacabre - <em>Celluloid Horror</em>."}
-citations: {"chicago": "“Cinemacabre - <em>The Resurrection Apprentice</em>,” <em>Rue Morgue</em> no. 61 (Halloween 2006): 82.", "mla": "“Cinemacabre - <em>The Resurrection Apprentice</em>.” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 82.", "apa": "(2006, Halloween). Cinemacabre - The Resurrection Apprentice. <em>Rue Morgue</em>(61), 82."}
+nearby: [{"id": "upfiperiod_015199", "title": "Cinemacabre. [Shock-O-Rama: Brett Piper and Misty Mundae]", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_015200", "title": "Cinemacabre. <em>Grace</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015201", "title": "Cinemacabre. <em>Home Delivery</em>.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_015202", "title": "Cinemacabre. <em>The Resurrection Apprentice</em>.", "pages": "p. 82 (1 p)", "here": true}, {"id": "upfiperiod_015203", "title": "Cinemacabre. <em>Celluloid Horror</em>.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_015204", "title": "Cinemacabre. <em>Horror Business</em>.", "pages": "pp. 83-84 (2 p)", "here": false}, {"id": "upfiperiod_015205", "title": "Cinemacabre. <em>Generation Fear</em>.", "pages": "pp. 83-84 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_015201", "title": "Cinemacabre. <em>Home Delivery</em>."}
+next: {"id": "upfiperiod_015203", "title": "Cinemacabre. <em>Celluloid Horror</em>."}
+citations: {"chicago": "“Cinemacabre. <em>The Resurrection Apprentice</em>,” <em>Rue Morgue</em> no. 61 (Halloween 2006): 82.", "mla": "“Cinemacabre. <em>The Resurrection Apprentice</em>.” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 82.", "apa": "(2006, Halloween). Cinemacabre. The Resurrection Apprentice. <em>Rue Morgue</em>(61), 82."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Feed."
-title_html: "Reviews - Feed."
+title: "Reviews. Feed."
+title_html: "Reviews. Feed."
 permalink: "/articles/upfiperiod_008484.html"
 objectid: "upfiperiod_008484"
 article_identifier: "UPFI-TCC-PER-00124.046"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 46
 issue_total: 109
-nearby: [{"id": "upfiperiod_008481", "title": "Reviews - Chicken little.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008482", "title": "Reviews - The child.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_008483", "title": "Reviews - Evil aliens.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008484", "title": "Reviews - Feed.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_008485", "title": "Reviews - Fun with Dick and Jane.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_008486", "title": "Reviews - Good night, and good luck.", "pages": "pp. 58, 60 (2 p)", "here": false}, {"id": "upfiperiod_008487", "title": "Reviews - The ice harvest.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008483", "title": "Reviews - Evil aliens."}
-next: {"id": "upfiperiod_008485", "title": "Reviews - Fun with Dick and Jane."}
-citations: {"chicago": "Jonathan Barnes, “Reviews - Feed,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 56–57.", "mla": "Barnes, Jonathan. “Reviews - Feed.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, pp. 56–57.", "apa": "Barnes, J. (2005, Mar). Reviews - Feed. <em>Sight and Sound</em>, <em>16</em>(3), 56–57."}
+nearby: [{"id": "upfiperiod_008481", "title": "Reviews. Chicken little.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008482", "title": "Reviews. The child.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_008483", "title": "Reviews. Evil aliens.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_008484", "title": "Reviews. Feed.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_008485", "title": "Reviews. Fun with Dick and Jane.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_008486", "title": "Reviews. Good night, and good luck.", "pages": "pp. 58, 60 (2 p)", "here": false}, {"id": "upfiperiod_008487", "title": "Reviews. The ice harvest.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008483", "title": "Reviews. Evil aliens."}
+next: {"id": "upfiperiod_008485", "title": "Reviews. Fun with Dick and Jane."}
+citations: {"chicago": "Jonathan Barnes, “Reviews. Feed,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 56–57.", "mla": "Barnes, Jonathan. “Reviews. Feed.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, pp. 56–57.", "apa": "Barnes, J. (2005, Mar). Reviews. Feed. <em>Sight and Sound</em>, <em>16</em>(3), 56–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

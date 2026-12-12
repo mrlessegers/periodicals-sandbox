@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Housecleaning."
-title_html: "Opening shots - Housecleaning."
+title: "Opening shots. Housecleaning."
+title_html: "Opening shots. Housecleaning."
 permalink: "/articles/upfiperiod_010295.html"
 objectid: "upfiperiod_010295"
 article_identifier: "UPFI-TCC-PER-00153.007"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 7
 issue_total: 67
-nearby: [{"id": "upfiperiod_010292", "title": "Opening shots - Hot property - The color of the chameleon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010293", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010294", "title": "Opening shots - Family planning.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010295", "title": "Opening shots - Housecleaning.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010296", "title": "Opening shots - Alex Cox's 10,000 ways to die - Raw power.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010297", "title": "Opening shots - The last 10 films I've seen: Verena Pavarel.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010298", "title": "Opening shots - Precious cargo.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010294", "title": "Opening shots - Family planning."}
-next: {"id": "upfiperiod_010296", "title": "Opening shots - Alex Cox's 10,000 ways to die - Raw power."}
-citations: {"chicago": "“Opening shots - Housecleaning,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 8.", "mla": "“Opening shots - Housecleaning.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 8.", "apa": "(2013, Mar-Apr). Opening shots - Housecleaning. <em>Film Comment</em>, <em>49</em>(2), 8."}
+nearby: [{"id": "upfiperiod_010292", "title": "Opening shots. Hot property - The color of the chameleon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010293", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010294", "title": "Opening shots. Family planning.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010295", "title": "Opening shots. Housecleaning.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010296", "title": "Opening shots. Alex Cox's 10,000 ways to die - Raw power.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010297", "title": "Opening shots. The last 10 films I've seen: Verena Pavarel.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010298", "title": "Opening shots. Precious cargo.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010294", "title": "Opening shots. Family planning."}
+next: {"id": "upfiperiod_010296", "title": "Opening shots. Alex Cox's 10,000 ways to die - Raw power."}
+citations: {"chicago": "“Opening shots. Housecleaning,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 8.", "mla": "“Opening shots. Housecleaning.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 8.", "apa": "(2013, Mar-Apr). Opening shots. Housecleaning. <em>Film Comment</em>, <em>49</em>(2), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

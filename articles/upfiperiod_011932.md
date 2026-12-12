@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - House."
-title_html: "DVDs - House."
+title: "DVDs. House."
+title_html: "DVDs. House."
 permalink: "/articles/upfiperiod_011932.html"
 objectid: "upfiperiod_011932"
 article_identifier: "UPFI-TCC-PER-00168.018"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 18
 issue_total: 31
-nearby: [{"id": "upfiperiod_011929", "title": "DVDs - Scott Pilgrim vs. the world.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011930", "title": "DVDs - Black dynamite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011931", "title": "DVDs - The crazies.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_011932", "title": "DVDs - House.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_011933", "title": "DVDs - Kiss Napoleon goodbye.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011934", "title": "DVDs - Schoolgirl hitchhikers.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_011935", "title": "DVDs - TCM spotlight: Charlie Chan collection.", "pages": "pp. 62-65 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_011931", "title": "DVDs - The crazies."}
-next: {"id": "upfiperiod_011933", "title": "DVDs - Kiss Napoleon goodbye."}
-citations: {"chicago": "Shane M. Dallmann, “DVDs - House,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 58–60.", "mla": "Dallmann, Shane M.. “DVDs - House.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 58–60.", "apa": "Dallmann, S. M. (2011, Mar-Apr). DVDs - House. <em>Video Watchdog</em>, <em>1</em>(161), 58–60."}
+nearby: [{"id": "upfiperiod_011929", "title": "DVDs. Scott Pilgrim vs. the world.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011930", "title": "DVDs. Black dynamite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011931", "title": "DVDs. The crazies.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_011932", "title": "DVDs. House.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_011933", "title": "DVDs. Kiss Napoleon goodbye.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011934", "title": "DVDs. Schoolgirl hitchhikers.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_011935", "title": "DVDs. TCM spotlight: Charlie Chan collection.", "pages": "pp. 62-65 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_011931", "title": "DVDs. The crazies."}
+next: {"id": "upfiperiod_011933", "title": "DVDs. Kiss Napoleon goodbye."}
+citations: {"chicago": "Shane M. Dallmann, “DVDs. House,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 58–60.", "mla": "Dallmann, Shane M.. “DVDs. House.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 58–60.", "apa": "Dallmann, S. M. (2011, Mar-Apr). DVDs. House. <em>Video Watchdog</em>, <em>1</em>(161), 58–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

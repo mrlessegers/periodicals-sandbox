@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Parsifal."
-title_html: "Video  - <em>Parsifal</em>."
+title: "Video . Parsifal."
+title_html: "Video . <em>Parsifal</em>."
 permalink: "/articles/upfiperiod_004077.html"
 objectid: "upfiperiod_004077"
 article_identifier: "UPFI-TCC-PER-00084.099"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 99
 issue_total: 123
-nearby: [{"id": "upfiperiod_004074", "title": "Video  - <em>Necessary Roughness</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004075", "title": "Video  - <em>Night and the City</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004076", "title": "Video  - <em>Once Around</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004077", "title": "Video  - <em>Parsifal</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004078", "title": "Video  - <em>Partners</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004079", "title": "Video  - <em>The People Under the Stairs</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004080", "title": "Video  - <em>The Perfect Weapon</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004076", "title": "Video  - <em>Once Around</em>."}
-next: {"id": "upfiperiod_004078", "title": "Video  - <em>Partners</em>."}
-citations: {"chicago": "Peter Dean, “Video  - <em>Parsifal</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video  - <em>Parsifal</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video  - Parsifal. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
+nearby: [{"id": "upfiperiod_004074", "title": "Video . <em>Necessary Roughness</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004075", "title": "Video . <em>Night and the City</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004076", "title": "Video . <em>Once Around</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004077", "title": "Video . <em>Parsifal</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004078", "title": "Video . <em>Partners</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004079", "title": "Video . <em>The People Under the Stairs</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004080", "title": "Video . <em>The Perfect Weapon</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004076", "title": "Video . <em>Once Around</em>."}
+next: {"id": "upfiperiod_004078", "title": "Video . <em>Partners</em>."}
+citations: {"chicago": "Peter Dean, “Video . <em>Parsifal</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video . <em>Parsifal</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video . Parsifal. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

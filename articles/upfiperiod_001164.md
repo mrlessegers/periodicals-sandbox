@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obituaries - Ferdinand Mayne."
-title_html: "Obituaries - Ferdinand Mayne."
+title: "Obituaries. Ferdinand Mayne."
+title_html: "Obituaries. Ferdinand Mayne."
 permalink: "/articles/upfiperiod_001164.html"
 objectid: "upfiperiod_001164"
 article_identifier: "UPFI-TCC-PER-00027.004"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 4
 issue_total: 40
-nearby: [{"id": "upfiperiod_001161", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001162", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001163", "title": "Hollywood Gothic - First Wave.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001164", "title": "Obituaries - Ferdinand Mayne.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001165", "title": "<em>Drive</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001166", "title": "Horror's Anthem.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001167", "title": "<em>Jason Vs. Freddy</em>.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001163", "title": "Hollywood Gothic - First Wave."}
+nearby: [{"id": "upfiperiod_001161", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001162", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001163", "title": "Hollywood Gothic. First Wave.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001164", "title": "Obituaries. Ferdinand Mayne.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001165", "title": "<em>Drive</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001166", "title": "Horror's Anthem.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001167", "title": "<em>Jason Vs. Freddy</em>.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001163", "title": "Hollywood Gothic. First Wave."}
 next: {"id": "upfiperiod_001165", "title": "<em>Drive</em>."}
-citations: {"chicago": "David Del Valle, “Obituaries - Ferdinand Mayne,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 5.", "mla": "Del Valle, David. “Obituaries - Ferdinand Mayne.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 5.", "apa": "Del Valle, D. (1998, June). Obituaries - Ferdinand Mayne. <em>Cinefantastique</em>, <em>30</em>(2), 5."}
+citations: {"chicago": "David Del Valle, “Obituaries. Ferdinand Mayne,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 5.", "mla": "Del Valle, David. “Obituaries. Ferdinand Mayne.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 5.", "apa": "Del Valle, D. (1998, June). Obituaries. Ferdinand Mayne. <em>Cinefantastique</em>, <em>30</em>(2), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

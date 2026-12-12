@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Paradise."
-title_html: "Video - <em>Paradise</em>."
+title: "Video. Paradise."
+title_html: "Video. <em>Paradise</em>."
 permalink: "/articles/upfiperiod_003595.html"
 objectid: "upfiperiod_003595"
 article_identifier: "UPFI-TCC-PER-00081.052"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 52
 issue_total: 131
-nearby: [{"id": "upfiperiod_003592", "title": "Video - <em>Immaculate Conception</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003593", "title": "Video - <em>Lethal Weapon 3</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003594", "title": "Video - <em>The Lover (L'Amant)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003595", "title": "Video - <em>Paradise</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003596", "title": "Video - <em>The Power of One</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003597", "title": "Video - <em>Sleepwalkers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003598", "title": "Video - <em>Traces of Red</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003594", "title": "Video - <em>The Lover (L'Amant)</em>."}
-next: {"id": "upfiperiod_003596", "title": "Video - <em>The Power of One</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Paradise</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 58.", "mla": "Kermode, Mark. “Video - <em>Paradise</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 58.", "apa": "Kermode, M. (1993, Mar). Video - Paradise. <em>Sight and Sound</em>, <em>3</em>(3), 58."}
+nearby: [{"id": "upfiperiod_003592", "title": "Video. <em>Immaculate Conception</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003593", "title": "Video. <em>Lethal Weapon 3</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003594", "title": "Video. <em>The Lover (L'Amant)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003595", "title": "Video. <em>Paradise</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003596", "title": "Video. <em>The Power of One</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003597", "title": "Video. <em>Sleepwalkers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003598", "title": "Video. <em>Traces of Red</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003594", "title": "Video. <em>The Lover (L'Amant)</em>."}
+next: {"id": "upfiperiod_003596", "title": "Video. <em>The Power of One</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Paradise</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 58.", "mla": "Kermode, Mark. “Video. <em>Paradise</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 58.", "apa": "Kermode, M. (1993, Mar). Video. Paradise. <em>Sight and Sound</em>, <em>3</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

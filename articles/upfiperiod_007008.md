@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The kingdom/ riget."
-title_html: "Video - The kingdom/ riget."
+title: "Video. The kingdom/ riget."
+title_html: "Video. The kingdom/ riget."
 permalink: "/articles/upfiperiod_007008.html"
 objectid: "upfiperiod_007008"
 article_identifier: "UPFI-TCC-PER-00110.047"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 47
 issue_total: 90
-nearby: [{"id": "upfiperiod_007005", "title": "Video - The island of Dr. Moreau.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007006", "title": "Video - Beyodn the clouds/ par-dela les nuages/ al di la delle nuvole/ jenseits der wolken.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007007", "title": "Video - Crime of the century.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007008", "title": "Video - The kingdom/ riget.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007009", "title": "Video - Billy Madison.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007010", "title": "Video - The craft.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007011", "title": "Video - Felling Minnesota.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007007", "title": "Video - Crime of the century."}
-next: {"id": "upfiperiod_007009", "title": "Video - Billy Madison."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The kingdom/ riget,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The kingdom/ riget.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - The kingdom/ riget. <em>Sight and Sound</em>, <em>7</em>(7), 59."}
+nearby: [{"id": "upfiperiod_007005", "title": "Video. The island of Dr. Moreau.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007006", "title": "Video. Beyodn the clouds/ par-dela les nuages/ al di la delle nuvole/ jenseits der wolken.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007007", "title": "Video. Crime of the century.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007008", "title": "Video. The kingdom/ riget.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007009", "title": "Video. Billy Madison.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007010", "title": "Video. The craft.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007011", "title": "Video. Felling Minnesota.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007007", "title": "Video. Crime of the century."}
+next: {"id": "upfiperiod_007009", "title": "Video. Billy Madison."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The kingdom/ riget,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The kingdom/ riget.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. The kingdom/ riget. <em>Sight and Sound</em>, <em>7</em>(7), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - One, two, three."
-title_html: "Video - One, two, three."
+title: "Video. One, two, three."
+title_html: "Video. One, two, three."
 permalink: "/articles/upfiperiod_007356.html"
 objectid: "upfiperiod_007356"
 article_identifier: "UPFI-TCC-PER-00113.087"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 87
 issue_total: 93
-nearby: [{"id": "upfiperiod_007353", "title": "Video - Mamma roma.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007354", "title": "Video - Multiplicity.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007355", "title": "Video - Nina takes a lover.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007356", "title": "Video - One, two, three.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007357", "title": "Video - Pale rider.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007358", "title": "Video - Pee-wee's big adventure.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007359", "title": "Video - They shoot horses, don't they?", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007355", "title": "Video - Nina takes a lover."}
-next: {"id": "upfiperiod_007357", "title": "Video - Pale rider."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - One, two, three,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - One, two, three.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video - One, two, three. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
+nearby: [{"id": "upfiperiod_007353", "title": "Video. Mamma roma.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007354", "title": "Video. Multiplicity.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007355", "title": "Video. Nina takes a lover.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007356", "title": "Video. One, two, three.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_007357", "title": "Video. Pale rider.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007358", "title": "Video. Pee-wee's big adventure.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_007359", "title": "Video. They shoot horses, don't they?", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007355", "title": "Video. Nina takes a lover."}
+next: {"id": "upfiperiod_007357", "title": "Video. Pale rider."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. One, two, three,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. One, two, three.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, Oct). Video. One, two, three. <em>Sight and Sound</em>, <em>7</em>(10), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

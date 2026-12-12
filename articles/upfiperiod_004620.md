@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Demotion Man."
-title_html: "Video - <em>Demotion Man</em>."
+title: "Video. Demotion Man."
+title_html: "Video. <em>Demotion Man</em>."
 permalink: "/articles/upfiperiod_004620.html"
 objectid: "upfiperiod_004620"
 article_identifier: "UPFI-TCC-PER-00089.049"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 49
 issue_total: 112
-nearby: [{"id": "upfiperiod_004617", "title": "Video - <em>Hard Target</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004618", "title": "Video - <em>The Chaplin Early Years Collection</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004619", "title": "Video - <em>Hamlet</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004620", "title": "Video - <em>Demotion Man</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004621", "title": "Video - <em>Ghost in the Machine</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004622", "title": "Video - <em>The Killer (Diexue Shuang Xiong)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004623", "title": "Video - <em>Addams Family Values</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004619", "title": "Video - <em>Hamlet</em>."}
-next: {"id": "upfiperiod_004621", "title": "Video - <em>Ghost in the Machine</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Demotion Man</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Demotion Man</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Demotion Man. <em>Sight and Sound</em>, <em>4</em>(7), 59."}
+nearby: [{"id": "upfiperiod_004617", "title": "Video. <em>Hard Target</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004618", "title": "Video. <em>The Chaplin Early Years Collection</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004619", "title": "Video. <em>Hamlet</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004620", "title": "Video. <em>Demotion Man</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004621", "title": "Video. <em>Ghost in the Machine</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004622", "title": "Video. <em>The Killer (Diexue Shuang Xiong)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004623", "title": "Video. <em>Addams Family Values</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004619", "title": "Video. <em>Hamlet</em>."}
+next: {"id": "upfiperiod_004621", "title": "Video. <em>Ghost in the Machine</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Demotion Man</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Demotion Man</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Demotion Man. <em>Sight and Sound</em>, <em>4</em>(7), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

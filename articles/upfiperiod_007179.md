@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Coded warnings."
-title_html: "Editorial - Coded warnings."
+title: "Editorial. Coded warnings."
+title_html: "Editorial. Coded warnings."
 permalink: "/articles/upfiperiod_007179.html"
 objectid: "upfiperiod_007179"
 article_identifier: "UPFI-TCC-PER-00112.001"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 90
-nearby: [{"id": "upfiperiod_007179", "title": "Editorial - Coded warnings.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007180", "title": "The business - Hip-hop riots... Orion goes down... 'the wild one' reunion.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007181", "title": "Karlovy Vary Notes - Surviving the market.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007182", "title": "Baby, I don't care. ", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007179", "title": "Editorial. Coded warnings.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007180", "title": "The business. Hip-hop riots... Orion goes down... 'the wild one' reunion.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007181", "title": "Karlovy Vary Notes - Surviving the market.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007182", "title": "Baby, I don't care. ", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_007180", "title": "The business - Hip-hop riots... Orion goes down... 'the wild one' reunion."}
-citations: {"chicago": "Nick James, “Editorial - Coded warnings,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 3.", "mla": "James, Nick. “Editorial - Coded warnings.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 3.", "apa": "James, N. (1997, Sept). Editorial - Coded warnings. <em>Sight and Sound</em>, <em>7</em>(9), 3."}
+next: {"id": "upfiperiod_007180", "title": "The business. Hip-hop riots... Orion goes down... 'the wild one' reunion."}
+citations: {"chicago": "Nick James, “Editorial. Coded warnings,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 3.", "mla": "James, Nick. “Editorial. Coded warnings.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, p. 3.", "apa": "James, N. (1997, Sept). Editorial. Coded warnings. <em>Sight and Sound</em>, <em>7</em>(9), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

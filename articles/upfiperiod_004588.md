@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Angie."
-title_html: "Reviews - <em>Angie</em>."
+title: "Reviews. Angie."
+title_html: "Reviews. <em>Angie</em>."
 permalink: "/articles/upfiperiod_004588.html"
 objectid: "upfiperiod_004588"
 article_identifier: "UPFI-TCC-PER-00089.017"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 17
 issue_total: 112
-nearby: [{"id": "upfiperiod_004585", "title": "Books - Child's play - <em>Reading Audiences: Young People and the Media</em> & <em>Out of the Garden: Toys and Children's Culture in the Age of TV Marketing</em>.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_004586", "title": "Reviews - <em>The Adventure of Huck Finn</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_004587", "title": "Reviews - <em>The Air Up There</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_004588", "title": "Reviews - <em>Angie</em>.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_004589", "title": "Reviews - <em>Bad Girls</em>.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_004590", "title": "Reviews - <em>Beverly Hills Cop III</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_004591", "title": "Reviews - <em>The Chase</em>.", "pages": "p. 39 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004587", "title": "Reviews - <em>The Air Up There</em>."}
-next: {"id": "upfiperiod_004589", "title": "Reviews - <em>Bad Girls</em>."}
-citations: {"chicago": "Lizzie Francke, “Reviews - <em>Angie</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 36–37.", "mla": "Francke, Lizzie. “Reviews - <em>Angie</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, pp. 36–37.", "apa": "Francke, L. (1994, July). Reviews - Angie. <em>Sight and Sound</em>, <em>4</em>(7), 36–37."}
+nearby: [{"id": "upfiperiod_004585", "title": "Books. Child's play - <em>Reading Audiences: Young People and the Media</em> & <em>Out of the Garden: Toys and Children's Culture in the Age of TV Marketing</em>.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_004586", "title": "Reviews. <em>The Adventure of Huck Finn</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_004587", "title": "Reviews. <em>The Air Up There</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_004588", "title": "Reviews. <em>Angie</em>.", "pages": "pp. 36-37 (2 p)", "here": true}, {"id": "upfiperiod_004589", "title": "Reviews. <em>Bad Girls</em>.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_004590", "title": "Reviews. <em>Beverly Hills Cop III</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_004591", "title": "Reviews. <em>The Chase</em>.", "pages": "p. 39 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004587", "title": "Reviews. <em>The Air Up There</em>."}
+next: {"id": "upfiperiod_004589", "title": "Reviews. <em>Bad Girls</em>."}
+citations: {"chicago": "Lizzie Francke, “Reviews. <em>Angie</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 36–37.", "mla": "Francke, Lizzie. “Reviews. <em>Angie</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, pp. 36–37.", "apa": "Francke, L. (1994, July). Reviews. Angie. <em>Sight and Sound</em>, <em>4</em>(7), 36–37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

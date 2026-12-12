@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Fairytale a true story."
-title_html: "Reviews - Fairytale a true story."
+title: "Reviews. Fairytale a true story."
+title_html: "Reviews. Fairytale a true story."
 permalink: "/articles/upfiperiod_007860.html"
 objectid: "upfiperiod_007860"
 article_identifier: "UPFI-TCC-PER-00118.046"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 46
 issue_total: 119
-nearby: [{"id": "upfiperiod_007857", "title": "Reviews - Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007858", "title": "Reviews - Breaking up.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007859", "title": "Reviews - The butcher boy.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007860", "title": "Reviews - Fairytale a true story.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_007861", "title": "Reviews - Fallen.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007862", "title": "Reviews - Flubber.", "pages": "pp. 47-48 (1 p)", "here": false}, {"id": "upfiperiod_007863", "title": "Reviews - Gattaca.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007859", "title": "Reviews - The butcher boy."}
-next: {"id": "upfiperiod_007861", "title": "Reviews - Fallen."}
-citations: {"chicago": "Rob White, “Reviews - Fairytale a true story,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 45.", "mla": "White, Rob. “Reviews - Fairytale a true story.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 45.", "apa": "White, R. (1998, Mar). Reviews - Fairytale a true story. <em>Sight and Sound</em>, <em>8</em>(3), 45."}
+nearby: [{"id": "upfiperiod_007857", "title": "Reviews. Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007858", "title": "Reviews. Breaking up.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007859", "title": "Reviews. The butcher boy.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007860", "title": "Reviews. Fairytale a true story.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_007861", "title": "Reviews. Fallen.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_007862", "title": "Reviews. Flubber.", "pages": "pp. 47-48 (1 p)", "here": false}, {"id": "upfiperiod_007863", "title": "Reviews. Gattaca.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007859", "title": "Reviews. The butcher boy."}
+next: {"id": "upfiperiod_007861", "title": "Reviews. Fallen."}
+citations: {"chicago": "Rob White, “Reviews. Fairytale a true story,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 45.", "mla": "White, Rob. “Reviews. Fairytale a true story.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 45.", "apa": "White, R. (1998, Mar). Reviews. Fairytale a true story. <em>Sight and Sound</em>, <em>8</em>(3), 45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

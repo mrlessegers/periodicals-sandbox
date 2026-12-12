@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Vincent Gallo Superstar."
-title_html: "Opening shots - Vincent Gallo Superstar."
+title: "Opening shots. Vincent Gallo Superstar."
+title_html: "Opening shots. Vincent Gallo Superstar."
 permalink: "/articles/upfiperiod_009561.html"
 objectid: "upfiperiod_009561"
 article_identifier: "UPFI-TCC-PER-00143.002"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 2
 issue_total: 53
-nearby: [{"id": "upfiperiod_009560", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_009561", "title": "Opening shots - Vincent Gallo Superstar.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009562", "title": "Opening shots - Angst Alert. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009563", "title": "Opening shots - Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009564", "title": "Opening shots - Off With Her Head!", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009560", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_009561", "title": "Opening shots. Vincent Gallo Superstar.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009562", "title": "Opening shots. Angst Alert.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009563", "title": "Opening shots. Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009564", "title": "Opening shots. Off With Her Head!", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009560", "title": "Editor's letter. "}
-next: {"id": "upfiperiod_009562", "title": "Opening shots - Angst Alert. "}
-citations: {"chicago": "“Opening shots - Vincent Gallo Superstar,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 6.", "mla": "“Opening shots - Vincent Gallo Superstar.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 6.", "apa": "(2004, Nov-Dec). Opening shots - Vincent Gallo Superstar. <em>Film Comment</em>, <em>40</em>(6), 6."}
+next: {"id": "upfiperiod_009562", "title": "Opening shots. Angst Alert."}
+citations: {"chicago": "“Opening shots. Vincent Gallo Superstar,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 6.", "mla": "“Opening shots. Vincent Gallo Superstar.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 6.", "apa": "(2004, Nov-Dec). Opening shots. Vincent Gallo Superstar. <em>Film Comment</em>, <em>40</em>(6), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

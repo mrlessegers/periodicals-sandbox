@@ -26,7 +26,7 @@ issue_year: "1995"
 link_external: ""
 position: 3
 issue_total: 109
-nearby: [{"id": "upfiperiod_005671", "title": "Editorial - Same old song.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005672", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005673", "title": "London Notes - British Margins.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_005674", "title": "Apollo and Newt.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_005675", "title": "Space Looks.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_005676", "title": "Poet of Time.", "pages": "pp. 12-16 (5 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005671", "title": "Editorial. Same old song.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005672", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005673", "title": "London Notes - British Margins.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_005674", "title": "Apollo and Newt.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_005675", "title": "Space Looks.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_005676", "title": "Poet of Time.", "pages": "pp. 12-16 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_005672", "title": "The Business. "}
 next: {"id": "upfiperiod_005674", "title": "Apollo and Newt."}
 citations: {"chicago": "Nick Thomas, “London Notes - British Margins,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 5.", "mla": "Thomas, Nick. “London Notes - British Margins.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 5.", "apa": "Thomas, N. (1995, Sept). London Notes - British Margins. <em>Sight and Sound</em>, <em>5</em>(9), 5."}

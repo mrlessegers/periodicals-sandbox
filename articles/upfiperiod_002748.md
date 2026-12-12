@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - Russian Ark."
-title_html: "Staff Recommendations - Russian Ark."
+title: "Staff Recommendations. Russian Ark."
+title_html: "Staff Recommendations. Russian Ark."
 permalink: "/articles/upfiperiod_002748.html"
 objectid: "upfiperiod_002748"
 article_identifier: "UPFI-TCC-PER-00070.025"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 25
 issue_total: 36
-nearby: [{"id": "upfiperiod_002745", "title": "Staff Recommendations - The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002746", "title": "Staff Recommendations - In the House.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002747", "title": "Staff Recommendations - A Letter to Three Wives.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002748", "title": "Staff Recommendations - Russian Ark.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_002749", "title": "Book Reviews - Allan Dwan and the Rise and Decline of the Hollywood studios.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002750", "title": "Book Reviews - The Wes Anderson Collection.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002751", "title": "Book Reviews - Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece.", "pages": "pp. 62-63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002747", "title": "Staff Recommendations - A Letter to Three Wives."}
-next: {"id": "upfiperiod_002749", "title": "Book Reviews - Allan Dwan and the Rise and Decline of the Hollywood studios."}
-citations: {"chicago": "Louis Menashe, “Staff Recommendations - Russian Ark,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 59.", "mla": "Menashe, Louis. “Staff Recommendations - Russian Ark.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 59.", "apa": "Menashe, L. (2014, Spring). Staff Recommendations - Russian Ark. <em>Cineaste</em>, <em>39</em>(2), 59."}
+nearby: [{"id": "upfiperiod_002745", "title": "Staff Recommendations. The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002746", "title": "Staff Recommendations. In the House.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002747", "title": "Staff Recommendations. A Letter to Three Wives.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002748", "title": "Staff Recommendations. Russian Ark.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_002749", "title": "Book Reviews. Allan Dwan and the Rise and Decline of the Hollywood studios.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002750", "title": "Book Reviews. The Wes Anderson Collection.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002751", "title": "Book Reviews. Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece.", "pages": "pp. 62-63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002747", "title": "Staff Recommendations. A Letter to Three Wives."}
+next: {"id": "upfiperiod_002749", "title": "Book Reviews. Allan Dwan and the Rise and Decline of the Hollywood studios."}
+citations: {"chicago": "Louis Menashe, “Staff Recommendations. Russian Ark,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 59.", "mla": "Menashe, Louis. “Staff Recommendations. Russian Ark.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 59.", "apa": "Menashe, L. (2014, Spring). Staff Recommendations. Russian Ark. <em>Cineaste</em>, <em>39</em>(2), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

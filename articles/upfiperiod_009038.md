@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The industry - Bleed for this."
-title_html: "The industry - Bleed for this."
+title: "The industry. Bleed for this."
+title_html: "The industry. Bleed for this."
 permalink: "/articles/upfiperiod_009038.html"
 objectid: "upfiperiod_009038"
 article_identifier: "UPFI-TCC-PER-00130.010"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 10
 issue_total: 89
-nearby: [{"id": "upfiperiod_009035", "title": "Rushes - Paris is burning.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009036", "title": "Rushes - Masked and anonymous.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009037", "title": "Rushes - It's all true.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009038", "title": "The industry - Bleed for this.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_009039", "title": "The industry - The numbers: my scientology movie.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009040", "title": "The natural.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_009041", "title": "Poetry in motion.", "pages": "pp. 20-23 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_009037", "title": "Rushes - It's all true."}
-next: {"id": "upfiperiod_009039", "title": "The industry - The numbers: my scientology movie."}
-citations: {"chicago": "Charles Gant, “The industry - Bleed for this,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 14–15.", "mla": "Gant, Charles. “The industry - Bleed for this.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 14–15.", "apa": "Gant, C. (2016, Dec). The industry - Bleed for this. <em>Sight and Sound</em>, <em>26</em>(12), 14–15."}
+nearby: [{"id": "upfiperiod_009035", "title": "Rushes. Paris is burning.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009036", "title": "Rushes. Masked and anonymous.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009037", "title": "Rushes. It's all true.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009038", "title": "The industry. Bleed for this.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_009039", "title": "The industry. The numbers: my scientology movie.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009040", "title": "The natural.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_009041", "title": "Poetry in motion.", "pages": "pp. 20-23 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_009037", "title": "Rushes. It's all true."}
+next: {"id": "upfiperiod_009039", "title": "The industry. The numbers: my scientology movie."}
+citations: {"chicago": "Charles Gant, “The industry. Bleed for this,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 14–15.", "mla": "Gant, Charles. “The industry. Bleed for this.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 14–15.", "apa": "Gant, C. (2016, Dec). The industry. Bleed for this. <em>Sight and Sound</em>, <em>26</em>(12), 14–15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

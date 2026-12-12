@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Knights."
-title_html: "Video - <em>Knights</em>."
+title: "Video. Knights."
+title_html: "Video. <em>Knights</em>."
 permalink: "/articles/upfiperiod_004749.html"
 objectid: "upfiperiod_004749"
 article_identifier: "UPFI-TCC-PER-00090.065"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 65
 issue_total: 112
-nearby: [{"id": "upfiperiod_004746", "title": "Video - <em>Fist of Honor</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004747", "title": "Video - <em>Forced to Kill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004748", "title": "Video - <em>Indecent Behaviour</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004749", "title": "Video - <em>Knights</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004750", "title": "Private View - Acting up. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004751", "title": "Video - <em>Last Light</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004752", "title": "Video - <em>The Last Outlaw</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004748", "title": "Video - <em>Indecent Behaviour</em>."}
-next: {"id": "upfiperiod_004750", "title": "Private View - Acting up. "}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Knights</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Knights</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Knights. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
+nearby: [{"id": "upfiperiod_004746", "title": "Video. <em>Fist of Honor</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004747", "title": "Video. <em>Forced to Kill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004748", "title": "Video. <em>Indecent Behaviour</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004749", "title": "Video. <em>Knights</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004750", "title": "Private View. Acting up.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004751", "title": "Video. <em>Last Light</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004752", "title": "Video. <em>The Last Outlaw</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004748", "title": "Video. <em>Indecent Behaviour</em>."}
+next: {"id": "upfiperiod_004750", "title": "Private View. Acting up."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Knights</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Knights</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Knights. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

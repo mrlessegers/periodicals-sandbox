@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The deal - Turdwars: the final frontier."
-title_html: "The deal - Turdwars: the final frontier."
+title: "The deal. Turdwars: the final frontier."
+title_html: "The deal. Turdwars: the final frontier."
 permalink: "/articles/upfiperiod_007936.html"
 objectid: "upfiperiod_007936"
 article_identifier: "UPFI-TCC-PER-00119.002"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 2
 issue_total: 97
-nearby: [{"id": "upfiperiod_007935", "title": "Editorial - Phoney war.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007936", "title": "The deal - Turdwars: the final frontier.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_007937", "title": "The deal - Vive la difference!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007938", "title": "The deal - Studios for sale.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007939", "title": "The deal - Love hurts.", "pages": "p. 5 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007935", "title": "Editorial - Phoney war."}
-next: {"id": "upfiperiod_007937", "title": "The deal - Vive la difference!"}
-citations: {"chicago": "“The deal - Turdwars: the final frontier,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 4.", "mla": "“The deal - Turdwars: the final frontier.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 4.", "apa": "(1998, Apr). The deal - Turdwars: the final frontier. <em>Sight and Sound</em>, <em>8</em>(4), 4."}
+nearby: [{"id": "upfiperiod_007935", "title": "Editorial. Phoney war.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007936", "title": "The deal. Turdwars: the final frontier.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_007937", "title": "The deal. Vive la difference!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007938", "title": "The deal. Studios for sale.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007939", "title": "The deal. Love hurts.", "pages": "p. 5 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007935", "title": "Editorial. Phoney war."}
+next: {"id": "upfiperiod_007937", "title": "The deal. Vive la difference!"}
+citations: {"chicago": "“The deal. Turdwars: the final frontier,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 4.", "mla": "“The deal. Turdwars: the final frontier.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 4.", "apa": "(1998, Apr). The deal. Turdwars: the final frontier. <em>Sight and Sound</em>, <em>8</em>(4), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

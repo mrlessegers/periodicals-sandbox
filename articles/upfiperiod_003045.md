@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Waiting."
-title_html: "Reviews - <em>Waiting</em>."
+title: "Reviews. Waiting."
+title_html: "Reviews. <em>Waiting</em>."
 permalink: "/articles/upfiperiod_003045.html"
 objectid: "upfiperiod_003045"
 article_identifier: "UPFI-TCC-PER-00077.047"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 47
 issue_total: 151
-nearby: [{"id": "upfiperiod_003042", "title": "Reviews - <em>Sleepwalkers</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_003043", "title": "Reviews - <em>Stepkids</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003044", "title": "Reviews - <em>La Tarea (Homework)</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003045", "title": "Reviews - <em>Waiting</em>.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_003046", "title": "Reviews - <em>An Ungentlemanly Act</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_003047", "title": "Video - <em>Billy Bathgate</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003048", "title": "Video - <em>Curly Sue</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003044", "title": "Reviews - <em>La Tarea (Homework)</em>."}
-next: {"id": "upfiperiod_003046", "title": "Reviews - <em>An Ungentlemanly Act</em>."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - <em>Waiting</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 64–65.", "mla": "Macnab, Geoffrey. “Reviews - <em>Waiting</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, pp. 64–65.", "apa": "Macnab, G. (1992, Aug). Reviews - Waiting. <em>Sight and Sound</em>, <em>2</em>(4), 64–65."}
+nearby: [{"id": "upfiperiod_003042", "title": "Reviews. <em>Sleepwalkers</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_003043", "title": "Reviews. <em>Stepkids</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003044", "title": "Reviews. <em>La Tarea (Homework)</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003045", "title": "Reviews. <em>Waiting</em>.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_003046", "title": "Reviews. <em>An Ungentlemanly Act</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_003047", "title": "Video. <em>Billy Bathgate</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003048", "title": "Video. <em>Curly Sue</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003044", "title": "Reviews. <em>La Tarea (Homework)</em>."}
+next: {"id": "upfiperiod_003046", "title": "Reviews. <em>An Ungentlemanly Act</em>."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. <em>Waiting</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 64–65.", "mla": "Macnab, Geoffrey. “Reviews. <em>Waiting</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, pp. 64–65.", "apa": "Macnab, G. (1992, Aug). Reviews. Waiting. <em>Sight and Sound</em>, <em>2</em>(4), 64–65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

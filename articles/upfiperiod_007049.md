@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Born to defend."
-title_html: "Video - Born to defend."
+title: "Video. Born to defend."
+title_html: "Video. Born to defend."
 permalink: "/articles/upfiperiod_007049.html"
 objectid: "upfiperiod_007049"
 article_identifier: "UPFI-TCC-PER-00110.088"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 88
 issue_total: 90
-nearby: [{"id": "upfiperiod_007046", "title": "Video - Through the olive trees/ zir-e darakhtan-e zeyton/ under the olive trees.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007047", "title": "Video - Trinity is still my name/ ... continuavano a chiamarlo trinita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007048", "title": "Video - The trouble with Harry.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007049", "title": "Video - Born to defend.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007050", "title": "Video - Code of honour.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007051", "title": "Video - Lorna.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007048", "title": "Video - The trouble with Harry."}
-next: {"id": "upfiperiod_007050", "title": "Video - Code of honour."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Born to defend,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Born to defend.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Born to defend. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
+nearby: [{"id": "upfiperiod_007046", "title": "Video. Through the olive trees/ zir-e darakhtan-e zeyton/ under the olive trees.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007047", "title": "Video. Trinity is still my name/ ... continuavano a chiamarlo trinita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007048", "title": "Video. The trouble with Harry.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007049", "title": "Video. Born to defend.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007050", "title": "Video. Code of honour.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007051", "title": "Video. Lorna.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007048", "title": "Video. The trouble with Harry."}
+next: {"id": "upfiperiod_007050", "title": "Video. Code of honour."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Born to defend,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Born to defend.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. Born to defend. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

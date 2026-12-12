@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Theory of Achievement."
-title_html: "Reviews - <em>Theory of Achievement</em>."
+title: "Reviews. Theory of Achievement."
+title_html: "Reviews. <em>Theory of Achievement</em>."
 permalink: "/articles/upfiperiod_004138.html"
 objectid: "upfiperiod_004138"
 article_identifier: "UPFI-TCC-PER-00085.036"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 36
 issue_total: 104
-nearby: [{"id": "upfiperiod_004135", "title": "Reviews - <em>Tokyo Monogatari (Tokyo Story)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004136", "title": "Reviews - <em>Ambition</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004137", "title": "Reviews - <em>Surviving Desire</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004138", "title": "Reviews - <em>Theory of Achievement</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_004139", "title": "Video - <em>Unforgiven</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_004140", "title": "Video - <em>Jason Goes to Hell: The Final Friday</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_004141", "title": "Video - <em>La Grande bouffe (Blow-Out)</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004137", "title": "Reviews - <em>Surviving Desire</em>."}
-next: {"id": "upfiperiod_004139", "title": "Video - <em>Unforgiven</em>."}
-citations: {"chicago": "Ben Thompson, “Reviews - <em>Theory of Achievement</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 64.", "mla": "Thompson, Ben. “Reviews - <em>Theory of Achievement</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 64.", "apa": "Thompson, B. (1994, Feb). Reviews - Theory of Achievement. <em>Sight and Sound</em>, <em>4</em>(2), 64."}
+nearby: [{"id": "upfiperiod_004135", "title": "Reviews. <em>Tokyo Monogatari (Tokyo Story)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004136", "title": "Reviews. <em>Ambition</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004137", "title": "Reviews. <em>Surviving Desire</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_004138", "title": "Reviews. <em>Theory of Achievement</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_004139", "title": "Video. <em>Unforgiven</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_004140", "title": "Video. <em>Jason Goes to Hell: The Final Friday</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_004141", "title": "Video. <em>La Grande bouffe (Blow-Out)</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004137", "title": "Reviews. <em>Surviving Desire</em>."}
+next: {"id": "upfiperiod_004139", "title": "Video. <em>Unforgiven</em>."}
+citations: {"chicago": "Ben Thompson, “Reviews. <em>Theory of Achievement</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 64.", "mla": "Thompson, Ben. “Reviews. <em>Theory of Achievement</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 64.", "apa": "Thompson, B. (1994, Feb). Reviews. Theory of Achievement. <em>Sight and Sound</em>, <em>4</em>(2), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

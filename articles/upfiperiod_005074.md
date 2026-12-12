@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Dark Half."
-title_html: "Video - <em>The Dark Half</em>."
+title: "Video. The Dark Half."
+title_html: "Video. <em>The Dark Half</em>."
 permalink: "/articles/upfiperiod_005074.html"
 objectid: "upfiperiod_005074"
 article_identifier: "UPFI-TCC-PER-00093.052"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 52
 issue_total: 109
-nearby: [{"id": "upfiperiod_005071", "title": "Video - <em>Back in the USSR</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005072", "title": "Video - <em>The Chase</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005073", "title": "Video - <em>Cool Runnings</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005074", "title": "Video - <em>The Dark Half</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005075", "title": "Video - <em>Grumpy Old Men</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005076", "title": "Video - <em>Kika</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005077", "title": "Video - <em>Needful Things</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005073", "title": "Video - <em>Cool Runnings</em>."}
-next: {"id": "upfiperiod_005075", "title": "Video - <em>Grumpy Old Men</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Dark Half</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Dark Half</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - The Dark Half. <em>Sight and Sound</em>, <em>4</em>(12), 60."}
+nearby: [{"id": "upfiperiod_005071", "title": "Video. <em>Back in the USSR</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005072", "title": "Video. <em>The Chase</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005073", "title": "Video. <em>Cool Runnings</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005074", "title": "Video. <em>The Dark Half</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005075", "title": "Video. <em>Grumpy Old Men</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005076", "title": "Video. <em>Kika</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005077", "title": "Video. <em>Needful Things</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005073", "title": "Video. <em>Cool Runnings</em>."}
+next: {"id": "upfiperiod_005075", "title": "Video. <em>Grumpy Old Men</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Dark Half</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Dark Half</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. The Dark Half. <em>Sight and Sound</em>, <em>4</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

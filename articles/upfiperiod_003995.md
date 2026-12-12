@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The Incredibly Strange Film Book."
-title_html: "Books - <em>The Incredibly Strange Film Book</em>."
+title: "Books. The Incredibly Strange Film Book."
+title_html: "Books. <em>The Incredibly Strange Film Book</em>."
 permalink: "/articles/upfiperiod_003995.html"
 objectid: "upfiperiod_003995"
 article_identifier: "UPFI-TCC-PER-00084.017"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 17
 issue_total: 123
-nearby: [{"id": "upfiperiod_003992", "title": "Books - Toon Culture - <em>Animating Culture: Hollywood Cartoons from the Sound Era</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003993", "title": "Books - <em>Cinema: The First Hundred Years</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003994", "title": "Books - <em>Nazi-Retro Film: How German Narrative Cinema Remembers the Past</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003995", "title": "Books - <em>The Incredibly Strange Film Book</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_003996", "title": "Books - <em>The Faber Book of Movie Verse</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003997", "title": "Reviews  - <em>American Heart</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003998", "title": "Reviews  - <em>Ba Wang Bie Ji (Farewell My Concubine)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003994", "title": "Books - <em>Nazi-Retro Film: How German Narrative Cinema Remembers the Past</em>."}
-next: {"id": "upfiperiod_003996", "title": "Books - <em>The Faber Book of Movie Verse</em>."}
-citations: {"chicago": "“Books - <em>The Incredibly Strange Film Book</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 38.", "mla": "“Books - <em>The Incredibly Strange Film Book</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 38.", "apa": "(1994, Jan). Books - The Incredibly Strange Film Book. <em>Sight and Sound</em>, <em>4</em>(1), 38."}
+nearby: [{"id": "upfiperiod_003992", "title": "Books. Toon Culture - <em>Animating Culture: Hollywood Cartoons from the Sound Era</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003993", "title": "Books. <em>Cinema: The First Hundred Years</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003994", "title": "Books. <em>Nazi-Retro Film: How German Narrative Cinema Remembers the Past</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003995", "title": "Books. <em>The Incredibly Strange Film Book</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_003996", "title": "Books. <em>The Faber Book of Movie Verse</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_003997", "title": "Reviews . <em>American Heart</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003998", "title": "Reviews . <em>Ba Wang Bie Ji (Farewell My Concubine)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003994", "title": "Books. <em>Nazi-Retro Film: How German Narrative Cinema Remembers the Past</em>."}
+next: {"id": "upfiperiod_003996", "title": "Books. <em>The Faber Book of Movie Verse</em>."}
+citations: {"chicago": "“Books. <em>The Incredibly Strange Film Book</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 38.", "mla": "“Books. <em>The Incredibly Strange Film Book</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 38.", "apa": "(1994, Jan). Books. The Incredibly Strange Film Book. <em>Sight and Sound</em>, <em>4</em>(1), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

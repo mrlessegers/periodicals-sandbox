@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Queen emeraldas."
-title_html: "Video tapevine - Queen emeraldas."
+title: "Video tapevine. Queen emeraldas."
+title_html: "Video tapevine. Queen emeraldas."
 permalink: "/articles/upfiperiod_011796.html"
 objectid: "upfiperiod_011796"
 article_identifier: "UPFI-TCC-PER-00164.015"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 15
 issue_total: 43
-nearby: [{"id": "upfiperiod_011793", "title": "Video tapevine - Man-eater.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011794", "title": "Video tapevine - The phantom planet.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011795", "title": "Video tapevine - Puzzle.", "pages": "pp. 18-20 (2 p)", "here": false}, {"id": "upfiperiod_011796", "title": "Video tapevine - Queen emeraldas.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_011797", "title": "Video tapevine - Riki-oh: the story of Ricky.", "pages": "pp. 21-22 (2 p)", "here": false}, {"id": "upfiperiod_011798", "title": "Video tapevine - Schlock!", "pages": "pp. 22-24 (3 p)", "here": false}, {"id": "upfiperiod_011799", "title": "Video tapevine - Sofi.", "pages": "pp. 24-25 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011795", "title": "Video tapevine - Puzzle."}
-next: {"id": "upfiperiod_011797", "title": "Video tapevine - Riki-oh: the story of Ricky."}
-citations: {"chicago": "Darren Gross, “Video tapevine - Queen emeraldas,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 20–21.", "mla": "Gross, Darren. “Video tapevine - Queen emeraldas.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 20–21.", "apa": "Gross, D. (2000, Apr). Video tapevine - Queen emeraldas. <em>Video Watchdog</em>, <em>1</em>(58), 20–21."}
+nearby: [{"id": "upfiperiod_011793", "title": "Video tapevine. Man-eater.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011794", "title": "Video tapevine. The phantom planet.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011795", "title": "Video tapevine. Puzzle.", "pages": "pp. 18-20 (2 p)", "here": false}, {"id": "upfiperiod_011796", "title": "Video tapevine. Queen emeraldas.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_011797", "title": "Video tapevine. Riki-oh: the story of Ricky.", "pages": "pp. 21-22 (2 p)", "here": false}, {"id": "upfiperiod_011798", "title": "Video tapevine. Schlock!", "pages": "pp. 22-24 (3 p)", "here": false}, {"id": "upfiperiod_011799", "title": "Video tapevine. Sofi.", "pages": "pp. 24-25 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011795", "title": "Video tapevine. Puzzle."}
+next: {"id": "upfiperiod_011797", "title": "Video tapevine. Riki-oh: the story of Ricky."}
+citations: {"chicago": "Darren Gross, “Video tapevine. Queen emeraldas,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 20–21.", "mla": "Gross, Darren. “Video tapevine. Queen emeraldas.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 20–21.", "apa": "Gross, D. (2000, Apr). Video tapevine. Queen emeraldas. <em>Video Watchdog</em>, <em>1</em>(58), 20–21."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Puzzle."
-title_html: "Video tapevine - Puzzle."
+title: "Video tapevine. Puzzle."
+title_html: "Video tapevine. Puzzle."
 permalink: "/articles/upfiperiod_011795.html"
 objectid: "upfiperiod_011795"
 article_identifier: "UPFI-TCC-PER-00164.014"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 14
 issue_total: 43
-nearby: [{"id": "upfiperiod_011792", "title": "Video tapevine - The intruder.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011793", "title": "Video tapevine - Man-eater.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011794", "title": "Video tapevine - The phantom planet.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011795", "title": "Video tapevine - Puzzle.", "pages": "pp. 18-20 (2 p)", "here": true}, {"id": "upfiperiod_011796", "title": "Video tapevine - Queen emeraldas.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_011797", "title": "Video tapevine - Riki-oh: the story of Ricky.", "pages": "pp. 21-22 (2 p)", "here": false}, {"id": "upfiperiod_011798", "title": "Video tapevine - Schlock!", "pages": "pp. 22-24 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011794", "title": "Video tapevine - The phantom planet."}
-next: {"id": "upfiperiod_011796", "title": "Video tapevine - Queen emeraldas."}
-citations: {"chicago": "Richard Harland Smith, “Video tapevine - Puzzle,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 18–20.", "mla": "Smith, Richard Harland. “Video tapevine - Puzzle.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 18–20.", "apa": "Smith, R. H. (2000, Apr). Video tapevine - Puzzle. <em>Video Watchdog</em>, <em>1</em>(58), 18–20."}
+nearby: [{"id": "upfiperiod_011792", "title": "Video tapevine. The intruder.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011793", "title": "Video tapevine. Man-eater.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011794", "title": "Video tapevine. The phantom planet.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011795", "title": "Video tapevine. Puzzle.", "pages": "pp. 18-20 (2 p)", "here": true}, {"id": "upfiperiod_011796", "title": "Video tapevine. Queen emeraldas.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_011797", "title": "Video tapevine. Riki-oh: the story of Ricky.", "pages": "pp. 21-22 (2 p)", "here": false}, {"id": "upfiperiod_011798", "title": "Video tapevine. Schlock!", "pages": "pp. 22-24 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011794", "title": "Video tapevine. The phantom planet."}
+next: {"id": "upfiperiod_011796", "title": "Video tapevine. Queen emeraldas."}
+citations: {"chicago": "Richard Harland Smith, “Video tapevine. Puzzle,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 18–20.", "mla": "Smith, Richard Harland. “Video tapevine. Puzzle.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 18–20.", "apa": "Smith, R. H. (2000, Apr). Video tapevine. Puzzle. <em>Video Watchdog</em>, <em>1</em>(58), 18–20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

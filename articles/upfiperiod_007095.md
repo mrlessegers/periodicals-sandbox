@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Box of moonlight & notes from overboard: a film-maker's diary."
-title_html: "Books - Box of moonlight & notes from overboard: a film-maker's diary."
+title: "Books. Box of moonlight & notes from overboard: a film-maker's diary."
+title_html: "Books. Box of moonlight & notes from overboard: a film-maker's diary."
 permalink: "/articles/upfiperiod_007095.html"
 objectid: "upfiperiod_007095"
 article_identifier: "UPFI-TCC-PER-00111.043"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 43
 issue_total: 125
-nearby: [{"id": "upfiperiod_007092", "title": "Books - In the zone: the twilight world of Rod Serling.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007093", "title": "Books - Narratives in popular culture, media, and everyday life.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007094", "title": "Books - RAF bomber command: in fact, film, and fiction.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007095", "title": "Books - Box of moonlight & notes from overboard: a film-maker's diary.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007096", "title": "Books - Who is Andy Warhol?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007097", "title": "Books - Secret & lies.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007098", "title": "Books - The talking pictures: Interviews with contemporary British film-makers.", "pages": "p. 33 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007094", "title": "Books - RAF bomber command: in fact, film, and fiction."}
-next: {"id": "upfiperiod_007096", "title": "Books - Who is Andy Warhol?"}
-citations: {"chicago": "Nick Roddick, “Books - Box of moonlight & notes from overboard: a film-maker's diary,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 33.", "mla": "Roddick, Nick. “Books - Box of moonlight & notes from overboard: a film-maker's diary.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 33.", "apa": "Roddick, N. (1997, Aug). Books - Box of moonlight & notes from overboard: a film-maker's diary. <em>Sight and Sound</em>, <em>7</em>(8), 33."}
+nearby: [{"id": "upfiperiod_007092", "title": "Books. In the zone: the twilight world of Rod Serling.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007093", "title": "Books. Narratives in popular culture, media, and everyday life.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007094", "title": "Books. RAF bomber command: in fact, film, and fiction.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007095", "title": "Books. Box of moonlight & notes from overboard: a film-maker's diary.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_007096", "title": "Books. Who is Andy Warhol?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007097", "title": "Books. Secret & lies.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007098", "title": "Books. The talking pictures: Interviews with contemporary British film-makers.", "pages": "p. 33 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007094", "title": "Books. RAF bomber command: in fact, film, and fiction."}
+next: {"id": "upfiperiod_007096", "title": "Books. Who is Andy Warhol?"}
+citations: {"chicago": "Nick Roddick, “Books. Box of moonlight & notes from overboard: a film-maker's diary,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 33.", "mla": "Roddick, Nick. “Books. Box of moonlight & notes from overboard: a film-maker's diary.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 33.", "apa": "Roddick, N. (1997, Aug). Books. Box of moonlight & notes from overboard: a film-maker's diary. <em>Sight and Sound</em>, <em>7</em>(8), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

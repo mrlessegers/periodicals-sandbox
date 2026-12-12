@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - Andre Bazin's New Media."
-title_html: "Book Reviews - Andre Bazin's New Media."
+title: "Book Reviews. Andre Bazin's New Media."
+title_html: "Book Reviews. Andre Bazin's New Media."
 permalink: "/articles/upfiperiod_002789.html"
 objectid: "upfiperiod_002789"
 article_identifier: "UPFI-TCC-PER-00071.029"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 29
 issue_total: 38
-nearby: [{"id": "upfiperiod_002786", "title": "Staff Recommendations - That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews - A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002788", "title": "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002789", "title": "Book Reviews - Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": true}, {"id": "upfiperiod_002790", "title": "Book Reviews - Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_002791", "title": "Book Reviews - Phantom Ladies: Hollywood Horror and the Home Front.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002792", "title": "Book Reviews - Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds.", "pages": "pp. 75--77 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002788", "title": "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."}
-next: {"id": "upfiperiod_002790", "title": "Book Reviews - Asghar Farhadi: Life and Cinema."}
-citations: {"chicago": "Nafis Shafizadeh, “Book Reviews - Andre Bazin's New Media,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 72–73.", "mla": "Shafizadeh, Nafis. “Book Reviews - Andre Bazin's New Media.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 72–73.", "apa": "Shafizadeh, N. (2015, Fall). Book Reviews - Andre Bazin's New Media. <em>Cineaste</em>, <em>40</em>(4), 72–73."}
+nearby: [{"id": "upfiperiod_002786", "title": "Staff Recommendations. That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews. A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002788", "title": "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002789", "title": "Book Reviews. Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": true}, {"id": "upfiperiod_002790", "title": "Book Reviews. Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_002791", "title": "Book Reviews. Phantom Ladies: Hollywood Horror and the Home Front.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002792", "title": "Book Reviews. Film Criticism, the Cold War, and the Blacklist: Reading the Hollywood Reds.", "pages": "pp. 75--77 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002788", "title": "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."}
+next: {"id": "upfiperiod_002790", "title": "Book Reviews. Asghar Farhadi: Life and Cinema."}
+citations: {"chicago": "Nafis Shafizadeh, “Book Reviews. Andre Bazin's New Media,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 72–73.", "mla": "Shafizadeh, Nafis. “Book Reviews. Andre Bazin's New Media.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 72–73.", "apa": "Shafizadeh, N. (2015, Fall). Book Reviews. Andre Bazin's New Media. <em>Cineaste</em>, <em>40</em>(4), 72–73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "2003"
 link_external: ""
 position: 10
 issue_total: 64
-nearby: [{"id": "upfiperiod_009342", "title": "Opening Shots - The Fast Runner.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009343", "title": "Opening Shots - I am Ironman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009344", "title": "Opening Shots - Short Ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009345", "title": "Frame-Up: Up-and-Comers to Watch: Shelly Cole.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009346", "title": "Opening Shots - Guilty Pleasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009347", "title": "Opening Shots - Coming Soon to a Decoder Box Near You. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009348", "title": "Opening Shots - Off the Shelf: Bollywood Dreams. ", "pages": "p. 9 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009344", "title": "Opening Shots - Short Ends."}
-next: {"id": "upfiperiod_009346", "title": "Opening Shots - Guilty Pleasures."}
+nearby: [{"id": "upfiperiod_009342", "title": "Opening Shots. The Fast Runner.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009343", "title": "Opening Shots. I am Ironman.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009344", "title": "Opening Shots. Short Ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009345", "title": "Frame-Up: Up-and-Comers to Watch: Shelly Cole.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009346", "title": "Opening Shots. Guilty Pleasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009347", "title": "Opening Shots. Coming Soon to a Decoder Box Near You.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009348", "title": "Opening Shots. Off the Shelf: Bollywood Dreams.", "pages": "p. 9 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009344", "title": "Opening Shots. Short Ends."}
+next: {"id": "upfiperiod_009346", "title": "Opening Shots. Guilty Pleasures."}
 citations: {"chicago": "“Frame-Up: Up-and-Comers to Watch: Shelly Cole,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 6.", "mla": "“Frame-Up: Up-and-Comers to Watch: Shelly Cole.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 6.", "apa": "(2003, July-Aug). Frame-Up: Up-and-Comers to Watch: Shelly Cole. <em>Film Comment</em>, <em>39</em>(4), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

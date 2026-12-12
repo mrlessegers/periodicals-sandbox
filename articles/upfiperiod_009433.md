@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - Greendale."
-title_html: "Review - Greendale."
+title: "Review. Greendale."
+title_html: "Review. Greendale."
 permalink: "/articles/upfiperiod_009433.html"
 objectid: "upfiperiod_009433"
 article_identifier: "UPFI-TCC-PER-00140.033"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 33
 issue_total: 51
-nearby: [{"id": "upfiperiod_009430", "title": "Festivals - Rotterdam: live through this.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009431", "title": "Storyboard - crisis in the life of an actor: new fiction", "pages": "pp. 63-69 (7 p)", "here": false}, {"id": "upfiperiod_009432", "title": "Review - The saddest music in the world.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009433", "title": "Review - Greendale.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_009434", "title": "Review - mayor of the sunset strip. ", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009435", "title": "Review - saved!", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009436", "title": "Off the shelf - the distributor as superstar.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009432", "title": "Review - The saddest music in the world."}
-next: {"id": "upfiperiod_009434", "title": "Review - mayor of the sunset strip. "}
-citations: {"chicago": "Wesley Morris, “Review - Greendale,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 70–71.", "mla": "Morris, Wesley. “Review - Greendale.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 70–71.", "apa": "Morris, W. (2004, Mar-Apr). Review - Greendale. <em>Film Comment</em>, <em>40</em>(2), 70–71."}
+nearby: [{"id": "upfiperiod_009430", "title": "Festivals. Rotterdam: live through this.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009431", "title": "Storyboard. crisis in the life of an actor: new fiction", "pages": "pp. 63-69 (7 p)", "here": false}, {"id": "upfiperiod_009432", "title": "Review. The saddest music in the world.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009433", "title": "Review. Greendale.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_009434", "title": "Review. mayor of the sunset strip.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009435", "title": "Review. saved!", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009436", "title": "Off the shelf. the distributor as superstar.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009432", "title": "Review. The saddest music in the world."}
+next: {"id": "upfiperiod_009434", "title": "Review. mayor of the sunset strip."}
+citations: {"chicago": "Wesley Morris, “Review. Greendale,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 70–71.", "mla": "Morris, Wesley. “Review. Greendale.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 70–71.", "apa": "Morris, W. (2004, Mar-Apr). Review. Greendale. <em>Film Comment</em>, <em>40</em>(2), 70–71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

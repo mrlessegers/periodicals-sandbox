@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - Undercover Blues."
-title_html: "Reviews  - <em>Undercover Blues</em>."
+title: "Reviews . Undercover Blues."
+title_html: "Reviews . <em>Undercover Blues</em>."
 permalink: "/articles/upfiperiod_004012.html"
 objectid: "upfiperiod_004012"
 article_identifier: "UPFI-TCC-PER-00084.034"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 34
 issue_total: 123
-nearby: [{"id": "upfiperiod_004009", "title": "Reviews  - <em>Le Roman de Renard (The Tale of the Fox)</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004010", "title": "Reviews  - <em>The Secret Adventures of Tom Thumb</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004011", "title": "Reviews  - <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004012", "title": "Reviews  - <em>Undercover Blues</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_004013", "title": "Reviews  - <em>Down Among the Big Boys</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004014", "title": "Reviews  - <em>Money For Nothing</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004015", "title": "Reviews  - <em>Royal Celebration</em>.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004011", "title": "Reviews  - <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>."}
-next: {"id": "upfiperiod_004013", "title": "Reviews  - <em>Down Among the Big Boys</em>."}
-citations: {"chicago": "Amanda Lipman, “Reviews  - <em>Undercover Blues</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 54–55.", "mla": "Lipman, Amanda. “Reviews  - <em>Undercover Blues</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, pp. 54–55.", "apa": "Lipman, A. (1994, Jan). Reviews  - Undercover Blues. <em>Sight and Sound</em>, <em>4</em>(1), 54–55."}
+nearby: [{"id": "upfiperiod_004009", "title": "Reviews . <em>Le Roman de Renard (The Tale of the Fox)</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004010", "title": "Reviews . <em>The Secret Adventures of Tom Thumb</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004011", "title": "Reviews . <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004012", "title": "Reviews . <em>Undercover Blues</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_004013", "title": "Reviews . <em>Down Among the Big Boys</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004014", "title": "Reviews . <em>Money For Nothing</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004015", "title": "Reviews . <em>Royal Celebration</em>.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004011", "title": "Reviews . <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>."}
+next: {"id": "upfiperiod_004013", "title": "Reviews . <em>Down Among the Big Boys</em>."}
+citations: {"chicago": "Amanda Lipman, “Reviews . <em>Undercover Blues</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 54–55.", "mla": "Lipman, Amanda. “Reviews . <em>Undercover Blues</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, pp. 54–55.", "apa": "Lipman, A. (1994, Jan). Reviews . Undercover Blues. <em>Sight and Sound</em>, <em>4</em>(1), 54–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

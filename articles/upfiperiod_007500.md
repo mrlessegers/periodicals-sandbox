@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."
-title_html: "The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."
+title: "The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."
+title_html: "The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo."
 permalink: "/articles/upfiperiod_007500.html"
 objectid: "upfiperiod_007500"
 article_identifier: "UPFI-TCC-PER-00115.002"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 2
 issue_total: 88
-nearby: [{"id": "upfiperiod_007499", "title": "Sam Fuller1911-1997 - Leading fearlessly.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007500", "title": "The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_007501", "title": "Paris Notes - Oh-so-French.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007502", "title": "Born again.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007503", "title": "Gypsy time.", "pages": "pp. 10-13 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007499", "title": "Sam Fuller1911-1997 - Leading fearlessly.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007500", "title": "The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_007501", "title": "Paris Notes - Oh-so-French.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007502", "title": "Born again.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007503", "title": "Gypsy time.", "pages": "pp. 10-13 (4 p)", "here": false}]
 prev: {"id": "upfiperiod_007499", "title": "Sam Fuller1911-1997 - Leading fearlessly."}
 next: {"id": "upfiperiod_007501", "title": "Paris Notes - Oh-so-French."}
-citations: {"chicago": "“The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 4–5.", "mla": "“The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 4–5.", "apa": "(1997, Dec). The business - Diana comedy... 'The Searchers' in space... Scorsese does Bergamo. <em>Sight and Sound</em>, <em>7</em>(12), 4–5."}
+citations: {"chicago": "“The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 4–5.", "mla": "“The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 4–5.", "apa": "(1997, Dec). The business. Diana comedy... 'The Searchers' in space... Scorsese does Bergamo. <em>Sight and Sound</em>, <em>7</em>(12), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

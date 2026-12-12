@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Breakdown."
-title_html: "Reviews - Breakdown."
+title: "Reviews. Breakdown."
+title_html: "Reviews. Breakdown."
 permalink: "/articles/upfiperiod_007857.html"
 objectid: "upfiperiod_007857"
 article_identifier: "UPFI-TCC-PER-00118.043"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 43
 issue_total: 119
-nearby: [{"id": "upfiperiod_007854", "title": "Reviews - Bent.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007855", "title": "Reviews - The blackout.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007856", "title": "Reviews - The boxer.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007857", "title": "Reviews - Breakdown.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_007858", "title": "Reviews - Breaking up.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007859", "title": "Reviews - The butcher boy.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007860", "title": "Reviews - Fairytale a true story.", "pages": "p. 45 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007856", "title": "Reviews - The boxer."}
-next: {"id": "upfiperiod_007858", "title": "Reviews - Breaking up."}
-citations: {"chicago": "Kim Newman, “Reviews - Breakdown,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 42–43.", "mla": "Newman, Kim. “Reviews - Breakdown.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 42–43.", "apa": "Newman, K. (1998, Mar). Reviews - Breakdown. <em>Sight and Sound</em>, <em>8</em>(3), 42–43."}
+nearby: [{"id": "upfiperiod_007854", "title": "Reviews. Bent.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007855", "title": "Reviews. The blackout.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007856", "title": "Reviews. The boxer.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007857", "title": "Reviews. Breakdown.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_007858", "title": "Reviews. Breaking up.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007859", "title": "Reviews. The butcher boy.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_007860", "title": "Reviews. Fairytale a true story.", "pages": "p. 45 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007856", "title": "Reviews. The boxer."}
+next: {"id": "upfiperiod_007858", "title": "Reviews. Breaking up."}
+citations: {"chicago": "Kim Newman, “Reviews. Breakdown,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 42–43.", "mla": "Newman, Kim. “Reviews. Breakdown.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 42–43.", "apa": "Newman, K. (1998, Mar). Reviews. Breakdown. <em>Sight and Sound</em>, <em>8</em>(3), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

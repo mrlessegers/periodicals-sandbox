@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Man-eater."
-title_html: "Video tapevine - Man-eater."
+title: "Video tapevine. Man-eater."
+title_html: "Video tapevine. Man-eater."
 permalink: "/articles/upfiperiod_011793.html"
 objectid: "upfiperiod_011793"
 article_identifier: "UPFI-TCC-PER-00164.012"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 12
 issue_total: 43
-nearby: [{"id": "upfiperiod_011790", "title": "Video tapevine - Django; Django strike again; Django/Django strike again.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011791", "title": "Video tapevine - Fitzcarraldo.", "pages": "pp. 13-15 (3 p)", "here": false}, {"id": "upfiperiod_011792", "title": "Video tapevine - The intruder.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011793", "title": "Video tapevine - Man-eater.", "pages": "pp. 16-17 (2 p)", "here": true}, {"id": "upfiperiod_011794", "title": "Video tapevine - The phantom planet.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011795", "title": "Video tapevine - Puzzle.", "pages": "pp. 18-20 (2 p)", "here": false}, {"id": "upfiperiod_011796", "title": "Video tapevine - Queen emeraldas.", "pages": "pp. 20-21 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011792", "title": "Video tapevine - The intruder."}
-next: {"id": "upfiperiod_011794", "title": "Video tapevine - The phantom planet."}
-citations: {"chicago": "Richard Harland Smith, “Video tapevine - Man-eater,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 16–17.", "mla": "Smith, Richard Harland. “Video tapevine - Man-eater.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 16–17.", "apa": "Smith, R. H. (2000, Apr). Video tapevine - Man-eater. <em>Video Watchdog</em>, <em>1</em>(58), 16–17."}
+nearby: [{"id": "upfiperiod_011790", "title": "Video tapevine. Django; Django strike again; Django/Django strike again.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011791", "title": "Video tapevine. Fitzcarraldo.", "pages": "pp. 13-15 (3 p)", "here": false}, {"id": "upfiperiod_011792", "title": "Video tapevine. The intruder.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011793", "title": "Video tapevine. Man-eater.", "pages": "pp. 16-17 (2 p)", "here": true}, {"id": "upfiperiod_011794", "title": "Video tapevine. The phantom planet.", "pages": "pp. 17-18 (2 p)", "here": false}, {"id": "upfiperiod_011795", "title": "Video tapevine. Puzzle.", "pages": "pp. 18-20 (2 p)", "here": false}, {"id": "upfiperiod_011796", "title": "Video tapevine. Queen emeraldas.", "pages": "pp. 20-21 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011792", "title": "Video tapevine. The intruder."}
+next: {"id": "upfiperiod_011794", "title": "Video tapevine. The phantom planet."}
+citations: {"chicago": "Richard Harland Smith, “Video tapevine. Man-eater,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 16–17.", "mla": "Smith, Richard Harland. “Video tapevine. Man-eater.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 16–17.", "apa": "Smith, R. H. (2000, Apr). Video tapevine. Man-eater. <em>Video Watchdog</em>, <em>1</em>(58), 16–17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

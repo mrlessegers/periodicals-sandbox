@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Hitchcock on Hitchcock: Selected Writings and Interviews."
-title_html: "Books - <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>."
+title: "Books. Hitchcock on Hitchcock: Selected Writings and Interviews."
+title_html: "Books. <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>."
 permalink: "/articles/upfiperiod_005931.html"
 objectid: "upfiperiod_005931"
 article_identifier: "UPFI-TCC-PER-00101.056"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 56
 issue_total: 157
-nearby: [{"id": "upfiperiod_005928", "title": "Books - <em>Out In Culture: Gay, Lesbian and Queer Essays on Popular Culture</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005929", "title": "Books - <em>Skin Shows: Gothic Horror and the Technology of Monsters</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005930", "title": "Books - <em>Small Media, Big Revolution: Communication, Culture and the Iranian Revolution</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005931", "title": "Books - <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_005932", "title": "Books - <em>Soviet Hieroglyphics: Visual Culture in Late Twentieth-Century Russia</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005933", "title": "Books - <em>Television Form and Public Address</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005934", "title": "Books - <em>Television Research: A Directory of Conceptual Categories, Topic Suggestions and Selected Sources</em>.", "pages": "p. 38 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005930", "title": "Books - <em>Small Media, Big Revolution: Communication, Culture and the Iranian Revolution</em>."}
-next: {"id": "upfiperiod_005932", "title": "Books - <em>Soviet Hieroglyphics: Visual Culture in Late Twentieth-Century Russia</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 38.", "mla": "Christie, Ian, et al. “Books - <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 38.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Hitchcock on Hitchcock: Selected Writings and Interviews. <em>Sight and Sound</em>, <em>5</em>(11), 38."}
+nearby: [{"id": "upfiperiod_005928", "title": "Books. <em>Out In Culture: Gay, Lesbian and Queer Essays on Popular Culture</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005929", "title": "Books. <em>Skin Shows: Gothic Horror and the Technology of Monsters</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005930", "title": "Books. <em>Small Media, Big Revolution: Communication, Culture and the Iranian Revolution</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005931", "title": "Books. <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>.", "pages": "p. 38 (1 p)", "here": true}, {"id": "upfiperiod_005932", "title": "Books. <em>Soviet Hieroglyphics: Visual Culture in Late Twentieth-Century Russia</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005933", "title": "Books. <em>Television Form and Public Address</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005934", "title": "Books. <em>Television Research: A Directory of Conceptual Categories, Topic Suggestions and Selected Sources</em>.", "pages": "p. 38 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005930", "title": "Books. <em>Small Media, Big Revolution: Communication, Culture and the Iranian Revolution</em>."}
+next: {"id": "upfiperiod_005932", "title": "Books. <em>Soviet Hieroglyphics: Visual Culture in Late Twentieth-Century Russia</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 38.", "mla": "Christie, Ian, et al. “Books. <em>Hitchcock on Hitchcock: Selected Writings and Interviews</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 38.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Hitchcock on Hitchcock: Selected Writings and Interviews. <em>Sight and Sound</em>, <em>5</em>(11), 38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

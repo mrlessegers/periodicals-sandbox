@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Lost World (FOX and TRIMARK)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Lost World</em> (FOX and TRIMARK)."
+title: "The Video Eye of Dr. Cyclops. The Lost World (FOX and TRIMARK)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Lost World</em> (FOX and TRIMARK)."
 permalink: "/articles/upfiperiod_013562.html"
 objectid: "upfiperiod_013562"
 article_identifier: "UPFI-TCC-PER-00263.009"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 9
 issue_total: 19
-nearby: [{"id": "upfiperiod_013559", "title": "The Video Eye of Dr. Cyclops - <em>Aberration</em> (ARTISAN).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013560", "title": "The Video Eye of Dr. Cyclops - <em>Milo</em> (STERLING).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013561", "title": "The Video Eye of Dr. Cyclops - <em>Trucks</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013562", "title": "The Video Eye of Dr. Cyclops - <em>The Lost World</em> (FOX and TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": true}, {"id": "upfiperiod_013563", "title": "Snow Kidding: It's Storm of the Century", "pages": "pp. 32-36, 76 (6 p)", "here": false}, {"id": "upfiperiod_013564", "title": "8MM", "pages": "pp. 38-41, 76 (5 p)", "here": false}, {"id": "upfiperiod_013565", "title": "Six Faces of Death: Cube", "pages": "pp. 42-45, 82 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013561", "title": "The Video Eye of Dr. Cyclops - <em>Trucks</em> (TRIMARK)."}
+nearby: [{"id": "upfiperiod_013559", "title": "The Video Eye of Dr. Cyclops. <em>Aberration</em> (ARTISAN).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013560", "title": "The Video Eye of Dr. Cyclops. <em>Milo</em> (STERLING).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013561", "title": "The Video Eye of Dr. Cyclops. <em>Trucks</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013562", "title": "The Video Eye of Dr. Cyclops. <em>The Lost World</em> (FOX and TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": true}, {"id": "upfiperiod_013563", "title": "Snow Kidding: It's Storm of the Century", "pages": "pp. 32-36, 76 (6 p)", "here": false}, {"id": "upfiperiod_013564", "title": "8MM", "pages": "pp. 38-41, 76 (5 p)", "here": false}, {"id": "upfiperiod_013565", "title": "Six Faces of Death: Cube", "pages": "pp. 42-45, 82 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013561", "title": "The Video Eye of Dr. Cyclops. <em>Trucks</em> (TRIMARK)."}
 next: {"id": "upfiperiod_013563", "title": "Snow Kidding: It's Storm of the Century"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Lost World</em> (FOX and TRIMARK),” <em>Fangoria</em> no. 180 (Mar 1999): 30–31.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Lost World</em> (FOX and TRIMARK).” <em>Fangoria</em>, no. 180, Mar 1999, pp. 30–31.", "apa": "(1999, Mar). The Video Eye of Dr. Cyclops - The Lost World (FOX and TRIMARK). <em>Fangoria</em>(180), 30–31."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Lost World</em> (FOX and TRIMARK),” <em>Fangoria</em> no. 180 (Mar 1999): 30–31.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Lost World</em> (FOX and TRIMARK).” <em>Fangoria</em>, no. 180, Mar 1999, pp. 30–31.", "apa": "(1999, Mar). The Video Eye of Dr. Cyclops. The Lost World (FOX and TRIMARK). <em>Fangoria</em>(180), 30–31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

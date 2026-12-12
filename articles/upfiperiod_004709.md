@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Ma Saison Preferee."
-title_html: "Reviews - <em>Ma Saison Preferee</em>."
+title: "Reviews. Ma Saison Preferee."
+title_html: "Reviews. <em>Ma Saison Preferee</em>."
 permalink: "/articles/upfiperiod_004709.html"
 objectid: "upfiperiod_004709"
 article_identifier: "UPFI-TCC-PER-00090.025"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 25
 issue_total: 112
-nearby: [{"id": "upfiperiod_004706", "title": "Reviews - <em>Kickboxer III: The Art of War</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_004707", "title": "Reviews - <em>The Last Seduction</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004708", "title": "Reviews - <em>Love and Human Remains</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_004709", "title": "Reviews - <em>Ma Saison Preferee</em>.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_004710", "title": "Reviews - <em>Maverick</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_004711", "title": "Reviews - <em>My Girl 2</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_004712", "title": "Reviews - <em>Needful Things</em>.", "pages": "p. 48 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004708", "title": "Reviews - <em>Love and Human Remains</em>."}
-next: {"id": "upfiperiod_004710", "title": "Reviews - <em>Maverick</em>."}
-citations: {"chicago": "Martin Bright, “Reviews - <em>Ma Saison Preferee</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 45–46.", "mla": "Bright, Martin. “Reviews - <em>Ma Saison Preferee</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 45–46.", "apa": "Bright, M. (1994, Aug). Reviews - Ma Saison Preferee. <em>Sight and Sound</em>, <em>4</em>(8), 45–46."}
+nearby: [{"id": "upfiperiod_004706", "title": "Reviews. <em>Kickboxer III: The Art of War</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_004707", "title": "Reviews. <em>The Last Seduction</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004708", "title": "Reviews. <em>Love and Human Remains</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_004709", "title": "Reviews. <em>Ma Saison Preferee</em>.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_004710", "title": "Reviews. <em>Maverick</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_004711", "title": "Reviews. <em>My Girl 2</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_004712", "title": "Reviews. <em>Needful Things</em>.", "pages": "p. 48 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004708", "title": "Reviews. <em>Love and Human Remains</em>."}
+next: {"id": "upfiperiod_004710", "title": "Reviews. <em>Maverick</em>."}
+citations: {"chicago": "Martin Bright, “Reviews. <em>Ma Saison Preferee</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 45–46.", "mla": "Bright, Martin. “Reviews. <em>Ma Saison Preferee</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 45–46.", "apa": "Bright, M. (1994, Aug). Reviews. Ma Saison Preferee. <em>Sight and Sound</em>, <em>4</em>(8), 45–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

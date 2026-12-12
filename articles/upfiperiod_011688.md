@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy."
-title_html: "Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy."
+title: "Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy."
+title_html: "Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy."
 permalink: "/articles/upfiperiod_011688.html"
 objectid: "upfiperiod_011688"
 article_identifier: "UPFI-TCC-PER-00161.051"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 51
 issue_total: 53
-nearby: [{"id": "upfiperiod_011685", "title": "Audio watchdog - Ennio and friends.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011686", "title": "Audio watchdog - Me & Ruggero: down by the boneyard.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011687", "title": "Audio watchdog - Sex sex sex.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011688", "title": "Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy.", "pages": "pp. 75-76 (2 p)", "here": true}, {"id": "upfiperiod_011689", "title": "Biblio watchdog - Bizarre sinema! sexploitation filmmakers.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011690", "title": "Biblio watchdog - More gore score: brave new horrors.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011687", "title": "Audio watchdog - Sex sex sex."}
-next: {"id": "upfiperiod_011689", "title": "Biblio watchdog - Bizarre sinema! sexploitation filmmakers."}
-citations: {"chicago": "Antonio Ambrogio, “Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 75–76.", "mla": "Ambrogio, Antonio. “Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 75–76.", "apa": "Ambrogio, A. (1995, Sept-Dec). Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy. <em>Video Watchdog</em>, <em>1</em>(30), 75–76."}
+nearby: [{"id": "upfiperiod_011685", "title": "Audio watchdog. Ennio and friends.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011686", "title": "Audio watchdog. Me & Ruggero: down by the boneyard.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011687", "title": "Audio watchdog. Sex sex sex.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011688", "title": "Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy.", "pages": "pp. 75-76 (2 p)", "here": true}, {"id": "upfiperiod_011689", "title": "Biblio watchdog. Bizarre sinema! sexploitation filmmakers.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011690", "title": "Biblio watchdog. More gore score: brave new horrors.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011687", "title": "Audio watchdog. Sex sex sex."}
+next: {"id": "upfiperiod_011689", "title": "Biblio watchdog. Bizarre sinema! sexploitation filmmakers."}
+citations: {"chicago": "Antonio Ambrogio, “Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 75–76.", "mla": "Ambrogio, Antonio. “Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 75–76.", "apa": "Ambrogio, A. (1995, Sept-Dec). Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy. <em>Video Watchdog</em>, <em>1</em>(30), 75–76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

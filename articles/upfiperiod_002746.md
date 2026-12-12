@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - In the House."
-title_html: "Staff Recommendations - In the House."
+title: "Staff Recommendations. In the House."
+title_html: "Staff Recommendations. In the House."
 permalink: "/articles/upfiperiod_002746.html"
 objectid: "upfiperiod_002746"
 article_identifier: "UPFI-TCC-PER-00070.023"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 23
 issue_total: 36
-nearby: [{"id": "upfiperiod_002743", "title": "Home Video - La notte.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002744", "title": "Staff Recommendations - Autum Sonata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002745", "title": "Staff Recommendations - The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002746", "title": "Staff Recommendations - In the House.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_002747", "title": "Staff Recommendations - A Letter to Three Wives.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002748", "title": "Staff Recommendations - Russian Ark.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002749", "title": "Book Reviews - Allan Dwan and the Rise and Decline of the Hollywood studios.", "pages": "pp. 60-61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002745", "title": "Staff Recommendations - The Big Gundown."}
-next: {"id": "upfiperiod_002747", "title": "Staff Recommendations - A Letter to Three Wives."}
-citations: {"chicago": "Cynthia Lucia, “Staff Recommendations - In the House,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 59.", "mla": "Lucia, Cynthia. “Staff Recommendations - In the House.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 59.", "apa": "Lucia, C. (2014, Spring). Staff Recommendations - In the House. <em>Cineaste</em>, <em>39</em>(2), 59."}
+nearby: [{"id": "upfiperiod_002743", "title": "Home Video. La notte.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002744", "title": "Staff Recommendations. Autum Sonata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002745", "title": "Staff Recommendations. The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002746", "title": "Staff Recommendations. In the House.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_002747", "title": "Staff Recommendations. A Letter to Three Wives.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002748", "title": "Staff Recommendations. Russian Ark.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002749", "title": "Book Reviews. Allan Dwan and the Rise and Decline of the Hollywood studios.", "pages": "pp. 60-61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002745", "title": "Staff Recommendations. The Big Gundown."}
+next: {"id": "upfiperiod_002747", "title": "Staff Recommendations. A Letter to Three Wives."}
+citations: {"chicago": "Cynthia Lucia, “Staff Recommendations. In the House,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 59.", "mla": "Lucia, Cynthia. “Staff Recommendations. In the House.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 59.", "apa": "Lucia, C. (2014, Spring). Staff Recommendations. In the House. <em>Cineaste</em>, <em>39</em>(2), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

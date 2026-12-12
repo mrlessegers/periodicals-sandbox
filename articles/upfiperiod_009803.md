@@ -26,9 +26,9 @@ issue_year: "2007"
 link_external: ""
 position: 1
 issue_total: 58
-nearby: [{"id": "upfiperiod_009803", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009804", "title": "Opening shots - M.I.A. No More.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009805", "title": "Opening shots - The Outsiders.", "pages": "pp. 6-7  (2 p)", "here": false}, {"id": "upfiperiod_009806", "title": "Opening shots - Distributor Wanted: Woman on the Beach. ", "pages": "p. 6  (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009803", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009804", "title": "Opening shots. M.I.A. No More.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009805", "title": "Opening shots. The Outsiders.", "pages": "pp. 6-7  (2 p)", "here": false}, {"id": "upfiperiod_009806", "title": "Opening shots. Distributor Wanted: Woman on the Beach.", "pages": "p. 6  (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009804", "title": "Opening shots - M.I.A. No More."}
+next: {"id": "upfiperiod_009804", "title": "Opening shots. M.I.A. No More."}
 citations: {"chicago": "Gavin Smith, “Editor's letter,” <em>Film Comment</em> 43, no. 3 (May-June 2007): 4.", "mla": "Smith, Gavin. “Editor's letter.” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, p. 4.", "apa": "Smith, G. (2007, May-June). Editor's letter. <em>Film Comment</em>, <em>43</em>(3), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

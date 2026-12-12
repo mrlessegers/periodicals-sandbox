@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Freaks."
-title_html: "Software reviews - Freaks."
+title: "Software reviews. Freaks."
+title_html: "Software reviews. Freaks."
 permalink: "/articles/upfiperiod_014741.html"
 objectid: "upfiperiod_014741"
 article_identifier: "UPFI-TCC-PER-00178.036"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 36
 issue_total: 36
-nearby: [{"id": "upfiperiod_014738", "title": "Software reviews - The fall of the house of Usher/ the pit and the pendulum.", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014739", "title": "Software reviews - The Rocky horror picture show.", "pages": "pp.146-149 (4 p)", "here": false}, {"id": "upfiperiod_014740", "title": "Software reviews - Peeping Tom.", "pages": "pp. 149-150 (2 p)", "here": false}, {"id": "upfiperiod_014741", "title": "Software reviews - Freaks.", "pages": "pp. 150-152 (3 p)", "here": true}]
-prev: {"id": "upfiperiod_014740", "title": "Software reviews - Peeping Tom."}
+nearby: [{"id": "upfiperiod_014738", "title": "Software reviews. The fall of the house of Usher/ the pit and the pendulum.", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014739", "title": "Software reviews. The Rocky horror picture show.", "pages": "pp.146-149 (4 p)", "here": false}, {"id": "upfiperiod_014740", "title": "Software reviews. Peeping Tom.", "pages": "pp. 149-150 (2 p)", "here": false}, {"id": "upfiperiod_014741", "title": "Software reviews. Freaks.", "pages": "pp. 150-152 (3 p)", "here": true}]
+prev: {"id": "upfiperiod_014740", "title": "Software reviews. Peeping Tom."}
 next: null
-citations: {"chicago": "Bob Stephens, “Software reviews - Freaks,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 150–152.", "mla": "Stephens, Bob. “Software reviews - Freaks.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 150–152.", "apa": "Stephens, B. (1994, Oct). Software reviews - Freaks. <em>The Perfect Vision</em>, <em>6</em>(23), 150–152."}
+citations: {"chicago": "Bob Stephens, “Software reviews. Freaks,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 150–152.", "mla": "Stephens, Bob. “Software reviews. Freaks.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 150–152.", "apa": "Stephens, B. (1994, Oct). Software reviews. Freaks. <em>The Perfect Vision</em>, <em>6</em>(23), 150–152."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

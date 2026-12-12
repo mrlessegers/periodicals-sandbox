@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 69
 issue_total: 123
-nearby: [{"id": "upfiperiod_004044", "title": "Video  - <em>Frozen Assets</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004045", "title": "Video  - <em>Interceptor</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004046", "title": "Video  - <em>Joshua Tree</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004047", "title": "This boy's life.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004048", "title": "Video  - <em>The Last Hit</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004049", "title": "Video  - <em>Live by the Fist</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004050", "title": "Video  - <em>Lucky Luke</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004046", "title": "Video  - <em>Joshua Tree</em>."}
-next: {"id": "upfiperiod_004048", "title": "Video  - <em>The Last Hit</em>."}
+nearby: [{"id": "upfiperiod_004044", "title": "Video . <em>Frozen Assets</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004045", "title": "Video . <em>Interceptor</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004046", "title": "Video . <em>Joshua Tree</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004047", "title": "This boy's life.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004048", "title": "Video . <em>The Last Hit</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004049", "title": "Video . <em>Live by the Fist</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004050", "title": "Video . <em>Lucky Luke</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004046", "title": "Video . <em>Joshua Tree</em>."}
+next: {"id": "upfiperiod_004048", "title": "Video . <em>The Last Hit</em>."}
 citations: {"chicago": "Philip Kemp, “This boy's life,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 61.", "mla": "Kemp, Philip. “This boy's life.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 61.", "apa": "Kemp, P. (1994, Jan). This boy's life. <em>Sight and Sound</em>, <em>4</em>(1), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

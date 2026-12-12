@@ -26,7 +26,7 @@ issue_year: "1997"
 link_external: ""
 position: 2
 issue_total: 30
-nearby: [{"id": "upfiperiod_001982", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001983", "title": "Silver Lining.", "pages": "pp. 4-7 (4 p)", "here": true}, {"id": "upfiperiod_001984", "title": "Courtyards of Shadow and Light.", "pages": "pp. 8-16 (9 p)", "here": false}, {"id": "upfiperiod_001985", "title": "Eric Khoo: Confessions of a Film Buff.", "pages": "pp. 17-21 (5 p)", "here": false}, {"id": "upfiperiod_001986", "title": "On Screen - <em>Milagros (Miracles)</em>.", "pages": "pp. 22-23 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001982", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001983", "title": "Silver Lining.", "pages": "pp. 4-7 (4 p)", "here": true}, {"id": "upfiperiod_001984", "title": "Courtyards of Shadow and Light.", "pages": "pp. 8-16 (9 p)", "here": false}, {"id": "upfiperiod_001985", "title": "Eric Khoo: Confessions of a Film Buff.", "pages": "pp. 17-21 (5 p)", "here": false}, {"id": "upfiperiod_001986", "title": "On Screen. <em>Milagros (Miracles)</em>.", "pages": "pp. 22-23 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_001982", "title": "Editorial."}
 next: {"id": "upfiperiod_001984", "title": "Courtyards of Shadow and Light."}
 citations: {"chicago": "Ken' ichi Okubo, “Silver Lining,” <em>Cinemaya: The Asian Film Quarterly</em> 37, no. 1 (Summer 1997): 4–7.", "mla": "Okubo, Ken' ichi. “Silver Lining.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 37, no. 1, Summer 1997, pp. 4–7.", "apa": "Okubo, K. i. (1997, Summer). Silver Lining. <em>Cinemaya: The Asian Film Quarterly</em>, <em>37</em>(1), 4–7."}

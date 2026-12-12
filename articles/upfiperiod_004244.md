@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Railway Station Man."
-title_html: "Reviews - <em>The Railway Station Man</em>."
+title: "Reviews. The Railway Station Man."
+title_html: "Reviews. <em>The Railway Station Man</em>."
 permalink: "/articles/upfiperiod_004244.html"
 objectid: "upfiperiod_004244"
 article_identifier: "UPFI-TCC-PER-00086.037"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 37
 issue_total: 116
-nearby: [{"id": "upfiperiod_004241", "title": "Reviews - <em>Wayne's World 2</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004242", "title": "Reviews - <em>Bambino Mio</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004243", "title": "Reviews - <em>The Bullion Boys</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004244", "title": "Reviews - <em>The Railway Station Man</em>.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_004245", "title": "Reviews - <em>Wall of Silence</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004246", "title": "Video - <em>The Fugitive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004247", "title": "Video - <em>In the Line of Fire</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004243", "title": "Reviews - <em>The Bullion Boys</em>."}
-next: {"id": "upfiperiod_004245", "title": "Reviews - <em>Wall of Silence</em>."}
-citations: {"chicago": "Amanda Lipman, “Reviews - <em>The Railway Station Man</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 56–57.", "mla": "Lipman, Amanda. “Reviews - <em>The Railway Station Man</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, pp. 56–57.", "apa": "Lipman, A. (1994, Mar). Reviews - The Railway Station Man. <em>Sight and Sound</em>, <em>4</em>(3), 56–57."}
+nearby: [{"id": "upfiperiod_004241", "title": "Reviews. <em>Wayne's World 2</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004242", "title": "Reviews. <em>Bambino Mio</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004243", "title": "Reviews. <em>The Bullion Boys</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004244", "title": "Reviews. <em>The Railway Station Man</em>.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_004245", "title": "Reviews. <em>Wall of Silence</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004246", "title": "Video. <em>The Fugitive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004247", "title": "Video. <em>In the Line of Fire</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004243", "title": "Reviews. <em>The Bullion Boys</em>."}
+next: {"id": "upfiperiod_004245", "title": "Reviews. <em>Wall of Silence</em>."}
+citations: {"chicago": "Amanda Lipman, “Reviews. <em>The Railway Station Man</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 56–57.", "mla": "Lipman, Amanda. “Reviews. <em>The Railway Station Man</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, pp. 56–57.", "apa": "Lipman, A. (1994, Mar). Reviews. The Railway Station Man. <em>Sight and Sound</em>, <em>4</em>(3), 56–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

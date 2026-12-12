@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Howard Hawks American Artist."
-title_html: "Books - <em>Howard Hawks American Artist</em>."
+title: "Books. Howard Hawks American Artist."
+title_html: "Books. <em>Howard Hawks American Artist</em>."
 permalink: "/articles/upfiperiod_006753.html"
 objectid: "upfiperiod_006753"
 article_identifier: "UPFI-TCC-PER-00108.027"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 27
 issue_total: 133
-nearby: [{"id": "upfiperiod_006750", "title": "Books - <em>Contesting Tears: The Hollywood Melodrama of the Unknown Woman</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006751", "title": "Books - <em>Les Enfants du Paradis</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006752", "title": "Books - <em>The Dread of Difference: Gender and the Horror Film</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006753", "title": "Books - <em>Howard Hawks American Artist</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006754", "title": "Books - <em>The Life and Death of Colonel Blimp</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006755", "title": "Books - <em>In/Difference Spaces: Place and Memory in Visual Culture</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006756", "title": "Books - <em>Pasolini: Forms of Subjectivity</em>.", "pages": "p. 34 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006752", "title": "Books - <em>The Dread of Difference: Gender and the Horror Film</em>."}
-next: {"id": "upfiperiod_006754", "title": "Books - <em>The Life and Death of Colonel Blimp</em>."}
-citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books - <em>Howard Hawks American Artist</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 34.", "mla": "Christie, Ian, et al. “Books - <em>Howard Hawks American Artist</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 34.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books - Howard Hawks American Artist. <em>Sight and Sound</em>, <em>7</em>(5), 34."}
+nearby: [{"id": "upfiperiod_006750", "title": "Books. <em>Contesting Tears: The Hollywood Melodrama of the Unknown Woman</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006751", "title": "Books. <em>Les Enfants du Paradis</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006752", "title": "Books. <em>The Dread of Difference: Gender and the Horror Film</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006753", "title": "Books. <em>Howard Hawks American Artist</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006754", "title": "Books. <em>The Life and Death of Colonel Blimp</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006755", "title": "Books. <em>In/Difference Spaces: Place and Memory in Visual Culture</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006756", "title": "Books. <em>Pasolini: Forms of Subjectivity</em>.", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006752", "title": "Books. <em>The Dread of Difference: Gender and the Horror Film</em>."}
+next: {"id": "upfiperiod_006754", "title": "Books. <em>The Life and Death of Colonel Blimp</em>."}
+citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books. <em>Howard Hawks American Artist</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 34.", "mla": "Christie, Ian, et al. “Books. <em>Howard Hawks American Artist</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 34.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books. Howard Hawks American Artist. <em>Sight and Sound</em>, <em>7</em>(5), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

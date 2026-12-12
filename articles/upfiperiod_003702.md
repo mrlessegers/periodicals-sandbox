@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Blue Black Permanent."
-title_html: "Reviews - <em>Blue Black Permanent</em>."
+title: "Reviews. Blue Black Permanent."
+title_html: "Reviews. <em>Blue Black Permanent</em>."
 permalink: "/articles/upfiperiod_003702.html"
 objectid: "upfiperiod_003702"
 article_identifier: "UPFI-TCC-PER-00082.027"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 27
 issue_total: 158
-nearby: [{"id": "upfiperiod_003699", "title": "Books - <em>MGM: When the Lion Roars</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003700", "title": "Books - <em>Etienne-Jules Marey: A Passion for the Trace</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003701", "title": "Reviews - <em>Accidental Hero</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003702", "title": "Reviews - <em>Blue Black Permanent</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_003703", "title": "Reviews - <em>Crush</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003704", "title": "Reviews - <em>The Distinguished Gentleman</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_003705", "title": "Reviews - <em>Forever Young</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003701", "title": "Reviews - <em>Accidental Hero</em>."}
-next: {"id": "upfiperiod_003703", "title": "Reviews - <em>Crush</em>."}
-citations: {"chicago": "Robert Yates, “Reviews - <em>Blue Black Permanent</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 43.", "mla": "Yates, Robert. “Reviews - <em>Blue Black Permanent</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 43.", "apa": "Yates, R. (1993, Apr). Reviews - Blue Black Permanent. <em>Sight and Sound</em>, <em>3</em>(4), 43."}
+nearby: [{"id": "upfiperiod_003699", "title": "Books. <em>MGM: When the Lion Roars</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003700", "title": "Books. <em>Etienne-Jules Marey: A Passion for the Trace</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003701", "title": "Reviews. <em>Accidental Hero</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003702", "title": "Reviews. <em>Blue Black Permanent</em>.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_003703", "title": "Reviews. <em>Crush</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003704", "title": "Reviews. <em>The Distinguished Gentleman</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_003705", "title": "Reviews. <em>Forever Young</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003701", "title": "Reviews. <em>Accidental Hero</em>."}
+next: {"id": "upfiperiod_003703", "title": "Reviews. <em>Crush</em>."}
+citations: {"chicago": "Robert Yates, “Reviews. <em>Blue Black Permanent</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 43.", "mla": "Yates, Robert. “Reviews. <em>Blue Black Permanent</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 43.", "apa": "Yates, R. (1993, Apr). Reviews. Blue Black Permanent. <em>Sight and Sound</em>, <em>3</em>(4), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

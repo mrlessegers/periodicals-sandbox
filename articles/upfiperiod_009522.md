@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Journal - Hong Kong."
-title_html: "Journal - Hong Kong. "
+title: "Journal. Hong Kong."
+title_html: "Journal. Hong Kong."
 permalink: "/articles/upfiperiod_009522.html"
 objectid: "upfiperiod_009522"
 article_identifier: "UPFI-TCC-PER-00142.012"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 12
 issue_total: 48
-nearby: [{"id": "upfiperiod_009519", "title": "Opening Shots - Daniel Handler's Guilty Pleasures. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009520", "title": "Opening Shots - My Jolly Corner: Guy Maddin's Movie Treasures. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009521", "title": "Opening Shots - Distributor wanted: Doppleganger. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009522", "title": "Journal - Hong Kong. ", "pages": "pp. 10-12 (3 p)", "here": true}, {"id": "upfiperiod_009523", "title": "First Look - Ingmar Bergman's Saraband.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009524", "title": "Sound and vision - Rebirth Of A Nation. ", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009525", "title": "Sound and vision - The Paintings Of Maurice Pialat.", "pages": "p. 17 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009521", "title": "Opening Shots - Distributor wanted: Doppleganger. "}
-next: {"id": "upfiperiod_009523", "title": "First Look - Ingmar Bergman's Saraband."}
-citations: {"chicago": "Li Cheuk-to, “Journal - Hong Kong,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 10–12.", "mla": "Cheuk-to, Li. “Journal - Hong Kong.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, pp. 10–12.", "apa": "Cheuk-to, L. (2004, Sept-Oct). Journal - Hong Kong. <em>Film Comment</em>, <em>40</em>(5), 10–12."}
+nearby: [{"id": "upfiperiod_009519", "title": "Opening Shots. Daniel Handler's Guilty Pleasures.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009520", "title": "Opening Shots. My Jolly Corner: Guy Maddin's Movie Treasures.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009521", "title": "Opening Shots. Distributor wanted: Doppleganger.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009522", "title": "Journal. Hong Kong.", "pages": "pp. 10-12 (3 p)", "here": true}, {"id": "upfiperiod_009523", "title": "First Look. Ingmar Bergman's Saraband.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009524", "title": "Sound and vision. Rebirth Of A Nation.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009525", "title": "Sound and vision. The Paintings Of Maurice Pialat.", "pages": "p. 17 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009521", "title": "Opening Shots. Distributor wanted: Doppleganger."}
+next: {"id": "upfiperiod_009523", "title": "First Look. Ingmar Bergman's Saraband."}
+citations: {"chicago": "Li Cheuk-to, “Journal. Hong Kong,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 10–12.", "mla": "Cheuk-to, Li. “Journal. Hong Kong.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, pp. 10–12.", "apa": "Cheuk-to, L. (2004, Sept-Oct). Journal. Hong Kong. <em>Film Comment</em>, <em>40</em>(5), 10–12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

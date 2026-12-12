@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - kids."
-title_html: "Reviews - <em>kids</em>."
+title: "Reviews. kids."
+title_html: "Reviews. <em>kids</em>."
 permalink: "/articles/upfiperiod_006314.html"
 objectid: "upfiperiod_006314"
 article_identifier: "UPFI-TCC-PER-00104.085"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 85
 issue_total: 162
-nearby: [{"id": "upfiperiod_006311", "title": "Reviews - <em>Copycat</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006312", "title": "Reviews - <em>Frankie Starlight</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006313", "title": "Reviews - <em>Hackers</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_006314", "title": "Reviews - <em>kids</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_006315", "title": "Reviews - <em>Mary Reilly</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006316", "title": "Reviews - <em>Mr. Holland's Opus</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006317", "title": "Reviews - <em>Nick of Time</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006313", "title": "Reviews - <em>Hackers</em>."}
-next: {"id": "upfiperiod_006315", "title": "Reviews - <em>Mary Reilly</em>."}
-citations: {"chicago": "Leslie Felperin, “Reviews - <em>kids</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 54–55.", "mla": "Felperin, Leslie. “Reviews - <em>kids</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 54–55.", "apa": "Felperin, L. (1996, May). Reviews - kids. <em>Sight and Sound</em>, <em>6</em>(5), 54–55."}
+nearby: [{"id": "upfiperiod_006311", "title": "Reviews. <em>Copycat</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006312", "title": "Reviews. <em>Frankie Starlight</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006313", "title": "Reviews. <em>Hackers</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_006314", "title": "Reviews. <em>kids</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_006315", "title": "Reviews. <em>Mary Reilly</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006316", "title": "Reviews. <em>Mr. Holland's Opus</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006317", "title": "Reviews. <em>Nick of Time</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006313", "title": "Reviews. <em>Hackers</em>."}
+next: {"id": "upfiperiod_006315", "title": "Reviews. <em>Mary Reilly</em>."}
+citations: {"chicago": "Leslie Felperin, “Reviews. <em>kids</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 54–55.", "mla": "Felperin, Leslie. “Reviews. <em>kids</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 54–55.", "apa": "Felperin, L. (1996, May). Reviews. kids. <em>Sight and Sound</em>, <em>6</em>(5), 54–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

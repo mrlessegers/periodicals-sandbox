@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Babewatch."
-title_html: "Video - <em>Babewatch</em>."
+title: "Video. Babewatch."
+title_html: "Video. <em>Babewatch</em>."
 permalink: "/articles/upfiperiod_004855.html"
 objectid: "upfiperiod_004855"
 article_identifier: "UPFI-TCC-PER-00091.058"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 58
 issue_total: 111
-nearby: [{"id": "upfiperiod_004852", "title": "Video - <em>Tombstone</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004853", "title": "Video - <em>Alien Intruder</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004854", "title": "Video - <em>Arctic Blue</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004855", "title": "Video - <em>Babewatch</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004856", "title": "Video - <em>Dark Tide</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004857", "title": "Video - <em>Fatal Instinct</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004858", "title": "Video - <em>Fortunes of War</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004854", "title": "Video - <em>Arctic Blue</em>."}
-next: {"id": "upfiperiod_004856", "title": "Video - <em>Dark Tide</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Babewatch</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Babewatch</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Babewatch. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
+nearby: [{"id": "upfiperiod_004852", "title": "Video. <em>Tombstone</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004853", "title": "Video. <em>Alien Intruder</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004854", "title": "Video. <em>Arctic Blue</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004855", "title": "Video. <em>Babewatch</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004856", "title": "Video. <em>Dark Tide</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004857", "title": "Video. <em>Fatal Instinct</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004858", "title": "Video. <em>Fortunes of War</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004854", "title": "Video. <em>Arctic Blue</em>."}
+next: {"id": "upfiperiod_004856", "title": "Video. <em>Dark Tide</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Babewatch</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Babewatch</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Babewatch. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

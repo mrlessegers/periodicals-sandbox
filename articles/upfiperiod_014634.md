@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial notes - Erratum."
-title_html: "Editorial notes - Erratum."
+title: "Editorial notes. Erratum."
+title_html: "Editorial notes. Erratum."
 permalink: "/articles/upfiperiod_014634.html"
 objectid: "upfiperiod_014634"
 article_identifier: "UPFI-TCC-PER-00176.007"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 7
 issue_total: 41
-nearby: [{"id": "upfiperiod_014631", "title": "Editorial notes - From the lands of dreams - is it panavision, panavision wide or just Super 35.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014632", "title": "Editorial notes - Clues that help identify anamorphic prints.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_014633", "title": "Editorial notes - Identifying original anamorphic photography.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_014634", "title": "Editorial notes - Erratum.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_014635", "title": "The pre-cinemascope era a history of the anamorphic lens.", "pages": "pp. 18-32 (15 p)", "here": false}, {"id": "upfiperiod_014636", "title": "Stereo magnetic sound.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014637", "title": "CinemaScope 55.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014633", "title": "Editorial notes - Identifying original anamorphic photography."}
+nearby: [{"id": "upfiperiod_014631", "title": "Editorial notes. From the lands of dreams - is it panavision, panavision wide or just Super 35.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014632", "title": "Editorial notes. Clues that help identify anamorphic prints.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_014633", "title": "Editorial notes. Identifying original anamorphic photography.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_014634", "title": "Editorial notes. Erratum.", "pages": "p. 10 (1 p)", "here": true}, {"id": "upfiperiod_014635", "title": "The pre-cinemascope era a history of the anamorphic lens.", "pages": "pp. 18-32 (15 p)", "here": false}, {"id": "upfiperiod_014636", "title": "Stereo magnetic sound.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_014637", "title": "CinemaScope 55.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014633", "title": "Editorial notes. Identifying original anamorphic photography."}
 next: {"id": "upfiperiod_014635", "title": "The pre-cinemascope era a history of the anamorphic lens."}
-citations: {"chicago": "Stephen F. Rogers, “Editorial notes - Erratum,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 10.", "mla": "Rogers, Stephen F.. “Editorial notes - Erratum.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, p. 10.", "apa": "Rogers, S. F. (1994, Spring). Editorial notes - Erratum. <em>The Perfect Vision</em>, <em>6</em>(21), 10."}
+citations: {"chicago": "Stephen F. Rogers, “Editorial notes. Erratum,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 10.", "mla": "Rogers, Stephen F.. “Editorial notes. Erratum.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, p. 10.", "apa": "Rogers, S. F. (1994, Spring). Editorial notes. Erratum. <em>The Perfect Vision</em>, <em>6</em>(21), 10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

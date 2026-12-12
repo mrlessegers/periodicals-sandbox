@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Restoration row - Lost at sea."
-title_html: "Restoration row - Lost at sea."
+title: "Restoration row. Lost at sea."
+title_html: "Restoration row. Lost at sea."
 permalink: "/articles/upfiperiod_010868.html"
 objectid: "upfiperiod_010868"
 article_identifier: "UPFI-TCC-PER-00160.017"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 17
 issue_total: 132
-nearby: [{"id": "upfiperiod_010865", "title": "Opening shots - Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010866", "title": "Opening shots - Running on empty?", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010867", "title": "In the moment - Loose fit.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010868", "title": "Restoration row - Lost at sea.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_010869", "title": "Restoration row - new and forthcoming restorations.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_010870", "title": "Encore - Singular lady: Katharine Hepburn's fearless aviator soars in Dorothy Arzner's Christopher Strong.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_010871", "title": "Sound - Industrial strength: the short-lived union of film and a hardcore electronic music genre.", "pages": "p. 16 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010865", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010866", "title": "Opening shots. Running on empty?", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010867", "title": "In the moment - Loose fit.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010868", "title": "Restoration row. Lost at sea.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_010869", "title": "Restoration row. new and forthcoming restorations.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_010870", "title": "Encore. Singular lady: Katharine Hepburn's fearless aviator soars in Dorothy Arzner's Christopher Strong.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_010871", "title": "Sound. Industrial strength: the short-lived union of film and a hardcore electronic music genre.", "pages": "p. 16 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010867", "title": "In the moment - Loose fit."}
-next: {"id": "upfiperiod_010869", "title": "Restoration row - new and forthcoming restorations."}
-citations: {"chicago": "Max Nelson, “Restoration row - Lost at sea,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 12.", "mla": "Nelson, Max. “Restoration row - Lost at sea.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 12.", "apa": "Nelson, M. (2016, Jan-Feb). Restoration row - Lost at sea. <em>Film Comment</em>, <em>52</em>(1), 12."}
+next: {"id": "upfiperiod_010869", "title": "Restoration row. new and forthcoming restorations."}
+citations: {"chicago": "Max Nelson, “Restoration row. Lost at sea,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 12.", "mla": "Nelson, Max. “Restoration row. Lost at sea.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 12.", "apa": "Nelson, M. (2016, Jan-Feb). Restoration row. Lost at sea. <em>Film Comment</em>, <em>52</em>(1), 12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

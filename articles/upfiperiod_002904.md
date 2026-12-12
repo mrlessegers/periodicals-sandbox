@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In the Pictures - Under the Bed."
-title_html: "In the Pictures - Under the Bed."
+title: "In the Pictures. Under the Bed."
+title_html: "In the Pictures. Under the Bed."
 permalink: "/articles/upfiperiod_002904.html"
 objectid: "upfiperiod_002904"
 article_identifier: "UPFI-TCC-PER-00074.005"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 5
 issue_total: 32
-nearby: [{"id": "upfiperiod_002901", "title": "In the Pictures - Hong Kong.", "pages": "pp. 150-151 (2 p)", "here": false}, {"id": "upfiperiod_002902", "title": "In the Pictures - Montreal.", "pages": "pp. 151-152 (2 p)", "here": false}, {"id": "upfiperiod_002903", "title": "In the Pictures - Berlin.", "pages": "p. 152 (1 p)", "here": false}, {"id": "upfiperiod_002904", "title": "In the Pictures - Under the Bed.", "pages": "p. 153 (1 p)", "here": true}, {"id": "upfiperiod_002905", "title": "In the Pictures - Dutch revival.", "pages": "pp. 153-154 (2 p)", "here": false}, {"id": "upfiperiod_002906", "title": "In the Pictures - San Francisco.", "pages": "p. 154 (1 p)", "here": false}, {"id": "upfiperiod_002907", "title": "Director's Rights and Copyright.", "pages": "pp. 156-158 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002903", "title": "In the Pictures - Berlin."}
-next: {"id": "upfiperiod_002905", "title": "In the Pictures - Dutch revival."}
-citations: {"chicago": "John Pym, “In the Pictures - Under the Bed,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 153.", "mla": "Pym, John. “In the Pictures - Under the Bed.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, p. 153.", "apa": "Pym, J. (1988, Summer). In the Pictures - Under the Bed. <em>Sight and Sound</em>, <em>57</em>(3), 153."}
+nearby: [{"id": "upfiperiod_002901", "title": "In the Pictures. Hong Kong.", "pages": "pp. 150-151 (2 p)", "here": false}, {"id": "upfiperiod_002902", "title": "In the Pictures. Montreal.", "pages": "pp. 151-152 (2 p)", "here": false}, {"id": "upfiperiod_002903", "title": "In the Pictures. Berlin.", "pages": "p. 152 (1 p)", "here": false}, {"id": "upfiperiod_002904", "title": "In the Pictures. Under the Bed.", "pages": "p. 153 (1 p)", "here": true}, {"id": "upfiperiod_002905", "title": "In the Pictures. Dutch revival.", "pages": "pp. 153-154 (2 p)", "here": false}, {"id": "upfiperiod_002906", "title": "In the Pictures. San Francisco.", "pages": "p. 154 (1 p)", "here": false}, {"id": "upfiperiod_002907", "title": "Director's Rights and Copyright.", "pages": "pp. 156-158 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002903", "title": "In the Pictures. Berlin."}
+next: {"id": "upfiperiod_002905", "title": "In the Pictures. Dutch revival."}
+citations: {"chicago": "John Pym, “In the Pictures. Under the Bed,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 153.", "mla": "Pym, John. “In the Pictures. Under the Bed.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, p. 153.", "apa": "Pym, J. (1988, Summer). In the Pictures. Under the Bed. <em>Sight and Sound</em>, <em>57</em>(3), 153."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

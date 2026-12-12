@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - One False Move."
-title_html: "Video - <em>One False Move</em>."
+title: "Video. One False Move."
+title_html: "Video. <em>One False Move</em>."
 permalink: "/articles/upfiperiod_004431.html"
 objectid: "upfiperiod_004431"
 article_identifier: "UPFI-TCC-PER-00087.107"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 107
 issue_total: 121
-nearby: [{"id": "upfiperiod_004428", "title": "Video - <em>The Navigator: A Medieval Odyssey</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004429", "title": "Video - <em>Night of the Living Dead</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004430", "title": "Video - <em>Of Mide and Men</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004431", "title": "Video - <em>One False Move</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004432", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004433", "title": "Video - <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004434", "title": "Video - <em>Puerto Escondido</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004430", "title": "Video - <em>Of Mide and Men</em>."}
+nearby: [{"id": "upfiperiod_004428", "title": "Video. <em>The Navigator: A Medieval Odyssey</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004429", "title": "Video. <em>Night of the Living Dead</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004430", "title": "Video. <em>Of Mide and Men</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004431", "title": "Video. <em>One False Move</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004432", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004433", "title": "Video. <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004434", "title": "Video. <em>Puerto Escondido</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004430", "title": "Video. <em>Of Mide and Men</em>."}
 next: {"id": "upfiperiod_004432", "title": "Wind Up."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>One False Move</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>One False Move</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - One False Move. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>One False Move</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>One False Move</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. One False Move. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

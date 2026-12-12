@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Conspiracy theory."
-title_html: "Reviews - Conspiracy theory."
+title: "Reviews. Conspiracy theory."
+title_html: "Reviews. Conspiracy theory."
 permalink: "/articles/upfiperiod_007194.html"
 objectid: "upfiperiod_007194"
 article_identifier: "UPFI-TCC-PER-00112.016"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 16
 issue_total: 90
-nearby: [{"id": "upfiperiod_007191", "title": "Reviews - Austin Powers internaitonal man of mystery.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007192", "title": "Reviews - Career girls.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007193", "title": "Reviews - Cloud-capped star/ meghe dhaka tara.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007194", "title": "Reviews - Conspiracy theory.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007195", "title": "Reviews - Deep crimson/ profundo carmesi/ carmin profond.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007196", "title": "Reviews - The disappearance of Kevin Johnson.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007197", "title": "Reviews - Frantz Fanon black skin white mask.", "pages": "p. 42 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007193", "title": "Reviews - Cloud-capped star/ meghe dhaka tara."}
-next: {"id": "upfiperiod_007195", "title": "Reviews - Deep crimson/ profundo carmesi/ carmin profond."}
-citations: {"chicago": "John Wrathall, “Reviews - Conspiracy theory,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 39–40.", "mla": "Wrathall, John. “Reviews - Conspiracy theory.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 39–40.", "apa": "Wrathall, J. (1997, Sept). Reviews - Conspiracy theory. <em>Sight and Sound</em>, <em>7</em>(9), 39–40."}
+nearby: [{"id": "upfiperiod_007191", "title": "Reviews. Austin Powers internaitonal man of mystery.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007192", "title": "Reviews. Career girls.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007193", "title": "Reviews. Cloud-capped star/ meghe dhaka tara.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_007194", "title": "Reviews. Conspiracy theory.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007195", "title": "Reviews. Deep crimson/ profundo carmesi/ carmin profond.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007196", "title": "Reviews. The disappearance of Kevin Johnson.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007197", "title": "Reviews. Frantz Fanon black skin white mask.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007193", "title": "Reviews. Cloud-capped star/ meghe dhaka tara."}
+next: {"id": "upfiperiod_007195", "title": "Reviews. Deep crimson/ profundo carmesi/ carmin profond."}
+citations: {"chicago": "John Wrathall, “Reviews. Conspiracy theory,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 39–40.", "mla": "Wrathall, John. “Reviews. Conspiracy theory.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 39–40.", "apa": "Wrathall, J. (1997, Sept). Reviews. Conspiracy theory. <em>Sight and Sound</em>, <em>7</em>(9), 39–40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

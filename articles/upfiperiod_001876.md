@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Yamagata."
-title_html: "Festivals - Yamagata."
+title: "Festivals. Yamagata."
+title_html: "Festivals. Yamagata."
 permalink: "/articles/upfiperiod_001876.html"
 objectid: "upfiperiod_001876"
 article_identifier: "UPFI-TCC-PER-00043.024"
@@ -26,10 +26,10 @@ issue_year: "1995-1996"
 link_external: ""
 position: 24
 issue_total: 38
-nearby: [{"id": "upfiperiod_001873", "title": "Festivals - Tokyo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001874", "title": "Festivals - Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001875", "title": "Festivals - Vienna.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_001876", "title": "Festivals - Yamagata.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_001877", "title": "Newsreel - Antalya Festival.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001878", "title": "Newsreel - Taipe's 'Golden Horse.'", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001879", "title": "Manila Celebrtes Cinema's Centennial.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001875", "title": "Festivals - Vienna."}
-next: {"id": "upfiperiod_001877", "title": "Newsreel - Antalya Festival."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Yamagata,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 59.", "mla": "Vasudev, Aruna. “Festivals - Yamagata.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, p. 59.", "apa": "Vasudev, A. (1995-1996, Winter). Festivals - Yamagata. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 59."}
+nearby: [{"id": "upfiperiod_001873", "title": "Festivals. Tokyo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001874", "title": "Festivals. Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_001875", "title": "Festivals. Vienna.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_001876", "title": "Festivals. Yamagata.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_001877", "title": "Newsreel. Antalya Festival.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001878", "title": "Newsreel. Taipe's 'Golden Horse.'", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001879", "title": "Manila Celebrtes Cinema's Centennial.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001875", "title": "Festivals. Vienna."}
+next: {"id": "upfiperiod_001877", "title": "Newsreel. Antalya Festival."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Yamagata,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 59.", "mla": "Vasudev, Aruna. “Festivals. Yamagata.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, p. 59.", "apa": "Vasudev, A. (1995-1996, Winter). Festivals. Yamagata. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Joyride."
-title_html: "Video - Joyride."
+title: "Video. Joyride."
+title_html: "Video. Joyride."
 permalink: "/articles/upfiperiod_007783.html"
 objectid: "upfiperiod_007783"
 article_identifier: "UPFI-TCC-PER-00117.099"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 99
 issue_total: 129
-nearby: [{"id": "upfiperiod_007780", "title": "Video - Contagious.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007781", "title": "Video - Double take.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007782", "title": "Video - Firehouse.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007783", "title": "Video - Joyride.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007784", "title": "Video - The killing grounds.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007785", "title": "Video - Ravager.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007786", "title": "Private view - Taking changes", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007782", "title": "Video - Firehouse."}
-next: {"id": "upfiperiod_007784", "title": "Video - The killing grounds."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Joyride,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Joyride.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Joyride. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
+nearby: [{"id": "upfiperiod_007780", "title": "Video. Contagious.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007781", "title": "Video. Double take.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007782", "title": "Video. Firehouse.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007783", "title": "Video. Joyride.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007784", "title": "Video. The killing grounds.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007785", "title": "Video. Ravager.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007786", "title": "Private view. Taking changes", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007782", "title": "Video. Firehouse."}
+next: {"id": "upfiperiod_007784", "title": "Video. The killing grounds."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Joyride,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Joyride.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Joyride. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

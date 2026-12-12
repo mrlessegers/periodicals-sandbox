@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film technology - HP interviews Ron Harver."
-title_html: "Film technology - HP interviews Ron Harver."
+title: "Film technology. HP interviews Ron Harver."
+title_html: "Film technology. HP interviews Ron Harver."
 permalink: "/articles/upfiperiod_014461.html"
 objectid: "upfiperiod_014461"
 article_identifier: "UPFI-TCC-PER-00172.006"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 6
 issue_total: 51
-nearby: [{"id": "upfiperiod_014458", "title": "Viewpoints - Technical director's note.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014459", "title": "Viewpoints - Managing editor's note.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014460", "title": "Viewpoints - Erratum.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014461", "title": "Film technology - HP interviews Ron Harver.", "pages": "pp. 31-43 (13 p)", "here": true}, {"id": "upfiperiod_014462", "title": "A world showcase Canada's new IMAX/OMNIMAX thetater.", "pages": "pp. 44-48 (5 p)", "here": false}, {"id": "upfiperiod_014463", "title": "Stoned to the max.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_014464", "title": "Pure television consumer monitors are you getting the picture.", "pages": "pp. 52-59 (8 p)", "here": false}]
-prev: {"id": "upfiperiod_014460", "title": "Viewpoints - Erratum."}
+nearby: [{"id": "upfiperiod_014458", "title": "Viewpoints. Technical director's note.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014459", "title": "Viewpoints. Managing editor's note.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014460", "title": "Viewpoints. Erratum.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014461", "title": "Film technology. HP interviews Ron Harver.", "pages": "pp. 31-43 (13 p)", "here": true}, {"id": "upfiperiod_014462", "title": "A world showcase Canada's new IMAX/OMNIMAX thetater.", "pages": "pp. 44-48 (5 p)", "here": false}, {"id": "upfiperiod_014463", "title": "Stoned to the max.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_014464", "title": "Pure television consumer monitors are you getting the picture.", "pages": "pp. 52-59 (8 p)", "here": false}]
+prev: {"id": "upfiperiod_014460", "title": "Viewpoints. Erratum."}
 next: {"id": "upfiperiod_014462", "title": "A world showcase Canada's new IMAX/OMNIMAX thetater."}
-citations: {"chicago": "Roy Frumkes and Joe Kane, “Film technology - HP interviews Ron Harver,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 31–43.", "mla": "Frumkes, Roy, and Joe Kane. “Film technology - HP interviews Ron Harver.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 31–43.", "apa": "Frumkes, R. & Kane, J. (1992, Spring). Film technology - HP interviews Ron Harver. <em>The Perfect Vision</em>, <em>4</em>(13), 31–43."}
+citations: {"chicago": "Roy Frumkes and Joe Kane, “Film technology. HP interviews Ron Harver,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 31–43.", "mla": "Frumkes, Roy, and Joe Kane. “Film technology. HP interviews Ron Harver.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 31–43.", "apa": "Frumkes, R. & Kane, J. (1992, Spring). Film technology. HP interviews Ron Harver. <em>The Perfect Vision</em>, <em>4</em>(13), 31–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

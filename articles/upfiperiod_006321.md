@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Sgt. Bilko."
-title_html: "Reviews - <em>Sgt. Bilko</em>."
+title: "Reviews. Sgt. Bilko."
+title_html: "Reviews. <em>Sgt. Bilko</em>."
 permalink: "/articles/upfiperiod_006321.html"
 objectid: "upfiperiod_006321"
 article_identifier: "UPFI-TCC-PER-00104.092"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 92
 issue_total: 162
-nearby: [{"id": "upfiperiod_006318", "title": "Reviews - <em>Powder</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_006319", "title": "Reviews - <em>Richard III</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_006320", "title": "Reviews - <em>[Safe]</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006321", "title": "Reviews - <em>Sgt. Bilko</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_006322", "title": "Reviews - <em>Stonewall</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006323", "title": "Reviews - <em>Sudden Death</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_006324", "title": "Reviews - <em>Things to Do in Denver When You're Dead</em>.", "pages": "pp. 63-64 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006320", "title": "Reviews - <em>[Safe]</em>."}
-next: {"id": "upfiperiod_006322", "title": "Reviews - <em>Stonewall</em>."}
-citations: {"chicago": "Kim Newman, “Reviews - <em>Sgt. Bilko</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 60–61.", "mla": "Newman, Kim. “Reviews - <em>Sgt. Bilko</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 60–61.", "apa": "Newman, K. (1996, May). Reviews - Sgt. Bilko. <em>Sight and Sound</em>, <em>6</em>(5), 60–61."}
+nearby: [{"id": "upfiperiod_006318", "title": "Reviews. <em>Powder</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_006319", "title": "Reviews. <em>Richard III</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_006320", "title": "Reviews. <em>[Safe]</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006321", "title": "Reviews. <em>Sgt. Bilko</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_006322", "title": "Reviews. <em>Stonewall</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_006323", "title": "Reviews. <em>Sudden Death</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_006324", "title": "Reviews. <em>Things to Do in Denver When You're Dead</em>.", "pages": "pp. 63-64 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006320", "title": "Reviews. <em>[Safe]</em>."}
+next: {"id": "upfiperiod_006322", "title": "Reviews. <em>Stonewall</em>."}
+citations: {"chicago": "Kim Newman, “Reviews. <em>Sgt. Bilko</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 60–61.", "mla": "Newman, Kim. “Reviews. <em>Sgt. Bilko</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, pp. 60–61.", "apa": "Newman, K. (1996, May). Reviews. Sgt. Bilko. <em>Sight and Sound</em>, <em>6</em>(5), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

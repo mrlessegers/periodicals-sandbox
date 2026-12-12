@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Legend of the 7 Golden Vampires."
-title_html: "Video - <em>The Legend of the 7 Golden Vampires</em>."
+title: "Video. The Legend of the 7 Golden Vampires."
+title_html: "Video. <em>The Legend of the 7 Golden Vampires</em>."
 permalink: "/articles/upfiperiod_006110.html"
 objectid: "upfiperiod_006110"
 article_identifier: "UPFI-TCC-PER-00102.077"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 77
 issue_total: 91
-nearby: [{"id": "upfiperiod_006107", "title": "Video - <em>Interview with the Vampire</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006108", "title": "Video - <em>James Dean - The First American Teenager</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006109", "title": "Video - <em>The Ladykillers/The Lavender Hill Mob</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006110", "title": "Video - <em>The Legend of the 7 Golden Vampires</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006111", "title": "Video - <em>Legend of the Werewolf</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006112", "title": "Video - <em>The Man in the White Suit/Kind Hearts and Coronets</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006113", "title": "Video - <em>Miracle on the 34th Street</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006109", "title": "Video - <em>The Ladykillers/The Lavender Hill Mob</em>."}
-next: {"id": "upfiperiod_006111", "title": "Video - <em>Legend of the Werewolf</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Legend of the 7 Golden Vampires</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Legend of the 7 Golden Vampires</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - The Legend of the 7 Golden Vampires. <em>Sight and Sound</em>, <em>5</em>(12), 59."}
+nearby: [{"id": "upfiperiod_006107", "title": "Video. <em>Interview with the Vampire</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006108", "title": "Video. <em>James Dean - The First American Teenager</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006109", "title": "Video. <em>The Ladykillers/The Lavender Hill Mob</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006110", "title": "Video. <em>The Legend of the 7 Golden Vampires</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006111", "title": "Video. <em>Legend of the Werewolf</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006112", "title": "Video. <em>The Man in the White Suit/Kind Hearts and Coronets</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006113", "title": "Video. <em>Miracle on the 34th Street</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006109", "title": "Video. <em>The Ladykillers/The Lavender Hill Mob</em>."}
+next: {"id": "upfiperiod_006111", "title": "Video. <em>Legend of the Werewolf</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Legend of the 7 Golden Vampires</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Legend of the 7 Golden Vampires</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. The Legend of the 7 Golden Vampires. <em>Sight and Sound</em>, <em>5</em>(12), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

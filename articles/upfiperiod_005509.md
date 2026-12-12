@@ -26,9 +26,9 @@ issue_year: "1995"
 link_external: ""
 position: 84
 issue_total: 96
-nearby: [{"id": "upfiperiod_005506", "title": "Video - Pinocchio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005507", "title": "Video - Scenes from a Marriage.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005508", "title": "Video - Smiles of a Summer Night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005509", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005510", "title": "Video - A Star is Born.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005511", "title": "Video - Street of Shadows.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005512", "title": "Video - Sudden Impact.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005508", "title": "Video - Smiles of a Summer Night."}
-next: {"id": "upfiperiod_005510", "title": "Video - A Star is Born."}
+nearby: [{"id": "upfiperiod_005506", "title": "Video. Pinocchio.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005507", "title": "Video. Scenes from a Marriage.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005508", "title": "Video. Smiles of a Summer Night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005509", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005510", "title": "Video. A Star is Born.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005511", "title": "Video. Street of Shadows.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005512", "title": "Video. Sudden Impact.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005508", "title": "Video. Smiles of a Summer Night."}
+next: {"id": "upfiperiod_005510", "title": "Video. A Star is Born."}
 citations: {"chicago": "Mark Kermode, “Endnotes,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 63.", "mla": "Kermode, Mark. “Endnotes.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 63.", "apa": "Kermode, M. (1995, July). Endnotes. <em>Sight and Sound</em>, <em>5</em>(7), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

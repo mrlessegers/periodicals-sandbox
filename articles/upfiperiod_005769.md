@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Some Will, Some Won't."
-title_html: "Video - Some Will, Some Won't."
+title: "Video. Some Will, Some Won't."
+title_html: "Video. Some Will, Some Won't."
 permalink: "/articles/upfiperiod_005769.html"
 objectid: "upfiperiod_005769"
 article_identifier: "UPFI-TCC-PER-00099.099"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 99
 issue_total: 109
-nearby: [{"id": "upfiperiod_005766", "title": "Video - The Sandlot Kids.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005767", "title": "Video - The Sexual Life of the Belgians 1950-1978.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005768", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005769", "title": "Video - Some Will, Some Won't.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_005770", "title": "Video - Solyent Green.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005771", "title": "Video - A Study in Terror.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005772", "title": "Video - Till Death Us Do Part.", "pages": "p. 71 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005766", "title": "Video. The Sandlot Kids.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005767", "title": "Video. The Sexual Life of the Belgians 1950-1978.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005768", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005769", "title": "Video. Some Will, Some Won't.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_005770", "title": "Video. Solyent Green.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005771", "title": "Video. A Study in Terror.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_005772", "title": "Video. Till Death Us Do Part.", "pages": "p. 71 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_005768", "title": "End Notes."}
-next: {"id": "upfiperiod_005770", "title": "Video - Solyent Green."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Some Will, Some Won't,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Some Will, Some Won't.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 71.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - Some Will, Some Won't. <em>Sight and Sound</em>, <em>5</em>(9), 71."}
+next: {"id": "upfiperiod_005770", "title": "Video. Solyent Green."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Some Will, Some Won't,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Some Will, Some Won't.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 71.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. Some Will, Some Won't. <em>Sight and Sound</em>, <em>5</em>(9), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Holy Matrimony."
-title_html: "Reviews - Holy Matrimony."
+title: "Reviews. Holy Matrimony."
+title_html: "Reviews. Holy Matrimony."
 permalink: "/articles/upfiperiod_005336.html"
 objectid: "upfiperiod_005336"
 article_identifier: "UPFI-TCC-PER-00096.020"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 20
 issue_total: 108
-nearby: [{"id": "upfiperiod_005333", "title": "Reviews - Disclosure.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_005334", "title": "Reviews - Dong-Chun de Rizi (The Days).", "pages": "pp.36-37 (2 p)", "here": false}, {"id": "upfiperiod_005335", "title": "Reviews - Highlander III: The Sorcerer.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_005336", "title": "Reviews - Holy Matrimony.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_005337", "title": "Reviews - I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_005338", "title": "Reviews - I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews - Immortal Beloved.", "pages": "p. 41 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005335", "title": "Reviews - Highlander III: The Sorcerer."}
-next: {"id": "upfiperiod_005337", "title": "Reviews - I Like It Like That."}
-citations: {"chicago": "Louise Gray, “Reviews - Holy Matrimony,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 39.", "mla": "Gray, Louise. “Reviews - Holy Matrimony.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 39.", "apa": "Gray, L. (1995, Mar). Reviews - Holy Matrimony. <em>Sight and Sound</em>, <em>5</em>(3), 39."}
+nearby: [{"id": "upfiperiod_005333", "title": "Reviews. Disclosure.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_005334", "title": "Reviews. Dong-Chun de Rizi (The Days).", "pages": "pp.36-37 (2 p)", "here": false}, {"id": "upfiperiod_005335", "title": "Reviews. Highlander III: The Sorcerer.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_005336", "title": "Reviews. Holy Matrimony.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_005337", "title": "Reviews. I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_005338", "title": "Reviews. I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews. Immortal Beloved.", "pages": "p. 41 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005335", "title": "Reviews. Highlander III: The Sorcerer."}
+next: {"id": "upfiperiod_005337", "title": "Reviews. I Like It Like That."}
+citations: {"chicago": "Louise Gray, “Reviews. Holy Matrimony,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 39.", "mla": "Gray, Louise. “Reviews. Holy Matrimony.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 39.", "apa": "Gray, L. (1995, Mar). Reviews. Holy Matrimony. <em>Sight and Sound</em>, <em>5</em>(3), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

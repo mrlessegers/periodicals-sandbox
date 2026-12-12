@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Decadence."
-title_html: "Reviews - <em>Decadence</em>."
+title: "Reviews. Decadence."
+title_html: "Reviews. <em>Decadence</em>."
 permalink: "/articles/upfiperiod_004122.html"
 objectid: "upfiperiod_004122"
 article_identifier: "UPFI-TCC-PER-00085.020"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 20
 issue_total: 104
-nearby: [{"id": "upfiperiod_004119", "title": "Reviews - <em>Bodies, Rest & Motion</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004120", "title": "Reviews - <em>Calendar</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004121", "title": "Reviews - <em>Carlito's Way</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004122", "title": "Reviews - <em>Decadence</em>.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_004123", "title": "Reviews - <em>Desperate Remedies</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004124", "title": "Reviews - <em>The Hour of the Pig</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_004125", "title": "Reviews - <em>Jack Be Nimble</em>.", "pages": "p. 54 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004121", "title": "Reviews - <em>Carlito's Way</em>."}
-next: {"id": "upfiperiod_004123", "title": "Reviews - <em>Desperate Remedies</em>."}
-citations: {"chicago": "Stella Bruzzi, “Reviews - <em>Decadence</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 51.", "mla": "Bruzzi, Stella. “Reviews - <em>Decadence</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 51.", "apa": "Bruzzi, S. (1994, Feb). Reviews - Decadence. <em>Sight and Sound</em>, <em>4</em>(2), 51."}
+nearby: [{"id": "upfiperiod_004119", "title": "Reviews. <em>Bodies, Rest & Motion</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004120", "title": "Reviews. <em>Calendar</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004121", "title": "Reviews. <em>Carlito's Way</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_004122", "title": "Reviews. <em>Decadence</em>.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_004123", "title": "Reviews. <em>Desperate Remedies</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004124", "title": "Reviews. <em>The Hour of the Pig</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_004125", "title": "Reviews. <em>Jack Be Nimble</em>.", "pages": "p. 54 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004121", "title": "Reviews. <em>Carlito's Way</em>."}
+next: {"id": "upfiperiod_004123", "title": "Reviews. <em>Desperate Remedies</em>."}
+citations: {"chicago": "Stella Bruzzi, “Reviews. <em>Decadence</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 51.", "mla": "Bruzzi, Stella. “Reviews. <em>Decadence</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 51.", "apa": "Bruzzi, S. (1994, Feb). Reviews. Decadence. <em>Sight and Sound</em>, <em>4</em>(2), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,7 +26,7 @@ issue_year: "2001"
 link_external: ""
 position: 1
 issue_total: 23
-nearby: [{"id": "upfiperiod_013728", "title": "Jeepers Creatures", "pages": "pp. 16-20 (5 p)", "here": true}, {"id": "upfiperiod_013729", "title": "Meet the Creeper", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_013730", "title": "The Video Eye of Dr. Cyclops - <em>Demonia</em> (SHRIEK SHOW/MEDIA BLASTERS).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013731", "title": "The Video Eye of Dr. Cyclops - <em>Mimic II</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013728", "title": "Jeepers Creatures", "pages": "pp. 16-20 (5 p)", "here": true}, {"id": "upfiperiod_013729", "title": "Meet the Creeper", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_013730", "title": "The Video Eye of Dr. Cyclops. <em>Demonia</em> (SHRIEK SHOW/MEDIA BLASTERS).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013731", "title": "The Video Eye of Dr. Cyclops. <em>Mimic II</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013729", "title": "Meet the Creeper"}
 citations: {"chicago": "Don Kaye, “Jeepers Creatures,” <em>Fangoria</em> no. 206 (Sept 2001): 16–20.", "mla": "Kaye, Don. “Jeepers Creatures.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 16–20.", "apa": "Kaye, D. (2001, Sept). Jeepers Creatures. <em>Fangoria</em>(206), 16–20."}

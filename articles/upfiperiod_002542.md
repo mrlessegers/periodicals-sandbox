@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - I Am Love."
-title_html: "Film Reviews - I Am Love."
+title: "Film Reviews. I Am Love."
+title_html: "Film Reviews. I Am Love."
 permalink: "/articles/upfiperiod_002542.html"
 objectid: "upfiperiod_002542"
 article_identifier: "UPFI-TCC-PER-00065.011"
@@ -26,10 +26,10 @@ issue_year: "2010"
 link_external: ""
 position: 11
 issue_total: 35
-nearby: [{"id": "upfiperiod_002539", "title": "Make Way for Blu-Ray.", "pages": "pp. 32-35 (4 p)", "here": false}, {"id": "upfiperiod_002540", "title": "How To Become a \"Region-Free DVD Viewer.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_002541", "title": "The Most Dangerous Man in America: An Interview with Rick Goldsmith.", "pages": "pp. 37-40 (4 p)", "here": false}, {"id": "upfiperiod_002542", "title": "Film Reviews - I Am Love.", "pages": "pp. 41-43 (3 p)", "here": true}, {"id": "upfiperiod_002543", "title": "Film Reviews - The Girl on the Train.", "pages": "pp. 43-45 (3 p)", "here": false}, {"id": "upfiperiod_002544", "title": "Film Reviews - The Red Riding Trilogy.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_002545", "title": "Film Reviews - No One Knows About Persian Cats.", "pages": "pp. 47-48 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002539", "title": "Make Way for Blu-Ray.", "pages": "pp. 32-35 (4 p)", "here": false}, {"id": "upfiperiod_002540", "title": "How To Become a \"Region-Free DVD Viewer.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_002541", "title": "The Most Dangerous Man in America: An Interview with Rick Goldsmith.", "pages": "pp. 37-40 (4 p)", "here": false}, {"id": "upfiperiod_002542", "title": "Film Reviews. I Am Love.", "pages": "pp. 41-43 (3 p)", "here": true}, {"id": "upfiperiod_002543", "title": "Film Reviews. The Girl on the Train.", "pages": "pp. 43-45 (3 p)", "here": false}, {"id": "upfiperiod_002544", "title": "Film Reviews. The Red Riding Trilogy.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_002545", "title": "Film Reviews. No One Knows About Persian Cats.", "pages": "pp. 47-48 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002541", "title": "The Most Dangerous Man in America: An Interview with Rick Goldsmith."}
-next: {"id": "upfiperiod_002543", "title": "Film Reviews - The Girl on the Train."}
-citations: {"chicago": "Megan Ratner, “Film Reviews - I Am Love,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 41–43.", "mla": "Ratner, Megan. “Film Reviews - I Am Love.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, pp. 41–43.", "apa": "Ratner, M. (2010, Summer). Film Reviews - I Am Love. <em>Cineaste</em>, <em>35</em>(3), 41–43."}
+next: {"id": "upfiperiod_002543", "title": "Film Reviews. The Girl on the Train."}
+citations: {"chicago": "Megan Ratner, “Film Reviews. I Am Love,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 41–43.", "mla": "Ratner, Megan. “Film Reviews. I Am Love.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, pp. 41–43.", "apa": "Ratner, M. (2010, Summer). Film Reviews. I Am Love. <em>Cineaste</em>, <em>35</em>(3), 41–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

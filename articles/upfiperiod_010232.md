@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Terra incognita - The forgotten space."
-title_html: "Terra incognita - The forgotten space."
+title: "Terra incognita. The forgotten space."
+title_html: "Terra incognita. The forgotten space."
 permalink: "/articles/upfiperiod_010232.html"
 objectid: "upfiperiod_010232"
 article_identifier: "UPFI-TCC-PER-00152.091"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 91
 issue_total: 146
-nearby: [{"id": "upfiperiod_010229", "title": "Terra incognita - 11/25: the day he chose his own fate.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010230", "title": "Terra incognita - Eternal homecoming.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010231", "title": "Terra incognita - Florentina Hubaldo, CTE.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010232", "title": "Terra incognita - The forgotten space.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_010233", "title": "Terra incognita - January, 2012 (or the apotheosis of Isabel the Catholic).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010234", "title": "Terra incognita - Japan's tragedy.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010235", "title": "Terra incognita - Jiseul.", "pages": "p. 41 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010231", "title": "Terra incognita - Florentina Hubaldo, CTE."}
-next: {"id": "upfiperiod_010233", "title": "Terra incognita - January, 2012 (or the apotheosis of Isabel the Catholic)."}
-citations: {"chicago": "Jonathan Rosenbaum, “Terra incognita - The forgotten space,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 41.", "mla": "Rosenbaum, Jonathan. “Terra incognita - The forgotten space.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 41.", "apa": "Rosenbaum, J. (2013, Jan-Feb). Terra incognita - The forgotten space. <em>Film Comment</em>, <em>49</em>(1), 41."}
+nearby: [{"id": "upfiperiod_010229", "title": "Terra incognita. 11/25: the day he chose his own fate.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010230", "title": "Terra incognita. Eternal homecoming.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010231", "title": "Terra incognita. Florentina Hubaldo, CTE.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010232", "title": "Terra incognita. The forgotten space.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_010233", "title": "Terra incognita. January, 2012 (or the apotheosis of Isabel the Catholic).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010234", "title": "Terra incognita. Japan's tragedy.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_010235", "title": "Terra incognita. Jiseul.", "pages": "p. 41 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010231", "title": "Terra incognita. Florentina Hubaldo, CTE."}
+next: {"id": "upfiperiod_010233", "title": "Terra incognita. January, 2012 (or the apotheosis of Isabel the Catholic)."}
+citations: {"chicago": "Jonathan Rosenbaum, “Terra incognita. The forgotten space,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 41.", "mla": "Rosenbaum, Jonathan. “Terra incognita. The forgotten space.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 41.", "apa": "Rosenbaum, J. (2013, Jan-Feb). Terra incognita. The forgotten space. <em>Film Comment</em>, <em>49</em>(1), 41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

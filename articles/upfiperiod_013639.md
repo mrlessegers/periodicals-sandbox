@@ -26,9 +26,9 @@ issue_year: "2000"
 link_external: ""
 position: 1
 issue_total: 24
-nearby: [{"id": "upfiperiod_013639", "title": "Take Me to the Others Side", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_013640", "title": "The Video Eye of Dr. Cyclops - <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013641", "title": "The Video Eye of Dr. Cyclops - <em>Mr. Vampire</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013642", "title": "The Video Eye of Dr. Cyclops - <em>Erotic Ghost Story</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013639", "title": "Take Me to the Others Side", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_013640", "title": "The Video Eye of Dr. Cyclops. <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013641", "title": "The Video Eye of Dr. Cyclops. <em>Mr. Vampire</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013642", "title": "The Video Eye of Dr. Cyclops. <em>Erotic Ghost Story</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_013640", "title": "The Video Eye of Dr. Cyclops - <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK)."}
+next: {"id": "upfiperiod_013640", "title": "The Video Eye of Dr. Cyclops. <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK)."}
 citations: {"chicago": "Abbie Bernstein, “Take Me to the Others Side,” <em>Fangoria</em> no. 190 (Mar 2000): 14–15.", "mla": "Bernstein, Abbie. “Take Me to the Others Side.” <em>Fangoria</em>, no. 190, Mar 2000, pp. 14–15.", "apa": "Bernstein, A. (2000, Mar). Take Me to the Others Side. <em>Fangoria</em>(190), 14–15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

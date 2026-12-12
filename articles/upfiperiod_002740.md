@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home Video - Far From Vietnam."
-title_html: "Home Video - Far From Vietnam."
+title: "Home Video. Far From Vietnam."
+title_html: "Home Video. Far From Vietnam."
 permalink: "/articles/upfiperiod_002740.html"
 objectid: "upfiperiod_002740"
 article_identifier: "UPFI-TCC-PER-00070.017"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 17
 issue_total: 36
-nearby: [{"id": "upfiperiod_002737", "title": "Home Video - Investigation of a Citizen Above Suspicion.", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_002738", "title": "Home Video - The Uninvited.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002739", "title": "Home Video - I Married a Witch / The Beauty of the Devil.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002740", "title": "Home Video - Far From Vietnam.", "pages": "pp. 52-54 (3 p)", "here": true}, {"id": "upfiperiod_002741", "title": "Home Video - General Della Rovere.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002742", "title": "Home Video - The Devil's Backbone.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_002743", "title": "Home Video - La notte.", "pages": "pp. 56-58 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002739", "title": "Home Video - I Married a Witch / The Beauty of the Devil."}
-next: {"id": "upfiperiod_002741", "title": "Home Video - General Della Rovere."}
-citations: {"chicago": "Christopher Sharret, “Home Video - Far From Vietnam,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 52–54.", "mla": "Sharret, Christopher. “Home Video - Far From Vietnam.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 52–54.", "apa": "Sharret, C. (2014, Spring). Home Video - Far From Vietnam. <em>Cineaste</em>, <em>39</em>(2), 52–54."}
+nearby: [{"id": "upfiperiod_002737", "title": "Home Video. Investigation of a Citizen Above Suspicion.", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_002738", "title": "Home Video. The Uninvited.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002739", "title": "Home Video. I Married a Witch / The Beauty of the Devil.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002740", "title": "Home Video. Far From Vietnam.", "pages": "pp. 52-54 (3 p)", "here": true}, {"id": "upfiperiod_002741", "title": "Home Video. General Della Rovere.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002742", "title": "Home Video. The Devil's Backbone.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_002743", "title": "Home Video. La notte.", "pages": "pp. 56-58 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002739", "title": "Home Video. I Married a Witch / The Beauty of the Devil."}
+next: {"id": "upfiperiod_002741", "title": "Home Video. General Della Rovere."}
+citations: {"chicago": "Christopher Sharret, “Home Video. Far From Vietnam,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 52–54.", "mla": "Sharret, Christopher. “Home Video. Far From Vietnam.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 52–54.", "apa": "Sharret, C. (2014, Spring). Home Video. Far From Vietnam. <em>Cineaste</em>, <em>39</em>(2), 52–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

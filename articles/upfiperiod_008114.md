@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Escape to Burma."
-title_html: "Video - Escape to Burma."
+title: "Video. Escape to Burma."
+title_html: "Video. Escape to Burma."
 permalink: "/articles/upfiperiod_008114.html"
 objectid: "upfiperiod_008114"
 article_identifier: "UPFI-TCC-PER-00120.082"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 82
 issue_total: 105
-nearby: [{"id": "upfiperiod_008111", "title": "Video - Close-up/namayeh nazdik.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008112", "title": "Video - Dangerous ground.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008113", "title": "Video - Dirty dingus mangee.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008114", "title": "Video - Escape to Burma.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008115", "title": "Video - Everyone says I love you.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008116", "title": "Video - Fallen angels/duoduo tiamshi.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008117", "title": "Video - The general.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008113", "title": "Video - Dirty dingus mangee."}
-next: {"id": "upfiperiod_008115", "title": "Video - Everyone says I love you."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Escape to Burma,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Escape to Burma.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - Escape to Burma. <em>Sight and Sound</em>, <em>8</em>(7), 62."}
+nearby: [{"id": "upfiperiod_008111", "title": "Video. Close-up/namayeh nazdik.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008112", "title": "Video. Dangerous ground.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008113", "title": "Video. Dirty dingus mangee.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008114", "title": "Video. Escape to Burma.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008115", "title": "Video. Everyone says I love you.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008116", "title": "Video. Fallen angels/duoduo tiamshi.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008117", "title": "Video. The general.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008113", "title": "Video. Dirty dingus mangee."}
+next: {"id": "upfiperiod_008115", "title": "Video. Everyone says I love you."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Escape to Burma,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Escape to Burma.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. Escape to Burma. <em>Sight and Sound</em>, <em>8</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

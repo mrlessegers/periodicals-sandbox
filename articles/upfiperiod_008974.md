@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The BFG."
-title_html: "Reviews - The BFG."
+title: "Reviews. The BFG."
+title_html: "Reviews. The BFG."
 permalink: "/articles/upfiperiod_008974.html"
 objectid: "upfiperiod_008974"
 article_identifier: "UPFI-TCC-PER-00129.042"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 42
 issue_total: 95
-nearby: [{"id": "upfiperiod_008971", "title": "Reviews - Aferim!", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008972", "title": "Reviews - Author The JT LeRoy story.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008973", "title": "Reviews - Bayou Maharajah.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008974", "title": "Reviews - The BFG.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_008975", "title": "Reviews - Born to be blue.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008976", "title": "Reviews - Brahman Naman.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_008977", "title": "Reviews - The carer.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008973", "title": "Reviews - Bayou Maharajah."}
-next: {"id": "upfiperiod_008975", "title": "Reviews - Born to be blue."}
-citations: {"chicago": "Ruby Barnhill, “Reviews - The BFG,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 72.", "mla": "Barnhill, Ruby. “Reviews - The BFG.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 72.", "apa": "Barnhill, R. (2016, Aug). Reviews - The BFG. <em>Sight and Sound</em>, <em>26</em>(8), 72."}
+nearby: [{"id": "upfiperiod_008971", "title": "Reviews. Aferim!", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008972", "title": "Reviews. Author The JT LeRoy story.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008973", "title": "Reviews. Bayou Maharajah.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008974", "title": "Reviews. The BFG.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_008975", "title": "Reviews. Born to be blue.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008976", "title": "Reviews. Brahman Naman.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_008977", "title": "Reviews. The carer.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008973", "title": "Reviews. Bayou Maharajah."}
+next: {"id": "upfiperiod_008975", "title": "Reviews. Born to be blue."}
+citations: {"chicago": "Ruby Barnhill, “Reviews. The BFG,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 72.", "mla": "Barnhill, Ruby. “Reviews. The BFG.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 72.", "apa": "Barnhill, R. (2016, Aug). Reviews. The BFG. <em>Sight and Sound</em>, <em>26</em>(8), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

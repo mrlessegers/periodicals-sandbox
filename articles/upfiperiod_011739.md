@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Audio watchdog - Grey matter."
-title_html: "Audio watchdog - Grey matter."
+title: "Audio watchdog. Grey matter."
+title_html: "Audio watchdog. Grey matter."
 permalink: "/articles/upfiperiod_011739.html"
 objectid: "upfiperiod_011739"
 article_identifier: "UPFI-TCC-PER-00162.049"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 49
 issue_total: 51
-nearby: [{"id": "upfiperiod_011736", "title": "Audio watchdog - Mana music.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011737", "title": "Audio watchdog - Christopher Franke.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_011738", "title": "Audio watchdog - Profondo nero.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011739", "title": "Audio watchdog - Grey matter.", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_011740", "title": "Audio watchdog - Disc in print.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011741", "title": "Biblio watchdog - Dark carnival: the secret world of Tod Browing Hollywood's master of the macabre.", "pages": "pp. 77-78 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011738", "title": "Audio watchdog - Profondo nero."}
-next: {"id": "upfiperiod_011740", "title": "Audio watchdog - Disc in print."}
-citations: {"chicago": "Douglas E. Winter, “Audio watchdog - Grey matter,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 76.", "mla": "Winter, Douglas E.. “Audio watchdog - Grey matter.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 76.", "apa": "Winter, D. E. (1996, Mar-Apr). Audio watchdog - Grey matter. <em>Video Watchdog</em>, <em>1</em>(32), 76."}
+nearby: [{"id": "upfiperiod_011736", "title": "Audio watchdog. Mana music.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_011737", "title": "Audio watchdog. Christopher Franke.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_011738", "title": "Audio watchdog. Profondo nero.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011739", "title": "Audio watchdog. Grey matter.", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_011740", "title": "Audio watchdog. Disc in print.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011741", "title": "Biblio watchdog. Dark carnival: the secret world of Tod Browing Hollywood's master of the macabre.", "pages": "pp. 77-78 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011738", "title": "Audio watchdog. Profondo nero."}
+next: {"id": "upfiperiod_011740", "title": "Audio watchdog. Disc in print."}
+citations: {"chicago": "Douglas E. Winter, “Audio watchdog. Grey matter,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 76.", "mla": "Winter, Douglas E.. “Audio watchdog. Grey matter.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 76.", "apa": "Winter, D. E. (1996, Mar-Apr). Audio watchdog. Grey matter. <em>Video Watchdog</em>, <em>1</em>(32), 76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

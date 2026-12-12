@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - No."
-title_html: "Short takes - No."
+title: "Short takes. No."
+title_html: "Short takes. No."
 permalink: "/articles/upfiperiod_010261.html"
 objectid: "upfiperiod_010261"
 article_identifier: "UPFI-TCC-PER-00152.120"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 120
 issue_total: 146
-nearby: [{"id": "upfiperiod_010258", "title": "Short takes - The gatekeepers.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010259", "title": "Short takes - Like someone in love.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010260", "title": "Short takes - Lore.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010261", "title": "Short takes - No.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010262", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010263", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010264", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010260", "title": "Short takes - Lore."}
+nearby: [{"id": "upfiperiod_010258", "title": "Short takes. The gatekeepers.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010259", "title": "Short takes. Like someone in love.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010260", "title": "Short takes. Lore.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010261", "title": "Short takes. No.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010262", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010263", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010264", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010260", "title": "Short takes. Lore."}
 next: {"id": "upfiperiod_010262", "title": "Top 10. "}
-citations: {"chicago": "Nicolas Rapold, “Short takes - No,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 73.", "mla": "Rapold, Nicolas. “Short takes - No.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 73.", "apa": "Rapold, N. (2013, Jan-Feb). Short takes - No. <em>Film Comment</em>, <em>49</em>(1), 73."}
+citations: {"chicago": "Nicolas Rapold, “Short takes. No,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 73.", "mla": "Rapold, Nicolas. “Short takes. No.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 73.", "apa": "Rapold, N. (2013, Jan-Feb). Short takes. No. <em>Film Comment</em>, <em>49</em>(1), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Finian's rainbow."
-title_html: "Video - Finian's rainbow."
+title: "Video. Finian's rainbow."
+title_html: "Video. Finian's rainbow."
 permalink: "/articles/upfiperiod_008011.html"
 objectid: "upfiperiod_008011"
 article_identifier: "UPFI-TCC-PER-00119.077"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 77
 issue_total: 97
-nearby: [{"id": "upfiperiod_008008", "title": "Video - Camelot.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008009", "title": "Video - Death rides a horse/Da vomo a vomo.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008010", "title": "Video - The dark mirror.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008011", "title": "Video - Finian's rainbow.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008012", "title": "Video - Donnie Brasco.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008013", "title": "Video - Gypsy.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008014", "title": "Video - Hard men.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008010", "title": "Video - The dark mirror."}
-next: {"id": "upfiperiod_008012", "title": "Video - Donnie Brasco."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Finian's rainbow,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Finian's rainbow.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Finian's rainbow. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
+nearby: [{"id": "upfiperiod_008008", "title": "Video. Camelot.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008009", "title": "Video. Death rides a horse/Da vomo a vomo.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008010", "title": "Video. The dark mirror.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008011", "title": "Video. Finian's rainbow.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008012", "title": "Video. Donnie Brasco.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008013", "title": "Video. Gypsy.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008014", "title": "Video. Hard men.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008010", "title": "Video. The dark mirror."}
+next: {"id": "upfiperiod_008012", "title": "Video. Donnie Brasco."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Finian's rainbow,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Finian's rainbow.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Finian's rainbow. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Rashomon."
-title_html: "Video - <em>Rashomon</em>."
+title: "Video. Rashomon."
+title_html: "Video. <em>Rashomon</em>."
 permalink: "/articles/upfiperiod_006117.html"
 objectid: "upfiperiod_006117"
 article_identifier: "UPFI-TCC-PER-00102.084"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 84
 issue_total: 91
-nearby: [{"id": "upfiperiod_006114", "title": "Video - <em>Odette</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006115", "title": "Video - <em>One Million Years B.C.</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006116", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006117", "title": "Video - <em>Rashomon</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_006118", "title": "Video - <em>Shopping</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006119", "title": "Video - <em>Sirens</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006120", "title": "Video - <em>The Sound of Music</em>.", "pages": "p. 63 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_006114", "title": "Video. <em>Odette</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006115", "title": "Video. <em>One Million Years B.C.</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006116", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006117", "title": "Video. <em>Rashomon</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_006118", "title": "Video. <em>Shopping</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006119", "title": "Video. <em>Sirens</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006120", "title": "Video. <em>The Sound of Music</em>.", "pages": "p. 63 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_006116", "title": "The Adjuster."}
-next: {"id": "upfiperiod_006118", "title": "Video - <em>Shopping</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Rashomon</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Rashomon</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - Rashomon. <em>Sight and Sound</em>, <em>5</em>(12), 63."}
+next: {"id": "upfiperiod_006118", "title": "Video. <em>Shopping</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Rashomon</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Rashomon</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. Rashomon. <em>Sight and Sound</em>, <em>5</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

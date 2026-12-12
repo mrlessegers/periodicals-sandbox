@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obituaries - September."
-title_html: "Obituaries - September."
+title: "Obituaries. September."
+title_html: "Obituaries. September."
 permalink: "/articles/upfiperiod_007838.html"
 objectid: "upfiperiod_007838"
 article_identifier: "UPFI-TCC-PER-00118.024"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 24
 issue_total: 119
-nearby: [{"id": "upfiperiod_007835", "title": "Obituaries - June.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_007836", "title": "Obituaries - July.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007837", "title": "Obituaries - August.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007838", "title": "Obituaries - September.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007839", "title": "Obituaries - James Stewart.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007840", "title": "Obituaries - October.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007841", "title": "Obituaries - November.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007837", "title": "Obituaries - August."}
-next: {"id": "upfiperiod_007839", "title": "Obituaries - James Stewart."}
-citations: {"chicago": "Bob Baker, “Obituaries - September,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 30.", "mla": "Baker, Bob. “Obituaries - September.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 30.", "apa": "Baker, B. (1998, Mar). Obituaries - September. <em>Sight and Sound</em>, <em>8</em>(3), 30."}
+nearby: [{"id": "upfiperiod_007835", "title": "Obituaries. June.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_007836", "title": "Obituaries. July.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007837", "title": "Obituaries. August.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007838", "title": "Obituaries. September.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_007839", "title": "Obituaries. James Stewart.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007840", "title": "Obituaries. October.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007841", "title": "Obituaries. November.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007837", "title": "Obituaries. August."}
+next: {"id": "upfiperiod_007839", "title": "Obituaries. James Stewart."}
+citations: {"chicago": "Bob Baker, “Obituaries. September,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 30.", "mla": "Baker, Bob. “Obituaries. September.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 30.", "apa": "Baker, B. (1998, Mar). Obituaries. September. <em>Sight and Sound</em>, <em>8</em>(3), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

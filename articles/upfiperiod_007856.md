@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The boxer."
-title_html: "Reviews - The boxer."
+title: "Reviews. The boxer."
+title_html: "Reviews. The boxer."
 permalink: "/articles/upfiperiod_007856.html"
 objectid: "upfiperiod_007856"
 article_identifier: "UPFI-TCC-PER-00118.042"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 42
 issue_total: 119
-nearby: [{"id": "upfiperiod_007853", "title": "Reviews - As good as it gets.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007854", "title": "Reviews - Bent.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007855", "title": "Reviews - The blackout.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007856", "title": "Reviews - The boxer.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_007857", "title": "Reviews - Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007858", "title": "Reviews - Breaking up.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007859", "title": "Reviews - The butcher boy.", "pages": "p. 44 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007855", "title": "Reviews - The blackout."}
-next: {"id": "upfiperiod_007857", "title": "Reviews - Breakdown."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - The boxer,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 41–42.", "mla": "Macnab, Geoffrey. “Reviews - The boxer.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 41–42.", "apa": "Macnab, G. (1998, Mar). Reviews - The boxer. <em>Sight and Sound</em>, <em>8</em>(3), 41–42."}
+nearby: [{"id": "upfiperiod_007853", "title": "Reviews. As good as it gets.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007854", "title": "Reviews. Bent.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007855", "title": "Reviews. The blackout.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_007856", "title": "Reviews. The boxer.", "pages": "pp. 41-42 (2 p)", "here": true}, {"id": "upfiperiod_007857", "title": "Reviews. Breakdown.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_007858", "title": "Reviews. Breaking up.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007859", "title": "Reviews. The butcher boy.", "pages": "p. 44 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007855", "title": "Reviews. The blackout."}
+next: {"id": "upfiperiod_007857", "title": "Reviews. Breakdown."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. The boxer,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 41–42.", "mla": "Macnab, Geoffrey. “Reviews. The boxer.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 41–42.", "apa": "Macnab, G. (1998, Mar). Reviews. The boxer. <em>Sight and Sound</em>, <em>8</em>(3), 41–42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

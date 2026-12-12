@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Creepy."
-title_html: "Reviews - Creepy."
+title: "Reviews. Creepy."
+title_html: "Reviews. Creepy."
 permalink: "/articles/upfiperiod_009059.html"
 objectid: "upfiperiod_009059"
 article_identifier: "UPFI-TCC-PER-00130.031"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 31
 issue_total: 89
-nearby: [{"id": "upfiperiod_009056", "title": "Reviews - American pastoral.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009057", "title": "Reviews - Burn burn burn.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_009058", "title": "Reviews - Chi-Raq.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_009059", "title": "Reviews - Creepy.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_009060", "title": "Reviews - The darkest universe.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009061", "title": "Reviews - Dog eat dog.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_009062", "title": "Reviews - The dreamed ones.", "pages": "pp. 69-70 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009058", "title": "Reviews - Chi-Raq."}
-next: {"id": "upfiperiod_009060", "title": "Reviews - The darkest universe."}
-citations: {"chicago": "Nick Pinkerton, “Reviews - Creepy,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 67.", "mla": "Pinkerton, Nick. “Reviews - Creepy.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 67.", "apa": "Pinkerton, N. (2016, Dec). Reviews - Creepy. <em>Sight and Sound</em>, <em>26</em>(12), 67."}
+nearby: [{"id": "upfiperiod_009056", "title": "Reviews. American pastoral.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009057", "title": "Reviews. Burn burn burn.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_009058", "title": "Reviews. Chi-Raq.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_009059", "title": "Reviews. Creepy.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_009060", "title": "Reviews. The darkest universe.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009061", "title": "Reviews. Dog eat dog.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_009062", "title": "Reviews. The dreamed ones.", "pages": "pp. 69-70 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009058", "title": "Reviews. Chi-Raq."}
+next: {"id": "upfiperiod_009060", "title": "Reviews. The darkest universe."}
+citations: {"chicago": "Nick Pinkerton, “Reviews. Creepy,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 67.", "mla": "Pinkerton, Nick. “Reviews. Creepy.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 67.", "apa": "Pinkerton, N. (2016, Dec). Reviews. Creepy. <em>Sight and Sound</em>, <em>26</em>(12), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

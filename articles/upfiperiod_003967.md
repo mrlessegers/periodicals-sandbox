@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Claire of the Moon."
-title_html: "Video - <em>Claire of the Moon</em>."
+title: "Video. Claire of the Moon."
+title_html: "Video. <em>Claire of the Moon</em>."
 permalink: "/articles/upfiperiod_003967.html"
 objectid: "upfiperiod_003967"
 article_identifier: "UPFI-TCC-PER-00083.133"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 133
 issue_total: 143
-nearby: [{"id": "upfiperiod_003964", "title": "Video - <em>Woman Chases Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003965", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003966", "title": "Video - <em>Brain Fix</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003967", "title": "Video - <em>Claire of the Moon</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_003968", "title": "Video - <em>Condemned</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003969", "title": "Video - <em>Daughter of Darkness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003970", "title": "Video - <em>The Devil to Pay</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003966", "title": "Video - <em>Brain Fix</em>."}
-next: {"id": "upfiperiod_003968", "title": "Video - <em>Condemned</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Claire of the Moon</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 63.", "mla": "Dean, Peter. “Video - <em>Claire of the Moon</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 63.", "apa": "Dean, P. (1993, Dec). Video - Claire of the Moon. <em>Sight and Sound</em>, <em>3</em>(12), 63."}
+nearby: [{"id": "upfiperiod_003964", "title": "Video. <em>Woman Chases Man</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003965", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003966", "title": "Video. <em>Brain Fix</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003967", "title": "Video. <em>Claire of the Moon</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_003968", "title": "Video. <em>Condemned</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003969", "title": "Video. <em>Daughter of Darkness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003970", "title": "Video. <em>The Devil to Pay</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003966", "title": "Video. <em>Brain Fix</em>."}
+next: {"id": "upfiperiod_003968", "title": "Video. <em>Condemned</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Claire of the Moon</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 63.", "mla": "Dean, Peter. “Video. <em>Claire of the Moon</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 63.", "apa": "Dean, P. (1993, Dec). Video. Claire of the Moon. <em>Sight and Sound</em>, <em>3</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

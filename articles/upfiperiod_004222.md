@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Learned readers - British Television Drama in the 1980s."
-title_html: "Books - Learned readers - <em>British Television Drama in the 1980s</em>."
+title: "Books. Learned readers - British Television Drama in the 1980s."
+title_html: "Books. Learned readers - <em>British Television Drama in the 1980s</em>."
 permalink: "/articles/upfiperiod_004222.html"
 objectid: "upfiperiod_004222"
 article_identifier: "UPFI-TCC-PER-00086.015"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 15
 issue_total: 116
-nearby: [{"id": "upfiperiod_004219", "title": "Obsession - The inscrutable thing.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004220", "title": "Books - Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_004221", "title": "Books - Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_004222", "title": "Books - Learned readers - <em>British Television Drama in the 1980s</em>.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_004223", "title": "Books - Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.", "pages": "pp. 33-34 (2 p)", "here": false}, {"id": "upfiperiod_004224", "title": "Books - Unfashionably macho - <em>Robert Shaw: The Price of Success</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_004225", "title": "Reviews - <em>A Bronx Tale</em>.", "pages": "pp. 36-37 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004221", "title": "Books - Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>."}
-next: {"id": "upfiperiod_004223", "title": "Books - Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>."}
-citations: {"chicago": "Kevin Loader, “Books - Learned readers - <em>British Television Drama in the 1980s</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 33.", "mla": "Loader, Kevin. “Books - Learned readers - <em>British Television Drama in the 1980s</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 33.", "apa": "Loader, K. (1994, Mar). Books - Learned readers - British Television Drama in the 1980s. <em>Sight and Sound</em>, <em>4</em>(3), 33."}
+nearby: [{"id": "upfiperiod_004219", "title": "Obsession. The inscrutable thing.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_004220", "title": "Books. Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_004221", "title": "Books. Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_004222", "title": "Books. Learned readers - <em>British Television Drama in the 1980s</em>.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_004223", "title": "Books. Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.", "pages": "pp. 33-34 (2 p)", "here": false}, {"id": "upfiperiod_004224", "title": "Books. Unfashionably macho - <em>Robert Shaw: The Price of Success</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_004225", "title": "Reviews. <em>A Bronx Tale</em>.", "pages": "pp. 36-37 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004221", "title": "Books. Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>."}
+next: {"id": "upfiperiod_004223", "title": "Books. Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>."}
+citations: {"chicago": "Kevin Loader, “Books. Learned readers - <em>British Television Drama in the 1980s</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 33.", "mla": "Loader, Kevin. “Books. Learned readers - <em>British Television Drama in the 1980s</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 33.", "apa": "Loader, K. (1994, Mar). Books. Learned readers - British Television Drama in the 1980s. <em>Sight and Sound</em>, <em>4</em>(3), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Salon Kitty."
-title_html: "Video - <em>Salon Kitty</em>."
+title: "Video. Salon Kitty."
+title_html: "Video. <em>Salon Kitty</em>."
 permalink: "/articles/upfiperiod_003803.html"
 objectid: "upfiperiod_003803"
 article_identifier: "UPFI-TCC-PER-00082.128"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 128
 issue_total: 158
-nearby: [{"id": "upfiperiod_003800", "title": "Video - <em>Rebecca's Daughters</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003801", "title": "Video - <em>Reefer Madness</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003802", "title": "Video - <em>The Right Stuff</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003803", "title": "Video - <em>Salon Kitty</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003804", "title": "Video - <em>Scanners II: The New Order</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003805", "title": "Video - <em>Separate but Equal</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003806", "title": "Video - <em>Son of the Morning Star</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003802", "title": "Video - <em>The Right Stuff</em>."}
-next: {"id": "upfiperiod_003804", "title": "Video - <em>Scanners II: The New Order</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Salon Kitty</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 69.", "mla": "Dean, Peter. “Video - <em>Salon Kitty</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 69.", "apa": "Dean, P. (1993, Apr). Video - Salon Kitty. <em>Sight and Sound</em>, <em>3</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003800", "title": "Video. <em>Rebecca's Daughters</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003801", "title": "Video. <em>Reefer Madness</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003802", "title": "Video. <em>The Right Stuff</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003803", "title": "Video. <em>Salon Kitty</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003804", "title": "Video. <em>Scanners II: The New Order</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003805", "title": "Video. <em>Separate but Equal</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003806", "title": "Video. <em>Son of the Morning Star</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003802", "title": "Video. <em>The Right Stuff</em>."}
+next: {"id": "upfiperiod_003804", "title": "Video. <em>Scanners II: The New Order</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Salon Kitty</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 69.", "mla": "Dean, Peter. “Video. <em>Salon Kitty</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 69.", "apa": "Dean, P. (1993, Apr). Video. Salon Kitty. <em>Sight and Sound</em>, <em>3</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

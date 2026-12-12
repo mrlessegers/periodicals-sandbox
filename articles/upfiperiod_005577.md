@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Cinema is 100 Years Old."
-title_html: "Books - Cinema is 100 Years Old."
+title: "Books. Cinema is 100 Years Old."
+title_html: "Books. Cinema is 100 Years Old."
 permalink: "/articles/upfiperiod_005577.html"
 objectid: "upfiperiod_005577"
 article_identifier: "UPFI-TCC-PER-00098.055"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 55
 issue_total: 147
-nearby: [{"id": "upfiperiod_005574", "title": "Books - Screen Writings: Scripts and Texts by Independent Filmmakers.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005575", "title": "Books - Tank Girl the Movie.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005576", "title": "Books - Bad Movies We Love.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005577", "title": "Books - Cinema is 100 Years Old.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005578", "title": "Books - Chronicle of the CIneam.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005579", "title": "Books - The Laurel & Hardy Encyclopedia.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005580", "title": "Books - The Encyclopedia of TV Science Fiction.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005576", "title": "Books - Bad Movies We Love."}
-next: {"id": "upfiperiod_005578", "title": "Books - Chronicle of the CIneam."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Cinema is 100 Years Old,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books - Cinema is 100 Years Old.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Cinema is 100 Years Old. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
+nearby: [{"id": "upfiperiod_005574", "title": "Books. Screen Writings: Scripts and Texts by Independent Filmmakers.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005575", "title": "Books. Tank Girl the Movie.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005576", "title": "Books. Bad Movies We Love.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005577", "title": "Books. Cinema is 100 Years Old.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005578", "title": "Books. Chronicle of the CIneam.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005579", "title": "Books. The Laurel & Hardy Encyclopedia.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005580", "title": "Books. The Encyclopedia of TV Science Fiction.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005576", "title": "Books. Bad Movies We Love."}
+next: {"id": "upfiperiod_005578", "title": "Books. Chronicle of the CIneam."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Cinema is 100 Years Old,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books. Cinema is 100 Years Old.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Cinema is 100 Years Old. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

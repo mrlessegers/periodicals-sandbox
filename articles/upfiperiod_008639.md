@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Tristana."
-title_html: "Reviews - Tristana."
+title: "Reviews. Tristana."
+title_html: "Reviews. Tristana."
 permalink: "/articles/upfiperiod_008639.html"
 objectid: "upfiperiod_008639"
 article_identifier: "UPFI-TCC-PER-00125.091"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 91
 issue_total: 91
-nearby: [{"id": "upfiperiod_008636", "title": "Reviews - Toolbox murders.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008637", "title": "Reviews - Total recall.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008638", "title": "Reviews - Triple agent.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008639", "title": "Reviews - Tristana.", "pages": "p. 87 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_008638", "title": "Reviews - Triple agent."}
+nearby: [{"id": "upfiperiod_008636", "title": "Reviews. Toolbox murders.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008637", "title": "Reviews. Total recall.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008638", "title": "Reviews. Triple agent.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008639", "title": "Reviews. Tristana.", "pages": "p. 87 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_008638", "title": "Reviews. Triple agent."}
 next: null
-citations: {"chicago": "Geoffrey Macnab, “Reviews - Tristana,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 87.", "mla": "Macnab, Geoffrey. “Reviews - Tristana.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 87.", "apa": "Macnab, G. (2005, June). Reviews - Tristana. <em>Sight and Sound</em>, <em>15</em>(6), 87."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. Tristana,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 87.", "mla": "Macnab, Geoffrey. “Reviews. Tristana.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 87.", "apa": "Macnab, G. (2005, June). Reviews. Tristana. <em>Sight and Sound</em>, <em>15</em>(6), 87."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

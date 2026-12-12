@@ -26,9 +26,9 @@ issue_year: "1995"
 link_external: ""
 position: 10
 issue_total: 108
-nearby: [{"id": "upfiperiod_005323", "title": "Moving Bodies.", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_005324", "title": "From the Bronx to Bellisima.", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_005325", "title": "Hard and Fast.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_005326", "title": "Obituaries 1994.", "pages": "pp. 28-30 (3 p)", "here": true}, {"id": "upfiperiod_005327", "title": "Obsession - Picking a Bone.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_005328", "title": "Books - Surrealosaurus - Buñuel. ", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005329", "title": "Books -  Only the lonely - Burton or Burton. ", "pages": "pp. 32-33 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005323", "title": "Moving Bodies.", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_005324", "title": "From the Bronx to Bellisima.", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_005325", "title": "Hard and Fast.", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_005326", "title": "Obituaries 1994.", "pages": "pp. 28-30 (3 p)", "here": true}, {"id": "upfiperiod_005327", "title": "Obsession. Picking a Bone.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_005328", "title": "Books. Surrealosaurus - Buñuel.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005329", "title": "Books -  Only the lonely - Burton or Burton. ", "pages": "pp. 32-33 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_005325", "title": "Hard and Fast."}
-next: {"id": "upfiperiod_005327", "title": "Obsession - Picking a Bone."}
+next: {"id": "upfiperiod_005327", "title": "Obsession. Picking a Bone."}
 citations: {"chicago": "Bob Baker, “Obituaries 1994,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 28–30.", "mla": "Baker, Bob. “Obituaries 1994.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, pp. 28–30.", "apa": "Baker, B. (1995, Mar). Obituaries 1994. <em>Sight and Sound</em>, <em>5</em>(3), 28–30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -26,8 +26,8 @@ issue_year: "1992"
 link_external: ""
 position: 2
 issue_total: 33
-nearby: [{"id": "upfiperiod_001612", "title": "Editorial - Frame by Frame.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_001613", "title": "A Passage to Taiwan.", "pages": "pp. 4-8 (5 p)", "here": true}, {"id": "upfiperiod_001614", "title": "An Interview with Hou Hsiao-hsien.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_001615", "title": "Taiwan Film Archive.", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_001616", "title": "Hsu Feng: Steel in Velvel.", "pages": "pp. 13-15 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_001612", "title": "Editorial - Frame by Frame."}
+nearby: [{"id": "upfiperiod_001612", "title": "Editorial. Frame by Frame.", "pages": "p. 1 (1 p)", "here": false}, {"id": "upfiperiod_001613", "title": "A Passage to Taiwan.", "pages": "pp. 4-8 (5 p)", "here": true}, {"id": "upfiperiod_001614", "title": "An Interview with Hou Hsiao-hsien.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_001615", "title": "Taiwan Film Archive.", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_001616", "title": "Hsu Feng: Steel in Velvel.", "pages": "pp. 13-15 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_001612", "title": "Editorial. Frame by Frame."}
 next: {"id": "upfiperiod_001614", "title": "An Interview with Hou Hsiao-hsien."}
 citations: {"chicago": "Tadao Sato, “A Passage to Taiwan,” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 4–8.", "mla": "Sato, Tadao. “A Passage to Taiwan.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, pp. 4–8.", "apa": "Sato, T. (1992, Spring). A Passage to Taiwan. <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 4–8."}
 location: "Teddy Co Periodical Collection Section"

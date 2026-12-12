@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festival - Tokyo."
-title_html: "Festival - Tokyo."
+title: "Festival. Tokyo."
+title_html: "Festival. Tokyo."
 permalink: "/articles/upfiperiod_001698.html"
 objectid: "upfiperiod_001698"
 article_identifier: "UPFI-TCC-PER-00038.019"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 19
 issue_total: 37
-nearby: [{"id": "upfiperiod_001695", "title": "Festival - Locarno.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_001696", "title": "Festival - Montreal.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001697", "title": "Festival - Russia.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001698", "title": "Festival - Tokyo.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_001699", "title": "Festival - Toronto.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001700", "title": "Festival - Vancouver.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001701", "title": "Festival - Venice.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001697", "title": "Festival - Russia."}
-next: {"id": "upfiperiod_001699", "title": "Festival - Toronto."}
-citations: {"chicago": "Philip Cheah, “Festival - Tokyo,” <em>Cinemaya: The Asian Film Quarterly</em> 21, no. 1 (Autumn 1993): 44–45.", "mla": "Cheah, Philip. “Festival - Tokyo.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 21, no. 1, Autumn 1993, pp. 44–45.", "apa": "Cheah, P. (1993, Autumn). Festival - Tokyo. <em>Cinemaya: The Asian Film Quarterly</em>, <em>21</em>(1), 44–45."}
+nearby: [{"id": "upfiperiod_001695", "title": "Festival. Locarno.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_001696", "title": "Festival. Montreal.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001697", "title": "Festival. Russia.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001698", "title": "Festival. Tokyo.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_001699", "title": "Festival. Toronto.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001700", "title": "Festival. Vancouver.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001701", "title": "Festival. Venice.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001697", "title": "Festival. Russia."}
+next: {"id": "upfiperiod_001699", "title": "Festival. Toronto."}
+citations: {"chicago": "Philip Cheah, “Festival. Tokyo,” <em>Cinemaya: The Asian Film Quarterly</em> 21, no. 1 (Autumn 1993): 44–45.", "mla": "Cheah, Philip. “Festival. Tokyo.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 21, no. 1, Autumn 1993, pp. 44–45.", "apa": "Cheah, P. (1993, Autumn). Festival. Tokyo. <em>Cinemaya: The Asian Film Quarterly</em>, <em>21</em>(1), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

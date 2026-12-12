@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Trapped in Paradise."
-title_html: "Video - Trapped in Paradise."
+title: "Video. Trapped in Paradise."
+title_html: "Video. Trapped in Paradise."
 permalink: "/articles/upfiperiod_005476.html"
 objectid: "upfiperiod_005476"
 article_identifier: "UPFI-TCC-PER-00097.051"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 51
 issue_total: 96
-nearby: [{"id": "upfiperiod_005473", "title": "Video - Junior.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005474", "title": "Video - Ladybird Ladybird.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005475", "title": "Video - Sirens.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005476", "title": "Video - Trapped in Paradise.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005477", "title": "Video - Welcome II the Terrordome.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005478", "title": "Video - White Angel.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005479", "title": "Video - Children of the Corn III: Urban Harvest.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005475", "title": "Video - Sirens."}
-next: {"id": "upfiperiod_005477", "title": "Video - Welcome II the Terrordome."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Trapped in Paradise,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Trapped in Paradise.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - Trapped in Paradise. <em>Sight and Sound</em>, <em>5</em>(7), 60."}
+nearby: [{"id": "upfiperiod_005473", "title": "Video. Junior.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005474", "title": "Video. Ladybird Ladybird.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005475", "title": "Video. Sirens.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005476", "title": "Video. Trapped in Paradise.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005477", "title": "Video. Welcome II the Terrordome.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005478", "title": "Video. White Angel.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005479", "title": "Video. Children of the Corn III: Urban Harvest.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005475", "title": "Video. Sirens."}
+next: {"id": "upfiperiod_005477", "title": "Video. Welcome II the Terrordome."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Trapped in Paradise,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Trapped in Paradise.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. Trapped in Paradise. <em>Sight and Sound</em>, <em>5</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

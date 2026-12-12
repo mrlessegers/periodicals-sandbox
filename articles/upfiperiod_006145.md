@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Jumanji."
-title_html: "Reviews - <em>Jumanji</em>."
+title: "Reviews. Jumanji."
+title_html: "Reviews. <em>Jumanji</em>."
 permalink: "/articles/upfiperiod_006145.html"
 objectid: "upfiperiod_006145"
 article_identifier: "UPFI-TCC-PER-00103.020"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 20
 issue_total: 103
-nearby: [{"id": "upfiperiod_006142", "title": "Reviews - <em>French Twist/Gazon Maudit</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006143", "title": "Reviews - <em>Get Shorty</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006144", "title": "Reviews - <em>A Judgement in Stone / La Ceremonie</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006145", "title": "Reviews - <em>Jumanji</em>.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_006146", "title": "Reviews - <em>La Madre Muerta</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_006147", "title": "Reviews - <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006148", "title": "Reviews - <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006144", "title": "Reviews - <em>A Judgement in Stone / La Ceremonie</em>."}
-next: {"id": "upfiperiod_006146", "title": "Reviews - <em>La Madre Muerta</em>."}
-citations: {"chicago": "Philip Strick, “Reviews - <em>Jumanji</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 44–45.", "mla": "Strick, Philip. “Reviews - <em>Jumanji</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 44–45.", "apa": "Strick, P. (1996, Mar). Reviews - Jumanji. <em>Sight and Sound</em>, <em>6</em>(3), 44–45."}
+nearby: [{"id": "upfiperiod_006142", "title": "Reviews. <em>French Twist/Gazon Maudit</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006143", "title": "Reviews. <em>Get Shorty</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006144", "title": "Reviews. <em>A Judgement in Stone / La Ceremonie</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006145", "title": "Reviews. <em>Jumanji</em>.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_006146", "title": "Reviews. <em>La Madre Muerta</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_006147", "title": "Reviews. <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006148", "title": "Reviews. <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006144", "title": "Reviews. <em>A Judgement in Stone / La Ceremonie</em>."}
+next: {"id": "upfiperiod_006146", "title": "Reviews. <em>La Madre Muerta</em>."}
+citations: {"chicago": "Philip Strick, “Reviews. <em>Jumanji</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 44–45.", "mla": "Strick, Philip. “Reviews. <em>Jumanji</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 44–45.", "apa": "Strick, P. (1996, Mar). Reviews. Jumanji. <em>Sight and Sound</em>, <em>6</em>(3), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

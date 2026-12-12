@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Knightriders."
-title_html: "Software reviews - Knightriders."
+title: "Software reviews. Knightriders."
+title_html: "Software reviews. Knightriders."
 permalink: "/articles/upfiperiod_014736.html"
 objectid: "upfiperiod_014736"
 article_identifier: "UPFI-TCC-PER-00178.031"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 31
 issue_total: 36
-nearby: [{"id": "upfiperiod_014733", "title": "Software reviews - Black Sunday.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014734", "title": "Software reviews - More (the collected works of mimsy).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014735", "title": "Software reviews - Barbarella.", "pages": "pp. 137 & 140 (2 p)", "here": false}, {"id": "upfiperiod_014736", "title": "Software reviews - Knightriders.", "pages": "p. 140 (1 p)", "here": true}, {"id": "upfiperiod_014737", "title": "Software reviews - Beyond the valley of the dolls.", "pages": "pp. 142-144 (3 p)", "here": false}, {"id": "upfiperiod_014738", "title": "Software reviews - The fall of the house of Usher/ the pit and the pendulum.", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014739", "title": "Software reviews - The Rocky horror picture show.", "pages": "pp.146-149 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014735", "title": "Software reviews - Barbarella."}
-next: {"id": "upfiperiod_014737", "title": "Software reviews - Beyond the valley of the dolls."}
-citations: {"chicago": "Steven Y. Mori, “Software reviews - Knightriders,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 140.", "mla": "Mori, Steven Y.. “Software reviews - Knightriders.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, p. 140.", "apa": "Mori, S. Y. (1994, Oct). Software reviews - Knightriders. <em>The Perfect Vision</em>, <em>6</em>(23), 140."}
+nearby: [{"id": "upfiperiod_014733", "title": "Software reviews. Black Sunday.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014734", "title": "Software reviews. More (the collected works of mimsy).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014735", "title": "Software reviews. Barbarella.", "pages": "pp. 137 & 140 (2 p)", "here": false}, {"id": "upfiperiod_014736", "title": "Software reviews. Knightriders.", "pages": "p. 140 (1 p)", "here": true}, {"id": "upfiperiod_014737", "title": "Software reviews. Beyond the valley of the dolls.", "pages": "pp. 142-144 (3 p)", "here": false}, {"id": "upfiperiod_014738", "title": "Software reviews. The fall of the house of Usher/ the pit and the pendulum.", "pages": "pp. 144-146 (3 p)", "here": false}, {"id": "upfiperiod_014739", "title": "Software reviews. The Rocky horror picture show.", "pages": "pp.146-149 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014735", "title": "Software reviews. Barbarella."}
+next: {"id": "upfiperiod_014737", "title": "Software reviews. Beyond the valley of the dolls."}
+citations: {"chicago": "Steven Y. Mori, “Software reviews. Knightriders,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 140.", "mla": "Mori, Steven Y.. “Software reviews. Knightriders.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, p. 140.", "apa": "Mori, S. Y. (1994, Oct). Software reviews. Knightriders. <em>The Perfect Vision</em>, <em>6</em>(23), 140."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

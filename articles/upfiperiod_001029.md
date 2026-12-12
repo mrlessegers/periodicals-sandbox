@@ -26,9 +26,9 @@ issue_year: "1997"
 link_external: ""
 position: 2
 issue_total: 56
-nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic - Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic - Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic. Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic. Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001028", "title": "Editorial."}
-next: {"id": "upfiperiod_001030", "title": "Hollywood Gothic - Father of Frankenstein."}
+next: {"id": "upfiperiod_001030", "title": "Hollywood Gothic. Father of Frankenstein."}
 citations: {"chicago": "Jay Stevenson, “Release Schedule,” <em>Cinefantastique</em> 29, no. 6 & 7 (Nov 1997): 4.", "mla": "Stevenson, Jay. “Release Schedule.” <em>Cinefantastique</em>, vol. 29, no. 6 & 7, Nov 1997, p. 4.", "apa": "Stevenson, J. (1997, Nov). Release Schedule. <em>Cinefantastique</em>, <em>29</em>(6 & 7), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

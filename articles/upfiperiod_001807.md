@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Montreal."
-title_html: "Festivals - Montreal."
+title: "Festivals. Montreal."
+title_html: "Festivals. Montreal."
 permalink: "/articles/upfiperiod_001807.html"
 objectid: "upfiperiod_001807"
 article_identifier: "UPFI-TCC-PER-00041.034"
@@ -26,10 +26,10 @@ issue_year: "1994-1995"
 link_external: ""
 position: 34
 issue_total: 52
-nearby: [{"id": "upfiperiod_001804", "title": "On Screen - <em>The Bandit Queen</em>.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_001805", "title": "Festivals - Alexandria.", "pages": "pp. 87-88 (2 p)", "here": false}, {"id": "upfiperiod_001806", "title": "Festivals - Fukuoka.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_001807", "title": "Festivals - Montreal.", "pages": "pp. 89-90 (2 p)", "here": true}, {"id": "upfiperiod_001808", "title": "Festivals - Taormina.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_001809", "title": "Festivals - Telluride.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_001810", "title": "Festivals - Tokyo.", "pages": "pp. 92-93 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001806", "title": "Festivals - Fukuoka."}
-next: {"id": "upfiperiod_001808", "title": "Festivals - Taormina."}
-citations: {"chicago": "Max Tessier, “Festivals - Montreal,” <em>Cinemaya: The Asian Film Quarterly</em> 25 & 26, no. 1 (Autumn-Winter 1994-1995): 89–90.", "mla": "Tessier, Max. “Festivals - Montreal.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 25 & 26, no. 1, Autumn-Winter 1994-1995, pp. 89–90.", "apa": "Tessier, M. (1994-1995, Autumn-Winter). Festivals - Montreal. <em>Cinemaya: The Asian Film Quarterly</em>, <em>25 & 26</em>(1), 89–90."}
+nearby: [{"id": "upfiperiod_001804", "title": "On Screen. <em>The Bandit Queen</em>.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_001805", "title": "Festivals. Alexandria.", "pages": "pp. 87-88 (2 p)", "here": false}, {"id": "upfiperiod_001806", "title": "Festivals. Fukuoka.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_001807", "title": "Festivals. Montreal.", "pages": "pp. 89-90 (2 p)", "here": true}, {"id": "upfiperiod_001808", "title": "Festivals. Taormina.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_001809", "title": "Festivals. Telluride.", "pages": "pp. 91-92 (2 p)", "here": false}, {"id": "upfiperiod_001810", "title": "Festivals. Tokyo.", "pages": "pp. 92-93 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001806", "title": "Festivals. Fukuoka."}
+next: {"id": "upfiperiod_001808", "title": "Festivals. Taormina."}
+citations: {"chicago": "Max Tessier, “Festivals. Montreal,” <em>Cinemaya: The Asian Film Quarterly</em> 25 & 26, no. 1 (Autumn-Winter 1994-1995): 89–90.", "mla": "Tessier, Max. “Festivals. Montreal.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 25 & 26, no. 1, Autumn-Winter 1994-1995, pp. 89–90.", "apa": "Tessier, M. (1994-1995, Autumn-Winter). Festivals. Montreal. <em>Cinemaya: The Asian Film Quarterly</em>, <em>25 & 26</em>(1), 89–90."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

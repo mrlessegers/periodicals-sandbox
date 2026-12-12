@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Trivandrum."
-title_html: "Festivals - Trivandrum."
+title: "Festivals. Trivandrum."
+title_html: "Festivals. Trivandrum."
 permalink: "/articles/upfiperiod_002074.html"
 objectid: "upfiperiod_002074"
 article_identifier: "UPFI-TCC-PER-00049.028"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 28
 issue_total: 30
-nearby: [{"id": "upfiperiod_002071", "title": "Festivals - MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals - Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals - Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002074", "title": "Festivals - Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_002076", "title": "Musings - On Being in the Movies.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002073", "title": "Festivals - Singapore."}
+nearby: [{"id": "upfiperiod_002071", "title": "Festivals. MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals. Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002073", "title": "Festivals. Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002074", "title": "Festivals. Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_002076", "title": "Musings - On Being in the Movies.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002073", "title": "Festivals. Singapore."}
 next: {"id": "upfiperiod_002075", "title": "Awards."}
-citations: {"chicago": "Rashmi Doraiswamy, “Festivals - Trivandrum,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 62–63.", "mla": "Doraiswamy, Rashmi. “Festivals - Trivandrum.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 62–63.", "apa": "Doraiswamy, R. (1998). Festivals - Trivandrum. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 62–63."}
+citations: {"chicago": "Rashmi Doraiswamy, “Festivals. Trivandrum,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 62–63.", "mla": "Doraiswamy, Rashmi. “Festivals. Trivandrum.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 62–63.", "apa": "Doraiswamy, R. (1998). Festivals. Trivandrum. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 62–63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

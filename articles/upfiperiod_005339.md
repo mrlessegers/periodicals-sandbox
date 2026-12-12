@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Immortal Beloved."
-title_html: "Reviews - Immortal Beloved."
+title: "Reviews. Immortal Beloved."
+title_html: "Reviews. Immortal Beloved."
 permalink: "/articles/upfiperiod_005339.html"
 objectid: "upfiperiod_005339"
 article_identifier: "UPFI-TCC-PER-00096.023"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 23
 issue_total: 108
-nearby: [{"id": "upfiperiod_005336", "title": "Reviews - Holy Matrimony.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005337", "title": "Reviews - I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_005338", "title": "Reviews - I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews - Immortal Beloved.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_005340", "title": "Reviews - I.Q..", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005341", "title": "Reviews - Little Women.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005342", "title": "Reviews - Mrs. Parker and the Vicious Circle.", "pages": "pp. 43-44 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005338", "title": "Reviews - I Love a Man in Uniform."}
-next: {"id": "upfiperiod_005340", "title": "Reviews - I.Q.."}
-citations: {"chicago": "Nick Kimberley, “Reviews - Immortal Beloved,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 41.", "mla": "Kimberley, Nick. “Reviews - Immortal Beloved.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 41.", "apa": "Kimberley, N. (1995, Mar). Reviews - Immortal Beloved. <em>Sight and Sound</em>, <em>5</em>(3), 41."}
+nearby: [{"id": "upfiperiod_005336", "title": "Reviews. Holy Matrimony.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005337", "title": "Reviews. I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_005338", "title": "Reviews. I Love a Man in Uniform.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005339", "title": "Reviews. Immortal Beloved.", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_005340", "title": "Reviews. I.Q..", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005341", "title": "Reviews. Little Women.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005342", "title": "Reviews. Mrs. Parker and the Vicious Circle.", "pages": "pp. 43-44 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005338", "title": "Reviews. I Love a Man in Uniform."}
+next: {"id": "upfiperiod_005340", "title": "Reviews. I.Q.."}
+citations: {"chicago": "Nick Kimberley, “Reviews. Immortal Beloved,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 41.", "mla": "Kimberley, Nick. “Reviews. Immortal Beloved.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 41.", "apa": "Kimberley, N. (1995, Mar). Reviews. Immortal Beloved. <em>Sight and Sound</em>, <em>5</em>(3), 41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

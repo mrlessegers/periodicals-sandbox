@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - Topsy-Turvy."
-title_html: "Staff Recommendations - Topsy-Turvy."
+title: "Staff Recommendations. Topsy-Turvy."
+title_html: "Staff Recommendations. Topsy-Turvy."
 permalink: "/articles/upfiperiod_002591.html"
 objectid: "upfiperiod_002591"
 article_identifier: "UPFI-TCC-PER-00066.024"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 24
 issue_total: 34
-nearby: [{"id": "upfiperiod_002588", "title": "Staff Recommendations - Mutum.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002589", "title": "Staff Recommendations - Le Grand jeu.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002590", "title": "Staff Recommendations - Stars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002591", "title": "Staff Recommendations - Topsy-Turvy.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_002592", "title": "Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002593", "title": "Book Reviews - Left of Hollywood: Cinema, Modernism, and the Emergence of U.S. Radical Film Culture.", "pages": "pp. 63-65 (3 p)", "here": false}, {"id": "upfiperiod_002594", "title": "Book Reviews - They Live.", "pages": "pp. 65-66 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002590", "title": "Staff Recommendations - Stars."}
-next: {"id": "upfiperiod_002592", "title": "Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s."}
-citations: {"chicago": "Leonard Quart, “Staff Recommendations - Topsy-Turvy,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 61.", "mla": "Quart, Leonard. “Staff Recommendations - Topsy-Turvy.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 61.", "apa": "Quart, L. (2011, Summer). Staff Recommendations - Topsy-Turvy. <em>Cineaste</em>, <em>36</em>(3), 61."}
+nearby: [{"id": "upfiperiod_002588", "title": "Staff Recommendations. Mutum.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002589", "title": "Staff Recommendations. Le Grand jeu.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002590", "title": "Staff Recommendations. Stars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002591", "title": "Staff Recommendations. Topsy-Turvy.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_002592", "title": "Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002593", "title": "Book Reviews. Left of Hollywood: Cinema, Modernism, and the Emergence of U.S. Radical Film Culture.", "pages": "pp. 63-65 (3 p)", "here": false}, {"id": "upfiperiod_002594", "title": "Book Reviews. They Live.", "pages": "pp. 65-66 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002590", "title": "Staff Recommendations. Stars."}
+next: {"id": "upfiperiod_002592", "title": "Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s."}
+citations: {"chicago": "Leonard Quart, “Staff Recommendations. Topsy-Turvy,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 61.", "mla": "Quart, Leonard. “Staff Recommendations. Topsy-Turvy.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 61.", "apa": "Quart, L. (2011, Summer). Staff Recommendations. Topsy-Turvy. <em>Cineaste</em>, <em>36</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

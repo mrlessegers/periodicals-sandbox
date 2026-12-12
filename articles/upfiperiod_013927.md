@@ -26,7 +26,7 @@ issue_year: "2002"
 link_external: ""
 position: 1
 issue_total: 21
-nearby: [{"id": "upfiperiod_013927", "title": "Hellborn to Be Wild", "pages": "pp. 18-21 (4 p)", "here": true}, {"id": "upfiperiod_013928", "title": "Spider Mania", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_013929", "title": "The Video Eye of Dr. Cyclops - <em>Vampires: Los Muertos</em> (COLUMBIA TRISTAR).", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_013930", "title": "The Video Eye of Dr. Cyclops - <em>Hellion: The Devil's Playground</em> (SPARTAN).", "pages": "p. 26 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013927", "title": "Hellborn to Be Wild", "pages": "pp. 18-21 (4 p)", "here": true}, {"id": "upfiperiod_013928", "title": "Spider Mania", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_013929", "title": "The Video Eye of Dr. Cyclops. <em>Vampires: Los Muertos</em> (COLUMBIA TRISTAR).", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_013930", "title": "The Video Eye of Dr. Cyclops. <em>Hellion: The Devil's Playground</em> (SPARTAN).", "pages": "p. 26 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013928", "title": "Spider Mania"}
 citations: {"chicago": "Greg Reifsteck, “Hellborn to Be Wild,” <em>Fangoria</em> no. 219 (Jan 2002): 18–21.", "mla": "Reifsteck, Greg. “Hellborn to Be Wild.” <em>Fangoria</em>, no. 219, Jan 2002, pp. 18–21.", "apa": "Reifsteck, G. (2002, Jan). Hellborn to Be Wild. <em>Fangoria</em>(219), 18–21."}

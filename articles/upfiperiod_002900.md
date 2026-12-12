@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In the Pictures - Little Red Ridinghood."
-title_html: "In the Pictures - Little Red Ridinghood."
+title: "In the Pictures. Little Red Ridinghood."
+title_html: "In the Pictures. Little Red Ridinghood."
 permalink: "/articles/upfiperiod_002900.html"
 objectid: "upfiperiod_002900"
 article_identifier: "UPFI-TCC-PER-00074.001"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 1
 issue_total: 32
-nearby: [{"id": "upfiperiod_002900", "title": "In the Pictures - Little Red Ridinghood.", "pages": "p. 150 (1 p)", "here": true}, {"id": "upfiperiod_002901", "title": "In the Pictures - Hong Kong.", "pages": "pp. 150-151 (2 p)", "here": false}, {"id": "upfiperiod_002902", "title": "In the Pictures - Montreal.", "pages": "pp. 151-152 (2 p)", "here": false}, {"id": "upfiperiod_002903", "title": "In the Pictures - Berlin.", "pages": "p. 152 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002900", "title": "In the Pictures. Little Red Ridinghood.", "pages": "p. 150 (1 p)", "here": true}, {"id": "upfiperiod_002901", "title": "In the Pictures. Hong Kong.", "pages": "pp. 150-151 (2 p)", "here": false}, {"id": "upfiperiod_002902", "title": "In the Pictures. Montreal.", "pages": "pp. 151-152 (2 p)", "here": false}, {"id": "upfiperiod_002903", "title": "In the Pictures. Berlin.", "pages": "p. 152 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_002901", "title": "In the Pictures - Hong Kong."}
-citations: {"chicago": "Gerald Peary, “In the Pictures - Little Red Ridinghood,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 150.", "mla": "Peary, Gerald. “In the Pictures - Little Red Ridinghood.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, p. 150.", "apa": "Peary, G. (1988, Summer). In the Pictures - Little Red Ridinghood. <em>Sight and Sound</em>, <em>57</em>(3), 150."}
+next: {"id": "upfiperiod_002901", "title": "In the Pictures. Hong Kong."}
+citations: {"chicago": "Gerald Peary, “In the Pictures. Little Red Ridinghood,” <em>Sight and Sound</em> 57, no. 3 (Summer 1988): 150.", "mla": "Peary, Gerald. “In the Pictures. Little Red Ridinghood.” <em>Sight and Sound</em>, vol. 57, no. 3, Summer 1988, p. 150.", "apa": "Peary, G. (1988, Summer). In the Pictures. Little Red Ridinghood. <em>Sight and Sound</em>, <em>57</em>(3), 150."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Casanova."
-title_html: "Reviews - Casanova."
+title: "Reviews. Casanova."
+title_html: "Reviews. Casanova."
 permalink: "/articles/upfiperiod_008479.html"
 objectid: "upfiperiod_008479"
 article_identifier: "UPFI-TCC-PER-00124.041"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 41
 issue_total: 109
-nearby: [{"id": "upfiperiod_008476", "title": "Reviews - Scene from a marriage: The squid and the whale.", "pages": "pp. 46-47, 78 (3 p)", "here": false}, {"id": "upfiperiod_008477", "title": "Reviews - Aeonflux.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008478", "title": "Reviews - Capote.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008479", "title": "Reviews - Casanova.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_008480", "title": "Reviews - Cheaper by the dozen 2.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008481", "title": "Reviews - Chicken little.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008482", "title": "Reviews - The child.", "pages": "p. 55 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008478", "title": "Reviews - Capote."}
-next: {"id": "upfiperiod_008480", "title": "Reviews - Cheaper by the dozen 2."}
-citations: {"chicago": "Philip Kemp, “Reviews - Casanova,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 51.", "mla": "Kemp, Philip. “Reviews - Casanova.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 51.", "apa": "Kemp, P. (2005, Mar). Reviews - Casanova. <em>Sight and Sound</em>, <em>16</em>(3), 51."}
+nearby: [{"id": "upfiperiod_008476", "title": "Reviews. Scene from a marriage: The squid and the whale.", "pages": "pp. 46-47, 78 (3 p)", "here": false}, {"id": "upfiperiod_008477", "title": "Reviews. Aeonflux.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008478", "title": "Reviews. Capote.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008479", "title": "Reviews. Casanova.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_008480", "title": "Reviews. Cheaper by the dozen 2.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008481", "title": "Reviews. Chicken little.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008482", "title": "Reviews. The child.", "pages": "p. 55 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008478", "title": "Reviews. Capote."}
+next: {"id": "upfiperiod_008480", "title": "Reviews. Cheaper by the dozen 2."}
+citations: {"chicago": "Philip Kemp, “Reviews. Casanova,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 51.", "mla": "Kemp, Philip. “Reviews. Casanova.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 51.", "apa": "Kemp, P. (2005, Mar). Reviews. Casanova. <em>Sight and Sound</em>, <em>16</em>(3), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

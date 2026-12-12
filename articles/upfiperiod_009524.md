@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Sound and vision - Rebirth Of A Nation."
-title_html: "Sound and vision - Rebirth Of A Nation. "
+title: "Sound and vision. Rebirth Of A Nation."
+title_html: "Sound and vision. Rebirth Of A Nation."
 permalink: "/articles/upfiperiod_009524.html"
 objectid: "upfiperiod_009524"
 article_identifier: "UPFI-TCC-PER-00142.014"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 14
 issue_total: 48
-nearby: [{"id": "upfiperiod_009521", "title": "Opening Shots - Distributor wanted: Doppleganger. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009522", "title": "Journal - Hong Kong. ", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_009523", "title": "First Look - Ingmar Bergman's Saraband.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009524", "title": "Sound and vision - Rebirth Of A Nation. ", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_009525", "title": "Sound and vision - The Paintings Of Maurice Pialat.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009526", "title": "Critics Choice. ", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009527", "title": "Olaf's World - Hong Kong's Modern Films. ", "pages": "pp. 20-22 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_009523", "title": "First Look - Ingmar Bergman's Saraband."}
-next: {"id": "upfiperiod_009525", "title": "Sound and vision - The Paintings Of Maurice Pialat."}
-citations: {"chicago": "Joe Milutis, “Sound and vision - Rebirth Of A Nation,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 16.", "mla": "Milutis, Joe. “Sound and vision - Rebirth Of A Nation.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 16.", "apa": "Milutis, J. (2004, Sept-Oct). Sound and vision - Rebirth Of A Nation. <em>Film Comment</em>, <em>40</em>(5), 16."}
+nearby: [{"id": "upfiperiod_009521", "title": "Opening Shots. Distributor wanted: Doppleganger.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009522", "title": "Journal. Hong Kong.", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_009523", "title": "First Look. Ingmar Bergman's Saraband.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_009524", "title": "Sound and vision. Rebirth Of A Nation.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_009525", "title": "Sound and vision. The Paintings Of Maurice Pialat.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009526", "title": "Critics Choice. ", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009527", "title": "Olaf's World. Hong Kong's Modern Films.", "pages": "pp. 20-22 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_009523", "title": "First Look. Ingmar Bergman's Saraband."}
+next: {"id": "upfiperiod_009525", "title": "Sound and vision. The Paintings Of Maurice Pialat."}
+citations: {"chicago": "Joe Milutis, “Sound and vision. Rebirth Of A Nation,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 16.", "mla": "Milutis, Joe. “Sound and vision. Rebirth Of A Nation.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 16.", "apa": "Milutis, J. (2004, Sept-Oct). Sound and vision. Rebirth Of A Nation. <em>Film Comment</em>, <em>40</em>(5), 16."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

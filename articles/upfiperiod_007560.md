@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Private view - Woody's fingerprints"
-title_html: "Private view - Woody's fingerprints"
+title: "Private view. Woody's fingerprints"
+title_html: "Private view. Woody's fingerprints"
 permalink: "/articles/upfiperiod_007560.html"
 objectid: "upfiperiod_007560"
 article_identifier: "UPFI-TCC-PER-00115.062"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 62
 issue_total: 88
-nearby: [{"id": "upfiperiod_007557", "title": "Video - Gold in the streets.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007558", "title": "Video - Invasion of privacy/todliche umstande.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007559", "title": "Video - The peacemaker.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007560", "title": "Private view - Woody's fingerprints", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007561", "title": "Video - Underworld.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007562", "title": "Video - Anzio/lo sharco di Anzio.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007563", "title": "Video - Beach red.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007559", "title": "Video - The peacemaker."}
-next: {"id": "upfiperiod_007561", "title": "Video - Underworld."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Private view - Woody's fingerprints,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Private view - Woody's fingerprints.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Private view - Woody's fingerprints. <em>Sight and Sound</em>, <em>7</em>(12), 61."}
+nearby: [{"id": "upfiperiod_007557", "title": "Video. Gold in the streets.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007558", "title": "Video. Invasion of privacy/todliche umstande.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007559", "title": "Video. The peacemaker.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007560", "title": "Private view. Woody's fingerprints", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007561", "title": "Video. Underworld.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007562", "title": "Video. Anzio/lo sharco di Anzio.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007563", "title": "Video. Beach red.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007559", "title": "Video. The peacemaker."}
+next: {"id": "upfiperiod_007561", "title": "Video. Underworld."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Private view. Woody's fingerprints,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Private view. Woody's fingerprints.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Private view. Woody's fingerprints. <em>Sight and Sound</em>, <em>7</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

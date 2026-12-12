@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Guerrilla the taking of Patty Hearst."
-title_html: "Reviews - Guerrilla the taking of Patty Hearst."
+title: "Reviews. Guerrilla the taking of Patty Hearst."
+title_html: "Reviews. Guerrilla the taking of Patty Hearst."
 permalink: "/articles/upfiperiod_008584.html"
 objectid: "upfiperiod_008584"
 article_identifier: "UPFI-TCC-PER-00125.036"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 36
 issue_total: 91
-nearby: [{"id": "upfiperiod_008581", "title": "Reviews - Duma.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008582", "title": "Reviews - Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews - Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008584", "title": "Reviews - Guerrilla the taking of Patty Hearst.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_008585", "title": "Reviews - Guess who.", "pages": "pp. 54 & 56 (2 p)", "here": false}, {"id": "upfiperiod_008586", "title": "Reviews - Heimat 3 a chronicle of endings and beginnings .", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008587", "title": "Reviews - Heimat part 4 everybody Is doing well.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008583", "title": "Reviews - Friday night lights."}
-next: {"id": "upfiperiod_008585", "title": "Reviews - Guess who."}
-citations: {"chicago": "Jessica Winter, “Reviews - Guerrilla the taking of Patty Hearst,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 53–54.", "mla": "Winter, Jessica. “Reviews - Guerrilla the taking of Patty Hearst.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 53–54.", "apa": "Winter, J. (2005, June). Reviews - Guerrilla the taking of Patty Hearst. <em>Sight and Sound</em>, <em>15</em>(6), 53–54."}
+nearby: [{"id": "upfiperiod_008581", "title": "Reviews. Duma.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008582", "title": "Reviews. Five.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008583", "title": "Reviews. Friday night lights.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_008584", "title": "Reviews. Guerrilla the taking of Patty Hearst.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_008585", "title": "Reviews. Guess who.", "pages": "pp. 54 & 56 (2 p)", "here": false}, {"id": "upfiperiod_008586", "title": "Reviews. Heimat 3 a chronicle of endings and beginnings .", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008587", "title": "Reviews. Heimat part 4 everybody Is doing well.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008583", "title": "Reviews. Friday night lights."}
+next: {"id": "upfiperiod_008585", "title": "Reviews. Guess who."}
+citations: {"chicago": "Jessica Winter, “Reviews. Guerrilla the taking of Patty Hearst,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 53–54.", "mla": "Winter, Jessica. “Reviews. Guerrilla the taking of Patty Hearst.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 53–54.", "apa": "Winter, J. (2005, June). Reviews. Guerrilla the taking of Patty Hearst. <em>Sight and Sound</em>, <em>15</em>(6), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

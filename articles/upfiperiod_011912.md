@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Audio watchdog - Privilege."
-title_html: "Audio watchdog - Privilege."
+title: "Audio watchdog. Privilege."
+title_html: "Audio watchdog. Privilege."
 permalink: "/articles/upfiperiod_011912.html"
 objectid: "upfiperiod_011912"
 article_identifier: "UPFI-TCC-PER-00167.027"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 27
 issue_total: 29
-nearby: [{"id": "upfiperiod_011909", "title": "DVDs - Tailer park of terror.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_011910", "title": "DVDs - Speed racer.", "pages": "pp. 67-70 (4 p)", "here": false}, {"id": "upfiperiod_011911", "title": "DVDs - The owl service.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011912", "title": "Audio watchdog - Privilege.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_011913", "title": "Biblio watchdog - The Ingmar Bergman archives.", "pages": "pp. 76 -78 (3 p)", "here": false}, {"id": "upfiperiod_011914", "title": "Biblio watchdog - Let's talk about love: a journey to the end of taste.", "pages": "p. 78 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011911", "title": "DVDs - The owl service."}
-next: {"id": "upfiperiod_011913", "title": "Biblio watchdog - The Ingmar Bergman archives."}
-citations: {"chicago": "Douglas E. Winter, “Audio watchdog - Privilege,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 74–75.", "mla": "Winter, Douglas E.. “Audio watchdog - Privilege.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 74–75.", "apa": "Winter, D. E. (2009, Feb-Mar). Audio watchdog - Privilege. <em>Video Watchdog</em>, <em>1</em>(147), 74–75."}
+nearby: [{"id": "upfiperiod_011909", "title": "DVDs. Tailer park of terror.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_011910", "title": "DVDs. Speed racer.", "pages": "pp. 67-70 (4 p)", "here": false}, {"id": "upfiperiod_011911", "title": "DVDs. The owl service.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011912", "title": "Audio watchdog. Privilege.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_011913", "title": "Biblio watchdog. The Ingmar Bergman archives.", "pages": "pp. 76 -78 (3 p)", "here": false}, {"id": "upfiperiod_011914", "title": "Biblio watchdog. Let's talk about love: a journey to the end of taste.", "pages": "p. 78 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011911", "title": "DVDs. The owl service."}
+next: {"id": "upfiperiod_011913", "title": "Biblio watchdog. The Ingmar Bergman archives."}
+citations: {"chicago": "Douglas E. Winter, “Audio watchdog. Privilege,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 74–75.", "mla": "Winter, Douglas E.. “Audio watchdog. Privilege.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 74–75.", "apa": "Winter, D. E. (2009, Feb-Mar). Audio watchdog. Privilege. <em>Video Watchdog</em>, <em>1</em>(147), 74–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

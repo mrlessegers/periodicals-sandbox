@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Fan."
-title_html: "Video - <em>The Fan</em>."
+title: "Video. The Fan."
+title_html: "Video. <em>The Fan</em>."
 permalink: "/articles/upfiperiod_006815.html"
 objectid: "upfiperiod_006815"
 article_identifier: "UPFI-TCC-PER-00108.089"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 89
 issue_total: 133
-nearby: [{"id": "upfiperiod_006812", "title": "Video - <em>Advise and Consent</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006813", "title": "Video - <em>Chain Reaction</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006814", "title": "Video - <em>Courage Under Fire</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006815", "title": "Video - <em>The Fan</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006816", "title": "Video - <em>The Great White Hype</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006817", "title": "Video - <em>Jack</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006818", "title": "Video - <em>John Carpenter's Escape From L.A.</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006814", "title": "Video - <em>Courage Under Fire</em>."}
-next: {"id": "upfiperiod_006816", "title": "Video - <em>The Great White Hype</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Fan</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Fan</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - The Fan. <em>Sight and Sound</em>, <em>7</em>(5), 60."}
+nearby: [{"id": "upfiperiod_006812", "title": "Video. <em>Advise and Consent</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006813", "title": "Video. <em>Chain Reaction</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006814", "title": "Video. <em>Courage Under Fire</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006815", "title": "Video. <em>The Fan</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006816", "title": "Video. <em>The Great White Hype</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006817", "title": "Video. <em>Jack</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006818", "title": "Video. <em>John Carpenter's Escape From L.A.</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006814", "title": "Video. <em>Courage Under Fire</em>."}
+next: {"id": "upfiperiod_006816", "title": "Video. <em>The Great White Hype</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Fan</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Fan</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. The Fan. <em>Sight and Sound</em>, <em>7</em>(5), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

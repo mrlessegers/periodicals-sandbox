@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The News Boys."
-title_html: "Reviews - <em>The News Boys</em>."
+title: "Reviews. The News Boys."
+title_html: "Reviews. <em>The News Boys</em>."
 permalink: "/articles/upfiperiod_003188.html"
 objectid: "upfiperiod_003188"
 article_identifier: "UPFI-TCC-PER-00078.038"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 38
 issue_total: 145
-nearby: [{"id": "upfiperiod_003185", "title": "Reviews - <em>Immaculate Conception</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003186", "title": "Reviews - <em>Jersey Girl</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_003187", "title": "Reviews - <em>Just Like a WOman</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_003188", "title": "Reviews - <em>The News Boys</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003189", "title": "Reviews - <em>Nuit et jour (Night and Day)</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003190", "title": "Reviews - <em>Once Upon a Crime</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_003191", "title": "Reviews - <em>Patriot Games</em>.", "pages": "p. 56 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003187", "title": "Reviews - <em>Just Like a WOman</em>."}
-next: {"id": "upfiperiod_003189", "title": "Reviews - <em>Nuit et jour (Night and Day)</em>."}
-citations: {"chicago": "Alan Taylor, “Reviews - <em>The News Boys</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 53–54.", "mla": "Taylor, Alan. “Reviews - <em>The News Boys</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 53–54.", "apa": "Taylor, A. (1992, Sept). Reviews - The News Boys. <em>Sight and Sound</em>, <em>2</em>(5), 53–54."}
+nearby: [{"id": "upfiperiod_003185", "title": "Reviews. <em>Immaculate Conception</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003186", "title": "Reviews. <em>Jersey Girl</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_003187", "title": "Reviews. <em>Just Like a WOman</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_003188", "title": "Reviews. <em>The News Boys</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003189", "title": "Reviews. <em>Nuit et jour (Night and Day)</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003190", "title": "Reviews. <em>Once Upon a Crime</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_003191", "title": "Reviews. <em>Patriot Games</em>.", "pages": "p. 56 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003187", "title": "Reviews. <em>Just Like a WOman</em>."}
+next: {"id": "upfiperiod_003189", "title": "Reviews. <em>Nuit et jour (Night and Day)</em>."}
+citations: {"chicago": "Alan Taylor, “Reviews. <em>The News Boys</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 53–54.", "mla": "Taylor, Alan. “Reviews. <em>The News Boys</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 53–54.", "apa": "Taylor, A. (1992, Sept). Reviews. The News Boys. <em>Sight and Sound</em>, <em>2</em>(5), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

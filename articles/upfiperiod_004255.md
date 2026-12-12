@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Le Samourai."
-title_html: "Video - <em>Le Samourai</em>."
+title: "Video. Le Samourai."
+title_html: "Video. <em>Le Samourai</em>."
 permalink: "/articles/upfiperiod_004255.html"
 objectid: "upfiperiod_004255"
 article_identifier: "UPFI-TCC-PER-00086.048"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 48
 issue_total: 116
-nearby: [{"id": "upfiperiod_004252", "title": "Video - <em>Gilda</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004253", "title": "Video - <em>Coneheads</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004254", "title": "Video - <em>Slaughter of the Innocents</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004255", "title": "Video - <em>Le Samourai</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004256", "title": "Video - <em>Blood In, Blood Out</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004257", "title": "Video - <em>Boiling Point</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004258", "title": "Video - <em>Close to Eden</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004254", "title": "Video - <em>Slaughter of the Innocents</em>."}
-next: {"id": "upfiperiod_004256", "title": "Video - <em>Blood In, Blood Out</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Le Samourai</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Le Samourai</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - Le Samourai. <em>Sight and Sound</em>, <em>4</em>(3), 59."}
+nearby: [{"id": "upfiperiod_004252", "title": "Video. <em>Gilda</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004253", "title": "Video. <em>Coneheads</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004254", "title": "Video. <em>Slaughter of the Innocents</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004255", "title": "Video. <em>Le Samourai</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004256", "title": "Video. <em>Blood In, Blood Out</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004257", "title": "Video. <em>Boiling Point</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004258", "title": "Video. <em>Close to Eden</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004254", "title": "Video. <em>Slaughter of the Innocents</em>."}
+next: {"id": "upfiperiod_004256", "title": "Video. <em>Blood In, Blood Out</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Le Samourai</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Le Samourai</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. Le Samourai. <em>Sight and Sound</em>, <em>4</em>(3), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

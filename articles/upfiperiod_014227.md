@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - The Western."
-title_html: "The Bookshelf - <em>The Western</em>."
+title: "The Bookshelf. The Western."
+title_html: "The Bookshelf. <em>The Western</em>."
 permalink: "/articles/upfiperiod_014227.html"
 objectid: "upfiperiod_014227"
 article_identifier: "UPFI-TCC-PER-00294.007"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 7
 issue_total: 31
-nearby: [{"id": "upfiperiod_014224", "title": "The Bookshelf - <em>Tales of the Hollywood Raj</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014225", "title": "The Bookshelf - <em>New German Film: The Displaced Image</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014226", "title": "The Bookshelf - <em>The Epic Film</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014227", "title": "The Bookshelf - <em>The Western</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014228", "title": "The Bookshelf - <em>D. W. Griffith: An American Life</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014229", "title": "The Bookshelf - <em>Films Before Griffith</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014230", "title": "The Bookshelf - <em>The Hollywood Reporter</em>.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014226", "title": "The Bookshelf - <em>The Epic Film</em>."}
-next: {"id": "upfiperiod_014228", "title": "The Bookshelf - <em>D. W. Griffith: An American Life</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>The Western</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 32.", "mla": "George, George L.. “The Bookshelf - <em>The Western</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 32.", "apa": "George, G. L. (1984, June). The Bookshelf - The Western. <em>American Cinematographer</em>, <em>65</em>(6), 32."}
+nearby: [{"id": "upfiperiod_014224", "title": "The Bookshelf. <em>Tales of the Hollywood Raj</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014225", "title": "The Bookshelf. <em>New German Film: The Displaced Image</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014226", "title": "The Bookshelf. <em>The Epic Film</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014227", "title": "The Bookshelf. <em>The Western</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014228", "title": "The Bookshelf. <em>D. W. Griffith: An American Life</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014229", "title": "The Bookshelf. <em>Films Before Griffith</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014230", "title": "The Bookshelf. <em>The Hollywood Reporter</em>.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014226", "title": "The Bookshelf. <em>The Epic Film</em>."}
+next: {"id": "upfiperiod_014228", "title": "The Bookshelf. <em>D. W. Griffith: An American Life</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>The Western</em>,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 32.", "mla": "George, George L.. “The Bookshelf. <em>The Western</em>.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, p. 32.", "apa": "George, G. L. (1984, June). The Bookshelf. The Western. <em>American Cinematographer</em>, <em>65</em>(6), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

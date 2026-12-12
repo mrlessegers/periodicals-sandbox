@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Limelight."
-title_html: "Video - <em>Limelight</em>."
+title: "Video. Limelight."
+title_html: "Video. <em>Limelight</em>."
 permalink: "/articles/upfiperiod_003540.html"
 objectid: "upfiperiod_003540"
 article_identifier: "UPFI-TCC-PER-00080.092"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 92
 issue_total: 94
-nearby: [{"id": "upfiperiod_003537", "title": "Video - <em>The Charlie Chapline Collection</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003538", "title": "Video - <em>The Circus/A Day's Pleasure</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003539", "title": "Video - <em>Monsieur Verdoux</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003540", "title": "Video - <em>Limelight</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003541", "title": "Video - <em>Urotsukidoji: Legend of the Overfiend</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003542", "title": "If... - Bill' n' Al's modern adventure.", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003539", "title": "Video - <em>Monsieur Verdoux</em>."}
-next: {"id": "upfiperiod_003541", "title": "Video - <em>Urotsukidoji: Legend of the Overfiend</em>."}
-citations: {"chicago": "William Green, “Video - <em>Limelight</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 62.", "mla": "Green, William. “Video - <em>Limelight</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 62.", "apa": "Green, W. (1993, Feb). Video - Limelight. <em>Sight and Sound</em>, <em>3</em>(2), 62."}
+nearby: [{"id": "upfiperiod_003537", "title": "Video. <em>The Charlie Chapline Collection</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003538", "title": "Video. <em>The Circus/A Day's Pleasure</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003539", "title": "Video. <em>Monsieur Verdoux</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003540", "title": "Video. <em>Limelight</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003541", "title": "Video. <em>Urotsukidoji: Legend of the Overfiend</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003542", "title": "If.... Bill' n' Al's modern adventure.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003539", "title": "Video. <em>Monsieur Verdoux</em>."}
+next: {"id": "upfiperiod_003541", "title": "Video. <em>Urotsukidoji: Legend of the Overfiend</em>."}
+citations: {"chicago": "William Green, “Video. <em>Limelight</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 62.", "mla": "Green, William. “Video. <em>Limelight</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 62.", "apa": "Green, W. (1993, Feb). Video. Limelight. <em>Sight and Sound</em>, <em>3</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

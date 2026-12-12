@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Breaking the Waves."
-title_html: "Books - <em>Breaking the Waves</em>."
+title: "Books. Breaking the Waves."
+title_html: "Books. <em>Breaking the Waves</em>."
 permalink: "/articles/upfiperiod_006551.html"
 objectid: "upfiperiod_006551"
 article_identifier: "UPFI-TCC-PER-00106.068"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 68
 issue_total: 144
-nearby: [{"id": "upfiperiod_006548", "title": "Books - <em>Hamlet by William Shakespeare</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006549", "title": "Books - <em>The Shawshank Redemption: The Shooting Script</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006550", "title": "Books - <em>The Usual Suspects</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006551", "title": "Books - <em>Breaking the Waves</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006552", "title": "Books - <em>Welcome to the Dollhouse</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006553", "title": "Books - <em>W.S. Van Dyke's Journal: 'White Shadows in the South Seas' and other Van Dyke on Van Dyke.</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006554", "title": "Reviews - <em>Caral's Song</em>.", "pages": "pp. 38-39 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006550", "title": "Books - <em>The Usual Suspects</em>."}
-next: {"id": "upfiperiod_006552", "title": "Books - <em>Welcome to the Dollhouse</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Breaking the Waves</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 37.", "mla": "Christie, Ian, et al. “Books - <em>Breaking the Waves</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Breaking the Waves. <em>Sight and Sound</em>, <em>7</em>(2), 37."}
+nearby: [{"id": "upfiperiod_006548", "title": "Books. <em>Hamlet by William Shakespeare</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006549", "title": "Books. <em>The Shawshank Redemption: The Shooting Script</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006550", "title": "Books. <em>The Usual Suspects</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006551", "title": "Books. <em>Breaking the Waves</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006552", "title": "Books. <em>Welcome to the Dollhouse</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006553", "title": "Books. <em>W.S. Van Dyke's Journal: 'White Shadows in the South Seas' and other Van Dyke on Van Dyke.</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006554", "title": "Reviews. <em>Caral's Song</em>.", "pages": "pp. 38-39 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006550", "title": "Books. <em>The Usual Suspects</em>."}
+next: {"id": "upfiperiod_006552", "title": "Books. <em>Welcome to the Dollhouse</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Breaking the Waves</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 37.", "mla": "Christie, Ian, et al. “Books. <em>Breaking the Waves</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Breaking the Waves. <em>Sight and Sound</em>, <em>7</em>(2), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Blood orange."
-title_html: "Reviews - Blood orange."
+title: "Reviews. Blood orange."
+title_html: "Reviews. Blood orange."
 permalink: "/articles/upfiperiod_008880.html"
 objectid: "upfiperiod_008880"
 article_identifier: "UPFI-TCC-PER-00128.040"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 40
 issue_total: 91
-nearby: [{"id": "upfiperiod_008877", "title": "Reviews - Bang gang (a modern love story).", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008878", "title": "Reviews - Barbershop a fresh cut.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008879", "title": "Reviews - Baskin.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008880", "title": "Reviews - Blood orange.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008881", "title": "Reviews - The boss.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008882", "title": "Reviews - Captain America civil war.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008883", "title": "Reviews - The colony.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008879", "title": "Reviews - Baskin."}
-next: {"id": "upfiperiod_008881", "title": "Reviews - The boss."}
-citations: {"chicago": "Sam Davies, “Reviews - Blood orange,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 70.", "mla": "Davies, Sam. “Reviews - Blood orange.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 70.", "apa": "Davies, S. (2016, July). Reviews - Blood orange. <em>Sight and Sound</em>, <em>26</em>(7), 70."}
+nearby: [{"id": "upfiperiod_008877", "title": "Reviews. Bang gang (a modern love story).", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008878", "title": "Reviews. Barbershop a fresh cut.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008879", "title": "Reviews. Baskin.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008880", "title": "Reviews. Blood orange.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008881", "title": "Reviews. The boss.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008882", "title": "Reviews. Captain America civil war.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008883", "title": "Reviews. The colony.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008879", "title": "Reviews. Baskin."}
+next: {"id": "upfiperiod_008881", "title": "Reviews. The boss."}
+citations: {"chicago": "Sam Davies, “Reviews. Blood orange,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 70.", "mla": "Davies, Sam. “Reviews. Blood orange.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 70.", "apa": "Davies, S. (2016, July). Reviews. Blood orange. <em>Sight and Sound</em>, <em>26</em>(7), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

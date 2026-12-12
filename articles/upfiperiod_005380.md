@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Private View - Bug-eyed Buñuel."
-title_html: "Private View - Bug-eyed Buñuel."
+title: "Private View. Bug-eyed Buñuel."
+title_html: "Private View. Bug-eyed Buñuel."
 permalink: "/articles/upfiperiod_005380.html"
 objectid: "upfiperiod_005380"
 article_identifier: "UPFI-TCC-PER-00096.064"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 64
 issue_total: 108
-nearby: [{"id": "upfiperiod_005377", "title": "Video - RoboCop 3.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005378", "title": "Video - Wyatt Earp.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005379", "title": "Video - Airborne.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005380", "title": "Private View - Bug-eyed Buñuel.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005381", "title": "Video - Calendar Girl.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005382", "title": "Video - Caught in the Crossfire.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005383", "title": "Video - Double Cross.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005379", "title": "Video - Airborne."}
-next: {"id": "upfiperiod_005381", "title": "Video - Calendar Girl."}
-citations: {"chicago": "Alex Cox, “Private View - Bug-eyed Buñuel,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 61.", "mla": "Cox, Alex. “Private View - Bug-eyed Buñuel.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 61.", "apa": "Cox, A. (1995, Mar). Private View - Bug-eyed Buñuel. <em>Sight and Sound</em>, <em>5</em>(3), 61."}
+nearby: [{"id": "upfiperiod_005377", "title": "Video. RoboCop 3.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005378", "title": "Video. Wyatt Earp.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005379", "title": "Video. Airborne.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005380", "title": "Private View. Bug-eyed Buñuel.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005381", "title": "Video. Calendar Girl.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005382", "title": "Video. Caught in the Crossfire.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005383", "title": "Video. Double Cross.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005379", "title": "Video. Airborne."}
+next: {"id": "upfiperiod_005381", "title": "Video. Calendar Girl."}
+citations: {"chicago": "Alex Cox, “Private View. Bug-eyed Buñuel,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 61.", "mla": "Cox, Alex. “Private View. Bug-eyed Buñuel.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 61.", "apa": "Cox, A. (1995, Mar). Private View. Bug-eyed Buñuel. <em>Sight and Sound</em>, <em>5</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

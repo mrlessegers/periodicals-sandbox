@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Gloria."
-title_html: "Short takes - Gloria."
+title: "Short takes. Gloria."
+title_html: "Short takes. Gloria."
 permalink: "/articles/upfiperiod_010429.html"
 objectid: "upfiperiod_010429"
 article_identifier: "UPFI-TCC-PER-00154.073"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 73
 issue_total: 99
-nearby: [{"id": "upfiperiod_010426", "title": "Short takes - Big bad wolves.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010427", "title": "Short takes - Child's pose.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010428", "title": "Short takes - The German doctor.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010429", "title": "Short takes - Gloria.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010430", "title": "Short takes - Like father, like son.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010431", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010432", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010428", "title": "Short takes - The German doctor."}
-next: {"id": "upfiperiod_010430", "title": "Short takes - Like father, like son."}
-citations: {"chicago": "Nicolas Rapold, “Short takes - Gloria,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 73.", "mla": "Rapold, Nicolas. “Short takes - Gloria.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 73.", "apa": "Rapold, N. (2014, Jan-Feb). Short takes - Gloria. <em>Film Comment</em>, <em>50</em>(1), 73."}
+nearby: [{"id": "upfiperiod_010426", "title": "Short takes. Big bad wolves.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010427", "title": "Short takes. Child's pose.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010428", "title": "Short takes. The German doctor.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010429", "title": "Short takes. Gloria.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010430", "title": "Short takes. Like father, like son.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010431", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010432", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010428", "title": "Short takes. The German doctor."}
+next: {"id": "upfiperiod_010430", "title": "Short takes. Like father, like son."}
+citations: {"chicago": "Nicolas Rapold, “Short takes. Gloria,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 73.", "mla": "Rapold, Nicolas. “Short takes. Gloria.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 73.", "apa": "Rapold, N. (2014, Jan-Feb). Short takes. Gloria. <em>Film Comment</em>, <em>50</em>(1), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

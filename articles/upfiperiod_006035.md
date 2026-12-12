@@ -26,8 +26,8 @@ issue_year: "1995"
 link_external: ""
 position: 2
 issue_total: 91
-nearby: [{"id": "upfiperiod_006034", "title": "Editorial - More than 'The Woodlanders.'", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006035", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_006036", "title": "Cyber-Notes - Futureproof.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006037", "title": "Virtual Fears.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006038", "title": "Dots & Sickles.", "pages": "pp. 10, 12 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006034", "title": "Editorial - More than 'The Woodlanders.'"}
+nearby: [{"id": "upfiperiod_006034", "title": "Editorial. More than 'The Woodlanders.'", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006035", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_006036", "title": "Cyber-Notes - Futureproof.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006037", "title": "Virtual Fears.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006038", "title": "Dots & Sickles.", "pages": "pp. 10, 12 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006034", "title": "Editorial. More than 'The Woodlanders.'"}
 next: {"id": "upfiperiod_006036", "title": "Cyber-Notes - Futureproof."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, pp. 4–5.", "apa": "(1995, Dec). The Business. <em>Sight and Sound</em>, <em>5</em>(12), 4–5."}
 location: "Teddy Co Periodical Collection Section"

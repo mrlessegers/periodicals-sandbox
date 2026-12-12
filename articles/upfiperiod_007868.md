@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Mrs Dalloway."
-title_html: "Reviews - Mrs Dalloway."
+title: "Reviews. Mrs Dalloway."
+title_html: "Reviews. Mrs Dalloway."
 permalink: "/articles/upfiperiod_007868.html"
 objectid: "upfiperiod_007868"
 article_identifier: "UPFI-TCC-PER-00118.054"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 54
 issue_total: 119
-nearby: [{"id": "upfiperiod_007865", "title": "Reviews - Good will hunting.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007866", "title": "Reviews - Kiss the girl.", "pages": "pp. 51 -52 (2 p)", "here": false}, {"id": "upfiperiod_007867", "title": "Reviews - Midnight in the garden of good and evil.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007868", "title": "Reviews - Mrs Dalloway.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_007869", "title": "Reviews - Paws.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007870", "title": "Reviews - This is the sea.", "pages": "pp. 55-56 (1 p)", "here": false}, {"id": "upfiperiod_007871", "title": "Reviews - The ugly.", "pages": "p. 56 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007867", "title": "Reviews - Midnight in the garden of good and evil."}
-next: {"id": "upfiperiod_007869", "title": "Reviews - Paws."}
-citations: {"chicago": "Claire Monk, “Reviews - Mrs Dalloway,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 53–54.", "mla": "Monk, Claire. “Reviews - Mrs Dalloway.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 53–54.", "apa": "Monk, C. (1998, Mar). Reviews - Mrs Dalloway. <em>Sight and Sound</em>, <em>8</em>(3), 53–54."}
+nearby: [{"id": "upfiperiod_007865", "title": "Reviews. Good will hunting.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007866", "title": "Reviews. Kiss the girl.", "pages": "pp. 51 -52 (2 p)", "here": false}, {"id": "upfiperiod_007867", "title": "Reviews. Midnight in the garden of good and evil.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007868", "title": "Reviews. Mrs Dalloway.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_007869", "title": "Reviews. Paws.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007870", "title": "Reviews. This is the sea.", "pages": "pp. 55-56 (1 p)", "here": false}, {"id": "upfiperiod_007871", "title": "Reviews. The ugly.", "pages": "p. 56 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007867", "title": "Reviews. Midnight in the garden of good and evil."}
+next: {"id": "upfiperiod_007869", "title": "Reviews. Paws."}
+citations: {"chicago": "Claire Monk, “Reviews. Mrs Dalloway,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 53–54.", "mla": "Monk, Claire. “Reviews. Mrs Dalloway.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 53–54.", "apa": "Monk, C. (1998, Mar). Reviews. Mrs Dalloway. <em>Sight and Sound</em>, <em>8</em>(3), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

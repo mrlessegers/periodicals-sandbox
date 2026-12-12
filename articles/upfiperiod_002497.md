@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - Grbavica."
-title_html: "Balkan Films of Note - Grbavica."
+title: "Balkan Films of Note. Grbavica."
+title_html: "Balkan Films of Note. Grbavica."
 permalink: "/articles/upfiperiod_002497.html"
 objectid: "upfiperiod_002497"
 article_identifier: "UPFI-TCC-PER-00064.023"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 23
 issue_total: 56
-nearby: [{"id": "upfiperiod_002494", "title": "Balkan Films of Note - Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note - The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note - A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note - Grbavica.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note - 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note - Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note - Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002496", "title": "Balkan Films of Note - A Midwinter Night's Dream."}
-next: {"id": "upfiperiod_002498", "title": "Balkan Films of Note - 12:08, East Bucharest."}
-citations: {"chicago": "Meta Mazaj, “Balkan Films of Note - Grbavica,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 61–62.", "mla": "Mazaj, Meta. “Balkan Films of Note - Grbavica.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 61–62.", "apa": "Mazaj, M. (2007, Summer). Balkan Films of Note - Grbavica. <em>Cineaste</em>, <em>32</em>(3), 61–62."}
+nearby: [{"id": "upfiperiod_002494", "title": "Balkan Films of Note. Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note. The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note. A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note. Grbavica.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note. 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note. Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note. Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002496", "title": "Balkan Films of Note. A Midwinter Night's Dream."}
+next: {"id": "upfiperiod_002498", "title": "Balkan Films of Note. 12:08, East Bucharest."}
+citations: {"chicago": "Meta Mazaj, “Balkan Films of Note. Grbavica,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 61–62.", "mla": "Mazaj, Meta. “Balkan Films of Note. Grbavica.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 61–62.", "apa": "Mazaj, M. (2007, Summer). Balkan Films of Note. Grbavica. <em>Cineaste</em>, <em>32</em>(3), 61–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Follow that Dream/Kid Galahad."
-title_html: "Video - <em>Follow that Dream/Kid Galahad</em>."
+title: "Video. Follow that Dream/Kid Galahad."
+title_html: "Video. <em>Follow that Dream/Kid Galahad</em>."
 permalink: "/articles/upfiperiod_004903.html"
 objectid: "upfiperiod_004903"
 article_identifier: "UPFI-TCC-PER-00091.106"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 106
 issue_total: 111
-nearby: [{"id": "upfiperiod_004900", "title": "Video - <em>Voyage</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004901", "title": "Video - <em>Whispers in the Dark</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004902", "title": "Video - <em>Woodstock: Three Days of Love and Music: The Director's Cut</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004903", "title": "Video - <em>Follow that Dream/Kid Galahad</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004904", "title": "Video - <em>Live a Little, Love a Little/Stay Away, Joe</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004905", "title": "Video - <em>The Big Clubs</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004906", "title": "Video - <em>The Judge and the Assassin (Le Juge et l'assassin)</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004902", "title": "Video - <em>Woodstock: Three Days of Love and Music: The Director's Cut</em>."}
-next: {"id": "upfiperiod_004904", "title": "Video - <em>Live a Little, Love a Little/Stay Away, Joe</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Follow that Dream/Kid Galahad</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Follow that Dream/Kid Galahad</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Follow that Dream/Kid Galahad. <em>Sight and Sound</em>, <em>4</em>(9), 63."}
+nearby: [{"id": "upfiperiod_004900", "title": "Video. <em>Voyage</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004901", "title": "Video. <em>Whispers in the Dark</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004902", "title": "Video. <em>Woodstock: Three Days of Love and Music: The Director's Cut</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004903", "title": "Video. <em>Follow that Dream/Kid Galahad</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004904", "title": "Video. <em>Live a Little, Love a Little/Stay Away, Joe</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004905", "title": "Video. <em>The Big Clubs</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004906", "title": "Video. <em>The Judge and the Assassin (Le Juge et l'assassin)</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004902", "title": "Video. <em>Woodstock: Three Days of Love and Music: The Director's Cut</em>."}
+next: {"id": "upfiperiod_004904", "title": "Video. <em>Live a Little, Love a Little/Stay Away, Joe</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Follow that Dream/Kid Galahad</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Follow that Dream/Kid Galahad</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Follow that Dream/Kid Galahad. <em>Sight and Sound</em>, <em>4</em>(9), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

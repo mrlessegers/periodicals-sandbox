@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - The crazies."
-title_html: "DVDs - The crazies."
+title: "DVDs. The crazies."
+title_html: "DVDs. The crazies."
 permalink: "/articles/upfiperiod_011931.html"
 objectid: "upfiperiod_011931"
 article_identifier: "UPFI-TCC-PER-00168.017"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 17
 issue_total: 31
-nearby: [{"id": "upfiperiod_011928", "title": "DVD spotlight - Columbia pictures film noir classics I.", "pages": "pp. 44-53 (10 p)", "here": false}, {"id": "upfiperiod_011929", "title": "DVDs - Scott Pilgrim vs. the world.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011930", "title": "DVDs - Black dynamite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011931", "title": "DVDs - The crazies.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_011932", "title": "DVDs - House.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011933", "title": "DVDs - Kiss Napoleon goodbye.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011934", "title": "DVDs - Schoolgirl hitchhikers.", "pages": "pp. 61-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011930", "title": "DVDs - Black dynamite."}
-next: {"id": "upfiperiod_011932", "title": "DVDs - House."}
-citations: {"chicago": "Shane M. Dallmann, “DVDs - The crazies,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 57–58.", "mla": "Dallmann, Shane M.. “DVDs - The crazies.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 57–58.", "apa": "Dallmann, S. M. (2011, Mar-Apr). DVDs - The crazies. <em>Video Watchdog</em>, <em>1</em>(161), 57–58."}
+nearby: [{"id": "upfiperiod_011928", "title": "DVD spotlight. Columbia pictures film noir classics I.", "pages": "pp. 44-53 (10 p)", "here": false}, {"id": "upfiperiod_011929", "title": "DVDs. Scott Pilgrim vs. the world.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011930", "title": "DVDs. Black dynamite.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011931", "title": "DVDs. The crazies.", "pages": "pp. 57-58 (2 p)", "here": true}, {"id": "upfiperiod_011932", "title": "DVDs. House.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011933", "title": "DVDs. Kiss Napoleon goodbye.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011934", "title": "DVDs. Schoolgirl hitchhikers.", "pages": "pp. 61-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011930", "title": "DVDs. Black dynamite."}
+next: {"id": "upfiperiod_011932", "title": "DVDs. House."}
+citations: {"chicago": "Shane M. Dallmann, “DVDs. The crazies,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 57–58.", "mla": "Dallmann, Shane M.. “DVDs. The crazies.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 57–58.", "apa": "Dallmann, S. M. (2011, Mar-Apr). DVDs. The crazies. <em>Video Watchdog</em>, <em>1</em>(161), 57–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

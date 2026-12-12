@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies - New DVD Releases - Editor's Pick: Malpertuis."
-title_html: "Homemovies - New DVD Releases - Editor's Pick: Malpertuis. "
+title: "Homemovies. New DVD Releases - Editor's Pick: Malpertuis."
+title_html: "Homemovies. New DVD Releases - Editor's Pick: Malpertuis."
 permalink: "/articles/upfiperiod_009782.html"
 objectid: "upfiperiod_009782"
 article_identifier: "UPFI-TCC-PER-00146.046"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 46
 issue_total: 65
-nearby: [{"id": "upfiperiod_009779", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009780", "title": "Recommended. ", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009781", "title": "Homemovies - New DVD Releases - Director's Cut Pick: Inland Empire.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009782", "title": "Homemovies - New DVD Releases - Editor's Pick: Malpertuis. ", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009783", "title": "Homemovies - New DVD Releases - Recommended: The Pirate. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009784", "title": "Cult Corner. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009785", "title": "Avant-Garde. ", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009781", "title": "Homemovies - New DVD Releases - Director's Cut Pick: Inland Empire."}
-next: {"id": "upfiperiod_009783", "title": "Homemovies - New DVD Releases - Recommended: The Pirate. "}
-citations: {"chicago": "Gavin Smith, “Homemovies - New DVD Releases - Editor's Pick: Malpertuis,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 75.", "mla": "Smith, Gavin. “Homemovies - New DVD Releases - Editor's Pick: Malpertuis.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 75.", "apa": "Smith, G. (2007, July-Aug). Homemovies - New DVD Releases - Editor's Pick: Malpertuis. <em>Film Comment</em>, <em>43</em>(4), 75."}
+nearby: [{"id": "upfiperiod_009779", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009780", "title": "Recommended. ", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_009781", "title": "Homemovies. New DVD Releases - Director's Cut Pick: Inland Empire.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009782", "title": "Homemovies. New DVD Releases - Editor's Pick: Malpertuis.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009783", "title": "Homemovies. New DVD Releases - Recommended: The Pirate.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009784", "title": "Cult Corner. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009785", "title": "Avant-Garde. ", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009781", "title": "Homemovies. New DVD Releases - Director's Cut Pick: Inland Empire."}
+next: {"id": "upfiperiod_009783", "title": "Homemovies. New DVD Releases - Recommended: The Pirate."}
+citations: {"chicago": "Gavin Smith, “Homemovies. New DVD Releases - Editor's Pick: Malpertuis,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 75.", "mla": "Smith, Gavin. “Homemovies. New DVD Releases - Editor's Pick: Malpertuis.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 75.", "apa": "Smith, G. (2007, July-Aug). Homemovies. New DVD Releases - Editor's Pick: Malpertuis. <em>Film Comment</em>, <em>43</em>(4), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

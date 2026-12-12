@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies - new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99)."
-title_html: "Homemovies - new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99)."
+title: "Homemovies. new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99)."
+title_html: "Homemovies. new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99)."
 permalink: "/articles/upfiperiod_009851.html"
 objectid: "upfiperiod_009851"
 article_identifier: "UPFI-TCC-PER-00147.049"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 49
 issue_total: 58
-nearby: [{"id": "upfiperiod_009848", "title": "Homemovies - new DVD releases - underrated pick: alpha dog (Universal, $29.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009849", "title": "Homemovies - new DVD releases - foreign-release pick: histoire(s) du cinema (Gaumon, 46 pounds).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009850", "title": "Homemovies - new DVD releases - retro pick: the Doris Day collection vol. 2 (Warners, $59.92).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009851", "title": "Homemovies - new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99).", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009852", "title": "Homemovies - new DVD releases - classic pick: W.C. Fields comedy collection vol 2 (Universal, $59.98).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009853", "title": "Homemovies - new DVD releases - recommended: music & lyrics (Warners, $28.98).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009854", "title": "Remasters & special editions.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009850", "title": "Homemovies - new DVD releases - retro pick: the Doris Day collection vol. 2 (Warners, $59.92)."}
-next: {"id": "upfiperiod_009852", "title": "Homemovies - new DVD releases - classic pick: W.C. Fields comedy collection vol 2 (Universal, $59.98)."}
-citations: {"chicago": "Chris Chang, “Homemovies - new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99),” <em>Film Comment</em> 43, no. 3 (May-June 2007): 77.", "mla": "Chang, Chris. “Homemovies - new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99).” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, p. 77.", "apa": "Chang, C. (2007, May-June). Homemovies - new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99). <em>Film Comment</em>, <em>43</em>(3), 77."}
+nearby: [{"id": "upfiperiod_009848", "title": "Homemovies. new DVD releases - underrated pick: alpha dog (Universal, $29.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009849", "title": "Homemovies. new DVD releases - foreign-release pick: histoire(s) du cinema (Gaumon, 46 pounds).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009850", "title": "Homemovies. new DVD releases - retro pick: the Doris Day collection vol. 2 (Warners, $59.92).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009851", "title": "Homemovies. new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99).", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009852", "title": "Homemovies. new DVD releases - classic pick: W.C. Fields comedy collection vol 2 (Universal, $59.98).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009853", "title": "Homemovies. new DVD releases - recommended: music & lyrics (Warners, $28.98).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009854", "title": "Remasters & special editions.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009850", "title": "Homemovies. new DVD releases - retro pick: the Doris Day collection vol. 2 (Warners, $59.92)."}
+next: {"id": "upfiperiod_009852", "title": "Homemovies. new DVD releases - classic pick: W.C. Fields comedy collection vol 2 (Universal, $59.98)."}
+citations: {"chicago": "Chris Chang, “Homemovies. new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99),” <em>Film Comment</em> 43, no. 3 (May-June 2007): 77.", "mla": "Chang, Chris. “Homemovies. new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99).” <em>Film Comment</em>, vol. 43, no. 3, May-June 2007, p. 77.", "apa": "Chang, C. (2007, May-June). Homemovies. new DVD releases - queer-cinema pick: young soul rebels (Strand, $24.99). <em>Film Comment</em>, <em>43</em>(3), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

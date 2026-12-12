@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - The Hollywood Hall of Shame."
-title_html: "The Bookshelf - <em>The Hollywood Hall of Shame</em>."
+title: "The Bookshelf. The Hollywood Hall of Shame."
+title_html: "The Bookshelf. <em>The Hollywood Hall of Shame</em>."
 permalink: "/articles/upfiperiod_014293.html"
 objectid: "upfiperiod_014293"
 article_identifier: "UPFI-TCC-PER-00296.011"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 11
 issue_total: 29
-nearby: [{"id": "upfiperiod_014290", "title": "The Bookshelf - <em>Graphics in Motion</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014291", "title": "The Bookshelf - <em>On Film Editing</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014292", "title": "The Bookshelf - <em>Hollywood's Small Towns</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014293", "title": "The Bookshelf - <em>The Hollywood Hall of Shame</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014294", "title": "The Bookshelf - <em>The Art of Screenplay Word Processing</em>.", "pages": "pp. 20, 23 (2 p)", "here": false}, {"id": "upfiperiod_014295", "title": "The Bookshelf - <em>The Screenwriter's Workbook</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014296", "title": "The Bookshelf - <em>The Astoria Studios</em>.", "pages": "p. 23 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014292", "title": "The Bookshelf - <em>Hollywood's Small Towns</em>."}
-next: {"id": "upfiperiod_014294", "title": "The Bookshelf - <em>The Art of Screenplay Word Processing</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>The Hollywood Hall of Shame</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 20.", "mla": "George, George L.. “The Bookshelf - <em>The Hollywood Hall of Shame</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 20.", "apa": "George, G. L. (1984, Nov). The Bookshelf - The Hollywood Hall of Shame. <em>American Cinematographer</em>, <em>65</em>(10), 20."}
+nearby: [{"id": "upfiperiod_014290", "title": "The Bookshelf. <em>Graphics in Motion</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014291", "title": "The Bookshelf. <em>On Film Editing</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014292", "title": "The Bookshelf. <em>Hollywood's Small Towns</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014293", "title": "The Bookshelf. <em>The Hollywood Hall of Shame</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014294", "title": "The Bookshelf. <em>The Art of Screenplay Word Processing</em>.", "pages": "pp. 20, 23 (2 p)", "here": false}, {"id": "upfiperiod_014295", "title": "The Bookshelf. <em>The Screenwriter's Workbook</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014296", "title": "The Bookshelf. <em>The Astoria Studios</em>.", "pages": "p. 23 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014292", "title": "The Bookshelf. <em>Hollywood's Small Towns</em>."}
+next: {"id": "upfiperiod_014294", "title": "The Bookshelf. <em>The Art of Screenplay Word Processing</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>The Hollywood Hall of Shame</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 20.", "mla": "George, George L.. “The Bookshelf. <em>The Hollywood Hall of Shame</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 20.", "apa": "George, G. L. (1984, Nov). The Bookshelf. The Hollywood Hall of Shame. <em>American Cinematographer</em>, <em>65</em>(10), 20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

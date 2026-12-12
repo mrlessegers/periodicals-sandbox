@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Four Dark Nights."
-title_html: "Nightmare Library - <em>Four Dark Nights</em>."
+title: "Nightmare Library. Four Dark Nights."
+title_html: "Nightmare Library. <em>Four Dark Nights</em>."
 permalink: "/articles/upfiperiod_013923.html"
 objectid: "upfiperiod_013923"
 article_identifier: "UPFI-TCC-PER-00279.020"
@@ -26,10 +26,10 @@ issue_year: "2002"
 link_external: ""
 position: 20
 issue_total: 22
-nearby: [{"id": "upfiperiod_013920", "title": "Daughter of Horror", "pages": "pp. 68-72 (5 p)", "here": false}, {"id": "upfiperiod_013921", "title": "Nightmare Library - <em>From a Buick 8</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013922", "title": "Nightmare Library - <em>The Return</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013923", "title": "Nightmare Library - <em>Four Dark Nights</em>.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_013924", "title": "Nightmare Library - <em>Unidentified</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013925", "title": "Nightmare Library - <em>Laws of the Blood: Deceptions</em>.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013922", "title": "Nightmare Library - <em>The Return</em>."}
-next: {"id": "upfiperiod_013924", "title": "Nightmare Library - <em>Unidentified</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>Four Dark Nights</em>,” <em>Fangoria</em> no. 218 (Nov 2002): 74–75.", "mla": "Marotta, Linda. “Nightmare Library - <em>Four Dark Nights</em>.” <em>Fangoria</em>, no. 218, Nov 2002, pp. 74–75.", "apa": "Marotta, L. (2002, Nov). Nightmare Library - Four Dark Nights. <em>Fangoria</em>(218), 74–75."}
+nearby: [{"id": "upfiperiod_013920", "title": "Daughter of Horror", "pages": "pp. 68-72 (5 p)", "here": false}, {"id": "upfiperiod_013921", "title": "Nightmare Library. <em>From a Buick 8</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013922", "title": "Nightmare Library. <em>The Return</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013923", "title": "Nightmare Library. <em>Four Dark Nights</em>.", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_013924", "title": "Nightmare Library. <em>Unidentified</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013925", "title": "Nightmare Library. <em>Laws of the Blood: Deceptions</em>.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013922", "title": "Nightmare Library. <em>The Return</em>."}
+next: {"id": "upfiperiod_013924", "title": "Nightmare Library. <em>Unidentified</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>Four Dark Nights</em>,” <em>Fangoria</em> no. 218 (Nov 2002): 74–75.", "mla": "Marotta, Linda. “Nightmare Library. <em>Four Dark Nights</em>.” <em>Fangoria</em>, no. 218, Nov 2002, pp. 74–75.", "apa": "Marotta, L. (2002, Nov). Nightmare Library. Four Dark Nights. <em>Fangoria</em>(218), 74–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Return to Pepperland."
-title_html: "Opening shots - Return to Pepperland."
+title: "Opening shots. Return to Pepperland."
+title_html: "Opening shots. Return to Pepperland."
 permalink: "/articles/upfiperiod_009867.html"
 objectid: "upfiperiod_009867"
 article_identifier: "UPFI-TCC-PER-00148.006"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 6
 issue_total: 71
-nearby: [{"id": "upfiperiod_009864", "title": "Opening shots - Comme ci, comme ca.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009865", "title": "Opening shots - Kids these days.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009866", "title": "Opening shots - Happy together.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009867", "title": "Opening shots - Return to Pepperland.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009868", "title": "Opening shots - Crime in a curry.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009869", "title": "Opening shots - First-class struggle.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009870", "title": "Opening shots - The last 10 films I've seen: Joao Pedro Rodriguez.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009866", "title": "Opening shots - Happy together."}
-next: {"id": "upfiperiod_009868", "title": "Opening shots - Crime in a curry."}
-citations: {"chicago": "“Opening shots - Return to Pepperland,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 8.", "mla": "“Opening shots - Return to Pepperland.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 8.", "apa": "(2009, Nov-Dec). Opening shots - Return to Pepperland. <em>Film Comment</em>, <em>45</em>(6), 8."}
+nearby: [{"id": "upfiperiod_009864", "title": "Opening shots. Comme ci, comme ca.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009865", "title": "Opening shots. Kids these days.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009866", "title": "Opening shots. Happy together.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009867", "title": "Opening shots. Return to Pepperland.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009868", "title": "Opening shots. Crime in a curry.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009869", "title": "Opening shots. First-class struggle.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009870", "title": "Opening shots. The last 10 films I've seen: Joao Pedro Rodriguez.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009866", "title": "Opening shots. Happy together."}
+next: {"id": "upfiperiod_009868", "title": "Opening shots. Crime in a curry."}
+citations: {"chicago": "“Opening shots. Return to Pepperland,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 8.", "mla": "“Opening shots. Return to Pepperland.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 8.", "apa": "(2009, Nov-Dec). Opening shots. Return to Pepperland. <em>Film Comment</em>, <em>45</em>(6), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

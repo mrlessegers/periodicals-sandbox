@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Midnight Clear."
-title_html: "Video - <em>A Midnight Clear</em>."
+title: "Video. A Midnight Clear."
+title_html: "Video. <em>A Midnight Clear</em>."
 permalink: "/articles/upfiperiod_004426.html"
 objectid: "upfiperiod_004426"
 article_identifier: "UPFI-TCC-PER-00087.102"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 102
 issue_total: 121
-nearby: [{"id": "upfiperiod_004423", "title": "Video - <em>The Man Between</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004424", "title": "Video - <em>Masculin Feminin</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004425", "title": "Video - <em>Mean Streets</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004426", "title": "Video - <em>A Midnight Clear</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004427", "title": "Video - <em>Mo' Money</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004428", "title": "Video - <em>The Navigator: A Medieval Odyssey</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004429", "title": "Video - <em>Night of the Living Dead</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004425", "title": "Video - <em>Mean Streets</em>."}
-next: {"id": "upfiperiod_004427", "title": "Video - <em>Mo' Money</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>A Midnight Clear</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>A Midnight Clear</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - A Midnight Clear. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+nearby: [{"id": "upfiperiod_004423", "title": "Video. <em>The Man Between</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004424", "title": "Video. <em>Masculin Feminin</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004425", "title": "Video. <em>Mean Streets</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004426", "title": "Video. <em>A Midnight Clear</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004427", "title": "Video. <em>Mo' Money</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004428", "title": "Video. <em>The Navigator: A Medieval Odyssey</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004429", "title": "Video. <em>Night of the Living Dead</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004425", "title": "Video. <em>Mean Streets</em>."}
+next: {"id": "upfiperiod_004427", "title": "Video. <em>Mo' Money</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>A Midnight Clear</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>A Midnight Clear</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. A Midnight Clear. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

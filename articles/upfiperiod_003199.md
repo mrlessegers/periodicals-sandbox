@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Death of Stalinism in Bohemia."
-title_html: "Reviews - <em>The Death of Stalinism in Bohemia</em>."
+title: "Reviews. The Death of Stalinism in Bohemia."
+title_html: "Reviews. <em>The Death of Stalinism in Bohemia</em>."
 permalink: "/articles/upfiperiod_003199.html"
 objectid: "upfiperiod_003199"
 article_identifier: "UPFI-TCC-PER-00078.049"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 49
 issue_total: 145
-nearby: [{"id": "upfiperiod_003196", "title": "Reviews - <em>Waterland</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003197", "title": "Reviews - <em>White Sands</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003198", "title": "Reviews - <em>Without You I'm Nothing</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003199", "title": "Reviews - <em>The Death of Stalinism in Bohemia</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_003200", "title": "Reviews - <em>Dreamland Express</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003201", "title": "Reviews - <em>Johann Sebastian Bach: Fantasia g moll (J.S. Bach Fantasia)</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_003202", "title": "Reviews - <em>Knick Knack</em>.", "pages": "p. 65 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003198", "title": "Reviews - <em>Without You I'm Nothing</em>."}
-next: {"id": "upfiperiod_003200", "title": "Reviews - <em>Dreamland Express</em>."}
-citations: {"chicago": "MIchael O'Pray, “Reviews - <em>The Death of Stalinism in Bohemia</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 64.", "mla": "O'Pray, MIchael. “Reviews - <em>The Death of Stalinism in Bohemia</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 64.", "apa": "O'Pray, M. (1992, Sept). Reviews - The Death of Stalinism in Bohemia. <em>Sight and Sound</em>, <em>2</em>(5), 64."}
+nearby: [{"id": "upfiperiod_003196", "title": "Reviews. <em>Waterland</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003197", "title": "Reviews. <em>White Sands</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003198", "title": "Reviews. <em>Without You I'm Nothing</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003199", "title": "Reviews. <em>The Death of Stalinism in Bohemia</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_003200", "title": "Reviews. <em>Dreamland Express</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_003201", "title": "Reviews. <em>Johann Sebastian Bach: Fantasia g moll (J.S. Bach Fantasia)</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_003202", "title": "Reviews. <em>Knick Knack</em>.", "pages": "p. 65 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003198", "title": "Reviews. <em>Without You I'm Nothing</em>."}
+next: {"id": "upfiperiod_003200", "title": "Reviews. <em>Dreamland Express</em>."}
+citations: {"chicago": "MIchael O'Pray, “Reviews. <em>The Death of Stalinism in Bohemia</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 64.", "mla": "O'Pray, MIchael. “Reviews. <em>The Death of Stalinism in Bohemia</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 64.", "apa": "O'Pray, M. (1992, Sept). Reviews. The Death of Stalinism in Bohemia. <em>Sight and Sound</em>, <em>2</em>(5), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

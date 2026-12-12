@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Black zoo."
-title_html: "DVDs - Black zoo."
+title: "DVDs. Black zoo."
+title_html: "DVDs. Black zoo."
 permalink: "/articles/upfiperiod_011956.html"
 objectid: "upfiperiod_011956"
 article_identifier: "UPFI-TCC-PER-00169.011"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 11
 issue_total: 28
-nearby: [{"id": "upfiperiod_011953", "title": "What lies behind Tim Burton's Alice in wonderland.", "pages": "pp. 12-25 (13 p)", "here": false}, {"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}, {"id": "upfiperiod_011955", "title": "DVDs - Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}, {"id": "upfiperiod_011956", "title": "DVDs - Black zoo.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_011957", "title": "DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_011958", "title": "DVDs - Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_011959", "title": "DVDs - Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011955", "title": "DVDs - Bad girls of film noir, volume 2."}
-next: {"id": "upfiperiod_011957", "title": "DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore."}
-citations: {"chicago": "Charlie Largent, “DVDs - Black zoo,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 46–47.", "mla": "Largent, Charlie. “DVDs - Black zoo.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 46–47.", "apa": "Largent, C. (2012, Mar-Apr). DVDs - Black zoo. <em>Video Watchdog</em>, <em>1</em>(167), 46–47."}
+nearby: [{"id": "upfiperiod_011953", "title": "What lies behind Tim Burton's Alice in wonderland.", "pages": "pp. 12-25 (13 p)", "here": false}, {"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}, {"id": "upfiperiod_011955", "title": "DVDs. Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}, {"id": "upfiperiod_011956", "title": "DVDs. Black zoo.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_011957", "title": "DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_011958", "title": "DVDs. Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_011959", "title": "DVDs. Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011955", "title": "DVDs. Bad girls of film noir, volume 2."}
+next: {"id": "upfiperiod_011957", "title": "DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore."}
+citations: {"chicago": "Charlie Largent, “DVDs. Black zoo,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 46–47.", "mla": "Largent, Charlie. “DVDs. Black zoo.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 46–47.", "apa": "Largent, C. (2012, Mar-Apr). DVDs. Black zoo. <em>Video Watchdog</em>, <em>1</em>(167), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

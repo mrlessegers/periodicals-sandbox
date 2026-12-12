@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - Yesterday's tomorrows."
-title_html: "Cinema sourcebook - Yesterday's tomorrows."
+title: "Cinema sourcebook. Yesterday's tomorrows."
+title_html: "Cinema sourcebook. Yesterday's tomorrows."
 permalink: "/articles/upfiperiod_014919.html"
 objectid: "upfiperiod_014919"
 article_identifier: "UPFI-TCC-PER-00191.001"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 14
-nearby: [{"id": "upfiperiod_014919", "title": "Cinema sourcebook - Yesterday's tomorrows.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014920", "title": "Cinema sourcebook - The little rascals.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014921", "title": "Videoscan - Invasion U.S.A.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014922", "title": "Videoscan - The complete uncensored private snafu, volume two.", "pages": "pp. 20 & 22 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014919", "title": "Cinema sourcebook. Yesterday's tomorrows.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014920", "title": "Cinema sourcebook. The little rascals.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014921", "title": "Videoscan. Invasion U.S.A.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014922", "title": "Videoscan. The complete uncensored private snafu, volume two.", "pages": "pp. 20 & 22 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014920", "title": "Cinema sourcebook - The little rascals."}
-citations: {"chicago": "David J. Hogan, “Cinema sourcebook - Yesterday's tomorrows,” <em>Filmfax</em> no. 45 (June-July 1994): 12.", "mla": "Hogan, David J.. “Cinema sourcebook - Yesterday's tomorrows.” <em>Filmfax</em>, no. 45, June-July 1994, p. 12.", "apa": "Hogan, D. J. (1994, June-July). Cinema sourcebook - Yesterday's tomorrows. <em>Filmfax</em>(45), 12."}
+next: {"id": "upfiperiod_014920", "title": "Cinema sourcebook. The little rascals."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook. Yesterday's tomorrows,” <em>Filmfax</em> no. 45 (June-July 1994): 12.", "mla": "Hogan, David J.. “Cinema sourcebook. Yesterday's tomorrows.” <em>Filmfax</em>, no. 45, June-July 1994, p. 12.", "apa": "Hogan, D. J. (1994, June-July). Cinema sourcebook. Yesterday's tomorrows. <em>Filmfax</em>(45), 12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

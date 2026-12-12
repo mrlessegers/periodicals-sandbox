@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Audio watchdog - Wartime."
-title_html: "Audio watchdog - Wartime."
+title: "Audio watchdog. Wartime."
+title_html: "Audio watchdog. Wartime."
 permalink: "/articles/upfiperiod_011970.html"
 objectid: "upfiperiod_011970"
 article_identifier: "UPFI-TCC-PER-00169.025"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 25
 issue_total: 28
-nearby: [{"id": "upfiperiod_011967", "title": "DVDs - The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_011968", "title": "Ramsey's rambles - Wooden crosses.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011969", "title": "Audio watchdog - A trip to the moon.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011970", "title": "Audio watchdog - Wartime.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_011971", "title": "Biblio watchdog - Studies in terror: landmarks of horror cinema.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011972", "title": "Biblio watchdog - Fright night on Channel 9: Saturday night horror films on New York's WOR-TV, 1973-1987.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_011973", "title": "Biblio watchdog - Monsterns in the movies: 100 years of cinematic nightmares.", "pages": "p. 78 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011969", "title": "Audio watchdog - A trip to the moon."}
-next: {"id": "upfiperiod_011971", "title": "Biblio watchdog - Studies in terror: landmarks of horror cinema."}
-citations: {"chicago": "Douglas E. Winter, “Audio watchdog - Wartime,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 75.", "mla": "Winter, Douglas E.. “Audio watchdog - Wartime.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, p. 75.", "apa": "Winter, D. E. (2012, Mar-Apr). Audio watchdog - Wartime. <em>Video Watchdog</em>, <em>1</em>(167), 75."}
+nearby: [{"id": "upfiperiod_011967", "title": "DVDs. The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_011968", "title": "Ramsey's rambles. Wooden crosses.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011969", "title": "Audio watchdog. A trip to the moon.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011970", "title": "Audio watchdog. Wartime.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_011971", "title": "Biblio watchdog. Studies in terror: landmarks of horror cinema.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011972", "title": "Biblio watchdog. Fright night on Channel 9: Saturday night horror films on New York's WOR-TV, 1973-1987.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_011973", "title": "Biblio watchdog. Monsterns in the movies: 100 years of cinematic nightmares.", "pages": "p. 78 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011969", "title": "Audio watchdog. A trip to the moon."}
+next: {"id": "upfiperiod_011971", "title": "Biblio watchdog. Studies in terror: landmarks of horror cinema."}
+citations: {"chicago": "Douglas E. Winter, “Audio watchdog. Wartime,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 75.", "mla": "Winter, Douglas E.. “Audio watchdog. Wartime.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, p. 75.", "apa": "Winter, D. E. (2012, Mar-Apr). Audio watchdog. Wartime. <em>Video Watchdog</em>, <em>1</em>(167), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

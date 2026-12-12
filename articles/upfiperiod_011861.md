@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - Dead hunt."
-title_html: "Dog bytes - Dead hunt."
+title: "Dog bytes. Dead hunt."
+title_html: "Dog bytes. Dead hunt."
 permalink: "/articles/upfiperiod_011861.html"
 objectid: "upfiperiod_011861"
 article_identifier: "UPFI-TCC-PER-00166.007"
@@ -26,10 +26,10 @@ issue_year: "2008"
 link_external: ""
 position: 7
 issue_total: 31
-nearby: [{"id": "upfiperiod_011858", "title": "Dog bytes - Black night.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011859", "title": "Dog bytes - Creature from the hillbilly lagoon.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011860", "title": "Dog bytes - Cujo 25th anniversary edition.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011861", "title": "Dog bytes - Dead hunt.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011862", "title": "Dog bytes - Macon country line.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011863", "title": "Dog bytes - P2.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011864", "title": "Dog bytes - Phase IV.", "pages": "pp. 11-12 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011860", "title": "Dog bytes - Cujo 25th anniversary edition."}
-next: {"id": "upfiperiod_011862", "title": "Dog bytes - Macon country line."}
-citations: {"chicago": "John Charles, “Dog bytes - Dead hunt,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 9–10.", "mla": "Charles, John. “Dog bytes - Dead hunt.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 9–10.", "apa": "Charles, J. (2008, Sept). Dog bytes - Dead hunt. <em>Video Watchdog</em>, <em>1</em>(143), 9–10."}
+nearby: [{"id": "upfiperiod_011858", "title": "Dog bytes. Black night.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011859", "title": "Dog bytes. Creature from the hillbilly lagoon.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011860", "title": "Dog bytes. Cujo 25th anniversary edition.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011861", "title": "Dog bytes. Dead hunt.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011862", "title": "Dog bytes. Macon country line.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011863", "title": "Dog bytes. P2.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011864", "title": "Dog bytes. Phase IV.", "pages": "pp. 11-12 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011860", "title": "Dog bytes. Cujo 25th anniversary edition."}
+next: {"id": "upfiperiod_011862", "title": "Dog bytes. Macon country line."}
+citations: {"chicago": "John Charles, “Dog bytes. Dead hunt,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 9–10.", "mla": "Charles, John. “Dog bytes. Dead hunt.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 9–10.", "apa": "Charles, J. (2008, Sept). Dog bytes. Dead hunt. <em>Video Watchdog</em>, <em>1</em>(143), 9–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

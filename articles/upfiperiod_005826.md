@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Barcelona."
-title_html: "Video - <em>Barcelona</em>."
+title: "Video. Barcelona."
+title_html: "Video. <em>Barcelona</em>."
 permalink: "/articles/upfiperiod_005826.html"
 objectid: "upfiperiod_005826"
 article_identifier: "UPFI-TCC-PER-00100.046"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 46
 issue_total: 94
-nearby: [{"id": "upfiperiod_005823", "title": "Video - <em>Hue and Cry</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005824", "title": "Video - <em>Finally, Sunday! (Vivement dimanche!)</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005825", "title": "Video - <em>Mutiny on the Bounty</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005826", "title": "Video - <em>Barcelona</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_005827", "title": "Video - <em>Crumb</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005828", "title": "Video - <em>Eraserhead</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005829", "title": "Video - <em>Quiz Show</em>.", "pages": "p. 65 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005825", "title": "Video - <em>Mutiny on the Bounty</em>."}
-next: {"id": "upfiperiod_005827", "title": "Video - <em>Crumb</em>."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>Barcelona</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 65.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>Barcelona</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 65.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - Barcelona. <em>Sight and Sound</em>, <em>5</em>(10), 65."}
+nearby: [{"id": "upfiperiod_005823", "title": "Video. <em>Hue and Cry</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_005824", "title": "Video. <em>Finally, Sunday! (Vivement dimanche!)</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005825", "title": "Video. <em>Mutiny on the Bounty</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005826", "title": "Video. <em>Barcelona</em>.", "pages": "p. 65 (1 p)", "here": true}, {"id": "upfiperiod_005827", "title": "Video. <em>Crumb</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005828", "title": "Video. <em>Eraserhead</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_005829", "title": "Video. <em>Quiz Show</em>.", "pages": "p. 65 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005825", "title": "Video. <em>Mutiny on the Bounty</em>."}
+next: {"id": "upfiperiod_005827", "title": "Video. <em>Crumb</em>."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>Barcelona</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 65.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>Barcelona</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 65.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. Barcelona. <em>Sight and Sound</em>, <em>5</em>(10), 65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

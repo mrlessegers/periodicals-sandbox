@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Camilla."
-title_html: "Video - <em>Camilla</em>."
+title: "Video. Camilla."
+title_html: "Video. <em>Camilla</em>."
 permalink: "/articles/upfiperiod_005990.html"
 objectid: "upfiperiod_005990"
 article_identifier: "UPFI-TCC-PER-00101.115"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 115
 issue_total: 157
-nearby: [{"id": "upfiperiod_005987", "title": "Video - <em>Elmer Gantry</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005988", "title": "Video - <em>Brighton Rock</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005989", "title": "Video - <em>Dumb and Dumber</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005990", "title": "Video - <em>Camilla</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005991", "title": "Video - <em>Death and the Maiden</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005992", "title": "Video - <em>Drop Zone</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005993", "title": "Video - <em>Exit to Eden</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005989", "title": "Video - <em>Dumb and Dumber</em>."}
-next: {"id": "upfiperiod_005991", "title": "Video - <em>Death and the Maiden</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Camilla</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Camilla</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video - Camilla. <em>Sight and Sound</em>, <em>5</em>(11), 58."}
+nearby: [{"id": "upfiperiod_005987", "title": "Video. <em>Elmer Gantry</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005988", "title": "Video. <em>Brighton Rock</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005989", "title": "Video. <em>Dumb and Dumber</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005990", "title": "Video. <em>Camilla</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005991", "title": "Video. <em>Death and the Maiden</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005992", "title": "Video. <em>Drop Zone</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005993", "title": "Video. <em>Exit to Eden</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005989", "title": "Video. <em>Dumb and Dumber</em>."}
+next: {"id": "upfiperiod_005991", "title": "Video. <em>Death and the Maiden</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Camilla</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Camilla</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video. Camilla. <em>Sight and Sound</em>, <em>5</em>(11), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

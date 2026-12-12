@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Hostage for a Day."
-title_html: "Video - <em>Hostage for a Day</em>."
+title: "Video. Hostage for a Day."
+title_html: "Video. <em>Hostage for a Day</em>."
 permalink: "/articles/upfiperiod_004639.html"
 objectid: "upfiperiod_004639"
 article_identifier: "UPFI-TCC-PER-00089.068"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 68
 issue_total: 112
-nearby: [{"id": "upfiperiod_004636", "title": "Video - <em>the cool surface</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004637", "title": "Video - <em>Father Hood</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004638", "title": "Video - <em>Give Me a Break (US Title: Life With Mikey)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004639", "title": "Video - <em>Hostage for a Day</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004640", "title": "Video - <em>Irresistible Force</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004641", "title": "Video - <em>Linda</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004642", "title": "Private View - Chinese poetry in motion. ", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_004638", "title": "Video - <em>Give Me a Break (US Title: Life With Mikey)</em>."}
-next: {"id": "upfiperiod_004640", "title": "Video - <em>Irresistible Force</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Hostage for a Day</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Hostage for a Day</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Hostage for a Day. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
+nearby: [{"id": "upfiperiod_004636", "title": "Video. <em>the cool surface</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004637", "title": "Video. <em>Father Hood</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004638", "title": "Video. <em>Give Me a Break (US Title: Life With Mikey)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004639", "title": "Video. <em>Hostage for a Day</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004640", "title": "Video. <em>Irresistible Force</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004641", "title": "Video. <em>Linda</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004642", "title": "Private View. Chinese poetry in motion.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_004638", "title": "Video. <em>Give Me a Break (US Title: Life With Mikey)</em>."}
+next: {"id": "upfiperiod_004640", "title": "Video. <em>Irresistible Force</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Hostage for a Day</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Hostage for a Day</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Hostage for a Day. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

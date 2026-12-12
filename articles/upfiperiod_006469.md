@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Muppet Treasure Island."
-title_html: "Video - <em>Muppet Treasure Island</em>."
+title: "Video. Muppet Treasure Island."
+title_html: "Video. <em>Muppet Treasure Island</em>."
 permalink: "/articles/upfiperiod_006469.html"
 objectid: "upfiperiod_006469"
 article_identifier: "UPFI-TCC-PER-00105.077"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 77
 issue_total: 90
-nearby: [{"id": "upfiperiod_006466", "title": "Video - <em>The Killer Shrews</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006467", "title": "Video - <em>King Rat</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006468", "title": "Video - <em>A Little Princess</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006469", "title": "Video - <em>Muppet Treasure Island</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006470", "title": "Video - <em>Nadja</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006471", "title": "Video - <em>Nelly and Mr. Arnaud (Nelly & Monsieur Arnaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006472", "title": "Video - <em>Rocketship Xm</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006468", "title": "Video - <em>A Little Princess</em>."}
-next: {"id": "upfiperiod_006470", "title": "Video - <em>Nadja</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Muppet Treasure Island</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Muppet Treasure Island</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - Muppet Treasure Island. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
+nearby: [{"id": "upfiperiod_006466", "title": "Video. <em>The Killer Shrews</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006467", "title": "Video. <em>King Rat</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006468", "title": "Video. <em>A Little Princess</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006469", "title": "Video. <em>Muppet Treasure Island</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006470", "title": "Video. <em>Nadja</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006471", "title": "Video. <em>Nelly and Mr. Arnaud (Nelly & Monsieur Arnaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006472", "title": "Video. <em>Rocketship Xm</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006468", "title": "Video. <em>A Little Princess</em>."}
+next: {"id": "upfiperiod_006470", "title": "Video. <em>Nadja</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Muppet Treasure Island</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Muppet Treasure Island</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. Muppet Treasure Island. <em>Sight and Sound</em>, <em>7</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

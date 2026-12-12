@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The goods - For your consideration this month."
-title_html: "The goods - For your consideration this month."
+title: "The goods. For your consideration this month."
+title_html: "The goods. For your consideration this month."
 permalink: "/articles/upfiperiod_008145.html"
 objectid: "upfiperiod_008145"
 article_identifier: "UPFI-TCC-PER-00121.007"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 7
 issue_total: 105
-nearby: [{"id": "upfiperiod_008142", "title": "Rushes - Won by a nose.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008143", "title": "Rushes - On the buses.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008144", "title": "Rushes - Wounded.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008145", "title": "The goods - For your consideration this month.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_008146", "title": "Crossover - The rackety family.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008147", "title": "Karlovy vary notes - Give them some stick.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008148", "title": "Out of the past - September '78.", "pages": "p. 7 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008144", "title": "Rushes - Wounded."}
+nearby: [{"id": "upfiperiod_008142", "title": "Rushes. Won by a nose.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008143", "title": "Rushes. On the buses.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008144", "title": "Rushes. Wounded.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008145", "title": "The goods. For your consideration this month.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_008146", "title": "Crossover - The rackety family.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008147", "title": "Karlovy vary notes - Give them some stick.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008148", "title": "Out of the past - September '78.", "pages": "p. 7 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008144", "title": "Rushes. Wounded."}
 next: {"id": "upfiperiod_008146", "title": "Crossover - The rackety family."}
-citations: {"chicago": "“The goods - For your consideration this month,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 6.", "mla": "“The goods - For your consideration this month.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 6.", "apa": "(1998, Sept). The goods - For your consideration this month. <em>Sight and Sound</em>, <em>8</em>(9), 6."}
+citations: {"chicago": "“The goods. For your consideration this month,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 6.", "mla": "“The goods. For your consideration this month.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 6.", "apa": "(1998, Sept). The goods. For your consideration this month. <em>Sight and Sound</em>, <em>8</em>(9), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

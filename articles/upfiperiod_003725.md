@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Mean Streets."
-title_html: "Reviews - <em>Mean Streets</em>."
+title: "Reviews. Mean Streets."
+title_html: "Reviews. <em>Mean Streets</em>."
 permalink: "/articles/upfiperiod_003725.html"
 objectid: "upfiperiod_003725"
 article_identifier: "UPFI-TCC-PER-00082.050"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 50
 issue_total: 158
-nearby: [{"id": "upfiperiod_003722", "title": "Reviews - <em>Used People</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003723", "title": "Reviews - <em>Wind</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003724", "title": "Reviews - <em>Wittgenstein</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003725", "title": "Reviews - <em>Mean Streets</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_003726", "title": "Reviews - <em>The Attendant</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_003727", "title": "Reviews - <em>Now That It's Morning</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_003728", "title": "Video - <em>Book of Love</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003724", "title": "Reviews - <em>Wittgenstein</em>."}
-next: {"id": "upfiperiod_003726", "title": "Reviews - <em>The Attendant</em>."}
-citations: {"chicago": "Jill McGreal, “Reviews - <em>Mean Streets</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 64.", "mla": "McGreal, Jill. “Reviews - <em>Mean Streets</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 64.", "apa": "McGreal, J. (1993, Apr). Reviews - Mean Streets. <em>Sight and Sound</em>, <em>3</em>(4), 64."}
+nearby: [{"id": "upfiperiod_003722", "title": "Reviews. <em>Used People</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003723", "title": "Reviews. <em>Wind</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003724", "title": "Reviews. <em>Wittgenstein</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003725", "title": "Reviews. <em>Mean Streets</em>.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_003726", "title": "Reviews. <em>The Attendant</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_003727", "title": "Reviews. <em>Now That It's Morning</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_003728", "title": "Video. <em>Book of Love</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003724", "title": "Reviews. <em>Wittgenstein</em>."}
+next: {"id": "upfiperiod_003726", "title": "Reviews. <em>The Attendant</em>."}
+citations: {"chicago": "Jill McGreal, “Reviews. <em>Mean Streets</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 64.", "mla": "McGreal, Jill. “Reviews. <em>Mean Streets</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 64.", "apa": "McGreal, J. (1993, Apr). Reviews. Mean Streets. <em>Sight and Sound</em>, <em>3</em>(4), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1995"
 link_external: ""
 position: 134
 issue_total: 147
-nearby: [{"id": "upfiperiod_005653", "title": "Video - The Inn of the Sixth Happiness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005654", "title": "Video - Kuroneko (Yabu NO Naka No Kuroneko).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005655", "title": "Video - Mystery Train.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005657", "title": "Video - Prey.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005658", "title": "Video - Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video - Scarlet Street.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005655", "title": "Video - Mystery Train."}
-next: {"id": "upfiperiod_005657", "title": "Video - Prey."}
+nearby: [{"id": "upfiperiod_005653", "title": "Video. The Inn of the Sixth Happiness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005654", "title": "Video. Kuroneko (Yabu NO Naka No Kuroneko).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005655", "title": "Video. Mystery Train.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005657", "title": "Video. Prey.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005658", "title": "Video. Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video. Scarlet Street.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005655", "title": "Video. Mystery Train."}
+next: {"id": "upfiperiod_005657", "title": "Video. Prey."}
 citations: {"chicago": "Richard Falcon, “The Adjuster,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 63.", "mla": "Falcon, Richard. “The Adjuster.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 63.", "apa": "Falcon, R. (1995, Aug). The Adjuster. <em>Sight and Sound</em>, <em>5</em>(8), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

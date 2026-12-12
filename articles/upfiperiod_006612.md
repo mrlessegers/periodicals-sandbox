@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Doctor Dolittle."
-title_html: "Video - <em>Doctor Dolittle</em>."
+title: "Video. Doctor Dolittle."
+title_html: "Video. <em>Doctor Dolittle</em>."
 permalink: "/articles/upfiperiod_006612.html"
 objectid: "upfiperiod_006612"
 article_identifier: "UPFI-TCC-PER-00106.129"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 129
 issue_total: 144
-nearby: [{"id": "upfiperiod_006609", "title": "Video - <em>Timemaster</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006610", "title": "Private View - Sifting the pieces.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006611", "title": "Video - <em>Beaumarchais/Beaumarchais L'insolent</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006612", "title": "Video - <em>Doctor Dolittle</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006613", "title": "Video - <em>Flight of the Navigator</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006614", "title": "Video - <em>Geronimo</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006615", "title": "Video - <em>Jade</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006611", "title": "Video - <em>Beaumarchais/Beaumarchais L'insolent</em>."}
-next: {"id": "upfiperiod_006613", "title": "Video - <em>Flight of the Navigator</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Doctor Dolittle</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 67.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Doctor Dolittle</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 67.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - Doctor Dolittle. <em>Sight and Sound</em>, <em>7</em>(2), 67."}
+nearby: [{"id": "upfiperiod_006609", "title": "Video. <em>Timemaster</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006610", "title": "Private View. Sifting the pieces.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006611", "title": "Video. <em>Beaumarchais/Beaumarchais L'insolent</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006612", "title": "Video. <em>Doctor Dolittle</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006613", "title": "Video. <em>Flight of the Navigator</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006614", "title": "Video. <em>Geronimo</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006615", "title": "Video. <em>Jade</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006611", "title": "Video. <em>Beaumarchais/Beaumarchais L'insolent</em>."}
+next: {"id": "upfiperiod_006613", "title": "Video. <em>Flight of the Navigator</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Doctor Dolittle</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 67.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Doctor Dolittle</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 67.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. Doctor Dolittle. <em>Sight and Sound</em>, <em>7</em>(2), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

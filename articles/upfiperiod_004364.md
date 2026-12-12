@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Tokyo Nagaremono (Tokyo Drifter)."
-title_html: "Reviews - <em>Tokyo Nagaremono (Tokyo Drifter)</em>."
+title: "Reviews. Tokyo Nagaremono (Tokyo Drifter)."
+title_html: "Reviews. <em>Tokyo Nagaremono (Tokyo Drifter)</em>."
 permalink: "/articles/upfiperiod_004364.html"
 objectid: "upfiperiod_004364"
 article_identifier: "UPFI-TCC-PER-00087.040"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 40
 issue_total: 121
-nearby: [{"id": "upfiperiod_004361", "title": "Reviews - <em>Brighton Rock</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_004362", "title": "Reviews - <em>Il conformista (The Conformist)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004363", "title": "Reviews - <em>The Third Man</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004364", "title": "Reviews - <em>Tokyo Nagaremono (Tokyo Drifter)</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_004365", "title": "Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004366", "title": "Video - <em>Return of the Living Dead 3</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004367", "title": "Video - <em>Body Melt</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004363", "title": "Reviews - <em>The Third Man</em>."}
-next: {"id": "upfiperiod_004365", "title": "Video - <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>."}
-citations: {"chicago": "Tony Rayns, “Reviews - <em>Tokyo Nagaremono (Tokyo Drifter)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 56.", "mla": "Rayns, Tony. “Reviews - <em>Tokyo Nagaremono (Tokyo Drifter)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 56.", "apa": "Rayns, T. (1994, Apr). Reviews - Tokyo Nagaremono (Tokyo Drifter). <em>Sight and Sound</em>, <em>4</em>(4), 56."}
+nearby: [{"id": "upfiperiod_004361", "title": "Reviews. <em>Brighton Rock</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_004362", "title": "Reviews. <em>Il conformista (The Conformist)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004363", "title": "Reviews. <em>The Third Man</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004364", "title": "Reviews. <em>Tokyo Nagaremono (Tokyo Drifter)</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_004365", "title": "Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004366", "title": "Video. <em>Return of the Living Dead 3</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004367", "title": "Video. <em>Body Melt</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004363", "title": "Reviews. <em>The Third Man</em>."}
+next: {"id": "upfiperiod_004365", "title": "Video. <em>Three Colours: Blue (Trois Couleurs: Bleu)</em>."}
+citations: {"chicago": "Tony Rayns, “Reviews. <em>Tokyo Nagaremono (Tokyo Drifter)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 56.", "mla": "Rayns, Tony. “Reviews. <em>Tokyo Nagaremono (Tokyo Drifter)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 56.", "apa": "Rayns, T. (1994, Apr). Reviews. Tokyo Nagaremono (Tokyo Drifter). <em>Sight and Sound</em>, <em>4</em>(4), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

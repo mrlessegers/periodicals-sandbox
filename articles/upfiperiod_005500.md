@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Legend of the Lost."
-title_html: "Video - Legend of the Lost."
+title: "Video. Legend of the Lost."
+title_html: "Video. Legend of the Lost."
 permalink: "/articles/upfiperiod_005500.html"
 objectid: "upfiperiod_005500"
 article_identifier: "UPFI-TCC-PER-00097.075"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 75
 issue_total: 96
-nearby: [{"id": "upfiperiod_005497", "title": "Video - Immortal Tales.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005498", "title": "Video - Jaws.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005499", "title": "Video - The Last Seduction.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005500", "title": "Video - Legend of the Lost.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005501", "title": "Video - A Matter of Life and Death.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005502", "title": "Video - The Paul Newman Collection: Cool Hand Luke/The Drowning Pool/Harper/The Young Philadelphians.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005503", "title": "Video - Night of the Living Dead/Return of the Living Dead.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005499", "title": "Video - The Last Seduction."}
-next: {"id": "upfiperiod_005501", "title": "Video - A Matter of Life and Death."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Legend of the Lost,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Legend of the Lost.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - Legend of the Lost. <em>Sight and Sound</em>, <em>5</em>(7), 62."}
+nearby: [{"id": "upfiperiod_005497", "title": "Video. Immortal Tales.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005498", "title": "Video. Jaws.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005499", "title": "Video. The Last Seduction.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005500", "title": "Video. Legend of the Lost.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005501", "title": "Video. A Matter of Life and Death.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005502", "title": "Video. The Paul Newman Collection: Cool Hand Luke/The Drowning Pool/Harper/The Young Philadelphians.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005503", "title": "Video. Night of the Living Dead/Return of the Living Dead.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005499", "title": "Video. The Last Seduction."}
+next: {"id": "upfiperiod_005501", "title": "Video. A Matter of Life and Death."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Legend of the Lost,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Legend of the Lost.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 62.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. Legend of the Lost. <em>Sight and Sound</em>, <em>5</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - Mighty Marvel Studious."
-title_html: "Hollywood Gothic - Mighty Marvel Studious."
+title: "Hollywood Gothic. Mighty Marvel Studious."
+title_html: "Hollywood Gothic. Mighty Marvel Studious."
 permalink: "/articles/upfiperiod_001031.html"
 objectid: "upfiperiod_001031"
 article_identifier: "UPFI-TCC-PER-00024.004"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 4
 issue_total: 56
-nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic - Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic - Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001033", "title": "Obituaries - William Hickey.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001034", "title": "Obituaries - Gene Francis Warren, Sr.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001030", "title": "Hollywood Gothic - Father of Frankenstein."}
+nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic. Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic. Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001033", "title": "Obituaries. William Hickey.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001034", "title": "Obituaries. Gene Francis Warren, Sr.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001030", "title": "Hollywood Gothic. Father of Frankenstein."}
 next: {"id": "upfiperiod_001032", "title": "Hollywood Horrors."}
-citations: {"chicago": "David Evans, “Hollywood Gothic - Mighty Marvel Studious,” <em>Cinefantastique</em> 29, no. 6 & 7 (Nov 1997): 5.", "mla": "Evans, David. “Hollywood Gothic - Mighty Marvel Studious.” <em>Cinefantastique</em>, vol. 29, no. 6 & 7, Nov 1997, p. 5.", "apa": "Evans, D. (1997, Nov). Hollywood Gothic - Mighty Marvel Studious. <em>Cinefantastique</em>, <em>29</em>(6 & 7), 5."}
+citations: {"chicago": "David Evans, “Hollywood Gothic. Mighty Marvel Studious,” <em>Cinefantastique</em> 29, no. 6 & 7 (Nov 1997): 5.", "mla": "Evans, David. “Hollywood Gothic. Mighty Marvel Studious.” <em>Cinefantastique</em>, vol. 29, no. 6 & 7, Nov 1997, p. 5.", "apa": "Evans, D. (1997, Nov). Hollywood Gothic. Mighty Marvel Studious. <em>Cinefantastique</em>, <em>29</em>(6 & 7), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

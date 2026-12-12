@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - That Night."
-title_html: "Video - <em>That Night</em>."
+title: "Video. That Night."
+title_html: "Video. <em>That Night</em>."
 permalink: "/articles/upfiperiod_004969.html"
 objectid: "upfiperiod_004969"
 article_identifier: "UPFI-TCC-PER-00092.060"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 60
 issue_total: 112
-nearby: [{"id": "upfiperiod_004966", "title": "Video - <em>Philadelphia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004967", "title": "Video - <em>Sister Act 2: Back in the Habit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004968", "title": "Video - <em>Stalingrad</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004969", "title": "Video - <em>That Night</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004970", "title": "Video - <em>Wayne's World 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004971", "title": "Video - <em>The Cisco Kid</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004972", "title": "Video - <em>The Counterfeit Contessa</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004968", "title": "Video - <em>Stalingrad</em>."}
-next: {"id": "upfiperiod_004970", "title": "Video - <em>Wayne's World 2</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>That Night</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>That Night</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - That Night. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
+nearby: [{"id": "upfiperiod_004966", "title": "Video. <em>Philadelphia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004967", "title": "Video. <em>Sister Act 2: Back in the Habit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004968", "title": "Video. <em>Stalingrad</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004969", "title": "Video. <em>That Night</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004970", "title": "Video. <em>Wayne's World 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004971", "title": "Video. <em>The Cisco Kid</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004972", "title": "Video. <em>The Counterfeit Contessa</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004968", "title": "Video. <em>Stalingrad</em>."}
+next: {"id": "upfiperiod_004970", "title": "Video. <em>Wayne's World 2</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>That Night</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>That Night</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. That Night. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

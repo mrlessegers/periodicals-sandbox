@@ -26,7 +26,7 @@ issue_year: "1998"
 link_external: ""
 position: 37
 issue_total: 38
-nearby: [{"id": "upfiperiod_001155", "title": "<em>The Ugly</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001156", "title": "Soundtrax - Music to Crash to.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\"", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_001159", "title": "<em>Hideous!</em>.", "pages": "p. 61 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001155", "title": "<em>The Ugly</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001156", "title": "Soundtrax. Music to Crash to.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\"", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_001159", "title": "<em>Hideous!</em>.", "pages": "p. 61 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\""}
 next: {"id": "upfiperiod_001159", "title": "<em>Hideous!</em>."}
 citations: {"chicago": "Dennis K. Fisher, “<em>The Creeps</em>,” <em>Cinefantastique</em> 30, no. 1 (May 1998): 61.", "mla": "Fisher, Dennis K.. “<em>The Creeps</em>.” <em>Cinefantastique</em>, vol. 30, no. 1, May 1998, p. 61.", "apa": "Fisher, D. K. (1998, May). The Creeps. <em>Cinefantastique</em>, <em>30</em>(1), 61."}

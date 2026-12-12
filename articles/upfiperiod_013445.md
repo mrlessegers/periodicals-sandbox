@@ -26,7 +26,7 @@ issue_year: "1996"
 link_external: ""
 position: 2
 issue_total: 21
-nearby: [{"id": "upfiperiod_013444", "title": "Big Terror", "pages": "pp. 12-17, 80 (7 p)", "here": false}, {"id": "upfiperiod_013445", "title": "Beast Puts the Squeeze on You", "pages": "pp. 19-23 (5 p)", "here": true}, {"id": "upfiperiod_013446", "title": "To Master the Craft", "pages": "pp. 24-28, 82 (6 p)", "here": false}, {"id": "upfiperiod_013447", "title": "Nightmare Library - <em>The World on Blood</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_013448", "title": "Nightmare Library - <em>Lord of the Dead: The Secret History of Byron</em>.", "pages": "p. 30 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013444", "title": "Big Terror", "pages": "pp. 12-17, 80 (7 p)", "here": false}, {"id": "upfiperiod_013445", "title": "Beast Puts the Squeeze on You", "pages": "pp. 19-23 (5 p)", "here": true}, {"id": "upfiperiod_013446", "title": "To Master the Craft", "pages": "pp. 24-28, 82 (6 p)", "here": false}, {"id": "upfiperiod_013447", "title": "Nightmare Library. <em>The World on Blood</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_013448", "title": "Nightmare Library. <em>Lord of the Dead: The Secret History of Byron</em>.", "pages": "p. 30 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013444", "title": "Big Terror"}
 next: {"id": "upfiperiod_013446", "title": "To Master the Craft"}
 citations: {"chicago": "Anne Moore, “Beast Puts the Squeeze on You,” <em>Fangoria</em> no. 152 (May 1996): 19–23.", "mla": "Moore, Anne. “Beast Puts the Squeeze on You.” <em>Fangoria</em>, no. 152, May 1996, pp. 19–23.", "apa": "Moore, A. (1996, May). Beast Puts the Squeeze on You. <em>Fangoria</em>(152), 19–23."}

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - saved!"
-title_html: "Review - saved!"
+title: "Review. saved!"
+title_html: "Review. saved!"
 permalink: "/articles/upfiperiod_009435.html"
 objectid: "upfiperiod_009435"
 article_identifier: "UPFI-TCC-PER-00140.035"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 35
 issue_total: 51
-nearby: [{"id": "upfiperiod_009432", "title": "Review - The saddest music in the world.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009433", "title": "Review - Greendale.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009434", "title": "Review - mayor of the sunset strip. ", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009435", "title": "Review - saved!", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009436", "title": "Off the shelf - the distributor as superstar.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009437", "title": "Off the shelf - in brief: bad: infamy, darkness, evil, and slime on screen. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009438", "title": "Off the shelf - in brief: Atom Egoyan. ", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009434", "title": "Review - mayor of the sunset strip. "}
-next: {"id": "upfiperiod_009436", "title": "Off the shelf - the distributor as superstar."}
-citations: {"chicago": "Alissa Quart, “Review - saved!,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 72.", "mla": "Quart, Alissa. “Review - saved!.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 72.", "apa": "Quart, A. (2004, Mar-Apr). Review - saved!. <em>Film Comment</em>, <em>40</em>(2), 72."}
+nearby: [{"id": "upfiperiod_009432", "title": "Review. The saddest music in the world.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009433", "title": "Review. Greendale.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009434", "title": "Review. mayor of the sunset strip.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009435", "title": "Review. saved!", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009436", "title": "Off the shelf. the distributor as superstar.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009437", "title": "Off the shelf. in brief: bad: infamy, darkness, evil, and slime on screen. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009438", "title": "Off the shelf. in brief: Atom Egoyan.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009434", "title": "Review. mayor of the sunset strip."}
+next: {"id": "upfiperiod_009436", "title": "Off the shelf. the distributor as superstar."}
+citations: {"chicago": "Alissa Quart, “Review. saved!,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 72.", "mla": "Quart, Alissa. “Review. saved!.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, p. 72.", "apa": "Quart, A. (2004, Mar-Apr). Review. saved!. <em>Film Comment</em>, <em>40</em>(2), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

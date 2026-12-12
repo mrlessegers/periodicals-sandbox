@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Angels One Five."
-title_html: "Video - <em>Angels One Five</em>."
+title: "Video. Angels One Five."
+title_html: "Video. <em>Angels One Five</em>."
 permalink: "/articles/upfiperiod_006091.html"
 objectid: "upfiperiod_006091"
 article_identifier: "UPFI-TCC-PER-00102.058"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 58
 issue_total: 91
-nearby: [{"id": "upfiperiod_006088", "title": "Video - <em>Undercover</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006089", "title": "Video - <em>The Adventures of Huck Finn</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006090", "title": "Video - <em>Amateur</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006091", "title": "Video - <em>Angels One Five</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006092", "title": "Video - <em>Bad Lieutenant</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006093", "title": "Video - <em>Blank Cheque</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006094", "title": "Private View - Trance of innocence.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006090", "title": "Video - <em>Amateur</em>."}
-next: {"id": "upfiperiod_006092", "title": "Video - <em>Bad Lieutenant</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Angels One Five</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Angels One Five</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - Angels One Five. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
+nearby: [{"id": "upfiperiod_006088", "title": "Video. <em>Undercover</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006089", "title": "Video. <em>The Adventures of Huck Finn</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006090", "title": "Video. <em>Amateur</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006091", "title": "Video. <em>Angels One Five</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006092", "title": "Video. <em>Bad Lieutenant</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006093", "title": "Video. <em>Blank Cheque</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006094", "title": "Private View. Trance of innocence.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006090", "title": "Video. <em>Amateur</em>."}
+next: {"id": "upfiperiod_006092", "title": "Video. <em>Bad Lieutenant</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Angels One Five</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Angels One Five</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. Angels One Five. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

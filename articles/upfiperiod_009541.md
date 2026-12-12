@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star."
-title_html: "Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star."
+title: "Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star."
+title_html: "Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star."
 permalink: "/articles/upfiperiod_009541.html"
 objectid: "upfiperiod_009541"
 article_identifier: "UPFI-TCC-PER-00142.031"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 31
 issue_total: 48
-nearby: [{"id": "upfiperiod_009538", "title": "Cinema arcadia. ", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009539", "title": "Poughkeepsie powwow.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_009540", "title": "Festivals - Los Angeles Film Festival: left coast. ", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009541", "title": "Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_009542", "title": "Review - Anatomy of Hell.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009543", "title": "Review - Vanity Fair. ", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009544", "title": "Review - Bright Future. ", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009540", "title": "Festivals - Los Angeles Film Festival: left coast. "}
-next: {"id": "upfiperiod_009542", "title": "Review - Anatomy of Hell."}
-citations: {"chicago": "Mark Olsen, “Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 70.", "mla": "Olsen, Mark. “Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 70.", "apa": "Olsen, M. (2004, Sept-Oct). Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star. <em>Film Comment</em>, <em>40</em>(5), 70."}
+nearby: [{"id": "upfiperiod_009538", "title": "Cinema arcadia. ", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009539", "title": "Poughkeepsie powwow.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_009540", "title": "Festivals. Los Angeles Film Festival: left coast.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009541", "title": "Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_009542", "title": "Review. Anatomy of Hell.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009543", "title": "Review. Vanity Fair.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009544", "title": "Review. Bright Future.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009540", "title": "Festivals. Los Angeles Film Festival: left coast."}
+next: {"id": "upfiperiod_009542", "title": "Review. Anatomy of Hell."}
+citations: {"chicago": "Mark Olsen, “Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 70.", "mla": "Olsen, Mark. “Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 70.", "apa": "Olsen, M. (2004, Sept-Oct). Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star. <em>Film Comment</em>, <em>40</em>(5), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

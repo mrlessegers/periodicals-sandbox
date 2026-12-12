@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Trojan Eddie."
-title_html: "Video - Trojan Eddie."
+title: "Video. Trojan Eddie."
+title_html: "Video. Trojan Eddie."
 permalink: "/articles/upfiperiod_007454.html"
 objectid: "upfiperiod_007454"
 article_identifier: "UPFI-TCC-PER-00114.091"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 91
 issue_total: 134
-nearby: [{"id": "upfiperiod_007451", "title": "Video - Remember me?.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007452", "title": "Video - The saint.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007453", "title": "Video - Set it off.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007454", "title": "Video - Trojan Eddie.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007455", "title": "Video - Turbulence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007456", "title": "Video - Asylum.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007457", "title": "Video - Back in business.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007453", "title": "Video - Set it off."}
-next: {"id": "upfiperiod_007455", "title": "Video - Turbulence."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Trojan Eddie,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Trojan Eddie.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - Trojan Eddie. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
+nearby: [{"id": "upfiperiod_007451", "title": "Video. Remember me?.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007452", "title": "Video. The saint.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007453", "title": "Video. Set it off.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007454", "title": "Video. Trojan Eddie.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007455", "title": "Video. Turbulence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007456", "title": "Video. Asylum.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007457", "title": "Video. Back in business.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007453", "title": "Video. Set it off."}
+next: {"id": "upfiperiod_007455", "title": "Video. Turbulence."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Trojan Eddie,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Trojan Eddie.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. Trojan Eddie. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

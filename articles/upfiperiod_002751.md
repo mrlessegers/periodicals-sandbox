@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece."
-title_html: "Book Reviews - Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece."
+title: "Book Reviews. Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece."
+title_html: "Book Reviews. Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece."
 permalink: "/articles/upfiperiod_002751.html"
 objectid: "upfiperiod_002751"
 article_identifier: "UPFI-TCC-PER-00070.028"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 28
 issue_total: 36
-nearby: [{"id": "upfiperiod_002748", "title": "Staff Recommendations - Russian Ark.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002749", "title": "Book Reviews - Allan Dwan and the Rise and Decline of the Hollywood studios.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002750", "title": "Book Reviews - The Wes Anderson Collection.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002751", "title": "Book Reviews - Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002752", "title": "Book Reviews - Room 1219: The Life of Fatty Arbuckle, the Mysterious Death of Virginia Rappe, and\nthe Scandal That Changed Hollywood.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_002753", "title": "Book Reviews - Jerzy Skolimowski: The Cinema of a Nonconformist.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_002754", "title": "Book Reviews - Berlin School Glossary / Christian Petzold / The Counter-Cinema of the Berlin School / The Berlin School: Films of the Berliner Schule.", "pages": "pp. 66-67 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002750", "title": "Book Reviews - The Wes Anderson Collection."}
-next: {"id": "upfiperiod_002752", "title": "Book Reviews - Room 1219: The Life of Fatty Arbuckle, the Mysterious Death of Virginia Rappe, and\nthe Scandal That Changed Hollywood."}
-citations: {"chicago": "Calum Marsh, “Book Reviews - Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 62–63.", "mla": "Marsh, Calum. “Book Reviews - Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 62–63.", "apa": "Marsh, C. (2014, Spring). Book Reviews - Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece. <em>Cineaste</em>, <em>39</em>(2), 62–63."}
+nearby: [{"id": "upfiperiod_002748", "title": "Staff Recommendations. Russian Ark.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002749", "title": "Book Reviews. Allan Dwan and the Rise and Decline of the Hollywood studios.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002750", "title": "Book Reviews. The Wes Anderson Collection.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002751", "title": "Book Reviews. Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002752", "title": "Book Reviews. Room 1219: The Life of Fatty Arbuckle, the Mysterious Death of Virginia Rappe, and\nthe Scandal That Changed Hollywood.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_002753", "title": "Book Reviews. Jerzy Skolimowski: The Cinema of a Nonconformist.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_002754", "title": "Book Reviews. Berlin School Glossary / Christian Petzold / The Counter-Cinema of the Berlin School / The Berlin School: Films of the Berliner Schule.", "pages": "pp. 66-67 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002750", "title": "Book Reviews. The Wes Anderson Collection."}
+next: {"id": "upfiperiod_002752", "title": "Book Reviews. Room 1219: The Life of Fatty Arbuckle, the Mysterious Death of Virginia Rappe, and\nthe Scandal That Changed Hollywood."}
+citations: {"chicago": "Calum Marsh, “Book Reviews. Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 62–63.", "mla": "Marsh, Calum. “Book Reviews. Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 62–63.", "apa": "Marsh, C. (2014, Spring). Book Reviews. Pulp Fiction: The Complete Story of Quentin Tarantino's Masterpiece. <em>Cineaste</em>, <em>39</em>(2), 62–63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

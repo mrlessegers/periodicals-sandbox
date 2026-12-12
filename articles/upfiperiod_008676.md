@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Army of crime."
-title_html: "Reviews - Army of crime."
+title: "Reviews. Army of crime."
+title_html: "Reviews. Army of crime."
 permalink: "/articles/upfiperiod_008676.html"
 objectid: "upfiperiod_008676"
 article_identifier: "UPFI-TCC-PER-00126.036"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 36
 issue_total: 94
-nearby: [{"id": "upfiperiod_008673", "title": "A stake through the heart.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008674", "title": "Reviews - Lessons in life - An education.", "pages": "pp. 48-49 & 57 (3 p)", "here": false}, {"id": "upfiperiod_008675", "title": "Reviews - Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews - Army of crime.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_008677", "title": "Reviews - Baabarr.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008678", "title": "Reviews - Beyond a Reasonable Doubt.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008679", "title": "Reviews - Colin.", "pages": "p. 52 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008675", "title": "Reviews - Life vs education."}
-next: {"id": "upfiperiod_008677", "title": "Reviews - Baabarr."}
-citations: {"chicago": "Peter Matthew, “Reviews - Army of crime,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 50.", "mla": "Matthew, Peter. “Reviews - Army of crime.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 50.", "apa": "Matthew, P. (2009, Nov). Reviews - Army of crime. <em>Sight and Sound</em>, <em>19</em>(11), 50."}
+nearby: [{"id": "upfiperiod_008673", "title": "A stake through the heart.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008674", "title": "Reviews. Lessons in life - An education.", "pages": "pp. 48-49 & 57 (3 p)", "here": false}, {"id": "upfiperiod_008675", "title": "Reviews. Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews. Army of crime.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_008677", "title": "Reviews. Baabarr.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008678", "title": "Reviews. Beyond a Reasonable Doubt.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008679", "title": "Reviews. Colin.", "pages": "p. 52 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008675", "title": "Reviews. Life vs education."}
+next: {"id": "upfiperiod_008677", "title": "Reviews. Baabarr."}
+citations: {"chicago": "Peter Matthew, “Reviews. Army of crime,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 50.", "mla": "Matthew, Peter. “Reviews. Army of crime.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 50.", "apa": "Matthew, P. (2009, Nov). Reviews. Army of crime. <em>Sight and Sound</em>, <em>19</em>(11), 50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

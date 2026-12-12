@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Vidheyan (The Serville)."
-title_html: "On Screen - <em>Vidheyan (The Serville)</em>."
+title: "On Screen. Vidheyan (The Serville)."
+title_html: "On Screen. <em>Vidheyan (The Serville)</em>."
 permalink: "/articles/upfiperiod_001686.html"
 objectid: "upfiperiod_001686"
 article_identifier: "UPFI-TCC-PER-00038.007"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 7
 issue_total: 37
-nearby: [{"id": "upfiperiod_001683", "title": "A Brief History of Japanese Experimental Cinema.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_001684", "title": "Wayne Wang's <em>The Joy Luck Club</em>.", "pages": "pp. 20-23, 25 (5 p)", "here": false}, {"id": "upfiperiod_001685", "title": "<em>The Joy Luck Club</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_001686", "title": "On Screen - <em>Vidheyan (The Serville)</em>.", "pages": "pp. 26-27 (2 p)", "here": true}, {"id": "upfiperiod_001687", "title": "On Screen - <em>Waga Jinsei Saiaku No Toki (The Most Terrible Time In My Life)</em>.", "pages": "pp. 27-28 (2 p)", "here": false}, {"id": "upfiperiod_001688", "title": "On Screen - <em>Perempuan, Isteri Dan...? (Woman, Wife and Whore)</em>.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_001689", "title": "On Screen - <em>Tsing Shao Nian Na Cha (Rebels of the Neon God)</em>.", "pages": "pp. 29-30 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001683", "title": "A Brief History of Japanese Experimental Cinema.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_001684", "title": "Wayne Wang's <em>The Joy Luck Club</em>.", "pages": "pp. 20-23, 25 (5 p)", "here": false}, {"id": "upfiperiod_001685", "title": "<em>The Joy Luck Club</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_001686", "title": "On Screen. <em>Vidheyan (The Serville)</em>.", "pages": "pp. 26-27 (2 p)", "here": true}, {"id": "upfiperiod_001687", "title": "On Screen. <em>Waga Jinsei Saiaku No Toki (The Most Terrible Time In My Life)</em>.", "pages": "pp. 27-28 (2 p)", "here": false}, {"id": "upfiperiod_001688", "title": "On Screen. <em>Perempuan, Isteri Dan...? (Woman, Wife and Whore)</em>.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_001689", "title": "On Screen. <em>Tsing Shao Nian Na Cha (Rebels of the Neon God)</em>.", "pages": "pp. 29-30 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_001685", "title": "<em>The Joy Luck Club</em>."}
-next: {"id": "upfiperiod_001687", "title": "On Screen - <em>Waga Jinsei Saiaku No Toki (The Most Terrible Time In My Life)</em>."}
-citations: {"chicago": "Adoor Gopalakrishnan, “On Screen - <em>Vidheyan (The Serville)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 21, no. 1 (Autumn 1993): 26–27.", "mla": "Gopalakrishnan, Adoor. “On Screen - <em>Vidheyan (The Serville)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 21, no. 1, Autumn 1993, pp. 26–27.", "apa": "Gopalakrishnan, A. (1993, Autumn). On Screen - Vidheyan (The Serville). <em>Cinemaya: The Asian Film Quarterly</em>, <em>21</em>(1), 26–27."}
+next: {"id": "upfiperiod_001687", "title": "On Screen. <em>Waga Jinsei Saiaku No Toki (The Most Terrible Time In My Life)</em>."}
+citations: {"chicago": "Adoor Gopalakrishnan, “On Screen. <em>Vidheyan (The Serville)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 21, no. 1 (Autumn 1993): 26–27.", "mla": "Gopalakrishnan, Adoor. “On Screen. <em>Vidheyan (The Serville)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 21, no. 1, Autumn 1993, pp. 26–27.", "apa": "Gopalakrishnan, A. (1993, Autumn). On Screen. Vidheyan (The Serville). <em>Cinemaya: The Asian Film Quarterly</em>, <em>21</em>(1), 26–27."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

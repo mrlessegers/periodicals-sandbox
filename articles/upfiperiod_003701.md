@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Accidental Hero."
-title_html: "Reviews - <em>Accidental Hero</em>."
+title: "Reviews. Accidental Hero."
+title_html: "Reviews. <em>Accidental Hero</em>."
 permalink: "/articles/upfiperiod_003701.html"
 objectid: "upfiperiod_003701"
 article_identifier: "UPFI-TCC-PER-00082.026"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 26
 issue_total: 158
-nearby: [{"id": "upfiperiod_003698", "title": "Books - <em>Filmmaking by the Book: Italian Cinema and Literary Adaptation</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003699", "title": "Books - <em>MGM: When the Lion Roars</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003700", "title": "Books - <em>Etienne-Jules Marey: A Passion for the Trace</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003701", "title": "Reviews - <em>Accidental Hero</em>.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_003702", "title": "Reviews - <em>Blue Black Permanent</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003703", "title": "Reviews - <em>Crush</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003704", "title": "Reviews - <em>The Distinguished Gentleman</em>.", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003700", "title": "Books - <em>Etienne-Jules Marey: A Passion for the Trace</em>."}
-next: {"id": "upfiperiod_003702", "title": "Reviews - <em>Blue Black Permanent</em>."}
-citations: {"chicago": "Philip Kemp, “Reviews - <em>Accidental Hero</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 42–43.", "mla": "Kemp, Philip. “Reviews - <em>Accidental Hero</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 42–43.", "apa": "Kemp, P. (1993, Apr). Reviews - Accidental Hero. <em>Sight and Sound</em>, <em>3</em>(4), 42–43."}
+nearby: [{"id": "upfiperiod_003698", "title": "Books. <em>Filmmaking by the Book: Italian Cinema and Literary Adaptation</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003699", "title": "Books. <em>MGM: When the Lion Roars</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003700", "title": "Books. <em>Etienne-Jules Marey: A Passion for the Trace</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003701", "title": "Reviews. <em>Accidental Hero</em>.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_003702", "title": "Reviews. <em>Blue Black Permanent</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003703", "title": "Reviews. <em>Crush</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003704", "title": "Reviews. <em>The Distinguished Gentleman</em>.", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003700", "title": "Books. <em>Etienne-Jules Marey: A Passion for the Trace</em>."}
+next: {"id": "upfiperiod_003702", "title": "Reviews. <em>Blue Black Permanent</em>."}
+citations: {"chicago": "Philip Kemp, “Reviews. <em>Accidental Hero</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 42–43.", "mla": "Kemp, Philip. “Reviews. <em>Accidental Hero</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 42–43.", "apa": "Kemp, P. (1993, Apr). Reviews. Accidental Hero. <em>Sight and Sound</em>, <em>3</em>(4), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

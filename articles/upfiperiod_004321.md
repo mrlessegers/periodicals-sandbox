@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - You Were Never Lovelier."
-title_html: "Video - <em>You Were Never Lovelier</em>."
+title: "Video. You Were Never Lovelier."
+title_html: "Video. <em>You Were Never Lovelier</em>."
 permalink: "/articles/upfiperiod_004321.html"
 objectid: "upfiperiod_004321"
 article_identifier: "UPFI-TCC-PER-00086.114"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 114
 issue_total: 116
-nearby: [{"id": "upfiperiod_004318", "title": "Video - <em>Who Done It?</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004319", "title": "Video - <em>The Wicker Man</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004320", "title": "Video - <em>The Wrong Arm of the Law</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004321", "title": "Video - <em>You Were Never Lovelier</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004322", "title": "Video - <em>Blind Side</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004323", "title": "Video - <em>The Living Dead Girl (La Morete vivante)</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004320", "title": "Video - <em>The Wrong Arm of the Law</em>."}
-next: {"id": "upfiperiod_004322", "title": "Video - <em>Blind Side</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>You Were Never Lovelier</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>You Were Never Lovelier</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - You Were Never Lovelier. <em>Sight and Sound</em>, <em>4</em>(3), 63."}
+nearby: [{"id": "upfiperiod_004318", "title": "Video. <em>Who Done It?</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004319", "title": "Video. <em>The Wicker Man</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004320", "title": "Video. <em>The Wrong Arm of the Law</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004321", "title": "Video. <em>You Were Never Lovelier</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004322", "title": "Video. <em>Blind Side</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004323", "title": "Video. <em>The Living Dead Girl (La Morete vivante)</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004320", "title": "Video. <em>The Wrong Arm of the Law</em>."}
+next: {"id": "upfiperiod_004322", "title": "Video. <em>Blind Side</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>You Were Never Lovelier</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>You Were Never Lovelier</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. You Were Never Lovelier. <em>Sight and Sound</em>, <em>4</em>(3), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

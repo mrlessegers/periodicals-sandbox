@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Damage."
-title_html: "Software reviews - Damage."
+title: "Software reviews. Damage."
+title_html: "Software reviews. Damage."
 permalink: "/articles/upfiperiod_014622.html"
 objectid: "upfiperiod_014622"
 article_identifier: "UPFI-TCC-PER-00175.034"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 34
 issue_total: 39
-nearby: [{"id": "upfiperiod_014619", "title": "Software reviews - The crying game.", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014620", "title": "Software reviews - Eastwood-special collector's edition.", "pages": "pp. 134-138 (5 p)", "here": false}, {"id": "upfiperiod_014621", "title": "Software reviews - Howards end.", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014622", "title": "Software reviews - Damage.", "pages": "pp. 138-140 (3 p)", "here": true}, {"id": "upfiperiod_014623", "title": "Software reviews - The strange love of Martha Ivers.", "pages": "pp. 140-142 (3 p)", "here": false}, {"id": "upfiperiod_014624", "title": "Software reviews - He walked by night.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014625", "title": "Software reviews - Mad dog and glory.", "pages": "pp. 142-144 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_014621", "title": "Software reviews - Howards end."}
-next: {"id": "upfiperiod_014623", "title": "Software reviews - The strange love of Martha Ivers."}
-citations: {"chicago": "Steven Y. Mori, “Software reviews - Damage,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 138–140.", "mla": "Mori, Steven Y.. “Software reviews - Damage.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, pp. 138–140.", "apa": "Mori, S. Y. (1994, Winter). Software reviews - Damage. <em>The Perfect Vision</em>, <em>5</em>(20), 138–140."}
+nearby: [{"id": "upfiperiod_014619", "title": "Software reviews. The crying game.", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014620", "title": "Software reviews. Eastwood-special collector's edition.", "pages": "pp. 134-138 (5 p)", "here": false}, {"id": "upfiperiod_014621", "title": "Software reviews. Howards end.", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014622", "title": "Software reviews. Damage.", "pages": "pp. 138-140 (3 p)", "here": true}, {"id": "upfiperiod_014623", "title": "Software reviews. The strange love of Martha Ivers.", "pages": "pp. 140-142 (3 p)", "here": false}, {"id": "upfiperiod_014624", "title": "Software reviews. He walked by night.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014625", "title": "Software reviews. Mad dog and glory.", "pages": "pp. 142-144 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_014621", "title": "Software reviews. Howards end."}
+next: {"id": "upfiperiod_014623", "title": "Software reviews. The strange love of Martha Ivers."}
+citations: {"chicago": "Steven Y. Mori, “Software reviews. Damage,” <em>The Perfect Vision</em> 5, no. 20 (Winter 1994): 138–140.", "mla": "Mori, Steven Y.. “Software reviews. Damage.” <em>The Perfect Vision</em>, vol. 5, no. 20, Winter 1994, pp. 138–140.", "apa": "Mori, S. Y. (1994, Winter). Software reviews. Damage. <em>The Perfect Vision</em>, <em>5</em>(20), 138–140."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

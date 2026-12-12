@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sommersby."
-title_html: "Video - <em>Sommersby</em>."
+title: "Video. Sommersby."
+title_html: "Video. <em>Sommersby</em>."
 permalink: "/articles/upfiperiod_004559.html"
 objectid: "upfiperiod_004559"
 article_identifier: "UPFI-TCC-PER-00088.113"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 113
 issue_total: 124
-nearby: [{"id": "upfiperiod_004556", "title": "Endnotes.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004557", "title": "Video - <em>The Rebel</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004558", "title": "Video - <em>Room at the Top</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004559", "title": "Video - <em>Sommersby</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_004560", "title": "Video - <em>Stalin</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004561", "title": "Video - <em>Streamers</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004562", "title": "Video - <em>Ten Days Wonder (La Decade prodigieuse)</em>.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004558", "title": "Video - <em>Room at the Top</em>."}
-next: {"id": "upfiperiod_004560", "title": "Video - <em>Stalin</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Sommersby</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video - <em>Sommersby</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video - Sommersby. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
+nearby: [{"id": "upfiperiod_004556", "title": "Endnotes.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004557", "title": "Video. <em>The Rebel</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004558", "title": "Video. <em>Room at the Top</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004559", "title": "Video. <em>Sommersby</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_004560", "title": "Video. <em>Stalin</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004561", "title": "Video. <em>Streamers</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_004562", "title": "Video. <em>Ten Days Wonder (La Decade prodigieuse)</em>.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004558", "title": "Video. <em>Room at the Top</em>."}
+next: {"id": "upfiperiod_004560", "title": "Video. <em>Stalin</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Sommersby</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 71.", "mla": "Dean, Peter. “Video. <em>Sommersby</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 71.", "apa": "Dean, P. (1994, June). Video. Sommersby. <em>Sight and Sound</em>, <em>4</em>(6), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

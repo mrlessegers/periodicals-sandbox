@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lonesome Dove."
-title_html: "Video - <em>Lonesome Dove</em>."
+title: "Video. Lonesome Dove."
+title_html: "Video. <em>Lonesome Dove</em>."
 permalink: "/articles/upfiperiod_003294.html"
 objectid: "upfiperiod_003294"
 article_identifier: "UPFI-TCC-PER-00078.144"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 144
 issue_total: 145
-nearby: [{"id": "upfiperiod_003291", "title": "Video - <em>Duel of Hearts</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003292", "title": "Video - <em>A Ghost in Monte Carlo</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003293", "title": "Video - <em>Laughing Gravy/Chickens Come Home</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003294", "title": "Video - <em>Lonesome Dove</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003295", "title": "If... - Just entertainment.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003293", "title": "Video - <em>Laughing Gravy/Chickens Come Home</em>."}
-next: {"id": "upfiperiod_003295", "title": "If... - Just entertainment."}
-citations: {"chicago": "William Green, “Video - <em>Lonesome Dove</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video - <em>Lonesome Dove</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video - Lonesome Dove. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
+nearby: [{"id": "upfiperiod_003291", "title": "Video. <em>Duel of Hearts</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003292", "title": "Video. <em>A Ghost in Monte Carlo</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003293", "title": "Video. <em>Laughing Gravy/Chickens Come Home</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003294", "title": "Video. <em>Lonesome Dove</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003295", "title": "If.... Just entertainment.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003293", "title": "Video. <em>Laughing Gravy/Chickens Come Home</em>."}
+next: {"id": "upfiperiod_003295", "title": "If.... Just entertainment."}
+citations: {"chicago": "William Green, “Video. <em>Lonesome Dove</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video. <em>Lonesome Dove</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video. Lonesome Dove. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

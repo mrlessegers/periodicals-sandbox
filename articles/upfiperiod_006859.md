@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - John Ford's American West."
-title_html: "Video - <em>John Ford's American West</em>."
+title: "Video. John Ford's American West."
+title_html: "Video. <em>John Ford's American West</em>."
 permalink: "/articles/upfiperiod_006859.html"
 objectid: "upfiperiod_006859"
 article_identifier: "UPFI-TCC-PER-00108.133"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 133
 issue_total: 133
-nearby: [{"id": "upfiperiod_006856", "title": "Video - <em>12 Monkeys</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006857", "title": "Video - <em>Up Close & Personal</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006858", "title": "Video - <em>Destination Moon</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006859", "title": "Video - <em>John Ford's American West</em>.", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_006858", "title": "Video - <em>Destination Moon</em>."}
+nearby: [{"id": "upfiperiod_006856", "title": "Video. <em>12 Monkeys</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006857", "title": "Video. <em>Up Close & Personal</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006858", "title": "Video. <em>Destination Moon</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006859", "title": "Video. <em>John Ford's American West</em>.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_006858", "title": "Video. <em>Destination Moon</em>."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>John Ford's American West</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>John Ford's American West</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - John Ford's American West. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>John Ford's American West</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>John Ford's American West</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. John Ford's American West. <em>Sight and Sound</em>, <em>7</em>(5), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

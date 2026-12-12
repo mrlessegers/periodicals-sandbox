@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - The black castle."
-title_html: "Video tapevine - The black castle."
+title: "Video tapevine. The black castle."
+title_html: "Video tapevine. The black castle."
 permalink: "/articles/upfiperiod_011649.html"
 objectid: "upfiperiod_011649"
 article_identifier: "UPFI-TCC-PER-00161.012"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 12
 issue_total: 53
-nearby: [{"id": "upfiperiod_011646", "title": "Seven more footprints.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011647", "title": "Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011648", "title": "Video tapevine - Attack of the 60 food centerfold / Bikini drive in. ", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011649", "title": "Video tapevine - The black castle.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011650", "title": "Video tapevine - Black friday.", "pages": "pp. 10-11 (2 p0", "here": false}, {"id": "upfiperiod_011651", "title": "Video tapevine - Dr. Goldfoot and the bikini machine / Dr. Goldfoot and the girl bombs.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011652", "title": "Video tapevine - 8 man.", "pages": "pp. 13-14 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011648", "title": "Video tapevine - Attack of the 60 food centerfold / Bikini drive in. "}
-next: {"id": "upfiperiod_011650", "title": "Video tapevine - Black friday."}
-citations: {"chicago": "Tim Lucas, “Video tapevine - The black castle,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 9–10.", "mla": "Lucas, Tim. “Video tapevine - The black castle.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 9–10.", "apa": "Lucas, T. (1995, Sept-Dec). Video tapevine - The black castle. <em>Video Watchdog</em>, <em>1</em>(30), 9–10."}
+nearby: [{"id": "upfiperiod_011646", "title": "Seven more footprints.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011647", "title": "Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011648", "title": "Video tapevine. Attack of the 60 food centerfold / Bikini drive in.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011649", "title": "Video tapevine. The black castle.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011650", "title": "Video tapevine. Black friday.", "pages": "pp. 10-11 (2 p0", "here": false}, {"id": "upfiperiod_011651", "title": "Video tapevine. Dr. Goldfoot and the bikini machine / Dr. Goldfoot and the girl bombs.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011652", "title": "Video tapevine. 8 man.", "pages": "pp. 13-14 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011648", "title": "Video tapevine. Attack of the 60 food centerfold / Bikini drive in."}
+next: {"id": "upfiperiod_011650", "title": "Video tapevine. Black friday."}
+citations: {"chicago": "Tim Lucas, “Video tapevine. The black castle,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 9–10.", "mla": "Lucas, Tim. “Video tapevine. The black castle.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 9–10.", "apa": "Lucas, T. (1995, Sept-Dec). Video tapevine. The black castle. <em>Video Watchdog</em>, <em>1</em>(30), 9–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

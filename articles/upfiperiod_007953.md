@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Bodily fluids - the river/heliu."
-title_html: "Reviews - Bodily fluids - the river/heliu."
+title: "Reviews. Bodily fluids - the river/heliu."
+title_html: "Reviews. Bodily fluids - the river/heliu."
 permalink: "/articles/upfiperiod_007953.html"
 objectid: "upfiperiod_007953"
 article_identifier: "UPFI-TCC-PER-00119.019"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 19
 issue_total: 97
-nearby: [{"id": "upfiperiod_007950", "title": "Television - Trespassers to be prosecuted.", "pages": "p. 32 (2 p)", "here": false}, {"id": "upfiperiod_007951", "title": "Television - C4: back to basics.", "pages": "p. 32 (2 p)", "here": false}, {"id": "upfiperiod_007952", "title": "Docusoap: truth or dare?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007953", "title": "Reviews - Bodily fluids - the river/heliu.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_007954", "title": "Reviews - Best men.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007955", "title": "Reviews - Desperate measures.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007956", "title": "Reviews - Different for girls.", "pages": "pp. 37-38 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007950", "title": "Television. Trespassers to be prosecuted.", "pages": "p. 32 (2 p)", "here": false}, {"id": "upfiperiod_007951", "title": "Television. C4: back to basics.", "pages": "p. 32 (2 p)", "here": false}, {"id": "upfiperiod_007952", "title": "Docusoap: truth or dare?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007953", "title": "Reviews. Bodily fluids - the river/heliu.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_007954", "title": "Reviews. Best men.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007955", "title": "Reviews. Desperate measures.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007956", "title": "Reviews. Different for girls.", "pages": "pp. 37-38 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_007952", "title": "Docusoap: truth or dare?"}
-next: {"id": "upfiperiod_007954", "title": "Reviews - Best men."}
-citations: {"chicago": "Philip Kemp, “Reviews - Bodily fluids - the river/heliu,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 34–35.", "mla": "Kemp, Philip. “Reviews - Bodily fluids - the river/heliu.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 34–35.", "apa": "Kemp, P. (1998, Apr). Reviews - Bodily fluids - the river/heliu. <em>Sight and Sound</em>, <em>8</em>(4), 34–35."}
+next: {"id": "upfiperiod_007954", "title": "Reviews. Best men."}
+citations: {"chicago": "Philip Kemp, “Reviews. Bodily fluids - the river/heliu,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 34–35.", "mla": "Kemp, Philip. “Reviews. Bodily fluids - the river/heliu.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 34–35.", "apa": "Kemp, P. (1998, Apr). Reviews. Bodily fluids - the river/heliu. <em>Sight and Sound</em>, <em>8</em>(4), 34–35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

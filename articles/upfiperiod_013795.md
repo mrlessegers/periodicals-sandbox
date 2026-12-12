@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Bitten."
-title_html: "Nightmare Library - <em>Bitten</em>."
+title: "Nightmare Library. Bitten."
+title_html: "Nightmare Library. <em>Bitten</em>."
 permalink: "/articles/upfiperiod_013795.html"
 objectid: "upfiperiod_013795"
 article_identifier: "UPFI-TCC-PER-00273.021"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 21
 issue_total: 22
-nearby: [{"id": "upfiperiod_013792", "title": "Nightmare Library - <em>Black House</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013793", "title": "Nightmare Library - <em>Dial Your Dreams</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013794", "title": "Nightmare Library - <em>House of Pain</em>.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_013795", "title": "Nightmare Library - <em>Bitten</em>.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_013796", "title": "Nightmare Library - <em>Deep Midnight</em>.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013794", "title": "Nightmare Library - <em>House of Pain</em>."}
-next: {"id": "upfiperiod_013796", "title": "Nightmare Library - <em>Deep Midnight</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>Bitten</em>,” <em>Fangoria</em> no. 208 (Nov 2001): 74.", "mla": "Marotta, Linda. “Nightmare Library - <em>Bitten</em>.” <em>Fangoria</em>, no. 208, Nov 2001, p. 74.", "apa": "Marotta, L. (2001, Nov). Nightmare Library - Bitten. <em>Fangoria</em>(208), 74."}
+nearby: [{"id": "upfiperiod_013792", "title": "Nightmare Library. <em>Black House</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013793", "title": "Nightmare Library. <em>Dial Your Dreams</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013794", "title": "Nightmare Library. <em>House of Pain</em>.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_013795", "title": "Nightmare Library. <em>Bitten</em>.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_013796", "title": "Nightmare Library. <em>Deep Midnight</em>.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013794", "title": "Nightmare Library. <em>House of Pain</em>."}
+next: {"id": "upfiperiod_013796", "title": "Nightmare Library. <em>Deep Midnight</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>Bitten</em>,” <em>Fangoria</em> no. 208 (Nov 2001): 74.", "mla": "Marotta, Linda. “Nightmare Library. <em>Bitten</em>.” <em>Fangoria</em>, no. 208, Nov 2001, p. 74.", "apa": "Marotta, L. (2001, Nov). Nightmare Library. Bitten. <em>Fangoria</em>(208), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

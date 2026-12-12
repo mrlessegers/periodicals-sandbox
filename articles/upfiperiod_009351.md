@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening Shots - Letters: Lost in Translation."
-title_html: "Opening Shots - Letters: Lost in Translation."
+title: "Opening Shots. Letters: Lost in Translation."
+title_html: "Opening Shots. Letters: Lost in Translation."
 permalink: "/articles/upfiperiod_009351.html"
 objectid: "upfiperiod_009351"
 article_identifier: "UPFI-TCC-PER-00139.016"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 16
 issue_total: 64
-nearby: [{"id": "upfiperiod_009348", "title": "Opening Shots - Off the Shelf: Bollywood Dreams. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009349", "title": "Opening Shots - Off the Shelf: Herzog on Herzog. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009350", "title": "Opening Shots - Off the Shelf: Andy Warhol's Blow Job. ", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009351", "title": "Opening Shots - Letters: Lost in Translation.", "pages": "p. 9 (1 p)", "here": true}, {"id": "upfiperiod_009352", "title": "Opening Shots - Letters: Cover Letter.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009353", "title": "First Look - Lost in Translation.", "pages": "pp. 11 (1 p)", "here": false}, {"id": "upfiperiod_009354", "title": "Journal - Copenhagen.", "pages": "pp. 12-13 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009350", "title": "Opening Shots - Off the Shelf: Andy Warhol's Blow Job. "}
-next: {"id": "upfiperiod_009352", "title": "Opening Shots - Letters: Cover Letter."}
-citations: {"chicago": "Chris Marker, “Opening Shots - Letters: Lost in Translation,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 9.", "mla": "Marker, Chris. “Opening Shots - Letters: Lost in Translation.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 9.", "apa": "Marker, C. (2003, July-Aug). Opening Shots - Letters: Lost in Translation. <em>Film Comment</em>, <em>39</em>(4), 9."}
+nearby: [{"id": "upfiperiod_009348", "title": "Opening Shots. Off the Shelf: Bollywood Dreams.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009349", "title": "Opening Shots. Off the Shelf: Herzog on Herzog.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009350", "title": "Opening Shots. Off the Shelf: Andy Warhol's Blow Job.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009351", "title": "Opening Shots. Letters: Lost in Translation.", "pages": "p. 9 (1 p)", "here": true}, {"id": "upfiperiod_009352", "title": "Opening Shots. Letters: Cover Letter.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009353", "title": "First Look. Lost in Translation.", "pages": "pp. 11 (1 p)", "here": false}, {"id": "upfiperiod_009354", "title": "Journal. Copenhagen.", "pages": "pp. 12-13 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009350", "title": "Opening Shots. Off the Shelf: Andy Warhol's Blow Job."}
+next: {"id": "upfiperiod_009352", "title": "Opening Shots. Letters: Cover Letter."}
+citations: {"chicago": "Chris Marker, “Opening Shots. Letters: Lost in Translation,” <em>Film Comment</em> 39, no. 4 (July-Aug 2003): 9.", "mla": "Marker, Chris. “Opening Shots. Letters: Lost in Translation.” <em>Film Comment</em>, vol. 39, no. 4, July-Aug 2003, p. 9.", "apa": "Marker, C. (2003, July-Aug). Opening Shots. Letters: Lost in Translation. <em>Film Comment</em>, <em>39</em>(4), 9."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

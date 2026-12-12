@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Watchdog news - The Godzilla 5-pack."
-title_html: "Watchdog news - The Godzilla 5-pack. "
+title: "Watchdog news. The Godzilla 5-pack."
+title_html: "Watchdog news. The Godzilla 5-pack."
 permalink: "/articles/upfiperiod_011745.html"
 objectid: "upfiperiod_011745"
 article_identifier: "UPFI-TCC-PER-00163.004"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 4
 issue_total: 40
-nearby: [{"id": "upfiperiod_011742", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011743", "title": "Watchdog news - Godzilla invades home video!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_011744", "title": "Watchdog news - Godzilla, king of the monsters; Godzilla vs Mothra; Godzilla vs. monster zero; Godzilla's revenge; terrors of Mechagodzilla.", "pages": "pp. 5-7 (3 p)", "here": false}, {"id": "upfiperiod_011745", "title": "Watchdog news - The Godzilla 5-pack. ", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_011746", "title": "Watchdog news - Destroy all monsters. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011747", "title": "Watchdog news - Godzilla vs king Ghidora; Godzilla and Mothra: the battle for Earth. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011748", "title": "Video tapevine - Dark prince: intimate tales of Marquis de Sade.", "pages": "pp. 9-10 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011744", "title": "Watchdog news - Godzilla, king of the monsters; Godzilla vs Mothra; Godzilla vs. monster zero; Godzilla's revenge; terrors of Mechagodzilla."}
-next: {"id": "upfiperiod_011746", "title": "Watchdog news - Destroy all monsters. "}
-citations: {"chicago": "Tim Lucas, “Watchdog news - The Godzilla 5-pack,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 7.", "mla": "Lucas, Tim. “Watchdog news - The Godzilla 5-pack.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 7.", "apa": "Lucas, T. (1998, July-Aug). Watchdog news - The Godzilla 5-pack. <em>Video Watchdog</em>, <em>1</em>(46), 7."}
+nearby: [{"id": "upfiperiod_011742", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011743", "title": "Watchdog news. Godzilla invades home video!", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_011744", "title": "Watchdog news. Godzilla, king of the monsters; Godzilla vs Mothra; Godzilla vs. monster zero; Godzilla's revenge; terrors of Mechagodzilla.", "pages": "pp. 5-7 (3 p)", "here": false}, {"id": "upfiperiod_011745", "title": "Watchdog news. The Godzilla 5-pack.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_011746", "title": "Watchdog news. Destroy all monsters.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011747", "title": "Watchdog news. Godzilla vs king Ghidora; Godzilla and Mothra: the battle for Earth.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_011748", "title": "Video tapevine. Dark prince: intimate tales of Marquis de Sade.", "pages": "pp. 9-10 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011744", "title": "Watchdog news. Godzilla, king of the monsters; Godzilla vs Mothra; Godzilla vs. monster zero; Godzilla's revenge; terrors of Mechagodzilla."}
+next: {"id": "upfiperiod_011746", "title": "Watchdog news. Destroy all monsters."}
+citations: {"chicago": "Tim Lucas, “Watchdog news. The Godzilla 5-pack,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 7.", "mla": "Lucas, Tim. “Watchdog news. The Godzilla 5-pack.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 7.", "apa": "Lucas, T. (1998, July-Aug). Watchdog news. The Godzilla 5-pack. <em>Video Watchdog</em>, <em>1</em>(46), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

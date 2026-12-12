@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Videoscan - Fangs."
-title_html: "Videoscan - Fangs."
+title: "Videoscan. Fangs."
+title_html: "Videoscan. Fangs."
 permalink: "/articles/upfiperiod_014792.html"
 objectid: "upfiperiod_014792"
 article_identifier: "UPFI-TCC-PER-00182.004"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 4
 issue_total: 13
-nearby: [{"id": "upfiperiod_014789", "title": "Cinema sourcebook - Hollywood gothic the tangled web of Dracula from novel to stage to screen.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014790", "title": "Cinema sourcebook - The golden age of children's television..", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014791", "title": "Videoscan - White zombie.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014792", "title": "Videoscan - Fangs.", "pages": "pp. 18 & 20 (2 p)", "here": true}, {"id": "upfiperiod_014793", "title": "Videoscan - The adventure of long John Silver vo. 2.", "pages": "pp. 20, 30, 34 (3 p)", "here": false}, {"id": "upfiperiod_014794", "title": "Discflix - Frankenstein.", "pages": "pp. 24, 26, 30 (3 p)", "here": false}, {"id": "upfiperiod_014795", "title": "The monstrous genius of Jack Pierce.", "pages": "pp. 36-39, 80 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014791", "title": "Videoscan - White zombie."}
-next: {"id": "upfiperiod_014793", "title": "Videoscan - The adventure of long John Silver vo. 2."}
-citations: {"chicago": "David J. Hogan, “Videoscan - Fangs,” <em>Filmfax</em> no. 35 (Oct-Nov 1992): 18 & 20.", "mla": "Hogan, David J.. “Videoscan - Fangs.” <em>Filmfax</em>, no. 35, Oct-Nov 1992, p. 18 & 20.", "apa": "Hogan, D. J. (1992, Oct-Nov). Videoscan - Fangs. <em>Filmfax</em>(35), 18 & 20."}
+nearby: [{"id": "upfiperiod_014789", "title": "Cinema sourcebook. Hollywood gothic the tangled web of Dracula from novel to stage to screen.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014790", "title": "Cinema sourcebook. The golden age of children's television..", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014791", "title": "Videoscan. White zombie.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014792", "title": "Videoscan. Fangs.", "pages": "pp. 18 & 20 (2 p)", "here": true}, {"id": "upfiperiod_014793", "title": "Videoscan. The adventure of long John Silver vo. 2.", "pages": "pp. 20, 30, 34 (3 p)", "here": false}, {"id": "upfiperiod_014794", "title": "Discflix. Frankenstein.", "pages": "pp. 24, 26, 30 (3 p)", "here": false}, {"id": "upfiperiod_014795", "title": "The monstrous genius of Jack Pierce.", "pages": "pp. 36-39, 80 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014791", "title": "Videoscan. White zombie."}
+next: {"id": "upfiperiod_014793", "title": "Videoscan. The adventure of long John Silver vo. 2."}
+citations: {"chicago": "David J. Hogan, “Videoscan. Fangs,” <em>Filmfax</em> no. 35 (Oct-Nov 1992): 18 & 20.", "mla": "Hogan, David J.. “Videoscan. Fangs.” <em>Filmfax</em>, no. 35, Oct-Nov 1992, p. 18 & 20.", "apa": "Hogan, D. J. (1992, Oct-Nov). Videoscan. Fangs. <em>Filmfax</em>(35), 18 & 20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Ruby in Paradise."
-title_html: "Video - <em>Ruby in Paradise</em>."
+title: "Video. Ruby in Paradise."
+title_html: "Video. <em>Ruby in Paradise</em>."
 permalink: "/articles/upfiperiod_005080.html"
 objectid: "upfiperiod_005080"
 article_identifier: "UPFI-TCC-PER-00093.058"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 58
 issue_total: 109
-nearby: [{"id": "upfiperiod_005077", "title": "Video - <em>Needful Things</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005078", "title": "Video - <em>Neil Simon's Lost in Yonkers</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005079", "title": "Video - <em>No Escape</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005080", "title": "Video - <em>Ruby in Paradise</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005081", "title": "Video - <em>Amelia Earhart: The Final Flight</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005082", "title": "Video - <em>Geronimo</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005083", "title": "Video - <em>Heart of Darkness</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005079", "title": "Video - <em>No Escape</em>."}
-next: {"id": "upfiperiod_005081", "title": "Video - <em>Amelia Earhart: The Final Flight</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Ruby in Paradise</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Ruby in Paradise</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Ruby in Paradise. <em>Sight and Sound</em>, <em>4</em>(12), 60."}
+nearby: [{"id": "upfiperiod_005077", "title": "Video. <em>Needful Things</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005078", "title": "Video. <em>Neil Simon's Lost in Yonkers</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005079", "title": "Video. <em>No Escape</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005080", "title": "Video. <em>Ruby in Paradise</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005081", "title": "Video. <em>Amelia Earhart: The Final Flight</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005082", "title": "Video. <em>Geronimo</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005083", "title": "Video. <em>Heart of Darkness</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005079", "title": "Video. <em>No Escape</em>."}
+next: {"id": "upfiperiod_005081", "title": "Video. <em>Amelia Earhart: The Final Flight</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Ruby in Paradise</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Ruby in Paradise</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Ruby in Paradise. <em>Sight and Sound</em>, <em>4</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

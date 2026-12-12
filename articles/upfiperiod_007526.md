@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Paradise road."
-title_html: "Reviews - Paradise road."
+title: "Reviews. Paradise road."
+title_html: "Reviews. Paradise road."
 permalink: "/articles/upfiperiod_007526.html"
 objectid: "upfiperiod_007526"
 article_identifier: "UPFI-TCC-PER-00115.028"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 28
 issue_total: 88
-nearby: [{"id": "upfiperiod_007523", "title": "Reviews - Maximum risk.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007524", "title": "Reviews - The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews - One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007526", "title": "Reviews - Paradise road.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_007527", "title": "Reviews - Picture perfect.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_007528", "title": "Reviews - Regeneration.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007529", "title": "Reviews - Seven years in Tibet.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007525", "title": "Reviews - One night stand."}
-next: {"id": "upfiperiod_007527", "title": "Reviews - Picture perfect."}
-citations: {"chicago": "Nick Kimberley, “Reviews - Paradise road,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 50–51.", "mla": "Kimberley, Nick. “Reviews - Paradise road.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 50–51.", "apa": "Kimberley, N. (1997, Dec). Reviews - Paradise road. <em>Sight and Sound</em>, <em>7</em>(12), 50–51."}
+nearby: [{"id": "upfiperiod_007523", "title": "Reviews. Maximum risk.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007524", "title": "Reviews. The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews. One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007526", "title": "Reviews. Paradise road.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_007527", "title": "Reviews. Picture perfect.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_007528", "title": "Reviews. Regeneration.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007529", "title": "Reviews. Seven years in Tibet.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007525", "title": "Reviews. One night stand."}
+next: {"id": "upfiperiod_007527", "title": "Reviews. Picture perfect."}
+citations: {"chicago": "Nick Kimberley, “Reviews. Paradise road,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 50–51.", "mla": "Kimberley, Nick. “Reviews. Paradise road.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, pp. 50–51.", "apa": "Kimberley, N. (1997, Dec). Reviews. Paradise road. <em>Sight and Sound</em>, <em>7</em>(12), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

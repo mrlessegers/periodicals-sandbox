@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Mummy Lives."
-title_html: "Video - <em>The Mummy Lives</em>."
+title: "Video. The Mummy Lives."
+title_html: "Video. <em>The Mummy Lives</em>."
 permalink: "/articles/upfiperiod_004643.html"
 objectid: "upfiperiod_004643"
 article_identifier: "UPFI-TCC-PER-00089.072"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 72
 issue_total: 112
-nearby: [{"id": "upfiperiod_004640", "title": "Video - <em>Irresistible Force</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004641", "title": "Video - <em>Linda</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004642", "title": "Private View - Chinese poetry in motion. ", "pages": "", "here": false}, {"id": "upfiperiod_004643", "title": "Video - <em>The Mummy Lives</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004644", "title": "Video - <em>Praying With Anger</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004645", "title": "Video - <em>Pure Country</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004646", "title": "Video - <em>Tobe Hooper's Night Terrors</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004642", "title": "Private View - Chinese poetry in motion. "}
-next: {"id": "upfiperiod_004644", "title": "Video - <em>Praying With Anger</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Mummy Lives</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Mummy Lives</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - The Mummy Lives. <em>Sight and Sound</em>, <em>4</em>(7), 61."}
+nearby: [{"id": "upfiperiod_004640", "title": "Video. <em>Irresistible Force</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004641", "title": "Video. <em>Linda</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004642", "title": "Private View. Chinese poetry in motion.", "pages": "", "here": false}, {"id": "upfiperiod_004643", "title": "Video. <em>The Mummy Lives</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004644", "title": "Video. <em>Praying With Anger</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004645", "title": "Video. <em>Pure Country</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004646", "title": "Video. <em>Tobe Hooper's Night Terrors</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004642", "title": "Private View. Chinese poetry in motion."}
+next: {"id": "upfiperiod_004644", "title": "Video. <em>Praying With Anger</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Mummy Lives</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Mummy Lives</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. The Mummy Lives. <em>Sight and Sound</em>, <em>4</em>(7), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

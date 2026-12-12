@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - If these walls could talk."
-title_html: "Video - If these walls could talk."
+title: "Video. If these walls could talk."
+title_html: "Video. If these walls could talk."
 permalink: "/articles/upfiperiod_007571.html"
 objectid: "upfiperiod_007571"
 article_identifier: "UPFI-TCC-PER-00115.073"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 73
 issue_total: 88
-nearby: [{"id": "upfiperiod_007568", "title": "Video - Fly away home.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007569", "title": "Video - Hamlet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007570", "title": "Video - Hexed/all shook up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007571", "title": "Video - If these walls could talk.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007572", "title": "Video - In love and war.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007573", "title": "Video - Lost command.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007574", "title": "Video - Merrill's marauders.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007570", "title": "Video - Hexed/all shook up."}
-next: {"id": "upfiperiod_007572", "title": "Video - In love and war."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - If these walls could talk,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - If these walls could talk.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - If these walls could talk. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
+nearby: [{"id": "upfiperiod_007568", "title": "Video. Fly away home.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007569", "title": "Video. Hamlet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007570", "title": "Video. Hexed/all shook up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007571", "title": "Video. If these walls could talk.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007572", "title": "Video. In love and war.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007573", "title": "Video. Lost command.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007574", "title": "Video. Merrill's marauders.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007570", "title": "Video. Hexed/all shook up."}
+next: {"id": "upfiperiod_007572", "title": "Video. In love and war."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. If these walls could talk,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. If these walls could talk.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. If these walls could talk. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

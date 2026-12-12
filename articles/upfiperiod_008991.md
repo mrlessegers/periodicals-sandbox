@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Me before you."
-title_html: "Reviews - Me before you."
+title: "Reviews. Me before you."
+title_html: "Reviews. Me before you."
 permalink: "/articles/upfiperiod_008991.html"
 objectid: "upfiperiod_008991"
 article_identifier: "UPFI-TCC-PER-00129.059"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 59
 issue_total: 95
-nearby: [{"id": "upfiperiod_008988", "title": "Reviews - Keanu.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008989", "title": "Reviews - K-Shop.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008990", "title": "Reviews - The mafia kills only in summer.", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008991", "title": "Reviews - Me before you.", "pages": "p. 83 (1 p)", "here": true}, {"id": "upfiperiod_008992", "title": "Reviews - The meddler.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008993", "title": "Reviews - Men & Chicken.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_008994", "title": "Reviews - Ming of harlem twenty one storeys in the air.", "pages": "p. 85 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008990", "title": "Reviews - The mafia kills only in summer."}
-next: {"id": "upfiperiod_008992", "title": "Reviews - The meddler."}
-citations: {"chicago": "Kate Stables, “Reviews - Me before you,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 83.", "mla": "Stables, Kate. “Reviews - Me before you.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 83.", "apa": "Stables, K. (2016, Aug). Reviews - Me before you. <em>Sight and Sound</em>, <em>26</em>(8), 83."}
+nearby: [{"id": "upfiperiod_008988", "title": "Reviews. Keanu.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008989", "title": "Reviews. K-Shop.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008990", "title": "Reviews. The mafia kills only in summer.", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008991", "title": "Reviews. Me before you.", "pages": "p. 83 (1 p)", "here": true}, {"id": "upfiperiod_008992", "title": "Reviews. The meddler.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008993", "title": "Reviews. Men & Chicken.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_008994", "title": "Reviews. Ming of harlem twenty one storeys in the air.", "pages": "p. 85 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008990", "title": "Reviews. The mafia kills only in summer."}
+next: {"id": "upfiperiod_008992", "title": "Reviews. The meddler."}
+citations: {"chicago": "Kate Stables, “Reviews. Me before you,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 83.", "mla": "Stables, Kate. “Reviews. Me before you.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 83.", "apa": "Stables, K. (2016, Aug). Reviews. Me before you. <em>Sight and Sound</em>, <em>26</em>(8), 83."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

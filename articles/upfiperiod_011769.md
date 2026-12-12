@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdisc/DVD - Irma vep."
-title_html: "Laserdisc/DVD - Irma vep."
+title: "Laserdisc/DVD. Irma vep."
+title_html: "Laserdisc/DVD. Irma vep."
 permalink: "/articles/upfiperiod_011769.html"
 objectid: "upfiperiod_011769"
 article_identifier: "UPFI-TCC-PER-00163.028"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 28
 issue_total: 40
-nearby: [{"id": "upfiperiod_011766", "title": "Laserdisc/DVD - Flubber.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011767", "title": "Laserdisc/DVD - Full alert.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_011768", "title": "Laserdisc/DVD - Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror.", "pages": "pp. 60-63 (4 p)", "here": false}, {"id": "upfiperiod_011769", "title": "Laserdisc/DVD - Irma vep.", "pages": "pp. 63-65 (3 p)", "here": true}, {"id": "upfiperiod_011770", "title": "Laserdisc/DVD - It's alive/ it lives again.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011771", "title": "Laserdisc/DVD - L.A. confidential.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011772", "title": "Laserdisc/DVD - Onibaba.", "pages": "pp. 68-69 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011768", "title": "Laserdisc/DVD - Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror."}
-next: {"id": "upfiperiod_011770", "title": "Laserdisc/DVD - It's alive/ it lives again."}
-citations: {"chicago": "Tim Lucas, “Laserdisc/DVD - Irma vep,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 63–65.", "mla": "Lucas, Tim. “Laserdisc/DVD - Irma vep.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 63–65.", "apa": "Lucas, T. (1998, July-Aug). Laserdisc/DVD - Irma vep. <em>Video Watchdog</em>, <em>1</em>(46), 63–65."}
+nearby: [{"id": "upfiperiod_011766", "title": "Laserdisc/DVD. Flubber.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011767", "title": "Laserdisc/DVD. Full alert.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_011768", "title": "Laserdisc/DVD. Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror.", "pages": "pp. 60-63 (4 p)", "here": false}, {"id": "upfiperiod_011769", "title": "Laserdisc/DVD. Irma vep.", "pages": "pp. 63-65 (3 p)", "here": true}, {"id": "upfiperiod_011770", "title": "Laserdisc/DVD. It's alive/ it lives again.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011771", "title": "Laserdisc/DVD. L.A. confidential.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011772", "title": "Laserdisc/DVD. Onibaba.", "pages": "pp. 68-69 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011768", "title": "Laserdisc/DVD. Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror."}
+next: {"id": "upfiperiod_011770", "title": "Laserdisc/DVD. It's alive/ it lives again."}
+citations: {"chicago": "Tim Lucas, “Laserdisc/DVD. Irma vep,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 63–65.", "mla": "Lucas, Tim. “Laserdisc/DVD. Irma vep.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 63–65.", "apa": "Lucas, T. (1998, July-Aug). Laserdisc/DVD. Irma vep. <em>Video Watchdog</em>, <em>1</em>(46), 63–65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

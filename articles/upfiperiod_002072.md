@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Rotterdam."
-title_html: "Festivals - Rotterdam."
+title: "Festivals. Rotterdam."
+title_html: "Festivals. Rotterdam."
 permalink: "/articles/upfiperiod_002072.html"
 objectid: "upfiperiod_002072"
 article_identifier: "UPFI-TCC-PER-00049.026"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 26
 issue_total: 30
-nearby: [{"id": "upfiperiod_002069", "title": "Festivals - Hong Kong.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002070", "title": "Festivals - Istanbul.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002071", "title": "Festivals - MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals - Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_002073", "title": "Festivals - Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002074", "title": "Festivals - Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002071", "title": "Festivals - MIFF."}
-next: {"id": "upfiperiod_002073", "title": "Festivals - Singapore."}
-citations: {"chicago": "Mehmet Basutcu, “Festivals - Rotterdam,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 60–61.", "mla": "Basutcu, Mehmet. “Festivals - Rotterdam.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 60–61.", "apa": "Basutcu, M. (1998). Festivals - Rotterdam. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 60–61."}
+nearby: [{"id": "upfiperiod_002069", "title": "Festivals. Hong Kong.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002070", "title": "Festivals. Istanbul.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002071", "title": "Festivals. MIFF.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002072", "title": "Festivals. Rotterdam.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_002073", "title": "Festivals. Singapore.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002074", "title": "Festivals. Trivandrum.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002075", "title": "Awards.", "pages": "pp. 64-65 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002071", "title": "Festivals. MIFF."}
+next: {"id": "upfiperiod_002073", "title": "Festivals. Singapore."}
+citations: {"chicago": "Mehmet Basutcu, “Festivals. Rotterdam,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 60–61.", "mla": "Basutcu, Mehmet. “Festivals. Rotterdam.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 60–61.", "apa": "Basutcu, M. (1998). Festivals. Rotterdam. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

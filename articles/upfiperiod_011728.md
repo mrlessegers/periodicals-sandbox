@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdiscs - Master of the world."
-title_html: "Laserdiscs - Master of the world."
+title: "Laserdiscs. Master of the world."
+title_html: "Laserdiscs. Master of the world."
 permalink: "/articles/upfiperiod_011728.html"
 objectid: "upfiperiod_011728"
 article_identifier: "UPFI-TCC-PER-00162.038"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 38
 issue_total: 51
-nearby: [{"id": "upfiperiod_011725", "title": "Laserdiscs - Journey to the far side of the sun.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011726", "title": "Laserdiscs - The killers/criss cross; the underneath; brute force; the naked city.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011727", "title": "Laserdiscs - Maniac.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_011728", "title": "Laserdiscs - Master of the world.", "pages": "pp. 65-66 (2 p)", "here": true}, {"id": "upfiperiod_011729", "title": "Laserdiscs - Phantasm.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011730", "title": "Laserdiscs - The premature burial/tales of terror.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011731", "title": "Laserdiscs - Pulp fiction.", "pages": "pp. 69-70 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011727", "title": "Laserdiscs - Maniac."}
-next: {"id": "upfiperiod_011729", "title": "Laserdiscs - Phantasm."}
-citations: {"chicago": "Tim Lucas, “Laserdiscs - Master of the world,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 65–66.", "mla": "Lucas, Tim. “Laserdiscs - Master of the world.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 65–66.", "apa": "Lucas, T. (1996, Mar-Apr). Laserdiscs - Master of the world. <em>Video Watchdog</em>, <em>1</em>(32), 65–66."}
+nearby: [{"id": "upfiperiod_011725", "title": "Laserdiscs. Journey to the far side of the sun.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011726", "title": "Laserdiscs. The killers/criss cross; the underneath; brute force; the naked city.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011727", "title": "Laserdiscs. Maniac.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_011728", "title": "Laserdiscs. Master of the world.", "pages": "pp. 65-66 (2 p)", "here": true}, {"id": "upfiperiod_011729", "title": "Laserdiscs. Phantasm.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011730", "title": "Laserdiscs. The premature burial/tales of terror.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011731", "title": "Laserdiscs. Pulp fiction.", "pages": "pp. 69-70 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011727", "title": "Laserdiscs. Maniac."}
+next: {"id": "upfiperiod_011729", "title": "Laserdiscs. Phantasm."}
+citations: {"chicago": "Tim Lucas, “Laserdiscs. Master of the world,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 65–66.", "mla": "Lucas, Tim. “Laserdiscs. Master of the world.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 65–66.", "apa": "Lucas, T. (1996, Mar-Apr). Laserdiscs. Master of the world. <em>Video Watchdog</em>, <em>1</em>(32), 65–66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

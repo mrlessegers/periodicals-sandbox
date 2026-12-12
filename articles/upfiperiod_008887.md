@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Embrace of the serpent."
-title_html: "Reviews - Embrace of the serpent."
+title: "Reviews. Embrace of the serpent."
+title_html: "Reviews. Embrace of the serpent."
 permalink: "/articles/upfiperiod_008887.html"
 objectid: "upfiperiod_008887"
 article_identifier: "UPFI-TCC-PER-00128.047"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 47
 issue_total: 91
-nearby: [{"id": "upfiperiod_008884", "title": "Reviews - Crazy about Tiffany's.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008885", "title": "Reviews - The darkness.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_008886", "title": "Reviews - Elvis & Nixon.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_008887", "title": "Reviews - Embrace of the serpent.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_008888", "title": "Reviews - Holding the man.", "pages": "pp. 76 & 78 (2 p)", "here": false}, {"id": "upfiperiod_008889", "title": "Reviews - A hologram for the king.", "pages": "pp. 76-77 (2 p0", "here": false}, {"id": "upfiperiod_008890", "title": "Reviews - The keeping room.", "pages": "p. 78 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008886", "title": "Reviews - Elvis & Nixon."}
-next: {"id": "upfiperiod_008888", "title": "Reviews - Holding the man."}
-citations: {"chicago": "Demetrios Matheou, “Reviews - Embrace of the serpent,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 75.", "mla": "Matheou, Demetrios. “Reviews - Embrace of the serpent.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 75.", "apa": "Matheou, D. (2016, July). Reviews - Embrace of the serpent. <em>Sight and Sound</em>, <em>26</em>(7), 75."}
+nearby: [{"id": "upfiperiod_008884", "title": "Reviews. Crazy about Tiffany's.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008885", "title": "Reviews. The darkness.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_008886", "title": "Reviews. Elvis & Nixon.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_008887", "title": "Reviews. Embrace of the serpent.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_008888", "title": "Reviews. Holding the man.", "pages": "pp. 76 & 78 (2 p)", "here": false}, {"id": "upfiperiod_008889", "title": "Reviews. A hologram for the king.", "pages": "pp. 76-77 (2 p0", "here": false}, {"id": "upfiperiod_008890", "title": "Reviews. The keeping room.", "pages": "p. 78 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008886", "title": "Reviews. Elvis & Nixon."}
+next: {"id": "upfiperiod_008888", "title": "Reviews. Holding the man."}
+citations: {"chicago": "Demetrios Matheou, “Reviews. Embrace of the serpent,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 75.", "mla": "Matheou, Demetrios. “Reviews. Embrace of the serpent.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 75.", "apa": "Matheou, D. (2016, July). Reviews. Embrace of the serpent. <em>Sight and Sound</em>, <em>26</em>(7), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

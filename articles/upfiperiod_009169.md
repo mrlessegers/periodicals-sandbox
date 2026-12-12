@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The apartment."
-title_html: "Reviews - The apartment."
+title: "Reviews. The apartment."
+title_html: "Reviews. The apartment."
 permalink: "/articles/upfiperiod_009169.html"
 objectid: "upfiperiod_009169"
 article_identifier: "UPFI-TCC-PER-00131.051"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 51
 issue_total: 72
-nearby: [{"id": "upfiperiod_009166", "title": "Reviews - Walk with me.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009167", "title": "Reviews - Youth.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009168", "title": "Reviews - Where the genre ends: four film noir classics.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_009169", "title": "Reviews - The apartment.", "pages": "p. 81 (1 p)", "here": true}, {"id": "upfiperiod_009170", "title": "Reviews - The champion: a story of America's first film town.", "pages": "pp. 81-82 (2 p)", "here": false}, {"id": "upfiperiod_009171", "title": "Reviews - Guns at Batasi.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_009172", "title": "Reviews - Hammer volume onw: fear warning!.", "pages": "p. 82 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009168", "title": "Reviews - Where the genre ends: four film noir classics."}
-next: {"id": "upfiperiod_009170", "title": "Reviews - The champion: a story of America's first film town."}
-citations: {"chicago": "Pamela Hutchinson, “Reviews - The apartment,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 81.", "mla": "Hutchinson, Pamela. “Reviews - The apartment.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 81.", "apa": "Hutchinson, P. (2018, Feb). Reviews - The apartment. <em>Sight and Sound</em>, <em>28</em>(2), 81."}
+nearby: [{"id": "upfiperiod_009166", "title": "Reviews. Walk with me.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009167", "title": "Reviews. Youth.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009168", "title": "Reviews. Where the genre ends: four film noir classics.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_009169", "title": "Reviews. The apartment.", "pages": "p. 81 (1 p)", "here": true}, {"id": "upfiperiod_009170", "title": "Reviews. The champion: a story of America's first film town.", "pages": "pp. 81-82 (2 p)", "here": false}, {"id": "upfiperiod_009171", "title": "Reviews. Guns at Batasi.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_009172", "title": "Reviews. Hammer volume onw: fear warning!.", "pages": "p. 82 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009168", "title": "Reviews. Where the genre ends: four film noir classics."}
+next: {"id": "upfiperiod_009170", "title": "Reviews. The champion: a story of America's first film town."}
+citations: {"chicago": "Pamela Hutchinson, “Reviews. The apartment,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 81.", "mla": "Hutchinson, Pamela. “Reviews. The apartment.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 81.", "apa": "Hutchinson, P. (2018, Feb). Reviews. The apartment. <em>Sight and Sound</em>, <em>28</em>(2), 81."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

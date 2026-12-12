@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Stories we tell."
-title_html: "Editorial - Stories we tell."
+title: "Editorial. Stories we tell."
+title_html: "Editorial. Stories we tell."
 permalink: "/articles/upfiperiod_008841.html"
 objectid: "upfiperiod_008841"
 article_identifier: "UPFI-TCC-PER-00128.001"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 1
 issue_total: 91
-nearby: [{"id": "upfiperiod_008841", "title": "Editorial - Stories we tell.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008842", "title": "Rushes - Great expectations.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008843", "title": "Rushes - Edinburgh film festival.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008844", "title": "Rushes - Alan Clarke.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008841", "title": "Editorial. Stories we tell.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008842", "title": "Rushes. Great expectations.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008843", "title": "Rushes. Edinburgh film festival.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008844", "title": "Rushes. Alan Clarke.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_008842", "title": "Rushes - Great expectations."}
-citations: {"chicago": "Nick James, “Editorial - Stories we tell,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 5.", "mla": "James, Nick. “Editorial - Stories we tell.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 5.", "apa": "James, N. (2016, July). Editorial - Stories we tell. <em>Sight and Sound</em>, <em>26</em>(7), 5."}
+next: {"id": "upfiperiod_008842", "title": "Rushes. Great expectations."}
+citations: {"chicago": "Nick James, “Editorial. Stories we tell,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 5.", "mla": "James, Nick. “Editorial. Stories we tell.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 5.", "apa": "James, N. (2016, July). Editorial. Stories we tell. <em>Sight and Sound</em>, <em>26</em>(7), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fist of Honor."
-title_html: "Video - <em>Fist of Honor</em>."
+title: "Video. Fist of Honor."
+title_html: "Video. <em>Fist of Honor</em>."
 permalink: "/articles/upfiperiod_004746.html"
 objectid: "upfiperiod_004746"
 article_identifier: "UPFI-TCC-PER-00090.062"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 62
 issue_total: 112
-nearby: [{"id": "upfiperiod_004743", "title": "Video - <em>Class of 1999 II: The Substitute</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004744", "title": "Video - <em>The Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004745", "title": "Video - <em>The Custodians</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004746", "title": "Video - <em>Fist of Honor</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004747", "title": "Video - <em>Forced to Kill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004748", "title": "Video - <em>Indecent Behaviour</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004749", "title": "Video - <em>Knights</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004745", "title": "Video - <em>The Custodians</em>."}
-next: {"id": "upfiperiod_004747", "title": "Video - <em>Forced to Kill</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Fist of Honor</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Fist of Honor</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Fist of Honor. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
+nearby: [{"id": "upfiperiod_004743", "title": "Video. <em>Class of 1999 II: The Substitute</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004744", "title": "Video. <em>The Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004745", "title": "Video. <em>The Custodians</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004746", "title": "Video. <em>Fist of Honor</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004747", "title": "Video. <em>Forced to Kill</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004748", "title": "Video. <em>Indecent Behaviour</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004749", "title": "Video. <em>Knights</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004745", "title": "Video. <em>The Custodians</em>."}
+next: {"id": "upfiperiod_004747", "title": "Video. <em>Forced to Kill</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Fist of Honor</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Fist of Honor</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Fist of Honor. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

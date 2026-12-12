@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Creeping Flesh."
-title_html: "Video - <em>The Creeping Flesh</em>."
+title: "Video. The Creeping Flesh."
+title_html: "Video. <em>The Creeping Flesh</em>."
 permalink: "/articles/upfiperiod_006098.html"
 objectid: "upfiperiod_006098"
 article_identifier: "UPFI-TCC-PER-00102.065"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 65
 issue_total: 91
-nearby: [{"id": "upfiperiod_006095", "title": "Video - <em>Clash of the Titans</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006096", "title": "Video - <em>Clear and Present Danger</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006097", "title": "Video - <em>Corrina, Corrina</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006098", "title": "Video - <em>The Creeping Flesh</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006099", "title": "Video - <em>D'Artagnan's Daughter (La Fille d'Artagnan)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006100", "title": "Video - <em>Dear Mr. Prohack</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006101", "title": "Video - <em>Dr. Jekyll & Sister Hyde</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006097", "title": "Video - <em>Corrina, Corrina</em>."}
-next: {"id": "upfiperiod_006099", "title": "Video - <em>D'Artagnan's Daughter (La Fille d'Artagnan)</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Creeping Flesh</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Creeping Flesh</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - The Creeping Flesh. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
+nearby: [{"id": "upfiperiod_006095", "title": "Video. <em>Clash of the Titans</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006096", "title": "Video. <em>Clear and Present Danger</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006097", "title": "Video. <em>Corrina, Corrina</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006098", "title": "Video. <em>The Creeping Flesh</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006099", "title": "Video. <em>D'Artagnan's Daughter (La Fille d'Artagnan)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006100", "title": "Video. <em>Dear Mr. Prohack</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006101", "title": "Video. <em>Dr. Jekyll & Sister Hyde</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006097", "title": "Video. <em>Corrina, Corrina</em>."}
+next: {"id": "upfiperiod_006099", "title": "Video. <em>D'Artagnan's Daughter (La Fille d'Artagnan)</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Creeping Flesh</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Creeping Flesh</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. The Creeping Flesh. <em>Sight and Sound</em>, <em>5</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

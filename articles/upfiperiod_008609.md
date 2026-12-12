@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Fistful of dollars."
-title_html: "Reviews - Fistful of dollars."
+title: "Reviews. Fistful of dollars."
+title_html: "Reviews. Fistful of dollars."
 permalink: "/articles/upfiperiod_008609.html"
 objectid: "upfiperiod_008609"
 article_identifier: "UPFI-TCC-PER-00125.061"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 61
 issue_total: 91
-nearby: [{"id": "upfiperiod_008606", "title": "Reviews - xXx2 the next level.", "pages": "pp. 80 (1 p)", "here": false}, {"id": "upfiperiod_008607", "title": "Reviews - The Amityville horror.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008608", "title": "Reviews - Double indemnity.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008609", "title": "Reviews - Fistful of dollars.", "pages": "p. 82 (1 p)", "here": true}, {"id": "upfiperiod_008610", "title": "Reviews - A fistful dynamite!", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008611", "title": "Reviews - Do the right thing.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008612", "title": "Reviews - For a few dollars more.", "pages": "p. 83 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008608", "title": "Reviews - Double indemnity."}
-next: {"id": "upfiperiod_008610", "title": "Reviews - A fistful dynamite!"}
-citations: {"chicago": "Matthew Leyland, “Reviews - Fistful of dollars,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 82.", "mla": "Leyland, Matthew. “Reviews - Fistful of dollars.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 82.", "apa": "Leyland, M. (2005, June). Reviews - Fistful of dollars. <em>Sight and Sound</em>, <em>15</em>(6), 82."}
+nearby: [{"id": "upfiperiod_008606", "title": "Reviews. xXx2 the next level.", "pages": "pp. 80 (1 p)", "here": false}, {"id": "upfiperiod_008607", "title": "Reviews. The Amityville horror.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008608", "title": "Reviews. Double indemnity.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008609", "title": "Reviews. Fistful of dollars.", "pages": "p. 82 (1 p)", "here": true}, {"id": "upfiperiod_008610", "title": "Reviews. A fistful dynamite!", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008611", "title": "Reviews. Do the right thing.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008612", "title": "Reviews. For a few dollars more.", "pages": "p. 83 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008608", "title": "Reviews. Double indemnity."}
+next: {"id": "upfiperiod_008610", "title": "Reviews. A fistful dynamite!"}
+citations: {"chicago": "Matthew Leyland, “Reviews. Fistful of dollars,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 82.", "mla": "Leyland, Matthew. “Reviews. Fistful of dollars.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 82.", "apa": "Leyland, M. (2005, June). Reviews. Fistful of dollars. <em>Sight and Sound</em>, <em>15</em>(6), 82."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

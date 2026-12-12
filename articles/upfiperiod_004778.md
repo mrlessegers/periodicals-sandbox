@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Old Maid/Dangerous."
-title_html: "Video - <em>The Old Maid/Dangerous</em>."
+title: "Video. The Old Maid/Dangerous."
+title_html: "Video. <em>The Old Maid/Dangerous</em>."
 permalink: "/articles/upfiperiod_004778.html"
 objectid: "upfiperiod_004778"
 article_identifier: "UPFI-TCC-PER-00090.094"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 94
 issue_total: 112
-nearby: [{"id": "upfiperiod_004775", "title": "Video - <em>Life on a String (Bian Zou Bian Chang)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004776", "title": "Video - <em>Mr. Klein</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004777", "title": "Video - <em>MGM 70th Anniversary Collection: Keeper of the Flame/Woman of the Year</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004778", "title": "Video - <em>The Old Maid/Dangerous</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004779", "title": "Video - <em>The Petrified Forest/Marked Woman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004780", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004781", "title": "Video - <em>The Hucksters/San Francisco</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004777", "title": "Video - <em>MGM 70th Anniversary Collection: Keeper of the Flame/Woman of the Year</em>."}
-next: {"id": "upfiperiod_004779", "title": "Video - <em>The Petrified Forest/Marked Woman</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Old Maid/Dangerous</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Old Maid/Dangerous</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - The Old Maid/Dangerous. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
+nearby: [{"id": "upfiperiod_004775", "title": "Video. <em>Life on a String (Bian Zou Bian Chang)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004776", "title": "Video. <em>Mr. Klein</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004777", "title": "Video. <em>MGM 70th Anniversary Collection: Keeper of the Flame/Woman of the Year</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004778", "title": "Video. <em>The Old Maid/Dangerous</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004779", "title": "Video. <em>The Petrified Forest/Marked Woman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004780", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004781", "title": "Video. <em>The Hucksters/San Francisco</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004777", "title": "Video. <em>MGM 70th Anniversary Collection: Keeper of the Flame/Woman of the Year</em>."}
+next: {"id": "upfiperiod_004779", "title": "Video. <em>The Petrified Forest/Marked Woman</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Old Maid/Dangerous</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Old Maid/Dangerous</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. The Old Maid/Dangerous. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

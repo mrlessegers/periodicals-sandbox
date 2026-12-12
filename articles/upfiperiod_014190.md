@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books in Review - The Dream That Kicks."
-title_html: "Books in Review - <em>The Dream That Kicks</em>."
+title: "Books in Review. The Dream That Kicks."
+title_html: "Books in Review. <em>The Dream That Kicks</em>."
 permalink: "/articles/upfiperiod_014190.html"
 objectid: "upfiperiod_014190"
 article_identifier: "UPFI-TCC-PER-00317.022"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 22
 issue_total: 24
-nearby: [{"id": "upfiperiod_014187", "title": "Gentleman, Activist and Scholar: W.E.B. Du Bois - A Biography in Four Voices", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_014188", "title": "New Products", "pages": "pp. 91-98 (8 p)", "here": false}, {"id": "upfiperiod_014189", "title": "Books in Review - <em>Max Ophuls in the Hollywood Studios</em>.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_014190", "title": "Books in Review - <em>The Dream That Kicks</em>.", "pages": "p. 101 (1 p)", "here": true}, {"id": "upfiperiod_014191", "title": "Books in Review - <em>Hammer, House of Horror</em>.", "pages": "pp. 101-102 (2 p)", "here": false}, {"id": "upfiperiod_014192", "title": "Books in Review - <em>Music from the House of Hammer</em>.", "pages": "pp. 101-102 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014189", "title": "Books in Review - <em>Max Ophuls in the Hollywood Studios</em>."}
-next: {"id": "upfiperiod_014191", "title": "Books in Review - <em>Hammer, House of Horror</em>."}
-citations: {"chicago": "George Turner, “Books in Review - <em>The Dream That Kicks</em>,” <em>American Cinematographer</em> 78, no. 1 (Jan 1997): 101.", "mla": "Turner, George. “Books in Review - <em>The Dream That Kicks</em>.” <em>American Cinematographer</em>, vol. 78, no. 1, Jan 1997, p. 101.", "apa": "Turner, G. (1997, Jan). Books in Review - The Dream That Kicks. <em>American Cinematographer</em>, <em>78</em>(1), 101."}
+nearby: [{"id": "upfiperiod_014187", "title": "Gentleman, Activist and Scholar: W.E.B. Du Bois - A Biography in Four Voices", "pages": "pp. 24-26 (3 p)", "here": false}, {"id": "upfiperiod_014188", "title": "New Products", "pages": "pp. 91-98 (8 p)", "here": false}, {"id": "upfiperiod_014189", "title": "Books in Review. <em>Max Ophuls in the Hollywood Studios</em>.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_014190", "title": "Books in Review. <em>The Dream That Kicks</em>.", "pages": "p. 101 (1 p)", "here": true}, {"id": "upfiperiod_014191", "title": "Books in Review. <em>Hammer, House of Horror</em>.", "pages": "pp. 101-102 (2 p)", "here": false}, {"id": "upfiperiod_014192", "title": "Books in Review. <em>Music from the House of Hammer</em>.", "pages": "pp. 101-102 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014189", "title": "Books in Review. <em>Max Ophuls in the Hollywood Studios</em>."}
+next: {"id": "upfiperiod_014191", "title": "Books in Review. <em>Hammer, House of Horror</em>."}
+citations: {"chicago": "George Turner, “Books in Review. <em>The Dream That Kicks</em>,” <em>American Cinematographer</em> 78, no. 1 (Jan 1997): 101.", "mla": "Turner, George. “Books in Review. <em>The Dream That Kicks</em>.” <em>American Cinematographer</em>, vol. 78, no. 1, Jan 1997, p. 101.", "apa": "Turner, G. (1997, Jan). Books in Review. The Dream That Kicks. <em>American Cinematographer</em>, <em>78</em>(1), 101."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

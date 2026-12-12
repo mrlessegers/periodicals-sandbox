@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - San Ge Xian Tian (Three Summers)."
-title_html: "On Screen - <em>San Ge Xian Tian (Three Summers)</em>."
+title: "On Screen. San Ge Xian Tian (Three Summers)."
+title_html: "On Screen. <em>San Ge Xian Tian (Three Summers)</em>."
 permalink: "/articles/upfiperiod_001726.html"
 objectid: "upfiperiod_001726"
 article_identifier: "UPFI-TCC-PER-00039.009"
@@ -26,10 +26,10 @@ issue_year: "1993-1994"
 link_external: ""
 position: 9
 issue_total: 28
-nearby: [{"id": "upfiperiod_001723", "title": "An Exile's Passage: An Interview with Erden Kiral.", "pages": "pp. 25-28 (4 p)", "here": false}, {"id": "upfiperiod_001724", "title": "On Screen - <em>Little Buddha</em>.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_001725", "title": "On Screen - <em>Tsuki Wa Dochi Ni Deteiru (All Under the Moon)</em>.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_001726", "title": "On Screen - <em>San Ge Xian Tian (Three Summers)</em>.", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_001727", "title": "On Screen - <em>Hifaza (In Custody)</em>.", "pages": "pp. 33-34 (2 p)", "here": false}, {"id": "upfiperiod_001728", "title": "On Screen - <em>Bhaji on the Beach</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_001729", "title": "On Screen - <em>Cheot Sarang (First Love)</em>.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001725", "title": "On Screen - <em>Tsuki Wa Dochi Ni Deteiru (All Under the Moon)</em>."}
-next: {"id": "upfiperiod_001727", "title": "On Screen - <em>Hifaza (In Custody)</em>."}
-citations: {"chicago": "Stepher Teo, “On Screen - <em>San Ge Xian Tian (Three Summers)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 32–33.", "mla": "Teo, Stepher. “On Screen - <em>San Ge Xian Tian (Three Summers)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 32–33.", "apa": "Teo, S. (1993-1994, Winter). On Screen - San Ge Xian Tian (Three Summers). <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 32–33."}
+nearby: [{"id": "upfiperiod_001723", "title": "An Exile's Passage: An Interview with Erden Kiral.", "pages": "pp. 25-28 (4 p)", "here": false}, {"id": "upfiperiod_001724", "title": "On Screen. <em>Little Buddha</em>.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_001725", "title": "On Screen. <em>Tsuki Wa Dochi Ni Deteiru (All Under the Moon)</em>.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_001726", "title": "On Screen. <em>San Ge Xian Tian (Three Summers)</em>.", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_001727", "title": "On Screen. <em>Hifaza (In Custody)</em>.", "pages": "pp. 33-34 (2 p)", "here": false}, {"id": "upfiperiod_001728", "title": "On Screen. <em>Bhaji on the Beach</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_001729", "title": "On Screen. <em>Cheot Sarang (First Love)</em>.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001725", "title": "On Screen. <em>Tsuki Wa Dochi Ni Deteiru (All Under the Moon)</em>."}
+next: {"id": "upfiperiod_001727", "title": "On Screen. <em>Hifaza (In Custody)</em>."}
+citations: {"chicago": "Stepher Teo, “On Screen. <em>San Ge Xian Tian (Three Summers)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 32–33.", "mla": "Teo, Stepher. “On Screen. <em>San Ge Xian Tian (Three Summers)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 32–33.", "apa": "Teo, S. (1993-1994, Winter). On Screen. San Ge Xian Tian (Three Summers). <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 32–33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

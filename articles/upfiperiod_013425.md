@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 3
 issue_total: 21
-nearby: [{"id": "upfiperiod_013423", "title": "Gorillas in Her Midst", "pages": "pp. 12-17, 74 (7 p)", "here": false}, {"id": "upfiperiod_013424", "title": "Frankenstein", "pages": "pp. 20-24, 75 (6 p)", "here": false}, {"id": "upfiperiod_013425", "title": "Dellamorte Dellamore", "pages": "pp. 26-30 (5 p)", "here": true}, {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops - <em>Lurking Fear</em> (PARAMOUNT).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013427", "title": "The Video Eye of Dr. Cyclops - <em>Body Puzzle</em> (TRIBORO).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013428", "title": "The Video Eye of Dr. Cyclops - <em>The Unearthing</em> (PRISM).", "pages": "pp. 32-33 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013423", "title": "Gorillas in Her Midst", "pages": "pp. 12-17, 74 (7 p)", "here": false}, {"id": "upfiperiod_013424", "title": "Frankenstein", "pages": "pp. 20-24, 75 (6 p)", "here": false}, {"id": "upfiperiod_013425", "title": "Dellamorte Dellamore", "pages": "pp. 26-30 (5 p)", "here": true}, {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops. <em>Lurking Fear</em> (PARAMOUNT).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013427", "title": "The Video Eye of Dr. Cyclops. <em>Body Puzzle</em> (TRIBORO).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013428", "title": "The Video Eye of Dr. Cyclops. <em>The Unearthing</em> (PRISM).", "pages": "pp. 32-33 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_013424", "title": "Frankenstein"}
-next: {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops - <em>Lurking Fear</em> (PARAMOUNT)."}
+next: {"id": "upfiperiod_013426", "title": "The Video Eye of Dr. Cyclops. <em>Lurking Fear</em> (PARAMOUNT)."}
 citations: {"chicago": "Loris Curci, “Dellamorte Dellamore,” <em>Fangoria</em> no. 137 (Oct 1994): 26–30.", "mla": "Curci, Loris. “Dellamorte Dellamore.” <em>Fangoria</em>, no. 137, Oct 1994, pp. 26–30.", "apa": "Curci, L. (1994, Oct). Dellamorte Dellamore. <em>Fangoria</em>(137), 26–30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

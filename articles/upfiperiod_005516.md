@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Zero Patience."
-title_html: "Video - Zero Patience."
+title: "Video. Zero Patience."
+title_html: "Video. Zero Patience."
 permalink: "/articles/upfiperiod_005516.html"
 objectid: "upfiperiod_005516"
 article_identifier: "UPFI-TCC-PER-00097.091"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 91
 issue_total: 96
-nearby: [{"id": "upfiperiod_005513", "title": "Video - Tales of Hoffman.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005514", "title": "Video - Together Alone.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005515", "title": "Video - True Romance.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005516", "title": "Video - Zero Patience.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005517", "title": "Video - Evil Senses.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005518", "title": "Video - Miranda.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005519", "title": "Video - Silent Classics Collection: Ben Hur: A Tale of Christ.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005515", "title": "Video - True Romance."}
-next: {"id": "upfiperiod_005517", "title": "Video - Evil Senses."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Zero Patience,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Zero Patience.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video - Zero Patience. <em>Sight and Sound</em>, <em>5</em>(7), 63."}
+nearby: [{"id": "upfiperiod_005513", "title": "Video. Tales of Hoffman.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005514", "title": "Video. Together Alone.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005515", "title": "Video. True Romance.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005516", "title": "Video. Zero Patience.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005517", "title": "Video. Evil Senses.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005518", "title": "Video. Miranda.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005519", "title": "Video. Silent Classics Collection: Ben Hur: A Tale of Christ.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005515", "title": "Video. True Romance."}
+next: {"id": "upfiperiod_005517", "title": "Video. Evil Senses."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Zero Patience,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Zero Patience.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, July). Video. Zero Patience. <em>Sight and Sound</em>, <em>5</em>(7), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

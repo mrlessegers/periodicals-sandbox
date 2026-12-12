@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Four Rooms."
-title_html: "Books - <em>Four Rooms</em>."
+title: "Books. Four Rooms."
+title_html: "Books. <em>Four Rooms</em>."
 permalink: "/articles/upfiperiod_006287.html"
 objectid: "upfiperiod_006287"
 article_identifier: "UPFI-TCC-PER-00104.058"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 58
 issue_total: 162
-nearby: [{"id": "upfiperiod_006284", "title": "Books - <em>'Light 'Em Up!': A Gaffer Remembers a Lifetime Making Movies</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006285", "title": "Books - <em>A Passage to Ceylon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006286", "title": "Books - <em>The Queen of Camp: Mae West, Sex and Popular Culture</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006287", "title": "Books - <em>Four Rooms</em>.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_006288", "title": "Books - <em>Go Fish</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006289", "title": "Books - <em>Leaving Las Vegas</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006290", "title": "Books - <em>Nixon: An Oliver Stone Film</em>.", "pages": "p. 44 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006286", "title": "Books - <em>The Queen of Camp: Mae West, Sex and Popular Culture</em>."}
-next: {"id": "upfiperiod_006288", "title": "Books - <em>Go Fish</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Four Rooms</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 44.", "mla": "Christie, Ian, et al. “Books - <em>Four Rooms</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 44.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books - Four Rooms. <em>Sight and Sound</em>, <em>6</em>(5), 44."}
+nearby: [{"id": "upfiperiod_006284", "title": "Books. <em>'Light 'Em Up!': A Gaffer Remembers a Lifetime Making Movies</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006285", "title": "Books. <em>A Passage to Ceylon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006286", "title": "Books. <em>The Queen of Camp: Mae West, Sex and Popular Culture</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006287", "title": "Books. <em>Four Rooms</em>.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_006288", "title": "Books. <em>Go Fish</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006289", "title": "Books. <em>Leaving Las Vegas</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006290", "title": "Books. <em>Nixon: An Oliver Stone Film</em>.", "pages": "p. 44 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006286", "title": "Books. <em>The Queen of Camp: Mae West, Sex and Popular Culture</em>."}
+next: {"id": "upfiperiod_006288", "title": "Books. <em>Go Fish</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Four Rooms</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 44.", "mla": "Christie, Ian, et al. “Books. <em>Four Rooms</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 44.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1996, May). Books. Four Rooms. <em>Sight and Sound</em>, <em>6</em>(5), 44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Most Desired Man/Der Bewegte Mann."
-title_html: "Reviews - <em>The Most Desired Man/Der Bewegte Mann</em>."
+title: "Reviews. The Most Desired Man/Der Bewegte Mann."
+title_html: "Reviews. <em>The Most Desired Man/Der Bewegte Mann</em>."
 permalink: "/articles/upfiperiod_006147.html"
 objectid: "upfiperiod_006147"
 article_identifier: "UPFI-TCC-PER-00103.022"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 22
 issue_total: 103
-nearby: [{"id": "upfiperiod_006144", "title": "Reviews - <em>A Judgement in Stone / La Ceremonie</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006145", "title": "Reviews - <em>Jumanji</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_006146", "title": "Reviews - <em>La Madre Muerta</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_006147", "title": "Reviews - <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_006148", "title": "Reviews - <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_006149", "title": "Reviews - <em>Nixon</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006150", "title": "Reviews - <em>The Pebble and the Penguin</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006146", "title": "Reviews - <em>La Madre Muerta</em>."}
-next: {"id": "upfiperiod_006148", "title": "Reviews - <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>."}
-citations: {"chicago": "Chris Darke, “Reviews - <em>The Most Desired Man/Der Bewegte Mann</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 46–47.", "mla": "Darke, Chris. “Reviews - <em>The Most Desired Man/Der Bewegte Mann</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 46–47.", "apa": "Darke, C. (1996, Mar). Reviews - The Most Desired Man/Der Bewegte Mann. <em>Sight and Sound</em>, <em>6</em>(3), 46–47."}
+nearby: [{"id": "upfiperiod_006144", "title": "Reviews. <em>A Judgement in Stone / La Ceremonie</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006145", "title": "Reviews. <em>Jumanji</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_006146", "title": "Reviews. <em>La Madre Muerta</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_006147", "title": "Reviews. <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_006148", "title": "Reviews. <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_006149", "title": "Reviews. <em>Nixon</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006150", "title": "Reviews. <em>The Pebble and the Penguin</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006146", "title": "Reviews. <em>La Madre Muerta</em>."}
+next: {"id": "upfiperiod_006148", "title": "Reviews. <em>The Most Terrible Time In My Life/Waga Jinsei Saiaku No Toki</em>."}
+citations: {"chicago": "Chris Darke, “Reviews. <em>The Most Desired Man/Der Bewegte Mann</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 46–47.", "mla": "Darke, Chris. “Reviews. <em>The Most Desired Man/Der Bewegte Mann</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 46–47.", "apa": "Darke, C. (1996, Mar). Reviews. The Most Desired Man/Der Bewegte Mann. <em>Sight and Sound</em>, <em>6</em>(3), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

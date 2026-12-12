@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Christopher Lee: The Authorised Screen History."
-title_html: "Nightmare Library - <em>Christopher Lee: The Authorised Screen History</em>."
+title: "Nightmare Library. Christopher Lee: The Authorised Screen History."
+title_html: "Nightmare Library. <em>Christopher Lee: The Authorised Screen History</em>."
 permalink: "/articles/upfiperiod_013862.html"
 objectid: "upfiperiod_013862"
 article_identifier: "UPFI-TCC-PER-00276.022"
@@ -26,10 +26,10 @@ issue_year: "2002"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_013859", "title": "Nightmare Library - <em>Once...</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013860", "title": "Nightmare Library - <em>Ordinary Horror</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013861", "title": "Nightmare Library - <em>The Independent Film Experience: Interviews with Directors and Producers</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013862", "title": "Nightmare Library - <em>Christopher Lee: The Authorised Screen History</em>.", "pages": "p. 75 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_013861", "title": "Nightmare Library - <em>The Independent Film Experience: Interviews with Directors and Producers</em>."}
+nearby: [{"id": "upfiperiod_013859", "title": "Nightmare Library. <em>Once...</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013860", "title": "Nightmare Library. <em>Ordinary Horror</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013861", "title": "Nightmare Library. <em>The Independent Film Experience: Interviews with Directors and Producers</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013862", "title": "Nightmare Library. <em>Christopher Lee: The Authorised Screen History</em>.", "pages": "p. 75 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_013861", "title": "Nightmare Library. <em>The Independent Film Experience: Interviews with Directors and Producers</em>."}
 next: null
-citations: {"chicago": "Steve Swires, “Nightmare Library - <em>Christopher Lee: The Authorised Screen History</em>,” <em>Fangoria</em> no. 213 (June 2002): 75.", "mla": "Swires, Steve. “Nightmare Library - <em>Christopher Lee: The Authorised Screen History</em>.” <em>Fangoria</em>, no. 213, June 2002, p. 75.", "apa": "Swires, S. (2002, June). Nightmare Library - Christopher Lee: The Authorised Screen History. <em>Fangoria</em>(213), 75."}
+citations: {"chicago": "Steve Swires, “Nightmare Library. <em>Christopher Lee: The Authorised Screen History</em>,” <em>Fangoria</em> no. 213 (June 2002): 75.", "mla": "Swires, Steve. “Nightmare Library. <em>Christopher Lee: The Authorised Screen History</em>.” <em>Fangoria</em>, no. 213, June 2002, p. 75.", "apa": "Swires, S. (2002, June). Nightmare Library. Christopher Lee: The Authorised Screen History. <em>Fangoria</em>(213), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

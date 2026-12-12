@@ -26,9 +26,9 @@ issue_year: "1997"
 link_external: ""
 position: 5
 issue_total: 56
-nearby: [{"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic - Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic - Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_001033", "title": "Obituaries - William Hickey.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001034", "title": "Obituaries - Gene Francis Warren, Sr.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001035", "title": "<em>Blade</em>.", "pages": "p. 7 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001031", "title": "Hollywood Gothic - Mighty Marvel Studious."}
-next: {"id": "upfiperiod_001033", "title": "Obituaries - William Hickey."}
+nearby: [{"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic. Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic. Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001032", "title": "Hollywood Horrors.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_001033", "title": "Obituaries. William Hickey.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001034", "title": "Obituaries. Gene Francis Warren, Sr.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001035", "title": "<em>Blade</em>.", "pages": "p. 7 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001031", "title": "Hollywood Gothic. Mighty Marvel Studious."}
+next: {"id": "upfiperiod_001033", "title": "Obituaries. William Hickey."}
 citations: {"chicago": "Steve Biodrowski, “Hollywood Horrors,” <em>Cinefantastique</em> 29, no. 6 & 7 (Nov 1997): 6.", "mla": "Biodrowski, Steve. “Hollywood Horrors.” <em>Cinefantastique</em>, vol. 29, no. 6 & 7, Nov 1997, p. 6.", "apa": "Biodrowski, S. (1997, Nov). Hollywood Horrors. <em>Cinefantastique</em>, <em>29</em>(6 & 7), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

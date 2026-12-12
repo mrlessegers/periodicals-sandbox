@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Trigger happy."
-title_html: "Video - Trigger happy."
+title: "Video. Trigger happy."
+title_html: "Video. Trigger happy."
 permalink: "/articles/upfiperiod_007777.html"
 objectid: "upfiperiod_007777"
 article_identifier: "UPFI-TCC-PER-00117.093"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 93
 issue_total: 129
-nearby: [{"id": "upfiperiod_007774", "title": "Video - The near room.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007775", "title": "Video - Preaching to the perverted.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007776", "title": "Video - The spitfire grill.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007777", "title": "Video - Trigger happy.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007778", "title": "Video - Below utopia.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007779", "title": "Video - Bullet.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007780", "title": "Video - Contagious.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007776", "title": "Video - The spitfire grill."}
-next: {"id": "upfiperiod_007778", "title": "Video - Below utopia."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Trigger happy,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Trigger happy.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Trigger happy. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
+nearby: [{"id": "upfiperiod_007774", "title": "Video. The near room.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007775", "title": "Video. Preaching to the perverted.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007776", "title": "Video. The spitfire grill.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007777", "title": "Video. Trigger happy.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007778", "title": "Video. Below utopia.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007779", "title": "Video. Bullet.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007780", "title": "Video. Contagious.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007776", "title": "Video. The spitfire grill."}
+next: {"id": "upfiperiod_007778", "title": "Video. Below utopia."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Trigger happy,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Trigger happy.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Trigger happy. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

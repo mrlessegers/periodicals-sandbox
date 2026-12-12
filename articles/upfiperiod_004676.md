@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Wackiest Ship in the Army."
-title_html: "Video - <em>The Wackiest Ship in the Army</em>."
+title: "Video. The Wackiest Ship in the Army."
+title_html: "Video. <em>The Wackiest Ship in the Army</em>."
 permalink: "/articles/upfiperiod_004676.html"
 objectid: "upfiperiod_004676"
 article_identifier: "UPFI-TCC-PER-00089.105"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 105
 issue_total: 112
-nearby: [{"id": "upfiperiod_004673", "title": "Video - <em>Le Testament d'Orphee ou ne me demandez pas porquoi</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004675", "title": "Video - <em>Turkish Delight</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004676", "title": "Video - <em>The Wackiest Ship in the Army</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004677", "title": "Video - <em>Zazie dans le metro</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004678", "title": "Video - <em>The Barefood Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004679", "title": "Video - <em>God of Gamblers</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004675", "title": "Video - <em>Turkish Delight</em>."}
-next: {"id": "upfiperiod_004677", "title": "Video - <em>Zazie dans le metro</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Wackiest Ship in the Army</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Wackiest Ship in the Army</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - The Wackiest Ship in the Army. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
+nearby: [{"id": "upfiperiod_004673", "title": "Video. <em>Le Testament d'Orphee ou ne me demandez pas porquoi</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004675", "title": "Video. <em>Turkish Delight</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004676", "title": "Video. <em>The Wackiest Ship in the Army</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004677", "title": "Video. <em>Zazie dans le metro</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004678", "title": "Video. <em>The Barefood Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004679", "title": "Video. <em>God of Gamblers</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004675", "title": "Video. <em>Turkish Delight</em>."}
+next: {"id": "upfiperiod_004677", "title": "Video. <em>Zazie dans le metro</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Wackiest Ship in the Army</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Wackiest Ship in the Army</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. The Wackiest Ship in the Army. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

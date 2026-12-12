@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Some Mother's Son."
-title_html: "Video - Some Mother's Son."
+title: "Video. Some Mother's Son."
+title_html: "Video. Some Mother's Son."
 permalink: "/articles/upfiperiod_007805.html"
 objectid: "upfiperiod_007805"
 article_identifier: "UPFI-TCC-PER-00117.121"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 121
 issue_total: 129
-nearby: [{"id": "upfiperiod_007802", "title": "Video - One plus one.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007803", "title": "Video - The pleasure garden.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007804", "title": "Video - Ride the high country/ guns in the afternoon.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007805", "title": "Video - Some Mother's Son.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007806", "title": "Video - Stage door canteen.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007807", "title": "Video - Sweet smell of success.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007808", "title": "Video - They died with their boots on.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007804", "title": "Video - Ride the high country/ guns in the afternoon."}
-next: {"id": "upfiperiod_007806", "title": "Video - Stage door canteen."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Some Mother's Son,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Some Mother's Son.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Some Mother's Son. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
+nearby: [{"id": "upfiperiod_007802", "title": "Video. One plus one.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007803", "title": "Video. The pleasure garden.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007804", "title": "Video. Ride the high country/ guns in the afternoon.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007805", "title": "Video. Some Mother's Son.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007806", "title": "Video. Stage door canteen.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007807", "title": "Video. Sweet smell of success.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007808", "title": "Video. They died with their boots on.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007804", "title": "Video. Ride the high country/ guns in the afternoon."}
+next: {"id": "upfiperiod_007806", "title": "Video. Stage door canteen."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Some Mother's Son,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Some Mother's Son.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Some Mother's Son. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Adult Videotape Guide."
-title_html: "The Bookshelf - <em>Adult Videotape Guide</em>."
+title: "The Bookshelf. Adult Videotape Guide."
+title_html: "The Bookshelf. <em>Adult Videotape Guide</em>."
 permalink: "/articles/upfiperiod_014119.html"
 objectid: "upfiperiod_014119"
 article_identifier: "UPFI-TCC-PER-00300.017"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 17
 issue_total: 31
-nearby: [{"id": "upfiperiod_014116", "title": "The Bookshelf - <em>Animation from Script to Screen</em>.", "pages": "pp. 22, 24 (2 p)", "here": false}, {"id": "upfiperiod_014117", "title": "The Bookshelf - <em>The Back Stage Handbook for Performing Artists</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014118", "title": "The Bookshelf - <em>Movies on TV & Videocassettes (1989-90 ed.)</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014119", "title": "The Bookshelf - <em>Adult Videotape Guide</em>.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_014120", "title": "The Bookshelf - <em>Michael Caine's Motion Picture Show</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014121", "title": "The Bookshelf - <em>Lobby Cards: The Classic Films</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014122", "title": "The Bookshelf - <em>Hollywood-Continental</em>.", "pages": "p. 24 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014118", "title": "The Bookshelf - <em>Movies on TV & Videocassettes (1989-90 ed.)</em>."}
-next: {"id": "upfiperiod_014120", "title": "The Bookshelf - <em>Michael Caine's Motion Picture Show</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Adult Videotape Guide</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 24.", "mla": "George, George L.. “The Bookshelf - <em>Adult Videotape Guide</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 24.", "apa": "George, G. L. (1989, Sept). The Bookshelf - Adult Videotape Guide. <em>American Cinematographer</em>, <em>70</em>(9), 24."}
+nearby: [{"id": "upfiperiod_014116", "title": "The Bookshelf. <em>Animation from Script to Screen</em>.", "pages": "pp. 22, 24 (2 p)", "here": false}, {"id": "upfiperiod_014117", "title": "The Bookshelf. <em>The Back Stage Handbook for Performing Artists</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014118", "title": "The Bookshelf. <em>Movies on TV & Videocassettes (1989-90 ed.)</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014119", "title": "The Bookshelf. <em>Adult Videotape Guide</em>.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_014120", "title": "The Bookshelf. <em>Michael Caine's Motion Picture Show</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014121", "title": "The Bookshelf. <em>Lobby Cards: The Classic Films</em>.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014122", "title": "The Bookshelf. <em>Hollywood-Continental</em>.", "pages": "p. 24 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014118", "title": "The Bookshelf. <em>Movies on TV & Videocassettes (1989-90 ed.)</em>."}
+next: {"id": "upfiperiod_014120", "title": "The Bookshelf. <em>Michael Caine's Motion Picture Show</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Adult Videotape Guide</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 24.", "mla": "George, George L.. “The Bookshelf. <em>Adult Videotape Guide</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 24.", "apa": "George, G. L. (1989, Sept). The Bookshelf. Adult Videotape Guide. <em>American Cinematographer</em>, <em>70</em>(9), 24."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Sechinku (Three Friends)."
-title_html: "On Screen - <em>Sechinku (Three Friends)</em>."
+title: "On Screen. Sechinku (Three Friends)."
+title_html: "On Screen. <em>Sechinku (Three Friends)</em>."
 permalink: "/articles/upfiperiod_001933.html"
 objectid: "upfiperiod_001933"
 article_identifier: "UPFI-TCC-PER-00045.013"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 13
 issue_total: 29
-nearby: [{"id": "upfiperiod_001930", "title": "On Screen - <em>Fengyue (Temptress Moon)</em>.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_001931", "title": "On Screen - <em>Kahini (Fiction)</em>.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_001932", "title": "On Screen - <em>Nemuro Otoko (Sleeping Man)</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_001933", "title": "On Screen - <em>Sechinku (Three Friends)</em>.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_001934", "title": "On Screen - <em>Jin Tien Bu Hui Chia (Tonight Nobody Goes Home)</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_001935", "title": "Uproar on <em>Uproar in Heaven</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_001936", "title": "Hong Kong 1997 Testing the Waters.", "pages": "pp. 38-41 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_001932", "title": "On Screen - <em>Nemuro Otoko (Sleeping Man)</em>."}
-next: {"id": "upfiperiod_001934", "title": "On Screen - <em>Jin Tien Bu Hui Chia (Tonight Nobody Goes Home)</em>."}
-citations: {"chicago": "Kim Ji-Seok, “On Screen - <em>Sechinku (Three Friends)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 34, no. 1 (Autumn 1996): 34–35.", "mla": "Ji-Seok, Kim. “On Screen - <em>Sechinku (Three Friends)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 34, no. 1, Autumn 1996, pp. 34–35.", "apa": "Ji-Seok, K. (1996, Autumn). On Screen - Sechinku (Three Friends). <em>Cinemaya: The Asian Film Quarterly</em>, <em>34</em>(1), 34–35."}
+nearby: [{"id": "upfiperiod_001930", "title": "On Screen. <em>Fengyue (Temptress Moon)</em>.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_001931", "title": "On Screen. <em>Kahini (Fiction)</em>.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_001932", "title": "On Screen. <em>Nemuro Otoko (Sleeping Man)</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_001933", "title": "On Screen. <em>Sechinku (Three Friends)</em>.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_001934", "title": "On Screen. <em>Jin Tien Bu Hui Chia (Tonight Nobody Goes Home)</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_001935", "title": "Uproar on <em>Uproar in Heaven</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_001936", "title": "Hong Kong 1997 Testing the Waters.", "pages": "pp. 38-41 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_001932", "title": "On Screen. <em>Nemuro Otoko (Sleeping Man)</em>."}
+next: {"id": "upfiperiod_001934", "title": "On Screen. <em>Jin Tien Bu Hui Chia (Tonight Nobody Goes Home)</em>."}
+citations: {"chicago": "Kim Ji-Seok, “On Screen. <em>Sechinku (Three Friends)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 34, no. 1 (Autumn 1996): 34–35.", "mla": "Ji-Seok, Kim. “On Screen. <em>Sechinku (Three Friends)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 34, no. 1, Autumn 1996, pp. 34–35.", "apa": "Ji-Seok, K. (1996, Autumn). On Screen. Sechinku (Three Friends). <em>Cinemaya: The Asian Film Quarterly</em>, <em>34</em>(1), 34–35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Oxen (The Ox)."
-title_html: "Reviews - <em>Oxen (The Ox)</em>."
+title: "Reviews. Oxen (The Ox)."
+title_html: "Reviews. <em>Oxen (The Ox)</em>."
 permalink: "/articles/upfiperiod_003714.html"
 objectid: "upfiperiod_003714"
 article_identifier: "UPFI-TCC-PER-00082.039"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 39
 issue_total: 158
-nearby: [{"id": "upfiperiod_003711", "title": "Reviews - <em>A Midnight Clear</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003712", "title": "Reviews - <em>Night of the Living Dead</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003713", "title": "Reviews - <em>One False Move</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003714", "title": "Reviews - <em>Oxen (The Ox)</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003715", "title": "Reviews - <em>Paris Is Burning</em>.", "pages": "pp. 54 -55 (2 p)", "here": false}, {"id": "upfiperiod_003716", "title": "Reviews - <em>Romper Stomper</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003717", "title": "Reviews - <em>Shadows and Fog</em>.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003713", "title": "Reviews - <em>One False Move</em>."}
-next: {"id": "upfiperiod_003715", "title": "Reviews - <em>Paris Is Burning</em>."}
-citations: {"chicago": "Philip Kemp, “Reviews - <em>Oxen (The Ox)</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 53–54.", "mla": "Kemp, Philip. “Reviews - <em>Oxen (The Ox)</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 53–54.", "apa": "Kemp, P. (1993, Apr). Reviews - Oxen (The Ox). <em>Sight and Sound</em>, <em>3</em>(4), 53–54."}
+nearby: [{"id": "upfiperiod_003711", "title": "Reviews. <em>A Midnight Clear</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003712", "title": "Reviews. <em>Night of the Living Dead</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003713", "title": "Reviews. <em>One False Move</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003714", "title": "Reviews. <em>Oxen (The Ox)</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_003715", "title": "Reviews. <em>Paris Is Burning</em>.", "pages": "pp. 54 -55 (2 p)", "here": false}, {"id": "upfiperiod_003716", "title": "Reviews. <em>Romper Stomper</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003717", "title": "Reviews. <em>Shadows and Fog</em>.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003713", "title": "Reviews. <em>One False Move</em>."}
+next: {"id": "upfiperiod_003715", "title": "Reviews. <em>Paris Is Burning</em>."}
+citations: {"chicago": "Philip Kemp, “Reviews. <em>Oxen (The Ox)</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 53–54.", "mla": "Kemp, Philip. “Reviews. <em>Oxen (The Ox)</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 53–54.", "apa": "Kemp, P. (1993, Apr). Reviews. Oxen (The Ox). <em>Sight and Sound</em>, <em>3</em>(4), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

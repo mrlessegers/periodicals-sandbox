@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - North country."
-title_html: "Reviews - North country."
+title: "Reviews. North country."
+title_html: "Reviews. North country."
 permalink: "/articles/upfiperiod_008494.html"
 objectid: "upfiperiod_008494"
 article_identifier: "UPFI-TCC-PER-00124.056"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 56
 issue_total: 109
-nearby: [{"id": "upfiperiod_008491", "title": "Reviews - Manderlay.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008492", "title": "Reviews - Mirrormask.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_008493", "title": "Reviews - Munich.", "pages": "pp. 68, 70 (2 p)", "here": false}, {"id": "upfiperiod_008494", "title": "Reviews - North country.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_008495", "title": "Reviews - Proof.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008496", "title": "Reviews - The proposition.", "pages": "pp. 72, 74 (2 p)", "here": false}, {"id": "upfiperiod_008497", "title": "Reviews - Romance & cigarettes.", "pages": "pp. 74-75 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008493", "title": "Reviews - Munich."}
-next: {"id": "upfiperiod_008495", "title": "Reviews - Proof."}
-citations: {"chicago": "Liese Spencer, “Reviews - North country,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 70–71.", "mla": "Spencer, Liese. “Reviews - North country.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, pp. 70–71.", "apa": "Spencer, L. (2005, Mar). Reviews - North country. <em>Sight and Sound</em>, <em>16</em>(3), 70–71."}
+nearby: [{"id": "upfiperiod_008491", "title": "Reviews. Manderlay.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008492", "title": "Reviews. Mirrormask.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_008493", "title": "Reviews. Munich.", "pages": "pp. 68, 70 (2 p)", "here": false}, {"id": "upfiperiod_008494", "title": "Reviews. North country.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_008495", "title": "Reviews. Proof.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008496", "title": "Reviews. The proposition.", "pages": "pp. 72, 74 (2 p)", "here": false}, {"id": "upfiperiod_008497", "title": "Reviews. Romance & cigarettes.", "pages": "pp. 74-75 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008493", "title": "Reviews. Munich."}
+next: {"id": "upfiperiod_008495", "title": "Reviews. Proof."}
+citations: {"chicago": "Liese Spencer, “Reviews. North country,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 70–71.", "mla": "Spencer, Liese. “Reviews. North country.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, pp. 70–71.", "apa": "Spencer, L. (2005, Mar). Reviews. North country. <em>Sight and Sound</em>, <em>16</em>(3), 70–71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

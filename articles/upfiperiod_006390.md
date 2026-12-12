@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Genius of WInsor McCay."
-title_html: "Video - <em>The Genius of WInsor McCay</em>."
+title: "Video. The Genius of WInsor McCay."
+title_html: "Video. <em>The Genius of WInsor McCay</em>."
 permalink: "/articles/upfiperiod_006390.html"
 objectid: "upfiperiod_006390"
 article_identifier: "UPFI-TCC-PER-00104.161"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 161
 issue_total: 162
-nearby: [{"id": "upfiperiod_006387", "title": "Video - <em>Suture</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006388", "title": "Video - <em>The Bedroom</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006389", "title": "Video - <em>City Hunter</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006390", "title": "Video - <em>The Genius of WInsor McCay</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_006391", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006389", "title": "Video - <em>City Hunter</em>."}
+nearby: [{"id": "upfiperiod_006387", "title": "Video. <em>Suture</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006388", "title": "Video. <em>The Bedroom</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006389", "title": "Video. <em>City Hunter</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_006390", "title": "Video. <em>The Genius of WInsor McCay</em>.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_006391", "title": "End Notes.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006389", "title": "Video. <em>City Hunter</em>."}
 next: {"id": "upfiperiod_006391", "title": "End Notes."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The Genius of WInsor McCay</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The Genius of WInsor McCay</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 71.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - The Genius of WInsor McCay. <em>Sight and Sound</em>, <em>6</em>(5), 71."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The Genius of WInsor McCay</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 71.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The Genius of WInsor McCay</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 71.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. The Genius of WInsor McCay. <em>Sight and Sound</em>, <em>6</em>(5), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

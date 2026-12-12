@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Personal Favorite - Shanghai Express."
-title_html: "Personal Favorite - <em>Shanghai Express</em>."
+title: "Personal Favorite. Shanghai Express."
+title_html: "Personal Favorite. <em>Shanghai Express</em>."
 permalink: "/articles/upfiperiod_014338.html"
 objectid: "upfiperiod_014338"
 article_identifier: "UPFI-TCC-PER-00297.027"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 27
 issue_total: 27
-nearby: [{"id": "upfiperiod_014335", "title": "B/W Stock Footage for <em>The Jesse Owens Story</em>", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014336", "title": "Communications & Synchronization for Ronstadt Concert", "pages": "pp. 93-100 (8 p)", "here": false}, {"id": "upfiperiod_014337", "title": "Digital Sound for Film and Video", "pages": "pp. 101-106 (6 p)", "here": false}, {"id": "upfiperiod_014338", "title": "Personal Favorite - <em>Shanghai Express</em>.", "pages": "p. 120 (1 p)", "here": true}]
+nearby: [{"id": "upfiperiod_014335", "title": "B/W Stock Footage for <em>The Jesse Owens Story</em>", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014336", "title": "Communications & Synchronization for Ronstadt Concert", "pages": "pp. 93-100 (8 p)", "here": false}, {"id": "upfiperiod_014337", "title": "Digital Sound for Film and Video", "pages": "pp. 101-106 (6 p)", "here": false}, {"id": "upfiperiod_014338", "title": "Personal Favorite. <em>Shanghai Express</em>.", "pages": "p. 120 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_014337", "title": "Digital Sound for Film and Video"}
 next: null
-citations: {"chicago": "Joseph Westheimer, “Personal Favorite - <em>Shanghai Express</em>,” <em>American Cinematographer</em> 65, no. 11 (Dec 1984): 120.", "mla": "Westheimer, Joseph. “Personal Favorite - <em>Shanghai Express</em>.” <em>American Cinematographer</em>, vol. 65, no. 11, Dec 1984, p. 120.", "apa": "Westheimer, J. (1984, Dec). Personal Favorite - Shanghai Express. <em>American Cinematographer</em>, <em>65</em>(11), 120."}
+citations: {"chicago": "Joseph Westheimer, “Personal Favorite. <em>Shanghai Express</em>,” <em>American Cinematographer</em> 65, no. 11 (Dec 1984): 120.", "mla": "Westheimer, Joseph. “Personal Favorite. <em>Shanghai Express</em>.” <em>American Cinematographer</em>, vol. 65, no. 11, Dec 1984, p. 120.", "apa": "Westheimer, J. (1984, Dec). Personal Favorite. Shanghai Express. <em>American Cinematographer</em>, <em>65</em>(11), 120."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session."
-title_html: "Opening shots - My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session. "
+title: "Opening shots. My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session."
+title_html: "Opening shots. My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session."
 permalink: "/articles/upfiperiod_009566.html"
 objectid: "upfiperiod_009566"
 article_identifier: "UPFI-TCC-PER-00143.007"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 7
 issue_total: 53
-nearby: [{"id": "upfiperiod_009563", "title": "Opening shots - Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009564", "title": "Opening shots - Off With Her Head!", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009565", "title": "Opening shots - French Connection. ", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_009566", "title": "Opening shots - My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session. ", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009567", "title": "Chatterbox. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009568", "title": "Opening shots - Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots - Newer Testament.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009565", "title": "Opening shots - French Connection. "}
+nearby: [{"id": "upfiperiod_009563", "title": "Opening shots. Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009564", "title": "Opening shots. Off With Her Head!", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009565", "title": "Opening shots. French Connection.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_009566", "title": "Opening shots. My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009567", "title": "Chatterbox. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009568", "title": "Opening shots. Got Spam?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009569", "title": "Opening shots. Newer Testament.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009565", "title": "Opening shots. French Connection."}
 next: {"id": "upfiperiod_009567", "title": "Chatterbox. "}
-citations: {"chicago": "Guy Maddin, “Opening shots - My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 8.", "mla": "Maddin, Guy. “Opening shots - My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 8.", "apa": "Maddin, G. (2004, Nov-Dec). Opening shots - My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session. <em>Film Comment</em>, <em>40</em>(6), 8."}
+citations: {"chicago": "Guy Maddin, “Opening shots. My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 8.", "mla": "Maddin, Guy. “Opening shots. My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 8.", "apa": "Maddin, G. (2004, Nov-Dec). Opening shots. My Jolly Corner: Guy Maddin on Blues in the Night (1941) - Jam Session. <em>Film Comment</em>, <em>40</em>(6), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

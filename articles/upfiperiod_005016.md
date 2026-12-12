@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Utz."
-title_html: "Video - <em>Utz</em>."
+title: "Video. Utz."
+title_html: "Video. <em>Utz</em>."
 permalink: "/articles/upfiperiod_005016.html"
 objectid: "upfiperiod_005016"
 article_identifier: "UPFI-TCC-PER-00092.107"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 107
 issue_total: 112
-nearby: [{"id": "upfiperiod_005013", "title": "Video - <em>Speedy</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005014", "title": "Video - <em>State of Siege (Etat de siege)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005015", "title": "Video - <em>Used People</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005016", "title": "Video - <em>Utz</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005017", "title": "Video - <em>The Vikings</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005018", "title": "Video - <em>American Madness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005019", "title": "Video - <em>Fort Saganne</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005015", "title": "Video - <em>Used People</em>."}
-next: {"id": "upfiperiod_005017", "title": "Video - <em>The Vikings</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Utz</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Utz</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Utz. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
+nearby: [{"id": "upfiperiod_005013", "title": "Video. <em>Speedy</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005014", "title": "Video. <em>State of Siege (Etat de siege)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005015", "title": "Video. <em>Used People</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005016", "title": "Video. <em>Utz</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005017", "title": "Video. <em>The Vikings</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005018", "title": "Video. <em>American Madness</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005019", "title": "Video. <em>Fort Saganne</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005015", "title": "Video. <em>Used People</em>."}
+next: {"id": "upfiperiod_005017", "title": "Video. <em>The Vikings</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Utz</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Utz</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Utz. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

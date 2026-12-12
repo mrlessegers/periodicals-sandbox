@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Prizzi's horror."
-title_html: "Video - Prizzi's horror."
+title: "Video. Prizzi's horror."
+title_html: "Video. Prizzi's horror."
 permalink: "/articles/upfiperiod_008323.html"
 objectid: "upfiperiod_008323"
 article_identifier: "UPFI-TCC-PER-00122.079"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 79
 issue_total: 99
-nearby: [{"id": "upfiperiod_008320", "title": "Video - The last September.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008321", "title": "Video - The Paradine case.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008322", "title": "Video - The perfect storm.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008323", "title": "Video - Prizzi's horror.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008324", "title": "Video - Rebecca.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008325", "title": "Video - Ride with the devil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008326", "title": "Video - Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008322", "title": "Video - The perfect storm."}
-next: {"id": "upfiperiod_008324", "title": "Video - Rebecca."}
-citations: {"chicago": "Geoffrey Macnab, “Video - Prizzi's horror,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video - Prizzi's horror.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video - Prizzi's horror. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
+nearby: [{"id": "upfiperiod_008320", "title": "Video. The last September.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008321", "title": "Video. The Paradine case.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008322", "title": "Video. The perfect storm.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008323", "title": "Video. Prizzi's horror.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008324", "title": "Video. Rebecca.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008325", "title": "Video. Ride with the devil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008326", "title": "Video. Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008322", "title": "Video. The perfect storm."}
+next: {"id": "upfiperiod_008324", "title": "Video. Rebecca."}
+citations: {"chicago": "Geoffrey Macnab, “Video. Prizzi's horror,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video. Prizzi's horror.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video. Prizzi's horror. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

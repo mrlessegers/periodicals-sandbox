@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Silent Predators (ARTISAN)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Silent Predators</em> (ARTISAN)."
+title: "The Video Eye of Dr. Cyclops. Silent Predators (ARTISAN)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Silent Predators</em> (ARTISAN)."
 permalink: "/articles/upfiperiod_013734.html"
 objectid: "upfiperiod_013734"
 article_identifier: "UPFI-TCC-PER-00271.007"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 7
 issue_total: 23
-nearby: [{"id": "upfiperiod_013731", "title": "The Video Eye of Dr. Cyclops - <em>Mimic II</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013732", "title": "The Video Eye of Dr. Cyclops - <em>Zeiram 2</em> (TOKYO SHOCK/MEDIA BLASTERS).", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_013733", "title": "The Video Eye of Dr. Cyclops - <em>Killer Instinct</em> (TRIMARK).", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_013734", "title": "The Video Eye of Dr. Cyclops - <em>Silent Predators</em> (ARTISAN).", "pages": "p. 25 (1 p)", "here": true}, {"id": "upfiperiod_013735", "title": "Haunted by The Others", "pages": "pp. 26-29 (4 p)", "here": false}, {"id": "upfiperiod_013736", "title": "Host of Mars", "pages": "pp. 30-33 (4 p)", "here": false}, {"id": "upfiperiod_013737", "title": "Back to the Park", "pages": "pp. 34-37, 82 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013733", "title": "The Video Eye of Dr. Cyclops - <em>Killer Instinct</em> (TRIMARK)."}
+nearby: [{"id": "upfiperiod_013731", "title": "The Video Eye of Dr. Cyclops. <em>Mimic II</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013732", "title": "The Video Eye of Dr. Cyclops. <em>Zeiram 2</em> (TOKYO SHOCK/MEDIA BLASTERS).", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_013733", "title": "The Video Eye of Dr. Cyclops. <em>Killer Instinct</em> (TRIMARK).", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_013734", "title": "The Video Eye of Dr. Cyclops. <em>Silent Predators</em> (ARTISAN).", "pages": "p. 25 (1 p)", "here": true}, {"id": "upfiperiod_013735", "title": "Haunted by The Others", "pages": "pp. 26-29 (4 p)", "here": false}, {"id": "upfiperiod_013736", "title": "Host of Mars", "pages": "pp. 30-33 (4 p)", "here": false}, {"id": "upfiperiod_013737", "title": "Back to the Park", "pages": "pp. 34-37, 82 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013733", "title": "The Video Eye of Dr. Cyclops. <em>Killer Instinct</em> (TRIMARK)."}
 next: {"id": "upfiperiod_013735", "title": "Haunted by The Others"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Silent Predators</em> (ARTISAN),” <em>Fangoria</em> no. 206 (Sept 2001): 25.", "mla": "“The Video Eye of Dr. Cyclops - <em>Silent Predators</em> (ARTISAN).” <em>Fangoria</em>, no. 206, Sept 2001, p. 25.", "apa": "(2001, Sept). The Video Eye of Dr. Cyclops - Silent Predators (ARTISAN). <em>Fangoria</em>(206), 25."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Silent Predators</em> (ARTISAN),” <em>Fangoria</em> no. 206 (Sept 2001): 25.", "mla": "“The Video Eye of Dr. Cyclops. <em>Silent Predators</em> (ARTISAN).” <em>Fangoria</em>, no. 206, Sept 2001, p. 25.", "apa": "(2001, Sept). The Video Eye of Dr. Cyclops. Silent Predators (ARTISAN). <em>Fangoria</em>(206), 25."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

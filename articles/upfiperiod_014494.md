@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Spellbound."
-title_html: "Software reviews - Spellbound."
+title: "Software reviews. Spellbound."
+title_html: "Software reviews. Spellbound."
 permalink: "/articles/upfiperiod_014494.html"
 objectid: "upfiperiod_014494"
 article_identifier: "UPFI-TCC-PER-00172.039"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 39
 issue_total: 51
-nearby: [{"id": "upfiperiod_014491", "title": "Software reviews - Blackbeard the pirate.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014492", "title": "Software reviews - At sword's point.", "pages": "p. 135 (1 p)", "here": false}, {"id": "upfiperiod_014493", "title": "Software reviews - Shipwrecked.", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014494", "title": "Software reviews - Spellbound.", "pages": "p. 136 (1 p)", "here": true}, {"id": "upfiperiod_014495", "title": "Software reviews - Diabolique.", "pages": "pp. 136-137 (2 p)", "here": false}, {"id": "upfiperiod_014496", "title": "Software reviews - Monsieur hire.", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014497", "title": "Software reviews - Cinema paradiso.", "pages": "p. 138 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014493", "title": "Software reviews - Shipwrecked."}
-next: {"id": "upfiperiod_014495", "title": "Software reviews - Diabolique."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Spellbound,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 136.", "mla": "Bennett, Rad. “Software reviews - Spellbound.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, p. 136.", "apa": "Bennett, R. (1992, Spring). Software reviews - Spellbound. <em>The Perfect Vision</em>, <em>4</em>(13), 136."}
+nearby: [{"id": "upfiperiod_014491", "title": "Software reviews. Blackbeard the pirate.", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014492", "title": "Software reviews. At sword's point.", "pages": "p. 135 (1 p)", "here": false}, {"id": "upfiperiod_014493", "title": "Software reviews. Shipwrecked.", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014494", "title": "Software reviews. Spellbound.", "pages": "p. 136 (1 p)", "here": true}, {"id": "upfiperiod_014495", "title": "Software reviews. Diabolique.", "pages": "pp. 136-137 (2 p)", "here": false}, {"id": "upfiperiod_014496", "title": "Software reviews. Monsieur hire.", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014497", "title": "Software reviews. Cinema paradiso.", "pages": "p. 138 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014493", "title": "Software reviews. Shipwrecked."}
+next: {"id": "upfiperiod_014495", "title": "Software reviews. Diabolique."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Spellbound,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 136.", "mla": "Bennett, Rad. “Software reviews. Spellbound.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, p. 136.", "apa": "Bennett, R. (1992, Spring). Software reviews. Spellbound. <em>The Perfect Vision</em>, <em>4</em>(13), 136."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

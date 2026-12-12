@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Ma ma."
-title_html: "Reviews - Ma ma."
+title: "Reviews. Ma ma."
+title_html: "Reviews. Ma ma."
 permalink: "/articles/upfiperiod_008894.html"
 objectid: "upfiperiod_008894"
 article_identifier: "UPFI-TCC-PER-00128.054"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 54
 issue_total: 91
-nearby: [{"id": "upfiperiod_008891", "title": "Reviews - Learning to drive.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008892", "title": "Reviews - Long way north.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_008893", "title": "Reviews - Maggie's Plan.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008894", "title": "Reviews - Ma ma.", "pages": "p. 81 (1 p)", "here": true}, {"id": "upfiperiod_008895", "title": "Reviews - The measure of a man.", "pages": "pp. 81-82 (2 p)", "here": false}, {"id": "upfiperiod_008896", "title": "Reviews - Miracles from heaven.", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008897", "title": "Reviews - Misconduct.", "pages": "p. 83 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008893", "title": "Reviews - Maggie's Plan."}
-next: {"id": "upfiperiod_008895", "title": "Reviews - The measure of a man."}
-citations: {"chicago": "Catherine Weatley, “Reviews - Ma ma,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 81.", "mla": "Weatley, Catherine. “Reviews - Ma ma.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 81.", "apa": "Weatley, C. (2016, July). Reviews - Ma ma. <em>Sight and Sound</em>, <em>26</em>(7), 81."}
+nearby: [{"id": "upfiperiod_008891", "title": "Reviews. Learning to drive.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_008892", "title": "Reviews. Long way north.", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_008893", "title": "Reviews. Maggie's Plan.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008894", "title": "Reviews. Ma ma.", "pages": "p. 81 (1 p)", "here": true}, {"id": "upfiperiod_008895", "title": "Reviews. The measure of a man.", "pages": "pp. 81-82 (2 p)", "here": false}, {"id": "upfiperiod_008896", "title": "Reviews. Miracles from heaven.", "pages": "pp. 82-83 (2 p)", "here": false}, {"id": "upfiperiod_008897", "title": "Reviews. Misconduct.", "pages": "p. 83 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008893", "title": "Reviews. Maggie's Plan."}
+next: {"id": "upfiperiod_008895", "title": "Reviews. The measure of a man."}
+citations: {"chicago": "Catherine Weatley, “Reviews. Ma ma,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 81.", "mla": "Weatley, Catherine. “Reviews. Ma ma.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 81.", "apa": "Weatley, C. (2016, July). Reviews. Ma ma. <em>Sight and Sound</em>, <em>26</em>(7), 81."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

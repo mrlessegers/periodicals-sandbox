@@ -26,7 +26,7 @@ issue_year: "2001"
 link_external: ""
 position: 2
 issue_total: 22
-nearby: [{"id": "upfiperiod_013775", "title": "The Importance of Scaring Ernest", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_013776", "title": "Brothers in Harm", "pages": "pp. 20-23 (4 p)", "here": true}, {"id": "upfiperiod_013777", "title": "Facing the Ghosts", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_013778", "title": "The Men Who Cried Wolf", "pages": "pp. 28-32 (5 p)", "here": false}, {"id": "upfiperiod_013779", "title": "The Video Eye of Dr. Cyclops - <em>The Hypnotist</em> (A.D. VISION).", "pages": "p. 34 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013775", "title": "The Importance of Scaring Ernest", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_013776", "title": "Brothers in Harm", "pages": "pp. 20-23 (4 p)", "here": true}, {"id": "upfiperiod_013777", "title": "Facing the Ghosts", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_013778", "title": "The Men Who Cried Wolf", "pages": "pp. 28-32 (5 p)", "here": false}, {"id": "upfiperiod_013779", "title": "The Video Eye of Dr. Cyclops. <em>The Hypnotist</em> (A.D. VISION).", "pages": "p. 34 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013775", "title": "The Importance of Scaring Ernest"}
 next: {"id": "upfiperiod_013777", "title": "Facing the Ghosts"}
 citations: {"chicago": "Mark Salisbury, “Brothers in Harm,” <em>Fangoria</em> no. 208 (Nov 2001): 20–23.", "mla": "Salisbury, Mark. “Brothers in Harm.” <em>Fangoria</em>, no. 208, Nov 2001, pp. 20–23.", "apa": "Salisbury, M. (2001, Nov). Brothers in Harm. <em>Fangoria</em>(208), 20–23."}

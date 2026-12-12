@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Indiscreet."
-title_html: "Video - <em>Indiscreet</em>."
+title: "Video. Indiscreet."
+title_html: "Video. <em>Indiscreet</em>."
 permalink: "/articles/upfiperiod_006704.html"
 objectid: "upfiperiod_006704"
 article_identifier: "UPFI-TCC-PER-00107.076"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 76
 issue_total: 97
-nearby: [{"id": "upfiperiod_006701", "title": "Video - <em>Go Tell the Spartans</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006702", "title": "Video - <em>The Hunchback of Notre Dame</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006703", "title": "Video - <em>The Indian in the Cupboard</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006704", "title": "Video - <em>Indiscreet</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006705", "title": "Video - <em>King Lear/Korol Lir</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006706", "title": "Video - <em>Kiss Me Deadly</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006707", "title": "Video - <em>The March Of The Wooden Soldiers (aka Babes in Toyland)</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006703", "title": "Video - <em>The Indian in the Cupboard</em>."}
-next: {"id": "upfiperiod_006705", "title": "Video - <em>King Lear/Korol Lir</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Indiscreet</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Indiscreet</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - Indiscreet. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
+nearby: [{"id": "upfiperiod_006701", "title": "Video. <em>Go Tell the Spartans</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006702", "title": "Video. <em>The Hunchback of Notre Dame</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006703", "title": "Video. <em>The Indian in the Cupboard</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006704", "title": "Video. <em>Indiscreet</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006705", "title": "Video. <em>King Lear/Korol Lir</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006706", "title": "Video. <em>Kiss Me Deadly</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006707", "title": "Video. <em>The March Of The Wooden Soldiers (aka Babes in Toyland)</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006703", "title": "Video. <em>The Indian in the Cupboard</em>."}
+next: {"id": "upfiperiod_006705", "title": "Video. <em>King Lear/Korol Lir</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Indiscreet</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Indiscreet</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. Indiscreet. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

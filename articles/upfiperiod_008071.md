@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Ponette."
-title_html: "Reviews - Ponette."
+title: "Reviews. Ponette."
+title_html: "Reviews. Ponette."
 permalink: "/articles/upfiperiod_008071.html"
 objectid: "upfiperiod_008071"
 article_identifier: "UPFI-TCC-PER-00120.039"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 39
 issue_total: 105
-nearby: [{"id": "upfiperiod_008068", "title": "Reviews - Mojo.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008069", "title": "Reviews - Mr. Magoo.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008070", "title": "Reviews - The object of my affection.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008071", "title": "Reviews - Ponette.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_008072", "title": "Reviews - Savior.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008073", "title": "Reviews - The scarlet tunic.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008074", "title": "Reviews - Sling blade.", "pages": "p. 53 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008070", "title": "Reviews - The object of my affection."}
-next: {"id": "upfiperiod_008072", "title": "Reviews - Savior."}
-citations: {"chicago": "Michael Temple, “Reviews - Ponette,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 51.", "mla": "Temple, Michael. “Reviews - Ponette.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 51.", "apa": "Temple, M. (1998, July). Reviews - Ponette. <em>Sight and Sound</em>, <em>8</em>(7), 51."}
+nearby: [{"id": "upfiperiod_008068", "title": "Reviews. Mojo.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008069", "title": "Reviews. Mr. Magoo.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008070", "title": "Reviews. The object of my affection.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008071", "title": "Reviews. Ponette.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_008072", "title": "Reviews. Savior.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008073", "title": "Reviews. The scarlet tunic.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008074", "title": "Reviews. Sling blade.", "pages": "p. 53 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008070", "title": "Reviews. The object of my affection."}
+next: {"id": "upfiperiod_008072", "title": "Reviews. Savior."}
+citations: {"chicago": "Michael Temple, “Reviews. Ponette,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 51.", "mla": "Temple, Michael. “Reviews. Ponette.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 51.", "apa": "Temple, M. (1998, July). Reviews. Ponette. <em>Sight and Sound</em>, <em>8</em>(7), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

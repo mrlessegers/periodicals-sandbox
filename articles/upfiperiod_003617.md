@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Treacherous Crossing."
-title_html: "Video - <em>Treacherous Crossing</em>."
+title: "Video. Treacherous Crossing."
+title_html: "Video. <em>Treacherous Crossing</em>."
 permalink: "/articles/upfiperiod_003617.html"
 objectid: "upfiperiod_003617"
 article_identifier: "UPFI-TCC-PER-00081.074"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 74
 issue_total: 131
-nearby: [{"id": "upfiperiod_003614", "title": "Video - <em>Sexual Response</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003615", "title": "Video - <em>Tales From The Crypt: Volume III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003616", "title": "Video - <em>The Toy Maker</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003617", "title": "Video - <em>Treacherous Crossing</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003618", "title": "Video - <em>With Savage Intent</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003619", "title": "Video - <em>Les Amants du Pont-Neuf</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003620", "title": "Video - <em>The Arrangement</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003616", "title": "Video - <em>The Toy Maker</em>."}
-next: {"id": "upfiperiod_003618", "title": "Video - <em>With Savage Intent</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Treacherous Crossing</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60.", "mla": "Kermode, Mark. “Video - <em>Treacherous Crossing</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 60.", "apa": "Kermode, M. (1993, Mar). Video - Treacherous Crossing. <em>Sight and Sound</em>, <em>3</em>(3), 60."}
+nearby: [{"id": "upfiperiod_003614", "title": "Video. <em>Sexual Response</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003615", "title": "Video. <em>Tales From The Crypt: Volume III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003616", "title": "Video. <em>The Toy Maker</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003617", "title": "Video. <em>Treacherous Crossing</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003618", "title": "Video. <em>With Savage Intent</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003619", "title": "Video. <em>Les Amants du Pont-Neuf</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003620", "title": "Video. <em>The Arrangement</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003616", "title": "Video. <em>The Toy Maker</em>."}
+next: {"id": "upfiperiod_003618", "title": "Video. <em>With Savage Intent</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Treacherous Crossing</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60.", "mla": "Kermode, Mark. “Video. <em>Treacherous Crossing</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 60.", "apa": "Kermode, M. (1993, Mar). Video. Treacherous Crossing. <em>Sight and Sound</em>, <em>3</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

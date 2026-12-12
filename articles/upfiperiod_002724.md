@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Judgment Calls."
-title_html: "Editorial - Judgment Calls."
+title: "Editorial. Judgment Calls."
+title_html: "Editorial. Judgment Calls."
 permalink: "/articles/upfiperiod_002724.html"
 objectid: "upfiperiod_002724"
 article_identifier: "UPFI-TCC-PER-00070.001"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 1
 issue_total: 36
-nearby: [{"id": "upfiperiod_002724", "title": "Editorial - Judgment Calls.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002725", "title": "It Was Fifty Years Ago Today: Beatlemania Lives On In an Intimate Memoir and a Countercultural Study.", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_002726", "title": "In Search of The Great Beauty: An Interview with Paolo Sorrentino.", "pages": "pp. 8-13 (6 p)", "here": false}, {"id": "upfiperiod_002727", "title": "George Cukor: A Master (of the) In-Between.", "pages": "pp. 14-20 (7 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002724", "title": "Editorial. Judgment Calls.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002725", "title": "It Was Fifty Years Ago Today: Beatlemania Lives On In an Intimate Memoir and a Countercultural Study.", "pages": "pp. 4-7 (4 p)", "here": false}, {"id": "upfiperiod_002726", "title": "In Search of The Great Beauty: An Interview with Paolo Sorrentino.", "pages": "pp. 8-13 (6 p)", "here": false}, {"id": "upfiperiod_002727", "title": "George Cukor: A Master (of the) In-Between.", "pages": "pp. 14-20 (7 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_002725", "title": "It Was Fifty Years Ago Today: Beatlemania Lives On In an Intimate Memoir and a Countercultural Study."}
-citations: {"chicago": "The Editors, “Editorial - Judgment Calls,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 1.", "mla": "The Editors. “Editorial - Judgment Calls.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 1.", "apa": "The Editors (2014, Spring). Editorial - Judgment Calls. <em>Cineaste</em>, <em>39</em>(2), 1."}
+citations: {"chicago": "The Editors, “Editorial. Judgment Calls,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 1.", "mla": "The Editors. “Editorial. Judgment Calls.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 1.", "apa": "The Editors (2014, Spring). Editorial. Judgment Calls. <em>Cineaste</em>, <em>39</em>(2), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The day of the beast/el dia de la bestia."
-title_html: "Video - The day of the beast/el dia de la bestia."
+title: "Video. The day of the beast/el dia de la bestia."
+title_html: "Video. The day of the beast/el dia de la bestia."
 permalink: "/articles/upfiperiod_007033.html"
 objectid: "upfiperiod_007033"
 article_identifier: "UPFI-TCC-PER-00110.072"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 72
 issue_total: 90
-nearby: [{"id": "upfiperiod_007030", "title": "Video - Whiskey down.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007031", "title": "Video - L'amore molesto.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007032", "title": "Video - Brothers in trouble.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007033", "title": "Video - The day of the beast/el dia de la bestia.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007034", "title": "Video - In the bleak midwinter.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007035", "title": "Video - The invasion of the body snatchers.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007036", "title": "Video - Lust in the dust.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007032", "title": "Video - Brothers in trouble."}
-next: {"id": "upfiperiod_007034", "title": "Video - In the bleak midwinter."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The day of the beast/el dia de la bestia,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The day of the beast/el dia de la bestia.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - The day of the beast/el dia de la bestia. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
+nearby: [{"id": "upfiperiod_007030", "title": "Video. Whiskey down.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007031", "title": "Video. L'amore molesto.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007032", "title": "Video. Brothers in trouble.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007033", "title": "Video. The day of the beast/el dia de la bestia.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007034", "title": "Video. In the bleak midwinter.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007035", "title": "Video. The invasion of the body snatchers.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007036", "title": "Video. Lust in the dust.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007032", "title": "Video. Brothers in trouble."}
+next: {"id": "upfiperiod_007034", "title": "Video. In the bleak midwinter."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The day of the beast/el dia de la bestia,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The day of the beast/el dia de la bestia.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. The day of the beast/el dia de la bestia. <em>Sight and Sound</em>, <em>7</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

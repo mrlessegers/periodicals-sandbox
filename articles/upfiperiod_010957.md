@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - The treasure."
-title_html: "Short takes - The treasure."
+title: "Short takes. The treasure."
+title_html: "Short takes. The treasure."
 permalink: "/articles/upfiperiod_010957.html"
 objectid: "upfiperiod_010957"
 article_identifier: "UPFI-TCC-PER-00160.106"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 106
 issue_total: 132
-nearby: [{"id": "upfiperiod_010954", "title": "Short takes - Embrace of the serpent.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010955", "title": "Short takes - Joy.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010956", "title": "Short takes - Southbound.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010957", "title": "Short takes - The treasure.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010958", "title": "Short takes - Where to invade next.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010959", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010960", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010956", "title": "Short takes - Southbound."}
-next: {"id": "upfiperiod_010958", "title": "Short takes - Where to invade next."}
-citations: {"chicago": "Max Nelson, “Short takes - The treasure,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 73.", "mla": "Nelson, Max. “Short takes - The treasure.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 73.", "apa": "Nelson, M. (2016, Jan-Feb). Short takes - The treasure. <em>Film Comment</em>, <em>52</em>(1), 73."}
+nearby: [{"id": "upfiperiod_010954", "title": "Short takes. Embrace of the serpent.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010955", "title": "Short takes. Joy.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010956", "title": "Short takes. Southbound.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010957", "title": "Short takes. The treasure.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010958", "title": "Short takes. Where to invade next.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010959", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010960", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010956", "title": "Short takes. Southbound."}
+next: {"id": "upfiperiod_010958", "title": "Short takes. Where to invade next."}
+citations: {"chicago": "Max Nelson, “Short takes. The treasure,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 73.", "mla": "Nelson, Max. “Short takes. The treasure.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 73.", "apa": "Nelson, M. (2016, Jan-Feb). Short takes. The treasure. <em>Film Comment</em>, <em>52</em>(1), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

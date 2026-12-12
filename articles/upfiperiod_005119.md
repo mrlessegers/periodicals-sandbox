@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Surf Ninjas."
-title_html: "Video - <em>Surf Ninjas</em>."
+title: "Video. Surf Ninjas."
+title_html: "Video. <em>Surf Ninjas</em>."
 permalink: "/articles/upfiperiod_005119.html"
 objectid: "upfiperiod_005119"
 article_identifier: "UPFI-TCC-PER-00093.097"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 97
 issue_total: 109
-nearby: [{"id": "upfiperiod_005116", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005117", "title": "Video - <em>Snow White and the Seven Drawfs</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005118", "title": "Video - <em>Soft Top, Hard Shoulder</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005119", "title": "Video - <em>Surf Ninjas</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005120", "title": "Video - <em>Tombstone</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005121", "title": "Video - <em>The Wedding Banquet (Xiyan)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005122", "title": "Video - <em>We Don't Want to Talk About it (De eso no se habla)</em>.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_005118", "title": "Video - <em>Soft Top, Hard Shoulder</em>."}
-next: {"id": "upfiperiod_005120", "title": "Video - <em>Tombstone</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Surf Ninjas</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Surf Ninjas</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Surf Ninjas. <em>Sight and Sound</em>, <em>4</em>(12)."}
+nearby: [{"id": "upfiperiod_005116", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005117", "title": "Video. <em>Snow White and the Seven Drawfs</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005118", "title": "Video. <em>Soft Top, Hard Shoulder</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005119", "title": "Video. <em>Surf Ninjas</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005120", "title": "Video. <em>Tombstone</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005121", "title": "Video. <em>The Wedding Banquet (Xiyan)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005122", "title": "Video. <em>We Don't Want to Talk About it (De eso no se habla)</em>.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_005118", "title": "Video. <em>Soft Top, Hard Shoulder</em>."}
+next: {"id": "upfiperiod_005120", "title": "Video. <em>Tombstone</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Surf Ninjas</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Surf Ninjas</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Surf Ninjas. <em>Sight and Sound</em>, <em>4</em>(12)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

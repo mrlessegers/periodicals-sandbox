@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Merchants of Doubts."
-title_html: "Film Reviews - Merchants of Doubts."
+title: "Film Reviews. Merchants of Doubts."
+title_html: "Film Reviews. Merchants of Doubts."
 permalink: "/articles/upfiperiod_002774.html"
 objectid: "upfiperiod_002774"
 article_identifier: "UPFI-TCC-PER-00071.014"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 14
 issue_total: 38
-nearby: [{"id": "upfiperiod_002771", "title": "Film Reviews - The New Girlfriend.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002772", "title": "Film Reviews - Phoenix.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002773", "title": "Film Reviews - Taxi.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_002774", "title": "Film Reviews - Merchants of Doubts.", "pages": "pp. 50-52 (3 p)", "here": true}, {"id": "upfiperiod_002775", "title": "Film Reviews - Court.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002776", "title": "Home Video - Odd Man Out.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002777", "title": "Home Video - Winter Sleep.", "pages": "pp. 58-60 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002773", "title": "Film Reviews - Taxi."}
-next: {"id": "upfiperiod_002775", "title": "Film Reviews - Court."}
-citations: {"chicago": "Charles Musser, “Film Reviews - Merchants of Doubts,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 50–52.", "mla": "Musser, Charles. “Film Reviews - Merchants of Doubts.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 50–52.", "apa": "Musser, C. (2015, Fall). Film Reviews - Merchants of Doubts. <em>Cineaste</em>, <em>40</em>(4), 50–52."}
+nearby: [{"id": "upfiperiod_002771", "title": "Film Reviews. The New Girlfriend.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002772", "title": "Film Reviews. Phoenix.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002773", "title": "Film Reviews. Taxi.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_002774", "title": "Film Reviews. Merchants of Doubts.", "pages": "pp. 50-52 (3 p)", "here": true}, {"id": "upfiperiod_002775", "title": "Film Reviews. Court.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002776", "title": "Home Video. Odd Man Out.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002777", "title": "Home Video. Winter Sleep.", "pages": "pp. 58-60 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002773", "title": "Film Reviews. Taxi."}
+next: {"id": "upfiperiod_002775", "title": "Film Reviews. Court."}
+citations: {"chicago": "Charles Musser, “Film Reviews. Merchants of Doubts,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 50–52.", "mla": "Musser, Charles. “Film Reviews. Merchants of Doubts.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 50–52.", "apa": "Musser, C. (2015, Fall). Film Reviews. Merchants of Doubts. <em>Cineaste</em>, <em>40</em>(4), 50–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

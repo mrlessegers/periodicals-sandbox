@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Step lively."
-title_html: "Video - Step lively."
+title: "Video. Step lively."
+title_html: "Video. Step lively."
 permalink: "/articles/upfiperiod_007927.html"
 objectid: "upfiperiod_007927"
 article_identifier: "UPFI-TCC-PER-00118.113"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 113
 issue_total: 119
-nearby: [{"id": "upfiperiod_007924", "title": "Video - Shine.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007925", "title": "Video - Show business.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007926", "title": "Video - Stage door.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007927", "title": "Video - Step lively.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007928", "title": "Video - Swing time.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007929", "title": "Video - Temptress moon/fengyue.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007930", "title": "Video - Vivacious lady.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007926", "title": "Video - Stage door."}
-next: {"id": "upfiperiod_007928", "title": "Video - Swing time."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Step lively,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Step lively.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Step lively. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
+nearby: [{"id": "upfiperiod_007924", "title": "Video. Shine.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007925", "title": "Video. Show business.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007926", "title": "Video. Stage door.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007927", "title": "Video. Step lively.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007928", "title": "Video. Swing time.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007929", "title": "Video. Temptress moon/fengyue.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007930", "title": "Video. Vivacious lady.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007926", "title": "Video. Stage door."}
+next: {"id": "upfiperiod_007928", "title": "Video. Swing time."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Step lively,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Step lively.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Step lively. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

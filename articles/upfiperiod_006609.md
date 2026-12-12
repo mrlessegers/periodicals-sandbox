@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Timemaster."
-title_html: "Video - <em>Timemaster</em>."
+title: "Video. Timemaster."
+title_html: "Video. <em>Timemaster</em>."
 permalink: "/articles/upfiperiod_006609.html"
 objectid: "upfiperiod_006609"
 article_identifier: "UPFI-TCC-PER-00106.126"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 126
 issue_total: 144
-nearby: [{"id": "upfiperiod_006606", "title": "Video - <em>Savage Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006607", "title": "Video - <em>Sugartime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006608", "title": "Video - <em>Theodore Rex</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006609", "title": "Video - <em>Timemaster</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006610", "title": "Private View - Sifting the pieces.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006611", "title": "Video - <em>Beaumarchais/Beaumarchais L'insolent</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006612", "title": "Video - <em>Doctor Dolittle</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006608", "title": "Video - <em>Theodore Rex</em>."}
-next: {"id": "upfiperiod_006610", "title": "Private View - Sifting the pieces."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Timemaster</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 67.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Timemaster</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 67.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - Timemaster. <em>Sight and Sound</em>, <em>7</em>(2), 67."}
+nearby: [{"id": "upfiperiod_006606", "title": "Video. <em>Savage Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006607", "title": "Video. <em>Sugartime</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_006608", "title": "Video. <em>Theodore Rex</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006609", "title": "Video. <em>Timemaster</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_006610", "title": "Private View. Sifting the pieces.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006611", "title": "Video. <em>Beaumarchais/Beaumarchais L'insolent</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_006612", "title": "Video. <em>Doctor Dolittle</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006608", "title": "Video. <em>Theodore Rex</em>."}
+next: {"id": "upfiperiod_006610", "title": "Private View. Sifting the pieces."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Timemaster</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 67.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Timemaster</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 67.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. Timemaster. <em>Sight and Sound</em>, <em>7</em>(2), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

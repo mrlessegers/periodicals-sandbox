@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial notes - Cinema redux."
-title_html: "Editorial notes - Cinema redux."
+title: "Editorial notes. Cinema redux."
+title_html: "Editorial notes. Cinema redux."
 permalink: "/articles/upfiperiod_014507.html"
 objectid: "upfiperiod_014507"
 article_identifier: "UPFI-TCC-PER-00173.001"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 1
 issue_total: 31
-nearby: [{"id": "upfiperiod_014507", "title": "Editorial notes - Cinema redux.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_014508", "title": "Editorial notes - About town.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_014509", "title": "In memorial: Ron Haver.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_014510", "title": "The future of NTSC: an interview with Yves Faroudja.", "pages": "pp. 26-43 (18 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014507", "title": "Editorial notes. Cinema redux.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_014508", "title": "Editorial notes. About town.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_014509", "title": "In memorial: Ron Haver.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_014510", "title": "The future of NTSC: an interview with Yves Faroudja.", "pages": "pp. 26-43 (18 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014508", "title": "Editorial notes - About town."}
-citations: {"chicago": "“Editorial notes - Cinema redux,” <em>The Perfect Vision</em> 5, no. 18 (Summer 1993): 6.", "mla": "“Editorial notes - Cinema redux.” <em>The Perfect Vision</em>, vol. 5, no. 18, Summer 1993, p. 6.", "apa": "(1993, Summer). Editorial notes - Cinema redux. <em>The Perfect Vision</em>, <em>5</em>(18), 6."}
+next: {"id": "upfiperiod_014508", "title": "Editorial notes. About town."}
+citations: {"chicago": "“Editorial notes. Cinema redux,” <em>The Perfect Vision</em> 5, no. 18 (Summer 1993): 6.", "mla": "“Editorial notes. Cinema redux.” <em>The Perfect Vision</em>, vol. 5, no. 18, Summer 1993, p. 6.", "apa": "(1993, Summer). Editorial notes. Cinema redux. <em>The Perfect Vision</em>, <em>5</em>(18), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

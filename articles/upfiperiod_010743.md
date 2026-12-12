@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - On demand pick - The cosmopolitans (Amazon, free for Prime members)."
-title_html: "Home movies - On demand pick - The cosmopolitans (Amazon, free for Prime members)."
+title: "Home movies. On demand pick - The cosmopolitans (Amazon, free for Prime members)."
+title_html: "Home movies. On demand pick - The cosmopolitans (Amazon, free for Prime members)."
 permalink: "/articles/upfiperiod_010743.html"
 objectid: "upfiperiod_010743"
 article_identifier: "UPFI-TCC-PER-00158.062"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 62
 issue_total: 67
-nearby: [{"id": "upfiperiod_010740", "title": "Home movies - Classic Hollywood pick - I've always loved you (Olive films, $24.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010741", "title": "Home movies - Blu-ray pick - Herzog: the collection (Shout! factory, $159.99).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010742", "title": "Home movies - Historical drama pick - Queen Margot (Cohen media, $29.98).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010743", "title": "Home movies - On demand pick - The cosmopolitans (Amazon, free for Prime members).", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_010744", "title": "Readings - Experiments in seeing: Godard's pedagogical wam-up for Histoire(s) du cinema.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010745", "title": "In brief - Hou Hsiao-hsien.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010746", "title": "In brief - Film and urban space: critical possibilities.", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010742", "title": "Home movies - Historical drama pick - Queen Margot (Cohen media, $29.98)."}
-next: {"id": "upfiperiod_010744", "title": "Readings - Experiments in seeing: Godard's pedagogical wam-up for Histoire(s) du cinema."}
-citations: {"chicago": "Morgan Wilcock, “Home movies - On demand pick - The cosmopolitans (Amazon, free for Prime members),” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 77.", "mla": "Wilcock, Morgan. “Home movies - On demand pick - The cosmopolitans (Amazon, free for Prime members).” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 77.", "apa": "Wilcock, M. (2014, Sept-Oct). Home movies - On demand pick - The cosmopolitans (Amazon, free for Prime members). <em>Film Comment</em>, <em>50</em>(5), 77."}
+nearby: [{"id": "upfiperiod_010740", "title": "Home movies. Classic Hollywood pick - I've always loved you (Olive films, $24.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010741", "title": "Home movies. Blu-ray pick - Herzog: the collection (Shout! factory, $159.99).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010742", "title": "Home movies. Historical drama pick - Queen Margot (Cohen media, $29.98).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010743", "title": "Home movies. On demand pick - The cosmopolitans (Amazon, free for Prime members).", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_010744", "title": "Readings. Experiments in seeing: Godard's pedagogical wam-up for Histoire(s) du cinema.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010745", "title": "In brief. Hou Hsiao-hsien.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010746", "title": "In brief. Film and urban space: critical possibilities.", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010742", "title": "Home movies. Historical drama pick - Queen Margot (Cohen media, $29.98)."}
+next: {"id": "upfiperiod_010744", "title": "Readings. Experiments in seeing: Godard's pedagogical wam-up for Histoire(s) du cinema."}
+citations: {"chicago": "Morgan Wilcock, “Home movies. On demand pick - The cosmopolitans (Amazon, free for Prime members),” <em>Film Comment</em> 50, no. 5 (Sept-Oct 2014): 77.", "mla": "Wilcock, Morgan. “Home movies. On demand pick - The cosmopolitans (Amazon, free for Prime members).” <em>Film Comment</em>, vol. 50, no. 5, Sept-Oct 2014, p. 77.", "apa": "Wilcock, M. (2014, Sept-Oct). Home movies. On demand pick - The cosmopolitans (Amazon, free for Prime members). <em>Film Comment</em>, <em>50</em>(5), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

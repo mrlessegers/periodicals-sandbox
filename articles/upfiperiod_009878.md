@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Running on empty - no ideas? no problem."
-title_html: "Opening shots - Running on empty - no ideas? no problem."
+title: "Opening shots. Running on empty - no ideas? no problem."
+title_html: "Opening shots. Running on empty - no ideas? no problem."
 permalink: "/articles/upfiperiod_009878.html"
 objectid: "upfiperiod_009878"
 article_identifier: "UPFI-TCC-PER-00148.017"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 17
 issue_total: 71
-nearby: [{"id": "upfiperiod_009875", "title": "Opening shots - Site specifics - food for thought.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009876", "title": "Opening shots - The last 10 films I've seen: Gregory Crewdson.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009877", "title": "Opening shots - Film comment's trivial top 20 - most memorable instances of people playing themselves.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009878", "title": "Opening shots - Running on empty - no ideas? no problem.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_009879", "title": "Hot set - Country of origin: on location in Tuscany with Abbas Kiarostami and Juliette Binoche.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009880", "title": "The accidental auteurist - The uncertainty principle - Corneliu Porumboiu and the Romanian resurgence.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009881", "title": "Sound - Bright future: anvil: the heavy metal band that won't go away.", "pages": "p. 16 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009877", "title": "Opening shots - Film comment's trivial top 20 - most memorable instances of people playing themselves."}
+nearby: [{"id": "upfiperiod_009875", "title": "Opening shots. Site specifics - food for thought.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009876", "title": "Opening shots. The last 10 films I've seen: Gregory Crewdson.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009877", "title": "Opening shots. Film comment's trivial top 20 - most memorable instances of people playing themselves.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009878", "title": "Opening shots. Running on empty - no ideas? no problem.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_009879", "title": "Hot set - Country of origin: on location in Tuscany with Abbas Kiarostami and Juliette Binoche.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009880", "title": "The accidental auteurist - The uncertainty principle - Corneliu Porumboiu and the Romanian resurgence.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009881", "title": "Sound. Bright future: anvil: the heavy metal band that won't go away.", "pages": "p. 16 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009877", "title": "Opening shots. Film comment's trivial top 20 - most memorable instances of people playing themselves."}
 next: {"id": "upfiperiod_009879", "title": "Hot set - Country of origin: on location in Tuscany with Abbas Kiarostami and Juliette Binoche."}
-citations: {"chicago": "“Opening shots - Running on empty - no ideas? no problem,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 11.", "mla": "“Opening shots - Running on empty - no ideas? no problem.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 11.", "apa": "(2009, Nov-Dec). Opening shots - Running on empty - no ideas? no problem. <em>Film Comment</em>, <em>45</em>(6), 11."}
+citations: {"chicago": "“Opening shots. Running on empty - no ideas? no problem,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 11.", "mla": "“Opening shots. Running on empty - no ideas? no problem.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 11.", "apa": "(2009, Nov-Dec). Opening shots. Running on empty - no ideas? no problem. <em>Film Comment</em>, <em>45</em>(6), 11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

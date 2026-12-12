@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Cryptz (BIG CITY/FULL MOON)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Cryptz</em> (BIG CITY/FULL MOON)."
+title: "The Video Eye of Dr. Cyclops. Cryptz (BIG CITY/FULL MOON)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Cryptz</em> (BIG CITY/FULL MOON)."
 permalink: "/articles/upfiperiod_013868.html"
 objectid: "upfiperiod_013868"
 article_identifier: "UPFI-TCC-PER-00277.006"
@@ -26,10 +26,10 @@ issue_year: "2002"
 link_external: ""
 position: 6
 issue_total: 23
-nearby: [{"id": "upfiperiod_013865", "title": "Signs of (Alien) Life", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_013866", "title": "The Video Eye of Dr. Cyclops - <em>The Attic Expeditions</em> (FIRST LOOK).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013867", "title": "The Video Eye of Dr. Cyclops - <em>How to Make a Monster</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013868", "title": "The Video Eye of Dr. Cyclops - <em>Cryptz</em> (BIG CITY/FULL MOON).", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_013869", "title": "The Video Eye of Dr. Cyclops - <em>Beneath Loch Ness</em> (DIMENSION).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013870", "title": "The Video Eye of Dr. Cyclops - <em>Voodoo Nightmare</em> (VANGUARD).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013871", "title": "Bugging Out", "pages": "pp. 34-37 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013867", "title": "The Video Eye of Dr. Cyclops - <em>How to Make a Monster</em> (COLUMBIA TRISTAR)."}
-next: {"id": "upfiperiod_013869", "title": "The Video Eye of Dr. Cyclops - <em>Beneath Loch Ness</em> (DIMENSION)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Cryptz</em> (BIG CITY/FULL MOON),” <em>Fangoria</em> no. 215 (Aug 2002): 32–33.", "mla": "“The Video Eye of Dr. Cyclops - <em>Cryptz</em> (BIG CITY/FULL MOON).” <em>Fangoria</em>, no. 215, Aug 2002, pp. 32–33.", "apa": "(2002, Aug). The Video Eye of Dr. Cyclops - Cryptz (BIG CITY/FULL MOON). <em>Fangoria</em>(215), 32–33."}
+nearby: [{"id": "upfiperiod_013865", "title": "Signs of (Alien) Life", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_013866", "title": "The Video Eye of Dr. Cyclops. <em>The Attic Expeditions</em> (FIRST LOOK).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013867", "title": "The Video Eye of Dr. Cyclops. <em>How to Make a Monster</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013868", "title": "The Video Eye of Dr. Cyclops. <em>Cryptz</em> (BIG CITY/FULL MOON).", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_013869", "title": "The Video Eye of Dr. Cyclops. <em>Beneath Loch Ness</em> (DIMENSION).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013870", "title": "The Video Eye of Dr. Cyclops. <em>Voodoo Nightmare</em> (VANGUARD).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013871", "title": "Bugging Out", "pages": "pp. 34-37 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013867", "title": "The Video Eye of Dr. Cyclops. <em>How to Make a Monster</em> (COLUMBIA TRISTAR)."}
+next: {"id": "upfiperiod_013869", "title": "The Video Eye of Dr. Cyclops. <em>Beneath Loch Ness</em> (DIMENSION)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Cryptz</em> (BIG CITY/FULL MOON),” <em>Fangoria</em> no. 215 (Aug 2002): 32–33.", "mla": "“The Video Eye of Dr. Cyclops. <em>Cryptz</em> (BIG CITY/FULL MOON).” <em>Fangoria</em>, no. 215, Aug 2002, pp. 32–33.", "apa": "(2002, Aug). The Video Eye of Dr. Cyclops. Cryptz (BIG CITY/FULL MOON). <em>Fangoria</em>(215), 32–33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

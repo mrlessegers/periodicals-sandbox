@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - Shure HTS home theater system."
-title_html: "Hardware reviews - Shure HTS home theater system."
+title: "Hardware reviews. Shure HTS home theater system."
+title_html: "Hardware reviews. Shure HTS home theater system."
 permalink: "/articles/upfiperiod_014428.html"
 objectid: "upfiperiod_014428"
 article_identifier: "UPFI-TCC-PER-00171.024"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 24
 issue_total: 51
-nearby: [{"id": "upfiperiod_014425", "title": "Hardware reviews - Band & OIufsen video system 5500.", "pages": "pp. 77-83 (7 p)", "here": false}, {"id": "upfiperiod_014426", "title": "Hardware reviews - Runco super IDTV.", "pages": "pp. 84-88 (5 p)", "here": false}, {"id": "upfiperiod_014427", "title": "Hardware reviews - The Pulsa Prodigy 200XL projector.", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014428", "title": "Hardware reviews - Shure HTS home theater system.", "pages": "pp. 92-98 (7 p)", "here": true}, {"id": "upfiperiod_014429", "title": "Hardware reviews - The Lexicon CP-3 surround sound processor.", "pages": "pp. 98-105 (8 p)", "here": false}, {"id": "upfiperiod_014430", "title": "Hardware reviews - The great line double shoot-out.", "pages": "pp. 105-110 (6 p)", "here": false}, {"id": "upfiperiod_014431", "title": "Hardware reviews - Line doubler comparison setup.", "pages": "pp. 111-114 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014427", "title": "Hardware reviews - The Pulsa Prodigy 200XL projector."}
-next: {"id": "upfiperiod_014429", "title": "Hardware reviews - The Lexicon CP-3 surround sound processor."}
-citations: {"chicago": "Dan Sweeney, “Hardware reviews - Shure HTS home theater system,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 92–98.", "mla": "Sweeney, Dan. “Hardware reviews - Shure HTS home theater system.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 92–98.", "apa": "Sweeney, D. (1991/1992, Winter). Hardware reviews - Shure HTS home theater system. <em>The Perfect Vision</em>, <em>3</em>(12), 92–98."}
+nearby: [{"id": "upfiperiod_014425", "title": "Hardware reviews. Band & OIufsen video system 5500.", "pages": "pp. 77-83 (7 p)", "here": false}, {"id": "upfiperiod_014426", "title": "Hardware reviews. Runco super IDTV.", "pages": "pp. 84-88 (5 p)", "here": false}, {"id": "upfiperiod_014427", "title": "Hardware reviews. The Pulsa Prodigy 200XL projector.", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014428", "title": "Hardware reviews. Shure HTS home theater system.", "pages": "pp. 92-98 (7 p)", "here": true}, {"id": "upfiperiod_014429", "title": "Hardware reviews. The Lexicon CP-3 surround sound processor.", "pages": "pp. 98-105 (8 p)", "here": false}, {"id": "upfiperiod_014430", "title": "Hardware reviews. The great line double shoot-out.", "pages": "pp. 105-110 (6 p)", "here": false}, {"id": "upfiperiod_014431", "title": "Hardware reviews. Line doubler comparison setup.", "pages": "pp. 111-114 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014427", "title": "Hardware reviews. The Pulsa Prodigy 200XL projector."}
+next: {"id": "upfiperiod_014429", "title": "Hardware reviews. The Lexicon CP-3 surround sound processor."}
+citations: {"chicago": "Dan Sweeney, “Hardware reviews. Shure HTS home theater system,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 92–98.", "mla": "Sweeney, Dan. “Hardware reviews. Shure HTS home theater system.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 92–98.", "apa": "Sweeney, D. (1991/1992, Winter). Hardware reviews. Shure HTS home theater system. <em>The Perfect Vision</em>, <em>3</em>(12), 92–98."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

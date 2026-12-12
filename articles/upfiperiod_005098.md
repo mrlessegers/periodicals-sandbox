@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fellini Satyricon (aka Satyricon)."
-title_html: "Video - <em>Fellini Satyricon (aka Satyricon)</em>."
+title: "Video. Fellini Satyricon (aka Satyricon)."
+title_html: "Video. <em>Fellini Satyricon (aka Satyricon)</em>."
 permalink: "/articles/upfiperiod_005098.html"
 objectid: "upfiperiod_005098"
 article_identifier: "UPFI-TCC-PER-00093.076"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 76
 issue_total: 109
-nearby: [{"id": "upfiperiod_005095", "title": "Video - <em>Carmen</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005096", "title": "Video - <em>Ciao, Federico!</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005097", "title": "Video - <em>Cria Cuervos</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005098", "title": "Video - <em>Fellini Satyricon (aka Satyricon)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005099", "title": "Video - <em>Le Femme infidele (The Unfaithful Wife)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005100", "title": "Video - <em>Golden Balls (Huervos de Oro)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005101", "title": "Video - <em>The Hawk</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005097", "title": "Video - <em>Cria Cuervos</em>."}
-next: {"id": "upfiperiod_005099", "title": "Video - <em>Le Femme infidele (The Unfaithful Wife)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Fellini Satyricon (aka Satyricon)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Fellini Satyricon (aka Satyricon)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Fellini Satyricon (aka Satyricon). <em>Sight and Sound</em>, <em>4</em>(12), 62."}
+nearby: [{"id": "upfiperiod_005095", "title": "Video. <em>Carmen</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005096", "title": "Video. <em>Ciao, Federico!</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005097", "title": "Video. <em>Cria Cuervos</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005098", "title": "Video. <em>Fellini Satyricon (aka Satyricon)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005099", "title": "Video. <em>Le Femme infidele (The Unfaithful Wife)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005100", "title": "Video. <em>Golden Balls (Huervos de Oro)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005101", "title": "Video. <em>The Hawk</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005097", "title": "Video. <em>Cria Cuervos</em>."}
+next: {"id": "upfiperiod_005099", "title": "Video. <em>Le Femme infidele (The Unfaithful Wife)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Fellini Satyricon (aka Satyricon)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Fellini Satyricon (aka Satyricon)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Fellini Satyricon (aka Satyricon). <em>Sight and Sound</em>, <em>4</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Steven Spielberg."
-title_html: "Books - Steven Spielberg."
+title: "Books. Steven Spielberg."
+title_html: "Books. Steven Spielberg."
 permalink: "/articles/upfiperiod_007066.html"
 objectid: "upfiperiod_007066"
 article_identifier: "UPFI-TCC-PER-00111.014"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 14
 issue_total: 125
-nearby: [{"id": "upfiperiod_007063", "title": "Books - Driving under the affluence.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007064", "title": "Books - De Toth on De Toth: putting the drama in front of the camera.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007065", "title": "Books - Jean Arthur: The Acress Nobody Knew.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007066", "title": "Books - Steven Spielberg.", "pages": "P. 30 (1 p)", "here": true}, {"id": "upfiperiod_007067", "title": "Books - Before the animation begins: the art and lives of Disney inspirational sketch artists.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007068", "title": "Books - City of dreams; the making and remaking of Universal Pictures.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007069", "title": "Books - The crowded prairie: American national identity in the Hollywood western.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007065", "title": "Books - Jean Arthur: The Acress Nobody Knew."}
-next: {"id": "upfiperiod_007067", "title": "Books - Before the animation begins: the art and lives of Disney inspirational sketch artists."}
-citations: {"chicago": "Nick Roddick, “Books - Steven Spielberg,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 30.", "mla": "Roddick, Nick. “Books - Steven Spielberg.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 30.", "apa": "Roddick, N. (1997, Aug). Books - Steven Spielberg. <em>Sight and Sound</em>, <em>7</em>(8), 30."}
+nearby: [{"id": "upfiperiod_007063", "title": "Books. Driving under the affluence.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007064", "title": "Books. De Toth on De Toth: putting the drama in front of the camera.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007065", "title": "Books. Jean Arthur: The Acress Nobody Knew.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007066", "title": "Books. Steven Spielberg.", "pages": "P. 30 (1 p)", "here": true}, {"id": "upfiperiod_007067", "title": "Books. Before the animation begins: the art and lives of Disney inspirational sketch artists.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007068", "title": "Books. City of dreams; the making and remaking of Universal Pictures.", "pages": "P. 30 (1 p)", "here": false}, {"id": "upfiperiod_007069", "title": "Books. The crowded prairie: American national identity in the Hollywood western.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007065", "title": "Books. Jean Arthur: The Acress Nobody Knew."}
+next: {"id": "upfiperiod_007067", "title": "Books. Before the animation begins: the art and lives of Disney inspirational sketch artists."}
+citations: {"chicago": "Nick Roddick, “Books. Steven Spielberg,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 30.", "mla": "Roddick, Nick. “Books. Steven Spielberg.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 30.", "apa": "Roddick, N. (1997, Aug). Books. Steven Spielberg. <em>Sight and Sound</em>, <em>7</em>(8), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

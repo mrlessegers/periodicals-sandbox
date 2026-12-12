@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Flirting with disaster."
-title_html: "Video - Flirting with disaster."
+title: "Video. Flirting with disaster."
+title_html: "Video. Flirting with disaster."
 permalink: "/articles/upfiperiod_007228.html"
 objectid: "upfiperiod_007228"
 article_identifier: "UPFI-TCC-PER-00112.050"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 50
 issue_total: 90
-nearby: [{"id": "upfiperiod_007225", "title": "Video - Bound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007226", "title": "Video - Extreme measures.", "pages": "", "here": false}, {"id": "upfiperiod_007227", "title": "Video - Fled.", "pages": "", "here": false}, {"id": "upfiperiod_007228", "title": "Video - Flirting with disaster.", "pages": "", "here": true}, {"id": "upfiperiod_007229", "title": "Video - Fly away home.", "pages": "", "here": false}, {"id": "upfiperiod_007230", "title": "Video - The frighteners.", "pages": "", "here": false}, {"id": "upfiperiod_007231", "title": "Video - Home for the holidays.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007227", "title": "Video - Fled."}
-next: {"id": "upfiperiod_007229", "title": "Video - Fly away home."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Flirting with disaster,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Flirting with disaster.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Flirting with disaster. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007225", "title": "Video. Bound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007226", "title": "Video. Extreme measures.", "pages": "", "here": false}, {"id": "upfiperiod_007227", "title": "Video. Fled.", "pages": "", "here": false}, {"id": "upfiperiod_007228", "title": "Video. Flirting with disaster.", "pages": "", "here": true}, {"id": "upfiperiod_007229", "title": "Video. Fly away home.", "pages": "", "here": false}, {"id": "upfiperiod_007230", "title": "Video. The frighteners.", "pages": "", "here": false}, {"id": "upfiperiod_007231", "title": "Video. Home for the holidays.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007227", "title": "Video. Fled."}
+next: {"id": "upfiperiod_007229", "title": "Video. Fly away home."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Flirting with disaster,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Flirting with disaster.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Flirting with disaster. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

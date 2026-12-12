@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Twilight man."
-title_html: "Video - Twilight man."
+title: "Video. Twilight man."
+title_html: "Video. Twilight man."
 permalink: "/articles/upfiperiod_007243.html"
 objectid: "upfiperiod_007243"
 article_identifier: "UPFI-TCC-PER-00112.065"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 65
 issue_total: 90
-nearby: [{"id": "upfiperiod_007240", "title": "Video - Power of attorney.", "pages": "", "here": false}, {"id": "upfiperiod_007241", "title": "Video - To Gillian on her 37th birthday.", "pages": "", "here": false}, {"id": "upfiperiod_007242", "title": "Private view - Northern exposure.", "pages": "", "here": false}, {"id": "upfiperiod_007243", "title": "Video - Twilight man.", "pages": "", "here": true}, {"id": "upfiperiod_007244", "title": "Video - Ultimate revenge (Sioux city).", "pages": "", "here": false}, {"id": "upfiperiod_007245", "title": "Video - Angel baby.", "pages": "", "here": false}, {"id": "upfiperiod_007246", "title": "Video - Bogus bandits/The devil's brother.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007242", "title": "Private view - Northern exposure."}
-next: {"id": "upfiperiod_007244", "title": "Video - Ultimate revenge (Sioux city)."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Twilight man,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Twilight man.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Twilight man. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007240", "title": "Video. Power of attorney.", "pages": "", "here": false}, {"id": "upfiperiod_007241", "title": "Video. To Gillian on her 37th birthday.", "pages": "", "here": false}, {"id": "upfiperiod_007242", "title": "Private view. Northern exposure.", "pages": "", "here": false}, {"id": "upfiperiod_007243", "title": "Video. Twilight man.", "pages": "", "here": true}, {"id": "upfiperiod_007244", "title": "Video. Ultimate revenge (Sioux city).", "pages": "", "here": false}, {"id": "upfiperiod_007245", "title": "Video. Angel baby.", "pages": "", "here": false}, {"id": "upfiperiod_007246", "title": "Video. Bogus bandits/The devil's brother.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007242", "title": "Private view. Northern exposure."}
+next: {"id": "upfiperiod_007244", "title": "Video. Ultimate revenge (Sioux city)."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Twilight man,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Twilight man.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Twilight man. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Ginger & Rosa."
-title_html: "Short takes - Ginger & Rosa."
+title: "Short takes. Ginger & Rosa."
+title_html: "Short takes. Ginger & Rosa."
 permalink: "/articles/upfiperiod_010325.html"
 objectid: "upfiperiod_010325"
 article_identifier: "UPFI-TCC-PER-00153.037"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 37
 issue_total: 67
-nearby: [{"id": "upfiperiod_010322", "title": "Screenings - Post tenebras lux.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_010323", "title": "Screenings - An oversimplification of her beauty.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_010324", "title": "Short takes - Gimme the loot.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010325", "title": "Short takes - Ginger & Rosa.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_010326", "title": "Short takes - Midnight's children.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010327", "title": "Short takes - The place beyodn the pines.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010328", "title": "Short takes - The we and the I.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010324", "title": "Short takes - Gimme the loot."}
-next: {"id": "upfiperiod_010326", "title": "Short takes - Midnight's children."}
-citations: {"chicago": "Nicolas Rapold, “Short takes - Ginger & Rosa,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 70.", "mla": "Rapold, Nicolas. “Short takes - Ginger & Rosa.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 70.", "apa": "Rapold, N. (2013, Mar-Apr). Short takes - Ginger & Rosa. <em>Film Comment</em>, <em>49</em>(2), 70."}
+nearby: [{"id": "upfiperiod_010322", "title": "Screenings. Post tenebras lux.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_010323", "title": "Screenings. An oversimplification of her beauty.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_010324", "title": "Short takes. Gimme the loot.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010325", "title": "Short takes. Ginger & Rosa.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_010326", "title": "Short takes. Midnight's children.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010327", "title": "Short takes. The place beyodn the pines.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010328", "title": "Short takes. The we and the I.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010324", "title": "Short takes. Gimme the loot."}
+next: {"id": "upfiperiod_010326", "title": "Short takes. Midnight's children."}
+citations: {"chicago": "Nicolas Rapold, “Short takes. Ginger & Rosa,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 70.", "mla": "Rapold, Nicolas. “Short takes. Ginger & Rosa.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 70.", "apa": "Rapold, N. (2013, Mar-Apr). Short takes. Ginger & Rosa. <em>Film Comment</em>, <em>49</em>(2), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

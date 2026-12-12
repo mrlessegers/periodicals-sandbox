@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 40
 issue_total: 41
-nearby: [{"id": "upfiperiod_014664", "title": "Software reviews - The science fiction collection.", "pages": "pp. 138-142 (5 p)", "here": false}, {"id": "upfiperiod_014665", "title": "Software reviews - Phantom of the rue morgue.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014666", "title": "Software reviews - Mickey mouse: the black and white years.", "pages": "p. 144 (1 p)", "here": false}, {"id": "upfiperiod_014667", "title": "Part II: the year's best films.", "pages": "pp. 146-153 (8 p)", "here": true}, {"id": "upfiperiod_014668", "title": "Part III: new issues on laser.", "pages": "pp. 154-156 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_014666", "title": "Software reviews - Mickey mouse: the black and white years."}
+nearby: [{"id": "upfiperiod_014664", "title": "Software reviews. The science fiction collection.", "pages": "pp. 138-142 (5 p)", "here": false}, {"id": "upfiperiod_014665", "title": "Software reviews. Phantom of the rue morgue.", "pages": "p. 142 (1 p)", "here": false}, {"id": "upfiperiod_014666", "title": "Software reviews. Mickey mouse: the black and white years.", "pages": "p. 144 (1 p)", "here": false}, {"id": "upfiperiod_014667", "title": "Part II: the year's best films.", "pages": "pp. 146-153 (8 p)", "here": true}, {"id": "upfiperiod_014668", "title": "Part III: new issues on laser.", "pages": "pp. 154-156 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_014666", "title": "Software reviews. Mickey mouse: the black and white years."}
 next: {"id": "upfiperiod_014668", "title": "Part III: new issues on laser."}
 citations: {"chicago": "Harry Pearson, “Part II: the year's best films,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 146–153.", "mla": "Pearson, Harry. “Part II: the year's best films.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 146–153.", "apa": "Pearson, H. (1994, Spring). Part II: the year's best films. <em>The Perfect Vision</em>, <em>6</em>(21), 146–153."}
 location: "Teddy Co Periodical Collection Section"

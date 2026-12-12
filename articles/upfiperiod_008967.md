@@ -26,9 +26,9 @@ issue_year: "2016"
 link_external: ""
 position: 35
 issue_total: 95
-nearby: [{"id": "upfiperiod_008964", "title": "Lock, stock barrel.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008965", "title": "Primal screen: the world of silent cinema.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008966", "title": "The nos have it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008967", "title": "Crest to the wave.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008968", "title": "Reviews - From afar.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_008969", "title": "Reviews - A poem is a naked person.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008970", "title": "Reviews - Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008964", "title": "Lock, stock barrel.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_008965", "title": "Primal screen: the world of silent cinema.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008966", "title": "The nos have it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008967", "title": "Crest to the wave.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008968", "title": "Reviews. From afar.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_008969", "title": "Reviews. A poem is a naked person.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008970", "title": "Reviews. Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_008966", "title": "The nos have it."}
-next: {"id": "upfiperiod_008968", "title": "Reviews - From afar."}
+next: {"id": "upfiperiod_008968", "title": "Reviews. From afar."}
 citations: {"chicago": "Peter Hames, “Crest to the wave,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 61.", "mla": "Hames, Peter. “Crest to the wave.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 61.", "apa": "Hames, P. (2016, Aug). Crest to the wave. <em>Sight and Sound</em>, <em>26</em>(8), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

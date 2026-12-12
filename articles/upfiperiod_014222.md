@@ -26,9 +26,9 @@ issue_year: "1984"
 link_external: ""
 position: 2
 issue_total: 31
-nearby: [{"id": "upfiperiod_014221", "title": "From the Editor", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014222", "title": "New Products", "pages": "pp. 20-30 (11 p)", "here": true}, {"id": "upfiperiod_014223", "title": "The Bookshelf - <em>Elstree</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014224", "title": "The Bookshelf - <em>Tales of the Hollywood Raj</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014225", "title": "The Bookshelf - <em>New German Film: The Displaced Image</em>.", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014221", "title": "From the Editor", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014222", "title": "New Products", "pages": "pp. 20-30 (11 p)", "here": true}, {"id": "upfiperiod_014223", "title": "The Bookshelf. <em>Elstree</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014224", "title": "The Bookshelf. <em>Tales of the Hollywood Raj</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014225", "title": "The Bookshelf. <em>New German Film: The Displaced Image</em>.", "pages": "p. 32 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014221", "title": "From the Editor"}
-next: {"id": "upfiperiod_014223", "title": "The Bookshelf - <em>Elstree</em>."}
+next: {"id": "upfiperiod_014223", "title": "The Bookshelf. <em>Elstree</em>."}
 citations: {"chicago": "“New Products,” <em>American Cinematographer</em> 65, no. 6 (June 1984): 20–30.", "mla": "“New Products.” <em>American Cinematographer</em>, vol. 65, no. 6, June 1984, pp. 20–30.", "apa": "(1984, June). New Products. <em>American Cinematographer</em>, <em>65</em>(6), 20–30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

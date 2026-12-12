@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Boyfriends."
-title_html: "Video - <em>Boyfriends</em>."
+title: "Video. Boyfriends."
+title_html: "Video. <em>Boyfriends</em>."
 permalink: "/articles/upfiperiod_006832.html"
 objectid: "upfiperiod_006832"
 article_identifier: "UPFI-TCC-PER-00108.106"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 106
 issue_total: 133
-nearby: [{"id": "upfiperiod_006829", "title": "Video - <em>Silent Trigger</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006830", "title": "Video - <em>Skycraper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006831", "title": "Video - <em>Adventure of Captain Fabian/La taverne de New Orleans</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006832", "title": "Video - <em>Boyfriends</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006833", "title": "Video - <em>Brazil</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006834", "title": "Video - <em>Carrie</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006835", "title": "Video - <em>Clockers</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006831", "title": "Video - <em>Adventure of Captain Fabian/La taverne de New Orleans</em>."}
-next: {"id": "upfiperiod_006833", "title": "Video - <em>Brazil</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Boyfriends</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Boyfriends</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - Boyfriends. <em>Sight and Sound</em>, <em>7</em>(5), 61."}
+nearby: [{"id": "upfiperiod_006829", "title": "Video. <em>Silent Trigger</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006830", "title": "Video. <em>Skycraper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006831", "title": "Video. <em>Adventure of Captain Fabian/La taverne de New Orleans</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006832", "title": "Video. <em>Boyfriends</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006833", "title": "Video. <em>Brazil</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006834", "title": "Video. <em>Carrie</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006835", "title": "Video. <em>Clockers</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006831", "title": "Video. <em>Adventure of Captain Fabian/La taverne de New Orleans</em>."}
+next: {"id": "upfiperiod_006833", "title": "Video. <em>Brazil</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Boyfriends</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Boyfriends</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. Boyfriends. <em>Sight and Sound</em>, <em>7</em>(5), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Paradine case."
-title_html: "Video - The Paradine case."
+title: "Video. The Paradine case."
+title_html: "Video. The Paradine case."
 permalink: "/articles/upfiperiod_008321.html"
 objectid: "upfiperiod_008321"
 article_identifier: "UPFI-TCC-PER-00122.077"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 77
 issue_total: 99
-nearby: [{"id": "upfiperiod_008318", "title": "Video - Kevin & Perry go large.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008319", "title": "Video - The virgin suicides.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008320", "title": "Video - The last September.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008321", "title": "Video - The Paradine case.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008322", "title": "Video - The perfect storm.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008323", "title": "Video - Prizzi's horror.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008324", "title": "Video - Rebecca.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008320", "title": "Video - The last September."}
-next: {"id": "upfiperiod_008322", "title": "Video - The perfect storm."}
-citations: {"chicago": "Geoffrey Macnab, “Video - The Paradine case,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video - The Paradine case.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video - The Paradine case. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
+nearby: [{"id": "upfiperiod_008318", "title": "Video. Kevin & Perry go large.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008319", "title": "Video. The virgin suicides.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008320", "title": "Video. The last September.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008321", "title": "Video. The Paradine case.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008322", "title": "Video. The perfect storm.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008323", "title": "Video. Prizzi's horror.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008324", "title": "Video. Rebecca.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008320", "title": "Video. The last September."}
+next: {"id": "upfiperiod_008322", "title": "Video. The perfect storm."}
+citations: {"chicago": "Geoffrey Macnab, “Video. The Paradine case,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video. The Paradine case.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video. The Paradine case. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - 1492: Conquest of Paradise."
-title_html: "Video - <em>1492: Conquest of Paradise</em>."
+title: "Video. 1492: Conquest of Paradise."
+title_html: "Video. <em>1492: Conquest of Paradise</em>."
 permalink: "/articles/upfiperiod_004409.html"
 objectid: "upfiperiod_004409"
 article_identifier: "UPFI-TCC-PER-00087.085"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 85
 issue_total: 121
-nearby: [{"id": "upfiperiod_004406", "title": "Video - <em>Don's Party</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004407", "title": "Video - <em>Don't Look Now</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004408", "title": "Video - <em>The Firemen's Ball (Hori, ma panenko)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004409", "title": "Video - <em>1492: Conquest of Paradise</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004410", "title": "Video - <em>The Heartbreak Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004411", "title": "Video - <em>Un homme at Une Femme</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004412", "title": "Video - <em>Honeymood in Vegas</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004408", "title": "Video - <em>The Firemen's Ball (Hori, ma panenko)</em>."}
-next: {"id": "upfiperiod_004410", "title": "Video - <em>The Heartbreak Kid</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>1492: Conquest of Paradise</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>1492: Conquest of Paradise</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - 1492: Conquest of Paradise. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+nearby: [{"id": "upfiperiod_004406", "title": "Video. <em>Don's Party</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004407", "title": "Video. <em>Don't Look Now</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004408", "title": "Video. <em>The Firemen's Ball (Hori, ma panenko)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004409", "title": "Video. <em>1492: Conquest of Paradise</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004410", "title": "Video. <em>The Heartbreak Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004411", "title": "Video. <em>Un homme at Une Femme</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004412", "title": "Video. <em>Honeymood in Vegas</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004408", "title": "Video. <em>The Firemen's Ball (Hori, ma panenko)</em>."}
+next: {"id": "upfiperiod_004410", "title": "Video. <em>The Heartbreak Kid</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>1492: Conquest of Paradise</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>1492: Conquest of Paradise</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. 1492: Conquest of Paradise. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

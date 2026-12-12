@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The Orchid Eater."
-title_html: "Nightmare Library - <em>The Orchid Eater</em>."
+title: "Nightmare Library. The Orchid Eater."
+title_html: "Nightmare Library. <em>The Orchid Eater</em>."
 permalink: "/articles/upfiperiod_013422.html"
 objectid: "upfiperiod_013422"
 article_identifier: "UPFI-TCC-PER-00256.022"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_013419", "title": "Nightmare Library - <em>Haunted: Tales of the Grotesque</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013420", "title": "Nightmare Library - <em>Pictures at an Execution</em>.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_013421", "title": "Nightmare Library - <em>Down and Dirty: Hollywood's Exploitation Filmmakers and Their Movies</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_013422", "title": "Nightmare Library - <em>The Orchid Eater</em>.", "pages": "p. 71 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_013421", "title": "Nightmare Library - <em>Down and Dirty: Hollywood's Exploitation Filmmakers and Their Movies</em>."}
+nearby: [{"id": "upfiperiod_013419", "title": "Nightmare Library. <em>Haunted: Tales of the Grotesque</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013420", "title": "Nightmare Library. <em>Pictures at an Execution</em>.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_013421", "title": "Nightmare Library. <em>Down and Dirty: Hollywood's Exploitation Filmmakers and Their Movies</em>.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_013422", "title": "Nightmare Library. <em>The Orchid Eater</em>.", "pages": "p. 71 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_013421", "title": "Nightmare Library. <em>Down and Dirty: Hollywood's Exploitation Filmmakers and Their Movies</em>."}
 next: null
-citations: {"chicago": "Don Kaye, “Nightmare Library - <em>The Orchid Eater</em>,” <em>Fangoria</em> no. 132 (May 1994): 71.", "mla": "Kaye, Don. “Nightmare Library - <em>The Orchid Eater</em>.” <em>Fangoria</em>, no. 132, May 1994, p. 71.", "apa": "Kaye, D. (1994, May). Nightmare Library - The Orchid Eater. <em>Fangoria</em>(132), 71."}
+citations: {"chicago": "Don Kaye, “Nightmare Library. <em>The Orchid Eater</em>,” <em>Fangoria</em> no. 132 (May 1994): 71.", "mla": "Kaye, Don. “Nightmare Library. <em>The Orchid Eater</em>.” <em>Fangoria</em>, no. 132, May 1994, p. 71.", "apa": "Kaye, D. (1994, May). Nightmare Library. The Orchid Eater. <em>Fangoria</em>(132), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

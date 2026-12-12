@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Only You."
-title_html: "Reviews - Only You."
+title: "Reviews. Only You."
+title_html: "Reviews. Only You."
 permalink: "/articles/upfiperiod_005252.html"
 objectid: "upfiperiod_005252"
 article_identifier: "UPFI-TCC-PER-00095.026"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 26
 issue_total: 89
-nearby: [{"id": "upfiperiod_005249", "title": "Reviews - Heavenly Creatures.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_005250", "title": "Reviews - Interview with the Vampire: The Vampire Chronicles.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_005251", "title": "Reviews - Leon.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005252", "title": "Reviews - Only You.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_005253", "title": "Reviews - The Pagemaster.", "pages": "pp. 48-50 (2 p)", "here": false}, {"id": "upfiperiod_005254", "title": "Reviews - The Road to Wellvill.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_005255", "title": "Reviews - Rough Diamonds.", "pages": "p. 51 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005251", "title": "Reviews - Leon."}
-next: {"id": "upfiperiod_005253", "title": "Reviews - The Pagemaster."}
-citations: {"chicago": "Jo Comino, “Reviews - Only You,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 48–49.", "mla": "Comino, Jo. “Reviews - Only You.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, pp. 48–49.", "apa": "Comino, J. (1995, Feb). Reviews - Only You. <em>Sight and Sound</em>, <em>5</em>(2), 48–49."}
+nearby: [{"id": "upfiperiod_005249", "title": "Reviews. Heavenly Creatures.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_005250", "title": "Reviews. Interview with the Vampire: The Vampire Chronicles.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_005251", "title": "Reviews. Leon.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005252", "title": "Reviews. Only You.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_005253", "title": "Reviews. The Pagemaster.", "pages": "pp. 48-50 (2 p)", "here": false}, {"id": "upfiperiod_005254", "title": "Reviews. The Road to Wellvill.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_005255", "title": "Reviews. Rough Diamonds.", "pages": "p. 51 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005251", "title": "Reviews. Leon."}
+next: {"id": "upfiperiod_005253", "title": "Reviews. The Pagemaster."}
+citations: {"chicago": "Jo Comino, “Reviews. Only You,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 48–49.", "mla": "Comino, Jo. “Reviews. Only You.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, pp. 48–49.", "apa": "Comino, J. (1995, Feb). Reviews. Only You. <em>Sight and Sound</em>, <em>5</em>(2), 48–49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

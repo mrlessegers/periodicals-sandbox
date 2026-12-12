@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - My Father, the Hero."
-title_html: "Video - My Father, the Hero."
+title: "Video. My Father, the Hero."
+title_html: "Video. My Father, the Hero."
 permalink: "/articles/upfiperiod_005279.html"
 objectid: "upfiperiod_005279"
 article_identifier: "UPFI-TCC-PER-00095.053"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 53
 issue_total: 89
-nearby: [{"id": "upfiperiod_005276", "title": "Video - Hostille Hostages.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005277", "title": "Video - Look Who's Talking Now.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005278", "title": "Video - Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video - My Father, the Hero.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005280", "title": "Video - Renaissance Man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005281", "title": "Video - Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video - Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005278", "title": "Video - Maverick."}
-next: {"id": "upfiperiod_005280", "title": "Video - Renaissance Man."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - My Father, the Hero,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - My Father, the Hero.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - My Father, the Hero. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005276", "title": "Video. Hostille Hostages.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005277", "title": "Video. Look Who's Talking Now.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005278", "title": "Video. Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video. My Father, the Hero.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005280", "title": "Video. Renaissance Man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005281", "title": "Video. Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video. Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005278", "title": "Video. Maverick."}
+next: {"id": "upfiperiod_005280", "title": "Video. Renaissance Man."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. My Father, the Hero,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. My Father, the Hero.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. My Father, the Hero. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

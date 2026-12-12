@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Author, auteur - Tough guys don't trance."
-title_html: "Opening shots - Author, auteur - Tough guys don't trance."
+title: "Opening shots. Author, auteur - Tough guys don't trance."
+title_html: "Opening shots. Author, auteur - Tough guys don't trance."
 permalink: "/articles/upfiperiod_009871.html"
 objectid: "upfiperiod_009871"
 article_identifier: "UPFI-TCC-PER-00148.010"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 10
 issue_total: 71
-nearby: [{"id": "upfiperiod_009868", "title": "Opening shots - Crime in a curry.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009869", "title": "Opening shots - First-class struggle.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009870", "title": "Opening shots - The last 10 films I've seen: Joao Pedro Rodriguez.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009871", "title": "Opening shots - Author, auteur - Tough guys don't trance.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009872", "title": "Opening shots - Not forgotten.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009873", "title": "Opening shots - Up in the air.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009874", "title": "Opening shots - Das roots.", "pages": "p. 10 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009870", "title": "Opening shots - The last 10 films I've seen: Joao Pedro Rodriguez."}
-next: {"id": "upfiperiod_009872", "title": "Opening shots - Not forgotten."}
-citations: {"chicago": "Michael Chaiken, “Opening shots - Author, auteur - Tough guys don't trance,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 8.", "mla": "Chaiken, Michael. “Opening shots - Author, auteur - Tough guys don't trance.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 8.", "apa": "Chaiken, M. (2009, Nov-Dec). Opening shots - Author, auteur - Tough guys don't trance. <em>Film Comment</em>, <em>45</em>(6), 8."}
+nearby: [{"id": "upfiperiod_009868", "title": "Opening shots. Crime in a curry.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009869", "title": "Opening shots. First-class struggle.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009870", "title": "Opening shots. The last 10 films I've seen: Joao Pedro Rodriguez.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009871", "title": "Opening shots. Author, auteur - Tough guys don't trance.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009872", "title": "Opening shots. Not forgotten.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009873", "title": "Opening shots. Up in the air.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_009874", "title": "Opening shots. Das roots.", "pages": "p. 10 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009870", "title": "Opening shots. The last 10 films I've seen: Joao Pedro Rodriguez."}
+next: {"id": "upfiperiod_009872", "title": "Opening shots. Not forgotten."}
+citations: {"chicago": "Michael Chaiken, “Opening shots. Author, auteur - Tough guys don't trance,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 8.", "mla": "Chaiken, Michael. “Opening shots. Author, auteur - Tough guys don't trance.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 8.", "apa": "Chaiken, M. (2009, Nov-Dec). Opening shots. Author, auteur - Tough guys don't trance. <em>Film Comment</em>, <em>45</em>(6), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

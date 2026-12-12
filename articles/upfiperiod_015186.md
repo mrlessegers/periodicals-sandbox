@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinemacabre - Pulse (DIMENSION FILMS)."
-title_html: "Cinemacabre - <em>Pulse</em> (DIMENSION FILMS)."
+title: "Cinemacabre. Pulse (DIMENSION FILMS)."
+title_html: "Cinemacabre. <em>Pulse</em> (DIMENSION FILMS)."
 permalink: "/articles/upfiperiod_015186.html"
 objectid: "upfiperiod_015186"
 article_identifier: "UPFI-TCC-PER-00507.016"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 16
 issue_total: 66
-nearby: [{"id": "upfiperiod_015183", "title": "The Lovely Lady Vampire", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_015184", "title": "It Was a Dark and Stormy Night...", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_015185", "title": "Cinemacabre - <em>The Woods</em> (MGM/UNITED ARTISTS).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_015186", "title": "Cinemacabre - <em>Pulse</em> (DIMENSION FILMS).", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_015187", "title": "Cinemacabre - <em>The Wicker Man</em> (WARNER BROS.).", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_015188", "title": "Cinemacabre - <em>Snakes on a Plane</em> (NEW LINE CINEMA).", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_015189", "title": "Cinemacabre - <em>Halloween: 25 Years of Terror</em> (ANCHOR BAY).", "pages": "pp. 66-68 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_015185", "title": "Cinemacabre - <em>The Woods</em> (MGM/UNITED ARTISTS)."}
-next: {"id": "upfiperiod_015187", "title": "Cinemacabre - <em>The Wicker Man</em> (WARNER BROS.)."}
-citations: {"chicago": "Aaron Von Lupton, “Cinemacabre - <em>Pulse</em> (DIMENSION FILMS),” <em>Rue Morgue</em> no. 61 (Halloween 2006): 63–64.", "mla": "Von Lupton, Aaron. “Cinemacabre - <em>Pulse</em> (DIMENSION FILMS).” <em>Rue Morgue</em>, no. 61, Halloween 2006, pp. 63–64.", "apa": "Von Lupton, A. (2006, Halloween). Cinemacabre - Pulse (DIMENSION FILMS). <em>Rue Morgue</em>(61), 63–64."}
+nearby: [{"id": "upfiperiod_015183", "title": "The Lovely Lady Vampire", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_015184", "title": "It Was a Dark and Stormy Night...", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_015185", "title": "Cinemacabre. <em>The Woods</em> (MGM/UNITED ARTISTS).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_015186", "title": "Cinemacabre. <em>Pulse</em> (DIMENSION FILMS).", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_015187", "title": "Cinemacabre. <em>The Wicker Man</em> (WARNER BROS.).", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_015188", "title": "Cinemacabre. <em>Snakes on a Plane</em> (NEW LINE CINEMA).", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_015189", "title": "Cinemacabre. <em>Halloween: 25 Years of Terror</em> (ANCHOR BAY).", "pages": "pp. 66-68 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_015185", "title": "Cinemacabre. <em>The Woods</em> (MGM/UNITED ARTISTS)."}
+next: {"id": "upfiperiod_015187", "title": "Cinemacabre. <em>The Wicker Man</em> (WARNER BROS.)."}
+citations: {"chicago": "Aaron Von Lupton, “Cinemacabre. <em>Pulse</em> (DIMENSION FILMS),” <em>Rue Morgue</em> no. 61 (Halloween 2006): 63–64.", "mla": "Von Lupton, Aaron. “Cinemacabre. <em>Pulse</em> (DIMENSION FILMS).” <em>Rue Morgue</em>, no. 61, Halloween 2006, pp. 63–64.", "apa": "Von Lupton, A. (2006, Halloween). Cinemacabre. Pulse (DIMENSION FILMS). <em>Rue Morgue</em>(61), 63–64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

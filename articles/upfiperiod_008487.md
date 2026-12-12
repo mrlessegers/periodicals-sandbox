@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The ice harvest."
-title_html: "Reviews - The ice harvest."
+title: "Reviews. The ice harvest."
+title_html: "Reviews. The ice harvest."
 permalink: "/articles/upfiperiod_008487.html"
 objectid: "upfiperiod_008487"
 article_identifier: "UPFI-TCC-PER-00124.049"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 49
 issue_total: 109
-nearby: [{"id": "upfiperiod_008484", "title": "Reviews - Feed.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008485", "title": "Reviews - Fun with Dick and Jane.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_008486", "title": "Reviews - Good night, and good luck.", "pages": "pp. 58, 60 (2 p)", "here": false}, {"id": "upfiperiod_008487", "title": "Reviews - The ice harvest.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008488", "title": "Reviews - Junebug.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008489", "title": "Reviews - The ketchup effect.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008490", "title": "Reviews - The little polar bear the mysterious island.", "pages": "pp. 64, 65 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008486", "title": "Reviews - Good night, and good luck."}
-next: {"id": "upfiperiod_008488", "title": "Reviews - Junebug."}
-citations: {"chicago": "Leslie Felperin, “Reviews - The ice harvest,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 62.", "mla": "Felperin, Leslie. “Reviews - The ice harvest.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 62.", "apa": "Felperin, L. (2005, Mar). Reviews - The ice harvest. <em>Sight and Sound</em>, <em>16</em>(3), 62."}
+nearby: [{"id": "upfiperiod_008484", "title": "Reviews. Feed.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_008485", "title": "Reviews. Fun with Dick and Jane.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_008486", "title": "Reviews. Good night, and good luck.", "pages": "pp. 58, 60 (2 p)", "here": false}, {"id": "upfiperiod_008487", "title": "Reviews. The ice harvest.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008488", "title": "Reviews. Junebug.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_008489", "title": "Reviews. The ketchup effect.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_008490", "title": "Reviews. The little polar bear the mysterious island.", "pages": "pp. 64, 65 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008486", "title": "Reviews. Good night, and good luck."}
+next: {"id": "upfiperiod_008488", "title": "Reviews. Junebug."}
+citations: {"chicago": "Leslie Felperin, “Reviews. The ice harvest,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 62.", "mla": "Felperin, Leslie. “Reviews. The ice harvest.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 62.", "apa": "Felperin, L. (2005, Mar). Reviews. The ice harvest. <em>Sight and Sound</em>, <em>16</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

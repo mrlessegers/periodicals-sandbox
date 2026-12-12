@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Big night."
-title_html: "Reviews - Big night."
+title: "Reviews. Big night."
+title_html: "Reviews. Big night."
 permalink: "/articles/upfiperiod_006876.html"
 objectid: "upfiperiod_006876"
 article_identifier: "UPFI-TCC-PER-00109.016"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 16
 issue_total: 100
-nearby: [{"id": "upfiperiod_006873", "title": "Reviews - absolute power.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006874", "title": "Reviews - Anna Karenina.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006875", "title": "Reviews - Beavis and Butt-head do America.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006876", "title": "Reviews - Big night.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_006877", "title": "Reviews - Crash.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006878", "title": "Reviews - Dangerous control.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_006879", "title": "Reviews - The devil's own.", "pages": "p. 50 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006875", "title": "Reviews - Beavis and Butt-head do America."}
-next: {"id": "upfiperiod_006877", "title": "Reviews - Crash."}
-citations: {"chicago": "Peter Matthews, “Reviews - Big night,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 47–48.", "mla": "Matthews, Peter. “Reviews - Big night.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 47–48.", "apa": "Matthews, P. (1997, June). Reviews - Big night. <em>Sight and Sound</em>, <em>7</em>(6), 47–48."}
+nearby: [{"id": "upfiperiod_006873", "title": "Reviews. absolute power.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006874", "title": "Reviews. Anna Karenina.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006875", "title": "Reviews. Beavis and Butt-head do America.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006876", "title": "Reviews. Big night.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_006877", "title": "Reviews. Crash.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006878", "title": "Reviews. Dangerous control.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_006879", "title": "Reviews. The devil's own.", "pages": "p. 50 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006875", "title": "Reviews. Beavis and Butt-head do America."}
+next: {"id": "upfiperiod_006877", "title": "Reviews. Crash."}
+citations: {"chicago": "Peter Matthews, “Reviews. Big night,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 47–48.", "mla": "Matthews, Peter. “Reviews. Big night.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 47–48.", "apa": "Matthews, P. (1997, June). Reviews. Big night. <em>Sight and Sound</em>, <em>7</em>(6), 47–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

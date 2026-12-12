@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - The quart 90M wandlautsprecher (wall speaker) considering the possibilities."
-title_html: "Hardware reviews - The quart 90M wandlautsprecher (wall speaker) considering the possibilities."
+title: "Hardware reviews. The quart 90M wandlautsprecher (wall speaker) considering the possibilities."
+title_html: "Hardware reviews. The quart 90M wandlautsprecher (wall speaker) considering the possibilities."
 permalink: "/articles/upfiperiod_014471.html"
 objectid: "upfiperiod_014471"
 article_identifier: "UPFI-TCC-PER-00172.016"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 16
 issue_total: 51
-nearby: [{"id": "upfiperiod_014468", "title": "Hardware reviews - The ProScan direct-view monitors the PS20111 and PS27111.", "pages": "pp. 69-74 (6 p)", "here": false}, {"id": "upfiperiod_014469", "title": "Hardware reviews - Three monitors and a mod.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_014470", "title": "Hardware reviews - Technical talk: modifying the proton VT-331.", "pages": "pp. 75-77 (3 p)", "here": false}, {"id": "upfiperiod_014471", "title": "Hardware reviews - The quart 90M wandlautsprecher (wall speaker) considering the possibilities.", "pages": "pp. 77-79 (3 p)", "here": true}, {"id": "upfiperiod_014472", "title": "Hardware reviews - Sonic holography: the carver DPL-3 dolby pro logic surround sound processors/amplifier.", "pages": "pp. 80-82 (3 p)", "here": false}, {"id": "upfiperiod_014473", "title": "Hardware reviews - The M&K MX-1000CC sub-woofing out those lows.", "pages": "pp. 82-86 (5 p)", "here": false}, {"id": "upfiperiod_014474", "title": "Hardware reviews - The Canon L1 camcorder going to great lengths.", "pages": "pp. 87-91 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014470", "title": "Hardware reviews - Technical talk: modifying the proton VT-331."}
-next: {"id": "upfiperiod_014472", "title": "Hardware reviews - Sonic holography: the carver DPL-3 dolby pro logic surround sound processors/amplifier."}
-citations: {"chicago": "Dan Sweeney, “Hardware reviews - The quart 90M wandlautsprecher (wall speaker) considering the possibilities,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 77–79.", "mla": "Sweeney, Dan. “Hardware reviews - The quart 90M wandlautsprecher (wall speaker) considering the possibilities.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 77–79.", "apa": "Sweeney, D. (1992, Spring). Hardware reviews - The quart 90M wandlautsprecher (wall speaker) considering the possibilities. <em>The Perfect Vision</em>, <em>4</em>(13), 77–79."}
+nearby: [{"id": "upfiperiod_014468", "title": "Hardware reviews. The ProScan direct-view monitors the PS20111 and PS27111.", "pages": "pp. 69-74 (6 p)", "here": false}, {"id": "upfiperiod_014469", "title": "Hardware reviews. Three monitors and a mod.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_014470", "title": "Hardware reviews. Technical talk: modifying the proton VT-331.", "pages": "pp. 75-77 (3 p)", "here": false}, {"id": "upfiperiod_014471", "title": "Hardware reviews. The quart 90M wandlautsprecher (wall speaker) considering the possibilities.", "pages": "pp. 77-79 (3 p)", "here": true}, {"id": "upfiperiod_014472", "title": "Hardware reviews. Sonic holography: the carver DPL-3 dolby pro logic surround sound processors/amplifier.", "pages": "pp. 80-82 (3 p)", "here": false}, {"id": "upfiperiod_014473", "title": "Hardware reviews. The M&K MX-1000CC sub-woofing out those lows.", "pages": "pp. 82-86 (5 p)", "here": false}, {"id": "upfiperiod_014474", "title": "Hardware reviews. The Canon L1 camcorder going to great lengths.", "pages": "pp. 87-91 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014470", "title": "Hardware reviews. Technical talk: modifying the proton VT-331."}
+next: {"id": "upfiperiod_014472", "title": "Hardware reviews. Sonic holography: the carver DPL-3 dolby pro logic surround sound processors/amplifier."}
+citations: {"chicago": "Dan Sweeney, “Hardware reviews. The quart 90M wandlautsprecher (wall speaker) considering the possibilities,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 77–79.", "mla": "Sweeney, Dan. “Hardware reviews. The quart 90M wandlautsprecher (wall speaker) considering the possibilities.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 77–79.", "apa": "Sweeney, D. (1992, Spring). Hardware reviews. The quart 90M wandlautsprecher (wall speaker) considering the possibilities. <em>The Perfect Vision</em>, <em>4</em>(13), 77–79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

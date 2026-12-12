@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The nice guys."
-title_html: "Reviews - The nice guys."
+title: "Reviews. The nice guys."
+title_html: "Reviews. The nice guys."
 permalink: "/articles/upfiperiod_008901.html"
 objectid: "upfiperiod_008901"
 article_identifier: "UPFI-TCC-PER-00128.061"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 61
 issue_total: 91
-nearby: [{"id": "upfiperiod_008898", "title": "Reviews - Money monster.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008899", "title": "Reviews - Mon roi.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_008900", "title": "Reviews - Mother's day.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008901", "title": "Reviews - The nice guys.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_008902", "title": "Reviews - Notes on blindness.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008903", "title": "Reviews - The silent form.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008904", "title": "Reviews - Tale of tales.", "pages": "pp. 87-88 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008900", "title": "Reviews - Mother's day."}
-next: {"id": "upfiperiod_008902", "title": "Reviews - Notes on blindness."}
-citations: {"chicago": "Adam Nayman, “Reviews - The nice guys,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 86.", "mla": "Nayman, Adam. “Reviews - The nice guys.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 86.", "apa": "Nayman, A. (2016, July). Reviews - The nice guys. <em>Sight and Sound</em>, <em>26</em>(7), 86."}
+nearby: [{"id": "upfiperiod_008898", "title": "Reviews. Money monster.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008899", "title": "Reviews. Mon roi.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_008900", "title": "Reviews. Mother's day.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008901", "title": "Reviews. The nice guys.", "pages": "p. 86 (1 p)", "here": true}, {"id": "upfiperiod_008902", "title": "Reviews. Notes on blindness.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008903", "title": "Reviews. The silent form.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008904", "title": "Reviews. Tale of tales.", "pages": "pp. 87-88 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008900", "title": "Reviews. Mother's day."}
+next: {"id": "upfiperiod_008902", "title": "Reviews. Notes on blindness."}
+citations: {"chicago": "Adam Nayman, “Reviews. The nice guys,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 86.", "mla": "Nayman, Adam. “Reviews. The nice guys.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 86.", "apa": "Nayman, A. (2016, July). Reviews. The nice guys. <em>Sight and Sound</em>, <em>26</em>(7), 86."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

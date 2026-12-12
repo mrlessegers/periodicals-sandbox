@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - High Tide."
-title_html: "Video - <em>High Tide</em>."
+title: "Video. High Tide."
+title_html: "Video. <em>High Tide</em>."
 permalink: "/articles/upfiperiod_003411.html"
 objectid: "upfiperiod_003411"
 article_identifier: "UPFI-TCC-PER-00079.115"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 115
 issue_total: 151
-nearby: [{"id": "upfiperiod_003408", "title": "Video - <em>Gigi</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003409", "title": "Video - <em>Hanussen</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003410", "title": "Video - <em>High Society</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003411", "title": "Video - <em>High Tide</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003412", "title": "Video - <em>The Hunchback of Notre Dame</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003413", "title": "Video - <em>Inside Daisy Clover</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003414", "title": "Video - <em>JFK</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003410", "title": "Video - <em>High Society</em>."}
-next: {"id": "upfiperiod_003412", "title": "Video - <em>The Hunchback of Notre Dame</em>."}
-citations: {"chicago": "William Green, “Video - <em>High Tide</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 68.", "mla": "Green, William. “Video - <em>High Tide</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 68.", "apa": "Green, W. (1992, Oct). Video - High Tide. <em>Sight and Sound</em>, <em>2</em>(6), 68."}
+nearby: [{"id": "upfiperiod_003408", "title": "Video. <em>Gigi</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003409", "title": "Video. <em>Hanussen</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003410", "title": "Video. <em>High Society</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003411", "title": "Video. <em>High Tide</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003412", "title": "Video. <em>The Hunchback of Notre Dame</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003413", "title": "Video. <em>Inside Daisy Clover</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003414", "title": "Video. <em>JFK</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003410", "title": "Video. <em>High Society</em>."}
+next: {"id": "upfiperiod_003412", "title": "Video. <em>The Hunchback of Notre Dame</em>."}
+citations: {"chicago": "William Green, “Video. <em>High Tide</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 68.", "mla": "Green, William. “Video. <em>High Tide</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 68.", "apa": "Green, W. (1992, Oct). Video. High Tide. <em>Sight and Sound</em>, <em>2</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

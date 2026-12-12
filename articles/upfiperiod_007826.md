@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 12
 issue_total: 119
-nearby: [{"id": "upfiperiod_007823", "title": "Massacre of the innocents.", "pages": "pp. 10-13 (4 p)", "here": false}, {"id": "upfiperiod_007824", "title": "The natural.", "pages": "pp. 14-16 (3 p)", "here": false}, {"id": "upfiperiod_007825", "title": "Sam Fuller perfect pitch.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_007826", "title": "Sight and sound a-z of cinema - v : video.", "pages": "pp. 24-26 (3 p)", "here": true}, {"id": "upfiperiod_007827", "title": "Obituaries - 1996.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007828", "title": "Obituaries - January 1997.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007829", "title": "Obituaries - February.", "pages": "p. 28 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007823", "title": "Massacre of the innocents.", "pages": "pp. 10-13 (4 p)", "here": false}, {"id": "upfiperiod_007824", "title": "The natural.", "pages": "pp. 14-16 (3 p)", "here": false}, {"id": "upfiperiod_007825", "title": "Sam Fuller perfect pitch.", "pages": "pp. 18-22 (5 p)", "here": false}, {"id": "upfiperiod_007826", "title": "Sight and sound a-z of cinema - v : video.", "pages": "pp. 24-26 (3 p)", "here": true}, {"id": "upfiperiod_007827", "title": "Obituaries. 1996.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007828", "title": "Obituaries. January 1997.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_007829", "title": "Obituaries. February.", "pages": "p. 28 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_007825", "title": "Sam Fuller perfect pitch."}
-next: {"id": "upfiperiod_007827", "title": "Obituaries - 1996."}
+next: {"id": "upfiperiod_007827", "title": "Obituaries. 1996."}
 citations: {"chicago": "Richard Falcon, “Sight and sound a-z of cinema - v : video,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 24–26.", "mla": "Falcon, Richard. “Sight and sound a-z of cinema - v : video.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, pp. 24–26.", "apa": "Falcon, R. (1998, Mar). Sight and sound a-z of cinema - v : video. <em>Sight and Sound</em>, <em>8</em>(3), 24–26."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

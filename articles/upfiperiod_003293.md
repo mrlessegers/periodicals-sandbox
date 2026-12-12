@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Laughing Gravy/Chickens Come Home."
-title_html: "Video - <em>Laughing Gravy/Chickens Come Home</em>."
+title: "Video. Laughing Gravy/Chickens Come Home."
+title_html: "Video. <em>Laughing Gravy/Chickens Come Home</em>."
 permalink: "/articles/upfiperiod_003293.html"
 objectid: "upfiperiod_003293"
 article_identifier: "UPFI-TCC-PER-00078.143"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 143
 issue_total: 145
-nearby: [{"id": "upfiperiod_003290", "title": "Video - <em>Dominion Tank Police: Acts 1 &2</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003291", "title": "Video - <em>Duel of Hearts</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003292", "title": "Video - <em>A Ghost in Monte Carlo</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003293", "title": "Video - <em>Laughing Gravy/Chickens Come Home</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003294", "title": "Video - <em>Lonesome Dove</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003295", "title": "If... - Just entertainment.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003292", "title": "Video - <em>A Ghost in Monte Carlo</em>."}
-next: {"id": "upfiperiod_003294", "title": "Video - <em>Lonesome Dove</em>."}
-citations: {"chicago": "William Green, “Video - <em>Laughing Gravy/Chickens Come Home</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video - <em>Laughing Gravy/Chickens Come Home</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video - Laughing Gravy/Chickens Come Home. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
+nearby: [{"id": "upfiperiod_003290", "title": "Video. <em>Dominion Tank Police: Acts 1 &2</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003291", "title": "Video. <em>Duel of Hearts</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003292", "title": "Video. <em>A Ghost in Monte Carlo</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003293", "title": "Video. <em>Laughing Gravy/Chickens Come Home</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003294", "title": "Video. <em>Lonesome Dove</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003295", "title": "If.... Just entertainment.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003292", "title": "Video. <em>A Ghost in Monte Carlo</em>."}
+next: {"id": "upfiperiod_003294", "title": "Video. <em>Lonesome Dove</em>."}
+citations: {"chicago": "William Green, “Video. <em>Laughing Gravy/Chickens Come Home</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video. <em>Laughing Gravy/Chickens Come Home</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video. Laughing Gravy/Chickens Come Home. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

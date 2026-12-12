@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Meet John Doe."
-title_html: "DVD Reviews - Meet John Doe."
+title: "DVD Reviews. Meet John Doe."
+title_html: "DVD Reviews. Meet John Doe."
 permalink: "/articles/upfiperiod_002586.html"
 objectid: "upfiperiod_002586"
 article_identifier: "UPFI-TCC-PER-00066.019"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 19
 issue_total: 34
-nearby: [{"id": "upfiperiod_002583", "title": "DVD Reviews - Still Walking.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002584", "title": "DVD Reviews - The Clowns.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002585", "title": "DVD Reviews - Shock Corridor / The Naked Kiss.", "pages": "pp. 57-59 (3 p)", "here": false}, {"id": "upfiperiod_002586", "title": "DVD Reviews - Meet John Doe.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_002587", "title": "Staff Recommendations - Cronos.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002588", "title": "Staff Recommendations - Mutum.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002589", "title": "Staff Recommendations - Le Grand jeu.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002585", "title": "DVD Reviews - Shock Corridor / The Naked Kiss."}
-next: {"id": "upfiperiod_002587", "title": "Staff Recommendations - Cronos."}
-citations: {"chicago": "Leonard Quart, “DVD Reviews - Meet John Doe,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 60.", "mla": "Quart, Leonard. “DVD Reviews - Meet John Doe.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 60.", "apa": "Quart, L. (2011, Summer). DVD Reviews - Meet John Doe. <em>Cineaste</em>, <em>36</em>(3), 60."}
+nearby: [{"id": "upfiperiod_002583", "title": "DVD Reviews. Still Walking.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002584", "title": "DVD Reviews. The Clowns.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002585", "title": "DVD Reviews. Shock Corridor / The Naked Kiss.", "pages": "pp. 57-59 (3 p)", "here": false}, {"id": "upfiperiod_002586", "title": "DVD Reviews. Meet John Doe.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_002587", "title": "Staff Recommendations. Cronos.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002588", "title": "Staff Recommendations. Mutum.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002589", "title": "Staff Recommendations. Le Grand jeu.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002585", "title": "DVD Reviews. Shock Corridor / The Naked Kiss."}
+next: {"id": "upfiperiod_002587", "title": "Staff Recommendations. Cronos."}
+citations: {"chicago": "Leonard Quart, “DVD Reviews. Meet John Doe,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 60.", "mla": "Quart, Leonard. “DVD Reviews. Meet John Doe.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 60.", "apa": "Quart, L. (2011, Summer). DVD Reviews. Meet John Doe. <em>Cineaste</em>, <em>36</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

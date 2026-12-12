@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The myth of fingerprints."
-title_html: "Video - The myth of fingerprints."
+title: "Video. The myth of fingerprints."
+title_html: "Video. The myth of fingerprints."
 permalink: "/articles/upfiperiod_008193.html"
 objectid: "upfiperiod_008193"
 article_identifier: "UPFI-TCC-PER-00121.055"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 55
 issue_total: 105
-nearby: [{"id": "upfiperiod_008190", "title": "Video - Face.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008191", "title": "Video - In & out.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008192", "title": "Video - Incognito.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008193", "title": "Video - The myth of fingerprints.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008194", "title": "Video - Picture perfect.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008195", "title": "Video - Prince valiant/prinz eisenherz.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008196", "title": "Video - The secret agent.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008192", "title": "Video - Incognito."}
-next: {"id": "upfiperiod_008194", "title": "Video - Picture perfect."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The myth of fingerprints,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The myth of fingerprints.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video - The myth of fingerprints. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
+nearby: [{"id": "upfiperiod_008190", "title": "Video. Face.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008191", "title": "Video. In & out.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008192", "title": "Video. Incognito.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008193", "title": "Video. The myth of fingerprints.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008194", "title": "Video. Picture perfect.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008195", "title": "Video. Prince valiant/prinz eisenherz.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008196", "title": "Video. The secret agent.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008192", "title": "Video. Incognito."}
+next: {"id": "upfiperiod_008194", "title": "Video. Picture perfect."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The myth of fingerprints,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The myth of fingerprints.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Sept). Video. The myth of fingerprints. <em>Sight and Sound</em>, <em>8</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

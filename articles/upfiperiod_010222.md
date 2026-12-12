@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Terra incognita - Ashes."
-title_html: "Terra incognita - Ashes."
+title: "Terra incognita. Ashes."
+title_html: "Terra incognita. Ashes."
 permalink: "/articles/upfiperiod_010222.html"
 objectid: "upfiperiod_010222"
 article_identifier: "UPFI-TCC-PER-00152.081"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 81
 issue_total: 146
-nearby: [{"id": "upfiperiod_010219", "title": "State of the art - Goodbye, south, goodbye.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_010220", "title": "State of the art - Running the gauntlet.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_010221", "title": "Terra incognita: uknown pleasures from around the world - Anton's right here.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010222", "title": "Terra incognita - Ashes.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_010223", "title": "Terra incognita - As the flames rose.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010224", "title": "Terra incognita - Cabaret crusades.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010225", "title": "Terra incognita - The capsule.", "pages": "p. 40 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010219", "title": "State of the art. Goodbye, south, goodbye.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_010220", "title": "State of the art. Running the gauntlet.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_010221", "title": "Terra incognita: uknown pleasures from around the world - Anton's right here.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010222", "title": "Terra incognita. Ashes.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_010223", "title": "Terra incognita. As the flames rose.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010224", "title": "Terra incognita. Cabaret crusades.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010225", "title": "Terra incognita. The capsule.", "pages": "p. 40 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010221", "title": "Terra incognita: uknown pleasures from around the world - Anton's right here."}
-next: {"id": "upfiperiod_010223", "title": "Terra incognita - As the flames rose."}
-citations: {"chicago": "Nathan Lee, “Terra incognita - Ashes,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 39.", "mla": "Lee, Nathan. “Terra incognita - Ashes.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 39.", "apa": "Lee, N. (2013, Jan-Feb). Terra incognita - Ashes. <em>Film Comment</em>, <em>49</em>(1), 39."}
+next: {"id": "upfiperiod_010223", "title": "Terra incognita. As the flames rose."}
+citations: {"chicago": "Nathan Lee, “Terra incognita. Ashes,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 39.", "mla": "Lee, Nathan. “Terra incognita. Ashes.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 39.", "apa": "Lee, N. (2013, Jan-Feb). Terra incognita. Ashes. <em>Film Comment</em>, <em>49</em>(1), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

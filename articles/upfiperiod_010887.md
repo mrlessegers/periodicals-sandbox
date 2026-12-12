@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Personal bests - Richard Combs."
-title_html: "Personal bests - Richard Combs."
+title: "Personal bests. Richard Combs."
+title_html: "Personal bests. Richard Combs."
 permalink: "/articles/upfiperiod_010887.html"
 objectid: "upfiperiod_010887"
 article_identifier: "UPFI-TCC-PER-00160.036"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 36
 issue_total: 132
-nearby: [{"id": "upfiperiod_010884", "title": "Editor's best - Violet Lucca.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010885", "title": "Editor's best - Kent Jones.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010886", "title": "Personal bests - Joumane Chahine.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010887", "title": "Personal bests - Richard Combs.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_010888", "title": "Personal bests - Manohla Dargis.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010889", "title": "Personal bests - Anton Dolin.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010890", "title": "Personal bests - Scott Eyman.", "pages": "p. 38 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010886", "title": "Personal bests - Joumane Chahine."}
-next: {"id": "upfiperiod_010888", "title": "Personal bests - Manohla Dargis."}
-citations: {"chicago": "Richard Combs, “Personal bests - Richard Combs,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 37.", "mla": "Combs, Richard. “Personal bests - Richard Combs.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 37.", "apa": "Combs, R. (2016, Jan-Feb). Personal bests - Richard Combs. <em>Film Comment</em>, <em>52</em>(1), 37."}
+nearby: [{"id": "upfiperiod_010884", "title": "Editor's best. Violet Lucca.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010885", "title": "Editor's best. Kent Jones.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_010886", "title": "Personal bests. Joumane Chahine.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010887", "title": "Personal bests. Richard Combs.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_010888", "title": "Personal bests. Manohla Dargis.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010889", "title": "Personal bests. Anton Dolin.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_010890", "title": "Personal bests. Scott Eyman.", "pages": "p. 38 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010886", "title": "Personal bests. Joumane Chahine."}
+next: {"id": "upfiperiod_010888", "title": "Personal bests. Manohla Dargis."}
+citations: {"chicago": "Richard Combs, “Personal bests. Richard Combs,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 37.", "mla": "Combs, Richard. “Personal bests. Richard Combs.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 37.", "apa": "Combs, R. (2016, Jan-Feb). Personal bests. Richard Combs. <em>Film Comment</em>, <em>52</em>(1), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

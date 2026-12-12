@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinemacabre - Blood Reaper (SILVER NITRATE)."
-title_html: "Cinemacabre - <em>Blood Reaper</em> (SILVER NITRATE)."
+title: "Cinemacabre. Blood Reaper (SILVER NITRATE)."
+title_html: "Cinemacabre. <em>Blood Reaper</em> (SILVER NITRATE)."
 permalink: "/articles/upfiperiod_015197.html"
 objectid: "upfiperiod_015197"
 article_identifier: "UPFI-TCC-PER-00507.027"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 27
 issue_total: 66
-nearby: [{"id": "upfiperiod_015194", "title": "Cinemacabre - <em>Zombiegeddon</em> (TROMA).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_015195", "title": "Cinemacabre - <em>Death Trance</em> (TOKYO SHOCK).", "pages": "pp. 76-78 (3 p)", "here": false}, {"id": "upfiperiod_015196", "title": "Cinemacabre - <em>The Bloodletting: Vampire Scrolls</em> (MAPLE PICTURES).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015197", "title": "Cinemacabre - <em>Blood Reaper</em> (SILVER NITRATE).", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_015198", "title": "Cinemacabre - <em>Bloodline</em> (LIONSGATE).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015199", "title": "Cinemacabre - [Shock-O-Rama: Brett Piper and Misty Mundae]", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_015200", "title": "Cinemacabre - <em>Grace</em>.", "pages": "p. 82 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_015196", "title": "Cinemacabre - <em>The Bloodletting: Vampire Scrolls</em> (MAPLE PICTURES)."}
-next: {"id": "upfiperiod_015198", "title": "Cinemacabre - <em>Bloodline</em> (LIONSGATE)."}
-citations: {"chicago": "“Cinemacabre - <em>Blood Reaper</em> (SILVER NITRATE),” <em>Rue Morgue</em> no. 61 (Halloween 2006): 77.", "mla": "“Cinemacabre - <em>Blood Reaper</em> (SILVER NITRATE).” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 77.", "apa": "(2006, Halloween). Cinemacabre - Blood Reaper (SILVER NITRATE). <em>Rue Morgue</em>(61), 77."}
+nearby: [{"id": "upfiperiod_015194", "title": "Cinemacabre. <em>Zombiegeddon</em> (TROMA).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_015195", "title": "Cinemacabre. <em>Death Trance</em> (TOKYO SHOCK).", "pages": "pp. 76-78 (3 p)", "here": false}, {"id": "upfiperiod_015196", "title": "Cinemacabre. <em>The Bloodletting: Vampire Scrolls</em> (MAPLE PICTURES).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015197", "title": "Cinemacabre. <em>Blood Reaper</em> (SILVER NITRATE).", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_015198", "title": "Cinemacabre. <em>Bloodline</em> (LIONSGATE).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_015199", "title": "Cinemacabre. [Shock-O-Rama: Brett Piper and Misty Mundae]", "pages": "pp. 79-80 (2 p)", "here": false}, {"id": "upfiperiod_015200", "title": "Cinemacabre. <em>Grace</em>.", "pages": "p. 82 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_015196", "title": "Cinemacabre. <em>The Bloodletting: Vampire Scrolls</em> (MAPLE PICTURES)."}
+next: {"id": "upfiperiod_015198", "title": "Cinemacabre. <em>Bloodline</em> (LIONSGATE)."}
+citations: {"chicago": "“Cinemacabre. <em>Blood Reaper</em> (SILVER NITRATE),” <em>Rue Morgue</em> no. 61 (Halloween 2006): 77.", "mla": "“Cinemacabre. <em>Blood Reaper</em> (SILVER NITRATE).” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 77.", "apa": "(2006, Halloween). Cinemacabre. Blood Reaper (SILVER NITRATE). <em>Rue Morgue</em>(61), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

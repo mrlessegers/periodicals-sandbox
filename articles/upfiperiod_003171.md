@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Star gazing."
-title_html: "Books - <em>Star gazing</em>."
+title: "Books. Star gazing."
+title_html: "Books. <em>Star gazing</em>."
 permalink: "/articles/upfiperiod_003171.html"
 objectid: "upfiperiod_003171"
 article_identifier: "UPFI-TCC-PER-00078.021"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 21
 issue_total: 145
-nearby: [{"id": "upfiperiod_003168", "title": "Obsession - The voyeur's revenge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003169", "title": "Books - <em>Up against the system.</em>", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003170", "title": "Books - <em>New wave theories.</em>", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003171", "title": "Books - <em>Star gazing</em>.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_003172", "title": "Books - <em>Cultural revolution</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003173", "title": "Books - <em>Setting the agenda</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_003174", "title": "Books - <em>In the pink</em>.", "pages": "p. 45 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003170", "title": "Books - <em>New wave theories.</em>"}
-next: {"id": "upfiperiod_003172", "title": "Books - <em>Cultural revolution</em>."}
-citations: {"chicago": "Claire Monk, “Books - <em>Star gazing</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 43–44.", "mla": "Monk, Claire. “Books - <em>Star gazing</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 43–44.", "apa": "Monk, C. (1992, Sept). Books - Star gazing. <em>Sight and Sound</em>, <em>2</em>(5), 43–44."}
+nearby: [{"id": "upfiperiod_003168", "title": "Obsession. The voyeur's revenge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003169", "title": "Books. <em>Up against the system.</em>", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003170", "title": "Books. <em>New wave theories.</em>", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003171", "title": "Books. <em>Star gazing</em>.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_003172", "title": "Books. <em>Cultural revolution</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003173", "title": "Books. <em>Setting the agenda</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_003174", "title": "Books. <em>In the pink</em>.", "pages": "p. 45 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003170", "title": "Books. <em>New wave theories.</em>"}
+next: {"id": "upfiperiod_003172", "title": "Books. <em>Cultural revolution</em>."}
+citations: {"chicago": "Claire Monk, “Books. <em>Star gazing</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 43–44.", "mla": "Monk, Claire. “Books. <em>Star gazing</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 43–44.", "apa": "Monk, C. (1992, Sept). Books. Star gazing. <em>Sight and Sound</em>, <em>2</em>(5), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

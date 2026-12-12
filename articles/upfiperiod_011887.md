@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - The Andromeda strain."
-title_html: "Dog bytes - The Andromeda strain."
+title: "Dog bytes. The Andromeda strain."
+title_html: "Dog bytes. The Andromeda strain."
 permalink: "/articles/upfiperiod_011887.html"
 objectid: "upfiperiod_011887"
 article_identifier: "UPFI-TCC-PER-00167.002"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 2
 issue_total: 29
-nearby: [{"id": "upfiperiod_011886", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011887", "title": "Dog bytes - The Andromeda strain.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_011888", "title": "Dog bytes - Chungking express.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011889", "title": "Dog bytes - Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011890", "title": "Dog bytes - Dracula's dirty Daughter.", "pages": "pp. 7-8 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011886", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_011887", "title": "Dog bytes. The Andromeda strain.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_011888", "title": "Dog bytes. Chungking express.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011889", "title": "Dog bytes. Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011890", "title": "Dog bytes. Dracula's dirty Daughter.", "pages": "pp. 7-8 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_011886", "title": "The watchdog barks."}
-next: {"id": "upfiperiod_011888", "title": "Dog bytes - Chungking express."}
-citations: {"chicago": "Kim Newman, “Dog bytes - The Andromeda strain,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 4–5.", "mla": "Newman, Kim. “Dog bytes - The Andromeda strain.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 4–5.", "apa": "Newman, K. (2009, Feb-Mar). Dog bytes - The Andromeda strain. <em>Video Watchdog</em>, <em>1</em>(147), 4–5."}
+next: {"id": "upfiperiod_011888", "title": "Dog bytes. Chungking express."}
+citations: {"chicago": "Kim Newman, “Dog bytes. The Andromeda strain,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 4–5.", "mla": "Newman, Kim. “Dog bytes. The Andromeda strain.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 4–5.", "apa": "Newman, K. (2009, Feb-Mar). Dog bytes. The Andromeda strain. <em>Video Watchdog</em>, <em>1</em>(147), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

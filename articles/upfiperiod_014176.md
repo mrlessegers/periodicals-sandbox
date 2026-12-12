@@ -26,9 +26,9 @@ issue_year: "1995"
 link_external: ""
 position: 14
 issue_total: 17
-nearby: [{"id": "upfiperiod_012385", "title": "Books in Review", "pages": "p. 93", "here": false}, {"id": "upfiperiod_012386", "title": "In Memoriam", "pages": "p. 102", "here": false}, {"id": "upfiperiod_012387", "title": "Filmmakers' Forum", "pages": "p. 104", "here": false}, {"id": "upfiperiod_014176", "title": "New Products", "pages": "pp. 83-90 (8 p)", "here": true}, {"id": "upfiperiod_014177", "title": "Books in Review - <em>Tom Mix</em>.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_014178", "title": "Books in Review - <em>The Cradle Will Rock</em>.", "pages": "pp. 93-94 (2 p)", "here": false}, {"id": "upfiperiod_014179", "title": "Books in Review - <em>David Samuelson's \"Hands-On\" Manual for Cinematographers</em>.", "pages": "p. 94 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_012385", "title": "Books in Review", "pages": "p. 93", "here": false}, {"id": "upfiperiod_012386", "title": "In Memoriam", "pages": "p. 102", "here": false}, {"id": "upfiperiod_012387", "title": "Filmmakers' Forum", "pages": "p. 104", "here": false}, {"id": "upfiperiod_014176", "title": "New Products", "pages": "pp. 83-90 (8 p)", "here": true}, {"id": "upfiperiod_014177", "title": "Books in Review. <em>Tom Mix</em>.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_014178", "title": "Books in Review. <em>The Cradle Will Rock</em>.", "pages": "pp. 93-94 (2 p)", "here": false}, {"id": "upfiperiod_014179", "title": "Books in Review. <em>David Samuelson's \"Hands-On\" Manual for Cinematographers</em>.", "pages": "p. 94 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_012387", "title": "Filmmakers' Forum"}
-next: {"id": "upfiperiod_014177", "title": "Books in Review - <em>Tom Mix</em>."}
+next: {"id": "upfiperiod_014177", "title": "Books in Review. <em>Tom Mix</em>."}
 citations: {"chicago": "Marji Rhea, “New Products,” <em>American Cinematographer</em> 76, no. 7 (July 1995): 83–90.", "mla": "Rhea, Marji. “New Products.” <em>American Cinematographer</em>, vol. 76, no. 7, July 1995, pp. 83–90.", "apa": "Rhea, M. (1995, July). New Products. <em>American Cinematographer</em>, <em>76</em>(7), 83–90."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

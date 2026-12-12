@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Cyborg II."
-title_html: "Video  - <em>Cyborg II</em>."
+title: "Video . Cyborg II."
+title_html: "Video . <em>Cyborg II</em>."
 permalink: "/articles/upfiperiod_004043.html"
 objectid: "upfiperiod_004043"
 article_identifier: "UPFI-TCC-PER-00084.065"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 65
 issue_total: 123
-nearby: [{"id": "upfiperiod_004040", "title": "Video  - <em>Blindsided</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004041", "title": "Video  - <em>Cthulhu Mansion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004042", "title": "Video  - <em>The Crystal Eye</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004043", "title": "Video  - <em>Cyborg II</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004044", "title": "Video  - <em>Frozen Assets</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004045", "title": "Video  - <em>Interceptor</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004046", "title": "Video  - <em>Joshua Tree</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004042", "title": "Video  - <em>The Crystal Eye</em>."}
-next: {"id": "upfiperiod_004044", "title": "Video  - <em>Frozen Assets</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>Cyborg II</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video  - <em>Cyborg II</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video  - Cyborg II. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
+nearby: [{"id": "upfiperiod_004040", "title": "Video . <em>Blindsided</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004041", "title": "Video . <em>Cthulhu Mansion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004042", "title": "Video . <em>The Crystal Eye</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004043", "title": "Video . <em>Cyborg II</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004044", "title": "Video . <em>Frozen Assets</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004045", "title": "Video . <em>Interceptor</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004046", "title": "Video . <em>Joshua Tree</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004042", "title": "Video . <em>The Crystal Eye</em>."}
+next: {"id": "upfiperiod_004044", "title": "Video . <em>Frozen Assets</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>Cyborg II</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video . <em>Cyborg II</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video . Cyborg II. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

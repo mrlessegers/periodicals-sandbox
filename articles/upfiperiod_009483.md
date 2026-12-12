@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Cannes: Urban Monsters."
-title_html: "Festivals - Cannes: Urban Monsters. "
+title: "Festivals. Cannes: Urban Monsters."
+title_html: "Festivals. Cannes: Urban Monsters."
 permalink: "/articles/upfiperiod_009483.html"
 objectid: "upfiperiod_009483"
 article_identifier: "UPFI-TCC-PER-00141.031"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 31
 issue_total: 57
-nearby: [{"id": "upfiperiod_009480", "title": "Fear factory: Updating the pathological formula of the ring, the latest J-horror phenomenon is ready to infect America.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009481", "title": "Festivals - Cannes: Fever Dream.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_009482", "title": "Festivals - Cannes: Continental Divide. ", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009483", "title": "Festivals - Cannes: Urban Monsters. ", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_009484", "title": "Festivals - Cannes: Unseen Epic. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_009485", "title": "Festivals - Cannes: The South Will Rise Again.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009486", "title": "Festivals - Cannes: Tough Love. ", "pages": "pp. 60-62 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_009482", "title": "Festivals - Cannes: Continental Divide. "}
-next: {"id": "upfiperiod_009484", "title": "Festivals - Cannes: Unseen Epic. "}
-citations: {"chicago": "Phillip Lopate, “Festivals - Cannes: Urban Monsters,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 57.", "mla": "Lopate, Phillip. “Festivals - Cannes: Urban Monsters.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 57.", "apa": "Lopate, P. (2004, July-Aug). Festivals - Cannes: Urban Monsters. <em>Film Comment</em>, <em>40</em>(4), 57."}
+nearby: [{"id": "upfiperiod_009480", "title": "Fear factory: Updating the pathological formula of the ring, the latest J-horror phenomenon is ready to infect America.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009481", "title": "Festivals. Cannes: Fever Dream.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_009482", "title": "Festivals. Cannes: Continental Divide.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_009483", "title": "Festivals. Cannes: Urban Monsters.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_009484", "title": "Festivals. Cannes: Unseen Epic.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_009485", "title": "Festivals. Cannes: The South Will Rise Again.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009486", "title": "Festivals. Cannes: Tough Love.", "pages": "pp. 60-62 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_009482", "title": "Festivals. Cannes: Continental Divide."}
+next: {"id": "upfiperiod_009484", "title": "Festivals. Cannes: Unseen Epic."}
+citations: {"chicago": "Phillip Lopate, “Festivals. Cannes: Urban Monsters,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 57.", "mla": "Lopate, Phillip. “Festivals. Cannes: Urban Monsters.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 57.", "apa": "Lopate, P. (2004, July-Aug). Festivals. Cannes: Urban Monsters. <em>Film Comment</em>, <em>40</em>(4), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - From afar."
-title_html: "Reviews - From afar."
+title: "Reviews. From afar."
+title_html: "Reviews. From afar."
 permalink: "/articles/upfiperiod_008968.html"
 objectid: "upfiperiod_008968"
 article_identifier: "UPFI-TCC-PER-00129.036"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 36
 issue_total: 95
-nearby: [{"id": "upfiperiod_008965", "title": "Primal screen: the world of silent cinema.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008966", "title": "The nos have it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008967", "title": "Crest to the wave.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008968", "title": "Reviews - From afar.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_008969", "title": "Reviews - A poem is a naked person.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008970", "title": "Reviews - Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008971", "title": "Reviews - Aferim!", "pages": "p. 70 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008965", "title": "Primal screen: the world of silent cinema.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008966", "title": "The nos have it.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008967", "title": "Crest to the wave.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008968", "title": "Reviews. From afar.", "pages": "pp. 64-65 (2 p)", "here": true}, {"id": "upfiperiod_008969", "title": "Reviews. A poem is a naked person.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008970", "title": "Reviews. Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008971", "title": "Reviews. Aferim!", "pages": "p. 70 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_008967", "title": "Crest to the wave."}
-next: {"id": "upfiperiod_008969", "title": "Reviews - A poem is a naked person."}
-citations: {"chicago": "Demetrios Matheou, “Reviews - From afar,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 64–65.", "mla": "Matheou, Demetrios. “Reviews - From afar.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 64–65.", "apa": "Matheou, D. (2016, Aug). Reviews - From afar. <em>Sight and Sound</em>, <em>26</em>(8), 64–65."}
+next: {"id": "upfiperiod_008969", "title": "Reviews. A poem is a naked person."}
+citations: {"chicago": "Demetrios Matheou, “Reviews. From afar,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 64–65.", "mla": "Matheou, Demetrios. “Reviews. From afar.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 64–65.", "apa": "Matheou, D. (2016, Aug). Reviews. From afar. <em>Sight and Sound</em>, <em>26</em>(8), 64–65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

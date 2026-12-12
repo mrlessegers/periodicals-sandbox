@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Roald Dahl's Matilda."
-title_html: "Video - Roald Dahl's Matilda."
+title: "Video. Roald Dahl's Matilda."
+title_html: "Video. Roald Dahl's Matilda."
 permalink: "/articles/upfiperiod_007677.html"
 objectid: "upfiperiod_007677"
 article_identifier: "UPFI-TCC-PER-00116.090"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 90
 issue_total: 96
-nearby: [{"id": "upfiperiod_007674", "title": "Video - None but the lonely hearts.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007675", "title": "Video - Once upon a honeymoon.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007676", "title": "Video - Paris, Texas.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007677", "title": "Video - Roald Dahl's Matilda.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007678", "title": "Video - Satan's slave.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007679", "title": "Video - Terror.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007680", "title": "Video - Unhook the stars/ decroches les etoiles.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007676", "title": "Video - Paris, Texas."}
-next: {"id": "upfiperiod_007678", "title": "Video - Satan's slave."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Roald Dahl's Matilda,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Roald Dahl's Matilda.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - Roald Dahl's Matilda. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
+nearby: [{"id": "upfiperiod_007674", "title": "Video. None but the lonely hearts.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007675", "title": "Video. Once upon a honeymoon.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007676", "title": "Video. Paris, Texas.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007677", "title": "Video. Roald Dahl's Matilda.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007678", "title": "Video. Satan's slave.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007679", "title": "Video. Terror.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007680", "title": "Video. Unhook the stars/ decroches les etoiles.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007676", "title": "Video. Paris, Texas."}
+next: {"id": "upfiperiod_007678", "title": "Video. Satan's slave."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Roald Dahl's Matilda,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Roald Dahl's Matilda.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. Roald Dahl's Matilda. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

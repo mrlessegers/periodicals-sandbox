@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Try and get me."
-title_html: "Reviews - Try and get me."
+title: "Reviews. Try and get me."
+title_html: "Reviews. Try and get me."
 permalink: "/articles/upfiperiod_008927.html"
 objectid: "upfiperiod_008927"
 article_identifier: "UPFI-TCC-PER-00128.087"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 87
 issue_total: 91
-nearby: [{"id": "upfiperiod_008924", "title": "Reviews - Scott of the Antarctic.", "pages": "pp. 101 & 102 (2 p)", "here": false}, {"id": "upfiperiod_008925", "title": "Reviews - The sound barrier.", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_008926", "title": "Reviews - Three brothers (tre fratelli)", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_008927", "title": "Reviews - Try and get me.", "pages": "p. 102 (1 p)", "here": true}, {"id": "upfiperiod_008928", "title": "Book reviews - The champange-fuelled general: talking about Ken Russell.", "pages": "pp. 104-105 (2 p)", "here": false}, {"id": "upfiperiod_008929", "title": "Book reviews - Movie journal: The rise of the new American cinema, 1959-1971.", "pages": "p. 105 (1 p)", "here": false}, {"id": "upfiperiod_008930", "title": "Book reviews - Sylvia Sidney.", "pages": "p. 106 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008926", "title": "Reviews - Three brothers (tre fratelli)"}
-next: {"id": "upfiperiod_008928", "title": "Book reviews - The champange-fuelled general: talking about Ken Russell."}
-citations: {"chicago": "Michael Atkinson, “Reviews - Try and get me,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 102.", "mla": "Atkinson, Michael. “Reviews - Try and get me.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 102.", "apa": "Atkinson, M. (2016, July). Reviews - Try and get me. <em>Sight and Sound</em>, <em>26</em>(7), 102."}
+nearby: [{"id": "upfiperiod_008924", "title": "Reviews. Scott of the Antarctic.", "pages": "pp. 101 & 102 (2 p)", "here": false}, {"id": "upfiperiod_008925", "title": "Reviews. The sound barrier.", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_008926", "title": "Reviews. Three brothers (tre fratelli)", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_008927", "title": "Reviews. Try and get me.", "pages": "p. 102 (1 p)", "here": true}, {"id": "upfiperiod_008928", "title": "Book reviews. The champange-fuelled general: talking about Ken Russell.", "pages": "pp. 104-105 (2 p)", "here": false}, {"id": "upfiperiod_008929", "title": "Book reviews. Movie journal: The rise of the new American cinema, 1959-1971.", "pages": "p. 105 (1 p)", "here": false}, {"id": "upfiperiod_008930", "title": "Book reviews. Sylvia Sidney.", "pages": "p. 106 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008926", "title": "Reviews. Three brothers (tre fratelli)"}
+next: {"id": "upfiperiod_008928", "title": "Book reviews. The champange-fuelled general: talking about Ken Russell."}
+citations: {"chicago": "Michael Atkinson, “Reviews. Try and get me,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 102.", "mla": "Atkinson, Michael. “Reviews. Try and get me.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 102.", "apa": "Atkinson, M. (2016, July). Reviews. Try and get me. <em>Sight and Sound</em>, <em>26</em>(7), 102."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

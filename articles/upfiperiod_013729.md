@@ -26,9 +26,9 @@ issue_year: "2001"
 link_external: ""
 position: 2
 issue_total: 23
-nearby: [{"id": "upfiperiod_013728", "title": "Jeepers Creatures", "pages": "pp. 16-20 (5 p)", "here": false}, {"id": "upfiperiod_013729", "title": "Meet the Creeper", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_013730", "title": "The Video Eye of Dr. Cyclops - <em>Demonia</em> (SHRIEK SHOW/MEDIA BLASTERS).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013731", "title": "The Video Eye of Dr. Cyclops - <em>Mimic II</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013732", "title": "The Video Eye of Dr. Cyclops - <em>Zeiram 2</em> (TOKYO SHOCK/MEDIA BLASTERS).", "pages": "pp. 24-25 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013728", "title": "Jeepers Creatures", "pages": "pp. 16-20 (5 p)", "here": false}, {"id": "upfiperiod_013729", "title": "Meet the Creeper", "pages": "pp. 22-23 (2 p)", "here": true}, {"id": "upfiperiod_013730", "title": "The Video Eye of Dr. Cyclops. <em>Demonia</em> (SHRIEK SHOW/MEDIA BLASTERS).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013731", "title": "The Video Eye of Dr. Cyclops. <em>Mimic II</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013732", "title": "The Video Eye of Dr. Cyclops. <em>Zeiram 2</em> (TOKYO SHOCK/MEDIA BLASTERS).", "pages": "pp. 24-25 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_013728", "title": "Jeepers Creatures"}
-next: {"id": "upfiperiod_013730", "title": "The Video Eye of Dr. Cyclops - <em>Demonia</em> (SHRIEK SHOW/MEDIA BLASTERS)."}
+next: {"id": "upfiperiod_013730", "title": "The Video Eye of Dr. Cyclops. <em>Demonia</em> (SHRIEK SHOW/MEDIA BLASTERS)."}
 citations: {"chicago": "Don Kaye, “Meet the Creeper,” <em>Fangoria</em> no. 206 (Sept 2001): 22–23.", "mla": "Kaye, Don. “Meet the Creeper.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 22–23.", "apa": "Kaye, D. (2001, Sept). Meet the Creeper. <em>Fangoria</em>(206), 22–23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

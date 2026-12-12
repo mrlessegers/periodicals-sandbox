@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Mediterraneo."
-title_html: "Reviews - <em>Mediterraneo</em>."
+title: "Reviews. Mediterraneo."
+title_html: "Reviews. <em>Mediterraneo</em>."
 permalink: "/articles/upfiperiod_003710.html"
 objectid: "upfiperiod_003710"
 article_identifier: "UPFI-TCC-PER-00082.035"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 35
 issue_total: 158
-nearby: [{"id": "upfiperiod_003707", "title": "Reviews - <em>Hoffa</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_003708", "title": "Reviews - <em>Indochine</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_003709", "title": "Reviews - <em>Leap of Faith</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003710", "title": "Reviews - <em>Mediterraneo</em>.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_003711", "title": "Reviews - <em>A Midnight Clear</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003712", "title": "Reviews - <em>Night of the Living Dead</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003713", "title": "Reviews - <em>One False Move</em>.", "pages": "pp. 52-53 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003709", "title": "Reviews - <em>Leap of Faith</em>."}
-next: {"id": "upfiperiod_003711", "title": "Reviews - <em>A Midnight Clear</em>."}
-citations: {"chicago": "Peter Aspden, “Reviews - <em>Mediterraneo</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 50.", "mla": "Aspden, Peter. “Reviews - <em>Mediterraneo</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 50.", "apa": "Aspden, P. (1993, Apr). Reviews - Mediterraneo. <em>Sight and Sound</em>, <em>3</em>(4), 50."}
+nearby: [{"id": "upfiperiod_003707", "title": "Reviews. <em>Hoffa</em>.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_003708", "title": "Reviews. <em>Indochine</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_003709", "title": "Reviews. <em>Leap of Faith</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003710", "title": "Reviews. <em>Mediterraneo</em>.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_003711", "title": "Reviews. <em>A Midnight Clear</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003712", "title": "Reviews. <em>Night of the Living Dead</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003713", "title": "Reviews. <em>One False Move</em>.", "pages": "pp. 52-53 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003709", "title": "Reviews. <em>Leap of Faith</em>."}
+next: {"id": "upfiperiod_003711", "title": "Reviews. <em>A Midnight Clear</em>."}
+citations: {"chicago": "Peter Aspden, “Reviews. <em>Mediterraneo</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 50.", "mla": "Aspden, Peter. “Reviews. <em>Mediterraneo</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 50.", "apa": "Aspden, P. (1993, Apr). Reviews. Mediterraneo. <em>Sight and Sound</em>, <em>3</em>(4), 50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

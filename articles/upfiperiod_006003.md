@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Before the Nigth."
-title_html: "Video - <em>Before the Nigth</em>."
+title: "Video. Before the Nigth."
+title_html: "Video. <em>Before the Nigth</em>."
 permalink: "/articles/upfiperiod_006003.html"
 objectid: "upfiperiod_006003"
 article_identifier: "UPFI-TCC-PER-00101.128"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 128
 issue_total: 157
-nearby: [{"id": "upfiperiod_006000", "title": "Video - <em>Nell</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006001", "title": "Video - <em>Once Were Warriors</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006002", "title": "Video - <em>Pret-a-Porter (Ready to Wear)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006003", "title": "Video - <em>Before the Nigth</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006004", "title": "Video - <em>Deadly Nightshade</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006005", "title": "Private View - Blonde ambition.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006006", "title": "Video - <em>Lilly in Winter</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006002", "title": "Video - <em>Pret-a-Porter (Ready to Wear)</em>."}
-next: {"id": "upfiperiod_006004", "title": "Video - <em>Deadly Nightshade</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Before the Nigth</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Before the Nigth</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video - Before the Nigth. <em>Sight and Sound</em>, <em>5</em>(11), 58."}
+nearby: [{"id": "upfiperiod_006000", "title": "Video. <em>Nell</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006001", "title": "Video. <em>Once Were Warriors</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006002", "title": "Video. <em>Pret-a-Porter (Ready to Wear)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006003", "title": "Video. <em>Before the Nigth</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006004", "title": "Video. <em>Deadly Nightshade</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006005", "title": "Private View. Blonde ambition.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006006", "title": "Video. <em>Lilly in Winter</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006002", "title": "Video. <em>Pret-a-Porter (Ready to Wear)</em>."}
+next: {"id": "upfiperiod_006004", "title": "Video. <em>Deadly Nightshade</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Before the Nigth</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 58.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Before the Nigth</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 58.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video. Before the Nigth. <em>Sight and Sound</em>, <em>5</em>(11), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

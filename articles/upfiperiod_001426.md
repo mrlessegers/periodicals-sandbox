@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Watcher - The 1998-1999 TV Season."
-title_html: "The Watcher - The 1998-1999 TV Season."
+title: "The Watcher. The 1998-1999 TV Season."
+title_html: "The Watcher. The 1998-1999 TV Season."
 permalink: "/articles/upfiperiod_001426.html"
 objectid: "upfiperiod_001426"
 article_identifier: "UPFI-TCC-PER-00031.065"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 65
 issue_total: 68
-nearby: [{"id": "upfiperiod_001423", "title": "Director Ronny Vic: For the Hong Kong vet taking a second bride is mere child's play.", "pages": "pp. 120-121 (2 p)", "here": false}, {"id": "upfiperiod_001424", "title": "<em>Bride of Chucky</em>.", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_001425", "title": "Animation - The Rugrats Movie.", "pages": "p. 122 (1 p)", "here": false}, {"id": "upfiperiod_001426", "title": "The Watcher - The 1998-1999 TV Season.", "pages": "p. 123, 125 (2 p)", "here": true}, {"id": "upfiperiod_001427", "title": "Videofile: Bleeding Boxes.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_001428", "title": "Bleeders.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_001429", "title": "Stop-Motion Magician: The King of Dynamation Replies to Criticism.", "pages": "p. 126 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001423", "title": "Director Ronny Vic: For the Hong Kong vet taking a second bride is mere child's play.", "pages": "pp. 120-121 (2 p)", "here": false}, {"id": "upfiperiod_001424", "title": "<em>Bride of Chucky</em>.", "pages": "p. 121 (1 p)", "here": false}, {"id": "upfiperiod_001425", "title": "Animation - The Rugrats Movie.", "pages": "p. 122 (1 p)", "here": false}, {"id": "upfiperiod_001426", "title": "The Watcher. The 1998-1999 TV Season.", "pages": "p. 123, 125 (2 p)", "here": true}, {"id": "upfiperiod_001427", "title": "Videofile: Bleeding Boxes.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_001428", "title": "Bleeders.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_001429", "title": "Stop-Motion Magician: The King of Dynamation Replies to Criticism.", "pages": "p. 126 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001425", "title": "Animation - The Rugrats Movie."}
 next: {"id": "upfiperiod_001427", "title": "Videofile: Bleeding Boxes."}
-citations: {"chicago": "Frederick Szebin, “The Watcher - The 1998-1999 TV Season,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 123, 125.", "mla": "Szebin, Frederick. “The Watcher - The 1998-1999 TV Season.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 123, 125.", "apa": "Szebin, F. (1999, Feb). The Watcher - The 1998-1999 TV Season. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 123, 125."}
+citations: {"chicago": "Frederick Szebin, “The Watcher. The 1998-1999 TV Season,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 123, 125.", "mla": "Szebin, Frederick. “The Watcher. The 1998-1999 TV Season.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 123, 125.", "apa": "Szebin, F. (1999, Feb). The Watcher. The 1998-1999 TV Season. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 123, 125."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Cultural Remix: Theories of Politics and the Popular."
-title_html: "Books - Cultural Remix: Theories of Politics and the Popular."
+title: "Books. Cultural Remix: Theories of Politics and the Popular."
+title_html: "Books. Cultural Remix: Theories of Politics and the Popular."
 permalink: "/articles/upfiperiod_005564.html"
 objectid: "upfiperiod_005564"
 article_identifier: "UPFI-TCC-PER-00098.042"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 42
 issue_total: 147
-nearby: [{"id": "upfiperiod_005561", "title": "Books - Vital Crises in Italian Cinema: Iconography, Stylistics, Politics.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005562", "title": "Books - With Fire and Sword: Italian Spectacles on American Screens, 1958-1968.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005563", "title": "Books - Celluloid Jukebox: Popular Music and the Movie Since the 50s.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005564", "title": "Books - Cultural Remix: Theories of Politics and the Popular.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005565", "title": "Books - In Front of the Children: Screen Entertainment and Young Audiences.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005566", "title": "Books - Television, Ethnicity, and Cultural Change.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005567", "title": "Books - White Guys: Studies in Postmodern Domination & Difference.", "pages": "p. 34 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005563", "title": "Books - Celluloid Jukebox: Popular Music and the Movie Since the 50s."}
-next: {"id": "upfiperiod_005565", "title": "Books - In Front of the Children: Screen Entertainment and Young Audiences."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Cultural Remix: Theories of Politics and the Popular,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 34.", "mla": "Christie, Ian, et al. “Books - Cultural Remix: Theories of Politics and the Popular.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Cultural Remix: Theories of Politics and the Popular. <em>Sight and Sound</em>, <em>5</em>(8), 34."}
+nearby: [{"id": "upfiperiod_005561", "title": "Books. Vital Crises in Italian Cinema: Iconography, Stylistics, Politics.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005562", "title": "Books. With Fire and Sword: Italian Spectacles on American Screens, 1958-1968.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005563", "title": "Books. Celluloid Jukebox: Popular Music and the Movie Since the 50s.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005564", "title": "Books. Cultural Remix: Theories of Politics and the Popular.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005565", "title": "Books. In Front of the Children: Screen Entertainment and Young Audiences.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005566", "title": "Books. Television, Ethnicity, and Cultural Change.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005567", "title": "Books. White Guys: Studies in Postmodern Domination & Difference.", "pages": "p. 34 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005563", "title": "Books. Celluloid Jukebox: Popular Music and the Movie Since the 50s."}
+next: {"id": "upfiperiod_005565", "title": "Books. In Front of the Children: Screen Entertainment and Young Audiences."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Cultural Remix: Theories of Politics and the Popular,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 34.", "mla": "Christie, Ian, et al. “Books. Cultural Remix: Theories of Politics and the Popular.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Cultural Remix: Theories of Politics and the Popular. <em>Sight and Sound</em>, <em>5</em>(8), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

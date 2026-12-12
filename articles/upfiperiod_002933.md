@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In the Picture - Feiffer."
-title_html: "In the Picture - Feiffer."
+title: "In the Picture. Feiffer."
+title_html: "In the Picture. Feiffer."
 permalink: "/articles/upfiperiod_002933.html"
 objectid: "upfiperiod_002933"
 article_identifier: "UPFI-TCC-PER-00075.001"
@@ -26,10 +26,10 @@ issue_year: "1990"
 link_external: ""
 position: 1
 issue_total: 35
-nearby: [{"id": "upfiperiod_002933", "title": "In the Picture - Feiffer.", "pages": "p. 146 (1 p)", "here": true}, {"id": "upfiperiod_002934", "title": "In the Picture - <em>L'Atalante</em>.", "pages": "pp. 146-147 (2 p)", "here": false}, {"id": "upfiperiod_002935", "title": "In the Picture - <em>Cartagena</em>.", "pages": "pp. 147-148 (2 p)", "here": false}, {"id": "upfiperiod_002936", "title": "In the Picture - <em>Hong Kong</em>.", "pages": "pp. 148-149 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002933", "title": "In the Picture. Feiffer.", "pages": "p. 146 (1 p)", "here": true}, {"id": "upfiperiod_002934", "title": "In the Picture. <em>L'Atalante</em>.", "pages": "pp. 146-147 (2 p)", "here": false}, {"id": "upfiperiod_002935", "title": "In the Picture. <em>Cartagena</em>.", "pages": "pp. 147-148 (2 p)", "here": false}, {"id": "upfiperiod_002936", "title": "In the Picture. <em>Hong Kong</em>.", "pages": "pp. 148-149 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_002934", "title": "In the Picture - <em>L'Atalante</em>."}
-citations: {"chicago": "Pat McGilligan, “In the Picture - Feiffer,” <em>Sight and Sound</em> 59, no. 3 (Summer 1990): 146.", "mla": "McGilligan, Pat. “In the Picture - Feiffer.” <em>Sight and Sound</em>, vol. 59, no. 3, Summer 1990, p. 146.", "apa": "McGilligan, P. (1990, Summer). In the Picture - Feiffer. <em>Sight and Sound</em>, <em>59</em>(3), 146."}
+next: {"id": "upfiperiod_002934", "title": "In the Picture. <em>L'Atalante</em>."}
+citations: {"chicago": "Pat McGilligan, “In the Picture. Feiffer,” <em>Sight and Sound</em> 59, no. 3 (Summer 1990): 146.", "mla": "McGilligan, Pat. “In the Picture. Feiffer.” <em>Sight and Sound</em>, vol. 59, no. 3, Summer 1990, p. 146.", "apa": "McGilligan, P. (1990, Summer). In the Picture. Feiffer. <em>Sight and Sound</em>, <em>59</em>(3), 146."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

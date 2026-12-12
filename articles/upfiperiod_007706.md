@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Projecting illusion: film spectatorship and the impression of reality."
-title_html: "Books - Projecting illusion: film spectatorship and the impression of reality."
+title: "Books. Projecting illusion: film spectatorship and the impression of reality."
+title_html: "Books. Projecting illusion: film spectatorship and the impression of reality."
 permalink: "/articles/upfiperiod_007706.html"
 objectid: "upfiperiod_007706"
 article_identifier: "UPFI-TCC-PER-00117.022"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 22
 issue_total: 129
-nearby: [{"id": "upfiperiod_007703", "title": "Books - Gilles Deleuze's time machine.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007704", "title": "Books - Peter Greenaway: museums and moving images.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007705", "title": "Books - L'age d'or.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007706", "title": "Books - Projecting illusion: film spectatorship and the impression of reality.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007707", "title": "Books - Refiguring Spain: cinema/media/representation.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007708", "title": "Books - Representing blackness: Issues in film and video.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007709", "title": "Books - The road movie book.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007705", "title": "Books - L'age d'or."}
-next: {"id": "upfiperiod_007707", "title": "Books - Refiguring Spain: cinema/media/representation."}
-citations: {"chicago": "Nick Roddick, “Books - Projecting illusion: film spectatorship and the impression of reality,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 31.", "mla": "Roddick, Nick. “Books - Projecting illusion: film spectatorship and the impression of reality.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 31.", "apa": "Roddick, N. (1998, Feb). Books - Projecting illusion: film spectatorship and the impression of reality. <em>Sight and Sound</em>, <em>8</em>(2), 31."}
+nearby: [{"id": "upfiperiod_007703", "title": "Books. Gilles Deleuze's time machine.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007704", "title": "Books. Peter Greenaway: museums and moving images.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007705", "title": "Books. L'age d'or.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_007706", "title": "Books. Projecting illusion: film spectatorship and the impression of reality.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007707", "title": "Books. Refiguring Spain: cinema/media/representation.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007708", "title": "Books. Representing blackness: Issues in film and video.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007709", "title": "Books. The road movie book.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007705", "title": "Books. L'age d'or."}
+next: {"id": "upfiperiod_007707", "title": "Books. Refiguring Spain: cinema/media/representation."}
+citations: {"chicago": "Nick Roddick, “Books. Projecting illusion: film spectatorship and the impression of reality,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 31.", "mla": "Roddick, Nick. “Books. Projecting illusion: film spectatorship and the impression of reality.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 31.", "apa": "Roddick, N. (1998, Feb). Books. Projecting illusion: film spectatorship and the impression of reality. <em>Sight and Sound</em>, <em>8</em>(2), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

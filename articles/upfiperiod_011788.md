@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Animal farm."
-title_html: "Video tapevine - Animal farm."
+title: "Video tapevine. Animal farm."
+title_html: "Video tapevine. Animal farm."
 permalink: "/articles/upfiperiod_011788.html"
 objectid: "upfiperiod_011788"
 article_identifier: "UPFI-TCC-PER-00164.007"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 7
 issue_total: 43
-nearby: [{"id": "upfiperiod_011785", "title": "Watchdog news - Welcome back, my concubine.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011786", "title": "Watchdog news - Sony of Godzilla.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011787", "title": "Watchdog news - Superduper.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011788", "title": "Video tapevine - Animal farm.", "pages": "pp. 8-10 (3 p)", "here": true}, {"id": "upfiperiod_011789", "title": "Video tapevine - Black cat.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011790", "title": "Video tapevine - Django; Django strike again; Django/Django strike again.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011791", "title": "Video tapevine - Fitzcarraldo.", "pages": "pp. 13-15 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011787", "title": "Watchdog news - Superduper."}
-next: {"id": "upfiperiod_011789", "title": "Video tapevine - Black cat."}
-citations: {"chicago": "Richard Harland Smith, “Video tapevine - Animal farm,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 8–10.", "mla": "Smith, Richard Harland. “Video tapevine - Animal farm.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 8–10.", "apa": "Smith, R. H. (2000, Apr). Video tapevine - Animal farm. <em>Video Watchdog</em>, <em>1</em>(58), 8–10."}
+nearby: [{"id": "upfiperiod_011785", "title": "Watchdog news. Welcome back, my concubine.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011786", "title": "Watchdog news. Sony of Godzilla.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011787", "title": "Watchdog news. Superduper.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011788", "title": "Video tapevine. Animal farm.", "pages": "pp. 8-10 (3 p)", "here": true}, {"id": "upfiperiod_011789", "title": "Video tapevine. Black cat.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011790", "title": "Video tapevine. Django; Django strike again; Django/Django strike again.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_011791", "title": "Video tapevine. Fitzcarraldo.", "pages": "pp. 13-15 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011787", "title": "Watchdog news. Superduper."}
+next: {"id": "upfiperiod_011789", "title": "Video tapevine. Black cat."}
+citations: {"chicago": "Richard Harland Smith, “Video tapevine. Animal farm,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 8–10.", "mla": "Smith, Richard Harland. “Video tapevine. Animal farm.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 8–10.", "apa": "Smith, R. H. (2000, Apr). Video tapevine. Animal farm. <em>Video Watchdog</em>, <em>1</em>(58), 8–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

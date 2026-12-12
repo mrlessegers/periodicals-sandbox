@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - North of Vortex."
-title_html: "Video  - <em>North of Vortex</em>."
+title: "Video . North of Vortex."
+title_html: "Video . <em>North of Vortex</em>."
 permalink: "/articles/upfiperiod_004022.html"
 objectid: "upfiperiod_004022"
 article_identifier: "UPFI-TCC-PER-00084.044"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 44
 issue_total: 123
-nearby: [{"id": "upfiperiod_004019", "title": "Video  - <em>Map of the Human Heart</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004020", "title": "Video  - <em>La Vie est Belle</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004021", "title": "Video  - <em>The Wages of Fear (Le Salaire de la peur)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004022", "title": "Video  - <em>North of Vortex</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004023", "title": "Video  - <em>Lights of Variety (Luci del Varieta)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004024", "title": "Video  - <em>Equinox</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004025", "title": "Video  - <em>Bloodstone: Subspecies 2</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004021", "title": "Video  - <em>The Wages of Fear (Le Salaire de la peur)</em>."}
-next: {"id": "upfiperiod_004023", "title": "Video  - <em>Lights of Variety (Luci del Varieta)</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>North of Vortex</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 59.", "mla": "Kermode, Mark. “Video  - <em>North of Vortex</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 59.", "apa": "Kermode, M. (1994, Jan). Video  - North of Vortex. <em>Sight and Sound</em>, <em>4</em>(1), 59."}
+nearby: [{"id": "upfiperiod_004019", "title": "Video . <em>Map of the Human Heart</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004020", "title": "Video . <em>La Vie est Belle</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004021", "title": "Video . <em>The Wages of Fear (Le Salaire de la peur)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004022", "title": "Video . <em>North of Vortex</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004023", "title": "Video . <em>Lights of Variety (Luci del Varieta)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004024", "title": "Video . <em>Equinox</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004025", "title": "Video . <em>Bloodstone: Subspecies 2</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004021", "title": "Video . <em>The Wages of Fear (Le Salaire de la peur)</em>."}
+next: {"id": "upfiperiod_004023", "title": "Video . <em>Lights of Variety (Luci del Varieta)</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>North of Vortex</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 59.", "mla": "Kermode, Mark. “Video . <em>North of Vortex</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 59.", "apa": "Kermode, M. (1994, Jan). Video . North of Vortex. <em>Sight and Sound</em>, <em>4</em>(1), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

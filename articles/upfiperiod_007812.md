@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Real money."
-title_html: "Video - Real money."
+title: "Video. Real money."
+title_html: "Video. Real money."
 permalink: "/articles/upfiperiod_007812.html"
 objectid: "upfiperiod_007812"
 article_identifier: "UPFI-TCC-PER-00117.128"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 128
 issue_total: 129
-nearby: [{"id": "upfiperiod_007809", "title": "Video - 12 angry men.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007810", "title": "Video - Dolemite.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007811", "title": "Video - Fighters.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007812", "title": "Video - Real money.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007813", "title": "Video - Thug immortal.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007811", "title": "Video - Fighters."}
-next: {"id": "upfiperiod_007813", "title": "Video - Thug immortal."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Real money,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Real money.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Real money. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
+nearby: [{"id": "upfiperiod_007809", "title": "Video. 12 angry men.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007810", "title": "Video. Dolemite.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007811", "title": "Video. Fighters.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007812", "title": "Video. Real money.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007813", "title": "Video. Thug immortal.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007811", "title": "Video. Fighters."}
+next: {"id": "upfiperiod_007813", "title": "Video. Thug immortal."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Real money,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Real money.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Real money. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

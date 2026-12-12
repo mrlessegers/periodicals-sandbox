@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Return of Jafar."
-title_html: "Video - The Return of Jafar. "
+title: "Video. The Return of Jafar."
+title_html: "Video. The Return of Jafar."
 permalink: "/articles/upfiperiod_005264.html"
 objectid: "upfiperiod_005264"
 article_identifier: "UPFI-TCC-PER-00095.038"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 38
 issue_total: 89
-nearby: [{"id": "upfiperiod_005261", "title": "Reviews - Welcome II the Terrordome.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005262", "title": "Reviews - Boy Meets Girl.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005263", "title": "Video - Bad Lieutenant. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005264", "title": "Video - The Return of Jafar. ", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005265", "title": "Video - London. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005266", "title": "Video - Public Access. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005267", "title": "Video - Darkness in Tallinn (Tallinn pimeduses). ", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005263", "title": "Video - Bad Lieutenant. "}
-next: {"id": "upfiperiod_005265", "title": "Video - London. "}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - The Return of Jafar,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - The Return of Jafar.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - The Return of Jafar. <em>Sight and Sound</em>, <em>5</em>(2), 58."}
+nearby: [{"id": "upfiperiod_005261", "title": "Reviews. Welcome II the Terrordome.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005262", "title": "Reviews. Boy Meets Girl.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005263", "title": "Video. Bad Lieutenant.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005264", "title": "Video. The Return of Jafar.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005265", "title": "Video. London.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005266", "title": "Video. Public Access.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005267", "title": "Video. Darkness in Tallinn (Tallinn pimeduses).", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005263", "title": "Video. Bad Lieutenant."}
+next: {"id": "upfiperiod_005265", "title": "Video. London."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. The Return of Jafar,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. The Return of Jafar.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. The Return of Jafar. <em>Sight and Sound</em>, <em>5</em>(2), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

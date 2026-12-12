@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - M."
-title_html: "Video - <em>M</em>."
+title: "Video. M."
+title_html: "Video. <em>M</em>."
 permalink: "/articles/upfiperiod_003442.html"
 objectid: "upfiperiod_003442"
 article_identifier: "UPFI-TCC-PER-00079.146"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 146
 issue_total: 151
-nearby: [{"id": "upfiperiod_003439", "title": "Video - <em>The Bat</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003440", "title": "Video - <em>Dominion Tak Police III & IV</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003441", "title": "Video - <em>Intervista</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003442", "title": "Video - <em>M</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003443", "title": "Video - <em>Project A-Ko</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003444", "title": "Video - <em>Rene la canne</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003445", "title": "Video - <em>Terror by Night</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003441", "title": "Video - <em>Intervista</em>."}
-next: {"id": "upfiperiod_003443", "title": "Video - <em>Project A-Ko</em>."}
-citations: {"chicago": "William Green, “Video - <em>M</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 69.", "mla": "Green, William. “Video - <em>M</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 69.", "apa": "Green, W. (1992, Oct). Video - M. <em>Sight and Sound</em>, <em>2</em>(6), 69."}
+nearby: [{"id": "upfiperiod_003439", "title": "Video. <em>The Bat</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003440", "title": "Video. <em>Dominion Tak Police III & IV</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003441", "title": "Video. <em>Intervista</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003442", "title": "Video. <em>M</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003443", "title": "Video. <em>Project A-Ko</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003444", "title": "Video. <em>Rene la canne</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003445", "title": "Video. <em>Terror by Night</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003441", "title": "Video. <em>Intervista</em>."}
+next: {"id": "upfiperiod_003443", "title": "Video. <em>Project A-Ko</em>."}
+citations: {"chicago": "William Green, “Video. <em>M</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 69.", "mla": "Green, William. “Video. <em>M</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 69.", "apa": "Green, W. (1992, Oct). Video. M. <em>Sight and Sound</em>, <em>2</em>(6), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

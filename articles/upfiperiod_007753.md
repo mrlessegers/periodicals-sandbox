@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Spice world."
-title_html: "Reviews - Spice world."
+title: "Reviews. Spice world."
+title_html: "Reviews. Spice world."
 permalink: "/articles/upfiperiod_007753.html"
 objectid: "upfiperiod_007753"
 article_identifier: "UPFI-TCC-PER-00117.069"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 69
 issue_total: 129
-nearby: [{"id": "upfiperiod_007750", "title": "Reviews - Lucie Aubrac.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007751", "title": "Reviews - Resurrection man.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007752", "title": "Reviews - Sick the life & death of Bob Flanagan, supermasochist.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007753", "title": "Reviews - Spice world.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_007754", "title": "Reviews - Stella does tricks.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_007755", "title": "Reviews - Titanic.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_007756", "title": "Reviews - Tomorrow never dies.", "pages": "pp. 52-53 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007752", "title": "Reviews - Sick the life & death of Bob Flanagan, supermasochist."}
-next: {"id": "upfiperiod_007754", "title": "Reviews - Stella does tricks."}
-citations: {"chicago": "Mark Sinker, “Reviews - Spice world,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 49.", "mla": "Sinker, Mark. “Reviews - Spice world.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 49.", "apa": "Sinker, M. (1998, Feb). Reviews - Spice world. <em>Sight and Sound</em>, <em>8</em>(2), 49."}
+nearby: [{"id": "upfiperiod_007750", "title": "Reviews. Lucie Aubrac.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007751", "title": "Reviews. Resurrection man.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007752", "title": "Reviews. Sick the life & death of Bob Flanagan, supermasochist.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007753", "title": "Reviews. Spice world.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_007754", "title": "Reviews. Stella does tricks.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_007755", "title": "Reviews. Titanic.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_007756", "title": "Reviews. Tomorrow never dies.", "pages": "pp. 52-53 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007752", "title": "Reviews. Sick the life & death of Bob Flanagan, supermasochist."}
+next: {"id": "upfiperiod_007754", "title": "Reviews. Stella does tricks."}
+citations: {"chicago": "Mark Sinker, “Reviews. Spice world,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 49.", "mla": "Sinker, Mark. “Reviews. Spice world.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 49.", "apa": "Sinker, M. (1998, Feb). Reviews. Spice world. <em>Sight and Sound</em>, <em>8</em>(2), 49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

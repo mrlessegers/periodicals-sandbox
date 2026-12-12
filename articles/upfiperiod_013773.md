@@ -26,8 +26,8 @@ issue_year: "2001"
 link_external: ""
 position: 23
 issue_total: 24
-nearby: [{"id": "upfiperiod_013770", "title": "Nightmare Library - <em>Narcissus in Chains</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013771", "title": "Nightmare Library - <em>The Essential Stephen King</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013772", "title": "Nightmare Library - <em>The Peter Cushing Companion</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013773", "title": "Terror Tour 2000: The Final Chapter (?)", "pages": "pp. 76-80 (5 p)", "here": true}, {"id": "upfiperiod_013774", "title": "The X Files: Eighth Season Episode Guide", "pages": "pp. 82-91 (10 p)", "here": false}]
-prev: {"id": "upfiperiod_013772", "title": "Nightmare Library - <em>The Peter Cushing Companion</em>."}
+nearby: [{"id": "upfiperiod_013770", "title": "Nightmare Library. <em>Narcissus in Chains</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013771", "title": "Nightmare Library. <em>The Essential Stephen King</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013772", "title": "Nightmare Library. <em>The Peter Cushing Companion</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013773", "title": "Terror Tour 2000: The Final Chapter (?)", "pages": "pp. 76-80 (5 p)", "here": true}, {"id": "upfiperiod_013774", "title": "The X Files: Eighth Season Episode Guide", "pages": "pp. 82-91 (10 p)", "here": false}]
+prev: {"id": "upfiperiod_013772", "title": "Nightmare Library. <em>The Peter Cushing Companion</em>."}
 next: {"id": "upfiperiod_013774", "title": "The X Files: Eighth Season Episode Guide"}
 citations: {"chicago": "Anthony Timpone, “Terror Tour 2000: The Final Chapter (?),” <em>Fangoria</em> no. 207 (Oct 2001): 76–80.", "mla": "Timpone, Anthony. “Terror Tour 2000: The Final Chapter (?).” <em>Fangoria</em>, no. 207, Oct 2001, pp. 76–80.", "apa": "Timpone, A. (2001, Oct). Terror Tour 2000: The Final Chapter (?). <em>Fangoria</em>(207), 76–80."}
 location: "Teddy Co Periodical Collection Section"

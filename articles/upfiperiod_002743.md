@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home Video - La notte."
-title_html: "Home Video - La notte."
+title: "Home Video. La notte."
+title_html: "Home Video. La notte."
 permalink: "/articles/upfiperiod_002743.html"
 objectid: "upfiperiod_002743"
 article_identifier: "UPFI-TCC-PER-00070.020"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 20
 issue_total: 36
-nearby: [{"id": "upfiperiod_002740", "title": "Home Video - Far From Vietnam.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002741", "title": "Home Video - General Della Rovere.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002742", "title": "Home Video - The Devil's Backbone.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_002743", "title": "Home Video - La notte.", "pages": "pp. 56-58 (3 p)", "here": true}, {"id": "upfiperiod_002744", "title": "Staff Recommendations - Autum Sonata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002745", "title": "Staff Recommendations - The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002746", "title": "Staff Recommendations - In the House.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002742", "title": "Home Video - The Devil's Backbone."}
-next: {"id": "upfiperiod_002744", "title": "Staff Recommendations - Autum Sonata."}
-citations: {"chicago": "Robert Koehler, “Home Video - La notte,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 56–58.", "mla": "Koehler, Robert. “Home Video - La notte.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 56–58.", "apa": "Koehler, R. (2014, Spring). Home Video - La notte. <em>Cineaste</em>, <em>39</em>(2), 56–58."}
+nearby: [{"id": "upfiperiod_002740", "title": "Home Video. Far From Vietnam.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002741", "title": "Home Video. General Della Rovere.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002742", "title": "Home Video. The Devil's Backbone.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_002743", "title": "Home Video. La notte.", "pages": "pp. 56-58 (3 p)", "here": true}, {"id": "upfiperiod_002744", "title": "Staff Recommendations. Autum Sonata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002745", "title": "Staff Recommendations. The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002746", "title": "Staff Recommendations. In the House.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002742", "title": "Home Video. The Devil's Backbone."}
+next: {"id": "upfiperiod_002744", "title": "Staff Recommendations. Autum Sonata."}
+citations: {"chicago": "Robert Koehler, “Home Video. La notte,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 56–58.", "mla": "Koehler, Robert. “Home Video. La notte.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 56–58.", "apa": "Koehler, R. (2014, Spring). Home Video. La notte. <em>Cineaste</em>, <em>39</em>(2), 56–58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

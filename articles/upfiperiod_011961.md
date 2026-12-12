@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Destroy all monsters."
-title_html: "DVDs - Destroy all monsters."
+title: "DVDs. Destroy all monsters."
+title_html: "DVDs. Destroy all monsters."
 permalink: "/articles/upfiperiod_011961.html"
 objectid: "upfiperiod_011961"
 article_identifier: "UPFI-TCC-PER-00169.016"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 16
 issue_total: 28
-nearby: [{"id": "upfiperiod_011958", "title": "DVDs - Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_011959", "title": "DVDs - Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011960", "title": "DVDs - Cool it baby / mini-skirt love / venus in furs.", "pages": "pp. 53-57 (5 p)", "here": false}, {"id": "upfiperiod_011961", "title": "DVDs - Destroy all monsters.", "pages": "pp. 57-59 (3 p)", "here": true}, {"id": "upfiperiod_011962", "title": "DVDs - Never let me go.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011963", "title": "DVDs - Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs - A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_011960", "title": "DVDs - Cool it baby / mini-skirt love / venus in furs."}
-next: {"id": "upfiperiod_011962", "title": "DVDs - Never let me go."}
-citations: {"chicago": "Bill Cooke, “DVDs - Destroy all monsters,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 57–59.", "mla": "Cooke, Bill. “DVDs - Destroy all monsters.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 57–59.", "apa": "Cooke, B. (2012, Mar-Apr). DVDs - Destroy all monsters. <em>Video Watchdog</em>, <em>1</em>(167), 57–59."}
+nearby: [{"id": "upfiperiod_011958", "title": "DVDs. Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_011959", "title": "DVDs. Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011960", "title": "DVDs. Cool it baby / mini-skirt love / venus in furs.", "pages": "pp. 53-57 (5 p)", "here": false}, {"id": "upfiperiod_011961", "title": "DVDs. Destroy all monsters.", "pages": "pp. 57-59 (3 p)", "here": true}, {"id": "upfiperiod_011962", "title": "DVDs. Never let me go.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011963", "title": "DVDs. Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs. A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_011960", "title": "DVDs. Cool it baby / mini-skirt love / venus in furs."}
+next: {"id": "upfiperiod_011962", "title": "DVDs. Never let me go."}
+citations: {"chicago": "Bill Cooke, “DVDs. Destroy all monsters,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 57–59.", "mla": "Cooke, Bill. “DVDs. Destroy all monsters.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 57–59.", "apa": "Cooke, B. (2012, Mar-Apr). DVDs. Destroy all monsters. <em>Video Watchdog</em>, <em>1</em>(167), 57–59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

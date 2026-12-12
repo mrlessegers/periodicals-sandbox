@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Your Beating Heart/Un Coeur qui bat."
-title_html: "Reviews - <em>Your Beating Heart/Un Coeur qui bat</em>."
+title: "Reviews. Your Beating Heart/Un Coeur qui bat."
+title_html: "Reviews. <em>Your Beating Heart/Un Coeur qui bat</em>."
 permalink: "/articles/upfiperiod_006578.html"
 objectid: "upfiperiod_006578"
 article_identifier: "UPFI-TCC-PER-00106.095"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 95
 issue_total: 144
-nearby: [{"id": "upfiperiod_006575", "title": "Reviews - <em>Trees Lounge</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_006576", "title": "Reviews - <em>Welcome to the Dollhouse</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006577", "title": "Reviews - <em>White Man's Burden</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006578", "title": "Reviews - <em>Your Beating Heart/Un Coeur qui bat</em>.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_006579", "title": "Reviews - <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006580", "title": "Video - <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006581", "title": "Video - <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>.", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006577", "title": "Reviews - <em>White Man's Burden</em>."}
-next: {"id": "upfiperiod_006579", "title": "Reviews - <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>."}
-citations: {"chicago": "Ginette Vincendeau, “Reviews - <em>Your Beating Heart/Un Coeur qui bat</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 61–62.", "mla": "Vincendeau, Ginette. “Reviews - <em>Your Beating Heart/Un Coeur qui bat</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 61–62.", "apa": "Vincendeau, G. (1997, Feb). Reviews - Your Beating Heart/Un Coeur qui bat. <em>Sight and Sound</em>, <em>7</em>(2), 61–62."}
+nearby: [{"id": "upfiperiod_006575", "title": "Reviews. <em>Trees Lounge</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_006576", "title": "Reviews. <em>Welcome to the Dollhouse</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_006577", "title": "Reviews. <em>White Man's Burden</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_006578", "title": "Reviews. <em>Your Beating Heart/Un Coeur qui bat</em>.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_006579", "title": "Reviews. <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006580", "title": "Video. <em>The End of St. Petersburg/Konyets Sankt Peterburga</em>.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_006581", "title": "Video. <em>The Century of Cinema: Typically British/Irish Cinema - Ourselves Alone?</em>.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006577", "title": "Reviews. <em>White Man's Burden</em>."}
+next: {"id": "upfiperiod_006579", "title": "Reviews. <em>The Umbrellas of Cherbourg/Les Parapluies de Cherbourg/Die Regenschirme von Cherbourg</em>."}
+citations: {"chicago": "Ginette Vincendeau, “Reviews. <em>Your Beating Heart/Un Coeur qui bat</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 61–62.", "mla": "Vincendeau, Ginette. “Reviews. <em>Your Beating Heart/Un Coeur qui bat</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, pp. 61–62.", "apa": "Vincendeau, G. (1997, Feb). Reviews. Your Beating Heart/Un Coeur qui bat. <em>Sight and Sound</em>, <em>7</em>(2), 61–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

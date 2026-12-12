@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The box - Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV..."
-title_html: "The box - Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV..."
+title: "The box. Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV..."
+title_html: "The box. Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV..."
 permalink: "/articles/upfiperiod_006871.html"
 objectid: "upfiperiod_006871"
 article_identifier: "UPFI-TCC-PER-00109.011"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 11
 issue_total: 100
-nearby: [{"id": "upfiperiod_006868", "title": "The thriller inside me.", "pages": "pp. 20-22 (3 p)", "here": false}, {"id": "upfiperiod_006869", "title": "Me and hitch.", "pages": "pp. 24-37 (14 p)", "here": false}, {"id": "upfiperiod_006870", "title": "Sight and sound a-z of cinema - m : marketing", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_006871", "title": "The box - Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV...", "pages": "pp. 43-43 (2 p)", "here": true}, {"id": "upfiperiod_006872", "title": "Cybernotes - duelling with Darth.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006873", "title": "Reviews - absolute power.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006874", "title": "Reviews - Anna Karenina.", "pages": "p. 45 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_006868", "title": "The thriller inside me.", "pages": "pp. 20-22 (3 p)", "here": false}, {"id": "upfiperiod_006869", "title": "Me and hitch.", "pages": "pp. 24-37 (14 p)", "here": false}, {"id": "upfiperiod_006870", "title": "Sight and sound a-z of cinema - m : marketing", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_006871", "title": "The box. Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV...", "pages": "pp. 43-43 (2 p)", "here": true}, {"id": "upfiperiod_006872", "title": "Cybernotes. duelling with Darth.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_006873", "title": "Reviews. absolute power.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_006874", "title": "Reviews. Anna Karenina.", "pages": "p. 45 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_006870", "title": "Sight and sound a-z of cinema - m : marketing"}
-next: {"id": "upfiperiod_006872", "title": "Cybernotes - duelling with Darth."}
-citations: {"chicago": "Ray Cathode, “The box - Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 43–43.", "mla": "Cathode, Ray. “The box - Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 43–43.", "apa": "Cathode, R. (1997, June). The box - Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV. <em>Sight and Sound</em>, <em>7</em>(6), 43–43."}
+next: {"id": "upfiperiod_006872", "title": "Cybernotes. duelling with Darth."}
+citations: {"chicago": "Ray Cathode, “The box. Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 43–43.", "mla": "Cathode, Ray. “The box. Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 43–43.", "apa": "Cathode, R. (1997, June). The box. Jackson's new C4... Jimmy McGovern's 'the lakes'... World Russian TV. <em>Sight and Sound</em>, <em>7</em>(6), 43–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

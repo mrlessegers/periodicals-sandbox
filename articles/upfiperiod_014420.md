@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film technology - 70mm print vs. 35mm vs. 35mm anamorphic."
-title_html: "Film technology - 70mm print vs. 35mm vs. 35mm anamorphic."
+title: "Film technology. 70mm print vs. 35mm vs. 35mm anamorphic."
+title_html: "Film technology. 70mm print vs. 35mm vs. 35mm anamorphic."
 permalink: "/articles/upfiperiod_014420.html"
 objectid: "upfiperiod_014420"
 article_identifier: "UPFI-TCC-PER-00171.016"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 16
 issue_total: 51
-nearby: [{"id": "upfiperiod_014417", "title": "Film technology - Dimension 150.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_014418", "title": "Film technology - Two-bladed vs three-bladed shutter.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_014419", "title": "Film technology - Pulldown.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_014420", "title": "Film technology - 70mm print vs. 35mm vs. 35mm anamorphic.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_014421", "title": "Hardware reviews - The Mitsubishi HS-U65 S-VHS VCR.", "pages": "pp. 62-66 (5 p)", "here": false}, {"id": "upfiperiod_014422", "title": "Hardware reviews - The Sony SLV-R5UC: a new look for S-VHS.", "pages": "pp. 67-70 (4 p)", "here": false}, {"id": "upfiperiod_014423", "title": "Hardware reviews - The Philips CDV 600.", "pages": "pp. 70-73 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014419", "title": "Film technology - Pulldown."}
-next: {"id": "upfiperiod_014421", "title": "Hardware reviews - The Mitsubishi HS-U65 S-VHS VCR."}
-citations: {"chicago": "Jim Millick, “Film technology - 70mm print vs. 35mm vs. 35mm anamorphic,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 61.", "mla": "Millick, Jim. “Film technology - 70mm print vs. 35mm vs. 35mm anamorphic.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 61.", "apa": "Millick, J. (1991/1992, Winter). Film technology - 70mm print vs. 35mm vs. 35mm anamorphic. <em>The Perfect Vision</em>, <em>3</em>(12), 61."}
+nearby: [{"id": "upfiperiod_014417", "title": "Film technology. Dimension 150.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_014418", "title": "Film technology. Two-bladed vs three-bladed shutter.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_014419", "title": "Film technology. Pulldown.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_014420", "title": "Film technology. 70mm print vs. 35mm vs. 35mm anamorphic.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_014421", "title": "Hardware reviews. The Mitsubishi HS-U65 S-VHS VCR.", "pages": "pp. 62-66 (5 p)", "here": false}, {"id": "upfiperiod_014422", "title": "Hardware reviews. The Sony SLV-R5UC: a new look for S-VHS.", "pages": "pp. 67-70 (4 p)", "here": false}, {"id": "upfiperiod_014423", "title": "Hardware reviews. The Philips CDV 600.", "pages": "pp. 70-73 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014419", "title": "Film technology. Pulldown."}
+next: {"id": "upfiperiod_014421", "title": "Hardware reviews. The Mitsubishi HS-U65 S-VHS VCR."}
+citations: {"chicago": "Jim Millick, “Film technology. 70mm print vs. 35mm vs. 35mm anamorphic,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 61.", "mla": "Millick, Jim. “Film technology. 70mm print vs. 35mm vs. 35mm anamorphic.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 61.", "apa": "Millick, J. (1991/1992, Winter). Film technology. 70mm print vs. 35mm vs. 35mm anamorphic. <em>The Perfect Vision</em>, <em>3</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

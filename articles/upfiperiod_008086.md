@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Persons unknown."
-title_html: "Video - Persons unknown."
+title: "Video. Persons unknown."
+title_html: "Video. Persons unknown."
 permalink: "/articles/upfiperiod_008086.html"
 objectid: "upfiperiod_008086"
 article_identifier: "UPFI-TCC-PER-00120.054"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 54
 issue_total: 105
-nearby: [{"id": "upfiperiod_008083", "title": "Video - Crash.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008084", "title": "Video - Fathers' Day.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008085", "title": "Video - The peacemaker.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008086", "title": "Video - Persons unknown.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008087", "title": "Video - Seven years in tibet.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008088", "title": "Video - SubUrbia.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008089", "title": "Video - Tomorrow never dies.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008085", "title": "Video - The peacemaker."}
-next: {"id": "upfiperiod_008087", "title": "Video - Seven years in tibet."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Persons unknown,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Persons unknown.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - Persons unknown. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
+nearby: [{"id": "upfiperiod_008083", "title": "Video. Crash.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008084", "title": "Video. Fathers' Day.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008085", "title": "Video. The peacemaker.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008086", "title": "Video. Persons unknown.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008087", "title": "Video. Seven years in tibet.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008088", "title": "Video. SubUrbia.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008089", "title": "Video. Tomorrow never dies.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008085", "title": "Video. The peacemaker."}
+next: {"id": "upfiperiod_008087", "title": "Video. Seven years in tibet."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Persons unknown,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Persons unknown.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. Persons unknown. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

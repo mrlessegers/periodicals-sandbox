@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cybernotes - Who owns your face?"
-title_html: "Cybernotes - Who owns your face?"
+title: "Cybernotes. Who owns your face?"
+title_html: "Cybernotes. Who owns your face?"
 permalink: "/articles/upfiperiod_006137.html"
 objectid: "upfiperiod_006137"
 article_identifier: "UPFI-TCC-PER-00103.012"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 12
 issue_total: 103
-nearby: [{"id": "upfiperiod_006134", "title": "Someone to Look at.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_006135", "title": "Phoning and Moaning.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_006136", "title": "The Box - Television on television... Sporting jewels... Cloning MTV.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006137", "title": "Cybernotes - Who owns your face?", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_006138", "title": "Obituaries.", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_006139", "title": "Reviews - <em>Bed of Roses</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_006140", "title": "Reviews - <em>Casino</em>.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006136", "title": "The Box - Television on television... Sporting jewels... Cloning MTV."}
+nearby: [{"id": "upfiperiod_006134", "title": "Someone to Look at.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_006135", "title": "Phoning and Moaning.", "pages": "pp. 28-30 (3 p)", "here": false}, {"id": "upfiperiod_006136", "title": "The Box. Television on television... Sporting jewels... Cloning MTV.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006137", "title": "Cybernotes. Who owns your face?", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_006138", "title": "Obituaries.", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_006139", "title": "Reviews. <em>Bed of Roses</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_006140", "title": "Reviews. <em>Casino</em>.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006136", "title": "The Box. Television on television... Sporting jewels... Cloning MTV."}
 next: {"id": "upfiperiod_006138", "title": "Obituaries."}
-citations: {"chicago": "Chris Jones, “Cybernotes - Who owns your face?,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 33.", "mla": "Jones, Chris. “Cybernotes - Who owns your face?.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 33.", "apa": "Jones, C. (1996, Mar). Cybernotes - Who owns your face?. <em>Sight and Sound</em>, <em>6</em>(3), 33."}
+citations: {"chicago": "Chris Jones, “Cybernotes. Who owns your face?,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 33.", "mla": "Jones, Chris. “Cybernotes. Who owns your face?.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 33.", "apa": "Jones, C. (1996, Mar). Cybernotes. Who owns your face?. <em>Sight and Sound</em>, <em>6</em>(3), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

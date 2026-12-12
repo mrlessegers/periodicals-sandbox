@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Next Generation - Chain of Command."
-title_html: "The Next Generation - Chain of Command."
+title: "The Next Generation. Chain of Command."
+title_html: "The Next Generation. Chain of Command."
 permalink: "/articles/upfiperiod_000622.html"
 objectid: "upfiperiod_000622"
 article_identifier: "UPFI-TCC-PER-00014.014"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 14
 issue_total: 52
-nearby: [{"id": "upfiperiod_000619", "title": "<em>Star Trek</em> - Michael Piller, Trek's Secret Weapon.", "pages": "pp. 28-28 (2 p)", "here": false}, {"id": "upfiperiod_000620", "title": "The Next Generation - Heading to the Big Screen", "pages": "pp. 31-34 (4 p)", "here": false}, {"id": "upfiperiod_000621", "title": "<em>Star Trek</em> -Jeri Taylor, Script Supervisor.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_000622", "title": "The Next Generation - Chain of Command.", "pages": "pp. 39-41 (3 p)", "here": true}, {"id": "upfiperiod_000623", "title": "The Next Generation - Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation - Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000619", "title": "<em>Star Trek</em> - Michael Piller, Trek's Secret Weapon.", "pages": "pp. 28-28 (2 p)", "here": false}, {"id": "upfiperiod_000620", "title": "The Next Generation. Heading to the Big Screen", "pages": "pp. 31-34 (4 p)", "here": false}, {"id": "upfiperiod_000621", "title": "<em>Star Trek</em> -Jeri Taylor, Script Supervisor.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_000622", "title": "The Next Generation. Chain of Command.", "pages": "pp. 39-41 (3 p)", "here": true}, {"id": "upfiperiod_000623", "title": "The Next Generation. Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation. Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_000621", "title": "<em>Star Trek</em> -Jeri Taylor, Script Supervisor."}
-next: {"id": "upfiperiod_000623", "title": "The Next Generation - Brent Spiner on Data"}
-citations: {"chicago": "Mark A. Altman, “The Next Generation - Chain of Command,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 39–41.", "mla": "Altman, Mark A.. “The Next Generation - Chain of Command.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, pp. 39–41.", "apa": "Altman, M. A. (1993, Oct). The Next Generation - Chain of Command. <em>Cinefantastique</em>, <em>24</em>(3&4), 39–41."}
+next: {"id": "upfiperiod_000623", "title": "The Next Generation. Brent Spiner on Data"}
+citations: {"chicago": "Mark A. Altman, “The Next Generation. Chain of Command,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 39–41.", "mla": "Altman, Mark A.. “The Next Generation. Chain of Command.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, pp. 39–41.", "apa": "Altman, M. A. (1993, Oct). The Next Generation. Chain of Command. <em>Cinefantastique</em>, <em>24</em>(3&4), 39–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

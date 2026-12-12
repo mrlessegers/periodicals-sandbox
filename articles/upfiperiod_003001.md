@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Into the centre [Martinique]."
-title_html: "Festivals - Into the centre [Martinique]."
+title: "Festivals. Into the centre [Martinique]."
+title_html: "Festivals. Into the centre [Martinique]."
 permalink: "/articles/upfiperiod_003001.html"
 objectid: "upfiperiod_003001"
 article_identifier: "UPFI-TCC-PER-00077.003"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 3
 issue_total: 151
-nearby: [{"id": "upfiperiod_002999", "title": "Editorial - A single possibility. ", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003000", "title": "Television - Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals - Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003002", "title": "Festivals - Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003003", "title": "Roadside attractions.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_003004", "title": "Home and away.", "pages": "pp. 8-9 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003000", "title": "Television - Resolute beginners."}
-next: {"id": "upfiperiod_003002", "title": "Festivals - Into the centre [Istanbul]."}
-citations: {"chicago": "Karen Alexander, “Festivals - Into the centre [Martinique],” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 5.", "mla": "Alexander, Karen. “Festivals - Into the centre [Martinique].” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 5.", "apa": "Alexander, K. (1992, Aug). Festivals - Into the centre [Martinique]. <em>Sight and Sound</em>, <em>2</em>(4), 5."}
+nearby: [{"id": "upfiperiod_002999", "title": "Editorial. A single possibility.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003000", "title": "Television. Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals. Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003002", "title": "Festivals. Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003003", "title": "Roadside attractions.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_003004", "title": "Home and away.", "pages": "pp. 8-9 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003000", "title": "Television. Resolute beginners."}
+next: {"id": "upfiperiod_003002", "title": "Festivals. Into the centre [Istanbul]."}
+citations: {"chicago": "Karen Alexander, “Festivals. Into the centre [Martinique],” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 5.", "mla": "Alexander, Karen. “Festivals. Into the centre [Martinique].” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 5.", "apa": "Alexander, K. (1992, Aug). Festivals. Into the centre [Martinique]. <em>Sight and Sound</em>, <em>2</em>(4), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

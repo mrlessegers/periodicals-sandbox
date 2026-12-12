@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Here comes Mr. Jordan."
-title_html: "Reviews - Here comes Mr. Jordan."
+title: "Reviews. Here comes Mr. Jordan."
+title_html: "Reviews. Here comes Mr. Jordan."
 permalink: "/articles/upfiperiod_009016.html"
 objectid: "upfiperiod_009016"
 article_identifier: "UPFI-TCC-PER-00129.084"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 84
 issue_total: 95
-nearby: [{"id": "upfiperiod_009013", "title": "Reviews - Gilda.", "pages": "pp. 98 & 101 (2 p)", "here": false}, {"id": "upfiperiod_009014", "title": "Reviews - The Oppenheimer project: Joshua Oppenheimer early works: a collection of 12 films.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009015", "title": "Reviews - Tales of mystery and imagination: Mysterious object at noon.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009016", "title": "Reviews - Here comes Mr. Jordan.", "pages": "p. 101 (1 p)", "here": true}, {"id": "upfiperiod_009017", "title": "Reviews - A month in the country.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009018", "title": "Reviews - Poor cow.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009019", "title": "Reviews - Richard III.", "pages": "pp. 101-102 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009015", "title": "Reviews - Tales of mystery and imagination: Mysterious object at noon."}
-next: {"id": "upfiperiod_009017", "title": "Reviews - A month in the country."}
-citations: {"chicago": "Kate Stables, “Reviews - Here comes Mr. Jordan,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 101.", "mla": "Stables, Kate. “Reviews - Here comes Mr. Jordan.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 101.", "apa": "Stables, K. (2016, Aug). Reviews - Here comes Mr. Jordan. <em>Sight and Sound</em>, <em>26</em>(8), 101."}
+nearby: [{"id": "upfiperiod_009013", "title": "Reviews. Gilda.", "pages": "pp. 98 & 101 (2 p)", "here": false}, {"id": "upfiperiod_009014", "title": "Reviews. The Oppenheimer project: Joshua Oppenheimer early works: a collection of 12 films.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009015", "title": "Reviews. Tales of mystery and imagination: Mysterious object at noon.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009016", "title": "Reviews. Here comes Mr. Jordan.", "pages": "p. 101 (1 p)", "here": true}, {"id": "upfiperiod_009017", "title": "Reviews. A month in the country.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009018", "title": "Reviews. Poor cow.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009019", "title": "Reviews. Richard III.", "pages": "pp. 101-102 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009015", "title": "Reviews. Tales of mystery and imagination: Mysterious object at noon."}
+next: {"id": "upfiperiod_009017", "title": "Reviews. A month in the country."}
+citations: {"chicago": "Kate Stables, “Reviews. Here comes Mr. Jordan,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 101.", "mla": "Stables, Kate. “Reviews. Here comes Mr. Jordan.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 101.", "apa": "Stables, K. (2016, Aug). Reviews. Here comes Mr. Jordan. <em>Sight and Sound</em>, <em>26</em>(8), 101."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

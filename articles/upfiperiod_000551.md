@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Spumco - Market Research."
-title_html: "Spumco - Market Research."
+title: "Spumco. Market Research."
+title_html: "Spumco. Market Research."
 permalink: "/articles/upfiperiod_000551.html"
 objectid: "upfiperiod_000551"
 article_identifier: "UPFI-TCC-PER-00012.014"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 14
 issue_total: 31
-nearby: [{"id": "upfiperiod_000548", "title": "<em>The Dark Half</em> - Stephen King.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_000549", "title": "<em>The Dark Half</em> - Visual Effects by V.C.E.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_000550", "title": "Spumco's <em>Red & Stimpy</em> Revolution.", "pages": "pp. 24-27, 29-31, 34, 37-42, 44-48, 50-52, 54-57 (26 p)", "here": false}, {"id": "upfiperiod_000551", "title": "Spumco - Market Research.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_000552", "title": "Spumco - Future Projects.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_000553", "title": "Spumco - This is Your Life John Kricfalusi.", "pages": "pp. 35-37 (3 p)", "here": false}, {"id": "upfiperiod_000554", "title": "<em>Red & Stimpy</em> - Stimpy's Invention.", "pages": "pp. 40-41 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000548", "title": "<em>The Dark Half</em> - Stephen King.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_000549", "title": "<em>The Dark Half</em> - Visual Effects by V.C.E.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_000550", "title": "Spumco's <em>Red & Stimpy</em> Revolution.", "pages": "pp. 24-27, 29-31, 34, 37-42, 44-48, 50-52, 54-57 (26 p)", "here": false}, {"id": "upfiperiod_000551", "title": "Spumco. Market Research.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_000552", "title": "Spumco. Future Projects.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_000553", "title": "Spumco. This is Your Life John Kricfalusi.", "pages": "pp. 35-37 (3 p)", "here": false}, {"id": "upfiperiod_000554", "title": "<em>Red & Stimpy</em> - Stimpy's Invention.", "pages": "pp. 40-41 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_000550", "title": "Spumco's <em>Red & Stimpy</em> Revolution."}
-next: {"id": "upfiperiod_000552", "title": "Spumco - Future Projects."}
-citations: {"chicago": "Dan Persons, “Spumco - Market Research,” <em>Cinefantastique</em> 24, no. 1 (June 1993): 28.", "mla": "Persons, Dan. “Spumco - Market Research.” <em>Cinefantastique</em>, vol. 24, no. 1, June 1993, p. 28.", "apa": "Persons, D. (1993, June). Spumco - Market Research. <em>Cinefantastique</em>, <em>24</em>(1), 28."}
+next: {"id": "upfiperiod_000552", "title": "Spumco. Future Projects."}
+citations: {"chicago": "Dan Persons, “Spumco. Market Research,” <em>Cinefantastique</em> 24, no. 1 (June 1993): 28.", "mla": "Persons, Dan. “Spumco. Market Research.” <em>Cinefantastique</em>, vol. 24, no. 1, June 1993, p. 28.", "apa": "Persons, D. (1993, June). Spumco. Market Research. <em>Cinefantastique</em>, <em>24</em>(1), 28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

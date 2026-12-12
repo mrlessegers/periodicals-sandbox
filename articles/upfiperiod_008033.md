@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - The script factor."
-title_html: "Editorial - The script factor."
+title: "Editorial. The script factor."
+title_html: "Editorial. The script factor."
 permalink: "/articles/upfiperiod_008033.html"
 objectid: "upfiperiod_008033"
 article_identifier: "UPFI-TCC-PER-00120.001"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 105
-nearby: [{"id": "upfiperiod_008033", "title": "Editorial - The script factor.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008034", "title": "The deal - Fear and loathing and the WGA.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008035", "title": "The deal - Older and wiser.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008036", "title": "The deal - Guamont on the ball.", "pages": "p. 4 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008033", "title": "Editorial. The script factor.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008034", "title": "The deal. Fear and loathing and the WGA.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008035", "title": "The deal. Older and wiser.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_008036", "title": "The deal. Guamont on the ball.", "pages": "p. 4 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_008034", "title": "The deal - Fear and loathing and the WGA."}
-citations: {"chicago": "Nick James, “Editorial - The script factor,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 3.", "mla": "James, Nick. “Editorial - The script factor.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 3.", "apa": "James, N. (1998, July). Editorial - The script factor. <em>Sight and Sound</em>, <em>8</em>(7), 3."}
+next: {"id": "upfiperiod_008034", "title": "The deal. Fear and loathing and the WGA."}
+citations: {"chicago": "Nick James, “Editorial. The script factor,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 3.", "mla": "James, Nick. “Editorial. The script factor.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 3.", "apa": "James, N. (1998, July). Editorial. The script factor. <em>Sight and Sound</em>, <em>8</em>(7), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

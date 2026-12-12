@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Aferim!"
-title_html: "Reviews - Aferim!"
+title: "Reviews. Aferim!"
+title_html: "Reviews. Aferim!"
 permalink: "/articles/upfiperiod_008971.html"
 objectid: "upfiperiod_008971"
 article_identifier: "UPFI-TCC-PER-00129.039"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 39
 issue_total: 95
-nearby: [{"id": "upfiperiod_008968", "title": "Reviews - From afar.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_008969", "title": "Reviews - A poem is a naked person.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008970", "title": "Reviews - Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008971", "title": "Reviews - Aferim!", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008972", "title": "Reviews - Author The JT LeRoy story.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008973", "title": "Reviews - Bayou Maharajah.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008974", "title": "Reviews - The BFG.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008970", "title": "Reviews - Queen of Earth."}
-next: {"id": "upfiperiod_008972", "title": "Reviews - Author The JT LeRoy story."}
-citations: {"chicago": "Trevor Johnston, “Reviews - Aferim!,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 70.", "mla": "Johnston, Trevor. “Reviews - Aferim!.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 70.", "apa": "Johnston, T. (2016, Aug). Reviews - Aferim!. <em>Sight and Sound</em>, <em>26</em>(8), 70."}
+nearby: [{"id": "upfiperiod_008968", "title": "Reviews. From afar.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_008969", "title": "Reviews. A poem is a naked person.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008970", "title": "Reviews. Queen of Earth.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008971", "title": "Reviews. Aferim!", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_008972", "title": "Reviews. Author The JT LeRoy story.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008973", "title": "Reviews. Bayou Maharajah.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_008974", "title": "Reviews. The BFG.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008970", "title": "Reviews. Queen of Earth."}
+next: {"id": "upfiperiod_008972", "title": "Reviews. Author The JT LeRoy story."}
+citations: {"chicago": "Trevor Johnston, “Reviews. Aferim!,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 70.", "mla": "Johnston, Trevor. “Reviews. Aferim!.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 70.", "apa": "Johnston, T. (2016, Aug). Reviews. Aferim!. <em>Sight and Sound</em>, <em>26</em>(8), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

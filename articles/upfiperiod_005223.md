@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dangerous Touch."
-title_html: "Video - Dangerous Touch."
+title: "Video. Dangerous Touch."
+title_html: "Video. Dangerous Touch."
 permalink: "/articles/upfiperiod_005223.html"
 objectid: "upfiperiod_005223"
 article_identifier: "UPFI-TCC-PER-00094.091"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 91
 issue_total: 93
-nearby: [{"id": "upfiperiod_005220", "title": "Video - A Touch of the Sun.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005221", "title": "Video - U.F.O.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005222", "title": "Video - Wayne's World 2.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005223", "title": "Video - Dangerous Touch.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005224", "title": "Video - Mad Monkey Kung Fu.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005225", "title": "Video - Moon Warriors.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005222", "title": "Video - Wayne's World 2."}
-next: {"id": "upfiperiod_005224", "title": "Video - Mad Monkey Kung Fu."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Dangerous Touch,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video - Dangerous Touch.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Dangerous Touch. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
+nearby: [{"id": "upfiperiod_005220", "title": "Video. A Touch of the Sun.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005221", "title": "Video. U.F.O.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005222", "title": "Video. Wayne's World 2.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005223", "title": "Video. Dangerous Touch.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005224", "title": "Video. Mad Monkey Kung Fu.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005225", "title": "Video. Moon Warriors.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005222", "title": "Video. Wayne's World 2."}
+next: {"id": "upfiperiod_005224", "title": "Video. Mad Monkey Kung Fu."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Dangerous Touch,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video. Dangerous Touch.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Dangerous Touch. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

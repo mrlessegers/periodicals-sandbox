@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Mimic."
-title_html: "Reviews - Mimic."
+title: "Reviews. Mimic."
+title_html: "Reviews. Mimic."
 permalink: "/articles/upfiperiod_008067.html"
 objectid: "upfiperiod_008067"
 article_identifier: "UPFI-TCC-PER-00120.035"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 35
 issue_total: 105
-nearby: [{"id": "upfiperiod_008064", "title": "Reviews - Kurt & Courtney.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_008065", "title": "Reviews - Love and death on Long island.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_008066", "title": "Reviews - Mad city.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_008067", "title": "Reviews - Mimic.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_008068", "title": "Reviews - Mojo.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008069", "title": "Reviews - Mr. Magoo.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008070", "title": "Reviews - The object of my affection.", "pages": "p. 50 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008066", "title": "Reviews - Mad city."}
-next: {"id": "upfiperiod_008068", "title": "Reviews - Mojo."}
-citations: {"chicago": "Philip Strick, “Reviews - Mimic,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 47–48.", "mla": "Strick, Philip. “Reviews - Mimic.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, pp. 47–48.", "apa": "Strick, P. (1998, July). Reviews - Mimic. <em>Sight and Sound</em>, <em>8</em>(7), 47–48."}
+nearby: [{"id": "upfiperiod_008064", "title": "Reviews. Kurt & Courtney.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_008065", "title": "Reviews. Love and death on Long island.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_008066", "title": "Reviews. Mad city.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_008067", "title": "Reviews. Mimic.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_008068", "title": "Reviews. Mojo.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_008069", "title": "Reviews. Mr. Magoo.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008070", "title": "Reviews. The object of my affection.", "pages": "p. 50 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008066", "title": "Reviews. Mad city."}
+next: {"id": "upfiperiod_008068", "title": "Reviews. Mojo."}
+citations: {"chicago": "Philip Strick, “Reviews. Mimic,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 47–48.", "mla": "Strick, Philip. “Reviews. Mimic.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, pp. 47–48.", "apa": "Strick, P. (1998, July). Reviews. Mimic. <em>Sight and Sound</em>, <em>8</em>(7), 47–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

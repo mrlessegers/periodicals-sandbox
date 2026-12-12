@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - The little rascals."
-title_html: "Cinema sourcebook - The little rascals."
+title: "Cinema sourcebook. The little rascals."
+title_html: "Cinema sourcebook. The little rascals."
 permalink: "/articles/upfiperiod_014920.html"
 objectid: "upfiperiod_014920"
 article_identifier: "UPFI-TCC-PER-00191.002"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 14
-nearby: [{"id": "upfiperiod_014919", "title": "Cinema sourcebook - Yesterday's tomorrows.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014920", "title": "Cinema sourcebook - The little rascals.", "pages": "pp. 12 & 14 (2 p)", "here": true}, {"id": "upfiperiod_014921", "title": "Videoscan - Invasion U.S.A.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014922", "title": "Videoscan - The complete uncensored private snafu, volume two.", "pages": "pp. 20 & 22 (2 p)", "here": false}, {"id": "upfiperiod_014923", "title": "Discflix - Queen of blood.", "pages": "p. 24 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014919", "title": "Cinema sourcebook - Yesterday's tomorrows."}
-next: {"id": "upfiperiod_014921", "title": "Videoscan - Invasion U.S.A."}
-citations: {"chicago": "David J. Hogan, “Cinema sourcebook - The little rascals,” <em>Filmfax</em> no. 45 (June-July 1994): 12 & 14.", "mla": "Hogan, David J.. “Cinema sourcebook - The little rascals.” <em>Filmfax</em>, no. 45, June-July 1994, p. 12 & 14.", "apa": "Hogan, D. J. (1994, June-July). Cinema sourcebook - The little rascals. <em>Filmfax</em>(45), 12 & 14."}
+nearby: [{"id": "upfiperiod_014919", "title": "Cinema sourcebook. Yesterday's tomorrows.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_014920", "title": "Cinema sourcebook. The little rascals.", "pages": "pp. 12 & 14 (2 p)", "here": true}, {"id": "upfiperiod_014921", "title": "Videoscan. Invasion U.S.A.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014922", "title": "Videoscan. The complete uncensored private snafu, volume two.", "pages": "pp. 20 & 22 (2 p)", "here": false}, {"id": "upfiperiod_014923", "title": "Discflix. Queen of blood.", "pages": "p. 24 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014919", "title": "Cinema sourcebook. Yesterday's tomorrows."}
+next: {"id": "upfiperiod_014921", "title": "Videoscan. Invasion U.S.A."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook. The little rascals,” <em>Filmfax</em> no. 45 (June-July 1994): 12 & 14.", "mla": "Hogan, David J.. “Cinema sourcebook. The little rascals.” <em>Filmfax</em>, no. 45, June-July 1994, p. 12 & 14.", "apa": "Hogan, D. J. (1994, June-July). Cinema sourcebook. The little rascals. <em>Filmfax</em>(45), 12 & 14."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

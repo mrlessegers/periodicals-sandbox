@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - Le Roman de Renard (The Tale of the Fox)."
-title_html: "Reviews  - <em>Le Roman de Renard (The Tale of the Fox)</em>."
+title: "Reviews . Le Roman de Renard (The Tale of the Fox)."
+title_html: "Reviews . <em>Le Roman de Renard (The Tale of the Fox)</em>."
 permalink: "/articles/upfiperiod_004009.html"
 objectid: "upfiperiod_004009"
 article_identifier: "UPFI-TCC-PER-00084.031"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 31
 issue_total: 123
-nearby: [{"id": "upfiperiod_004006", "title": "Reviews  - <em>Mac</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004007", "title": "Reviews  - <em>Menace II Society</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_004008", "title": "Reviews  - <em>Robin Hood - Men in Tights</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_004009", "title": "Reviews  - <em>Le Roman de Renard (The Tale of the Fox)</em>.", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_004010", "title": "Reviews  - <em>The Secret Adventures of Tom Thumb</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004011", "title": "Reviews  - <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004012", "title": "Reviews  - <em>Undercover Blues</em>.", "pages": "pp. 54-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004008", "title": "Reviews  - <em>Robin Hood - Men in Tights</em>."}
-next: {"id": "upfiperiod_004010", "title": "Reviews  - <em>The Secret Adventures of Tom Thumb</em>."}
-citations: {"chicago": "Leslie Felperin Sharman, “Reviews  - <em>Le Roman de Renard (The Tale of the Fox)</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 52.", "mla": "Sharman, Leslie Felperin. “Reviews  - <em>Le Roman de Renard (The Tale of the Fox)</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 52.", "apa": "Sharman, L. F. (1994, Jan). Reviews  - Le Roman de Renard (The Tale of the Fox). <em>Sight and Sound</em>, <em>4</em>(1), 52."}
+nearby: [{"id": "upfiperiod_004006", "title": "Reviews . <em>Mac</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004007", "title": "Reviews . <em>Menace II Society</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_004008", "title": "Reviews . <em>Robin Hood - Men in Tights</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_004009", "title": "Reviews . <em>Le Roman de Renard (The Tale of the Fox)</em>.", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_004010", "title": "Reviews . <em>The Secret Adventures of Tom Thumb</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004011", "title": "Reviews . <em>Sono otoko kyobo ni tsuki (Violent Cop)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004012", "title": "Reviews . <em>Undercover Blues</em>.", "pages": "pp. 54-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004008", "title": "Reviews . <em>Robin Hood - Men in Tights</em>."}
+next: {"id": "upfiperiod_004010", "title": "Reviews . <em>The Secret Adventures of Tom Thumb</em>."}
+citations: {"chicago": "Leslie Felperin Sharman, “Reviews . <em>Le Roman de Renard (The Tale of the Fox)</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 52.", "mla": "Sharman, Leslie Felperin. “Reviews . <em>Le Roman de Renard (The Tale of the Fox)</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 52.", "apa": "Sharman, L. F. (1994, Jan). Reviews . Le Roman de Renard (The Tale of the Fox). <em>Sight and Sound</em>, <em>4</em>(1), 52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

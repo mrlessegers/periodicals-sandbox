@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Kennedy films of Robert Drew & associates."
-title_html: "Reviews - The Kennedy films of Robert Drew & associates."
+title: "Reviews. The Kennedy films of Robert Drew & associates."
+title_html: "Reviews. The Kennedy films of Robert Drew & associates."
 permalink: "/articles/upfiperiod_008918.html"
 objectid: "upfiperiod_008918"
 article_identifier: "UPFI-TCC-PER-00128.078"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 78
 issue_total: 91
-nearby: [{"id": "upfiperiod_008915", "title": "Reviews - Officer material: the last command.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008916", "title": "Reviews - Auteur in the making: Hou hsiao-hsien early works.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_008917", "title": "Reviews - Kansas city confidential.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008918", "title": "Reviews - The Kennedy films of Robert Drew & associates.", "pages": "p. 99 (1 p)", "here": true}, {"id": "upfiperiod_008919", "title": "Reviews - A kiss before dying.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008920", "title": "Reviews - Man with a movie camera.", "pages": "pp. 99 & 101 (2 p)", "here": false}, {"id": "upfiperiod_008921", "title": "Reviews - Culloden/the war game.", "pages": "p. 100 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008917", "title": "Reviews - Kansas city confidential."}
-next: {"id": "upfiperiod_008919", "title": "Reviews - A kiss before dying."}
-citations: {"chicago": "Nick Pinkerton, “Reviews - The Kennedy films of Robert Drew & associates,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 99.", "mla": "Pinkerton, Nick. “Reviews - The Kennedy films of Robert Drew & associates.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 99.", "apa": "Pinkerton, N. (2016, July). Reviews - The Kennedy films of Robert Drew & associates. <em>Sight and Sound</em>, <em>26</em>(7), 99."}
+nearby: [{"id": "upfiperiod_008915", "title": "Reviews. Officer material: the last command.", "pages": "p. 96 (1 p)", "here": false}, {"id": "upfiperiod_008916", "title": "Reviews. Auteur in the making: Hou hsiao-hsien early works.", "pages": "p. 98 (1 p)", "here": false}, {"id": "upfiperiod_008917", "title": "Reviews. Kansas city confidential.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008918", "title": "Reviews. The Kennedy films of Robert Drew & associates.", "pages": "p. 99 (1 p)", "here": true}, {"id": "upfiperiod_008919", "title": "Reviews. A kiss before dying.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_008920", "title": "Reviews. Man with a movie camera.", "pages": "pp. 99 & 101 (2 p)", "here": false}, {"id": "upfiperiod_008921", "title": "Reviews. Culloden/the war game.", "pages": "p. 100 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008917", "title": "Reviews. Kansas city confidential."}
+next: {"id": "upfiperiod_008919", "title": "Reviews. A kiss before dying."}
+citations: {"chicago": "Nick Pinkerton, “Reviews. The Kennedy films of Robert Drew & associates,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 99.", "mla": "Pinkerton, Nick. “Reviews. The Kennedy films of Robert Drew & associates.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 99.", "apa": "Pinkerton, N. (2016, July). Reviews. The Kennedy films of Robert Drew & associates. <em>Sight and Sound</em>, <em>26</em>(7), 99."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Ip Man."
-title_html: "Reviews - Ip Man."
+title: "Reviews. Ip Man."
+title_html: "Reviews. Ip Man."
 permalink: "/articles/upfiperiod_008694.html"
 objectid: "upfiperiod_008694"
 article_identifier: "UPFI-TCC-PER-00126.054"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 54
 issue_total: 94
-nearby: [{"id": "upfiperiod_008691", "title": "Reviews - Greek Pete.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_008692", "title": "Reviews - Henri-Georges Clouzot's inferno.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008693", "title": "Reviews - The imaginarium of doctor Parnassus.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008694", "title": "Reviews - Ip Man.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_008695", "title": "Reviews - Jack Said.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008696", "title": "Reviews - Katalin Varga.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_008697", "title": "Reviews - Le Donk & Scor-Zay-Zee.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008693", "title": "Reviews - The imaginarium of doctor Parnassus."}
-next: {"id": "upfiperiod_008695", "title": "Reviews - Jack Said."}
-citations: {"chicago": "Jasper Sharp, “Reviews - Ip Man,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 67.", "mla": "Sharp, Jasper. “Reviews - Ip Man.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 67.", "apa": "Sharp, J. (2009, Nov). Reviews - Ip Man. <em>Sight and Sound</em>, <em>19</em>(11), 67."}
+nearby: [{"id": "upfiperiod_008691", "title": "Reviews. Greek Pete.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_008692", "title": "Reviews. Henri-Georges Clouzot's inferno.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008693", "title": "Reviews. The imaginarium of doctor Parnassus.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008694", "title": "Reviews. Ip Man.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_008695", "title": "Reviews. Jack Said.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008696", "title": "Reviews. Katalin Varga.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_008697", "title": "Reviews. Le Donk & Scor-Zay-Zee.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008693", "title": "Reviews. The imaginarium of doctor Parnassus."}
+next: {"id": "upfiperiod_008695", "title": "Reviews. Jack Said."}
+citations: {"chicago": "Jasper Sharp, “Reviews. Ip Man,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 67.", "mla": "Sharp, Jasper. “Reviews. Ip Man.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 67.", "apa": "Sharp, J. (2009, Nov). Reviews. Ip Man. <em>Sight and Sound</em>, <em>19</em>(11), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

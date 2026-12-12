@@ -26,7 +26,7 @@ issue_year: "1995"
 link_external: ""
 position: 3
 issue_total: 147
-nearby: [{"id": "upfiperiod_005523", "title": "Editorial - After the screens.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005525", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005526", "title": "Big and Loud.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005527", "title": "Life's a Dream.", "pages": "pp. 12-15 (4 p)", "here": false}, {"id": "upfiperiod_005528", "title": "Waiting for Dredd.", "pages": "pp. 16-19 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005523", "title": "Editorial. After the screens.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005525", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005526", "title": "Big and Loud.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005527", "title": "Life's a Dream.", "pages": "pp. 12-15 (4 p)", "here": false}, {"id": "upfiperiod_005528", "title": "Waiting for Dredd.", "pages": "pp. 16-19 (4 p)", "here": false}]
 prev: {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film."}
 next: {"id": "upfiperiod_005526", "title": "Big and Loud."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, pp. 4–5.", "apa": "(1995, Aug). The Business. <em>Sight and Sound</em>, <em>5</em>(8), 4–5."}

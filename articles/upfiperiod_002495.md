@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - The Shutka Book of Records."
-title_html: "Balkan Films of Note - The Shutka Book of Records."
+title: "Balkan Films of Note. The Shutka Book of Records."
+title_html: "Balkan Films of Note. The Shutka Book of Records."
 permalink: "/articles/upfiperiod_002495.html"
 objectid: "upfiperiod_002495"
 article_identifier: "UPFI-TCC-PER-00064.021"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 21
 issue_total: 56
-nearby: [{"id": "upfiperiod_002492", "title": "Balkan Films of Note - Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note - Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note - Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note - The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": true}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note - A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note - Grbavica.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note - 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002494", "title": "Balkan Films of Note - Gravehopping."}
-next: {"id": "upfiperiod_002496", "title": "Balkan Films of Note - A Midwinter Night's Dream."}
-citations: {"chicago": "Nikola Mijovic, “Balkan Films of Note - The Shutka Book of Records,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 59–60.", "mla": "Mijovic, Nikola. “Balkan Films of Note - The Shutka Book of Records.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 59–60.", "apa": "Mijovic, N. (2007, Summer). Balkan Films of Note - The Shutka Book of Records. <em>Cineaste</em>, <em>32</em>(3), 59–60."}
+nearby: [{"id": "upfiperiod_002492", "title": "Balkan Films of Note. Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note. Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note. Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note. The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": true}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note. A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note. Grbavica.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note. 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002494", "title": "Balkan Films of Note. Gravehopping."}
+next: {"id": "upfiperiod_002496", "title": "Balkan Films of Note. A Midwinter Night's Dream."}
+citations: {"chicago": "Nikola Mijovic, “Balkan Films of Note. The Shutka Book of Records,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 59–60.", "mla": "Mijovic, Nikola. “Balkan Films of Note. The Shutka Book of Records.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 59–60.", "apa": "Mijovic, N. (2007, Summer). Balkan Films of Note. The Shutka Book of Records. <em>Cineaste</em>, <em>32</em>(3), 59–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

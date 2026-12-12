@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Films by Douglas Sirk."
-title_html: "Reviews - Films by Douglas Sirk."
+title: "Reviews. Films by Douglas Sirk."
+title_html: "Reviews. Films by Douglas Sirk."
 permalink: "/articles/upfiperiod_009109.html"
 objectid: "upfiperiod_009109"
 article_identifier: "UPFI-TCC-PER-00130.081"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 81
 issue_total: 89
-nearby: [{"id": "upfiperiod_009106", "title": "Reviews - The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews - The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009108", "title": "Reviews - The organization.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009109", "title": "Reviews - Films by Douglas Sirk.", "pages": "p. 101 (1 p)", "here": true}, {"id": "upfiperiod_009110", "title": "Reviews - The story of the last chrysanthemum.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009111", "title": "Reviews - Wild horses.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009112", "title": "Reviews - The brat.", "pages": "p. 102 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009108", "title": "Reviews - The organization."}
-next: {"id": "upfiperiod_009110", "title": "Reviews - The story of the last chrysanthemum."}
-citations: {"chicago": "Michael Atkinson, “Reviews - Films by Douglas Sirk,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 101.", "mla": "Atkinson, Michael. “Reviews - Films by Douglas Sirk.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 101.", "apa": "Atkinson, M. (2016, Dec). Reviews - Films by Douglas Sirk. <em>Sight and Sound</em>, <em>26</em>(12), 101."}
+nearby: [{"id": "upfiperiod_009106", "title": "Reviews. The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews. The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009108", "title": "Reviews. The organization.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009109", "title": "Reviews. Films by Douglas Sirk.", "pages": "p. 101 (1 p)", "here": true}, {"id": "upfiperiod_009110", "title": "Reviews. The story of the last chrysanthemum.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009111", "title": "Reviews. Wild horses.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009112", "title": "Reviews. The brat.", "pages": "p. 102 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009108", "title": "Reviews. The organization."}
+next: {"id": "upfiperiod_009110", "title": "Reviews. The story of the last chrysanthemum."}
+citations: {"chicago": "Michael Atkinson, “Reviews. Films by Douglas Sirk,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 101.", "mla": "Atkinson, Michael. “Reviews. Films by Douglas Sirk.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 101.", "apa": "Atkinson, M. (2016, Dec). Reviews. Films by Douglas Sirk. <em>Sight and Sound</em>, <em>26</em>(12), 101."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

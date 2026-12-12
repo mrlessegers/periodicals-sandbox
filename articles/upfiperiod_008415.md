@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "HomeMovies - Puppet love - thunderbirds: the complete series."
-title_html: "HomeMovies - Puppet love - thunderbirds: the complete series."
+title: "HomeMovies. Puppet love - thunderbirds: the complete series."
+title_html: "HomeMovies. Puppet love - thunderbirds: the complete series."
 permalink: "/articles/upfiperiod_008415.html"
 objectid: "upfiperiod_008415"
 article_identifier: "UPFI-TCC-PER-00123.071"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 71
 issue_total: 93
-nearby: [{"id": "upfiperiod_008412", "title": "HomeMovies - After life/Wandafuru raifu.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008413", "title": "HomeMovies - Gangster no. 1.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008414", "title": "HomeMovies - Golden balls/nuevos de oro.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008415", "title": "HomeMovies - Puppet love - thunderbirds: the complete series.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008416", "title": "HomeMovies - The haunting.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008417", "title": "HomeMovies - Hells angels on wheels.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008418", "title": "HomeMovies - It's a wonderful life.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008414", "title": "HomeMovies - Golden balls/nuevos de oro."}
-next: {"id": "upfiperiod_008416", "title": "HomeMovies - The haunting."}
-citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies - Puppet love - thunderbirds: the complete series,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 60.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies - Puppet love - thunderbirds: the complete series.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 60.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies - Puppet love - thunderbirds: the complete series. <em>Sight and Sound</em>, <em>11</em>(2), 60."}
+nearby: [{"id": "upfiperiod_008412", "title": "HomeMovies. After life/Wandafuru raifu.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008413", "title": "HomeMovies. Gangster no. 1.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008414", "title": "HomeMovies. Golden balls/nuevos de oro.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008415", "title": "HomeMovies. Puppet love - thunderbirds: the complete series.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008416", "title": "HomeMovies. The haunting.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008417", "title": "HomeMovies. Hells angels on wheels.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008418", "title": "HomeMovies. It's a wonderful life.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008414", "title": "HomeMovies. Golden balls/nuevos de oro."}
+next: {"id": "upfiperiod_008416", "title": "HomeMovies. The haunting."}
+citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies. Puppet love - thunderbirds: the complete series,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 60.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies. Puppet love - thunderbirds: the complete series.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 60.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies. Puppet love - thunderbirds: the complete series. <em>Sight and Sound</em>, <em>11</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

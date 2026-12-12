@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Them!"
-title_html: "Software reviews - Them!"
+title: "Software reviews. Them!"
+title_html: "Software reviews. Them!"
 permalink: "/articles/upfiperiod_014487.html"
 objectid: "upfiperiod_014487"
 article_identifier: "UPFI-TCC-PER-00172.032"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 32
 issue_total: 51
-nearby: [{"id": "upfiperiod_014484", "title": "Software reviews - Don Juan and the advent of movie sound.", "pages": "pp. 127-131 (5 p)", "here": false}, {"id": "upfiperiod_014485", "title": "Software reviews - The beast from 20,000 fathoms.", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014486", "title": "Software reviews - Creature from the black lagoon.", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014487", "title": "Software reviews - Them!", "pages": "pp. 132-133 (2 p)", "here": true}, {"id": "upfiperiod_014488", "title": "Software reviews - Pete Kelly's blues.", "pages": "p. 133 (1 p)", "here": false}, {"id": "upfiperiod_014489", "title": "Software reviews - The great race.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014490", "title": "Software reviews - Bad day at black rock.", "pages": "p. 134 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014486", "title": "Software reviews - Creature from the black lagoon."}
-next: {"id": "upfiperiod_014488", "title": "Software reviews - Pete Kelly's blues."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Them!,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 132–133.", "mla": "Bennett, Rad. “Software reviews - Them!.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 132–133.", "apa": "Bennett, R. (1992, Spring). Software reviews - Them!. <em>The Perfect Vision</em>, <em>4</em>(13), 132–133."}
+nearby: [{"id": "upfiperiod_014484", "title": "Software reviews. Don Juan and the advent of movie sound.", "pages": "pp. 127-131 (5 p)", "here": false}, {"id": "upfiperiod_014485", "title": "Software reviews. The beast from 20,000 fathoms.", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014486", "title": "Software reviews. Creature from the black lagoon.", "pages": "p. 132 (1 p)", "here": false}, {"id": "upfiperiod_014487", "title": "Software reviews. Them!", "pages": "pp. 132-133 (2 p)", "here": true}, {"id": "upfiperiod_014488", "title": "Software reviews. Pete Kelly's blues.", "pages": "p. 133 (1 p)", "here": false}, {"id": "upfiperiod_014489", "title": "Software reviews. The great race.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014490", "title": "Software reviews. Bad day at black rock.", "pages": "p. 134 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014486", "title": "Software reviews. Creature from the black lagoon."}
+next: {"id": "upfiperiod_014488", "title": "Software reviews. Pete Kelly's blues."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Them!,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 132–133.", "mla": "Bennett, Rad. “Software reviews. Them!.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, pp. 132–133.", "apa": "Bennett, R. (1992, Spring). Software reviews. Them!. <em>The Perfect Vision</em>, <em>4</em>(13), 132–133."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

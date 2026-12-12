@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - Countess Dracula."
-title_html: "Cinema sourcebook - Countess Dracula."
+title: "Cinema sourcebook. Countess Dracula."
+title_html: "Cinema sourcebook. Countess Dracula."
 permalink: "/articles/upfiperiod_014933.html"
 objectid: "upfiperiod_014933"
 article_identifier: "UPFI-TCC-PER-00192.001"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 12
-nearby: [{"id": "upfiperiod_014933", "title": "Cinema sourcebook - Countess Dracula.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014934", "title": "Cinema sourcebook - Legends of the silent screen: a collection of U.S. postage stamps.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_014935", "title": "Videoscan - Tarantula.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_014936", "title": "Discflix - Werewolf of London.", "pages": "pp. 24 & 25 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014933", "title": "Cinema sourcebook. Countess Dracula.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014934", "title": "Cinema sourcebook. Legends of the silent screen: a collection of U.S. postage stamps.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_014935", "title": "Videoscan. Tarantula.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_014936", "title": "Discflix. Werewolf of London.", "pages": "pp. 24 & 25 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014934", "title": "Cinema sourcebook - Legends of the silent screen: a collection of U.S. postage stamps."}
-citations: {"chicago": "David J. Hogan, “Cinema sourcebook - Countess Dracula,” <em>Filmfax</em> no. 46 (Aug-Sept 1994): 12.", "mla": "Hogan, David J.. “Cinema sourcebook - Countess Dracula.” <em>Filmfax</em>, no. 46, Aug-Sept 1994, p. 12.", "apa": "Hogan, D. J. (1994, Aug-Sept). Cinema sourcebook - Countess Dracula. <em>Filmfax</em>(46), 12."}
+next: {"id": "upfiperiod_014934", "title": "Cinema sourcebook. Legends of the silent screen: a collection of U.S. postage stamps."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook. Countess Dracula,” <em>Filmfax</em> no. 46 (Aug-Sept 1994): 12.", "mla": "Hogan, David J.. “Cinema sourcebook. Countess Dracula.” <em>Filmfax</em>, no. 46, Aug-Sept 1994, p. 12.", "apa": "Hogan, D. J. (1994, Aug-Sept). Cinema sourcebook. Countess Dracula. <em>Filmfax</em>(46), 12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

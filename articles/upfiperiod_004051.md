@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Married to It."
-title_html: "Video  - <em>Married to It</em>."
+title: "Video . Married to It."
+title_html: "Video . <em>Married to It</em>."
 permalink: "/articles/upfiperiod_004051.html"
 objectid: "upfiperiod_004051"
 article_identifier: "UPFI-TCC-PER-00084.073"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 73
 issue_total: 123
-nearby: [{"id": "upfiperiod_004048", "title": "Video  - <em>The Last Hit</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004049", "title": "Video  - <em>Live by the Fist</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004050", "title": "Video  - <em>Lucky Luke</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004051", "title": "Video  - <em>Married to It</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004052", "title": "Video  - <em>Solar Crisis</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004053", "title": "Video  - <em>The Temp</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004054", "title": "Video  - <em>Ace High (I quattro dell'Ave Maria)</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004050", "title": "Video  - <em>Lucky Luke</em>."}
-next: {"id": "upfiperiod_004052", "title": "Video  - <em>Solar Crisis</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>Married to It</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 61.", "mla": "Kermode, Mark. “Video  - <em>Married to It</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 61.", "apa": "Kermode, M. (1994, Jan). Video  - Married to It. <em>Sight and Sound</em>, <em>4</em>(1), 61."}
+nearby: [{"id": "upfiperiod_004048", "title": "Video . <em>The Last Hit</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004049", "title": "Video . <em>Live by the Fist</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004050", "title": "Video . <em>Lucky Luke</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004051", "title": "Video . <em>Married to It</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_004052", "title": "Video . <em>Solar Crisis</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004053", "title": "Video . <em>The Temp</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004054", "title": "Video . <em>Ace High (I quattro dell'Ave Maria)</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004050", "title": "Video . <em>Lucky Luke</em>."}
+next: {"id": "upfiperiod_004052", "title": "Video . <em>Solar Crisis</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>Married to It</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 61.", "mla": "Kermode, Mark. “Video . <em>Married to It</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 61.", "apa": "Kermode, M. (1994, Jan). Video . Married to It. <em>Sight and Sound</em>, <em>4</em>(1), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

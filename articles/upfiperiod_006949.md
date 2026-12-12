@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Santa Fe trail."
-title_html: "Video - Santa Fe trail."
+title: "Video. Santa Fe trail."
+title_html: "Video. Santa Fe trail."
 permalink: "/articles/upfiperiod_006949.html"
 objectid: "upfiperiod_006949"
 article_identifier: "UPFI-TCC-PER-00109.089"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 89
 issue_total: 100
-nearby: [{"id": "upfiperiod_006946", "title": "Video - The mummy.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006947", "title": "Video - Penny serenade.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006948", "title": "Video - Richard III.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006949", "title": "Video - Santa Fe trail.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006950", "title": "Video - Scanners.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006951", "title": "Video - Small faces.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006952", "title": "Video - Smoke.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006948", "title": "Video - Richard III."}
-next: {"id": "upfiperiod_006950", "title": "Video - Scanners."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Santa Fe trail,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Santa Fe trail.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - Santa Fe trail. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
+nearby: [{"id": "upfiperiod_006946", "title": "Video. The mummy.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006947", "title": "Video. Penny serenade.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006948", "title": "Video. Richard III.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006949", "title": "Video. Santa Fe trail.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006950", "title": "Video. Scanners.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006951", "title": "Video. Small faces.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006952", "title": "Video. Smoke.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006948", "title": "Video. Richard III."}
+next: {"id": "upfiperiod_006950", "title": "Video. Scanners."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Santa Fe trail,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Santa Fe trail.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. Santa Fe trail. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lesbian Leather Shorts."
-title_html: "Video - Lesbian Leather Shorts."
+title: "Video. Lesbian Leather Shorts."
+title_html: "Video. Lesbian Leather Shorts."
 permalink: "/articles/upfiperiod_005314.html"
 objectid: "upfiperiod_005314"
 article_identifier: "UPFI-TCC-PER-00095.088"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 88
 issue_total: 89
-nearby: [{"id": "upfiperiod_005311", "title": "Video - Working Girls.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005312", "title": "Video - A Better Tomorrow.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005313", "title": "Video - Chain of Command.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005314", "title": "Video - Lesbian Leather Shorts.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005315", "title": "Video - Scandalous Gilda (Scandalosa Gilda).", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005313", "title": "Video - Chain of Command."}
-next: {"id": "upfiperiod_005315", "title": "Video - Scandalous Gilda (Scandalosa Gilda)."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Lesbian Leather Shorts,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - Lesbian Leather Shorts.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Lesbian Leather Shorts. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
+nearby: [{"id": "upfiperiod_005311", "title": "Video. Working Girls.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005312", "title": "Video. A Better Tomorrow.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005313", "title": "Video. Chain of Command.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005314", "title": "Video. Lesbian Leather Shorts.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005315", "title": "Video. Scandalous Gilda (Scandalosa Gilda).", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005313", "title": "Video. Chain of Command."}
+next: {"id": "upfiperiod_005315", "title": "Video. Scandalous Gilda (Scandalosa Gilda)."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Lesbian Leather Shorts,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. Lesbian Leather Shorts.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Lesbian Leather Shorts. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

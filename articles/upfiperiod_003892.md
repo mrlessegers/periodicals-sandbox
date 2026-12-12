@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dangerous Desires."
-title_html: "Video - <em>Dangerous Desires</em>."
+title: "Video. Dangerous Desires."
+title_html: "Video. <em>Dangerous Desires</em>."
 permalink: "/articles/upfiperiod_003892.html"
 objectid: "upfiperiod_003892"
 article_identifier: "UPFI-TCC-PER-00083.058"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 58
 issue_total: 143
-nearby: [{"id": "upfiperiod_003889", "title": "Video - <em>Brain Smasher</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003890", "title": "Video - <em>The Church (La chiesa)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003891", "title": "Video - <em>Conflict of Interest</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003892", "title": "Video - <em>Dangerous Desires</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003893", "title": "Never too thin.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003894", "title": "Video - <em>Despearate Motive</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003895", "title": "Video - <em>Fade to Black</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003891", "title": "Video - <em>Conflict of Interest</em>."}
+nearby: [{"id": "upfiperiod_003889", "title": "Video. <em>Brain Smasher</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003890", "title": "Video. <em>The Church (La chiesa)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003891", "title": "Video. <em>Conflict of Interest</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003892", "title": "Video. <em>Dangerous Desires</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003893", "title": "Never too thin.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003894", "title": "Video. <em>Despearate Motive</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003895", "title": "Video. <em>Fade to Black</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003891", "title": "Video. <em>Conflict of Interest</em>."}
 next: {"id": "upfiperiod_003893", "title": "Never too thin."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Dangerous Desires</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video - <em>Dangerous Desires</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video - Dangerous Desires. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Dangerous Desires</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video. <em>Dangerous Desires</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video. Dangerous Desires. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

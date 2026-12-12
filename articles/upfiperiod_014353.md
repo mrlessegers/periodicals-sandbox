@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - The Runco CinemaPro 600 video projector."
-title_html: "Hardware reviews - The Runco CinemaPro 600 video projector."
+title: "Hardware reviews. The Runco CinemaPro 600 video projector."
+title_html: "Hardware reviews. The Runco CinemaPro 600 video projector."
 permalink: "/articles/upfiperiod_014353.html"
 objectid: "upfiperiod_014353"
 article_identifier: "UPFI-TCC-PER-00170.015"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 15
 issue_total: 66
-nearby: [{"id": "upfiperiod_014350", "title": "Hardware reviews - Sony KV-32XBR50.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_014351", "title": "Hardware reviews - The Sony PVM-2530.", "pages": "pp. 67-72 (6 p)", "here": false}, {"id": "upfiperiod_014352", "title": "Hardware reviews - A \"Sharp\" 32\" monitory from Optonica.", "pages": "pp. 73-76 (4 p)", "here": false}, {"id": "upfiperiod_014353", "title": "Hardware reviews - The Runco CinemaPro 600 video projector.", "pages": "pp. 77-79 (3 p)", "here": true}, {"id": "upfiperiod_014354", "title": "Hardware reviews - The Canon A-1 digitial 8mm/Hi-8 camcorder.", "pages": "pp. 80-84 (5 p)", "here": false}, {"id": "upfiperiod_014355", "title": "Hardware reviews - The Shure HTS-5300 surround sound decoder.", "pages": "pp. 84-87 (4 p)", "here": false}, {"id": "upfiperiod_014356", "title": "Hardware reviews - The Drake ESR 1250 and standard agile omni commercial satellite television receivers.", "pages": "pp. 87-91 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014352", "title": "Hardware reviews - A \"Sharp\" 32\" monitory from Optonica."}
-next: {"id": "upfiperiod_014354", "title": "Hardware reviews - The Canon A-1 digitial 8mm/Hi-8 camcorder."}
-citations: {"chicago": "Richard Seaby, “Hardware reviews - The Runco CinemaPro 600 video projector,” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 77–79.", "mla": "Seaby, Richard. “Hardware reviews - The Runco CinemaPro 600 video projector.” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 77–79.", "apa": "Seaby, R. (1991, Fall). Hardware reviews - The Runco CinemaPro 600 video projector. <em>The Perfect Vision</em>, <em>3</em>(11), 77–79."}
+nearby: [{"id": "upfiperiod_014350", "title": "Hardware reviews. Sony KV-32XBR50.", "pages": "pp. 64-66 (3 p)", "here": false}, {"id": "upfiperiod_014351", "title": "Hardware reviews. The Sony PVM-2530.", "pages": "pp. 67-72 (6 p)", "here": false}, {"id": "upfiperiod_014352", "title": "Hardware reviews. A \"Sharp\" 32\" monitory from Optonica.", "pages": "pp. 73-76 (4 p)", "here": false}, {"id": "upfiperiod_014353", "title": "Hardware reviews. The Runco CinemaPro 600 video projector.", "pages": "pp. 77-79 (3 p)", "here": true}, {"id": "upfiperiod_014354", "title": "Hardware reviews. The Canon A-1 digitial 8mm/Hi-8 camcorder.", "pages": "pp. 80-84 (5 p)", "here": false}, {"id": "upfiperiod_014355", "title": "Hardware reviews. The Shure HTS-5300 surround sound decoder.", "pages": "pp. 84-87 (4 p)", "here": false}, {"id": "upfiperiod_014356", "title": "Hardware reviews. The Drake ESR 1250 and standard agile omni commercial satellite television receivers.", "pages": "pp. 87-91 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014352", "title": "Hardware reviews. A \"Sharp\" 32\" monitory from Optonica."}
+next: {"id": "upfiperiod_014354", "title": "Hardware reviews. The Canon A-1 digitial 8mm/Hi-8 camcorder."}
+citations: {"chicago": "Richard Seaby, “Hardware reviews. The Runco CinemaPro 600 video projector,” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 77–79.", "mla": "Seaby, Richard. “Hardware reviews. The Runco CinemaPro 600 video projector.” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 77–79.", "apa": "Seaby, R. (1991, Fall). Hardware reviews. The Runco CinemaPro 600 video projector. <em>The Perfect Vision</em>, <em>3</em>(11), 77–79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - It shouldn't happen to a vet."
-title_html: "Rushes - It shouldn't happen to a vet."
+title: "Rushes. It shouldn't happen to a vet."
+title_html: "Rushes. It shouldn't happen to a vet."
 permalink: "/articles/upfiperiod_009123.html"
 objectid: "upfiperiod_009123"
 article_identifier: "UPFI-TCC-PER-00131.005"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 5
 issue_total: 72
-nearby: [{"id": "upfiperiod_009120", "title": "Rushes - Spoilt for choice.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_009121", "title": "Rushes - Songs in the key of life.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009122", "title": "Rushes - The numbers: review of the year.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009123", "title": "Rushes - It shouldn't happen to a vet.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_009124", "title": "Rushes - The 24-hour sublime.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009125", "title": "All shook up.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009126", "title": "Paradise remade.", "pages": "p. 16 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009122", "title": "Rushes - The numbers: review of the year."}
-next: {"id": "upfiperiod_009124", "title": "Rushes - The 24-hour sublime."}
-citations: {"chicago": "Philip Home, “Rushes - It shouldn't happen to a vet,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 10–11.", "mla": "Home, Philip. “Rushes - It shouldn't happen to a vet.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 10–11.", "apa": "Home, P. (2018, Feb). Rushes - It shouldn't happen to a vet. <em>Sight and Sound</em>, <em>28</em>(2), 10–11."}
+nearby: [{"id": "upfiperiod_009120", "title": "Rushes. Spoilt for choice.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_009121", "title": "Rushes. Songs in the key of life.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009122", "title": "Rushes. The numbers: review of the year.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009123", "title": "Rushes. It shouldn't happen to a vet.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_009124", "title": "Rushes. The 24-hour sublime.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009125", "title": "All shook up.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009126", "title": "Paradise remade.", "pages": "p. 16 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009122", "title": "Rushes. The numbers: review of the year."}
+next: {"id": "upfiperiod_009124", "title": "Rushes. The 24-hour sublime."}
+citations: {"chicago": "Philip Home, “Rushes. It shouldn't happen to a vet,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 10–11.", "mla": "Home, Philip. “Rushes. It shouldn't happen to a vet.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, pp. 10–11.", "apa": "Home, P. (2018, Feb). Rushes. It shouldn't happen to a vet. <em>Sight and Sound</em>, <em>28</em>(2), 10–11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

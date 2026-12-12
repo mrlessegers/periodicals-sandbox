@@ -26,9 +26,9 @@ issue_year: "2013"
 link_external: ""
 position: 1
 issue_total: 146
-nearby: [{"id": "upfiperiod_010142", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010143", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010144", "title": "Opening shots - Setting scores.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010145", "title": "Opening shots - Short ends.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010142", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010143", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010144", "title": "Opening shots. Setting scores.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010145", "title": "Opening shots. Short ends.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_010143", "title": "Opening shots - Must-see movies."}
+next: {"id": "upfiperiod_010143", "title": "Opening shots. Must-see movies."}
 citations: {"chicago": "Gavin Smith, “Editorial,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 4.", "mla": "Smith, Gavin. “Editorial.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 4.", "apa": "Smith, G. (2013, Jan-Feb). Editorial. <em>Film Comment</em>, <em>49</em>(1), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

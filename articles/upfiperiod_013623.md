@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Night Caller from Outer Space (IMAGE)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Night Caller from Outer Space</em> (IMAGE)."
+title: "The Video Eye of Dr. Cyclops. Night Caller from Outer Space (IMAGE)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Night Caller from Outer Space</em> (IMAGE)."
 permalink: "/articles/upfiperiod_013623.html"
 objectid: "upfiperiod_013623"
 article_identifier: "UPFI-TCC-PER-00266.007"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 7
 issue_total: 22
-nearby: [{"id": "upfiperiod_013620", "title": "The Video Eye of Dr. Cyclops - <em>Open Your Eyes</em> (ARTISAN).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_013621", "title": "The Video Eye of Dr. Cyclops - <em>Children of the Corn 666: Isaac's Return</em> (DIMENSION).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013622", "title": "The Video Eye of Dr. Cyclops - <em>Sometimes They Come Back...For More</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013623", "title": "The Video Eye of Dr. Cyclops - <em>Night Caller from Outer Space</em> (IMAGE).", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_013624", "title": "The Video Eye of Dr. Cyclops - <em>Incubus</em>.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_013625", "title": "A Head of the Game", "pages": "pp. 32-35, 67 (5 p)", "here": false}, {"id": "upfiperiod_013626", "title": "Roman's New Baby", "pages": "pp. 38-41 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013622", "title": "The Video Eye of Dr. Cyclops - <em>Sometimes They Come Back...For More</em> (TRIMARK)."}
-next: {"id": "upfiperiod_013624", "title": "The Video Eye of Dr. Cyclops - <em>Incubus</em>."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Night Caller from Outer Space</em> (IMAGE),” <em>Fangoria</em> no. 189 (Jan 2000): 31.", "mla": "“The Video Eye of Dr. Cyclops - <em>Night Caller from Outer Space</em> (IMAGE).” <em>Fangoria</em>, no. 189, Jan 2000, p. 31.", "apa": "(2000, Jan). The Video Eye of Dr. Cyclops - Night Caller from Outer Space (IMAGE). <em>Fangoria</em>(189), 31."}
+nearby: [{"id": "upfiperiod_013620", "title": "The Video Eye of Dr. Cyclops. <em>Open Your Eyes</em> (ARTISAN).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_013621", "title": "The Video Eye of Dr. Cyclops. <em>Children of the Corn 666: Isaac's Return</em> (DIMENSION).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013622", "title": "The Video Eye of Dr. Cyclops. <em>Sometimes They Come Back...For More</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013623", "title": "The Video Eye of Dr. Cyclops. <em>Night Caller from Outer Space</em> (IMAGE).", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_013624", "title": "The Video Eye of Dr. Cyclops. <em>Incubus</em>.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_013625", "title": "A Head of the Game", "pages": "pp. 32-35, 67 (5 p)", "here": false}, {"id": "upfiperiod_013626", "title": "Roman's New Baby", "pages": "pp. 38-41 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013622", "title": "The Video Eye of Dr. Cyclops. <em>Sometimes They Come Back...For More</em> (TRIMARK)."}
+next: {"id": "upfiperiod_013624", "title": "The Video Eye of Dr. Cyclops. <em>Incubus</em>."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Night Caller from Outer Space</em> (IMAGE),” <em>Fangoria</em> no. 189 (Jan 2000): 31.", "mla": "“The Video Eye of Dr. Cyclops. <em>Night Caller from Outer Space</em> (IMAGE).” <em>Fangoria</em>, no. 189, Jan 2000, p. 31.", "apa": "(2000, Jan). The Video Eye of Dr. Cyclops. Night Caller from Outer Space (IMAGE). <em>Fangoria</em>(189), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

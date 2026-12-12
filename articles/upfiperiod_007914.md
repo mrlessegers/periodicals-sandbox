@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Magic in the weather."
-title_html: "Video - Magic in the weather."
+title: "Video. Magic in the weather."
+title_html: "Video. Magic in the weather."
 permalink: "/articles/upfiperiod_007914.html"
 objectid: "upfiperiod_007914"
 article_identifier: "UPFI-TCC-PER-00118.100"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 100
 issue_total: 119
-nearby: [{"id": "upfiperiod_007911", "title": "Video - The gay divorcee.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007912", "title": "Video - The ghost and the darkness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007913", "title": "Video - Head.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007914", "title": "Video - Magic in the weather.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007915", "title": "Video - Metro.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007916", "title": "Video - Mistrial.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007917", "title": "Video - Mrs. Winterbourne.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007913", "title": "Video - Head."}
-next: {"id": "upfiperiod_007915", "title": "Video - Metro."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Magic in the weather,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Magic in the weather.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Magic in the weather. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
+nearby: [{"id": "upfiperiod_007911", "title": "Video. The gay divorcee.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007912", "title": "Video. The ghost and the darkness.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007913", "title": "Video. Head.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007914", "title": "Video. Magic in the weather.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007915", "title": "Video. Metro.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007916", "title": "Video. Mistrial.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007917", "title": "Video. Mrs. Winterbourne.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007913", "title": "Video. Head."}
+next: {"id": "upfiperiod_007915", "title": "Video. Metro."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Magic in the weather,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Magic in the weather.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Magic in the weather. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

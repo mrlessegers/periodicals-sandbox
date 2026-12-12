@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - Lemming."
-title_html: "Dog bytes - Lemming."
+title: "Dog bytes. Lemming."
+title_html: "Dog bytes. Lemming."
 permalink: "/articles/upfiperiod_011892.html"
 objectid: "upfiperiod_011892"
 article_identifier: "UPFI-TCC-PER-00167.007"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 7
 issue_total: 29
-nearby: [{"id": "upfiperiod_011889", "title": "Dog bytes - Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011890", "title": "Dog bytes - Dracula's dirty Daughter.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011891", "title": "Dog bytes - The great train robbery.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011892", "title": "Dog bytes - Lemming.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011893", "title": "Dog bytes - My nights are more beautiful than your days.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011894", "title": "Dog bytes - Splatter disco.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011895", "title": "Dog bytes - Sundown: The vampire in retreat.", "pages": "p. 12 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011891", "title": "Dog bytes - The great train robbery."}
-next: {"id": "upfiperiod_011893", "title": "Dog bytes - My nights are more beautiful than your days."}
-citations: {"chicago": "Michael Barrett, “Dog bytes - Lemming,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 9–10.", "mla": "Barrett, Michael. “Dog bytes - Lemming.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 9–10.", "apa": "Barrett, M. (2009, Feb-Mar). Dog bytes - Lemming. <em>Video Watchdog</em>, <em>1</em>(147), 9–10."}
+nearby: [{"id": "upfiperiod_011889", "title": "Dog bytes. Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011890", "title": "Dog bytes. Dracula's dirty Daughter.", "pages": "pp. 7-8 (2 p)", "here": false}, {"id": "upfiperiod_011891", "title": "Dog bytes. The great train robbery.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011892", "title": "Dog bytes. Lemming.", "pages": "pp. 9-10 (2 p)", "here": true}, {"id": "upfiperiod_011893", "title": "Dog bytes. My nights are more beautiful than your days.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011894", "title": "Dog bytes. Splatter disco.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011895", "title": "Dog bytes. Sundown: The vampire in retreat.", "pages": "p. 12 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011891", "title": "Dog bytes. The great train robbery."}
+next: {"id": "upfiperiod_011893", "title": "Dog bytes. My nights are more beautiful than your days."}
+citations: {"chicago": "Michael Barrett, “Dog bytes. Lemming,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 9–10.", "mla": "Barrett, Michael. “Dog bytes. Lemming.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 9–10.", "apa": "Barrett, M. (2009, Feb-Mar). Dog bytes. Lemming. <em>Video Watchdog</em>, <em>1</em>(147), 9–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

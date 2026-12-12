@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Ludlow."
-title_html: "Short Takes - Ludlow."
+title: "Short Takes. Ludlow."
+title_html: "Short Takes. Ludlow."
 permalink: "/articles/upfiperiod_002858.html"
 objectid: "upfiperiod_002858"
 article_identifier: "UPFI-TCC-PER-00072.059"
@@ -26,10 +26,10 @@ issue_year: "2017"
 link_external: ""
 position: 59
 issue_total: 61
-nearby: [{"id": "upfiperiod_002855", "title": "Book Reviews - Ben Weatley: Confusion and Carnage.", "pages": "pp. 78 (1 p0", "here": false}, {"id": "upfiperiod_002856", "title": "Short Takes - Almost Sunrise.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002857", "title": "Short Takes - Burden.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002858", "title": "Short Takes - Ludlow.", "pages": "p. 80 (1 p)", "here": true}, {"id": "upfiperiod_002859", "title": "Short Takes - The Reagan Show.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002860", "title": "Short Takes - Rumble.", "pages": "p. 80 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002857", "title": "Short Takes - Burden."}
-next: {"id": "upfiperiod_002859", "title": "Short Takes - The Reagan Show."}
-citations: {"chicago": "Nile Southern, “Short Takes - Ludlow,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 80.", "mla": "Southern, Nile. “Short Takes - Ludlow.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 80.", "apa": "Southern, N. (2017, Fall). Short Takes - Ludlow. <em>Cineaste</em>, <em>42</em>(4), 80."}
+nearby: [{"id": "upfiperiod_002855", "title": "Book Reviews. Ben Weatley: Confusion and Carnage.", "pages": "pp. 78 (1 p0", "here": false}, {"id": "upfiperiod_002856", "title": "Short Takes. Almost Sunrise.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002857", "title": "Short Takes. Burden.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002858", "title": "Short Takes. Ludlow.", "pages": "p. 80 (1 p)", "here": true}, {"id": "upfiperiod_002859", "title": "Short Takes. The Reagan Show.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002860", "title": "Short Takes. Rumble.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002857", "title": "Short Takes. Burden."}
+next: {"id": "upfiperiod_002859", "title": "Short Takes. The Reagan Show."}
+citations: {"chicago": "Nile Southern, “Short Takes. Ludlow,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 80.", "mla": "Southern, Nile. “Short Takes. Ludlow.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 80.", "apa": "Southern, N. (2017, Fall). Short Takes. Ludlow. <em>Cineaste</em>, <em>42</em>(4), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

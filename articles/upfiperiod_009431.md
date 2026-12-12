@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Storyboard - crisis in the life of an actor: new fiction"
-title_html: "Storyboard - crisis in the life of an actor: new fiction"
+title: "Storyboard. crisis in the life of an actor: new fiction"
+title_html: "Storyboard. crisis in the life of an actor: new fiction"
 permalink: "/articles/upfiperiod_009431.html"
 objectid: "upfiperiod_009431"
 article_identifier: "UPFI-TCC-PER-00140.031"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 31
 issue_total: 51
-nearby: [{"id": "upfiperiod_009428", "title": "Festivals - Sundance: the park city effect.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009429", "title": "Festivals - Rotterdam: the pleasures of the text.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009430", "title": "Festivals - Rotterdam: live through this.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009431", "title": "Storyboard - crisis in the life of an actor: new fiction", "pages": "pp. 63-69 (7 p)", "here": true}, {"id": "upfiperiod_009432", "title": "Review - The saddest music in the world.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009433", "title": "Review - Greendale.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009434", "title": "Review - mayor of the sunset strip. ", "pages": "pp. 71-72 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009430", "title": "Festivals - Rotterdam: live through this."}
-next: {"id": "upfiperiod_009432", "title": "Review - The saddest music in the world."}
-citations: {"chicago": "Gary Indiana, “Storyboard - crisis in the life of an actor: new fiction,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 63–69.", "mla": "Indiana, Gary. “Storyboard - crisis in the life of an actor: new fiction.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 63–69.", "apa": "Indiana, G. (2004, Mar-Apr). Storyboard - crisis in the life of an actor: new fiction. <em>Film Comment</em>, <em>40</em>(2), 63–69."}
+nearby: [{"id": "upfiperiod_009428", "title": "Festivals. Sundance: the park city effect.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009429", "title": "Festivals. Rotterdam: the pleasures of the text.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009430", "title": "Festivals. Rotterdam: live through this.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009431", "title": "Storyboard. crisis in the life of an actor: new fiction", "pages": "pp. 63-69 (7 p)", "here": true}, {"id": "upfiperiod_009432", "title": "Review. The saddest music in the world.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009433", "title": "Review. Greendale.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009434", "title": "Review. mayor of the sunset strip.", "pages": "pp. 71-72 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009430", "title": "Festivals. Rotterdam: live through this."}
+next: {"id": "upfiperiod_009432", "title": "Review. The saddest music in the world."}
+citations: {"chicago": "Gary Indiana, “Storyboard. crisis in the life of an actor: new fiction,” <em>Film Comment</em> 40, no. 2 (Mar-Apr 2004): 63–69.", "mla": "Indiana, Gary. “Storyboard. crisis in the life of an actor: new fiction.” <em>Film Comment</em>, vol. 40, no. 2, Mar-Apr 2004, pp. 63–69.", "apa": "Indiana, G. (2004, Mar-Apr). Storyboard. crisis in the life of an actor: new fiction. <em>Film Comment</em>, <em>40</em>(2), 63–69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

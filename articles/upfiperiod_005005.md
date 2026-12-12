@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 96
 issue_total: 112
-nearby: [{"id": "upfiperiod_005002", "title": "Video - <em>Monique</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005003", "title": "Video - <em>The Moon in the Gutter (La Lune dans le caniveau)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005004", "title": "Video - <em>Montenegro</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005005", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005006", "title": "Video - <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005007", "title": "Video - <em>Nowhere to Run</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005008", "title": "Video - <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005004", "title": "Video - <em>Montenegro</em>."}
-next: {"id": "upfiperiod_005006", "title": "Video - <em>Orlando</em>."}
+nearby: [{"id": "upfiperiod_005002", "title": "Video. <em>Monique</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005003", "title": "Video. <em>The Moon in the Gutter (La Lune dans le caniveau)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005004", "title": "Video. <em>Montenegro</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005005", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005006", "title": "Video. <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005007", "title": "Video. <em>Nowhere to Run</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005008", "title": "Video. <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005004", "title": "Video. <em>Montenegro</em>."}
+next: {"id": "upfiperiod_005006", "title": "Video. <em>Orlando</em>."}
 citations: {"chicago": "Mark Kermode, “Endnotes,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark. “Endnotes.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. (1994, Oct). Endnotes. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

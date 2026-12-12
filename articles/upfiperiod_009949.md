@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix."
-title_html: "Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix."
+title: "Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix."
+title_html: "Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix."
 permalink: "/articles/upfiperiod_009949.html"
 objectid: "upfiperiod_009949"
 article_identifier: "UPFI-TCC-PER-00149.016"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 16
 issue_total: 66
-nearby: [{"id": "upfiperiod_009946", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009947", "title": "Fade out - Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. ", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009948", "title": "Sound - Over the edge: Tristan Patterson versus the dragonslayer.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009949", "title": "Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix.", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009950", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009951", "title": "Futher research - Shadow world: from the studio system to poverty row, the relentlessly cruel films of Edward L. Cahn were made at a breakneck speed.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009952", "title": "Small is beautiful.", "pages": "pp. 22-27 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_009948", "title": "Sound - Over the edge: Tristan Patterson versus the dragonslayer."}
-next: {"id": "upfiperiod_009950", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. "}
-citations: {"chicago": "Wesley Morris, “Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 17.", "mla": "Morris, Wesley. “Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 17.", "apa": "Morris, W. (2011, Nov-Dec). Vision - From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix. <em>Film Comment</em>, <em>47</em>(6), 17."}
+nearby: [{"id": "upfiperiod_009946", "title": "Guilty pleasures.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009947", "title": "Fade out. Lusty man: celebraitng the life of George Kuchar (1942-2011), a colossus of the alternate underground. ", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009948", "title": "Sound. Over the edge: Tristan Patterson versus the dragonslayer.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009949", "title": "Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix.", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009950", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 19 (1 p)", "here": false}, {"id": "upfiperiod_009951", "title": "Futher research - Shadow world: from the studio system to poverty row, the relentlessly cruel films of Edward L. Cahn were made at a breakneck speed.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009952", "title": "Small is beautiful.", "pages": "pp. 22-27 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_009948", "title": "Sound. Over the edge: Tristan Patterson versus the dragonslayer."}
+next: {"id": "upfiperiod_009950", "title": "Critic's choice. Eight film critics rate recent and upcoming releases."}
+citations: {"chicago": "Wesley Morris, “Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix,” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 17.", "mla": "Morris, Wesley. “Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix.” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, p. 17.", "apa": "Morris, W. (2011, Nov-Dec). Vision. From the ashers: James Franco, with a little help form Gus Van Sant, resurrects River Phoenix. <em>Film Comment</em>, <em>47</em>(6), 17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

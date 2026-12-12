@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Storyboard - New fiction - The Devil's Playground."
-title_html: "Storyboard - New fiction - The Devil's Playground. "
+title: "Storyboard. New fiction - The Devil's Playground."
+title_html: "Storyboard. New fiction - The Devil's Playground."
 permalink: "/articles/upfiperiod_009591.html"
 objectid: "upfiperiod_009591"
 article_identifier: "UPFI-TCC-PER-00143.032"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 32
 issue_total: 53
-nearby: [{"id": "upfiperiod_009588", "title": "Festivals - Toronto - Soul Survivors. ", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_009589", "title": "Festivals - Toronto - Too Close for Comfort.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_009590", "title": "Festivals - New York - House of Flying Auteurs. ", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_009591", "title": "Storyboard - New fiction - The Devil's Playground. ", "pages": "pp. 64-70 (7 p)", "here": true}, {"id": "upfiperiod_009592", "title": "Reviews - Dolls. ", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009593", "title": "Reviews - A Very Long Engagement. ", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_009594", "title": "Reviews - Moolaadé. ", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009590", "title": "Festivals - New York - House of Flying Auteurs. "}
-next: {"id": "upfiperiod_009592", "title": "Reviews - Dolls. "}
-citations: {"chicago": "Theodore Roszak, “Storyboard - New fiction - The Devil's Playground,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 64–70.", "mla": "Roszak, Theodore. “Storyboard - New fiction - The Devil's Playground.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, pp. 64–70.", "apa": "Roszak, T. (2004, Nov-Dec). Storyboard - New fiction - The Devil's Playground. <em>Film Comment</em>, <em>40</em>(6), 64–70."}
+nearby: [{"id": "upfiperiod_009588", "title": "Festivals. Toronto - Soul Survivors.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_009589", "title": "Festivals. Toronto - Too Close for Comfort.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_009590", "title": "Festivals. New York - House of Flying Auteurs.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_009591", "title": "Storyboard. New fiction - The Devil's Playground.", "pages": "pp. 64-70 (7 p)", "here": true}, {"id": "upfiperiod_009592", "title": "Reviews. Dolls.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009593", "title": "Reviews. A Very Long Engagement.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_009594", "title": "Reviews. Moolaadé.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009590", "title": "Festivals. New York - House of Flying Auteurs."}
+next: {"id": "upfiperiod_009592", "title": "Reviews. Dolls."}
+citations: {"chicago": "Theodore Roszak, “Storyboard. New fiction - The Devil's Playground,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 64–70.", "mla": "Roszak, Theodore. “Storyboard. New fiction - The Devil's Playground.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, pp. 64–70.", "apa": "Roszak, T. (2004, Nov-Dec). Storyboard. New fiction - The Devil's Playground. <em>Film Comment</em>, <em>40</em>(6), 64–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

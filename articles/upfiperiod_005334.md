@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Dong-Chun de Rizi (The Days)."
-title_html: "Reviews - Dong-Chun de Rizi (The Days)."
+title: "Reviews. Dong-Chun de Rizi (The Days)."
+title_html: "Reviews. Dong-Chun de Rizi (The Days)."
 permalink: "/articles/upfiperiod_005334.html"
 objectid: "upfiperiod_005334"
 article_identifier: "UPFI-TCC-PER-00096.018"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 18
 issue_total: 108
-nearby: [{"id": "upfiperiod_005331", "title": "Reviews - Andre.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005332", "title": "Reviews - Camilla.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005333", "title": "Reviews - Disclosure.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_005334", "title": "Reviews - Dong-Chun de Rizi (The Days).", "pages": "pp.36-37 (2 p)", "here": true}, {"id": "upfiperiod_005335", "title": "Reviews - Highlander III: The Sorcerer.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_005336", "title": "Reviews - Holy Matrimony.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005337", "title": "Reviews - I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005333", "title": "Reviews - Disclosure."}
-next: {"id": "upfiperiod_005335", "title": "Reviews - Highlander III: The Sorcerer."}
-citations: {"chicago": "Tony Rayns, “Reviews - Dong-Chun de Rizi (The Days),” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 36–37.", "mla": "Rayns, Tony. “Reviews - Dong-Chun de Rizi (The Days).” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, pp. 36–37.", "apa": "Rayns, T. (1995, Mar). Reviews - Dong-Chun de Rizi (The Days). <em>Sight and Sound</em>, <em>5</em>(3), 36–37."}
+nearby: [{"id": "upfiperiod_005331", "title": "Reviews. Andre.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005332", "title": "Reviews. Camilla.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005333", "title": "Reviews. Disclosure.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_005334", "title": "Reviews. Dong-Chun de Rizi (The Days).", "pages": "pp.36-37 (2 p)", "here": true}, {"id": "upfiperiod_005335", "title": "Reviews. Highlander III: The Sorcerer.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_005336", "title": "Reviews. Holy Matrimony.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005337", "title": "Reviews. I Like It Like That.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005333", "title": "Reviews. Disclosure."}
+next: {"id": "upfiperiod_005335", "title": "Reviews. Highlander III: The Sorcerer."}
+citations: {"chicago": "Tony Rayns, “Reviews. Dong-Chun de Rizi (The Days),” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 36–37.", "mla": "Rayns, Tony. “Reviews. Dong-Chun de Rizi (The Days).” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, pp. 36–37.", "apa": "Rayns, T. (1995, Mar). Reviews. Dong-Chun de Rizi (The Days). <em>Sight and Sound</em>, <em>5</em>(3), 36–37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

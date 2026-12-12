@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Audio watchdog - Mana music."
-title_html: "Audio watchdog - Mana music."
+title: "Audio watchdog. Mana music."
+title_html: "Audio watchdog. Mana music."
 permalink: "/articles/upfiperiod_011736.html"
 objectid: "upfiperiod_011736"
 article_identifier: "UPFI-TCC-PER-00162.046"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 46
 issue_total: 51
-nearby: [{"id": "upfiperiod_011733", "title": "Laserdiscs - Timecop.", "pages": "pp. 72-74 (3 p)", "here": false}, {"id": "upfiperiod_011734", "title": "Laserdiscs - Vigilante.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011735", "title": "Laserdiscs - Waterworld.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011736", "title": "Audio watchdog - Mana music.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_011737", "title": "Audio watchdog - Christopher Franke.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_011738", "title": "Audio watchdog - Profondo nero.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011739", "title": "Audio watchdog - Grey matter.", "pages": "p. 76 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011735", "title": "Laserdiscs - Waterworld."}
-next: {"id": "upfiperiod_011737", "title": "Audio watchdog - Christopher Franke."}
-citations: {"chicago": "Douglas E. Winter, “Audio watchdog - Mana music,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 75.", "mla": "Winter, Douglas E.. “Audio watchdog - Mana music.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 75.", "apa": "Winter, D. E. (1996, Mar-Apr). Audio watchdog - Mana music. <em>Video Watchdog</em>, <em>1</em>(32), 75."}
+nearby: [{"id": "upfiperiod_011733", "title": "Laserdiscs. Timecop.", "pages": "pp. 72-74 (3 p)", "here": false}, {"id": "upfiperiod_011734", "title": "Laserdiscs. Vigilante.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011735", "title": "Laserdiscs. Waterworld.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011736", "title": "Audio watchdog. Mana music.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_011737", "title": "Audio watchdog. Christopher Franke.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_011738", "title": "Audio watchdog. Profondo nero.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_011739", "title": "Audio watchdog. Grey matter.", "pages": "p. 76 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011735", "title": "Laserdiscs. Waterworld."}
+next: {"id": "upfiperiod_011737", "title": "Audio watchdog. Christopher Franke."}
+citations: {"chicago": "Douglas E. Winter, “Audio watchdog. Mana music,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 75.", "mla": "Winter, Douglas E.. “Audio watchdog. Mana music.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, p. 75.", "apa": "Winter, D. E. (1996, Mar-Apr). Audio watchdog. Mana music. <em>Video Watchdog</em>, <em>1</em>(32), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

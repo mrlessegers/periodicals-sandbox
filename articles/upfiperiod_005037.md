@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obsession - And the insides come tumbling out."
-title_html: "Obsession - And the insides come tumbling out."
+title: "Obsession. And the insides come tumbling out."
+title_html: "Obsession. And the insides come tumbling out."
 permalink: "/articles/upfiperiod_005037.html"
 objectid: "upfiperiod_005037"
 article_identifier: "UPFI-TCC-PER-00093.015"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 15
 issue_total: 109
-nearby: [{"id": "upfiperiod_005034", "title": "Books - Light motifs - <em>The Art of Film Music</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005035", "title": "Books - Unutterable jest- <em>Woody Allen on Woody Allen</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005036", "title": "Books - Donnish and delirious - <em>Chuck Jones: A Flurry of Drawings</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005037", "title": "Obsession - And the insides come tumbling out.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_005038", "title": "Reviews - <em>Abgeschminkt (Making Up)</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005039", "title": "Reviews - <em>Above the Rim</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005040", "title": "Reviews - <em>Ahfei Zhenjuang (Days of Being Wild)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005036", "title": "Books - Donnish and delirious - <em>Chuck Jones: A Flurry of Drawings</em>."}
-next: {"id": "upfiperiod_005038", "title": "Reviews - <em>Abgeschminkt (Making Up)</em>."}
-citations: {"chicago": "Andrew Kotting, “Obsession - And the insides come tumbling out,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 39.", "mla": "Kotting, Andrew. “Obsession - And the insides come tumbling out.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 39.", "apa": "Kotting, A. (1994, Dec). Obsession - And the insides come tumbling out. <em>Sight and Sound</em>, <em>4</em>(12), 39."}
+nearby: [{"id": "upfiperiod_005034", "title": "Books. Light motifs - <em>The Art of Film Music</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005035", "title": "Books. Unutterable jest- <em>Woody Allen on Woody Allen</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005036", "title": "Books. Donnish and delirious - <em>Chuck Jones: A Flurry of Drawings</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005037", "title": "Obsession. And the insides come tumbling out.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_005038", "title": "Reviews. <em>Abgeschminkt (Making Up)</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005039", "title": "Reviews. <em>Above the Rim</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005040", "title": "Reviews. <em>Ahfei Zhenjuang (Days of Being Wild)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005036", "title": "Books. Donnish and delirious - <em>Chuck Jones: A Flurry of Drawings</em>."}
+next: {"id": "upfiperiod_005038", "title": "Reviews. <em>Abgeschminkt (Making Up)</em>."}
+citations: {"chicago": "Andrew Kotting, “Obsession. And the insides come tumbling out,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 39.", "mla": "Kotting, Andrew. “Obsession. And the insides come tumbling out.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 39.", "apa": "Kotting, A. (1994, Dec). Obsession. And the insides come tumbling out. <em>Sight and Sound</em>, <em>4</em>(12), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

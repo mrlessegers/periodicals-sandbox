@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - 40 year old virgin."
-title_html: "Reviews - 40 year old virgin."
+title: "Reviews. 40 year old virgin."
+title_html: "Reviews. 40 year old virgin."
 permalink: "/articles/upfiperiod_008521.html"
 objectid: "upfiperiod_008521"
 article_identifier: "UPFI-TCC-PER-00124.083"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 83
 issue_total: 109
-nearby: [{"id": "upfiperiod_008518", "title": "Reviews - Donkey skin.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_008519", "title": "Reviews - The essential steven McQueen collection.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008520", "title": "Reviews - Festival.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008521", "title": "Reviews - 40 year old virgin.", "pages": "p. 89 (1 p)", "here": true}, {"id": "upfiperiod_008522", "title": "Reviews - George A. Romero's land of the dead.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008523", "title": "Reviews - The ipcress file.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008524", "title": "Reviews - The killing fields.", "pages": "p. 89 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008520", "title": "Reviews - Festival."}
-next: {"id": "upfiperiod_008522", "title": "Reviews - George A. Romero's land of the dead."}
-citations: {"chicago": "Kate Stables, “Reviews - 40 year old virgin,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 89.", "mla": "Stables, Kate. “Reviews - 40 year old virgin.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 89.", "apa": "Stables, K. (2005, Mar). Reviews - 40 year old virgin. <em>Sight and Sound</em>, <em>16</em>(3), 89."}
+nearby: [{"id": "upfiperiod_008518", "title": "Reviews. Donkey skin.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_008519", "title": "Reviews. The essential steven McQueen collection.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008520", "title": "Reviews. Festival.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008521", "title": "Reviews. 40 year old virgin.", "pages": "p. 89 (1 p)", "here": true}, {"id": "upfiperiod_008522", "title": "Reviews. George A. Romero's land of the dead.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008523", "title": "Reviews. The ipcress file.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008524", "title": "Reviews. The killing fields.", "pages": "p. 89 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008520", "title": "Reviews. Festival."}
+next: {"id": "upfiperiod_008522", "title": "Reviews. George A. Romero's land of the dead."}
+citations: {"chicago": "Kate Stables, “Reviews. 40 year old virgin,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 89.", "mla": "Stables, Kate. “Reviews. 40 year old virgin.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 89.", "apa": "Stables, K. (2005, Mar). Reviews. 40 year old virgin. <em>Sight and Sound</em>, <em>16</em>(3), 89."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

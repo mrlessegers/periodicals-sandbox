@@ -26,7 +26,7 @@ issue_year: "2000"
 link_external: ""
 position: 1
 issue_total: 22
-nearby: [{"id": "upfiperiod_013617", "title": "Angel of the Night: Wings Over Denmark", "pages": "pp. 14-18 (5 p)", "here": true}, {"id": "upfiperiod_013618", "title": "Gunning for Satan", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_013619", "title": "\"Scream\" Goodbye?", "pages": "pp. 26-29, 67 (5 p)", "here": false}, {"id": "upfiperiod_013620", "title": "The Video Eye of Dr. Cyclops - <em>Open Your Eyes</em> (ARTISAN).", "pages": "p. 30 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013617", "title": "Angel of the Night: Wings Over Denmark", "pages": "pp. 14-18 (5 p)", "here": true}, {"id": "upfiperiod_013618", "title": "Gunning for Satan", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_013619", "title": "\"Scream\" Goodbye?", "pages": "pp. 26-29, 67 (5 p)", "here": false}, {"id": "upfiperiod_013620", "title": "The Video Eye of Dr. Cyclops. <em>Open Your Eyes</em> (ARTISAN).", "pages": "p. 30 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013618", "title": "Gunning for Satan"}
 citations: {"chicago": "Jan Doense, “Angel of the Night: Wings Over Denmark,” <em>Fangoria</em> no. 189 (Jan 2000): 14–18.", "mla": "Doense, Jan. “Angel of the Night: Wings Over Denmark.” <em>Fangoria</em>, no. 189, Jan 2000, pp. 14–18.", "apa": "Doense, J. (2000, Jan). Angel of the Night: Wings Over Denmark. <em>Fangoria</em>(189), 14–18."}

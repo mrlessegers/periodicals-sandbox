@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 6
 issue_total: 37
-nearby: [{"id": "upfiperiod_001326", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001327", "title": "Hollywood Gothic - Before Dusk Till Dawn.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001328", "title": "Hollywood Gothic - \"Beowulf\" to the Max.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001329", "title": "A New Millennium.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_001330", "title": "Obituary - E.G. Marshall.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001331", "title": "Obituary - John Nicolella. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001332", "title": "<em>Carrie 2</em>.", "pages": "p. 7 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001328", "title": "Hollywood Gothic - \"Beowulf\" to the Max."}
-next: {"id": "upfiperiod_001330", "title": "Obituary - E.G. Marshall."}
+nearby: [{"id": "upfiperiod_001326", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001327", "title": "Hollywood Gothic. Before Dusk Till Dawn.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001328", "title": "Hollywood Gothic. \"Beowulf\" to the Max.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001329", "title": "A New Millennium.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_001330", "title": "Obituary. E.G. Marshall.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001331", "title": "Obituary. John Nicolella.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001332", "title": "<em>Carrie 2</em>.", "pages": "p. 7 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001328", "title": "Hollywood Gothic. \"Beowulf\" to the Max."}
+next: {"id": "upfiperiod_001330", "title": "Obituary. E.G. Marshall."}
 citations: {"chicago": "Frank Barron, “A New Millennium,” <em>Cinefantastique</em> 30, no. 11 (Dec 1998): 6.", "mla": "Barron, Frank. “A New Millennium.” <em>Cinefantastique</em>, vol. 30, no. 11, Dec 1998, p. 6.", "apa": "Barron, F. (1998, Dec). A New Millennium. <em>Cinefantastique</em>, <em>30</em>(11), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

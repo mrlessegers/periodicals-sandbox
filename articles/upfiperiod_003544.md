@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Video times."
-title_html: "Editorial - Video times."
+title: "Editorial. Video times."
+title_html: "Editorial. Video times."
 permalink: "/articles/upfiperiod_003544.html"
 objectid: "upfiperiod_003544"
 article_identifier: "UPFI-TCC-PER-00081.001"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 1
 issue_total: 131
-nearby: [{"id": "upfiperiod_003544", "title": "Editorial - Video times.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003545", "title": "Festivals - Ice pix.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003546", "title": "Johannesburg - Beyond the haze.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003547", "title": "Heroes and Memories.", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_003544", "title": "Editorial. Video times.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003545", "title": "Festivals. Ice pix.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003546", "title": "Johannesburg - Beyond the haze.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003547", "title": "Heroes and Memories.", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_003545", "title": "Festivals - Ice pix."}
-citations: {"chicago": "Philip Dodd, “Editorial - Video times,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 3.", "mla": "Dodd, Philip. “Editorial - Video times.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 3.", "apa": "Dodd, P. (1993, Mar). Editorial - Video times. <em>Sight and Sound</em>, <em>3</em>(3), 3."}
+next: {"id": "upfiperiod_003545", "title": "Festivals. Ice pix."}
+citations: {"chicago": "Philip Dodd, “Editorial. Video times,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 3.", "mla": "Dodd, Philip. “Editorial. Video times.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 3.", "apa": "Dodd, P. (1993, Mar). Editorial. Video times. <em>Sight and Sound</em>, <em>3</em>(3), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

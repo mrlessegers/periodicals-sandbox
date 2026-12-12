@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discflix - Ed Wood collection: jail bait."
-title_html: "Discflix - Ed Wood collection: jail bait."
+title: "Discflix. Ed Wood collection: jail bait."
+title_html: "Discflix. Ed Wood collection: jail bait."
 permalink: "/articles/upfiperiod_015044.html"
 objectid: "upfiperiod_015044"
 article_identifier: "UPFI-TCC-PER-00199.005"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 5
 issue_total: 13
-nearby: [{"id": "upfiperiod_015041", "title": "Cinema sourcebook - Nightwalkers: gothic horror movies, the modern era.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_015042", "title": "Videoscan - Adventures at the center of the earth.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_015043", "title": "Videoscan - Sudden fear.", "pages": "pp. 18, 20, & 24 (3 p)", "here": false}, {"id": "upfiperiod_015044", "title": "Discflix - Ed Wood collection: jail bait.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_015045", "title": "Hi-tek hi-fi - The outer limits.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_015046", "title": "Hi-tek hi-fi - Black Sunday.", "pages": "pp. 26 & 28 (2 p)", "here": false}, {"id": "upfiperiod_015047", "title": "Ro-man's mate an interview with Claudia Barrett.", "pages": "pp. 30-32 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_015043", "title": "Videoscan - Sudden fear."}
+nearby: [{"id": "upfiperiod_015041", "title": "Cinema sourcebook. Nightwalkers: gothic horror movies, the modern era.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_015042", "title": "Videoscan. Adventures at the center of the earth.", "pages": "pp. 18 & 20 (2 p)", "here": false}, {"id": "upfiperiod_015043", "title": "Videoscan. Sudden fear.", "pages": "pp. 18, 20, & 24 (3 p)", "here": false}, {"id": "upfiperiod_015044", "title": "Discflix. Ed Wood collection: jail bait.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_015045", "title": "Hi-tek hi-fi - The outer limits.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_015046", "title": "Hi-tek hi-fi - Black Sunday.", "pages": "pp. 26 & 28 (2 p)", "here": false}, {"id": "upfiperiod_015047", "title": "Ro-man's mate an interview with Claudia Barrett.", "pages": "pp. 30-32 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_015043", "title": "Videoscan. Sudden fear."}
 next: {"id": "upfiperiod_015045", "title": "Hi-tek hi-fi - The outer limits."}
-citations: {"chicago": "Wesley G. Holt, “Discflix - Ed Wood collection: jail bait,” <em>Filmfax</em> no. 55 (Mar-Apr 1996): 22.", "mla": "Holt, Wesley G.. “Discflix - Ed Wood collection: jail bait.” <em>Filmfax</em>, no. 55, Mar-Apr 1996, p. 22.", "apa": "Holt, W. G. (1996, Mar-Apr). Discflix - Ed Wood collection: jail bait. <em>Filmfax</em>(55), 22."}
+citations: {"chicago": "Wesley G. Holt, “Discflix. Ed Wood collection: jail bait,” <em>Filmfax</em> no. 55 (Mar-Apr 1996): 22.", "mla": "Holt, Wesley G.. “Discflix. Ed Wood collection: jail bait.” <em>Filmfax</em>, no. 55, Mar-Apr 1996, p. 22.", "apa": "Holt, W. G. (1996, Mar-Apr). Discflix. Ed Wood collection: jail bait. <em>Filmfax</em>(55), 22."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

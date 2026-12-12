@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Britannia Hospital."
-title_html: "Video - Britannia Hospital."
+title: "Video. Britannia Hospital."
+title_html: "Video. Britannia Hospital."
 permalink: "/articles/upfiperiod_005747.html"
 objectid: "upfiperiod_005747"
 article_identifier: "UPFI-TCC-PER-00099.077"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 77
 issue_total: 109
-nearby: [{"id": "upfiperiod_005744", "title": "Video - Black Beauty.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005745", "title": "Video - Blown Away.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005746", "title": "Video - Braindead.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005747", "title": "Video - Britannia Hospital.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005748", "title": "Video - Broadway Melody of 1938.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005749", "title": "Video - Cabin in the Sky.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005750", "title": "Video - The Flintstones.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005746", "title": "Video - Braindead."}
-next: {"id": "upfiperiod_005748", "title": "Video - Broadway Melody of 1938."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Britannia Hospital,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Britannia Hospital.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - Britannia Hospital. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
+nearby: [{"id": "upfiperiod_005744", "title": "Video. Black Beauty.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005745", "title": "Video. Blown Away.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005746", "title": "Video. Braindead.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005747", "title": "Video. Britannia Hospital.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005748", "title": "Video. Broadway Melody of 1938.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005749", "title": "Video. Cabin in the Sky.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005750", "title": "Video. The Flintstones.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005746", "title": "Video. Braindead."}
+next: {"id": "upfiperiod_005748", "title": "Video. Broadway Melody of 1938."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Britannia Hospital,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Britannia Hospital.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. Britannia Hospital. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

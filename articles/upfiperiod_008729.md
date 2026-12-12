@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Hillsborough."
-title_html: "Reviews - Hillsborough."
+title: "Reviews. Hillsborough."
+title_html: "Reviews. Hillsborough."
 permalink: "/articles/upfiperiod_008729.html"
 objectid: "upfiperiod_008729"
 article_identifier: "UPFI-TCC-PER-00126.089"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 89
 issue_total: 94
-nearby: [{"id": "upfiperiod_008726", "title": "Reviews - Films by Tiny Richardson: Look back in anger; Mademoiselle; Joseph Andrews.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008727", "title": "Reviews - Films by Jacques Rivette: Jeanne la pucelle I: the battles; Jeanne la pucelle II: the prisons; Secret defense.", "pages": "pp. 89-90 (2 p)", "here": false}, {"id": "upfiperiod_008728", "title": "Reviews - Face to face.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008729", "title": "Reviews - Hillsborough.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008730", "title": "Reviews - Lie to me - series 1.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008731", "title": "Book reviews - Cooke's class: Alistair Cooke at the movies.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008732", "title": "Book reviews - Beyond hammer: British horror cinema since 1970.", "pages": "p. 92 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008728", "title": "Reviews - Face to face."}
-next: {"id": "upfiperiod_008730", "title": "Reviews - Lie to me - series 1."}
-citations: {"chicago": "Sergio Angelini, “Reviews - Hillsborough,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 91.", "mla": "Angelini, Sergio. “Reviews - Hillsborough.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 91.", "apa": "Angelini, S. (2009, Nov). Reviews - Hillsborough. <em>Sight and Sound</em>, <em>19</em>(11), 91."}
+nearby: [{"id": "upfiperiod_008726", "title": "Reviews. Films by Tiny Richardson: Look back in anger; Mademoiselle; Joseph Andrews.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008727", "title": "Reviews. Films by Jacques Rivette: Jeanne la pucelle I: the battles; Jeanne la pucelle II: the prisons; Secret defense.", "pages": "pp. 89-90 (2 p)", "here": false}, {"id": "upfiperiod_008728", "title": "Reviews. Face to face.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008729", "title": "Reviews. Hillsborough.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008730", "title": "Reviews. Lie to me - series 1.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008731", "title": "Book reviews. Cooke's class: Alistair Cooke at the movies.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008732", "title": "Book reviews. Beyond hammer: British horror cinema since 1970.", "pages": "p. 92 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008728", "title": "Reviews. Face to face."}
+next: {"id": "upfiperiod_008730", "title": "Reviews. Lie to me - series 1."}
+citations: {"chicago": "Sergio Angelini, “Reviews. Hillsborough,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 91.", "mla": "Angelini, Sergio. “Reviews. Hillsborough.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 91.", "apa": "Angelini, S. (2009, Nov). Reviews. Hillsborough. <em>Sight and Sound</em>, <em>19</em>(11), 91."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,7 +26,7 @@ issue_year: "2001"
 link_external: ""
 position: 2
 issue_total: 23
-nearby: [{"id": "upfiperiod_013705", "title": "Ghosts of Mars Rule Their Planet", "pages": "pp. 16-20 (5 p)", "here": false}, {"id": "upfiperiod_013706", "title": "Jeepers Creepers", "pages": "pp. 22-25, 74 (5 p)", "here": true}, {"id": "upfiperiod_013707", "title": "Session 9: Souls Asylum", "pages": "pp. 26-29, 74 (5 p)", "here": false}, {"id": "upfiperiod_013708", "title": "The Hole Truth", "pages": "pp. 30-31, 74 (3 p)", "here": false}, {"id": "upfiperiod_013709", "title": "The Video Eye of Dr. Cyclops - <em>Guardian</em> (STUDIO).", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013705", "title": "Ghosts of Mars Rule Their Planet", "pages": "pp. 16-20 (5 p)", "here": false}, {"id": "upfiperiod_013706", "title": "Jeepers Creepers", "pages": "pp. 22-25, 74 (5 p)", "here": true}, {"id": "upfiperiod_013707", "title": "Session 9: Souls Asylum", "pages": "pp. 26-29, 74 (5 p)", "here": false}, {"id": "upfiperiod_013708", "title": "The Hole Truth", "pages": "pp. 30-31, 74 (3 p)", "here": false}, {"id": "upfiperiod_013709", "title": "The Video Eye of Dr. Cyclops. <em>Guardian</em> (STUDIO).", "pages": "p. 32 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013705", "title": "Ghosts of Mars Rule Their Planet"}
 next: {"id": "upfiperiod_013707", "title": "Session 9: Souls Asylum"}
 citations: {"chicago": "Don Kaye, “Jeepers Creepers,” <em>Fangoria</em> no. 205 (Aug 2001): 22–25, 74.", "mla": "Kaye, Don. “Jeepers Creepers.” <em>Fangoria</em>, no. 205, Aug 2001, pp. 22–25, 74.", "apa": "Kaye, D. (2001, Aug). Jeepers Creepers. <em>Fangoria</em>(205), 22–25, 74."}

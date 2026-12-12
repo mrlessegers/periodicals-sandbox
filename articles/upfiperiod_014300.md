@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Sisters."
-title_html: "The Bookshelf - <em>Sisters</em>."
+title: "The Bookshelf. Sisters."
+title_html: "The Bookshelf. <em>Sisters</em>."
 permalink: "/articles/upfiperiod_014300.html"
 objectid: "upfiperiod_014300"
 article_identifier: "UPFI-TCC-PER-00296.018"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 18
 issue_total: 29
-nearby: [{"id": "upfiperiod_014297", "title": "The Bookshelf - <em>Princess Grace</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014298", "title": "The Bookshelf - <em>Grace of Monaco</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014299", "title": "The Bookshelf - <em>Natalie</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014300", "title": "The Bookshelf - <em>Sisters</em>.", "pages": "p. 23 (1 p)", "here": true}, {"id": "upfiperiod_014301", "title": "New Products", "pages": "pp. 26-36 (11 p)", "here": false}, {"id": "upfiperiod_014302", "title": "Coping With Disaster: Byron Haskin on Survival", "pages": "pp. 46-53 (8 p)", "here": false}, {"id": "upfiperiod_014303", "title": "Shooting a Documentary in Mexico", "pages": "pp. 56-62 (7 p)", "here": false}]
-prev: {"id": "upfiperiod_014299", "title": "The Bookshelf - <em>Natalie</em>."}
+nearby: [{"id": "upfiperiod_014297", "title": "The Bookshelf. <em>Princess Grace</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014298", "title": "The Bookshelf. <em>Grace of Monaco</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014299", "title": "The Bookshelf. <em>Natalie</em>.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_014300", "title": "The Bookshelf. <em>Sisters</em>.", "pages": "p. 23 (1 p)", "here": true}, {"id": "upfiperiod_014301", "title": "New Products", "pages": "pp. 26-36 (11 p)", "here": false}, {"id": "upfiperiod_014302", "title": "Coping With Disaster: Byron Haskin on Survival", "pages": "pp. 46-53 (8 p)", "here": false}, {"id": "upfiperiod_014303", "title": "Shooting a Documentary in Mexico", "pages": "pp. 56-62 (7 p)", "here": false}]
+prev: {"id": "upfiperiod_014299", "title": "The Bookshelf. <em>Natalie</em>."}
 next: {"id": "upfiperiod_014301", "title": "New Products"}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Sisters</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 23.", "mla": "George, George L.. “The Bookshelf - <em>Sisters</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 23.", "apa": "George, G. L. (1984, Nov). The Bookshelf - Sisters. <em>American Cinematographer</em>, <em>65</em>(10), 23."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Sisters</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 23.", "mla": "George, George L.. “The Bookshelf. <em>Sisters</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 23.", "apa": "George, G. L. (1984, Nov). The Bookshelf. Sisters. <em>American Cinematographer</em>, <em>65</em>(10), 23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

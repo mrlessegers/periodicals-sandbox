@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - The Philips CDV 600."
-title_html: "Hardware reviews - The Philips CDV 600."
+title: "Hardware reviews. The Philips CDV 600."
+title_html: "Hardware reviews. The Philips CDV 600."
 permalink: "/articles/upfiperiod_014423.html"
 objectid: "upfiperiod_014423"
 article_identifier: "UPFI-TCC-PER-00171.019"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 19
 issue_total: 51
-nearby: [{"id": "upfiperiod_014420", "title": "Film technology - 70mm print vs. 35mm vs. 35mm anamorphic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_014421", "title": "Hardware reviews - The Mitsubishi HS-U65 S-VHS VCR.", "pages": "pp. 62-66 (5 p)", "here": false}, {"id": "upfiperiod_014422", "title": "Hardware reviews - The Sony SLV-R5UC: a new look for S-VHS.", "pages": "pp. 67-70 (4 p)", "here": false}, {"id": "upfiperiod_014423", "title": "Hardware reviews - The Philips CDV 600.", "pages": "pp. 70-73 (4 p)", "here": true}, {"id": "upfiperiod_014424", "title": "Hardware reviews - The video tightwad looks at the Kenwood LVD-700.", "pages": "pp. 73-76 (4 p)", "here": false}, {"id": "upfiperiod_014425", "title": "Hardware reviews - Band & OIufsen video system 5500.", "pages": "pp. 77-83 (7 p)", "here": false}, {"id": "upfiperiod_014426", "title": "Hardware reviews - Runco super IDTV.", "pages": "pp. 84-88 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014422", "title": "Hardware reviews - The Sony SLV-R5UC: a new look for S-VHS."}
-next: {"id": "upfiperiod_014424", "title": "Hardware reviews - The video tightwad looks at the Kenwood LVD-700."}
-citations: {"chicago": "Robert Ross, “Hardware reviews - The Philips CDV 600,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 70–73.", "mla": "Ross, Robert. “Hardware reviews - The Philips CDV 600.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 70–73.", "apa": "Ross, R. (1991/1992, Winter). Hardware reviews - The Philips CDV 600. <em>The Perfect Vision</em>, <em>3</em>(12), 70–73."}
+nearby: [{"id": "upfiperiod_014420", "title": "Film technology. 70mm print vs. 35mm vs. 35mm anamorphic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_014421", "title": "Hardware reviews. The Mitsubishi HS-U65 S-VHS VCR.", "pages": "pp. 62-66 (5 p)", "here": false}, {"id": "upfiperiod_014422", "title": "Hardware reviews. The Sony SLV-R5UC: a new look for S-VHS.", "pages": "pp. 67-70 (4 p)", "here": false}, {"id": "upfiperiod_014423", "title": "Hardware reviews. The Philips CDV 600.", "pages": "pp. 70-73 (4 p)", "here": true}, {"id": "upfiperiod_014424", "title": "Hardware reviews. The video tightwad looks at the Kenwood LVD-700.", "pages": "pp. 73-76 (4 p)", "here": false}, {"id": "upfiperiod_014425", "title": "Hardware reviews. Band & OIufsen video system 5500.", "pages": "pp. 77-83 (7 p)", "here": false}, {"id": "upfiperiod_014426", "title": "Hardware reviews. Runco super IDTV.", "pages": "pp. 84-88 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014422", "title": "Hardware reviews. The Sony SLV-R5UC: a new look for S-VHS."}
+next: {"id": "upfiperiod_014424", "title": "Hardware reviews. The video tightwad looks at the Kenwood LVD-700."}
+citations: {"chicago": "Robert Ross, “Hardware reviews. The Philips CDV 600,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 70–73.", "mla": "Ross, Robert. “Hardware reviews. The Philips CDV 600.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 70–73.", "apa": "Ross, R. (1991/1992, Winter). Hardware reviews. The Philips CDV 600. <em>The Perfect Vision</em>, <em>3</em>(12), 70–73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

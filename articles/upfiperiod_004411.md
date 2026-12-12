@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Un homme at Une Femme."
-title_html: "Video - <em>Un homme at Une Femme</em>."
+title: "Video. Un homme at Une Femme."
+title_html: "Video. <em>Un homme at Une Femme</em>."
 permalink: "/articles/upfiperiod_004411.html"
 objectid: "upfiperiod_004411"
 article_identifier: "UPFI-TCC-PER-00087.087"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 87
 issue_total: 121
-nearby: [{"id": "upfiperiod_004408", "title": "Video - <em>The Firemen's Ball (Hori, ma panenko)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004409", "title": "Video - <em>1492: Conquest of Paradise</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004410", "title": "Video - <em>The Heartbreak Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004411", "title": "Video - <em>Un homme at Une Femme</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004412", "title": "Video - <em>Honeymood in Vegas</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004413", "title": "Video - <em>Indencent Proposal</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004414", "title": "Video - <em>The Iron Petticoat</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004410", "title": "Video - <em>The Heartbreak Kid</em>."}
-next: {"id": "upfiperiod_004412", "title": "Video - <em>Honeymood in Vegas</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Un homme at Une Femme</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Un homme at Une Femme</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Un homme at Une Femme. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+nearby: [{"id": "upfiperiod_004408", "title": "Video. <em>The Firemen's Ball (Hori, ma panenko)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004409", "title": "Video. <em>1492: Conquest of Paradise</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004410", "title": "Video. <em>The Heartbreak Kid</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004411", "title": "Video. <em>Un homme at Une Femme</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004412", "title": "Video. <em>Honeymood in Vegas</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004413", "title": "Video. <em>Indencent Proposal</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004414", "title": "Video. <em>The Iron Petticoat</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004410", "title": "Video. <em>The Heartbreak Kid</em>."}
+next: {"id": "upfiperiod_004412", "title": "Video. <em>Honeymood in Vegas</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Un homme at Une Femme</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Un homme at Une Femme</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Un homme at Une Femme. <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

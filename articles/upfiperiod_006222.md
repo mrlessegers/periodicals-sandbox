@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Retail Premiere - Animal Instincts III."
-title_html: "Retail Premiere - <em>Animal Instincts III</em>."
+title: "Retail Premiere. Animal Instincts III."
+title_html: "Retail Premiere. <em>Animal Instincts III</em>."
 permalink: "/articles/upfiperiod_006222.html"
 objectid: "upfiperiod_006222"
 article_identifier: "UPFI-TCC-PER-00103.097"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 97
 issue_total: 103
-nearby: [{"id": "upfiperiod_006219", "title": "Retail - <em>War of the Buttons</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006220", "title": "Retail - <em>Weekend at Bernie's II</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006221", "title": "Retail Premiere - <em>Angels 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006222", "title": "Retail Premiere - <em>Animal Instincts III</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006223", "title": "Retail Premiere - <em>A Close Shave</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006224", "title": "Retail Premiere - <em>Expect No Mercy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006225", "title": "Retail Premiere - <em>Stagefright</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006221", "title": "Retail Premiere - <em>Angels 2</em>."}
-next: {"id": "upfiperiod_006223", "title": "Retail Premiere - <em>A Close Shave</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail Premiere - <em>Animal Instincts III</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail Premiere - <em>Animal Instincts III</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 62.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail Premiere - Animal Instincts III. <em>Sight and Sound</em>, <em>6</em>(3), 62."}
+nearby: [{"id": "upfiperiod_006219", "title": "Retail. <em>War of the Buttons</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006220", "title": "Retail. <em>Weekend at Bernie's II</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006221", "title": "Retail Premiere. <em>Angels 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006222", "title": "Retail Premiere. <em>Animal Instincts III</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006223", "title": "Retail Premiere. <em>A Close Shave</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006224", "title": "Retail Premiere. <em>Expect No Mercy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006225", "title": "Retail Premiere. <em>Stagefright</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006221", "title": "Retail Premiere. <em>Angels 2</em>."}
+next: {"id": "upfiperiod_006223", "title": "Retail Premiere. <em>A Close Shave</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Retail Premiere. <em>Animal Instincts III</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 62.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Retail Premiere. <em>Animal Instincts III</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 62.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Retail Premiere. Animal Instincts III. <em>Sight and Sound</em>, <em>6</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - American Vampire (YORK)."
-title_html: "The Video Eye of Dr. Cyclops - <em>American Vampire</em> (YORK)."
+title: "The Video Eye of Dr. Cyclops. American Vampire (YORK)."
+title_html: "The Video Eye of Dr. Cyclops. <em>American Vampire</em> (YORK)."
 permalink: "/articles/upfiperiod_013695.html"
 objectid: "upfiperiod_013695"
 article_identifier: "UPFI-TCC-PER-00269.012"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 12
 issue_total: 21
-nearby: [{"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops - <em>Dragon Blue</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops - <em>The Crow: Salvation</em> (DIMENSION).", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops - <em>Immortality</em> (MIRAMAX).", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_013695", "title": "The Video Eye of Dr. Cyclops - <em>American Vampire</em> (YORK).", "pages": "p. 53 (1 p)", "here": true}, {"id": "upfiperiod_013696", "title": "The Mummy Returns: That's a Wrap!", "pages": "pp. 54-58, 82 (6 p)", "here": false}, {"id": "upfiperiod_013697", "title": "Make a Deal with Faust", "pages": "pp. 60-64 (5 p)", "here": false}, {"id": "upfiperiod_013698", "title": "DVD Dungeon", "pages": "pp. 66-67 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops - <em>Immortality</em> (MIRAMAX)."}
+nearby: [{"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops. <em>Dragon Blue</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops. <em>The Crow: Salvation</em> (DIMENSION).", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops. <em>Immortality</em> (MIRAMAX).", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_013695", "title": "The Video Eye of Dr. Cyclops. <em>American Vampire</em> (YORK).", "pages": "p. 53 (1 p)", "here": true}, {"id": "upfiperiod_013696", "title": "The Mummy Returns: That's a Wrap!", "pages": "pp. 54-58, 82 (6 p)", "here": false}, {"id": "upfiperiod_013697", "title": "Make a Deal with Faust", "pages": "pp. 60-64 (5 p)", "here": false}, {"id": "upfiperiod_013698", "title": "DVD Dungeon", "pages": "pp. 66-67 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops. <em>Immortality</em> (MIRAMAX)."}
 next: {"id": "upfiperiod_013696", "title": "The Mummy Returns: That's a Wrap!"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>American Vampire</em> (YORK),” <em>Fangoria</em> no. 203 (June 2001): 53.", "mla": "“The Video Eye of Dr. Cyclops - <em>American Vampire</em> (YORK).” <em>Fangoria</em>, no. 203, June 2001, p. 53.", "apa": "(2001, June). The Video Eye of Dr. Cyclops - American Vampire (YORK). <em>Fangoria</em>(203), 53."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>American Vampire</em> (YORK),” <em>Fangoria</em> no. 203 (June 2001): 53.", "mla": "“The Video Eye of Dr. Cyclops. <em>American Vampire</em> (YORK).” <em>Fangoria</em>, no. 203, June 2001, p. 53.", "apa": "(2001, June). The Video Eye of Dr. Cyclops. American Vampire (YORK). <em>Fangoria</em>(203), 53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

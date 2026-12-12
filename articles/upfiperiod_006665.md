@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Postman Always Rings Twice."
-title_html: "Video - <em>The Postman Always Rings Twice</em>."
+title: "Video. The Postman Always Rings Twice."
+title_html: "Video. <em>The Postman Always Rings Twice</em>."
 permalink: "/articles/upfiperiod_006665.html"
 objectid: "upfiperiod_006665"
 article_identifier: "UPFI-TCC-PER-00107.037"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 37
 issue_total: 97
-nearby: [{"id": "upfiperiod_006662", "title": "Reviews - <em>William Shakespeare's Romeo + Juliet</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006663", "title": "Video - <em>Anne Frank Remembered</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006664", "title": "Video - <em>High Noon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006665", "title": "Video - <em>The Postman Always Rings Twice</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006666", "title": "Video - <em>The Blue Angel/Der Blaue Engel</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006667", "title": "Video - <em>Uncle Sam</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006668", "title": "Video - <em>If These Walls Could Talk</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006664", "title": "Video - <em>High Noon</em>."}
-next: {"id": "upfiperiod_006666", "title": "Video - <em>The Blue Angel/Der Blaue Engel</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Postman Always Rings Twice</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Postman Always Rings Twice</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - The Postman Always Rings Twice. <em>Sight and Sound</em>, <em>7</em>(4), 58."}
+nearby: [{"id": "upfiperiod_006662", "title": "Reviews. <em>William Shakespeare's Romeo + Juliet</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006663", "title": "Video. <em>Anne Frank Remembered</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006664", "title": "Video. <em>High Noon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006665", "title": "Video. <em>The Postman Always Rings Twice</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_006666", "title": "Video. <em>The Blue Angel/Der Blaue Engel</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006667", "title": "Video. <em>Uncle Sam</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006668", "title": "Video. <em>If These Walls Could Talk</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006664", "title": "Video. <em>High Noon</em>."}
+next: {"id": "upfiperiod_006666", "title": "Video. <em>The Blue Angel/Der Blaue Engel</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Postman Always Rings Twice</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Postman Always Rings Twice</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. The Postman Always Rings Twice. <em>Sight and Sound</em>, <em>7</em>(4), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

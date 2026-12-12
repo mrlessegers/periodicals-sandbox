@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Déjà Vu, Part 39."
-title_html: "Opening shots - Déjà Vu, Part 39. "
+title: "Opening shots. Déjà Vu, Part 39."
+title_html: "Opening shots. Déjà Vu, Part 39. "
 permalink: "/articles/upfiperiod_009744.html"
 objectid: "upfiperiod_009744"
 article_identifier: "UPFI-TCC-PER-00146.008"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 8
 issue_total: 65
-nearby: [{"id": "upfiperiod_009741", "title": "Opening shots - Distributor Wanted: After This Our Exile. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009742", "title": "Opening shots - Short Ends. ", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_009743", "title": "Opening shots - Guy Maddin's Jolly Corner: Crossroads - Out there. ", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009744", "title": "Opening shots - Déjà Vu, Part 39. ", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_009745", "title": "Opening shots - Daddy Dearest. ", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009746", "title": "Opening shots - Alternate Universe. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009747", "title": "Opening shots - Milestone. ", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009743", "title": "Opening shots - Guy Maddin's Jolly Corner: Crossroads - Out there. "}
-next: {"id": "upfiperiod_009745", "title": "Opening shots - Daddy Dearest. "}
-citations: {"chicago": "“Opening shots - Déjà Vu, Part 39,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 7.", "mla": "“Opening shots - Déjà Vu, Part 39.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 7.", "apa": "(2007, July-Aug). Opening shots - Déjà Vu, Part 39. <em>Film Comment</em>, <em>43</em>(4), 7."}
+nearby: [{"id": "upfiperiod_009741", "title": "Opening shots. Distributor Wanted: After This Our Exile.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009742", "title": "Opening shots. Short Ends.", "pages": "pp. 6-8 (3 p)", "here": false}, {"id": "upfiperiod_009743", "title": "Opening shots. Guy Maddin's Jolly Corner: Crossroads - Out there.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009744", "title": "Opening shots. Déjà Vu, Part 39. ", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_009745", "title": "Opening shots. Daddy Dearest.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_009746", "title": "Opening shots. Alternate Universe.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009747", "title": "Opening shots. Milestone.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009743", "title": "Opening shots. Guy Maddin's Jolly Corner: Crossroads - Out there."}
+next: {"id": "upfiperiod_009745", "title": "Opening shots. Daddy Dearest."}
+citations: {"chicago": "“Opening shots. Déjà Vu, Part 39,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 7.", "mla": "“Opening shots. Déjà Vu, Part 39.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 7.", "apa": "(2007, July-Aug). Opening shots. Déjà Vu, Part 39. <em>Film Comment</em>, <em>43</em>(4), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

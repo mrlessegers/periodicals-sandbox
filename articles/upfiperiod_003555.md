@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obsession - The Outsider."
-title_html: "Obsession - The Outsider."
+title: "Obsession. The Outsider."
+title_html: "Obsession. The Outsider."
 permalink: "/articles/upfiperiod_003555.html"
 objectid: "upfiperiod_003555"
 article_identifier: "UPFI-TCC-PER-00081.012"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 12
 issue_total: 131
-nearby: [{"id": "upfiperiod_003552", "title": "Private Lives of Russian Cinema.", "pages": "pp. 26-39 (4 p)", "here": false}, {"id": "upfiperiod_003553", "title": "Takovsky's choice.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_003554", "title": "Gamine Against the Grain.", "pages": "pp. 30-32 (3 p)", "here": false}, {"id": "upfiperiod_003555", "title": "Obsession - The Outsider.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_003556", "title": "Books - Reality principles - <em>Virtual Worlds: A Journey in Hype and Hyperreality</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_003557", "title": "Books - Private affairs - <em>Women & Animation: A Compendium</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_003558", "title": "Books - Biting words - <em>Deadline at Dawn: Film Criticism 1980-1990</em>.", "pages": "p. 35 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_003552", "title": "Private Lives of Russian Cinema.", "pages": "pp. 26-39 (4 p)", "here": false}, {"id": "upfiperiod_003553", "title": "Takovsky's choice.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_003554", "title": "Gamine Against the Grain.", "pages": "pp. 30-32 (3 p)", "here": false}, {"id": "upfiperiod_003555", "title": "Obsession. The Outsider.", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_003556", "title": "Books. Reality principles - <em>Virtual Worlds: A Journey in Hype and Hyperreality</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_003557", "title": "Books. Private affairs - <em>Women & Animation: A Compendium</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_003558", "title": "Books. Biting words - <em>Deadline at Dawn: Film Criticism 1980-1990</em>.", "pages": "p. 35 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_003554", "title": "Gamine Against the Grain."}
-next: {"id": "upfiperiod_003556", "title": "Books - Reality principles - <em>Virtual Worlds: A Journey in Hype and Hyperreality</em>."}
-citations: {"chicago": "Richard E. Grant, “Obsession - The Outsider,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 33.", "mla": "Grant, Richard E.. “Obsession - The Outsider.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 33.", "apa": "Grant, R. E. (1993, Mar). Obsession - The Outsider. <em>Sight and Sound</em>, <em>3</em>(3), 33."}
+next: {"id": "upfiperiod_003556", "title": "Books. Reality principles - <em>Virtual Worlds: A Journey in Hype and Hyperreality</em>."}
+citations: {"chicago": "Richard E. Grant, “Obsession. The Outsider,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 33.", "mla": "Grant, Richard E.. “Obsession. The Outsider.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 33.", "apa": "Grant, R. E. (1993, Mar). Obsession. The Outsider. <em>Sight and Sound</em>, <em>3</em>(3), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

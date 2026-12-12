@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Daylight."
-title_html: "Reviews - <em>Daylight</em>."
+title: "Reviews. Daylight."
+title_html: "Reviews. <em>Daylight</em>."
 permalink: "/articles/upfiperiod_006406.html"
 objectid: "upfiperiod_006406"
 article_identifier: "UPFI-TCC-PER-00105.014"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 14
 issue_total: 90
-nearby: [{"id": "upfiperiod_006403", "title": "The Box - Devaluing news... the China syndrome... Crazy TV cooks.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006404", "title": "Cybernotes - Flat and wide.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006405", "title": "Reviews - <em>Acts of Love</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006406", "title": "Reviews - <em>Daylight</em>.", "pages": "pp. 35-36 (2 p)", "here": true}, {"id": "upfiperiod_006407", "title": "Reviews - <em>Feeling Minnesota</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006408", "title": "Reviews - <em>The Glimmer Man</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006409", "title": "Reviews - <em>The Island of Dr. Moreau</em>.", "pages": "p. 28 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006405", "title": "Reviews - <em>Acts of Love</em>."}
-next: {"id": "upfiperiod_006407", "title": "Reviews - <em>Feeling Minnesota</em>."}
-citations: {"chicago": "Philip Kemp, “Reviews - <em>Daylight</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 35–36.", "mla": "Kemp, Philip. “Reviews - <em>Daylight</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, pp. 35–36.", "apa": "Kemp, P. (1997, Jan). Reviews - Daylight. <em>Sight and Sound</em>, <em>7</em>(1), 35–36."}
+nearby: [{"id": "upfiperiod_006403", "title": "The Box. Devaluing news... the China syndrome... Crazy TV cooks.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006404", "title": "Cybernotes. Flat and wide.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006405", "title": "Reviews. <em>Acts of Love</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006406", "title": "Reviews. <em>Daylight</em>.", "pages": "pp. 35-36 (2 p)", "here": true}, {"id": "upfiperiod_006407", "title": "Reviews. <em>Feeling Minnesota</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006408", "title": "Reviews. <em>The Glimmer Man</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006409", "title": "Reviews. <em>The Island of Dr. Moreau</em>.", "pages": "p. 28 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006405", "title": "Reviews. <em>Acts of Love</em>."}
+next: {"id": "upfiperiod_006407", "title": "Reviews. <em>Feeling Minnesota</em>."}
+citations: {"chicago": "Philip Kemp, “Reviews. <em>Daylight</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 35–36.", "mla": "Kemp, Philip. “Reviews. <em>Daylight</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, pp. 35–36.", "apa": "Kemp, P. (1997, Jan). Reviews. Daylight. <em>Sight and Sound</em>, <em>7</em>(1), 35–36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

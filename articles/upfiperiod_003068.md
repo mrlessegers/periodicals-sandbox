@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fifty/Fifty."
-title_html: "Video - <em>Fifty/Fifty</em>."
+title: "Video. Fifty/Fifty."
+title_html: "Video. <em>Fifty/Fifty</em>."
 permalink: "/articles/upfiperiod_003068.html"
 objectid: "upfiperiod_003068"
 article_identifier: "UPFI-TCC-PER-00077.070"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 70
 issue_total: 151
-nearby: [{"id": "upfiperiod_003065", "title": "Video - <em>Demonic Toys</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003066", "title": "Video - <em>Dollman</em>.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_003067", "title": "Video - <em>Eerie, Indiana: Amerca's Scariest Home Video/Eerie, Indiana: Foreverware</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003068", "title": "Video - <em>Fifty/Fifty</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003069", "title": "Video - <em>In a Child's Name</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003070", "title": "Video - <em>Locked Up: A Mother's Rage</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003071", "title": "Video - <em>Lonely Hearts</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003067", "title": "Video - <em>Eerie, Indiana: Amerca's Scariest Home Video/Eerie, Indiana: Foreverware</em>."}
-next: {"id": "upfiperiod_003069", "title": "Video - <em>In a Child's Name</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Fifty/Fifty</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 67.", "mla": "Kermode, Mark. “Video - <em>Fifty/Fifty</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 67.", "apa": "Kermode, M. (1992, Aug). Video - Fifty/Fifty. <em>Sight and Sound</em>, <em>2</em>(4), 67."}
+nearby: [{"id": "upfiperiod_003065", "title": "Video. <em>Demonic Toys</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003066", "title": "Video. <em>Dollman</em>.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_003067", "title": "Video. <em>Eerie, Indiana: Amerca's Scariest Home Video/Eerie, Indiana: Foreverware</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003068", "title": "Video. <em>Fifty/Fifty</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003069", "title": "Video. <em>In a Child's Name</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003070", "title": "Video. <em>Locked Up: A Mother's Rage</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003071", "title": "Video. <em>Lonely Hearts</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003067", "title": "Video. <em>Eerie, Indiana: Amerca's Scariest Home Video/Eerie, Indiana: Foreverware</em>."}
+next: {"id": "upfiperiod_003069", "title": "Video. <em>In a Child's Name</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Fifty/Fifty</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 67.", "mla": "Kermode, Mark. “Video. <em>Fifty/Fifty</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 67.", "apa": "Kermode, M. (1992, Aug). Video. Fifty/Fifty. <em>Sight and Sound</em>, <em>2</em>(4), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

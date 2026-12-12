@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "VideoGram - Son of Dracula (MCA HOME VIDEO)."
-title_html: "VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO)."
+title: "VideoGram. Son of Dracula (MCA HOME VIDEO)."
+title_html: "VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO)."
 permalink: "/articles/upfiperiod_014159.html"
 objectid: "upfiperiod_014159"
 article_identifier: "UPFI-TCC-PER-00298.040"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 40
 issue_total: 48
-nearby: [{"id": "upfiperiod_014156", "title": "The Bookshelf - <em>A Collector's Guide to Movie Memorabilia</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014157", "title": "VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014158", "title": "VideoGram - <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": true}, {"id": "upfiperiod_014160", "title": "VideoGram - <em>Hamlet</em> (PARAMOUNT HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014161", "title": "VideoGram - <em>Shadow of a Doubt</em> (MCA HOME VIDEO).", "pages": "pp. 115-116 (2 p)", "here": false}, {"id": "upfiperiod_014162", "title": "VideoGram - <em>Light Years</em> (VIDMARK ENTERTAINMENT).", "pages": "p. 116 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014158", "title": "VideoGram - <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO)."}
-next: {"id": "upfiperiod_014160", "title": "VideoGram - <em>Hamlet</em> (PARAMOUNT HOME VIDEO)."}
-citations: {"chicago": "Mike Maginot, “VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 115.", "mla": "Maginot, Mike. “VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 115.", "apa": "Maginot, M. (1988, Oct). VideoGram - Son of Dracula (MCA HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 115."}
+nearby: [{"id": "upfiperiod_014156", "title": "The Bookshelf. <em>A Collector's Guide to Movie Memorabilia</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014157", "title": "VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014158", "title": "VideoGram. <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": true}, {"id": "upfiperiod_014160", "title": "VideoGram. <em>Hamlet</em> (PARAMOUNT HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014161", "title": "VideoGram. <em>Shadow of a Doubt</em> (MCA HOME VIDEO).", "pages": "pp. 115-116 (2 p)", "here": false}, {"id": "upfiperiod_014162", "title": "VideoGram. <em>Light Years</em> (VIDMARK ENTERTAINMENT).", "pages": "p. 116 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014158", "title": "VideoGram. <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO)."}
+next: {"id": "upfiperiod_014160", "title": "VideoGram. <em>Hamlet</em> (PARAMOUNT HOME VIDEO)."}
+citations: {"chicago": "Mike Maginot, “VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 115.", "mla": "Maginot, Mike. “VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 115.", "apa": "Maginot, M. (1988, Oct). VideoGram. Son of Dracula (MCA HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 115."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

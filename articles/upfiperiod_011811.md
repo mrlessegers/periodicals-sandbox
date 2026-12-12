@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discs - Night tide."
-title_html: "Discs - Night tide."
+title: "Discs. Night tide."
+title_html: "Discs. Night tide."
 permalink: "/articles/upfiperiod_011811.html"
 objectid: "upfiperiod_011811"
 article_identifier: "UPFI-TCC-PER-00164.030"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 30
 issue_total: 43
-nearby: [{"id": "upfiperiod_011808", "title": "Discs - Gulliver's travels.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_011809", "title": "Discs - The hound of the baskervilles.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011810", "title": "Discs - Lips of blood.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011811", "title": "Discs - Night tide.", "pages": "pp. 54-56 (3 p)", "here": true}, {"id": "upfiperiod_011812", "title": "Discs - Piranha.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_011813", "title": "Discs - Revenous.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011814", "title": "Discs - Return of the Chinese boxer.", "pages": "pp. 60-61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011810", "title": "Discs - Lips of blood."}
-next: {"id": "upfiperiod_011812", "title": "Discs - Piranha."}
-citations: {"chicago": "Tim Lucas, “Discs - Night tide,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 54–56.", "mla": "Lucas, Tim. “Discs - Night tide.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 54–56.", "apa": "Lucas, T. (2000, Apr). Discs - Night tide. <em>Video Watchdog</em>, <em>1</em>(58), 54–56."}
+nearby: [{"id": "upfiperiod_011808", "title": "Discs. Gulliver's travels.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_011809", "title": "Discs. The hound of the baskervilles.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011810", "title": "Discs. Lips of blood.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011811", "title": "Discs. Night tide.", "pages": "pp. 54-56 (3 p)", "here": true}, {"id": "upfiperiod_011812", "title": "Discs. Piranha.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_011813", "title": "Discs. Revenous.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_011814", "title": "Discs. Return of the Chinese boxer.", "pages": "pp. 60-61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011810", "title": "Discs. Lips of blood."}
+next: {"id": "upfiperiod_011812", "title": "Discs. Piranha."}
+citations: {"chicago": "Tim Lucas, “Discs. Night tide,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 54–56.", "mla": "Lucas, Tim. “Discs. Night tide.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 54–56.", "apa": "Lucas, T. (2000, Apr). Discs. Night tide. <em>Video Watchdog</em>, <em>1</em>(58), 54–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

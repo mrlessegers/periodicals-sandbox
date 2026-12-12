@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Notorious."
-title_html: "Video - <em>Notorious</em>."
+title: "Video. Notorious."
+title_html: "Video. <em>Notorious</em>."
 permalink: "/articles/upfiperiod_003073.html"
 objectid: "upfiperiod_003073"
 article_identifier: "UPFI-TCC-PER-00077.075"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 75
 issue_total: 151
-nearby: [{"id": "upfiperiod_003070", "title": "Video - <em>Locked Up: A Mother's Rage</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003071", "title": "Video - <em>Lonely Hearts</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003072", "title": "Video - <em>Netherworld</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003073", "title": "Video - <em>Notorious</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003074", "title": "Video - <em>Prime Target</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003075", "title": "Video - <em>Queens Logic</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003076", "title": "Video - <em>The Rape of Dr. Willis</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003072", "title": "Video - <em>Netherworld</em>."}
-next: {"id": "upfiperiod_003074", "title": "Video - <em>Prime Target</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Notorious</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 67.", "mla": "Kermode, Mark. “Video - <em>Notorious</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 67.", "apa": "Kermode, M. (1992, Aug). Video - Notorious. <em>Sight and Sound</em>, <em>2</em>(4), 67."}
+nearby: [{"id": "upfiperiod_003070", "title": "Video. <em>Locked Up: A Mother's Rage</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003071", "title": "Video. <em>Lonely Hearts</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003072", "title": "Video. <em>Netherworld</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003073", "title": "Video. <em>Notorious</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003074", "title": "Video. <em>Prime Target</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003075", "title": "Video. <em>Queens Logic</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003076", "title": "Video. <em>The Rape of Dr. Willis</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003072", "title": "Video. <em>Netherworld</em>."}
+next: {"id": "upfiperiod_003074", "title": "Video. <em>Prime Target</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Notorious</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 67.", "mla": "Kermode, Mark. “Video. <em>Notorious</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 67.", "apa": "Kermode, M. (1992, Aug). Video. Notorious. <em>Sight and Sound</em>, <em>2</em>(4), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Interios."
-title_html: "Video - Interios."
+title: "Video. Interios."
+title_html: "Video. Interios."
 permalink: "/articles/upfiperiod_007160.html"
 objectid: "upfiperiod_007160"
 article_identifier: "UPFI-TCC-PER-00111.108"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 108
 issue_total: 125
-nearby: [{"id": "upfiperiod_007157", "title": "Video - Dark star.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007158", "title": "Video - Executive decision.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007159", "title": "Video - The girl in the boat.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007160", "title": "Video - Interios.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007161", "title": "Video - Ladies who do.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007162", "title": "Video - Last man standing.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007163", "title": "Video - Light up the sky.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007159", "title": "Video - The girl in the boat."}
-next: {"id": "upfiperiod_007161", "title": "Video - Ladies who do."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Interios,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Interios.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video - Interios. <em>Sight and Sound</em>, <em>7</em>(8), 61."}
+nearby: [{"id": "upfiperiod_007157", "title": "Video. Dark star.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007158", "title": "Video. Executive decision.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007159", "title": "Video. The girl in the boat.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007160", "title": "Video. Interios.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007161", "title": "Video. Ladies who do.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007162", "title": "Video. Last man standing.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007163", "title": "Video. Light up the sky.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007159", "title": "Video. The girl in the boat."}
+next: {"id": "upfiperiod_007161", "title": "Video. Ladies who do."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Interios,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Interios.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video. Interios. <em>Sight and Sound</em>, <em>7</em>(8), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

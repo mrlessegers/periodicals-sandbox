@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Let it be me."
-title_html: "Video - Let it be me."
+title: "Video. Let it be me."
+title_html: "Video. Let it be me."
 permalink: "/articles/upfiperiod_008099.html"
 objectid: "upfiperiod_008099"
 article_identifier: "UPFI-TCC-PER-00120.067"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 67
 issue_total: 105
-nearby: [{"id": "upfiperiod_008096", "title": "Video - House arrest.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008097", "title": "Video - Killing time.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008098", "title": "Video - Kull the conqueror.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008099", "title": "Video - Let it be me.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008100", "title": "Video - Love to kill.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008101", "title": "Video - Rebound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008102", "title": "Video - Retroactive.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008098", "title": "Video - Kull the conqueror."}
-next: {"id": "upfiperiod_008100", "title": "Video - Love to kill."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Let it be me,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Let it be me.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - Let it be me. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
+nearby: [{"id": "upfiperiod_008096", "title": "Video. House arrest.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008097", "title": "Video. Killing time.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008098", "title": "Video. Kull the conqueror.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008099", "title": "Video. Let it be me.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008100", "title": "Video. Love to kill.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008101", "title": "Video. Rebound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008102", "title": "Video. Retroactive.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008098", "title": "Video. Kull the conqueror."}
+next: {"id": "upfiperiod_008100", "title": "Video. Love to kill."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Let it be me,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Let it be me.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. Let it be me. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

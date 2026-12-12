@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A.P.E.X.."
-title_html: "Video - <em>A.P.E.X.</em>."
+title: "Video. A.P.E.X.."
+title_html: "Video. <em>A.P.E.X.</em>."
 permalink: "/articles/upfiperiod_005849.html"
 objectid: "upfiperiod_005849"
 article_identifier: "UPFI-TCC-PER-00100.069"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 69
 issue_total: 94
-nearby: [{"id": "upfiperiod_005846", "title": "Video - <em>With Honors</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005847", "title": "Video - <em>Agatha</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005848", "title": "Video - <em>Anna Christie/Camille</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005849", "title": "Video - <em>A.P.E.X.</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_005850", "title": "Private View - A French affair.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005851", "title": "Video - <em>The Apprenticeship of Duddy Kravitz</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005852", "title": "Video - <em>Atlantic City</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005848", "title": "Video - <em>Anna Christie/Camille</em>."}
-next: {"id": "upfiperiod_005850", "title": "Private View - A French affair."}
-citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video - <em>A.P.E.X.</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 67.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video - <em>A.P.E.X.</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 67.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video - A.P.E.X.. <em>Sight and Sound</em>, <em>5</em>(10), 67."}
+nearby: [{"id": "upfiperiod_005846", "title": "Video. <em>With Honors</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005847", "title": "Video. <em>Agatha</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005848", "title": "Video. <em>Anna Christie/Camille</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005849", "title": "Video. <em>A.P.E.X.</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_005850", "title": "Private View. A French affair.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005851", "title": "Video. <em>The Apprenticeship of Duddy Kravitz</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005852", "title": "Video. <em>Atlantic City</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005848", "title": "Video. <em>Anna Christie/Camille</em>."}
+next: {"id": "upfiperiod_005850", "title": "Private View. A French affair."}
+citations: {"chicago": "Geoffrey Macnab and Tom Tunney, “Video. <em>A.P.E.X.</em>,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 67.", "mla": "Macnab, Geoffrey, and Tom Tunney. “Video. <em>A.P.E.X.</em>.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 67.", "apa": "Macnab, G. & Tunney, T. (1995, Oct). Video. A.P.E.X.. <em>Sight and Sound</em>, <em>5</em>(10), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,8 +26,8 @@ issue_year: "2002"
 link_external: ""
 position: 21
 issue_total: 22
-nearby: [{"id": "upfiperiod_013836", "title": "Nightmare Library - <em>The Book of Shadows</em>.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_013837", "title": "Nightmare Library - <em>The Golems of Gotham</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013838", "title": "Nightmare Library - <em>The Mummy in Fact, Fiction and Film</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013839", "title": "It's Not a Horror Film! Insomnia Reawakens", "pages": "pp. 69-72 (4 p)", "here": true}, {"id": "upfiperiod_013840", "title": "Elvira's Haunted Hills Busts Out", "pages": "pp. 75-78 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013838", "title": "Nightmare Library - <em>The Mummy in Fact, Fiction and Film</em>."}
+nearby: [{"id": "upfiperiod_013836", "title": "Nightmare Library. <em>The Book of Shadows</em>.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_013837", "title": "Nightmare Library. <em>The Golems of Gotham</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013838", "title": "Nightmare Library. <em>The Mummy in Fact, Fiction and Film</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013839", "title": "It's Not a Horror Film! Insomnia Reawakens", "pages": "pp. 69-72 (4 p)", "here": true}, {"id": "upfiperiod_013840", "title": "Elvira's Haunted Hills Busts Out", "pages": "pp. 75-78 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013838", "title": "Nightmare Library. <em>The Mummy in Fact, Fiction and Film</em>."}
 next: {"id": "upfiperiod_013840", "title": "Elvira's Haunted Hills Busts Out"}
 citations: {"chicago": "David Grove, “It's Not a Horror Film! Insomnia Reawakens,” <em>Fangoria</em> no. 212 (May 2002): 69–72.", "mla": "Grove, David. “It's Not a Horror Film! Insomnia Reawakens.” <em>Fangoria</em>, no. 212, May 2002, pp. 69–72.", "apa": "Grove, D. (2002, May). It's Not a Horror Film! Insomnia Reawakens. <em>Fangoria</em>(212), 69–72."}
 location: "Teddy Co Periodical Collection Section"

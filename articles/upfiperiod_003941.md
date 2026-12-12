@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Miditerraneo."
-title_html: "Video - <em>Miditerraneo</em>."
+title: "Video. Miditerraneo."
+title_html: "Video. <em>Miditerraneo</em>."
 permalink: "/articles/upfiperiod_003941.html"
 objectid: "upfiperiod_003941"
 article_identifier: "UPFI-TCC-PER-00083.107"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 107
 issue_total: 143
-nearby: [{"id": "upfiperiod_003938", "title": "Video - <em>The Lawnmower Man: Director's Cut</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003939", "title": "Video - <em>The Little Foxes</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003940", "title": "Video - <em>Man Bites Dog (C'est arrive pres de chez vosu)/Pas de C4 pour Daniel Daniel</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003941", "title": "Video - <em>Miditerraneo</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003942", "title": "Video - <em>Moral Thoughts</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003943", "title": "Video - <em>The Muppet Christmas Carol</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003944", "title": "Video - <em>The Mystery of Edwin Drood</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003940", "title": "Video - <em>Man Bites Dog (C'est arrive pres de chez vosu)/Pas de C4 pour Daniel Daniel</em>."}
-next: {"id": "upfiperiod_003942", "title": "Video - <em>Moral Thoughts</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Miditerraneo</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video - <em>Miditerraneo</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video - Miditerraneo. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
+nearby: [{"id": "upfiperiod_003938", "title": "Video. <em>The Lawnmower Man: Director's Cut</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003939", "title": "Video. <em>The Little Foxes</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003940", "title": "Video. <em>Man Bites Dog (C'est arrive pres de chez vosu)/Pas de C4 pour Daniel Daniel</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003941", "title": "Video. <em>Miditerraneo</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003942", "title": "Video. <em>Moral Thoughts</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003943", "title": "Video. <em>The Muppet Christmas Carol</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003944", "title": "Video. <em>The Mystery of Edwin Drood</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003940", "title": "Video. <em>Man Bites Dog (C'est arrive pres de chez vosu)/Pas de C4 pour Daniel Daniel</em>."}
+next: {"id": "upfiperiod_003942", "title": "Video. <em>Moral Thoughts</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Miditerraneo</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video. <em>Miditerraneo</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video. Miditerraneo. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

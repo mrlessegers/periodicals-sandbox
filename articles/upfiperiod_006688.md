@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Spill."
-title_html: "Video - <em>Spill</em>."
+title: "Video. Spill."
+title_html: "Video. <em>Spill</em>."
 permalink: "/articles/upfiperiod_006688.html"
 objectid: "upfiperiod_006688"
 article_identifier: "UPFI-TCC-PER-00107.060"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 60
 issue_total: 97
-nearby: [{"id": "upfiperiod_006685", "title": "Video - <em>An Occasional Hell</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006686", "title": "Video - <em>Orbit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006687", "title": "Video - <em>Rattled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006688", "title": "Video - <em>Spill</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006689", "title": "Video - <em>The Stendhal Syndrome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006690", "title": "Private View - Looking back...", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006691", "title": "Video - <em>To Sir With Love 2</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006687", "title": "Video - <em>Rattled</em>."}
-next: {"id": "upfiperiod_006689", "title": "Video - <em>The Stendhal Syndrome</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Spill</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Spill</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - Spill. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
+nearby: [{"id": "upfiperiod_006685", "title": "Video. <em>An Occasional Hell</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006686", "title": "Video. <em>Orbit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006687", "title": "Video. <em>Rattled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006688", "title": "Video. <em>Spill</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006689", "title": "Video. <em>The Stendhal Syndrome</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006690", "title": "Private View. Looking back...", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006691", "title": "Video. <em>To Sir With Love 2</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006687", "title": "Video. <em>Rattled</em>."}
+next: {"id": "upfiperiod_006689", "title": "Video. <em>The Stendhal Syndrome</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Spill</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Spill</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. Spill. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

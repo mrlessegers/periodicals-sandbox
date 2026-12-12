@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sci-Fighters."
-title_html: "Video - <em>Sci-Fighters</em>."
+title: "Video. Sci-Fighters."
+title_html: "Video. <em>Sci-Fighters</em>."
 permalink: "/articles/upfiperiod_006828.html"
 objectid: "upfiperiod_006828"
 article_identifier: "UPFI-TCC-PER-00108.102"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 102
 issue_total: 133
-nearby: [{"id": "upfiperiod_006825", "title": "Video - <em>Escape Clause</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006826", "title": "Video - <em>Kazaam</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006827", "title": "Video - <em>Midnight in St. Petersburg</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006828", "title": "Video - <em>Sci-Fighters</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006829", "title": "Video - <em>Silent Trigger</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006830", "title": "Video - <em>Skycraper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006831", "title": "Video - <em>Adventure of Captain Fabian/La taverne de New Orleans</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006827", "title": "Video - <em>Midnight in St. Petersburg</em>."}
-next: {"id": "upfiperiod_006829", "title": "Video - <em>Silent Trigger</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Sci-Fighters</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Sci-Fighters</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video - Sci-Fighters. <em>Sight and Sound</em>, <em>7</em>(5), 60."}
+nearby: [{"id": "upfiperiod_006825", "title": "Video. <em>Escape Clause</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006826", "title": "Video. <em>Kazaam</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006827", "title": "Video. <em>Midnight in St. Petersburg</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006828", "title": "Video. <em>Sci-Fighters</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006829", "title": "Video. <em>Silent Trigger</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006830", "title": "Video. <em>Skycraper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006831", "title": "Video. <em>Adventure of Captain Fabian/La taverne de New Orleans</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006827", "title": "Video. <em>Midnight in St. Petersburg</em>."}
+next: {"id": "upfiperiod_006829", "title": "Video. <em>Silent Trigger</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Sci-Fighters</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Sci-Fighters</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, May). Video. Sci-Fighters. <em>Sight and Sound</em>, <em>7</em>(5), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

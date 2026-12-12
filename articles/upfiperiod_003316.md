@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Small-screen memories - Black and White in Colour: Black People in British Television Since 1936."
-title_html: "Books - Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>."
+title: "Books. Small-screen memories - Black and White in Colour: Black People in British Television Since 1936."
+title_html: "Books. Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>."
 permalink: "/articles/upfiperiod_003316.html"
 objectid: "upfiperiod_003316"
 article_identifier: "UPFI-TCC-PER-00079.020"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 20
 issue_total: 151
-nearby: [{"id": "upfiperiod_003313", "title": "Books - News from the frontline - <em>War and television</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_003314", "title": "Books - The life of the poet - <em>Jean Cocteau: The Art of Cinema</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003315", "title": "Books - The feminine and the phallus - <em>Male Subjectivity at the Margins</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003316", "title": "Books - Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_003317", "title": "Books - Preserved for posterity - <em>Leading Ladies</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003318", "title": "Books - <em>Doing Rude Things: The History of the British Sex Film 1957-1981.</em>", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003319", "title": "Books - <em>Children in the Movies</em>.", "pages": "p. 41 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003315", "title": "Books - The feminine and the phallus - <em>Male Subjectivity at the Margins</em>."}
-next: {"id": "upfiperiod_003317", "title": "Books - Preserved for posterity - <em>Leading Ladies</em>."}
-citations: {"chicago": "Julian Henriques, “Books - Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 40–41.", "mla": "Henriques, Julian. “Books - Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, pp. 40–41.", "apa": "Henriques, J. (1992, Oct). Books - Small-screen memories - Black and White in Colour: Black People in British Television Since 1936. <em>Sight and Sound</em>, <em>2</em>(6), 40–41."}
+nearby: [{"id": "upfiperiod_003313", "title": "Books. News from the frontline - <em>War and television</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_003314", "title": "Books. The life of the poet - <em>Jean Cocteau: The Art of Cinema</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003315", "title": "Books. The feminine and the phallus - <em>Male Subjectivity at the Margins</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003316", "title": "Books. Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_003317", "title": "Books. Preserved for posterity - <em>Leading Ladies</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003318", "title": "Books. <em>Doing Rude Things: The History of the British Sex Film 1957-1981.</em>", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003319", "title": "Books. <em>Children in the Movies</em>.", "pages": "p. 41 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003315", "title": "Books. The feminine and the phallus - <em>Male Subjectivity at the Margins</em>."}
+next: {"id": "upfiperiod_003317", "title": "Books. Preserved for posterity - <em>Leading Ladies</em>."}
+citations: {"chicago": "Julian Henriques, “Books. Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 40–41.", "mla": "Henriques, Julian. “Books. Small-screen memories - <em>Black and White in Colour: Black People in British Television Since 1936</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, pp. 40–41.", "apa": "Henriques, J. (1992, Oct). Books. Small-screen memories - Black and White in Colour: Black People in British Television Since 1936. <em>Sight and Sound</em>, <em>2</em>(6), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

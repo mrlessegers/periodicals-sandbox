@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Territorial waters."
-title_html: "Editorial - Territorial waters."
+title: "Editorial. Territorial waters."
+title_html: "Editorial. Territorial waters."
 permalink: "/articles/upfiperiod_006962.html"
 objectid: "upfiperiod_006962"
 article_identifier: "UPFI-TCC-PER-00110.001"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 90
-nearby: [{"id": "upfiperiod_006962", "title": "Editorial - Territorial waters.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_006963", "title": "The business - Clint's Georgia crawl... 'American psycho'... Nic Cage's millions...", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006964", "title": "Cannes notes - keeping cool.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006965", "title": "12 distinct species of maniacal laughter.", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_006962", "title": "Editorial. Territorial waters.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_006963", "title": "The business. Clint's Georgia crawl... 'American psycho'... Nic Cage's millions...", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006964", "title": "Cannes notes - keeping cool.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006965", "title": "12 distinct species of maniacal laughter.", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_006963", "title": "The business - Clint's Georgia crawl... 'American psycho'... Nic Cage's millions..."}
-citations: {"chicago": "Nick James, “Editorial - Territorial waters,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 3.", "mla": "James, Nick. “Editorial - Territorial waters.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 3.", "apa": "James, N. (1997, July). Editorial - Territorial waters. <em>Sight and Sound</em>, <em>7</em>(7), 3."}
+next: {"id": "upfiperiod_006963", "title": "The business. Clint's Georgia crawl... 'American psycho'... Nic Cage's millions..."}
+citations: {"chicago": "Nick James, “Editorial. Territorial waters,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 3.", "mla": "James, Nick. “Editorial. Territorial waters.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 3.", "apa": "James, N. (1997, July). Editorial. Territorial waters. <em>Sight and Sound</em>, <em>7</em>(7), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

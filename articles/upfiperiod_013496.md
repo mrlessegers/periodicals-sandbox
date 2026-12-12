@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Wasp Woman (NEW HORIZONS)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Wasp Woman</em> (NEW HORIZONS)."
+title: "The Video Eye of Dr. Cyclops. The Wasp Woman (NEW HORIZONS)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Wasp Woman</em> (NEW HORIZONS)."
 permalink: "/articles/upfiperiod_013496.html"
 objectid: "upfiperiod_013496"
 article_identifier: "UPFI-TCC-PER-00260.008"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 8
 issue_total: 23
-nearby: [{"id": "upfiperiod_013493", "title": "The Video Eye of Dr. Cyclops - <em>Sometimes They Come Back...Again</em> (VIDMARK).", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_013494", "title": "The Video Eye of Dr. Cyclops - <em>Funnyman</em> (ARROW).", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_013495", "title": "The Video Eye of Dr. Cyclops - <em>Carnosaur 3: Primal Species</em> (NEW HORIZONS).", "pages": "p. 27 (1 p)", "here": false}, {"id": "upfiperiod_013496", "title": "The Video Eye of Dr. Cyclops - <em>The Wasp Woman</em> (NEW HORIZONS).", "pages": "p. 27 (1 p)", "here": true}, {"id": "upfiperiod_013497", "title": "The Life Blood of Hemoglobin", "pages": "pp. 28-32 (5 p)", "here": false}, {"id": "upfiperiod_013498", "title": "Review: Lost Highway", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013499", "title": "Anaconda: This Mortal Coil", "pages": "pp. 36-39 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013495", "title": "The Video Eye of Dr. Cyclops - <em>Carnosaur 3: Primal Species</em> (NEW HORIZONS)."}
+nearby: [{"id": "upfiperiod_013493", "title": "The Video Eye of Dr. Cyclops. <em>Sometimes They Come Back...Again</em> (VIDMARK).", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_013494", "title": "The Video Eye of Dr. Cyclops. <em>Funnyman</em> (ARROW).", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_013495", "title": "The Video Eye of Dr. Cyclops. <em>Carnosaur 3: Primal Species</em> (NEW HORIZONS).", "pages": "p. 27 (1 p)", "here": false}, {"id": "upfiperiod_013496", "title": "The Video Eye of Dr. Cyclops. <em>The Wasp Woman</em> (NEW HORIZONS).", "pages": "p. 27 (1 p)", "here": true}, {"id": "upfiperiod_013497", "title": "The Life Blood of Hemoglobin", "pages": "pp. 28-32 (5 p)", "here": false}, {"id": "upfiperiod_013498", "title": "Review: Lost Highway", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013499", "title": "Anaconda: This Mortal Coil", "pages": "pp. 36-39 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013495", "title": "The Video Eye of Dr. Cyclops. <em>Carnosaur 3: Primal Species</em> (NEW HORIZONS)."}
 next: {"id": "upfiperiod_013497", "title": "The Life Blood of Hemoglobin"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Wasp Woman</em> (NEW HORIZONS),” <em>Fangoria</em> no. 161 (Apr 1997): 27.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Wasp Woman</em> (NEW HORIZONS).” <em>Fangoria</em>, no. 161, Apr 1997, p. 27.", "apa": "(1997, Apr). The Video Eye of Dr. Cyclops - The Wasp Woman (NEW HORIZONS). <em>Fangoria</em>(161), 27."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Wasp Woman</em> (NEW HORIZONS),” <em>Fangoria</em> no. 161 (Apr 1997): 27.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Wasp Woman</em> (NEW HORIZONS).” <em>Fangoria</em>, no. 161, Apr 1997, p. 27.", "apa": "(1997, Apr). The Video Eye of Dr. Cyclops. The Wasp Woman (NEW HORIZONS). <em>Fangoria</em>(161), 27."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,7 +26,7 @@ issue_year: "2002"
 link_external: ""
 position: 1
 issue_total: 22
-nearby: [{"id": "upfiperiod_013819", "title": "The Jason X Files", "pages": "pp. 16-20, 81 (6 p)", "here": true}, {"id": "upfiperiod_013820", "title": "Crystal Lake Memories", "pages": "pp. 22-27, 82 (7 p)", "here": false}, {"id": "upfiperiod_013821", "title": "The Video Eye of Dr. Cyclops - <em>Heart</em> (SPARTAN).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013822", "title": "The Video Eye of Dr. Cyclops - <em>Arachnid</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013819", "title": "The Jason X Files", "pages": "pp. 16-20, 81 (6 p)", "here": true}, {"id": "upfiperiod_013820", "title": "Crystal Lake Memories", "pages": "pp. 22-27, 82 (7 p)", "here": false}, {"id": "upfiperiod_013821", "title": "The Video Eye of Dr. Cyclops. <em>Heart</em> (SPARTAN).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013822", "title": "The Video Eye of Dr. Cyclops. <em>Arachnid</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013820", "title": "Crystal Lake Memories"}
 citations: {"chicago": "Michael Rowe, “The Jason X Files,” <em>Fangoria</em> no. 212 (May 2002): 16–20, 81.", "mla": "Rowe, Michael. “The Jason X Files.” <em>Fangoria</em>, no. 212, May 2002, pp. 16–20, 81.", "apa": "Rowe, M. (2002, May). The Jason X Files. <em>Fangoria</em>(212), 16–20, 81."}

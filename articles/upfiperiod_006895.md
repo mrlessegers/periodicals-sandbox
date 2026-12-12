@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The spitfire grill."
-title_html: "Reviews - The spitfire grill."
+title: "Reviews. The spitfire grill."
+title_html: "Reviews. The spitfire grill."
 permalink: "/articles/upfiperiod_006895.html"
 objectid: "upfiperiod_006895"
 article_identifier: "UPFI-TCC-PER-00109.035"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 35
 issue_total: 100
-nearby: [{"id": "upfiperiod_006892", "title": "Reviews - The relic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006893", "title": "Reviews - See how they fall/ regarde les hommes tomber.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006894", "title": "Reviews - Space truckers.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_006895", "title": "Reviews - The spitfire grill.", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_006896", "title": "Reviews - The square circle/ daayraa.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_006897", "title": "Reviews - Trigger happy.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006898", "title": "Video - The bitter tears of Petra von Kant/ die bitteren tranen der Petra von Kant.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006894", "title": "Reviews - Space truckers."}
-next: {"id": "upfiperiod_006896", "title": "Reviews - The square circle/ daayraa."}
-citations: {"chicago": "Claire Monk, “Reviews - The spitfire grill,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 63–64.", "mla": "Monk, Claire. “Reviews - The spitfire grill.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 63–64.", "apa": "Monk, C. (1997, June). Reviews - The spitfire grill. <em>Sight and Sound</em>, <em>7</em>(6), 63–64."}
+nearby: [{"id": "upfiperiod_006892", "title": "Reviews. The relic.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006893", "title": "Reviews. See how they fall/ regarde les hommes tomber.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006894", "title": "Reviews. Space truckers.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_006895", "title": "Reviews. The spitfire grill.", "pages": "pp. 63-64 (2 p)", "here": true}, {"id": "upfiperiod_006896", "title": "Reviews. The square circle/ daayraa.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_006897", "title": "Reviews. Trigger happy.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_006898", "title": "Video. The bitter tears of Petra von Kant/ die bitteren tranen der Petra von Kant.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006894", "title": "Reviews. Space truckers."}
+next: {"id": "upfiperiod_006896", "title": "Reviews. The square circle/ daayraa."}
+citations: {"chicago": "Claire Monk, “Reviews. The spitfire grill,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 63–64.", "mla": "Monk, Claire. “Reviews. The spitfire grill.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, pp. 63–64.", "apa": "Monk, C. (1997, June). Reviews. The spitfire grill. <em>Sight and Sound</em>, <em>7</em>(6), 63–64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

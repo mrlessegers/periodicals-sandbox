@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Twister."
-title_html: "Video - <em>Twister</em>."
+title: "Video. Twister."
+title_html: "Video. <em>Twister</em>."
 permalink: "/articles/upfiperiod_006679.html"
 objectid: "upfiperiod_006679"
 article_identifier: "UPFI-TCC-PER-00107.051"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 51
 issue_total: 97
-nearby: [{"id": "upfiperiod_006676", "title": "Video - <em>Eraser</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006677", "title": "Video - <em>Jane Eyre</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006678", "title": "Video - <em>Stealing Beauty/Io ballo da sola/Beaute volee</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006679", "title": "Video - <em>Twister</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006680", "title": "Video - <em>The Arrival</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006681", "title": "Video - <em>Evil Has a Face</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006682", "title": "Video - <em>A Family Thing</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006678", "title": "Video - <em>Stealing Beauty/Io ballo da sola/Beaute volee</em>."}
-next: {"id": "upfiperiod_006680", "title": "Video - <em>The Arrival</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Twister</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Twister</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - Twister. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
+nearby: [{"id": "upfiperiod_006676", "title": "Video. <em>Eraser</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006677", "title": "Video. <em>Jane Eyre</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006678", "title": "Video. <em>Stealing Beauty/Io ballo da sola/Beaute volee</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006679", "title": "Video. <em>Twister</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006680", "title": "Video. <em>The Arrival</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006681", "title": "Video. <em>Evil Has a Face</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006682", "title": "Video. <em>A Family Thing</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006678", "title": "Video. <em>Stealing Beauty/Io ballo da sola/Beaute volee</em>."}
+next: {"id": "upfiperiod_006680", "title": "Video. <em>The Arrival</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Twister</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Twister</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. Twister. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

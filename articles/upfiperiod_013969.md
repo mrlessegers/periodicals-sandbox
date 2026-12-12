@@ -26,8 +26,8 @@ issue_year: "2003"
 link_external: ""
 position: 22
 issue_total: 23
-nearby: [{"id": "upfiperiod_013966", "title": "Nightmare Library - <em>City of Masks</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_013967", "title": "Nightmare Library - <em>The Forgotten</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013968", "title": "Nightmare Library - <em>Eaten Alive! Italian Cannibal and Zombie Movies</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013969", "title": "Legend of the Phantom Rider: Galloping Gore", "pages": "pp. 66-70 (5 p)", "here": true}, {"id": "upfiperiod_013970", "title": "To Be a Dragon Fighter", "pages": "pp. 72-74, 80 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013968", "title": "Nightmare Library - <em>Eaten Alive! Italian Cannibal and Zombie Movies</em>."}
+nearby: [{"id": "upfiperiod_013966", "title": "Nightmare Library. <em>City of Masks</em>.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_013967", "title": "Nightmare Library. <em>The Forgotten</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013968", "title": "Nightmare Library. <em>Eaten Alive! Italian Cannibal and Zombie Movies</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013969", "title": "Legend of the Phantom Rider: Galloping Gore", "pages": "pp. 66-70 (5 p)", "here": true}, {"id": "upfiperiod_013970", "title": "To Be a Dragon Fighter", "pages": "pp. 72-74, 80 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013968", "title": "Nightmare Library. <em>Eaten Alive! Italian Cannibal and Zombie Movies</em>."}
 next: {"id": "upfiperiod_013970", "title": "To Be a Dragon Fighter"}
 citations: {"chicago": "Craig W. Chrissinger, “Legend of the Phantom Rider: Galloping Gore,” <em>Fangoria</em> no. 220 (Mar 2003): 66–70.", "mla": "Chrissinger, Craig W.. “Legend of the Phantom Rider: Galloping Gore.” <em>Fangoria</em>, no. 220, Mar 2003, pp. 66–70.", "apa": "Chrissinger, C. W. (2003, Mar). Legend of the Phantom Rider: Galloping Gore. <em>Fangoria</em>(220), 66–70."}
 location: "Teddy Co Periodical Collection Section"

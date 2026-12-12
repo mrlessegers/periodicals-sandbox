@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Toolbox murders."
-title_html: "Reviews - Toolbox murders."
+title: "Reviews. Toolbox murders."
+title_html: "Reviews. Toolbox murders."
 permalink: "/articles/upfiperiod_008636.html"
 objectid: "upfiperiod_008636"
 article_identifier: "UPFI-TCC-PER-00125.088"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 88
 issue_total: 91
-nearby: [{"id": "upfiperiod_008633", "title": "Reviews - Romper stomper.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008634", "title": "Reviews - The sixth happiness.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008635", "title": "Reviews - Sullivan's travels.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008636", "title": "Reviews - Toolbox murders.", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_008637", "title": "Reviews - Total recall.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008638", "title": "Reviews - Triple agent.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008639", "title": "Reviews - Tristana.", "pages": "p. 87 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008635", "title": "Reviews - Sullivan's travels."}
-next: {"id": "upfiperiod_008637", "title": "Reviews - Total recall."}
-citations: {"chicago": "Matthew Leyland, “Reviews - Toolbox murders,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 87.", "mla": "Leyland, Matthew. “Reviews - Toolbox murders.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 87.", "apa": "Leyland, M. (2005, June). Reviews - Toolbox murders. <em>Sight and Sound</em>, <em>15</em>(6), 87."}
+nearby: [{"id": "upfiperiod_008633", "title": "Reviews. Romper stomper.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008634", "title": "Reviews. The sixth happiness.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008635", "title": "Reviews. Sullivan's travels.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008636", "title": "Reviews. Toolbox murders.", "pages": "p. 87 (1 p)", "here": true}, {"id": "upfiperiod_008637", "title": "Reviews. Total recall.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008638", "title": "Reviews. Triple agent.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008639", "title": "Reviews. Tristana.", "pages": "p. 87 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008635", "title": "Reviews. Sullivan's travels."}
+next: {"id": "upfiperiod_008637", "title": "Reviews. Total recall."}
+citations: {"chicago": "Matthew Leyland, “Reviews. Toolbox murders,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 87.", "mla": "Leyland, Matthew. “Reviews. Toolbox murders.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 87.", "apa": "Leyland, M. (2005, June). Reviews. Toolbox murders. <em>Sight and Sound</em>, <em>15</em>(6), 87."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

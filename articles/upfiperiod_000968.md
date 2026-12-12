@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema - No Escape in the City of Angels."
-title_html: "Cinema - No Escape in the City of Angels."
+title: "Cinema. No Escape in the City of Angels."
+title_html: "Cinema. No Escape in the City of Angels."
 permalink: "/articles/upfiperiod_000968.html"
 objectid: "upfiperiod_000968"
 article_identifier: "UPFI-TCC-PER-00022.033"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 33
 issue_total: 49
-nearby: [{"id": "upfiperiod_000965", "title": "<em>Bogus</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000966", "title": "<em>Chain Reaction</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000967", "title": "<em>Jack</em>.", "pages": "pp. 49-55 (2 p)", "here": false}, {"id": "upfiperiod_000968", "title": "Cinema - No Escape in the City of Angels.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000969", "title": "<em>Laserblast - John Carpender on Disc</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_000970", "title": "<em>Escape from L.A.</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000971", "title": "<em>Multiplicity</em>.", "pages": "p. 53 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000965", "title": "<em>Bogus</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000966", "title": "<em>Chain Reaction</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000967", "title": "<em>Jack</em>.", "pages": "pp. 49-55 (2 p)", "here": false}, {"id": "upfiperiod_000968", "title": "Cinema. No Escape in the City of Angels.", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000969", "title": "<em>Laserblast. John Carpender on Disc</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_000970", "title": "<em>Escape from L.A.</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000971", "title": "<em>Multiplicity</em>.", "pages": "p. 53 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000967", "title": "<em>Jack</em>."}
-next: {"id": "upfiperiod_000969", "title": "<em>Laserblast - John Carpender on Disc</em>."}
-citations: {"chicago": "Steve Biodrowski, “Cinema - No Escape in the City of Angels,” <em>Cinefantastique</em> 28, no. 6 (Dec 1996): 50.", "mla": "Biodrowski, Steve. “Cinema - No Escape in the City of Angels.” <em>Cinefantastique</em>, vol. 28, no. 6, Dec 1996, p. 50.", "apa": "Biodrowski, S. (1996, Dec). Cinema - No Escape in the City of Angels. <em>Cinefantastique</em>, <em>28</em>(6), 50."}
+next: {"id": "upfiperiod_000969", "title": "<em>Laserblast. John Carpender on Disc</em>."}
+citations: {"chicago": "Steve Biodrowski, “Cinema. No Escape in the City of Angels,” <em>Cinefantastique</em> 28, no. 6 (Dec 1996): 50.", "mla": "Biodrowski, Steve. “Cinema. No Escape in the City of Angels.” <em>Cinefantastique</em>, vol. 28, no. 6, Dec 1996, p. 50.", "apa": "Biodrowski, S. (1996, Dec). Cinema. No Escape in the City of Angels. <em>Cinefantastique</em>, <em>28</em>(6), 50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home Video - The Devil's Backbone."
-title_html: "Home Video - The Devil's Backbone."
+title: "Home Video. The Devil's Backbone."
+title_html: "Home Video. The Devil's Backbone."
 permalink: "/articles/upfiperiod_002742.html"
 objectid: "upfiperiod_002742"
 article_identifier: "UPFI-TCC-PER-00070.019"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 19
 issue_total: 36
-nearby: [{"id": "upfiperiod_002739", "title": "Home Video - I Married a Witch / The Beauty of the Devil.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002740", "title": "Home Video - Far From Vietnam.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002741", "title": "Home Video - General Della Rovere.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002742", "title": "Home Video - The Devil's Backbone.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_002743", "title": "Home Video - La notte.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002744", "title": "Staff Recommendations - Autum Sonata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002745", "title": "Staff Recommendations - The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002741", "title": "Home Video - General Della Rovere."}
-next: {"id": "upfiperiod_002743", "title": "Home Video - La notte."}
-citations: {"chicago": "David Archibald, “Home Video - The Devil's Backbone,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 55–56.", "mla": "Archibald, David. “Home Video - The Devil's Backbone.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 55–56.", "apa": "Archibald, D. (2014, Spring). Home Video - The Devil's Backbone. <em>Cineaste</em>, <em>39</em>(2), 55–56."}
+nearby: [{"id": "upfiperiod_002739", "title": "Home Video. I Married a Witch / The Beauty of the Devil.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002740", "title": "Home Video. Far From Vietnam.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002741", "title": "Home Video. General Della Rovere.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002742", "title": "Home Video. The Devil's Backbone.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_002743", "title": "Home Video. La notte.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_002744", "title": "Staff Recommendations. Autum Sonata.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_002745", "title": "Staff Recommendations. The Big Gundown.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002741", "title": "Home Video. General Della Rovere."}
+next: {"id": "upfiperiod_002743", "title": "Home Video. La notte."}
+citations: {"chicago": "David Archibald, “Home Video. The Devil's Backbone,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 55–56.", "mla": "Archibald, David. “Home Video. The Devil's Backbone.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 55–56.", "apa": "Archibald, D. (2014, Spring). Home Video. The Devil's Backbone. <em>Cineaste</em>, <em>39</em>(2), 55–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

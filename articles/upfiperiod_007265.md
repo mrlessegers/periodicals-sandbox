@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The wedding party."
-title_html: "Video - The wedding party."
+title: "Video. The wedding party."
+title_html: "Video. The wedding party."
 permalink: "/articles/upfiperiod_007265.html"
 objectid: "upfiperiod_007265"
 article_identifier: "UPFI-TCC-PER-00112.087"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 87
 issue_total: 90
-nearby: [{"id": "upfiperiod_007262", "title": "Video - Tall in the saddle.", "pages": "", "here": false}, {"id": "upfiperiod_007263", "title": "Video - The truth about cats & dogs.", "pages": "", "here": false}, {"id": "upfiperiod_007264", "title": "Video - Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}, {"id": "upfiperiod_007265", "title": "Video - The wedding party.", "pages": "", "here": true}, {"id": "upfiperiod_007266", "title": "Video - In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}, {"id": "upfiperiod_007267", "title": "Video - Robotrix.", "pages": "", "here": false}, {"id": "upfiperiod_007268", "title": "Video - Sex and zen.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007264", "title": "Video - Wheel of fortune/a man betrayed/ citadel of crime."}
-next: {"id": "upfiperiod_007266", "title": "Video - In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The wedding party,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The wedding party.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - The wedding party. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007262", "title": "Video. Tall in the saddle.", "pages": "", "here": false}, {"id": "upfiperiod_007263", "title": "Video. The truth about cats & dogs.", "pages": "", "here": false}, {"id": "upfiperiod_007264", "title": "Video. Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}, {"id": "upfiperiod_007265", "title": "Video. The wedding party.", "pages": "", "here": true}, {"id": "upfiperiod_007266", "title": "Video. In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}, {"id": "upfiperiod_007267", "title": "Video. Robotrix.", "pages": "", "here": false}, {"id": "upfiperiod_007268", "title": "Video. Sex and zen.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007264", "title": "Video. Wheel of fortune/a man betrayed/ citadel of crime."}
+next: {"id": "upfiperiod_007266", "title": "Video. In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The wedding party,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The wedding party.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. The wedding party. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - The world at war."
-title_html: "Festivals - The world at war."
+title: "Festivals. The world at war."
+title_html: "Festivals. The world at war."
 permalink: "/articles/upfiperiod_008948.html"
 objectid: "upfiperiod_008948"
 article_identifier: "UPFI-TCC-PER-00129.016"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 16
 issue_total: 95
-nearby: [{"id": "upfiperiod_008945", "title": "Rushes - Art imitating life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008946", "title": "The industry - The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry - The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals - The world at war.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_008949", "title": "Cinema of punk - The filth and the fury.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_008950", "title": "Cinema of punk - Gangs of New York.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_008951", "title": "Cinema of punk - Thurston Moore's Top 10 punk rock films.", "pages": "p. 25 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008947", "title": "The industry - The numbers: Polish films."}
-next: {"id": "upfiperiod_008949", "title": "Cinema of punk - The filth and the fury."}
-citations: {"chicago": "Nick Bradshaw, “Festivals - The world at war,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 18.", "mla": "Bradshaw, Nick. “Festivals - The world at war.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 18.", "apa": "Bradshaw, N. (2016, Aug). Festivals - The world at war. <em>Sight and Sound</em>, <em>26</em>(8), 18."}
+nearby: [{"id": "upfiperiod_008945", "title": "Rushes. Art imitating life.", "pages": "p. 15 (1 p)", "here": false}, {"id": "upfiperiod_008946", "title": "The industry. The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry. The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals. The world at war.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_008949", "title": "Cinema of punk. The filth and the fury.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_008950", "title": "Cinema of punk. Gangs of New York.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_008951", "title": "Cinema of punk. Thurston Moore's Top 10 punk rock films.", "pages": "p. 25 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008947", "title": "The industry. The numbers: Polish films."}
+next: {"id": "upfiperiod_008949", "title": "Cinema of punk. The filth and the fury."}
+citations: {"chicago": "Nick Bradshaw, “Festivals. The world at war,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 18.", "mla": "Bradshaw, Nick. “Festivals. The world at war.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 18.", "apa": "Bradshaw, N. (2016, Aug). Festivals. The world at war. <em>Sight and Sound</em>, <em>26</em>(8), 18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

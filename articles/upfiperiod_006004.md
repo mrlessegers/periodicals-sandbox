@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Deadly Nightshade."
-title_html: "Video - <em>Deadly Nightshade</em>."
+title: "Video. Deadly Nightshade."
+title_html: "Video. <em>Deadly Nightshade</em>."
 permalink: "/articles/upfiperiod_006004.html"
 objectid: "upfiperiod_006004"
 article_identifier: "UPFI-TCC-PER-00101.129"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 129
 issue_total: 157
-nearby: [{"id": "upfiperiod_006001", "title": "Video - <em>Once Were Warriors</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006002", "title": "Video - <em>Pret-a-Porter (Ready to Wear)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006003", "title": "Video - <em>Before the Nigth</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006004", "title": "Video - <em>Deadly Nightshade</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006005", "title": "Private View - Blonde ambition.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006006", "title": "Video - <em>Lilly in Winter</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006007", "title": "Video - <em>Love Affair</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006003", "title": "Video - <em>Before the Nigth</em>."}
-next: {"id": "upfiperiod_006005", "title": "Private View - Blonde ambition."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Deadly Nightshade</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Deadly Nightshade</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video - Deadly Nightshade. <em>Sight and Sound</em>, <em>5</em>(11), 59."}
+nearby: [{"id": "upfiperiod_006001", "title": "Video. <em>Once Were Warriors</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006002", "title": "Video. <em>Pret-a-Porter (Ready to Wear)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006003", "title": "Video. <em>Before the Nigth</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006004", "title": "Video. <em>Deadly Nightshade</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006005", "title": "Private View. Blonde ambition.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006006", "title": "Video. <em>Lilly in Winter</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006007", "title": "Video. <em>Love Affair</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006003", "title": "Video. <em>Before the Nigth</em>."}
+next: {"id": "upfiperiod_006005", "title": "Private View. Blonde ambition."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Deadly Nightshade</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Deadly Nightshade</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Nov). Video. Deadly Nightshade. <em>Sight and Sound</em>, <em>5</em>(11), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

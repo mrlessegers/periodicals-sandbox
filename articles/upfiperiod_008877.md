@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Bang gang (a modern love story)."
-title_html: "Reviews - Bang gang (a modern love story)."
+title: "Reviews. Bang gang (a modern love story)."
+title_html: "Reviews. Bang gang (a modern love story)."
 permalink: "/articles/upfiperiod_008877.html"
 objectid: "upfiperiod_008877"
 article_identifier: "UPFI-TCC-PER-00128.037"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 37
 issue_total: 91
-nearby: [{"id": "upfiperiod_008874", "title": "Reviews - Alice through the looking glass.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008875", "title": "Reviews - Angry birds.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008876", "title": "Reviews - Bad neighbours.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008877", "title": "Reviews - Bang gang (a modern love story).", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_008878", "title": "Reviews - Barbershop a fresh cut.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008879", "title": "Reviews - Baskin.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008880", "title": "Reviews - Blood orange.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008876", "title": "Reviews - Bad neighbours."}
-next: {"id": "upfiperiod_008878", "title": "Reviews - Barbershop a fresh cut."}
-citations: {"chicago": "Matthew Taylor, “Reviews - Bang gang (a modern love story),” <em>Sight and Sound</em> 26, no. 7 (July 2016): 68–69.", "mla": "Taylor, Matthew. “Reviews - Bang gang (a modern love story).” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 68–69.", "apa": "Taylor, M. (2016, July). Reviews - Bang gang (a modern love story). <em>Sight and Sound</em>, <em>26</em>(7), 68–69."}
+nearby: [{"id": "upfiperiod_008874", "title": "Reviews. Alice through the looking glass.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008875", "title": "Reviews. Angry birds.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008876", "title": "Reviews. Bad neighbours.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008877", "title": "Reviews. Bang gang (a modern love story).", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_008878", "title": "Reviews. Barbershop a fresh cut.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008879", "title": "Reviews. Baskin.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008880", "title": "Reviews. Blood orange.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008876", "title": "Reviews. Bad neighbours."}
+next: {"id": "upfiperiod_008878", "title": "Reviews. Barbershop a fresh cut."}
+citations: {"chicago": "Matthew Taylor, “Reviews. Bang gang (a modern love story),” <em>Sight and Sound</em> 26, no. 7 (July 2016): 68–69.", "mla": "Taylor, Matthew. “Reviews. Bang gang (a modern love story).” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 68–69.", "apa": "Taylor, M. (2016, July). Reviews. Bang gang (a modern love story). <em>Sight and Sound</em>, <em>26</em>(7), 68–69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

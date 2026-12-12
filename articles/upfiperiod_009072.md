@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The innocents."
-title_html: "Reviews - The innocents."
+title: "Reviews. The innocents."
+title_html: "Reviews. The innocents."
 permalink: "/articles/upfiperiod_009072.html"
 objectid: "upfiperiod_009072"
 article_identifier: "UPFI-TCC-PER-00130.044"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 44
 issue_total: 89
-nearby: [{"id": "upfiperiod_009069", "title": "Reviews - A hundred streets.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009070", "title": "Reviews - Indignation.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_009071", "title": "Reviews - Inferno.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009072", "title": "Reviews - The innocents.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009073", "title": "Reviews - Into the inferno.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009074", "title": "Reviews - I, Olga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009075", "title": "Reviews - Jack Reacher never go back.", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009071", "title": "Reviews - Inferno."}
-next: {"id": "upfiperiod_009073", "title": "Reviews - Into the inferno."}
-citations: {"chicago": "Catherine Wheatley, “Reviews - The innocents,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 77.", "mla": "Wheatley, Catherine. “Reviews - The innocents.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 77.", "apa": "Wheatley, C. (2016, Dec). Reviews - The innocents. <em>Sight and Sound</em>, <em>26</em>(12), 77."}
+nearby: [{"id": "upfiperiod_009069", "title": "Reviews. A hundred streets.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009070", "title": "Reviews. Indignation.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_009071", "title": "Reviews. Inferno.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009072", "title": "Reviews. The innocents.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009073", "title": "Reviews. Into the inferno.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009074", "title": "Reviews. I, Olga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009075", "title": "Reviews. Jack Reacher never go back.", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009071", "title": "Reviews. Inferno."}
+next: {"id": "upfiperiod_009073", "title": "Reviews. Into the inferno."}
+citations: {"chicago": "Catherine Wheatley, “Reviews. The innocents,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 77.", "mla": "Wheatley, Catherine. “Reviews. The innocents.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 77.", "apa": "Wheatley, C. (2016, Dec). Reviews. The innocents. <em>Sight and Sound</em>, <em>26</em>(12), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

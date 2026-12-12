@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Baby Snatcher."
-title_html: "Video - <em>Baby Snatcher</em>."
+title: "Video. Baby Snatcher."
+title_html: "Video. <em>Baby Snatcher</em>."
 permalink: "/articles/upfiperiod_003366.html"
 objectid: "upfiperiod_003366"
 article_identifier: "UPFI-TCC-PER-00079.070"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 70
 issue_total: 151
-nearby: [{"id": "upfiperiod_003363", "title": "Video - <em>The Man in the Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003364", "title": "Video - <em>My Own Private Idaho</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003365", "title": "Video - <em>The Prince of Tides</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003366", "title": "Video - <em>Baby Snatcher</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003367", "title": "Video - <em>Bikini Island</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003368", "title": "Video - <em>Caged Woman</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003369", "title": "Video - <em>Chopper Chick in Zombie Town</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003365", "title": "Video - <em>The Prince of Tides</em>."}
-next: {"id": "upfiperiod_003367", "title": "Video - <em>Bikini Island</em>."}
-citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video - <em>Baby Snatcher</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video - <em>Baby Snatcher</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video - Baby Snatcher. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
+nearby: [{"id": "upfiperiod_003363", "title": "Video. <em>The Man in the Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003364", "title": "Video. <em>My Own Private Idaho</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003365", "title": "Video. <em>The Prince of Tides</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003366", "title": "Video. <em>Baby Snatcher</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003367", "title": "Video. <em>Bikini Island</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003368", "title": "Video. <em>Caged Woman</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003369", "title": "Video. <em>Chopper Chick in Zombie Town</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003365", "title": "Video. <em>The Prince of Tides</em>."}
+next: {"id": "upfiperiod_003367", "title": "Video. <em>Bikini Island</em>."}
+citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video. <em>Baby Snatcher</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video. <em>Baby Snatcher</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video. Baby Snatcher. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

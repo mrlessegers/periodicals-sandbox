@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Air Force."
-title_html: "The Bookshelf - <em>Air Force</em>."
+title: "The Bookshelf. Air Force."
+title_html: "The Bookshelf. <em>Air Force</em>."
 permalink: "/articles/upfiperiod_014256.html"
 objectid: "upfiperiod_014256"
 article_identifier: "UPFI-TCC-PER-00295.005"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 5
 issue_total: 31
-nearby: [{"id": "upfiperiod_014253", "title": "The Bookshelf - <em>Zanuck</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014254", "title": "The Bookshelf - <em>The Movies Go to College</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014255", "title": "The Bookshelf - <em>White Heat</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014256", "title": "The Bookshelf - <em>Air Force</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014257", "title": "The Bookshelf - <em>Costa-Gavras</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014258", "title": "The Bookshelf - <em>Francis Ford Coppola</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014259", "title": "The Bookshelf - <em>William Wyler</em>.", "pages": "p. 20 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014255", "title": "The Bookshelf - <em>White Heat</em>."}
-next: {"id": "upfiperiod_014257", "title": "The Bookshelf - <em>Costa-Gavras</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Air Force</em>,” <em>American Cinematographer</em> 65, no. 9 (Oct 1984): 20.", "mla": "George, George L.. “The Bookshelf - <em>Air Force</em>.” <em>American Cinematographer</em>, vol. 65, no. 9, Oct 1984, p. 20.", "apa": "George, G. L. (1984, Oct). The Bookshelf - Air Force. <em>American Cinematographer</em>, <em>65</em>(9), 20."}
+nearby: [{"id": "upfiperiod_014253", "title": "The Bookshelf. <em>Zanuck</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014254", "title": "The Bookshelf. <em>The Movies Go to College</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014255", "title": "The Bookshelf. <em>White Heat</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014256", "title": "The Bookshelf. <em>Air Force</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014257", "title": "The Bookshelf. <em>Costa-Gavras</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014258", "title": "The Bookshelf. <em>Francis Ford Coppola</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014259", "title": "The Bookshelf. <em>William Wyler</em>.", "pages": "p. 20 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014255", "title": "The Bookshelf. <em>White Heat</em>."}
+next: {"id": "upfiperiod_014257", "title": "The Bookshelf. <em>Costa-Gavras</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Air Force</em>,” <em>American Cinematographer</em> 65, no. 9 (Oct 1984): 20.", "mla": "George, George L.. “The Bookshelf. <em>Air Force</em>.” <em>American Cinematographer</em>, vol. 65, no. 9, Oct 1984, p. 20.", "apa": "George, G. L. (1984, Oct). The Bookshelf. Air Force. <em>American Cinematographer</em>, <em>65</em>(9), 20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

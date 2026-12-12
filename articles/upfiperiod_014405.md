@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Viewpoints - Further aspects."
-title_html: "Viewpoints - Further aspects."
+title: "Viewpoints. Further aspects."
+title_html: "Viewpoints. Further aspects."
 permalink: "/articles/upfiperiod_014405.html"
 objectid: "upfiperiod_014405"
 article_identifier: "UPFI-TCC-PER-00171.001"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 1
 issue_total: 51
-nearby: [{"id": "upfiperiod_014405", "title": "Viewpoints - Further aspects.", "pages": "pp. 4-6 (3 p)", "here": true}, {"id": "upfiperiod_014406", "title": "Viewpoints - The theater rating form.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014407", "title": "Viewpoints - Water's cold, deep troo.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014408", "title": "Viewpoints - Erratum.", "pages": "p. 8 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014405", "title": "Viewpoints. Further aspects.", "pages": "pp. 4-6 (3 p)", "here": true}, {"id": "upfiperiod_014406", "title": "Viewpoints. The theater rating form.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014407", "title": "Viewpoints. Water's cold, deep troo.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_014408", "title": "Viewpoints. Erratum.", "pages": "p. 8 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014406", "title": "Viewpoints - The theater rating form."}
-citations: {"chicago": "Jim Millick, “Viewpoints - Further aspects,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 4–6.", "mla": "Millick, Jim. “Viewpoints - Further aspects.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 4–6.", "apa": "Millick, J. (1991/1992, Winter). Viewpoints - Further aspects. <em>The Perfect Vision</em>, <em>3</em>(12), 4–6."}
+next: {"id": "upfiperiod_014406", "title": "Viewpoints. The theater rating form."}
+citations: {"chicago": "Jim Millick, “Viewpoints. Further aspects,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 4–6.", "mla": "Millick, Jim. “Viewpoints. Further aspects.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 4–6.", "apa": "Millick, J. (1991/1992, Winter). Viewpoints. Further aspects. <em>The Perfect Vision</em>, <em>3</em>(12), 4–6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

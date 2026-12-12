@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Fribourg."
-title_html: "Festivals - Fribourg."
+title: "Festivals. Fribourg."
+title_html: "Festivals. Fribourg."
 permalink: "/articles/upfiperiod_001632.html"
 objectid: "upfiperiod_001632"
 article_identifier: "UPFI-TCC-PER-00036.021"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 21
 issue_total: 33
-nearby: [{"id": "upfiperiod_001629", "title": "Festivals - Berlin.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001630", "title": "Festivals - Bombay.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001631", "title": "Festivals - Clermont Ferrand.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_001632", "title": "Festivals - Fribourg.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_001633", "title": "Festivals - Istanbul.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001634", "title": "Festivals - Rotterdam.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001635", "title": "Festivals - Tehran.", "pages": "pp. 48-50 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_001631", "title": "Festivals - Clermont Ferrand."}
-next: {"id": "upfiperiod_001633", "title": "Festivals - Istanbul."}
-citations: {"chicago": "Gonul Donmez, “Festivals - Fribourg,” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 45.", "mla": "Donmez, Gonul. “Festivals - Fribourg.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, p. 45.", "apa": "Donmez, G. (1992, Spring). Festivals - Fribourg. <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 45."}
+nearby: [{"id": "upfiperiod_001629", "title": "Festivals. Berlin.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001630", "title": "Festivals. Bombay.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001631", "title": "Festivals. Clermont Ferrand.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_001632", "title": "Festivals. Fribourg.", "pages": "p. 45 (1 p)", "here": true}, {"id": "upfiperiod_001633", "title": "Festivals. Istanbul.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_001634", "title": "Festivals. Rotterdam.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001635", "title": "Festivals. Tehran.", "pages": "pp. 48-50 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_001631", "title": "Festivals. Clermont Ferrand."}
+next: {"id": "upfiperiod_001633", "title": "Festivals. Istanbul."}
+citations: {"chicago": "Gonul Donmez, “Festivals. Fribourg,” <em>Cinemaya: The Asian Film Quarterly</em> 15, no. 1 (Spring 1992): 45.", "mla": "Donmez, Gonul. “Festivals. Fribourg.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 15, no. 1, Spring 1992, p. 45.", "apa": "Donmez, G. (1992, Spring). Festivals. Fribourg. <em>Cinemaya: The Asian Film Quarterly</em>, <em>15</em>(1), 45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

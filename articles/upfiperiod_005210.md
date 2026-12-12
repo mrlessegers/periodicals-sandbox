@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Legacy of Rage."
-title_html: "Video - Legacy of Rage."
+title: "Video. Legacy of Rage."
+title_html: "Video. Legacy of Rage."
 permalink: "/articles/upfiperiod_005210.html"
 objectid: "upfiperiod_005210"
 article_identifier: "UPFI-TCC-PER-00094.078"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 78
 issue_total: 93
-nearby: [{"id": "upfiperiod_005207", "title": "Video - Fausto.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005208", "title": "Wind Up", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005209", "title": "Video - Kika.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005210", "title": "Video - Legacy of Rage.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005211", "title": "Video - Ma Saison Preferee.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005212", "title": "Video - The Meteor Man .", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005213", "title": "Video -  Mother's Boys.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005209", "title": "Video - Kika."}
-next: {"id": "upfiperiod_005211", "title": "Video - Ma Saison Preferee."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Legacy of Rage,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video - Legacy of Rage.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Legacy of Rage. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
+nearby: [{"id": "upfiperiod_005207", "title": "Video. Fausto.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005208", "title": "Wind Up", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005209", "title": "Video. Kika.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005210", "title": "Video. Legacy of Rage.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005211", "title": "Video. Ma Saison Preferee.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005212", "title": "Video. The Meteor Man .", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005213", "title": "Video -  Mother's Boys.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005209", "title": "Video. Kika."}
+next: {"id": "upfiperiod_005211", "title": "Video. Ma Saison Preferee."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Legacy of Rage,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video. Legacy of Rage.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Legacy of Rage. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

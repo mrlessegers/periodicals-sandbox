@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Overnight."
-title_html: "Reviews - Overnight. "
+title: "Reviews. Overnight."
+title_html: "Reviews. Overnight."
 permalink: "/articles/upfiperiod_009595.html"
 objectid: "upfiperiod_009595"
 article_identifier: "UPFI-TCC-PER-00143.036"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 36
 issue_total: 53
-nearby: [{"id": "upfiperiod_009592", "title": "Reviews - Dolls. ", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009593", "title": "Reviews - A Very Long Engagement. ", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_009594", "title": "Reviews - Moolaadé. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009595", "title": "Reviews - Overnight. ", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009596", "title": "Books - Hamburge flesh, Western spaghetti, and other morsels - From B to Z.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009597", "title": "Books - In Brief: Subtitles: On the Foreignness of Film.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009598", "title": "Books - In Brief: Stalin: The Court of the Red Tsar. ", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009594", "title": "Reviews - Moolaadé. "}
-next: {"id": "upfiperiod_009596", "title": "Books - Hamburge flesh, Western spaghetti, and other morsels - From B to Z."}
-citations: {"chicago": "Paul Arthur, “Reviews - Overnight,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 75.", "mla": "Arthur, Paul. “Reviews - Overnight.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 75.", "apa": "Arthur, P. (2004, Nov-Dec). Reviews - Overnight. <em>Film Comment</em>, <em>40</em>(6), 75."}
+nearby: [{"id": "upfiperiod_009592", "title": "Reviews. Dolls.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009593", "title": "Reviews. A Very Long Engagement.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_009594", "title": "Reviews. Moolaadé.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009595", "title": "Reviews. Overnight.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009596", "title": "Books. Hamburge flesh, Western spaghetti, and other morsels - From B to Z.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009597", "title": "Books. In Brief: Subtitles: On the Foreignness of Film.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009598", "title": "Books. In Brief: Stalin: The Court of the Red Tsar.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009594", "title": "Reviews. Moolaadé."}
+next: {"id": "upfiperiod_009596", "title": "Books. Hamburge flesh, Western spaghetti, and other morsels - From B to Z."}
+citations: {"chicago": "Paul Arthur, “Reviews. Overnight,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 75.", "mla": "Arthur, Paul. “Reviews. Overnight.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 75.", "apa": "Arthur, P. (2004, Nov-Dec). Reviews. Overnight. <em>Film Comment</em>, <em>40</em>(6), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

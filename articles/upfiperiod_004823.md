@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Police Academy: Mission to Moscow."
-title_html: "Reviews - <em>Police Academy: Mission to Moscow</em>."
+title: "Reviews. Police Academy: Mission to Moscow."
+title_html: "Reviews. <em>Police Academy: Mission to Moscow</em>."
 permalink: "/articles/upfiperiod_004823.html"
 objectid: "upfiperiod_004823"
 article_identifier: "UPFI-TCC-PER-00091.026"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 26
 issue_total: 111
-nearby: [{"id": "upfiperiod_004820", "title": "Reviews - <em>L'Ombre du doute (A Shadow of Doubt)</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_004821", "title": "Reviews - <em>Le Parfum d'Yvonne</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004822", "title": "Reviews - <em>El Patrullero (Highway Patrolman)</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_004823", "title": "Reviews - <em>Police Academy: Mission to Moscow</em>.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_004824", "title": "Reviews - <em>Smoking/No Smoking</em>.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_004825", "title": "Reviews - <em>Staggered</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004826", "title": "Reviews - <em>True Lies</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004822", "title": "Reviews - <em>El Patrullero (Highway Patrolman)</em>."}
-next: {"id": "upfiperiod_004824", "title": "Reviews - <em>Smoking/No Smoking</em>."}
-citations: {"chicago": "Tom Tunney, “Reviews - <em>Police Academy: Mission to Moscow</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 46.", "mla": "Tunney, Tom. “Reviews - <em>Police Academy: Mission to Moscow</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 46.", "apa": "Tunney, T. (1994, Sept). Reviews - Police Academy: Mission to Moscow. <em>Sight and Sound</em>, <em>4</em>(9), 46."}
+nearby: [{"id": "upfiperiod_004820", "title": "Reviews. <em>L'Ombre du doute (A Shadow of Doubt)</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_004821", "title": "Reviews. <em>Le Parfum d'Yvonne</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004822", "title": "Reviews. <em>El Patrullero (Highway Patrolman)</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_004823", "title": "Reviews. <em>Police Academy: Mission to Moscow</em>.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_004824", "title": "Reviews. <em>Smoking/No Smoking</em>.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_004825", "title": "Reviews. <em>Staggered</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004826", "title": "Reviews. <em>True Lies</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004822", "title": "Reviews. <em>El Patrullero (Highway Patrolman)</em>."}
+next: {"id": "upfiperiod_004824", "title": "Reviews. <em>Smoking/No Smoking</em>."}
+citations: {"chicago": "Tom Tunney, “Reviews. <em>Police Academy: Mission to Moscow</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 46.", "mla": "Tunney, Tom. “Reviews. <em>Police Academy: Mission to Moscow</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 46.", "apa": "Tunney, T. (1994, Sept). Reviews. Police Academy: Mission to Moscow. <em>Sight and Sound</em>, <em>4</em>(9), 46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

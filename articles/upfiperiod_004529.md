@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Broadway Bound."
-title_html: "Video - <em>Broadway Bound</em>."
+title: "Video. Broadway Bound."
+title_html: "Video. <em>Broadway Bound</em>."
 permalink: "/articles/upfiperiod_004529.html"
 objectid: "upfiperiod_004529"
 article_identifier: "UPFI-TCC-PER-00088.083"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 83
 issue_total: 124
-nearby: [{"id": "upfiperiod_004526", "title": "Video - <em>Bad Behaviour</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004527", "title": "Video - <em>Big Blockade</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004528", "title": "Video - <em>Le Boucher</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004529", "title": "Video - <em>Broadway Bound</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004530", "title": "Video - <em>Chaplin</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004531", "title": "Video - <em>Confession</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004532", "title": "Video - <em>Desperate Remedies</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004528", "title": "Video - <em>Le Boucher</em>."}
-next: {"id": "upfiperiod_004530", "title": "Video - <em>Chaplin</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Broadway Bound</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video - <em>Broadway Bound</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video - Broadway Bound. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
+nearby: [{"id": "upfiperiod_004526", "title": "Video. <em>Bad Behaviour</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004527", "title": "Video. <em>Big Blockade</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004528", "title": "Video. <em>Le Boucher</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004529", "title": "Video. <em>Broadway Bound</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004530", "title": "Video. <em>Chaplin</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004531", "title": "Video. <em>Confession</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004532", "title": "Video. <em>Desperate Remedies</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004528", "title": "Video. <em>Le Boucher</em>."}
+next: {"id": "upfiperiod_004530", "title": "Video. <em>Chaplin</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Broadway Bound</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video. <em>Broadway Bound</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video. Broadway Bound. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

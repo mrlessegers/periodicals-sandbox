@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dunkirk."
-title_html: "Video - <em>Dunkirk</em>."
+title: "Video. Dunkirk."
+title_html: "Video. <em>Dunkirk</em>."
 permalink: "/articles/upfiperiod_004653.html"
 objectid: "upfiperiod_004653"
 article_identifier: "UPFI-TCC-PER-00089.082"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 82
 issue_total: 112
-nearby: [{"id": "upfiperiod_004650", "title": "Video - <em>The Captive Heart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004651", "title": "Video - <em>Cybord Cop</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004652", "title": "Video - <em>Dead Reckoning</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004653", "title": "Video - <em>Dunkirk</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004654", "title": "Video - <em>Effi Briest (Fontane Effi Briest)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004655", "title": "Video - <em>Falling Down</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004656", "title": "Video - <em>Le Feu follet</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004652", "title": "Video - <em>Dead Reckoning</em>."}
-next: {"id": "upfiperiod_004654", "title": "Video - <em>Effi Briest (Fontane Effi Briest)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Dunkirk</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Dunkirk</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Dunkirk. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
+nearby: [{"id": "upfiperiod_004650", "title": "Video. <em>The Captive Heart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004651", "title": "Video. <em>Cybord Cop</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004652", "title": "Video. <em>Dead Reckoning</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004653", "title": "Video. <em>Dunkirk</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004654", "title": "Video. <em>Effi Briest (Fontane Effi Briest)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004655", "title": "Video. <em>Falling Down</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004656", "title": "Video. <em>Le Feu follet</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004652", "title": "Video. <em>Dead Reckoning</em>."}
+next: {"id": "upfiperiod_004654", "title": "Video. <em>Effi Briest (Fontane Effi Briest)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Dunkirk</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Dunkirk</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Dunkirk. <em>Sight and Sound</em>, <em>4</em>(7), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

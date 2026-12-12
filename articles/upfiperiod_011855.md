@@ -26,9 +26,9 @@ issue_year: "2008"
 link_external: ""
 position: 1
 issue_total: 31
-nearby: [{"id": "upfiperiod_011855", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011856", "title": "Dog bytes - Automations.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011857", "title": "Dog bytes - The book of the dead.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011858", "title": "Dog bytes - Black night.", "pages": "pp. 6-7 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011855", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011856", "title": "Dog bytes. Automations.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011857", "title": "Dog bytes. The book of the dead.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011858", "title": "Dog bytes. Black night.", "pages": "pp. 6-7 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_011856", "title": "Dog bytes - Automations."}
+next: {"id": "upfiperiod_011856", "title": "Dog bytes. Automations."}
 citations: {"chicago": "Tim Lucas, “The watchdog barks,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 3.", "mla": "Lucas, Tim. “The watchdog barks.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, p. 3.", "apa": "Lucas, T. (2008, Sept). The watchdog barks. <em>Video Watchdog</em>, <em>1</em>(143), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

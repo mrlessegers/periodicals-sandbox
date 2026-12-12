@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Necessary Roughness."
-title_html: "Video  - <em>Necessary Roughness</em>."
+title: "Video . Necessary Roughness."
+title_html: "Video . <em>Necessary Roughness</em>."
 permalink: "/articles/upfiperiod_004074.html"
 objectid: "upfiperiod_004074"
 article_identifier: "UPFI-TCC-PER-00084.096"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 96
 issue_total: 123
-nearby: [{"id": "upfiperiod_004071", "title": "Video  - <em>The Mean Machine</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004072", "title": "Video  - <em>Meetings With Remarkable Men</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004073", "title": "Video  - <em>Mobsters</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004074", "title": "Video  - <em>Necessary Roughness</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004075", "title": "Video  - <em>Night and the City</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004076", "title": "Video  - <em>Once Around</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004077", "title": "Video  - <em>Parsifal</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004073", "title": "Video  - <em>Mobsters</em>."}
-next: {"id": "upfiperiod_004075", "title": "Video  - <em>Night and the City</em>."}
-citations: {"chicago": "Peter Dean, “Video  - <em>Necessary Roughness</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video  - <em>Necessary Roughness</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video  - Necessary Roughness. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
+nearby: [{"id": "upfiperiod_004071", "title": "Video . <em>The Mean Machine</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004072", "title": "Video . <em>Meetings With Remarkable Men</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004073", "title": "Video . <em>Mobsters</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004074", "title": "Video . <em>Necessary Roughness</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004075", "title": "Video . <em>Night and the City</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004076", "title": "Video . <em>Once Around</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004077", "title": "Video . <em>Parsifal</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004073", "title": "Video . <em>Mobsters</em>."}
+next: {"id": "upfiperiod_004075", "title": "Video . <em>Night and the City</em>."}
+citations: {"chicago": "Peter Dean, “Video . <em>Necessary Roughness</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video . <em>Necessary Roughness</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video . Necessary Roughness. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

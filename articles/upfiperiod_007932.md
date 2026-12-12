@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Return to a better tomorrow."
-title_html: "Video - Return to a better tomorrow."
+title: "Video. Return to a better tomorrow."
+title_html: "Video. Return to a better tomorrow."
 permalink: "/articles/upfiperiod_007932.html"
 objectid: "upfiperiod_007932"
 article_identifier: "UPFI-TCC-PER-00118.118"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 118
 issue_total: 119
-nearby: [{"id": "upfiperiod_007929", "title": "Video - Temptress moon/fengyue.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007930", "title": "Video - Vivacious lady.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007931", "title": "Video - William Shakespeare's Romeo + Juliet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007932", "title": "Video - Return to a better tomorrow.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007933", "title": "Video - Sweet sweetback's baad asssss song.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007931", "title": "Video - William Shakespeare's Romeo + Juliet."}
-next: {"id": "upfiperiod_007933", "title": "Video - Sweet sweetback's baad asssss song."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Return to a better tomorrow,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Return to a better tomorrow.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Return to a better tomorrow. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
+nearby: [{"id": "upfiperiod_007929", "title": "Video. Temptress moon/fengyue.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007930", "title": "Video. Vivacious lady.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007931", "title": "Video. William Shakespeare's Romeo + Juliet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007932", "title": "Video. Return to a better tomorrow.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007933", "title": "Video. Sweet sweetback's baad asssss song.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007931", "title": "Video. William Shakespeare's Romeo + Juliet."}
+next: {"id": "upfiperiod_007933", "title": "Video. Sweet sweetback's baad asssss song."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Return to a better tomorrow,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Return to a better tomorrow.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Return to a better tomorrow. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

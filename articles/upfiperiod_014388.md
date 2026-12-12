@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Cabaret (1972)."
-title_html: "Software reviews - Cabaret (1972)."
+title: "Software reviews. Cabaret (1972)."
+title_html: "Software reviews. Cabaret (1972)."
 permalink: "/articles/upfiperiod_014388.html"
 objectid: "upfiperiod_014388"
 article_identifier: "UPFI-TCC-PER-00170.050"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 50
 issue_total: 66
-nearby: [{"id": "upfiperiod_014385", "title": "Software reviews - Betty Boop 60th anniversary special collector's edition.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014386", "title": "Software reviews - Royal wedding (1951).", "pages": "p. 134 (1 p)", "here": false}, {"id": "upfiperiod_014387", "title": "Software reviews - On the town (1949).", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014388", "title": "Software reviews - Cabaret (1972).", "pages": "p. 135 (1 p)", "here": true}, {"id": "upfiperiod_014389", "title": "Software reviews - The young stranger.", "pages": "p. 135 (1 p)", "here": false}, {"id": "upfiperiod_014390", "title": "Software reviews - The man who could work miracles (1934).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014391", "title": "Software reviews - G-men vs. the black dragon (1943).", "pages": "p. 136 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014387", "title": "Software reviews - On the town (1949)."}
-next: {"id": "upfiperiod_014389", "title": "Software reviews - The young stranger."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Cabaret (1972),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 135.", "mla": "Bennett, Rad. “Software reviews - Cabaret (1972).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 135.", "apa": "Bennett, R. (1991, Fall). Software reviews - Cabaret (1972). <em>The Perfect Vision</em>, <em>3</em>(11), 135."}
+nearby: [{"id": "upfiperiod_014385", "title": "Software reviews. Betty Boop 60th anniversary special collector's edition.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014386", "title": "Software reviews. Royal wedding (1951).", "pages": "p. 134 (1 p)", "here": false}, {"id": "upfiperiod_014387", "title": "Software reviews. On the town (1949).", "pages": "pp. 134-135 (2 p)", "here": false}, {"id": "upfiperiod_014388", "title": "Software reviews. Cabaret (1972).", "pages": "p. 135 (1 p)", "here": true}, {"id": "upfiperiod_014389", "title": "Software reviews. The young stranger.", "pages": "p. 135 (1 p)", "here": false}, {"id": "upfiperiod_014390", "title": "Software reviews. The man who could work miracles (1934).", "pages": "pp. 135-136 (2 p)", "here": false}, {"id": "upfiperiod_014391", "title": "Software reviews. G-men vs. the black dragon (1943).", "pages": "p. 136 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014387", "title": "Software reviews. On the town (1949)."}
+next: {"id": "upfiperiod_014389", "title": "Software reviews. The young stranger."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Cabaret (1972),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 135.", "mla": "Bennett, Rad. “Software reviews. Cabaret (1972).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, p. 135.", "apa": "Bennett, R. (1991, Fall). Software reviews. Cabaret (1972). <em>The Perfect Vision</em>, <em>3</em>(11), 135."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

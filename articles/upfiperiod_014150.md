@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Sammy and Rosie Get Laid."
-title_html: "The Bookshelf - <em>Sammy and Rosie Get Laid</em>."
+title: "The Bookshelf. Sammy and Rosie Get Laid."
+title_html: "The Bookshelf. <em>Sammy and Rosie Get Laid</em>."
 permalink: "/articles/upfiperiod_014150.html"
 objectid: "upfiperiod_014150"
 article_identifier: "UPFI-TCC-PER-00298.031"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 31
 issue_total: 48
-nearby: [{"id": "upfiperiod_014147", "title": "The Bookshelf - <em>Dorothy Parker: What Fresh Hell Is This?</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014148", "title": "The Bookshelf - <em>Au Revoir Les Enfants</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014149", "title": "The Bookshelf - <em>Hud</em>, <em>Norma Rae</em> and <em>The Long, Hot Summer</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014150", "title": "The Bookshelf - <em>Sammy and Rosie Get Laid</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014151", "title": "The Bookshelf - <em>Kiss of the Spider Woman</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014152", "title": "The Bookshelf - <em>Wish You Were Here</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014153", "title": "The Bookshelf - <em>Norma</em>.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014149", "title": "The Bookshelf - <em>Hud</em>, <em>Norma Rae</em> and <em>The Long, Hot Summer</em>."}
-next: {"id": "upfiperiod_014151", "title": "The Bookshelf - <em>Kiss of the Spider Woman</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Sammy and Rosie Get Laid</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 32.", "mla": "George, George L.. “The Bookshelf - <em>Sammy and Rosie Get Laid</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 32.", "apa": "George, G. L. (1988, Oct). The Bookshelf - Sammy and Rosie Get Laid. <em>American Cinematographer</em>, <em>69</em>(10), 32."}
+nearby: [{"id": "upfiperiod_014147", "title": "The Bookshelf. <em>Dorothy Parker: What Fresh Hell Is This?</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014148", "title": "The Bookshelf. <em>Au Revoir Les Enfants</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014149", "title": "The Bookshelf. <em>Hud</em>, <em>Norma Rae</em> and <em>The Long, Hot Summer</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014150", "title": "The Bookshelf. <em>Sammy and Rosie Get Laid</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014151", "title": "The Bookshelf. <em>Kiss of the Spider Woman</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014152", "title": "The Bookshelf. <em>Wish You Were Here</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014153", "title": "The Bookshelf. <em>Norma</em>.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014149", "title": "The Bookshelf. <em>Hud</em>, <em>Norma Rae</em> and <em>The Long, Hot Summer</em>."}
+next: {"id": "upfiperiod_014151", "title": "The Bookshelf. <em>Kiss of the Spider Woman</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Sammy and Rosie Get Laid</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 32.", "mla": "George, George L.. “The Bookshelf. <em>Sammy and Rosie Get Laid</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 32.", "apa": "George, G. L. (1988, Oct). The Bookshelf. Sammy and Rosie Get Laid. <em>American Cinematographer</em>, <em>69</em>(10), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

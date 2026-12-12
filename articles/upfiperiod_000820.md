@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Barker - The Thief of Always."
-title_html: "Barker - The Thief of Always."
+title: "Barker. The Thief of Always."
+title_html: "Barker. The Thief of Always."
 permalink: "/articles/upfiperiod_000820.html"
 objectid: "upfiperiod_000820"
 article_identifier: "UPFI-TCC-PER-00019.010"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 10
 issue_total: 40
-nearby: [{"id": "upfiperiod_000817", "title": "Adapting Dean Koontz: <em>Hideaway</em>.", "pages": "pp. 14-15, 62 (3 p)", "here": false}, {"id": "upfiperiod_000818", "title": "Clive Barker: Horror Visionary.", "pages": "pp. 16-17, 19, 21-22, 27, 29-31 (9 p)", "here": false}, {"id": "upfiperiod_000819", "title": "Barker - Surrealist Artist.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_000820", "title": "Barker - The Thief of Always.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_000821", "title": "Filming the \"Books of Blood\": Clive Barker's Lord of Illusion.", "pages": "pp. 23-26 (4 p)", "here": false}, {"id": "upfiperiod_000822", "title": "Barker - Producing Horror in Hollywood.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_000823", "title": "A \"Books of Blood\" Sequel: Clive Barker's <em>Hellraiser IV: Bloodline</em>.", "pages": "pp. 32-33, 35, 38 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_000819", "title": "Barker - Surrealist Artist."}
+nearby: [{"id": "upfiperiod_000817", "title": "Adapting Dean Koontz: <em>Hideaway</em>.", "pages": "pp. 14-15, 62 (3 p)", "here": false}, {"id": "upfiperiod_000818", "title": "Clive Barker: Horror Visionary.", "pages": "pp. 16-17, 19, 21-22, 27, 29-31 (9 p)", "here": false}, {"id": "upfiperiod_000819", "title": "Barker. Surrealist Artist.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_000820", "title": "Barker. The Thief of Always.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_000821", "title": "Filming the \"Books of Blood\": Clive Barker's Lord of Illusion.", "pages": "pp. 23-26 (4 p)", "here": false}, {"id": "upfiperiod_000822", "title": "Barker. Producing Horror in Hollywood.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_000823", "title": "A \"Books of Blood\" Sequel: Clive Barker's <em>Hellraiser IV: Bloodline</em>.", "pages": "pp. 32-33, 35, 38 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_000819", "title": "Barker. Surrealist Artist."}
 next: {"id": "upfiperiod_000821", "title": "Filming the \"Books of Blood\": Clive Barker's Lord of Illusion."}
-citations: {"chicago": "Michael Beeler, “Barker - The Thief of Always,” <em>Cinefantastique</em> 26, no. 3 (Apr 1995): 20–21.", "mla": "Beeler, Michael. “Barker - The Thief of Always.” <em>Cinefantastique</em>, vol. 26, no. 3, Apr 1995, pp. 20–21.", "apa": "Beeler, M. (1995, Apr). Barker - The Thief of Always. <em>Cinefantastique</em>, <em>26</em>(3), 20–21."}
+citations: {"chicago": "Michael Beeler, “Barker. The Thief of Always,” <em>Cinefantastique</em> 26, no. 3 (Apr 1995): 20–21.", "mla": "Beeler, Michael. “Barker. The Thief of Always.” <em>Cinefantastique</em>, vol. 26, no. 3, Apr 1995, pp. 20–21.", "apa": "Beeler, M. (1995, Apr). Barker. The Thief of Always. <em>Cinefantastique</em>, <em>26</em>(3), 20–21."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

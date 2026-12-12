@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Terra Incognita - Across The Border."
-title_html: "Terra Incognita - Across The Border."
+title: "Terra Incognita. Across The Border."
+title_html: "Terra Incognita. Across The Border."
 permalink: "/articles/upfiperiod_009648.html"
 objectid: "upfiperiod_009648"
 article_identifier: "UPFI-TCC-PER-00144.035"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 35
 issue_total: 69
-nearby: [{"id": "upfiperiod_009645", "title": "Chop Socky Soap Suds. ", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009646", "title": "Industry 2004: To Infinity and Beyond.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_009647", "title": "Terra Incognita - Aaltra.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_009648", "title": "Terra Incognita - Across The Border.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_009649", "title": "Terra Incognita - La Demoiselle D'honneur. ", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_009650", "title": "Terra Incognita - L'esquive.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_009651", "title": "Terra Incognita - 5 X 2. ", "pages": "p. 52 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009647", "title": "Terra Incognita - Aaltra."}
-next: {"id": "upfiperiod_009649", "title": "Terra Incognita - La Demoiselle D'honneur. "}
-citations: {"chicago": "Alice Lovejoy, “Terra Incognita - Across The Border,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 51.", "mla": "Lovejoy, Alice. “Terra Incognita - Across The Border.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 51.", "apa": "Lovejoy, A. (2005, Jan-Feb). Terra Incognita - Across The Border. <em>Film Comment</em>, <em>41</em>(1), 51."}
+nearby: [{"id": "upfiperiod_009645", "title": "Chop Socky Soap Suds. ", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_009646", "title": "Industry 2004: To Infinity and Beyond.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_009647", "title": "Terra Incognita. Aaltra.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_009648", "title": "Terra Incognita. Across The Border.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_009649", "title": "Terra Incognita. La Demoiselle D'honneur.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_009650", "title": "Terra Incognita. L'esquive.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_009651", "title": "Terra Incognita. 5 X 2.", "pages": "p. 52 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009647", "title": "Terra Incognita. Aaltra."}
+next: {"id": "upfiperiod_009649", "title": "Terra Incognita. La Demoiselle D'honneur."}
+citations: {"chicago": "Alice Lovejoy, “Terra Incognita. Across The Border,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 51.", "mla": "Lovejoy, Alice. “Terra Incognita. Across The Border.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 51.", "apa": "Lovejoy, A. (2005, Jan-Feb). Terra Incognita. Across The Border. <em>Film Comment</em>, <em>41</em>(1), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

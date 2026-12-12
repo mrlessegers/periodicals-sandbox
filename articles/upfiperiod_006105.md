@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The High Bright Sun."
-title_html: "Video - <em>The High Bright Sun</em>."
+title: "Video. The High Bright Sun."
+title_html: "Video. <em>The High Bright Sun</em>."
 permalink: "/articles/upfiperiod_006105.html"
 objectid: "upfiperiod_006105"
 article_identifier: "UPFI-TCC-PER-00102.072"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 72
 issue_total: 91
-nearby: [{"id": "upfiperiod_006102", "title": "Video - <em>The Fearless Vampire Killers</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006103", "title": "Video - <em>The Ghoul</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006104", "title": "Video - <em>He Walked By Night</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006105", "title": "Video - <em>The High Bright Sun</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006106", "title": "Video - <em>Hunted</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006107", "title": "Video - <em>Interview with the Vampire</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006108", "title": "Video - <em>James Dean - The First American Teenager</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006104", "title": "Video - <em>He Walked By Night</em>."}
-next: {"id": "upfiperiod_006106", "title": "Video - <em>Hunted</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>The High Bright Sun</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>The High Bright Sun</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - The High Bright Sun. <em>Sight and Sound</em>, <em>5</em>(12), 59."}
+nearby: [{"id": "upfiperiod_006102", "title": "Video. <em>The Fearless Vampire Killers</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006103", "title": "Video. <em>The Ghoul</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006104", "title": "Video. <em>He Walked By Night</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006105", "title": "Video. <em>The High Bright Sun</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006106", "title": "Video. <em>Hunted</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006107", "title": "Video. <em>Interview with the Vampire</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006108", "title": "Video. <em>James Dean - The First American Teenager</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006104", "title": "Video. <em>He Walked By Night</em>."}
+next: {"id": "upfiperiod_006106", "title": "Video. <em>Hunted</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>The High Bright Sun</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 59.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>The High Bright Sun</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 59.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. The High Bright Sun. <em>Sight and Sound</em>, <em>5</em>(12), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

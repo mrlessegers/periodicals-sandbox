@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The limbic region."
-title_html: "Video - The limbic region."
+title: "Video. The limbic region."
+title_html: "Video. The limbic region."
 permalink: "/articles/upfiperiod_006920.html"
 objectid: "upfiperiod_006920"
 article_identifier: "UPFI-TCC-PER-00109.060"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 60
 issue_total: 100
-nearby: [{"id": "upfiperiod_006917", "title": "Video - Blue rodeo.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006918", "title": "Video - Bounty hunters.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006919", "title": "Video - Joe's apartment.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006920", "title": "Video - The limbic region.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006921", "title": "Video - Mercenary.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006922", "title": "Video - Natural enemy.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006923", "title": "Video - Nick and Jane.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006919", "title": "Video - Joe's apartment."}
-next: {"id": "upfiperiod_006921", "title": "Video - Mercenary."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The limbic region,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The limbic region.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - The limbic region. <em>Sight and Sound</em>, <em>7</em>(6), 68."}
+nearby: [{"id": "upfiperiod_006917", "title": "Video. Blue rodeo.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006918", "title": "Video. Bounty hunters.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006919", "title": "Video. Joe's apartment.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006920", "title": "Video. The limbic region.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006921", "title": "Video. Mercenary.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006922", "title": "Video. Natural enemy.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006923", "title": "Video. Nick and Jane.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006919", "title": "Video. Joe's apartment."}
+next: {"id": "upfiperiod_006921", "title": "Video. Mercenary."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The limbic region,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The limbic region.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. The limbic region. <em>Sight and Sound</em>, <em>7</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

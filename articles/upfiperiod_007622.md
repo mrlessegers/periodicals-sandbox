@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Kissed."
-title_html: "Reviews - Kissed."
+title: "Reviews. Kissed."
+title_html: "Reviews. Kissed."
 permalink: "/articles/upfiperiod_007622.html"
 objectid: "upfiperiod_007622"
 article_identifier: "UPFI-TCC-PER-00116.035"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 35
 issue_total: 96
-nearby: [{"id": "upfiperiod_007619", "title": "Reviews - Home alone 3.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007620", "title": "Reviews - I know what you did last summer.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007621", "title": "Reviews - Incognito.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007622", "title": "Reviews - Kissed.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_007623", "title": "Reviews - Kitchen/ wo ai chufang.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007624", "title": "Reviews - Lilies.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_007625", "title": "Reviews - My mother's courage/ mutters courage.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007621", "title": "Reviews - Incognito."}
-next: {"id": "upfiperiod_007623", "title": "Reviews - Kitchen/ wo ai chufang."}
-citations: {"chicago": "Charlotte O'Sullivan, “Reviews - Kissed,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 47–48.", "mla": "O'Sullivan, Charlotte. “Reviews - Kissed.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, pp. 47–48.", "apa": "O'Sullivan, C. (1998, Jan). Reviews - Kissed. <em>Sight and Sound</em>, <em>8</em>(1), 47–48."}
+nearby: [{"id": "upfiperiod_007619", "title": "Reviews. Home alone 3.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007620", "title": "Reviews. I know what you did last summer.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007621", "title": "Reviews. Incognito.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007622", "title": "Reviews. Kissed.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_007623", "title": "Reviews. Kitchen/ wo ai chufang.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007624", "title": "Reviews. Lilies.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_007625", "title": "Reviews. My mother's courage/ mutters courage.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007621", "title": "Reviews. Incognito."}
+next: {"id": "upfiperiod_007623", "title": "Reviews. Kitchen/ wo ai chufang."}
+citations: {"chicago": "Charlotte O'Sullivan, “Reviews. Kissed,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 47–48.", "mla": "O'Sullivan, Charlotte. “Reviews. Kissed.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, pp. 47–48.", "apa": "O'Sullivan, C. (1998, Jan). Reviews. Kissed. <em>Sight and Sound</em>, <em>8</em>(1), 47–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Doctor strange."
-title_html: "Reviews - Doctor strange."
+title: "Reviews. Doctor strange."
+title_html: "Reviews. Doctor strange."
 permalink: "/articles/upfiperiod_009053.html"
 objectid: "upfiperiod_009053"
 article_identifier: "UPFI-TCC-PER-00130.025"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 25
 issue_total: 89
-nearby: [{"id": "upfiperiod_009050", "title": "Primal screen: The world of silent cinema.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_009051", "title": "The story so far.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_009052", "title": "Reviews - Arrival.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_009053", "title": "Reviews - Doctor strange.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_009054", "title": "Reviews - United States of love.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_009055", "title": "Reviews - The accountant.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009056", "title": "Reviews - American pastoral.", "pages": "pp. 64-65 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009052", "title": "Reviews - Arrival."}
-next: {"id": "upfiperiod_009054", "title": "Reviews - United States of love."}
-citations: {"chicago": "Kim Newman, “Reviews - Doctor strange,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 60–61.", "mla": "Newman, Kim. “Reviews - Doctor strange.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 60–61.", "apa": "Newman, K. (2016, Dec). Reviews - Doctor strange. <em>Sight and Sound</em>, <em>26</em>(12), 60–61."}
+nearby: [{"id": "upfiperiod_009050", "title": "Primal screen: The world of silent cinema.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_009051", "title": "The story so far.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_009052", "title": "Reviews. Arrival.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_009053", "title": "Reviews. Doctor strange.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_009054", "title": "Reviews. United States of love.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_009055", "title": "Reviews. The accountant.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009056", "title": "Reviews. American pastoral.", "pages": "pp. 64-65 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009052", "title": "Reviews. Arrival."}
+next: {"id": "upfiperiod_009054", "title": "Reviews. United States of love."}
+citations: {"chicago": "Kim Newman, “Reviews. Doctor strange,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 60–61.", "mla": "Newman, Kim. “Reviews. Doctor strange.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, pp. 60–61.", "apa": "Newman, K. (2016, Dec). Reviews. Doctor strange. <em>Sight and Sound</em>, <em>26</em>(12), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

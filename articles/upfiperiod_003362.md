@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Last Boy Scout."
-title_html: "Video - <em>The Last Boy Scout</em>."
+title: "Video. The Last Boy Scout."
+title_html: "Video. <em>The Last Boy Scout</em>."
 permalink: "/articles/upfiperiod_003362.html"
 objectid: "upfiperiod_003362"
 article_identifier: "UPFI-TCC-PER-00079.066"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 66
 issue_total: 151
-nearby: [{"id": "upfiperiod_003359", "title": "Video - <em>Hear My Song</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003360", "title": "Video - <em>High Heels (Tacones Lejanos)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003361", "title": "Video - <em>JFK</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003362", "title": "Video - <em>The Last Boy Scout</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003363", "title": "Video - <em>The Man in the Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003364", "title": "Video - <em>My Own Private Idaho</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003365", "title": "Video - <em>The Prince of Tides</em>.", "pages": "p. 66 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003361", "title": "Video - <em>JFK</em>."}
-next: {"id": "upfiperiod_003363", "title": "Video - <em>The Man in the Moon</em>."}
-citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video - <em>The Last Boy Scout</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video - <em>The Last Boy Scout</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video - The Last Boy Scout. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
+nearby: [{"id": "upfiperiod_003359", "title": "Video. <em>Hear My Song</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003360", "title": "Video. <em>High Heels (Tacones Lejanos)</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003361", "title": "Video. <em>JFK</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003362", "title": "Video. <em>The Last Boy Scout</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003363", "title": "Video. <em>The Man in the Moon</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003364", "title": "Video. <em>My Own Private Idaho</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003365", "title": "Video. <em>The Prince of Tides</em>.", "pages": "p. 66 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003361", "title": "Video. <em>JFK</em>."}
+next: {"id": "upfiperiod_003363", "title": "Video. <em>The Man in the Moon</em>."}
+citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video. <em>The Last Boy Scout</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 66.", "mla": "Kermode, Mark, and Trevor Johnston. “Video. <em>The Last Boy Scout</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 66.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video. The Last Boy Scout. <em>Sight and Sound</em>, <em>2</em>(6), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

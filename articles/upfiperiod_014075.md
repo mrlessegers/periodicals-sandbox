@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Star Mothers."
-title_html: "The Bookshelf - <em>Star Mothers</em>."
+title: "The Bookshelf. Star Mothers."
+title_html: "The Bookshelf. <em>Star Mothers</em>."
 permalink: "/articles/upfiperiod_014075.html"
 objectid: "upfiperiod_014075"
 article_identifier: "UPFI-TCC-PER-00299.008"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 8
 issue_total: 35
-nearby: [{"id": "upfiperiod_014072", "title": "The Bookshelf - <em>Yesterday: The Unauthorized Biography of Paul McCartney</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014073", "title": "The Bookshelf - <em>Jolson</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014074", "title": "The Bookshelf - <em>Paul Robeson</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014075", "title": "The Bookshelf - <em>Star Mothers</em>.", "pages": "p. 26 (1 p)", "here": true}, {"id": "upfiperiod_014076", "title": "The Bookshelf - <em>The Jew in American Cinema</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014077", "title": "The Bookshelf - <em>The Modern Cinema in Poland</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014078", "title": "The Bookshelf - <em>Fascism in Film</em>.", "pages": "p. 26 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014074", "title": "The Bookshelf - <em>Paul Robeson</em>."}
-next: {"id": "upfiperiod_014076", "title": "The Bookshelf - <em>The Jew in American Cinema</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Star Mothers</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 26.", "mla": "George, George L.. “The Bookshelf - <em>Star Mothers</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 26.", "apa": "George, G. L. (1989, Jan). The Bookshelf - Star Mothers. <em>American Cinematographer</em>, <em>70</em>(1), 26."}
+nearby: [{"id": "upfiperiod_014072", "title": "The Bookshelf. <em>Yesterday: The Unauthorized Biography of Paul McCartney</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014073", "title": "The Bookshelf. <em>Jolson</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014074", "title": "The Bookshelf. <em>Paul Robeson</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014075", "title": "The Bookshelf. <em>Star Mothers</em>.", "pages": "p. 26 (1 p)", "here": true}, {"id": "upfiperiod_014076", "title": "The Bookshelf. <em>The Jew in American Cinema</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014077", "title": "The Bookshelf. <em>The Modern Cinema in Poland</em>.", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_014078", "title": "The Bookshelf. <em>Fascism in Film</em>.", "pages": "p. 26 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014074", "title": "The Bookshelf. <em>Paul Robeson</em>."}
+next: {"id": "upfiperiod_014076", "title": "The Bookshelf. <em>The Jew in American Cinema</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Star Mothers</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 26.", "mla": "George, George L.. “The Bookshelf. <em>Star Mothers</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 26.", "apa": "George, G. L. (1989, Jan). The Bookshelf. Star Mothers. <em>American Cinematographer</em>, <em>70</em>(1), 26."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

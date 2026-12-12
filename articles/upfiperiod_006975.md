@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - Alive and kicking/ Indian summer."
-title_html: "Reviews  - Alive and kicking/ Indian summer."
+title: "Reviews . Alive and kicking/ Indian summer."
+title_html: "Reviews . Alive and kicking/ Indian summer."
 permalink: "/articles/upfiperiod_006975.html"
 objectid: "upfiperiod_006975"
 article_identifier: "UPFI-TCC-PER-00110.014"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 14
 issue_total: 90
-nearby: [{"id": "upfiperiod_006972", "title": "The box - Channel 3-way split... US 'Cracker'...", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006973", "title": "Cybernotes - Flesh-eating bug.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006974", "title": "Reviews  - Adrenalin fear the rush.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006975", "title": "Reviews  - Alive and kicking/ Indian summer.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006976", "title": "Reviews  - Anaconda.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_006977", "title": "Reviews  - The chamber.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006978", "title": "Reviews  - Con air.", "pages": "pp. 37-38 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006974", "title": "Reviews  - Adrenalin fear the rush."}
-next: {"id": "upfiperiod_006976", "title": "Reviews  - Anaconda."}
-citations: {"chicago": "Vicky Allan, “Reviews  - Alive and kicking/ Indian summer,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 35.", "mla": "Allan, Vicky. “Reviews  - Alive and kicking/ Indian summer.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 35.", "apa": "Allan, V. (1997, July). Reviews  - Alive and kicking/ Indian summer. <em>Sight and Sound</em>, <em>7</em>(7), 35."}
+nearby: [{"id": "upfiperiod_006972", "title": "The box. Channel 3-way split... US 'Cracker'...", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_006973", "title": "Cybernotes. Flesh-eating bug.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006974", "title": "Reviews . Adrenalin fear the rush.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006975", "title": "Reviews . Alive and kicking/ Indian summer.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006976", "title": "Reviews . Anaconda.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_006977", "title": "Reviews . The chamber.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_006978", "title": "Reviews . Con air.", "pages": "pp. 37-38 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006974", "title": "Reviews . Adrenalin fear the rush."}
+next: {"id": "upfiperiod_006976", "title": "Reviews . Anaconda."}
+citations: {"chicago": "Vicky Allan, “Reviews . Alive and kicking/ Indian summer,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 35.", "mla": "Allan, Vicky. “Reviews . Alive and kicking/ Indian summer.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 35.", "apa": "Allan, V. (1997, July). Reviews . Alive and kicking/ Indian summer. <em>Sight and Sound</em>, <em>7</em>(7), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

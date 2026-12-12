@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Venice."
-title_html: "Festivals - Venice."
+title: "Festivals. Venice."
+title_html: "Festivals. Venice."
 permalink: "/articles/upfiperiod_002099.html"
 objectid: "upfiperiod_002099"
 article_identifier: "UPFI-TCC-PER-00050.022"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 22
 issue_total: 38
-nearby: [{"id": "upfiperiod_002096", "title": "Festivals - San Sebastian/Donostia.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002097", "title": "Festivals - Toronto.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002098", "title": "Festivals - Vancouver.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_002099", "title": "Festivals - Venice.", "pages": "pp. 51-53 (3 p)", "here": true}, {"id": "upfiperiod_002100", "title": "Festivals - Yamagata.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002101", "title": "Awards.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_002102", "title": "Forthcoming Festivals.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002098", "title": "Festivals - Vancouver."}
-next: {"id": "upfiperiod_002100", "title": "Festivals - Yamagata."}
-citations: {"chicago": "Dan Fainaru, “Festivals - Venice,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 51–53.", "mla": "Fainaru, Dan. “Festivals - Venice.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 51–53.", "apa": "Fainaru, D. (1999, Winter). Festivals - Venice. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 51–53."}
+nearby: [{"id": "upfiperiod_002096", "title": "Festivals. San Sebastian/Donostia.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002097", "title": "Festivals. Toronto.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002098", "title": "Festivals. Vancouver.", "pages": "pp. 49-51 (3 p)", "here": false}, {"id": "upfiperiod_002099", "title": "Festivals. Venice.", "pages": "pp. 51-53 (3 p)", "here": true}, {"id": "upfiperiod_002100", "title": "Festivals. Yamagata.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002101", "title": "Awards.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_002102", "title": "Forthcoming Festivals.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002098", "title": "Festivals. Vancouver."}
+next: {"id": "upfiperiod_002100", "title": "Festivals. Yamagata."}
+citations: {"chicago": "Dan Fainaru, “Festivals. Venice,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 51–53.", "mla": "Fainaru, Dan. “Festivals. Venice.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 51–53.", "apa": "Fainaru, D. (1999, Winter). Festivals. Venice. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 51–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

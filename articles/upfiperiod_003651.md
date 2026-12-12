@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Ritz."
-title_html: "Video - <em>The Ritz</em>."
+title: "Video. The Ritz."
+title_html: "Video. <em>The Ritz</em>."
 permalink: "/articles/upfiperiod_003651.html"
 objectid: "upfiperiod_003651"
 article_identifier: "UPFI-TCC-PER-00081.108"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 108
 issue_total: 131
-nearby: [{"id": "upfiperiod_003648", "title": "Video - <em>On the Black Hill</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003649", "title": "Video - <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003650", "title": "Video - <em>Point Break</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003651", "title": "Video - <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003652", "title": "Video - <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003653", "title": "Video - <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video - <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003650", "title": "Video - <em>Point Break</em>."}
-next: {"id": "upfiperiod_003652", "title": "Video - <em>Shaking the Tree</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>The Ritz</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video - <em>The Ritz</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video - The Ritz. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
+nearby: [{"id": "upfiperiod_003648", "title": "Video. <em>On the Black Hill</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003649", "title": "Video. <em>Pink Narcissus</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003650", "title": "Video. <em>Point Break</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003651", "title": "Video. <em>The Ritz</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003652", "title": "Video. <em>Shaking the Tree</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003653", "title": "Video. <em>Sir Henry at Rawlinson's End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003654", "title": "Video. <em>Split Second</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003650", "title": "Video. <em>Point Break</em>."}
+next: {"id": "upfiperiod_003652", "title": "Video. <em>Shaking the Tree</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>The Ritz</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 61.", "mla": "Dean, Peter. “Video. <em>The Ritz</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 61.", "apa": "Dean, P. (1993, Mar). Video. The Ritz. <em>Sight and Sound</em>, <em>3</em>(3), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

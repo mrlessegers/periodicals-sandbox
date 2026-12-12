@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Bridge Too Far."
-title_html: "Video - <em>A Bridge Too Far</em>."
+title: "Video. A Bridge Too Far."
+title_html: "Video. <em>A Bridge Too Far</em>."
 permalink: "/articles/upfiperiod_006695.html"
 objectid: "upfiperiod_006695"
 article_identifier: "UPFI-TCC-PER-00107.067"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 67
 issue_total: 97
-nearby: [{"id": "upfiperiod_006692", "title": "Video - <em>The Basketball Diaries</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006693", "title": "Video - <em>Bed Of Roses</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006694", "title": "Video - <em>Une belle fille comme moi</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006695", "title": "Video - <em>A Bridge Too Far</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006696", "title": "Video - <em>Casino</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006697", "title": "Video - <em>Cyclo</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006698", "title": "Video - <em>Fair Game</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006694", "title": "Video - <em>Une belle fille comme moi</em>."}
-next: {"id": "upfiperiod_006696", "title": "Video - <em>Casino</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>A Bridge Too Far</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>A Bridge Too Far</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - A Bridge Too Far. <em>Sight and Sound</em>, <em>7</em>(4), 61."}
+nearby: [{"id": "upfiperiod_006692", "title": "Video. <em>The Basketball Diaries</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006693", "title": "Video. <em>Bed Of Roses</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006694", "title": "Video. <em>Une belle fille comme moi</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006695", "title": "Video. <em>A Bridge Too Far</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_006696", "title": "Video. <em>Casino</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006697", "title": "Video. <em>Cyclo</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_006698", "title": "Video. <em>Fair Game</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006694", "title": "Video. <em>Une belle fille comme moi</em>."}
+next: {"id": "upfiperiod_006696", "title": "Video. <em>Casino</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>A Bridge Too Far</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>A Bridge Too Far</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. A Bridge Too Far. <em>Sight and Sound</em>, <em>7</em>(4), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

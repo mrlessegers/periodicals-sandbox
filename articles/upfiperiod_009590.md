@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - New York - House of Flying Auteurs."
-title_html: "Festivals - New York - House of Flying Auteurs. "
+title: "Festivals. New York - House of Flying Auteurs."
+title_html: "Festivals. New York - House of Flying Auteurs."
 permalink: "/articles/upfiperiod_009590.html"
 objectid: "upfiperiod_009590"
 article_identifier: "UPFI-TCC-PER-00143.031"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 31
 issue_total: 53
-nearby: [{"id": "upfiperiod_009587", "title": "Festivals - Toronto - Northern Exposure.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_009588", "title": "Festivals - Toronto - Soul Survivors. ", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_009589", "title": "Festivals - Toronto - Too Close for Comfort.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_009590", "title": "Festivals - New York - House of Flying Auteurs. ", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_009591", "title": "Storyboard - New fiction - The Devil's Playground. ", "pages": "pp. 64-70 (7 p)", "here": false}, {"id": "upfiperiod_009592", "title": "Reviews - Dolls. ", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009593", "title": "Reviews - A Very Long Engagement. ", "pages": "pp. 73-74 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009589", "title": "Festivals - Toronto - Too Close for Comfort."}
-next: {"id": "upfiperiod_009591", "title": "Storyboard - New fiction - The Devil's Playground. "}
-citations: {"chicago": "Tony Pipolo, “Festivals - New York - House of Flying Auteurs,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 62–63.", "mla": "Pipolo, Tony. “Festivals - New York - House of Flying Auteurs.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, pp. 62–63.", "apa": "Pipolo, T. (2004, Nov-Dec). Festivals - New York - House of Flying Auteurs. <em>Film Comment</em>, <em>40</em>(6), 62–63."}
+nearby: [{"id": "upfiperiod_009587", "title": "Festivals. Toronto - Northern Exposure.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_009588", "title": "Festivals. Toronto - Soul Survivors.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_009589", "title": "Festivals. Toronto - Too Close for Comfort.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_009590", "title": "Festivals. New York - House of Flying Auteurs.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_009591", "title": "Storyboard. New fiction - The Devil's Playground.", "pages": "pp. 64-70 (7 p)", "here": false}, {"id": "upfiperiod_009592", "title": "Reviews. Dolls.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_009593", "title": "Reviews. A Very Long Engagement.", "pages": "pp. 73-74 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009589", "title": "Festivals. Toronto - Too Close for Comfort."}
+next: {"id": "upfiperiod_009591", "title": "Storyboard. New fiction - The Devil's Playground."}
+citations: {"chicago": "Tony Pipolo, “Festivals. New York - House of Flying Auteurs,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 62–63.", "mla": "Pipolo, Tony. “Festivals. New York - House of Flying Auteurs.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, pp. 62–63.", "apa": "Pipolo, T. (2004, Nov-Dec). Festivals. New York - House of Flying Auteurs. <em>Film Comment</em>, <em>40</em>(6), 62–63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

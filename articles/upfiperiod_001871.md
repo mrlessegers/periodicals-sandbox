@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Mannheim-Heidelberg."
-title_html: "Festivals - Mannheim-Heidelberg."
+title: "Festivals. Mannheim-Heidelberg."
+title_html: "Festivals. Mannheim-Heidelberg."
 permalink: "/articles/upfiperiod_001871.html"
 objectid: "upfiperiod_001871"
 article_identifier: "UPFI-TCC-PER-00043.019"
@@ -26,10 +26,10 @@ issue_year: "1995-1996"
 link_external: ""
 position: 19
 issue_total: 38
-nearby: [{"id": "upfiperiod_001868", "title": "An Approach to <em>Naukar Ki Kameez</em>.", "pages": "pp. 46-50 (6 p)", "here": false}, {"id": "upfiperiod_001869", "title": "Festivals - Kiev.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_001870", "title": "Festivals - Leipzig.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001871", "title": "Festivals - Mannheim-Heidelberg.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_001872", "title": "Festivals - San Sebastian.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001873", "title": "Festivals - Tokyo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001874", "title": "Festivals - Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001870", "title": "Festivals - Leipzig."}
-next: {"id": "upfiperiod_001872", "title": "Festivals - San Sebastian."}
-citations: {"chicago": "Gönül Dönmez-Colin, “Festivals - Mannheim-Heidelberg,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 52–53.", "mla": "Dönmez-Colin, Gönül. “Festivals - Mannheim-Heidelberg.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, pp. 52–53.", "apa": "Dönmez-Colin, G. (1995-1996, Winter). Festivals - Mannheim-Heidelberg. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 52–53."}
+nearby: [{"id": "upfiperiod_001868", "title": "An Approach to <em>Naukar Ki Kameez</em>.", "pages": "pp. 46-50 (6 p)", "here": false}, {"id": "upfiperiod_001869", "title": "Festivals. Kiev.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_001870", "title": "Festivals. Leipzig.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001871", "title": "Festivals. Mannheim-Heidelberg.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_001872", "title": "Festivals. San Sebastian.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001873", "title": "Festivals. Tokyo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_001874", "title": "Festivals. Vancouver.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001870", "title": "Festivals. Leipzig."}
+next: {"id": "upfiperiod_001872", "title": "Festivals. San Sebastian."}
+citations: {"chicago": "Gönül Dönmez-Colin, “Festivals. Mannheim-Heidelberg,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 52–53.", "mla": "Dönmez-Colin, Gönül. “Festivals. Mannheim-Heidelberg.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, pp. 52–53.", "apa": "Dönmez-Colin, G. (1995-1996, Winter). Festivals. Mannheim-Heidelberg. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 52–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Downtime."
-title_html: "Reviews - Downtime."
+title: "Reviews. Downtime."
+title_html: "Reviews. Downtime."
 permalink: "/articles/upfiperiod_007744.html"
 objectid: "upfiperiod_007744"
 article_identifier: "UPFI-TCC-PER-00117.060"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 60
 issue_total: 129
-nearby: [{"id": "upfiperiod_007741", "title": "Reviews - A toute vitesse/ full speed.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007742", "title": "Reviews - Bring me the head of Mavis Davis.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007743", "title": "Reviews - Clubbed to death.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007744", "title": "Reviews - Downtime.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_007745", "title": "Reviews - The edge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007746", "title": "Reviews - The ice storm.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007747", "title": "Reviews - In & out.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007743", "title": "Reviews - Clubbed to death."}
-next: {"id": "upfiperiod_007745", "title": "Reviews - The edge."}
-citations: {"chicago": "Richard Falcon, “Reviews - Downtime,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 40.", "mla": "Falcon, Richard. “Reviews - Downtime.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 40.", "apa": "Falcon, R. (1998, Feb). Reviews - Downtime. <em>Sight and Sound</em>, <em>8</em>(2), 40."}
+nearby: [{"id": "upfiperiod_007741", "title": "Reviews. A toute vitesse/ full speed.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_007742", "title": "Reviews. Bring me the head of Mavis Davis.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007743", "title": "Reviews. Clubbed to death.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_007744", "title": "Reviews. Downtime.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_007745", "title": "Reviews. The edge.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_007746", "title": "Reviews. The ice storm.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007747", "title": "Reviews. In & out.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007743", "title": "Reviews. Clubbed to death."}
+next: {"id": "upfiperiod_007745", "title": "Reviews. The edge."}
+citations: {"chicago": "Richard Falcon, “Reviews. Downtime,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 40.", "mla": "Falcon, Richard. “Reviews. Downtime.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 40.", "apa": "Falcon, R. (1998, Feb). Reviews. Downtime. <em>Sight and Sound</em>, <em>8</em>(2), 40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

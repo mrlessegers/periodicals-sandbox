@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Brief encounters - Working Class Act."
-title_html: "Brief encounters - Working Class Act."
+title: "Brief encounters. Working Class Act."
+title_html: "Brief encounters. Working Class Act."
 permalink: "/articles/upfiperiod_009761.html"
 objectid: "upfiperiod_009761"
 article_identifier: "UPFI-TCC-PER-00146.025"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 25
 issue_total: 65
-nearby: [{"id": "upfiperiod_009758", "title": "Encore - Sweet Bird of Youth.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_009759", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_009760", "title": "Fade out - Danse Macabre. ", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_009761", "title": "Brief encounters - Working Class Act.", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_009762", "title": "Fever pitch. ", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_009763", "title": "Burnt By The Sun: Danny Boyle's Dazzling Deep-Space Spectacle. ", "pages": "pp. 30-35 (6 p)", "here": false}, {"id": "upfiperiod_009764", "title": "The Master's Mercurial Mistress: How Norman Mailer Courted Chaos 24 Frames per Second. ", "pages": "pp. 36-42 (7 p)", "here": false}]
-prev: {"id": "upfiperiod_009760", "title": "Fade out - Danse Macabre. "}
+nearby: [{"id": "upfiperiod_009758", "title": "Encore. Sweet Bird of Youth.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_009759", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 21 (1 p)", "here": false}, {"id": "upfiperiod_009760", "title": "Fade out. Danse Macabre.", "pages": "pp. 22-23 (2 p)", "here": false}, {"id": "upfiperiod_009761", "title": "Brief encounters. Working Class Act.", "pages": "pp. 24-25 (2 p)", "here": true}, {"id": "upfiperiod_009762", "title": "Fever pitch. ", "pages": "pp. 26-28 (3 p)", "here": false}, {"id": "upfiperiod_009763", "title": "Burnt By The Sun: Danny Boyle's Dazzling Deep-Space Spectacle. ", "pages": "pp. 30-35 (6 p)", "here": false}, {"id": "upfiperiod_009764", "title": "The Master's Mercurial Mistress: How Norman Mailer Courted Chaos 24 Frames per Second. ", "pages": "pp. 36-42 (7 p)", "here": false}]
+prev: {"id": "upfiperiod_009760", "title": "Fade out. Danse Macabre."}
 next: {"id": "upfiperiod_009762", "title": "Fever pitch. "}
-citations: {"chicago": "Harlan Jacobson, “Brief encounters - Working Class Act,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 24–25.", "mla": "Jacobson, Harlan. “Brief encounters - Working Class Act.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 24–25.", "apa": "Jacobson, H. (2007, July-Aug). Brief encounters - Working Class Act. <em>Film Comment</em>, <em>43</em>(4), 24–25."}
+citations: {"chicago": "Harlan Jacobson, “Brief encounters. Working Class Act,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 24–25.", "mla": "Jacobson, Harlan. “Brief encounters. Working Class Act.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 24–25.", "apa": "Jacobson, H. (2007, July-Aug). Brief encounters. Working Class Act. <em>Film Comment</em>, <em>43</em>(4), 24–25."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

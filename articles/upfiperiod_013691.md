@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Pulgasari (A.D. VISION)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Pulgasari</em> (A.D. VISION)."
+title: "The Video Eye of Dr. Cyclops. Pulgasari (A.D. VISION)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Pulgasari</em> (A.D. VISION)."
 permalink: "/articles/upfiperiod_013691.html"
 objectid: "upfiperiod_013691"
 article_identifier: "UPFI-TCC-PER-00269.008"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 8
 issue_total: 21
-nearby: [{"id": "upfiperiod_013688", "title": "Sakuya: Slayer of Demons: The Legends Live", "pages": "pp. 39-43 (5 p)", "here": false}, {"id": "upfiperiod_013689", "title": "Wild Zero: Brain-Dead and Proud of It", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_013690", "title": "Tell Me Something Horrifying", "pages": "pp. 48-51 (4 p)", "here": false}, {"id": "upfiperiod_013691", "title": "The Video Eye of Dr. Cyclops - <em>Pulgasari</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops - <em>Dragon Blue</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops - <em>The Crow: Salvation</em> (DIMENSION).", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops - <em>Immortality</em> (MIRAMAX).", "pages": "p. 53 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013688", "title": "Sakuya: Slayer of Demons: The Legends Live", "pages": "pp. 39-43 (5 p)", "here": false}, {"id": "upfiperiod_013689", "title": "Wild Zero: Brain-Dead and Proud of It", "pages": "pp. 44-47 (4 p)", "here": false}, {"id": "upfiperiod_013690", "title": "Tell Me Something Horrifying", "pages": "pp. 48-51 (4 p)", "here": false}, {"id": "upfiperiod_013691", "title": "The Video Eye of Dr. Cyclops. <em>Pulgasari</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops. <em>Dragon Blue</em> (A.D. VISION).", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_013693", "title": "The Video Eye of Dr. Cyclops. <em>The Crow: Salvation</em> (DIMENSION).", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_013694", "title": "The Video Eye of Dr. Cyclops. <em>Immortality</em> (MIRAMAX).", "pages": "p. 53 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013690", "title": "Tell Me Something Horrifying"}
-next: {"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops - <em>Dragon Blue</em> (A.D. VISION)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Pulgasari</em> (A.D. VISION),” <em>Fangoria</em> no. 203 (June 2001): 52.", "mla": "“The Video Eye of Dr. Cyclops - <em>Pulgasari</em> (A.D. VISION).” <em>Fangoria</em>, no. 203, June 2001, p. 52.", "apa": "(2001, June). The Video Eye of Dr. Cyclops - Pulgasari (A.D. VISION). <em>Fangoria</em>(203), 52."}
+next: {"id": "upfiperiod_013692", "title": "The Video Eye of Dr. Cyclops. <em>Dragon Blue</em> (A.D. VISION)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Pulgasari</em> (A.D. VISION),” <em>Fangoria</em> no. 203 (June 2001): 52.", "mla": "“The Video Eye of Dr. Cyclops. <em>Pulgasari</em> (A.D. VISION).” <em>Fangoria</em>, no. 203, June 2001, p. 52.", "apa": "(2001, June). The Video Eye of Dr. Cyclops. Pulgasari (A.D. VISION). <em>Fangoria</em>(203), 52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

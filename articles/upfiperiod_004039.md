@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Three of Hearts."
-title_html: "Video  - <em>Three of Hearts</em>."
+title: "Video . Three of Hearts."
+title_html: "Video . <em>Three of Hearts</em>."
 permalink: "/articles/upfiperiod_004039.html"
 objectid: "upfiperiod_004039"
 article_identifier: "UPFI-TCC-PER-00084.061"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 61
 issue_total: 123
-nearby: [{"id": "upfiperiod_004036", "title": "Video  - <em>South Central</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004037", "title": "Video  - <em>Swing Kids</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004038", "title": "Video  - <em>Teenage Mutant Ninja Turles III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004039", "title": "Video  - <em>Three of Hearts</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004040", "title": "Video  - <em>Blindsided</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004041", "title": "Video  - <em>Cthulhu Mansion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004042", "title": "Video  - <em>The Crystal Eye</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004038", "title": "Video  - <em>Teenage Mutant Ninja Turles III</em>."}
-next: {"id": "upfiperiod_004040", "title": "Video  - <em>Blindsided</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>Three of Hearts</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video  - <em>Three of Hearts</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video  - Three of Hearts. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
+nearby: [{"id": "upfiperiod_004036", "title": "Video . <em>South Central</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004037", "title": "Video . <em>Swing Kids</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004038", "title": "Video . <em>Teenage Mutant Ninja Turles III</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004039", "title": "Video . <em>Three of Hearts</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004040", "title": "Video . <em>Blindsided</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004041", "title": "Video . <em>Cthulhu Mansion</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004042", "title": "Video . <em>The Crystal Eye</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004038", "title": "Video . <em>Teenage Mutant Ninja Turles III</em>."}
+next: {"id": "upfiperiod_004040", "title": "Video . <em>Blindsided</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>Three of Hearts</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video . <em>Three of Hearts</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video . Three of Hearts. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - After Hours."
-title_html: "Video - <em>After Hours</em>."
+title: "Video. After Hours."
+title_html: "Video. <em>After Hours</em>."
 permalink: "/articles/upfiperiod_003772.html"
 objectid: "upfiperiod_003772"
 article_identifier: "UPFI-TCC-PER-00082.097"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 97
 issue_total: 158
-nearby: [{"id": "upfiperiod_003769", "title": "Video - <em>Stompin' at the Savoy</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003770", "title": "Video - <em>Talons of the Eagle</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003771", "title": "Video - <em>Twin Sisters</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003772", "title": "Video - <em>After Hours</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003773", "title": "Video - <em>Alligator</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003774", "title": "Video - <em>Alligator 2: The Mutation</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003775", "title": "Video - <em>Annie Hall</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003771", "title": "Video - <em>Twin Sisters</em>."}
-next: {"id": "upfiperiod_003773", "title": "Video - <em>Alligator</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>After Hours</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 68.", "mla": "Dean, Peter. “Video - <em>After Hours</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 68.", "apa": "Dean, P. (1993, Apr). Video - After Hours. <em>Sight and Sound</em>, <em>3</em>(4), 68."}
+nearby: [{"id": "upfiperiod_003769", "title": "Video. <em>Stompin' at the Savoy</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003770", "title": "Video. <em>Talons of the Eagle</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003771", "title": "Video. <em>Twin Sisters</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003772", "title": "Video. <em>After Hours</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003773", "title": "Video. <em>Alligator</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003774", "title": "Video. <em>Alligator 2: The Mutation</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003775", "title": "Video. <em>Annie Hall</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003771", "title": "Video. <em>Twin Sisters</em>."}
+next: {"id": "upfiperiod_003773", "title": "Video. <em>Alligator</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>After Hours</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 68.", "mla": "Dean, Peter. “Video. <em>After Hours</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 68.", "apa": "Dean, P. (1993, Apr). Video. After Hours. <em>Sight and Sound</em>, <em>3</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

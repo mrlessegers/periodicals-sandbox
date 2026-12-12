@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Samnuel Bronston last of the epic producers."
-title_html: "Software reviews - Samnuel Bronston last of the epic producers."
+title: "Software reviews. Samnuel Bronston last of the epic producers."
+title_html: "Software reviews. Samnuel Bronston last of the epic producers."
 permalink: "/articles/upfiperiod_014691.html"
 objectid: "upfiperiod_014691"
 article_identifier: "UPFI-TCC-PER-00177.023"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 23
 issue_total: 37
-nearby: [{"id": "upfiperiod_014688", "title": "Intermission - The perfect vision epic issue survey.", "pages": "pp. 96-100 (5 p)", "here": false}, {"id": "upfiperiod_014689", "title": "Software reviews - 2001: a shoot-out odyssey.", "pages": "pp. 101-104 (4 p)", "here": false}, {"id": "upfiperiod_014690", "title": "Software reviews - Epic scores.", "pages": "pp. 105-110 (6 p)", "here": false}, {"id": "upfiperiod_014691", "title": "Software reviews - Samnuel Bronston last of the epic producers.", "pages": "pp. 111-117 (7 p)", "here": true}, {"id": "upfiperiod_014692", "title": "Software reviews - Bronston and Du Pont: some legal highlights.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_014693", "title": "Software reviews - Reinventing the thriller.", "pages": "pp. 119-124 (6 p)", "here": false}, {"id": "upfiperiod_014694", "title": "Software reviews - The bridges on the river Kwai.", "pages": "pp. 125-127 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014690", "title": "Software reviews - Epic scores."}
-next: {"id": "upfiperiod_014692", "title": "Software reviews - Bronston and Du Pont: some legal highlights."}
-citations: {"chicago": "Mel Neuhaus, “Software reviews - Samnuel Bronston last of the epic producers,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 111–117.", "mla": "Neuhaus, Mel. “Software reviews - Samnuel Bronston last of the epic producers.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 111–117.", "apa": "Neuhaus, M. (1994, July). Software reviews - Samnuel Bronston last of the epic producers. <em>The Perfect Vision</em>, <em>6</em>(22), 111–117."}
+nearby: [{"id": "upfiperiod_014688", "title": "Intermission - The perfect vision epic issue survey.", "pages": "pp. 96-100 (5 p)", "here": false}, {"id": "upfiperiod_014689", "title": "Software reviews. 2001: a shoot-out odyssey.", "pages": "pp. 101-104 (4 p)", "here": false}, {"id": "upfiperiod_014690", "title": "Software reviews. Epic scores.", "pages": "pp. 105-110 (6 p)", "here": false}, {"id": "upfiperiod_014691", "title": "Software reviews. Samnuel Bronston last of the epic producers.", "pages": "pp. 111-117 (7 p)", "here": true}, {"id": "upfiperiod_014692", "title": "Software reviews. Bronston and Du Pont: some legal highlights.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_014693", "title": "Software reviews. Reinventing the thriller.", "pages": "pp. 119-124 (6 p)", "here": false}, {"id": "upfiperiod_014694", "title": "Software reviews. The bridges on the river Kwai.", "pages": "pp. 125-127 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014690", "title": "Software reviews. Epic scores."}
+next: {"id": "upfiperiod_014692", "title": "Software reviews. Bronston and Du Pont: some legal highlights."}
+citations: {"chicago": "Mel Neuhaus, “Software reviews. Samnuel Bronston last of the epic producers,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 111–117.", "mla": "Neuhaus, Mel. “Software reviews. Samnuel Bronston last of the epic producers.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 111–117.", "apa": "Neuhaus, M. (1994, July). Software reviews. Samnuel Bronston last of the epic producers. <em>The Perfect Vision</em>, <em>6</em>(22), 111–117."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

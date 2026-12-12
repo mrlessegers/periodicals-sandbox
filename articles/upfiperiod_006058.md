@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Jade."
-title_html: "Reviews - <em>Jade</em>."
+title: "Reviews. Jade."
+title_html: "Reviews. <em>Jade</em>."
 permalink: "/articles/upfiperiod_006058.html"
 objectid: "upfiperiod_006058"
 article_identifier: "UPFI-TCC-PER-00102.025"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 25
 issue_total: 91
-nearby: [{"id": "upfiperiod_006055", "title": "Reviews - <em>Elisa</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006056", "title": "Reviews - <em>Institute Benjamenta, or This Dream People Call Human Life</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006057", "title": "Reviews - <em>In the Bleak Midwinter</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_006058", "title": "Reviews - <em>Jade</em>.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_006059", "title": "Reviews - <em>Murder in the First</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006060", "title": "Reviews - <em>Panther</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_006061", "title": "Reviews - <em>The Santa Clause</em>.", "pages": "pp. 50-51 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006057", "title": "Reviews - <em>In the Bleak Midwinter</em>."}
-next: {"id": "upfiperiod_006059", "title": "Reviews - <em>Murder in the First</em>."}
-citations: {"chicago": "Mark Kermode, “Reviews - <em>Jade</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 47–48.", "mla": "Kermode, Mark. “Reviews - <em>Jade</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, pp. 47–48.", "apa": "Kermode, M. (1995, Dec). Reviews - Jade. <em>Sight and Sound</em>, <em>5</em>(12), 47–48."}
+nearby: [{"id": "upfiperiod_006055", "title": "Reviews. <em>Elisa</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_006056", "title": "Reviews. <em>Institute Benjamenta, or This Dream People Call Human Life</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_006057", "title": "Reviews. <em>In the Bleak Midwinter</em>.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_006058", "title": "Reviews. <em>Jade</em>.", "pages": "pp. 47-48 (2 p)", "here": true}, {"id": "upfiperiod_006059", "title": "Reviews. <em>Murder in the First</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006060", "title": "Reviews. <em>Panther</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_006061", "title": "Reviews. <em>The Santa Clause</em>.", "pages": "pp. 50-51 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006057", "title": "Reviews. <em>In the Bleak Midwinter</em>."}
+next: {"id": "upfiperiod_006059", "title": "Reviews. <em>Murder in the First</em>."}
+citations: {"chicago": "Mark Kermode, “Reviews. <em>Jade</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 47–48.", "mla": "Kermode, Mark. “Reviews. <em>Jade</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, pp. 47–48.", "apa": "Kermode, M. (1995, Dec). Reviews. Jade. <em>Sight and Sound</em>, <em>5</em>(12), 47–48."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Desert Hearts."
-title_html: "Video - <em>Desert Hearts</em>."
+title: "Video. Desert Hearts."
+title_html: "Video. <em>Desert Hearts</em>."
 permalink: "/articles/upfiperiod_004284.html"
 objectid: "upfiperiod_004284"
 article_identifier: "UPFI-TCC-PER-00086.077"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 77
 issue_total: 116
-nearby: [{"id": "upfiperiod_004281", "title": "Video - <em>Blue Ice</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004282", "title": "Video - <em>Cat and Mouse</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004283", "title": "Video - <em>Les Choses de la vie (The Things of Life)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004284", "title": "Video - <em>Desert Hearts</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004285", "title": "Video - <em>Diary of a Lost Girl (Das Tagebuch einer Verlorenen)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004286", "title": "Video - <em>Driving Miss Daisy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004287", "title": "Video - <em>Eigth O'Clock Walk</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004283", "title": "Video - <em>Les Choses de la vie (The Things of Life)</em>."}
-next: {"id": "upfiperiod_004285", "title": "Video - <em>Diary of a Lost Girl (Das Tagebuch einer Verlorenen)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Desert Hearts</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Desert Hearts</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - Desert Hearts. <em>Sight and Sound</em>, <em>4</em>(3), 62."}
+nearby: [{"id": "upfiperiod_004281", "title": "Video. <em>Blue Ice</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004282", "title": "Video. <em>Cat and Mouse</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004283", "title": "Video. <em>Les Choses de la vie (The Things of Life)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004284", "title": "Video. <em>Desert Hearts</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004285", "title": "Video. <em>Diary of a Lost Girl (Das Tagebuch einer Verlorenen)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004286", "title": "Video. <em>Driving Miss Daisy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004287", "title": "Video. <em>Eigth O'Clock Walk</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004283", "title": "Video. <em>Les Choses de la vie (The Things of Life)</em>."}
+next: {"id": "upfiperiod_004285", "title": "Video. <em>Diary of a Lost Girl (Das Tagebuch einer Verlorenen)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Desert Hearts</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Desert Hearts</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. Desert Hearts. <em>Sight and Sound</em>, <em>4</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

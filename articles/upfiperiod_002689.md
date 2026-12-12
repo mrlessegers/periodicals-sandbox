@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - The Changing Face of Film."
-title_html: "Editorial - The Changing Face of Film."
+title: "Editorial. The Changing Face of Film."
+title_html: "Editorial. The Changing Face of Film."
 permalink: "/articles/upfiperiod_002689.html"
 objectid: "upfiperiod_002689"
 article_identifier: "UPFI-TCC-PER-00069.001"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 1
 issue_total: 34
-nearby: [{"id": "upfiperiod_002689", "title": "Editorial - The Changing Face of Film.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002690", "title": "End of the Road Rides Again Revival of a Sixties Anti-Establishment Classic", "pages": "pp. 4-9 (6 p)", "here": false}, {"id": "upfiperiod_002691", "title": "The Invisible War Within the Military: An Interview with Kirby Dick.", "pages": "pp. 10-15 (6 p)", "here": false}, {"id": "upfiperiod_002692", "title": "Detroit: An Urban Zombie - Mowtown Images in Three New Documentaries.", "pages": "pp. 16-21 (6 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002689", "title": "Editorial. The Changing Face of Film.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002690", "title": "End of the Road Rides Again Revival of a Sixties Anti-Establishment Classic", "pages": "pp. 4-9 (6 p)", "here": false}, {"id": "upfiperiod_002691", "title": "The Invisible War Within the Military: An Interview with Kirby Dick.", "pages": "pp. 10-15 (6 p)", "here": false}, {"id": "upfiperiod_002692", "title": "Detroit: An Urban Zombie - Mowtown Images in Three New Documentaries.", "pages": "pp. 16-21 (6 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_002690", "title": "End of the Road Rides Again Revival of a Sixties Anti-Establishment Classic"}
-citations: {"chicago": "The Editor, “Editorial - The Changing Face of Film,” <em>Cineaste</em> 37, no. 4 (Fall 2012): 1.", "mla": "The Editor. “Editorial - The Changing Face of Film.” <em>Cineaste</em>, vol. 37, no. 4, Fall 2012, p. 1.", "apa": "The Editor (2012, Fall). Editorial - The Changing Face of Film. <em>Cineaste</em>, <em>37</em>(4), 1."}
+citations: {"chicago": "The Editor, “Editorial. The Changing Face of Film,” <em>Cineaste</em> 37, no. 4 (Fall 2012): 1.", "mla": "The Editor. “Editorial. The Changing Face of Film.” <em>Cineaste</em>, vol. 37, no. 4, Fall 2012, p. 1.", "apa": "The Editor (2012, Fall). Editorial. The Changing Face of Film. <em>Cineaste</em>, <em>37</em>(4), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

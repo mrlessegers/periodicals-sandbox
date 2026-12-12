@@ -26,7 +26,7 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 56
-nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic - Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic - Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001028", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001029", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001030", "title": "Hollywood Gothic. Father of Frankenstein.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_001031", "title": "Hollywood Gothic. Mighty Marvel Studious.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001029", "title": "Release Schedule."}
 citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 29, no. 6 & 7 (Nov 1997): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 29, no. 6 & 7, Nov 1997, p. 3.", "apa": "Clarke, F. S. (1997, Nov). Editorial. <em>Cinefantastique</em>, <em>29</em>(6 & 7), 3."}

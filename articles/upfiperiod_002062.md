@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - The Hole."
-title_html: "On Screen - <em>The Hole</em>."
+title: "On Screen. The Hole."
+title_html: "On Screen. <em>The Hole</em>."
 permalink: "/articles/upfiperiod_002062.html"
 objectid: "upfiperiod_002062"
 article_identifier: "UPFI-TCC-PER-00049.016"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 16
 issue_total: 30
-nearby: [{"id": "upfiperiod_002059", "title": "On Screen - <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002060", "title": "On Screen - <em>Three Corners (Tatsulok)</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_002061", "title": "On Screen - <em>Flowers of Shanghai (Hai Shang Hua)</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_002062", "title": "On Screen - <em>The Hole</em>.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_002063", "title": "The 4th Jewish Film Festival - Berlin.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_002064", "title": "The Philippines - Renewed Vigour.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002065", "title": "Festivals - Berlin.", "pages": "pp. 50-51 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002061", "title": "On Screen - <em>Flowers of Shanghai (Hai Shang Hua)</em>."}
+nearby: [{"id": "upfiperiod_002059", "title": "On Screen. <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002060", "title": "On Screen. <em>Three Corners (Tatsulok)</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_002061", "title": "On Screen. <em>Flowers of Shanghai (Hai Shang Hua)</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_002062", "title": "On Screen. <em>The Hole</em>.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_002063", "title": "The 4th Jewish Film Festival - Berlin.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_002064", "title": "The Philippines - Renewed Vigour.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002065", "title": "Festivals. Berlin.", "pages": "pp. 50-51 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002061", "title": "On Screen. <em>Flowers of Shanghai (Hai Shang Hua)</em>."}
 next: {"id": "upfiperiod_002063", "title": "The 4th Jewish Film Festival - Berlin."}
-citations: {"chicago": "Chang Da-Chun, “On Screen - <em>The Hole</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 45–46.", "mla": "Da-Chun, Chang. “On Screen - <em>The Hole</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 45–46.", "apa": "Da-Chun, C. (1998). On Screen - The Hole. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 45–46."}
+citations: {"chicago": "Chang Da-Chun, “On Screen. <em>The Hole</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 45–46.", "mla": "Da-Chun, Chang. “On Screen. <em>The Hole</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 45–46.", "apa": "Da-Chun, C. (1998). On Screen. The Hole. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 45–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

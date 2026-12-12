@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Tokyo Story (Tokyo Monogatari)."
-title_html: "Video - <em>Tokyo Story (Tokyo Monogatari)</em>."
+title: "Video. Tokyo Story (Tokyo Monogatari)."
+title_html: "Video. <em>Tokyo Story (Tokyo Monogatari)</em>."
 permalink: "/articles/upfiperiod_004445.html"
 objectid: "upfiperiod_004445"
 article_identifier: "UPFI-TCC-PER-00087.121"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 121
 issue_total: 121
-nearby: [{"id": "upfiperiod_004442", "title": "Video - <em>Tales of Ordinary Madness (Storie di ordinaria follia)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004443", "title": "Video - <em>Theorem (Teorema)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004444", "title": "Video - <em>The Three Sisters</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004445", "title": "Video - <em>Tokyo Story (Tokyo Monogatari)</em>.", "pages": "p. 63 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_004444", "title": "Video - <em>The Three Sisters</em>."}
+nearby: [{"id": "upfiperiod_004442", "title": "Video. <em>Tales of Ordinary Madness (Storie di ordinaria follia)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004443", "title": "Video. <em>Theorem (Teorema)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004444", "title": "Video. <em>The Three Sisters</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004445", "title": "Video. <em>Tokyo Story (Tokyo Monogatari)</em>.", "pages": "p. 63 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_004444", "title": "Video. <em>The Three Sisters</em>."}
 next: null
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Tokyo Story (Tokyo Monogatari)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Tokyo Story (Tokyo Monogatari)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Tokyo Story (Tokyo Monogatari). <em>Sight and Sound</em>, <em>4</em>(4), 63."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Tokyo Story (Tokyo Monogatari)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Tokyo Story (Tokyo Monogatari)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Tokyo Story (Tokyo Monogatari). <em>Sight and Sound</em>, <em>4</em>(4), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

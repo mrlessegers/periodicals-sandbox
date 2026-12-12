@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Disney's the kid."
-title_html: "Reviews - Disney's the kid."
+title: "Reviews. Disney's the kid."
+title_html: "Reviews. Disney's the kid."
 permalink: "/articles/upfiperiod_008272.html"
 objectid: "upfiperiod_008272"
 article_identifier: "UPFI-TCC-PER-00122.028"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 28
 issue_total: 99
-nearby: [{"id": "upfiperiod_008269", "title": "Reviews - Book of shadows blair witch 2.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008270", "title": "Reviews - Chopper.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008271", "title": "Reviews - Chuck&Buck.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008272", "title": "Reviews - Disney's the kid.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_008273", "title": "Reviews - Duets.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_008274", "title": "Reviews - East-west.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008275", "title": "Reviews - Flawless.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008271", "title": "Reviews - Chuck&Buck."}
-next: {"id": "upfiperiod_008273", "title": "Reviews - Duets."}
-citations: {"chicago": "Rob White, “Reviews - Disney's the kid,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 44–45.", "mla": "White, Rob. “Reviews - Disney's the kid.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, pp. 44–45.", "apa": "White, R. (2000, Dec). Reviews - Disney's the kid. <em>Sight and Sound</em>, <em>10</em>(12), 44–45."}
+nearby: [{"id": "upfiperiod_008269", "title": "Reviews. Book of shadows blair witch 2.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008270", "title": "Reviews. Chopper.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008271", "title": "Reviews. Chuck&Buck.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008272", "title": "Reviews. Disney's the kid.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_008273", "title": "Reviews. Duets.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_008274", "title": "Reviews. East-west.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008275", "title": "Reviews. Flawless.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008271", "title": "Reviews. Chuck&Buck."}
+next: {"id": "upfiperiod_008273", "title": "Reviews. Duets."}
+citations: {"chicago": "Rob White, “Reviews. Disney's the kid,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 44–45.", "mla": "White, Rob. “Reviews. Disney's the kid.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, pp. 44–45.", "apa": "White, R. (2000, Dec). Reviews. Disney's the kid. <em>Sight and Sound</em>, <em>10</em>(12), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Retroactive."
-title_html: "Video - Retroactive."
+title: "Video. Retroactive."
+title_html: "Video. Retroactive."
 permalink: "/articles/upfiperiod_008102.html"
 objectid: "upfiperiod_008102"
 article_identifier: "UPFI-TCC-PER-00120.070"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 70
 issue_total: 105
-nearby: [{"id": "upfiperiod_008099", "title": "Video - Let it be me.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008100", "title": "Video - Love to kill.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008101", "title": "Video - Rebound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008102", "title": "Video - Retroactive.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008103", "title": "Video - The sixth man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008104", "title": "Video - Stag.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008105", "title": "Video - Twelve angry men.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008101", "title": "Video - Rebound."}
-next: {"id": "upfiperiod_008103", "title": "Video - The sixth man."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Retroactive,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Retroactive.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video - Retroactive. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
+nearby: [{"id": "upfiperiod_008099", "title": "Video. Let it be me.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008100", "title": "Video. Love to kill.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008101", "title": "Video. Rebound.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008102", "title": "Video. Retroactive.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008103", "title": "Video. The sixth man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008104", "title": "Video. Stag.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008105", "title": "Video. Twelve angry men.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008101", "title": "Video. Rebound."}
+next: {"id": "upfiperiod_008103", "title": "Video. The sixth man."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Retroactive,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Retroactive.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, July). Video. Retroactive. <em>Sight and Sound</em>, <em>8</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

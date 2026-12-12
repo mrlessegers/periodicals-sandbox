@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."
-title_html: "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."
+title: "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."
+title_html: "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation."
 permalink: "/articles/upfiperiod_002788.html"
 objectid: "upfiperiod_002788"
 article_identifier: "UPFI-TCC-PER-00071.028"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 28
 issue_total: 38
-nearby: [{"id": "upfiperiod_002785", "title": "Staff Recommendations - The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations - That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews - A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002788", "title": "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_002789", "title": "Book Reviews - Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002790", "title": "Book Reviews - Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_002791", "title": "Book Reviews - Phantom Ladies: Hollywood Horror and the Home Front.", "pages": "pp. 74-75 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002787", "title": "Book Reviews - A Kim Jong-II Production."}
-next: {"id": "upfiperiod_002789", "title": "Book Reviews - Andre Bazin's New Media."}
-citations: {"chicago": "A. S. Hamrah, “Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 70–71.", "mla": "Hamrah, A. S.. “Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 70–71.", "apa": "Hamrah, A. S. (2015, Fall). Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation. <em>Cineaste</em>, <em>40</em>(4), 70–71."}
+nearby: [{"id": "upfiperiod_002785", "title": "Staff Recommendations. The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations. That Man from Rio.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002787", "title": "Book Reviews. A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002788", "title": "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": true}, {"id": "upfiperiod_002789", "title": "Book Reviews. Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002790", "title": "Book Reviews. Asghar Farhadi: Life and Cinema.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_002791", "title": "Book Reviews. Phantom Ladies: Hollywood Horror and the Home Front.", "pages": "pp. 74-75 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002787", "title": "Book Reviews. A Kim Jong-II Production."}
+next: {"id": "upfiperiod_002789", "title": "Book Reviews. Andre Bazin's New Media."}
+citations: {"chicago": "A. S. Hamrah, “Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 70–71.", "mla": "Hamrah, A. S.. “Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 70–71.", "apa": "Hamrah, A. S. (2015, Fall). Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation. <em>Cineaste</em>, <em>40</em>(4), 70–71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

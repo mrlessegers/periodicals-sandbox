@@ -26,7 +26,7 @@ issue_year: "2000"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_013635", "title": "Nightmare Library - <em>Forgotten Horrors: The Definitive Edition</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013636", "title": "Aured Rises from the Tomb!", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_013637", "title": "DVD & Laser Spotlight", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013638", "title": "Snails and Smiles", "pages": "pp. 74-77, 82 (5 p)", "here": true}]
+nearby: [{"id": "upfiperiod_013635", "title": "Nightmare Library. <em>Forgotten Horrors: The Definitive Edition</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013636", "title": "Aured Rises from the Tomb!", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_013637", "title": "DVD & Laser Spotlight", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013638", "title": "Snails and Smiles", "pages": "pp. 74-77, 82 (5 p)", "here": true}]
 prev: {"id": "upfiperiod_013637", "title": "DVD & Laser Spotlight"}
 next: null
 citations: {"chicago": "Tom Weaver, “Snails and Smiles,” <em>Fangoria</em> no. 189 (Jan 2000): 74–77, 82.", "mla": "Weaver, Tom. “Snails and Smiles.” <em>Fangoria</em>, no. 189, Jan 2000, pp. 74–77, 82.", "apa": "Weaver, T. (2000, Jan). Snails and Smiles. <em>Fangoria</em>(189), 74–77, 82."}

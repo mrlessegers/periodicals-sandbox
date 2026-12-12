@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Private View - Rough humuor."
-title_html: "Private View - Rough humuor. "
+title: "Private View. Rough humuor."
+title_html: "Private View. Rough humuor."
 permalink: "/articles/upfiperiod_005200.html"
 objectid: "upfiperiod_005200"
 article_identifier: "UPFI-TCC-PER-00094.068"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 68
 issue_total: 93
-nearby: [{"id": "upfiperiod_005197", "title": "Video - No Surrender.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005198", "title": "Video - Red Scorpion 2.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005199", "title": "Video - Scam.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005200", "title": "Private View - Rough humuor. ", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005201", "title": "Video - Silent Hunter.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005202", "title": "Video - We're Back: A Dinosaur's Story.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005203", "title": "Video - Amos & Andrew.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005199", "title": "Video - Scam."}
-next: {"id": "upfiperiod_005201", "title": "Video - Silent Hunter."}
-citations: {"chicago": "Candy Guard, “Private View - Rough humuor,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Guard, Candy. “Private View - Rough humuor.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Guard, C. (1995, Jan). Private View - Rough humuor. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
+nearby: [{"id": "upfiperiod_005197", "title": "Video. No Surrender.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005198", "title": "Video. Red Scorpion 2.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005199", "title": "Video. Scam.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005200", "title": "Private View. Rough humuor.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005201", "title": "Video. Silent Hunter.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005202", "title": "Video. We're Back: A Dinosaur's Story.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005203", "title": "Video. Amos & Andrew.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005199", "title": "Video. Scam."}
+next: {"id": "upfiperiod_005201", "title": "Video. Silent Hunter."}
+citations: {"chicago": "Candy Guard, “Private View. Rough humuor,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Guard, Candy. “Private View. Rough humuor.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Guard, C. (1995, Jan). Private View. Rough humuor. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

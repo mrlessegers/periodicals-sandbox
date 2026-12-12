@@ -26,8 +26,8 @@ issue_year: "1995"
 link_external: ""
 position: 2
 issue_total: 157
-nearby: [{"id": "upfiperiod_005876", "title": "Editorial - Purity and prejudice.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005877", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005878", "title": "Dumb Lugs and Femme Fatales.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005879", "title": "After the Riot.", "pages": "pp. 12-14 (2 p)", "here": false}, {"id": "upfiperiod_005880", "title": "Chilling and Very Hot.", "pages": "pp. 16-19 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_005876", "title": "Editorial - Purity and prejudice."}
+nearby: [{"id": "upfiperiod_005876", "title": "Editorial. Purity and prejudice.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005877", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005878", "title": "Dumb Lugs and Femme Fatales.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005879", "title": "After the Riot.", "pages": "pp. 12-14 (2 p)", "here": false}, {"id": "upfiperiod_005880", "title": "Chilling and Very Hot.", "pages": "pp. 16-19 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_005876", "title": "Editorial. Purity and prejudice."}
 next: {"id": "upfiperiod_005878", "title": "Dumb Lugs and Femme Fatales."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, pp. 4–5.", "apa": "(1995, Nov). The Business. <em>Sight and Sound</em>, <em>5</em>(11), 4–5."}
 location: "Teddy Co Periodical Collection Section"

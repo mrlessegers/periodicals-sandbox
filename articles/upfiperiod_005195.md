@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Heart and Souls."
-title_html: "Video - Heart and Souls."
+title: "Video. Heart and Souls."
+title_html: "Video. Heart and Souls."
 permalink: "/articles/upfiperiod_005195.html"
 objectid: "upfiperiod_005195"
 article_identifier: "UPFI-TCC-PER-00094.063"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 63
 issue_total: 93
-nearby: [{"id": "upfiperiod_005192", "title": "Video - Bachelor Jamboree.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005193", "title": "Video - Ebbtide.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005194", "title": "Video - Fast Getaway II.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005195", "title": "Video - Heart and Souls.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005196", "title": "Video - High Boot Benny.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005197", "title": "Video - No Surrender.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005198", "title": "Video - Red Scorpion 2.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005194", "title": "Video - Fast Getaway II."}
-next: {"id": "upfiperiod_005196", "title": "Video - High Boot Benny."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Heart and Souls,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video - Heart and Souls.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Heart and Souls. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
+nearby: [{"id": "upfiperiod_005192", "title": "Video. Bachelor Jamboree.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005193", "title": "Video. Ebbtide.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005194", "title": "Video. Fast Getaway II.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005195", "title": "Video. Heart and Souls.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005196", "title": "Video. High Boot Benny.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005197", "title": "Video. No Surrender.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005198", "title": "Video. Red Scorpion 2.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005194", "title": "Video. Fast Getaway II."}
+next: {"id": "upfiperiod_005196", "title": "Video. High Boot Benny."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Heart and Souls,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video. Heart and Souls.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Heart and Souls. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

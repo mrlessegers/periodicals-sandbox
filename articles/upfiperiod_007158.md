@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Executive decision."
-title_html: "Video - Executive decision."
+title: "Video. Executive decision."
+title_html: "Video. Executive decision."
 permalink: "/articles/upfiperiod_007158.html"
 objectid: "upfiperiod_007158"
 article_identifier: "UPFI-TCC-PER-00111.106"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 106
 issue_total: 125
-nearby: [{"id": "upfiperiod_007155", "title": "Private view - Slipper shots.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007156", "title": "Video - The big blue.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007157", "title": "Video - Dark star.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007158", "title": "Video - Executive decision.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007159", "title": "Video - The girl in the boat.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007160", "title": "Video - Interios.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007161", "title": "Video - Ladies who do.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007157", "title": "Video - Dark star."}
-next: {"id": "upfiperiod_007159", "title": "Video - The girl in the boat."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Executive decision,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Executive decision.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video - Executive decision. <em>Sight and Sound</em>, <em>7</em>(8), 61."}
+nearby: [{"id": "upfiperiod_007155", "title": "Private view. Slipper shots.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007156", "title": "Video. The big blue.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007157", "title": "Video. Dark star.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007158", "title": "Video. Executive decision.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_007159", "title": "Video. The girl in the boat.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007160", "title": "Video. Interios.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007161", "title": "Video. Ladies who do.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007157", "title": "Video. Dark star."}
+next: {"id": "upfiperiod_007159", "title": "Video. The girl in the boat."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Executive decision,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Executive decision.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 61.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video. Executive decision. <em>Sight and Sound</em>, <em>7</em>(8), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

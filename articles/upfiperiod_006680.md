@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Arrival."
-title_html: "Video - <em>The Arrival</em>."
+title: "Video. The Arrival."
+title_html: "Video. <em>The Arrival</em>."
 permalink: "/articles/upfiperiod_006680.html"
 objectid: "upfiperiod_006680"
 article_identifier: "UPFI-TCC-PER-00107.052"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 52
 issue_total: 97
-nearby: [{"id": "upfiperiod_006677", "title": "Video - <em>Jane Eyre</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006678", "title": "Video - <em>Stealing Beauty/Io ballo da sola/Beaute volee</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006679", "title": "Video - <em>Twister</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006680", "title": "Video - <em>The Arrival</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006681", "title": "Video - <em>Evil Has a Face</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006682", "title": "Video - <em>A Family Thing</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006683", "title": "Video - <em>Little Witches</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006679", "title": "Video - <em>Twister</em>."}
-next: {"id": "upfiperiod_006681", "title": "Video - <em>Evil Has a Face</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>The Arrival</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>The Arrival</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - The Arrival. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
+nearby: [{"id": "upfiperiod_006677", "title": "Video. <em>Jane Eyre</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006678", "title": "Video. <em>Stealing Beauty/Io ballo da sola/Beaute volee</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006679", "title": "Video. <em>Twister</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006680", "title": "Video. <em>The Arrival</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_006681", "title": "Video. <em>Evil Has a Face</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006682", "title": "Video. <em>A Family Thing</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006683", "title": "Video. <em>Little Witches</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006679", "title": "Video. <em>Twister</em>."}
+next: {"id": "upfiperiod_006681", "title": "Video. <em>Evil Has a Face</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>The Arrival</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>The Arrival</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. The Arrival. <em>Sight and Sound</em>, <em>7</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Lies of the Twins."
-title_html: "Video - <em>Lies of the Twins</em>."
+title: "Video. Lies of the Twins."
+title_html: "Video. <em>Lies of the Twins</em>."
 permalink: "/articles/upfiperiod_003226.html"
 objectid: "upfiperiod_003226"
 article_identifier: "UPFI-TCC-PER-00078.076"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 76
 issue_total: 145
-nearby: [{"id": "upfiperiod_003223", "title": "Video - <em>Hurricane Smith</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003224", "title": "Video - <em>I Posed for Playboy</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003225", "title": "Video - <em>Killer Image</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003226", "title": "Video - <em>Lies of the Twins</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003227", "title": "Video - <em>Live from Death Row</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003228", "title": "Video - <em>Past Midnight</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003229", "title": "Video - <em>Pranks</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003225", "title": "Video - <em>Killer Image</em>."}
-next: {"id": "upfiperiod_003227", "title": "Video - <em>Live from Death Row</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Lies of the Twins</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video - <em>Lies of the Twins</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video - Lies of the Twins. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
+nearby: [{"id": "upfiperiod_003223", "title": "Video. <em>Hurricane Smith</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003224", "title": "Video. <em>I Posed for Playboy</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003225", "title": "Video. <em>Killer Image</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003226", "title": "Video. <em>Lies of the Twins</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003227", "title": "Video. <em>Live from Death Row</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003228", "title": "Video. <em>Past Midnight</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003229", "title": "Video. <em>Pranks</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003225", "title": "Video. <em>Killer Image</em>."}
+next: {"id": "upfiperiod_003227", "title": "Video. <em>Live from Death Row</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Lies of the Twins</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video. <em>Lies of the Twins</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video. Lies of the Twins. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

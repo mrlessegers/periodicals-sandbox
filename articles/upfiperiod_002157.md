@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Distance."
-title_html: "On Screen - <em>Distance</em>."
+title: "On Screen. Distance."
+title_html: "On Screen. <em>Distance</em>."
 permalink: "/articles/upfiperiod_002157.html"
 objectid: "upfiperiod_002157"
 article_identifier: "UPFI-TCC-PER-00052.011"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 11
 issue_total: 34
-nearby: [{"id": "upfiperiod_002154", "title": "On Screen - <em>The Girl (Ek Je Aachhey Kanya)</em>.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_002155", "title": "On Screen - <em>Moonsoon Wedding</em>.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_002156", "title": "On Screen - <em>Desert Moon (Tsuki No Sabaku)</em>.", "pages": "pp. 25-26 (2 p)", "here": false}, {"id": "upfiperiod_002157", "title": "On Screen - <em>Distance</em>.", "pages": "pp. 27-28 (2 p)", "here": true}, {"id": "upfiperiod_002158", "title": "On Screen - <em>Spirited Away (Sen To Chihiro No Kamikakuishi)</em>.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_002159", "title": "On Screen - <em>Beternut Beauty (Ai Ni Ai Wo)</em>.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_002160", "title": "On Screen - <em>Suriyathai</em>.", "pages": "pp. 30-31 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002156", "title": "On Screen - <em>Desert Moon (Tsuki No Sabaku)</em>."}
-next: {"id": "upfiperiod_002158", "title": "On Screen - <em>Spirited Away (Sen To Chihiro No Kamikakuishi)</em>."}
-citations: {"chicago": "Mark Schilling, “On Screen - <em>Distance</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 53, no. 1 (Autumn 2001): 27–28.", "mla": "Schilling, Mark. “On Screen - <em>Distance</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 53, no. 1, Autumn 2001, pp. 27–28.", "apa": "Schilling, M. (2001, Autumn). On Screen - Distance. <em>Cinemaya: The Asian Film Quarterly</em>, <em>53</em>(1), 27–28."}
+nearby: [{"id": "upfiperiod_002154", "title": "On Screen. <em>The Girl (Ek Je Aachhey Kanya)</em>.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_002155", "title": "On Screen. <em>Moonsoon Wedding</em>.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_002156", "title": "On Screen. <em>Desert Moon (Tsuki No Sabaku)</em>.", "pages": "pp. 25-26 (2 p)", "here": false}, {"id": "upfiperiod_002157", "title": "On Screen. <em>Distance</em>.", "pages": "pp. 27-28 (2 p)", "here": true}, {"id": "upfiperiod_002158", "title": "On Screen. <em>Spirited Away (Sen To Chihiro No Kamikakuishi)</em>.", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_002159", "title": "On Screen. <em>Beternut Beauty (Ai Ni Ai Wo)</em>.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_002160", "title": "On Screen. <em>Suriyathai</em>.", "pages": "pp. 30-31 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002156", "title": "On Screen. <em>Desert Moon (Tsuki No Sabaku)</em>."}
+next: {"id": "upfiperiod_002158", "title": "On Screen. <em>Spirited Away (Sen To Chihiro No Kamikakuishi)</em>."}
+citations: {"chicago": "Mark Schilling, “On Screen. <em>Distance</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 53, no. 1 (Autumn 2001): 27–28.", "mla": "Schilling, Mark. “On Screen. <em>Distance</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 53, no. 1, Autumn 2001, pp. 27–28.", "apa": "Schilling, M. (2001, Autumn). On Screen. Distance. <em>Cinemaya: The Asian Film Quarterly</em>, <em>53</em>(1), 27–28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

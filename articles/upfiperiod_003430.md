@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Sibling Rivalry."
-title_html: "Video - <em>Sibling Rivalry</em>."
+title: "Video. Sibling Rivalry."
+title_html: "Video. <em>Sibling Rivalry</em>."
 permalink: "/articles/upfiperiod_003430.html"
 objectid: "upfiperiod_003430"
 article_identifier: "UPFI-TCC-PER-00079.134"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 134
 issue_total: 151
-nearby: [{"id": "upfiperiod_003427", "title": "Video - <em>The Quiet Man</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003428", "title": "Video - <em>Salmonberries</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003429", "title": "Video - <em>Show Boat</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003430", "title": "Video - <em>Sibling Rivalry</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003431", "title": "Video - <em>Singin' in the Rain</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003432", "title": "Video - <em>Sleeping with the Energy</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003433", "title": "Video - <em>Sunday in the Country (Un Dimanche a la campagne)</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003429", "title": "Video - <em>Show Boat</em>."}
-next: {"id": "upfiperiod_003431", "title": "Video - <em>Singin' in the Rain</em>."}
-citations: {"chicago": "William Green, “Video - <em>Sibling Rivalry</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 69.", "mla": "Green, William. “Video - <em>Sibling Rivalry</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 69.", "apa": "Green, W. (1992, Oct). Video - Sibling Rivalry. <em>Sight and Sound</em>, <em>2</em>(6), 69."}
+nearby: [{"id": "upfiperiod_003427", "title": "Video. <em>The Quiet Man</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003428", "title": "Video. <em>Salmonberries</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003429", "title": "Video. <em>Show Boat</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003430", "title": "Video. <em>Sibling Rivalry</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003431", "title": "Video. <em>Singin' in the Rain</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003432", "title": "Video. <em>Sleeping with the Energy</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003433", "title": "Video. <em>Sunday in the Country (Un Dimanche a la campagne)</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003429", "title": "Video. <em>Show Boat</em>."}
+next: {"id": "upfiperiod_003431", "title": "Video. <em>Singin' in the Rain</em>."}
+citations: {"chicago": "William Green, “Video. <em>Sibling Rivalry</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 69.", "mla": "Green, William. “Video. <em>Sibling Rivalry</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 69.", "apa": "Green, W. (1992, Oct). Video. Sibling Rivalry. <em>Sight and Sound</em>, <em>2</em>(6), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

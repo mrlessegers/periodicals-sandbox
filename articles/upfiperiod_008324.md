@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Rebecca."
-title_html: "Video - Rebecca."
+title: "Video. Rebecca."
+title_html: "Video. Rebecca."
 permalink: "/articles/upfiperiod_008324.html"
 objectid: "upfiperiod_008324"
 article_identifier: "UPFI-TCC-PER-00122.080"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 80
 issue_total: 99
-nearby: [{"id": "upfiperiod_008321", "title": "Video - The Paradine case.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008322", "title": "Video - The perfect storm.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008323", "title": "Video - Prizzi's horror.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008324", "title": "Video - Rebecca.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008325", "title": "Video - Ride with the devil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008326", "title": "Video - Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008327", "title": "Video - Silkwood.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008323", "title": "Video - Prizzi's horror."}
-next: {"id": "upfiperiod_008325", "title": "Video - Ride with the devil."}
-citations: {"chicago": "Geoffrey Macnab, “Video - Rebecca,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video - Rebecca.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video - Rebecca. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
+nearby: [{"id": "upfiperiod_008321", "title": "Video. The Paradine case.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008322", "title": "Video. The perfect storm.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008323", "title": "Video. Prizzi's horror.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008324", "title": "Video. Rebecca.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008325", "title": "Video. Ride with the devil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008326", "title": "Video. Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008327", "title": "Video. Silkwood.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008323", "title": "Video. Prizzi's horror."}
+next: {"id": "upfiperiod_008325", "title": "Video. Ride with the devil."}
+citations: {"chicago": "Geoffrey Macnab, “Video. Rebecca,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video. Rebecca.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video. Rebecca. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

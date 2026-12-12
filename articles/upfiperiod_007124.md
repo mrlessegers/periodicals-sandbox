@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Warriors of virtue."
-title_html: "Reviews - Warriors of virtue."
+title: "Reviews. Warriors of virtue."
+title_html: "Reviews. Warriors of virtue."
 permalink: "/articles/upfiperiod_007124.html"
 objectid: "upfiperiod_007124"
 article_identifier: "UPFI-TCC-PER-00111.072"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 72
 issue_total: 125
-nearby: [{"id": "upfiperiod_007121", "title": "Reviews - Speed 2 cruise control.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007122", "title": "Reviews - Stephen King's thinner.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_007123", "title": "Reviews - Tierra.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007124", "title": "Reviews - Warriors of virtue.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_007125", "title": "Video - Crimetime.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007126", "title": "Video - Daylight.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007127", "title": "Video - Secret beyond the door...", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007123", "title": "Reviews - Tierra."}
-next: {"id": "upfiperiod_007125", "title": "Video - Crimetime."}
-citations: {"chicago": "Robin Dougherty, “Reviews - Warriors of virtue,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 57.", "mla": "Dougherty, Robin. “Reviews - Warriors of virtue.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 57.", "apa": "Dougherty, R. (1997, Aug). Reviews - Warriors of virtue. <em>Sight and Sound</em>, <em>7</em>(8), 57."}
+nearby: [{"id": "upfiperiod_007121", "title": "Reviews. Speed 2 cruise control.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007122", "title": "Reviews. Stephen King's thinner.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_007123", "title": "Reviews. Tierra.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007124", "title": "Reviews. Warriors of virtue.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_007125", "title": "Video. Crimetime.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007126", "title": "Video. Daylight.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007127", "title": "Video. Secret beyond the door...", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007123", "title": "Reviews. Tierra."}
+next: {"id": "upfiperiod_007125", "title": "Video. Crimetime."}
+citations: {"chicago": "Robin Dougherty, “Reviews. Warriors of virtue,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 57.", "mla": "Dougherty, Robin. “Reviews. Warriors of virtue.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 57.", "apa": "Dougherty, R. (1997, Aug). Reviews. Warriors of virtue. <em>Sight and Sound</em>, <em>7</em>(8), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

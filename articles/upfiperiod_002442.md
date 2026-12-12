@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - The Devil Wears Prada."
-title_html: "Film Reviews - The Devil Wears Prada."
+title: "Film Reviews. The Devil Wears Prada."
+title_html: "Film Reviews. The Devil Wears Prada."
 permalink: "/articles/upfiperiod_002442.html"
 objectid: "upfiperiod_002442"
 article_identifier: "UPFI-TCC-PER-00063.008"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 8
 issue_total: 39
-nearby: [{"id": "upfiperiod_002439", "title": "Say Cheese! Operation Iraqi Freedom on Film.", "pages": "pp. 30-36 (7 p)", "here": false}, {"id": "upfiperiod_002440", "title": "The Ravages of War and Occupation: An Interview with James Longley.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_002441", "title": "The Art of Memory: Andrzej Wajda's War Trilogy.", "pages": "pp. 42-47 (6 p)", "here": false}, {"id": "upfiperiod_002442", "title": "Film Reviews - The Devil Wears Prada.", "pages": "pp. 48-50 (3 p)", "here": true}, {"id": "upfiperiod_002443", "title": "Film Reviews - An Inconvenient Truth.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002444", "title": "Film Reviews - Hollywoodland.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002445", "title": "Film Reviews - When the Levees Broke.", "pages": "pp. 54-56 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002439", "title": "Say Cheese! Operation Iraqi Freedom on Film.", "pages": "pp. 30-36 (7 p)", "here": false}, {"id": "upfiperiod_002440", "title": "The Ravages of War and Occupation: An Interview with James Longley.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_002441", "title": "The Art of Memory: Andrzej Wajda's War Trilogy.", "pages": "pp. 42-47 (6 p)", "here": false}, {"id": "upfiperiod_002442", "title": "Film Reviews. The Devil Wears Prada.", "pages": "pp. 48-50 (3 p)", "here": true}, {"id": "upfiperiod_002443", "title": "Film Reviews. An Inconvenient Truth.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002444", "title": "Film Reviews. Hollywoodland.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002445", "title": "Film Reviews. When the Levees Broke.", "pages": "pp. 54-56 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_002441", "title": "The Art of Memory: Andrzej Wajda's War Trilogy."}
-next: {"id": "upfiperiod_002443", "title": "Film Reviews - An Inconvenient Truth."}
-citations: {"chicago": "Martha P. Nochimson, “Film Reviews - The Devil Wears Prada,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 48–50.", "mla": "Nochimson, Martha P.. “Film Reviews - The Devil Wears Prada.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 48–50.", "apa": "Nochimson, M. P. (2006, Winter). Film Reviews - The Devil Wears Prada. <em>Cineaste</em>, <em>32</em>(1), 48–50."}
+next: {"id": "upfiperiod_002443", "title": "Film Reviews. An Inconvenient Truth."}
+citations: {"chicago": "Martha P. Nochimson, “Film Reviews. The Devil Wears Prada,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 48–50.", "mla": "Nochimson, Martha P.. “Film Reviews. The Devil Wears Prada.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 48–50.", "apa": "Nochimson, M. P. (2006, Winter). Film Reviews. The Devil Wears Prada. <em>Cineaste</em>, <em>32</em>(1), 48–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

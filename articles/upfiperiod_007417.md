@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Darklands."
-title_html: "Reviews - Darklands."
+title: "Reviews. Darklands."
+title_html: "Reviews. Darklands."
 permalink: "/articles/upfiperiod_007417.html"
 objectid: "upfiperiod_007417"
 article_identifier: "UPFI-TCC-PER-00114.054"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 54
 issue_total: 134
-nearby: [{"id": "upfiperiod_007414", "title": "The box - Damien Hirst's window... Man U's megabucks... Oprah 2000.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007415", "title": "Cybernotes - Crash the movie.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007416", "title": "Reviews - Chasing Amy.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007417", "title": "Reviews - Darklands.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_007418", "title": "Reviews - Excess Baggage.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007419", "title": "Reviews - Face/off.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007420", "title": "Reviews - The gambler.", "pages": "p. 40 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007416", "title": "Reviews - Chasing Amy."}
-next: {"id": "upfiperiod_007418", "title": "Reviews - Excess Baggage."}
-citations: {"chicago": "Claire Monk, “Reviews - Darklands,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 37.", "mla": "Monk, Claire. “Reviews - Darklands.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 37.", "apa": "Monk, C. (1997, Nov). Reviews - Darklands. <em>Sight and Sound</em>, <em>7</em>(11), 37."}
+nearby: [{"id": "upfiperiod_007414", "title": "The box. Damien Hirst's window... Man U's megabucks... Oprah 2000.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_007415", "title": "Cybernotes. Crash the movie.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_007416", "title": "Reviews. Chasing Amy.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_007417", "title": "Reviews. Darklands.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_007418", "title": "Reviews. Excess Baggage.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007419", "title": "Reviews. Face/off.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007420", "title": "Reviews. The gambler.", "pages": "p. 40 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007416", "title": "Reviews. Chasing Amy."}
+next: {"id": "upfiperiod_007418", "title": "Reviews. Excess Baggage."}
+citations: {"chicago": "Claire Monk, “Reviews. Darklands,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 37.", "mla": "Monk, Claire. “Reviews. Darklands.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 37.", "apa": "Monk, C. (1997, Nov). Reviews. Darklands. <em>Sight and Sound</em>, <em>7</em>(11), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

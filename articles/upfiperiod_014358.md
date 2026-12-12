@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - The videonics video equalizer."
-title_html: "Hardware reviews - The videonics video equalizer."
+title: "Hardware reviews. The videonics video equalizer."
+title_html: "Hardware reviews. The videonics video equalizer."
 permalink: "/articles/upfiperiod_014358.html"
 objectid: "upfiperiod_014358"
 article_identifier: "UPFI-TCC-PER-00170.020"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 20
 issue_total: 66
-nearby: [{"id": "upfiperiod_014355", "title": "Hardware reviews - The Shure HTS-5300 surround sound decoder.", "pages": "pp. 84-87 (4 p)", "here": false}, {"id": "upfiperiod_014356", "title": "Hardware reviews - The Drake ESR 1250 and standard agile omni commercial satellite television receivers.", "pages": "pp. 87-91 (5 p)", "here": false}, {"id": "upfiperiod_014357", "title": "Hardware reviews - Two new processpors: one for video; one for audio.", "pages": "pp. 92-95 (4 p)", "here": false}, {"id": "upfiperiod_014358", "title": "Hardware reviews - The videonics video equalizer.", "pages": "pp. 96-100 (5 p)", "here": true}, {"id": "upfiperiod_014359", "title": "Editor's choice: direct-view monitors.", "pages": "pp. 101-102 (2 p)", "here": false}, {"id": "upfiperiod_014360", "title": "Software reviews - Collecting DiscoVision.", "pages": "pp. 103-108 (6 p)", "here": false}, {"id": "upfiperiod_014361", "title": "A collector's guide to DiscoVision.", "pages": "pp. 109-110 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014357", "title": "Hardware reviews - Two new processpors: one for video; one for audio."}
+nearby: [{"id": "upfiperiod_014355", "title": "Hardware reviews. The Shure HTS-5300 surround sound decoder.", "pages": "pp. 84-87 (4 p)", "here": false}, {"id": "upfiperiod_014356", "title": "Hardware reviews. The Drake ESR 1250 and standard agile omni commercial satellite television receivers.", "pages": "pp. 87-91 (5 p)", "here": false}, {"id": "upfiperiod_014357", "title": "Hardware reviews. Two new processpors: one for video; one for audio.", "pages": "pp. 92-95 (4 p)", "here": false}, {"id": "upfiperiod_014358", "title": "Hardware reviews. The videonics video equalizer.", "pages": "pp. 96-100 (5 p)", "here": true}, {"id": "upfiperiod_014359", "title": "Editor's choice: direct-view monitors.", "pages": "pp. 101-102 (2 p)", "here": false}, {"id": "upfiperiod_014360", "title": "Software reviews. Collecting DiscoVision.", "pages": "pp. 103-108 (6 p)", "here": false}, {"id": "upfiperiod_014361", "title": "A collector's guide to DiscoVision.", "pages": "pp. 109-110 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014357", "title": "Hardware reviews. Two new processpors: one for video; one for audio."}
 next: {"id": "upfiperiod_014359", "title": "Editor's choice: direct-view monitors."}
-citations: {"chicago": "Walter A. Smart, “Hardware reviews - The videonics video equalizer,” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 96–100.", "mla": "Smart, Walter A.. “Hardware reviews - The videonics video equalizer.” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 96–100.", "apa": "Smart, W. A. (1991, Fall). Hardware reviews - The videonics video equalizer. <em>The Perfect Vision</em>, <em>3</em>(11), 96–100."}
+citations: {"chicago": "Walter A. Smart, “Hardware reviews. The videonics video equalizer,” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 96–100.", "mla": "Smart, Walter A.. “Hardware reviews. The videonics video equalizer.” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 96–100.", "apa": "Smart, W. A. (1991, Fall). Hardware reviews. The videonics video equalizer. <em>The Perfect Vision</em>, <em>3</em>(11), 96–100."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

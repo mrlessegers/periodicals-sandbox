@@ -26,8 +26,8 @@ issue_year: "2013"
 link_external: ""
 position: 121
 issue_total: 146
-nearby: [{"id": "upfiperiod_010259", "title": "Short takes - Like someone in love.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010260", "title": "Short takes - Lore.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010261", "title": "Short takes - No.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010262", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010263", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010264", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010265", "title": "Top 20 blu-ray.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010261", "title": "Short takes - No."}
+nearby: [{"id": "upfiperiod_010259", "title": "Short takes. Like someone in love.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010260", "title": "Short takes. Lore.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010261", "title": "Short takes. No.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010262", "title": "Top 10. ", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_010263", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010264", "title": "On demand.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010265", "title": "Top 20 blu-ray.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010261", "title": "Short takes. No."}
 next: {"id": "upfiperiod_010263", "title": "Recommended."}
 citations: {"chicago": "“Top 10,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 74.", "mla": "“Top 10.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 74.", "apa": "(2013, Jan-Feb). Top 10. <em>Film Comment</em>, <em>49</em>(1), 74."}
 location: "Teddy Co Periodical Collection Section"

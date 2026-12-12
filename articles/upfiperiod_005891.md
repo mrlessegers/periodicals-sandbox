@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Between Stage and Screen: Ingmar Bergman Directs."
-title_html: "Books - <em>Between Stage and Screen: Ingmar Bergman Directs</em>."
+title: "Books. Between Stage and Screen: Ingmar Bergman Directs."
+title_html: "Books. <em>Between Stage and Screen: Ingmar Bergman Directs</em>."
 permalink: "/articles/upfiperiod_005891.html"
 objectid: "upfiperiod_005891"
 article_identifier: "UPFI-TCC-PER-00101.016"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 16
 issue_total: 157
-nearby: [{"id": "upfiperiod_005888", "title": "Books - <em>The American Poet at the Movies: A Critical History</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005889", "title": "Books - <em>Another Fine Dress: Role-Play in the Films of Laurel and Hardy</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005890", "title": "Books - <em>Autuer/Provacteur: The Films of Denys Arcand</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005891", "title": "Books - <em>Between Stage and Screen: Ingmar Bergman Directs</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005892", "title": "Books - <em>The Cinema of Oliver Stone</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005893", "title": "Books - <em>Dark Alchemy: The Films of Jan Svankmajer</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005894", "title": "Books - <em>Deathtripping: The Cinema of Transgression</em>.", "pages": "p. 36 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005890", "title": "Books - <em>Autuer/Provacteur: The Films of Denys Arcand</em>."}
-next: {"id": "upfiperiod_005892", "title": "Books - <em>The Cinema of Oliver Stone</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Between Stage and Screen: Ingmar Bergman Directs</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books - <em>Between Stage and Screen: Ingmar Bergman Directs</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Between Stage and Screen: Ingmar Bergman Directs. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
+nearby: [{"id": "upfiperiod_005888", "title": "Books. <em>The American Poet at the Movies: A Critical History</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005889", "title": "Books. <em>Another Fine Dress: Role-Play in the Films of Laurel and Hardy</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005890", "title": "Books. <em>Autuer/Provacteur: The Films of Denys Arcand</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005891", "title": "Books. <em>Between Stage and Screen: Ingmar Bergman Directs</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005892", "title": "Books. <em>The Cinema of Oliver Stone</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005893", "title": "Books. <em>Dark Alchemy: The Films of Jan Svankmajer</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005894", "title": "Books. <em>Deathtripping: The Cinema of Transgression</em>.", "pages": "p. 36 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005890", "title": "Books. <em>Autuer/Provacteur: The Films of Denys Arcand</em>."}
+next: {"id": "upfiperiod_005892", "title": "Books. <em>The Cinema of Oliver Stone</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Between Stage and Screen: Ingmar Bergman Directs</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books. <em>Between Stage and Screen: Ingmar Bergman Directs</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Between Stage and Screen: Ingmar Bergman Directs. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

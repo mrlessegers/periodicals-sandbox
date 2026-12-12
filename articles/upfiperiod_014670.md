@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial notes - Erratum."
-title_html: "Editorial notes - Erratum."
+title: "Editorial notes. Erratum."
+title_html: "Editorial notes. Erratum."
 permalink: "/articles/upfiperiod_014670.html"
 objectid: "upfiperiod_014670"
 article_identifier: "UPFI-TCC-PER-00177.002"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 37
-nearby: [{"id": "upfiperiod_014669", "title": "Editorial notes - Around town the cinema audio society awards.", "pages": "pp. 4-6 (3 p)", "here": false}, {"id": "upfiperiod_014670", "title": "Editorial notes - Erratum.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_014671", "title": "Snow White and the seven dwarfs: epic animation restored.", "pages": "pp. 26-31 (6 p)", "here": false}, {"id": "upfiperiod_014672", "title": "Ollie Johnston on Snow White and the seven dwarfs.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014673", "title": "Informed voices - Charles Heston.", "pages": "pp. 32-37 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_014669", "title": "Editorial notes - Around town the cinema audio society awards."}
+nearby: [{"id": "upfiperiod_014669", "title": "Editorial notes. Around town the cinema audio society awards.", "pages": "pp. 4-6 (3 p)", "here": false}, {"id": "upfiperiod_014670", "title": "Editorial notes. Erratum.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_014671", "title": "Snow White and the seven dwarfs: epic animation restored.", "pages": "pp. 26-31 (6 p)", "here": false}, {"id": "upfiperiod_014672", "title": "Ollie Johnston on Snow White and the seven dwarfs.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_014673", "title": "Informed voices. Charles Heston.", "pages": "pp. 32-37 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_014669", "title": "Editorial notes. Around town the cinema audio society awards."}
 next: {"id": "upfiperiod_014671", "title": "Snow White and the seven dwarfs: epic animation restored."}
-citations: {"chicago": "Roy Frumkes, “Editorial notes - Erratum,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 6.", "mla": "Frumkes, Roy. “Editorial notes - Erratum.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, p. 6.", "apa": "Frumkes, R. (1994, July). Editorial notes - Erratum. <em>The Perfect Vision</em>, <em>6</em>(22), 6."}
+citations: {"chicago": "Roy Frumkes, “Editorial notes. Erratum,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 6.", "mla": "Frumkes, Roy. “Editorial notes. Erratum.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, p. 6.", "apa": "Frumkes, R. (1994, July). Editorial notes. Erratum. <em>The Perfect Vision</em>, <em>6</em>(22), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

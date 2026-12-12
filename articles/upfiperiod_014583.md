@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Body of evidence."
-title_html: "Software reviews - Body of evidence."
+title: "Software reviews. Body of evidence."
+title_html: "Software reviews. Body of evidence."
 permalink: "/articles/upfiperiod_014583.html"
 objectid: "upfiperiod_014583"
 article_identifier: "UPFI-TCC-PER-00174.046"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 46
 issue_total: 51
-nearby: [{"id": "upfiperiod_014580", "title": "Software reviews - Singles.", "pages": "pp. 170 & 172 (2 p)", "here": false}, {"id": "upfiperiod_014581", "title": "Software reviews - Tabu.", "pages": "pp. 172 & 174 (2 p)", "here": false}, {"id": "upfiperiod_014582", "title": "Software reviews - Impromptu.", "pages": "p. 174 (1 p)", "here": false}, {"id": "upfiperiod_014583", "title": "Software reviews - Body of evidence.", "pages": "pp. 174 & 176 (2 p)", "here": true}, {"id": "upfiperiod_014584", "title": "Software reviews - Husbands and wives.", "pages": "pp. 176 & 178 (2 p)", "here": false}, {"id": "upfiperiod_014585", "title": "Software reviews - Harry Connick, Jr. and his orchestra: swinging out live..", "pages": "p. 178 (1 p)", "here": false}, {"id": "upfiperiod_014586", "title": "Software reviews - Ute Lemper: Illusion - the songs of Marlene Dietrich and Edith Piaf/documentary: in search of cabaret.", "pages": "p. 178 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014582", "title": "Software reviews - Impromptu."}
-next: {"id": "upfiperiod_014584", "title": "Software reviews - Husbands and wives."}
-citations: {"chicago": "Rocco Simonelli, “Software reviews - Body of evidence,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 174 & 176.", "mla": "Simonelli, Rocco. “Software reviews - Body of evidence.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, p. 174 & 176.", "apa": "Simonelli, R. (1993, Fall). Software reviews - Body of evidence. <em>The Perfect Vision</em>, <em>5</em>(19), 174 & 176."}
+nearby: [{"id": "upfiperiod_014580", "title": "Software reviews. Singles.", "pages": "pp. 170 & 172 (2 p)", "here": false}, {"id": "upfiperiod_014581", "title": "Software reviews. Tabu.", "pages": "pp. 172 & 174 (2 p)", "here": false}, {"id": "upfiperiod_014582", "title": "Software reviews. Impromptu.", "pages": "p. 174 (1 p)", "here": false}, {"id": "upfiperiod_014583", "title": "Software reviews. Body of evidence.", "pages": "pp. 174 & 176 (2 p)", "here": true}, {"id": "upfiperiod_014584", "title": "Software reviews. Husbands and wives.", "pages": "pp. 176 & 178 (2 p)", "here": false}, {"id": "upfiperiod_014585", "title": "Software reviews. Harry Connick, Jr. and his orchestra: swinging out live..", "pages": "p. 178 (1 p)", "here": false}, {"id": "upfiperiod_014586", "title": "Software reviews. Ute Lemper: Illusion - the songs of Marlene Dietrich and Edith Piaf/documentary: in search of cabaret.", "pages": "p. 178 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014582", "title": "Software reviews. Impromptu."}
+next: {"id": "upfiperiod_014584", "title": "Software reviews. Husbands and wives."}
+citations: {"chicago": "Rocco Simonelli, “Software reviews. Body of evidence,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 174 & 176.", "mla": "Simonelli, Rocco. “Software reviews. Body of evidence.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, p. 174 & 176.", "apa": "Simonelli, R. (1993, Fall). Software reviews. Body of evidence. <em>The Perfect Vision</em>, <em>5</em>(19), 174 & 176."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

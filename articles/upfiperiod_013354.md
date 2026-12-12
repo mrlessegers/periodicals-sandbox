@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Mask (RHINO)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Mask</em> (RHINO)."
+title: "The Video Eye of Dr. Cyclops. The Mask (RHINO)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Mask</em> (RHINO)."
 permalink: "/articles/upfiperiod_013354.html"
 objectid: "upfiperiod_013354"
 article_identifier: "UPFI-TCC-PER-00253.010"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 10
 issue_total: 20
-nearby: [{"id": "upfiperiod_013351", "title": "The Video Eye of Dr. Cyclops - <em>A Bucket of Blood</em> (RHINO).", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013352", "title": "The Video Eye of Dr. Cyclops - <em>The Chair</em> (IMPERIAL).", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_013353", "title": "The Video Eye of Dr. Cyclops - <em>Bloodsucking Pharaohs in Pittsburgh</em> (PARAMOUNT).", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_013354", "title": "The Video Eye of Dr. Cyclops - <em>The Mask</em> (RHINO).", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_013336", "title": "Basket Case 3: Maul in the Family", "pages": "pp. 36-40 (5 p)", "here": false}, {"id": "upfiperiod_013337", "title": "Nights of the Hopping Dead: Part Two", "pages": "pp. 42-45 (4 p)", "here": false}, {"id": "upfiperiod_013338", "title": "Waxwork II: Time for Terror", "pages": "pp. 46-50 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013353", "title": "The Video Eye of Dr. Cyclops - <em>Bloodsucking Pharaohs in Pittsburgh</em> (PARAMOUNT)."}
+nearby: [{"id": "upfiperiod_013351", "title": "The Video Eye of Dr. Cyclops. <em>A Bucket of Blood</em> (RHINO).", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_013352", "title": "The Video Eye of Dr. Cyclops. <em>The Chair</em> (IMPERIAL).", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_013353", "title": "The Video Eye of Dr. Cyclops. <em>Bloodsucking Pharaohs in Pittsburgh</em> (PARAMOUNT).", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_013354", "title": "The Video Eye of Dr. Cyclops. <em>The Mask</em> (RHINO).", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_013336", "title": "Basket Case 3: Maul in the Family", "pages": "pp. 36-40 (5 p)", "here": false}, {"id": "upfiperiod_013337", "title": "Nights of the Hopping Dead: Part Two", "pages": "pp. 42-45 (4 p)", "here": false}, {"id": "upfiperiod_013338", "title": "Waxwork II: Time for Terror", "pages": "pp. 46-50 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013353", "title": "The Video Eye of Dr. Cyclops. <em>Bloodsucking Pharaohs in Pittsburgh</em> (PARAMOUNT)."}
 next: {"id": "upfiperiod_013336", "title": "Basket Case 3: Maul in the Family"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Mask</em> (RHINO),” <em>Fangoria</em> no. 108 (Nov 1991): 35.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Mask</em> (RHINO).” <em>Fangoria</em>, no. 108, Nov 1991, p. 35.", "apa": "(1991, Nov). The Video Eye of Dr. Cyclops - The Mask (RHINO). <em>Fangoria</em>(108), 35."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Mask</em> (RHINO),” <em>Fangoria</em> no. 108 (Nov 1991): 35.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Mask</em> (RHINO).” <em>Fangoria</em>, no. 108, Nov 1991, p. 35.", "apa": "(1991, Nov). The Video Eye of Dr. Cyclops. The Mask (RHINO). <em>Fangoria</em>(108), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Dangerous control."
-title_html: "Reviews - Dangerous control."
+title: "Reviews. Dangerous control."
+title_html: "Reviews. Dangerous control."
 permalink: "/articles/upfiperiod_006878.html"
 objectid: "upfiperiod_006878"
 article_identifier: "UPFI-TCC-PER-00109.018"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 18
 issue_total: 100
-nearby: [{"id": "upfiperiod_006875", "title": "Reviews - Beavis and Butt-head do America.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006876", "title": "Reviews - Big night.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_006877", "title": "Reviews - Crash.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006878", "title": "Reviews - Dangerous control.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_006879", "title": "Reviews - The devil's own.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_006880", "title": "Reviews - Drifting clouds/ kaus pilvet karkaavat/ au loin s'en vont les nuages.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_006881", "title": "Reviews - Gridlock'd.", "pages": "p. 52 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006877", "title": "Reviews - Crash."}
-next: {"id": "upfiperiod_006879", "title": "Reviews - The devil's own."}
-citations: {"chicago": "Chris Darke, “Reviews - Dangerous control,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 49.", "mla": "Darke, Chris. “Reviews - Dangerous control.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 49.", "apa": "Darke, C. (1997, June). Reviews - Dangerous control. <em>Sight and Sound</em>, <em>7</em>(6), 49."}
+nearby: [{"id": "upfiperiod_006875", "title": "Reviews. Beavis and Butt-head do America.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_006876", "title": "Reviews. Big night.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_006877", "title": "Reviews. Crash.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_006878", "title": "Reviews. Dangerous control.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_006879", "title": "Reviews. The devil's own.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_006880", "title": "Reviews. Drifting clouds/ kaus pilvet karkaavat/ au loin s'en vont les nuages.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_006881", "title": "Reviews. Gridlock'd.", "pages": "p. 52 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006877", "title": "Reviews. Crash."}
+next: {"id": "upfiperiod_006879", "title": "Reviews. The devil's own."}
+citations: {"chicago": "Chris Darke, “Reviews. Dangerous control,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 49.", "mla": "Darke, Chris. “Reviews. Dangerous control.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 49.", "apa": "Darke, C. (1997, June). Reviews. Dangerous control. <em>Sight and Sound</em>, <em>7</em>(6), 49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

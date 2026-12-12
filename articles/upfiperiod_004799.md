@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 111
-nearby: [{"id": "upfiperiod_004798", "title": "Editorial - Peter Cushing.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004799", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004800", "title": "Locarno Notes - Tashlin and other pleasures.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004801", "title": "Sisyphus in Ray-Bans.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_004802", "title": "Resnais.", "pages": "pp. 10-16 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_004798", "title": "Editorial - Peter Cushing."}
+nearby: [{"id": "upfiperiod_004798", "title": "Editorial. Peter Cushing.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004799", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004800", "title": "Locarno Notes - Tashlin and other pleasures.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004801", "title": "Sisyphus in Ray-Bans.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_004802", "title": "Resnais.", "pages": "pp. 10-16 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_004798", "title": "Editorial. Peter Cushing."}
 next: {"id": "upfiperiod_004800", "title": "Locarno Notes - Tashlin and other pleasures."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, pp. 4–5.", "apa": "(1994, Sept). The Business. <em>Sight and Sound</em>, <em>4</em>(9), 4–5."}
 location: "Teddy Co Periodical Collection Section"

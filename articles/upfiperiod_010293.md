@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Short ends."
-title_html: "Opening shots - Short ends."
+title: "Opening shots. Short ends."
+title_html: "Opening shots. Short ends."
 permalink: "/articles/upfiperiod_010293.html"
 objectid: "upfiperiod_010293"
 article_identifier: "UPFI-TCC-PER-00153.005"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 5
 issue_total: 67
-nearby: [{"id": "upfiperiod_010290", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010291", "title": "Opening shots - Vice squad.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010292", "title": "Opening shots - Hot property - The color of the chameleon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010293", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": true}, {"id": "upfiperiod_010294", "title": "Opening shots - Family planning.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010295", "title": "Opening shots - Housecleaning.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010296", "title": "Opening shots - Alex Cox's 10,000 ways to die - Raw power.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010292", "title": "Opening shots - Hot property - The color of the chameleon."}
-next: {"id": "upfiperiod_010294", "title": "Opening shots - Family planning."}
-citations: {"chicago": "“Opening shots - Short ends,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 6–10.", "mla": "“Opening shots - Short ends.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, pp. 6–10.", "apa": "(2013, Mar-Apr). Opening shots - Short ends. <em>Film Comment</em>, <em>49</em>(2), 6–10."}
+nearby: [{"id": "upfiperiod_010290", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010291", "title": "Opening shots. Vice squad.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010292", "title": "Opening shots. Hot property - The color of the chameleon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010293", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": true}, {"id": "upfiperiod_010294", "title": "Opening shots. Family planning.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010295", "title": "Opening shots. Housecleaning.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010296", "title": "Opening shots. Alex Cox's 10,000 ways to die - Raw power.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010292", "title": "Opening shots. Hot property - The color of the chameleon."}
+next: {"id": "upfiperiod_010294", "title": "Opening shots. Family planning."}
+citations: {"chicago": "“Opening shots. Short ends,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 6–10.", "mla": "“Opening shots. Short ends.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, pp. 6–10.", "apa": "(2013, Mar-Apr). Opening shots. Short ends. <em>Film Comment</em>, <em>49</em>(2), 6–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

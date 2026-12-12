@@ -26,7 +26,7 @@ issue_year: "2002"
 link_external: ""
 position: 2
 issue_total: 22
-nearby: [{"id": "upfiperiod_013841", "title": "Fear Today, Dagon Tomorrow", "pages": "pp. 16-21 (6 p)", "here": false}, {"id": "upfiperiod_013842", "title": "Eight Legged Freaks Ate Everyone", "pages": "pp. 22-27 (6 p)", "here": true}, {"id": "upfiperiod_013843", "title": "Choice Cuts", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_013844", "title": "The Buzz on Infested", "pages": "pp. 34-37, 80 (5 p)", "here": false}, {"id": "upfiperiod_013845", "title": "The Video Eye of Dr. Cyclops - <em>She Creature</em> (COLUMBIA TRISTAR).", "pages": "p. 38 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013841", "title": "Fear Today, Dagon Tomorrow", "pages": "pp. 16-21 (6 p)", "here": false}, {"id": "upfiperiod_013842", "title": "Eight Legged Freaks Ate Everyone", "pages": "pp. 22-27 (6 p)", "here": true}, {"id": "upfiperiod_013843", "title": "Choice Cuts", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_013844", "title": "The Buzz on Infested", "pages": "pp. 34-37, 80 (5 p)", "here": false}, {"id": "upfiperiod_013845", "title": "The Video Eye of Dr. Cyclops. <em>She Creature</em> (COLUMBIA TRISTAR).", "pages": "p. 38 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013841", "title": "Fear Today, Dagon Tomorrow"}
 next: {"id": "upfiperiod_013843", "title": "Choice Cuts"}
 citations: {"chicago": "Anne Moore, “Eight Legged Freaks Ate Everyone,” <em>Fangoria</em> no. 213 (June 2002): 22–27.", "mla": "Moore, Anne. “Eight Legged Freaks Ate Everyone.” <em>Fangoria</em>, no. 213, June 2002, pp. 22–27.", "apa": "Moore, A. (2002, June). Eight Legged Freaks Ate Everyone. <em>Fangoria</em>(213), 22–27."}

@@ -26,8 +26,8 @@ issue_year: "1999"
 link_external: ""
 position: 18
 issue_total: 19
-nearby: [{"id": "upfiperiod_014207", "title": "Books in Review - <em>Balboa Films</em>.", "pages": "p. 133 (1 p)", "here": false}, {"id": "upfiperiod_014208", "title": "Books in Review - <em>Superman on Television</em>.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014209", "title": "Books in Review - <em>So Far, So Funny: My Life in Show Business</em>.", "pages": "p. 134 (1 p)", "here": false}, {"id": "upfiperiod_014210", "title": "Living Pictures - The Kinetoscope", "pages": "p. 135 (1 p)", "here": true}, {"id": "upfiperiod_014211", "title": "Wrap Shot", "pages": "p. 144 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014209", "title": "Books in Review - <em>So Far, So Funny: My Life in Show Business</em>."}
+nearby: [{"id": "upfiperiod_014207", "title": "Books in Review. <em>Balboa Films</em>.", "pages": "p. 133 (1 p)", "here": false}, {"id": "upfiperiod_014208", "title": "Books in Review. <em>Superman on Television</em>.", "pages": "pp. 133-134 (2 p)", "here": false}, {"id": "upfiperiod_014209", "title": "Books in Review. <em>So Far, So Funny: My Life in Show Business</em>.", "pages": "p. 134 (1 p)", "here": false}, {"id": "upfiperiod_014210", "title": "Living Pictures - The Kinetoscope", "pages": "p. 135 (1 p)", "here": true}, {"id": "upfiperiod_014211", "title": "Wrap Shot", "pages": "p. 144 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014209", "title": "Books in Review. <em>So Far, So Funny: My Life in Show Business</em>."}
 next: {"id": "upfiperiod_014211", "title": "Wrap Shot"}
 citations: {"chicago": "Ray Zone and Chuck Roblin, “Living Pictures - The Kinetoscope,” <em>American Cinematographer</em> 80, no. 4 (Apr 1999): 135.", "mla": "Zone, Ray, and Chuck Roblin. “Living Pictures - The Kinetoscope.” <em>American Cinematographer</em>, vol. 80, no. 4, Apr 1999, p. 135.", "apa": "Zone, R. & Roblin, C. (1999, Apr). Living Pictures - The Kinetoscope. <em>American Cinematographer</em>, <em>80</em>(4), 135."}
 location: "Teddy Co Periodical Collection Section"

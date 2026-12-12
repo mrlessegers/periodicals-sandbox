@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 17
 issue_total: 17
-nearby: [{"id": "upfiperiod_009249", "title": "Makhmalbaf: The Figure in the Carpet. ", "pages": "pp. 62-70 (9 p)", "here": false}, {"id": "upfiperiod_009250", "title": "Frames: Summer Surfing.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_009251", "title": "Books - Golden Ages - Who the Devil Made It; David Lean; Max Ophuls in the Hollywood Studios; & On the Road to Tara: The Making of Gone with the Wind.", "pages": "pp. 74-77 (4 p)", "here": false}, {"id": "upfiperiod_009252", "title": "Business Men.", "pages": "pp. 79-80 (2 p)", "here": true}]
-prev: {"id": "upfiperiod_009251", "title": "Books - Golden Ages - Who the Devil Made It; David Lean; Max Ophuls in the Hollywood Studios; & On the Road to Tara: The Making of Gone with the Wind."}
+nearby: [{"id": "upfiperiod_009249", "title": "Makhmalbaf: The Figure in the Carpet. ", "pages": "pp. 62-70 (9 p)", "here": false}, {"id": "upfiperiod_009250", "title": "Frames: Summer Surfing.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_009251", "title": "Books. Golden Ages - Who the Devil Made It; David Lean; Max Ophuls in the Hollywood Studios; & On the Road to Tara: The Making of Gone with the Wind.", "pages": "pp. 74-77 (4 p)", "here": false}, {"id": "upfiperiod_009252", "title": "Business Men.", "pages": "pp. 79-80 (2 p)", "here": true}]
+prev: {"id": "upfiperiod_009251", "title": "Books. Golden Ages - Who the Devil Made It; David Lean; Max Ophuls in the Hollywood Studios; & On the Road to Tara: The Making of Gone with the Wind."}
 next: null
 citations: {"chicago": "Ray Privett, “Business Men,” <em>Film Comment</em> 33, no. 4 (July-Aug 1997): 79–80.", "mla": "Privett, Ray. “Business Men.” <em>Film Comment</em>, vol. 33, no. 4, July-Aug 1997, pp. 79–80.", "apa": "Privett, R. (1997, July-Aug). Business Men. <em>Film Comment</em>, <em>33</em>(4), 79–80."}
 location: "Teddy Co Periodical Collection Section"

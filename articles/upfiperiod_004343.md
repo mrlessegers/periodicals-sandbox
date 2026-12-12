@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Beethoven's 2nd."
-title_html: "Reviews - <em>Beethoven's 2nd</em>."
+title: "Reviews. Beethoven's 2nd."
+title_html: "Reviews. <em>Beethoven's 2nd</em>."
 permalink: "/articles/upfiperiod_004343.html"
 objectid: "upfiperiod_004343"
 article_identifier: "UPFI-TCC-PER-00087.019"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 19
 issue_total: 121
-nearby: [{"id": "upfiperiod_004340", "title": "Reviews - <em>And the Band Played On</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_004341", "title": "Reviews - <em>Backbeat</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_004342", "title": "Reviews - <em>The Ballad of Little Jo</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004343", "title": "Reviews - <em>Beethoven's 2nd</em>.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_004344", "title": "Reviews - <em>Belle Epoque</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_004345", "title": "Reviews - <em>Beltenebros (Prince of Shadows)</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_004346", "title": "Reviews - <em>Cool Runnings</em>.", "pages": "pp. 39-40 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004342", "title": "Reviews - <em>The Ballad of Little Jo</em>."}
-next: {"id": "upfiperiod_004344", "title": "Reviews - <em>Belle Epoque</em>."}
-citations: {"chicago": "Louise Gray, “Reviews - <em>Beethoven's 2nd</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 37–38.", "mla": "Gray, Louise. “Reviews - <em>Beethoven's 2nd</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 37–38.", "apa": "Gray, L. (1994, Apr). Reviews - Beethoven's 2nd. <em>Sight and Sound</em>, <em>4</em>(4), 37–38."}
+nearby: [{"id": "upfiperiod_004340", "title": "Reviews. <em>And the Band Played On</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_004341", "title": "Reviews. <em>Backbeat</em>.", "pages": "pp. 35-36 (2 p)", "here": false}, {"id": "upfiperiod_004342", "title": "Reviews. <em>The Ballad of Little Jo</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004343", "title": "Reviews. <em>Beethoven's 2nd</em>.", "pages": "pp. 37-38 (2 p)", "here": true}, {"id": "upfiperiod_004344", "title": "Reviews. <em>Belle Epoque</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_004345", "title": "Reviews. <em>Beltenebros (Prince of Shadows)</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_004346", "title": "Reviews. <em>Cool Runnings</em>.", "pages": "pp. 39-40 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004342", "title": "Reviews. <em>The Ballad of Little Jo</em>."}
+next: {"id": "upfiperiod_004344", "title": "Reviews. <em>Belle Epoque</em>."}
+citations: {"chicago": "Louise Gray, “Reviews. <em>Beethoven's 2nd</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 37–38.", "mla": "Gray, Louise. “Reviews. <em>Beethoven's 2nd</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 37–38.", "apa": "Gray, L. (1994, Apr). Reviews. Beethoven's 2nd. <em>Sight and Sound</em>, <em>4</em>(4), 37–38."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

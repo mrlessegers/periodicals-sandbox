@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Duets."
-title_html: "Reviews - Duets."
+title: "Reviews. Duets."
+title_html: "Reviews. Duets."
 permalink: "/articles/upfiperiod_008273.html"
 objectid: "upfiperiod_008273"
 article_identifier: "UPFI-TCC-PER-00122.029"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 29
 issue_total: 99
-nearby: [{"id": "upfiperiod_008270", "title": "Reviews - Chopper.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008271", "title": "Reviews - Chuck&Buck.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008272", "title": "Reviews - Disney's the kid.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_008273", "title": "Reviews - Duets.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_008274", "title": "Reviews - East-west.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008275", "title": "Reviews - Flawless.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_008276", "title": "Reviews - Grey owl.", "pages": "pp. 47-48 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008272", "title": "Reviews - Disney's the kid."}
-next: {"id": "upfiperiod_008274", "title": "Reviews - East-west."}
-citations: {"chicago": "John Wrathall, “Reviews - Duets,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 45–46.", "mla": "Wrathall, John. “Reviews - Duets.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, pp. 45–46.", "apa": "Wrathall, J. (2000, Dec). Reviews - Duets. <em>Sight and Sound</em>, <em>10</em>(12), 45–46."}
+nearby: [{"id": "upfiperiod_008270", "title": "Reviews. Chopper.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_008271", "title": "Reviews. Chuck&Buck.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008272", "title": "Reviews. Disney's the kid.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_008273", "title": "Reviews. Duets.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_008274", "title": "Reviews. East-west.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_008275", "title": "Reviews. Flawless.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_008276", "title": "Reviews. Grey owl.", "pages": "pp. 47-48 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008272", "title": "Reviews. Disney's the kid."}
+next: {"id": "upfiperiod_008274", "title": "Reviews. East-west."}
+citations: {"chicago": "John Wrathall, “Reviews. Duets,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 45–46.", "mla": "Wrathall, John. “Reviews. Duets.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, pp. 45–46.", "apa": "Wrathall, J. (2000, Dec). Reviews. Duets. <em>Sight and Sound</em>, <em>10</em>(12), 45–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

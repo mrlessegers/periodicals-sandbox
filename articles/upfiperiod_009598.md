@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - In Brief: Stalin: The Court of the Red Tsar."
-title_html: "Books - In Brief: Stalin: The Court of the Red Tsar. "
+title: "Books. In Brief: Stalin: The Court of the Red Tsar."
+title_html: "Books. In Brief: Stalin: The Court of the Red Tsar."
 permalink: "/articles/upfiperiod_009598.html"
 objectid: "upfiperiod_009598"
 article_identifier: "UPFI-TCC-PER-00143.039"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 39
 issue_total: 53
-nearby: [{"id": "upfiperiod_009595", "title": "Reviews - Overnight. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009596", "title": "Books - Hamburge flesh, Western spaghetti, and other morsels - From B to Z.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009597", "title": "Books - In Brief: Subtitles: On the Foreignness of Film.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009598", "title": "Books - In Brief: Stalin: The Court of the Red Tsar. ", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009599", "title": "Books - In Brief: Iraq: The Borrowed Kettle. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009600", "title": "Top 10 Movie Titles. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009601", "title": "Recommended. ", "pages": "pp. 78-79 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009597", "title": "Books - In Brief: Subtitles: On the Foreignness of Film."}
-next: {"id": "upfiperiod_009599", "title": "Books - In Brief: Iraq: The Borrowed Kettle. "}
-citations: {"chicago": "Brian Frye, “Books - In Brief: Stalin: The Court of the Red Tsar,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 77.", "mla": "Frye, Brian. “Books - In Brief: Stalin: The Court of the Red Tsar.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 77.", "apa": "Frye, B. (2004, Nov-Dec). Books - In Brief: Stalin: The Court of the Red Tsar. <em>Film Comment</em>, <em>40</em>(6), 77."}
+nearby: [{"id": "upfiperiod_009595", "title": "Reviews. Overnight.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009596", "title": "Books. Hamburge flesh, Western spaghetti, and other morsels - From B to Z.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009597", "title": "Books. In Brief: Subtitles: On the Foreignness of Film.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009598", "title": "Books. In Brief: Stalin: The Court of the Red Tsar.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009599", "title": "Books. In Brief: Iraq: The Borrowed Kettle.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009600", "title": "Top 10 Movie Titles. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009601", "title": "Recommended. ", "pages": "pp. 78-79 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009597", "title": "Books. In Brief: Subtitles: On the Foreignness of Film."}
+next: {"id": "upfiperiod_009599", "title": "Books. In Brief: Iraq: The Borrowed Kettle."}
+citations: {"chicago": "Brian Frye, “Books. In Brief: Stalin: The Court of the Red Tsar,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 77.", "mla": "Frye, Brian. “Books. In Brief: Stalin: The Court of the Red Tsar.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 77.", "apa": "Frye, B. (2004, Nov-Dec). Books. In Brief: Stalin: The Court of the Red Tsar. <em>Film Comment</em>, <em>40</em>(6), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

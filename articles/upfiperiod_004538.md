@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Guncrazy."
-title_html: "Video - <em>Guncrazy</em>."
+title: "Video. Guncrazy."
+title_html: "Video. <em>Guncrazy</em>."
 permalink: "/articles/upfiperiod_004538.html"
 objectid: "upfiperiod_004538"
 article_identifier: "UPFI-TCC-PER-00088.092"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 92
 issue_total: 124
-nearby: [{"id": "upfiperiod_004535", "title": "Video - <em>Frauds</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004536", "title": "Video - <em>Game of Death</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004537", "title": "Video - <em>Gentleman's Agreement</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004538", "title": "Video - <em>Guncrazy</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004539", "title": "Video - <em>How Green Was My Valley</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004540", "title": "Video - <em>How I Won the War</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004541", "title": "Video - <em>The Last of His Tribe</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004537", "title": "Video - <em>Gentleman's Agreement</em>."}
-next: {"id": "upfiperiod_004539", "title": "Video - <em>How Green Was My Valley</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Guncrazy</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video - <em>Guncrazy</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video - Guncrazy. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
+nearby: [{"id": "upfiperiod_004535", "title": "Video. <em>Frauds</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004536", "title": "Video. <em>Game of Death</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004537", "title": "Video. <em>Gentleman's Agreement</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004538", "title": "Video. <em>Guncrazy</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004539", "title": "Video. <em>How Green Was My Valley</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004540", "title": "Video. <em>How I Won the War</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004541", "title": "Video. <em>The Last of His Tribe</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004537", "title": "Video. <em>Gentleman's Agreement</em>."}
+next: {"id": "upfiperiod_004539", "title": "Video. <em>How Green Was My Valley</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Guncrazy</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video. <em>Guncrazy</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video. Guncrazy. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

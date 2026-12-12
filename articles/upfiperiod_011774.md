@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdisc/DVD - Samurai banners."
-title_html: "Laserdisc/DVD - Samurai banners."
+title: "Laserdisc/DVD. Samurai banners."
+title_html: "Laserdisc/DVD. Samurai banners."
 permalink: "/articles/upfiperiod_011774.html"
 objectid: "upfiperiod_011774"
 article_identifier: "UPFI-TCC-PER-00163.033"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 33
 issue_total: 40
-nearby: [{"id": "upfiperiod_011771", "title": "Laserdisc/DVD - L.A. confidential.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011772", "title": "Laserdisc/DVD - Onibaba.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011773", "title": "Laserdisc/DVD - Prince of darkness; they live.", "pages": "pp. 69-71 (3 p)", "here": false}, {"id": "upfiperiod_011774", "title": "Laserdisc/DVD - Samurai banners.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_011775", "title": "Laserdisc/DVD - Sleepy eyes of death: sword of seduction.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011776", "title": "Laserdisc/DVD - Spirits of the dead.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011777", "title": "Laserdisc/DVD - This island earth.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011773", "title": "Laserdisc/DVD - Prince of darkness; they live."}
-next: {"id": "upfiperiod_011775", "title": "Laserdisc/DVD - Sleepy eyes of death: sword of seduction."}
-citations: {"chicago": "John Charles, “Laserdisc/DVD - Samurai banners,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 71.", "mla": "Charles, John. “Laserdisc/DVD - Samurai banners.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 71.", "apa": "Charles, J. (1998, July-Aug). Laserdisc/DVD - Samurai banners. <em>Video Watchdog</em>, <em>1</em>(46), 71."}
+nearby: [{"id": "upfiperiod_011771", "title": "Laserdisc/DVD. L.A. confidential.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_011772", "title": "Laserdisc/DVD. Onibaba.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_011773", "title": "Laserdisc/DVD. Prince of darkness; they live.", "pages": "pp. 69-71 (3 p)", "here": false}, {"id": "upfiperiod_011774", "title": "Laserdisc/DVD. Samurai banners.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_011775", "title": "Laserdisc/DVD. Sleepy eyes of death: sword of seduction.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011776", "title": "Laserdisc/DVD. Spirits of the dead.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011777", "title": "Laserdisc/DVD. This island earth.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011773", "title": "Laserdisc/DVD. Prince of darkness; they live."}
+next: {"id": "upfiperiod_011775", "title": "Laserdisc/DVD. Sleepy eyes of death: sword of seduction."}
+citations: {"chicago": "John Charles, “Laserdisc/DVD. Samurai banners,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 71.", "mla": "Charles, John. “Laserdisc/DVD. Samurai banners.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 71.", "apa": "Charles, J. (1998, July-Aug). Laserdisc/DVD. Samurai banners. <em>Video Watchdog</em>, <em>1</em>(46), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

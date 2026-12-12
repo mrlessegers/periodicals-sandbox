@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Wildflower."
-title_html: "Video - <em>Wildflower</em>."
+title: "Video. Wildflower."
+title_html: "Video. <em>Wildflower</em>."
 permalink: "/articles/upfiperiod_003234.html"
 objectid: "upfiperiod_003234"
 article_identifier: "UPFI-TCC-PER-00078.084"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 84
 issue_total: 145
-nearby: [{"id": "upfiperiod_003231", "title": "Video - <em>Sins of the Father</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003232", "title": "Video - <em>Summer Vacation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003233", "title": "Video - <em>White Lies</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003234", "title": "Video - <em>Wildflower</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003235", "title": "Video - <em>A Woman Scorned</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003236", "title": "Video - <em>The Abyss</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003237", "title": "Video - <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003233", "title": "Video - <em>White Lies</em>."}
-next: {"id": "upfiperiod_003235", "title": "Video - <em>A Woman Scorned</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Wildflower</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video - <em>Wildflower</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video - Wildflower. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
+nearby: [{"id": "upfiperiod_003231", "title": "Video. <em>Sins of the Father</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003232", "title": "Video. <em>Summer Vacation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003233", "title": "Video. <em>White Lies</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003234", "title": "Video. <em>Wildflower</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003235", "title": "Video. <em>A Woman Scorned</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003236", "title": "Video. <em>The Abyss</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003237", "title": "Video. <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003233", "title": "Video. <em>White Lies</em>."}
+next: {"id": "upfiperiod_003235", "title": "Video. <em>A Woman Scorned</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Wildflower</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video. <em>Wildflower</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video. Wildflower. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

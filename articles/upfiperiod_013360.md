@@ -26,7 +26,7 @@ issue_year: "1992"
 link_external: ""
 position: 1
 issue_total: 19
-nearby: [{"id": "upfiperiod_013360", "title": "Keep Repeating: It's Only a Classic...", "pages": "pp. 16-21, 60-61 (8 p)", "here": true}, {"id": "upfiperiod_013361", "title": "Book to the Future: Part Two", "pages": "pp. 24-29 (6 p)", "here": false}, {"id": "upfiperiod_013362", "title": "Darker Nights When Batman Returns", "pages": "pp. 30-33, 62 (5 p)", "here": false}, {"id": "upfiperiod_013363", "title": "The Video Eye of Dr. Cyclops - <em>Scanners II: The New Order</em> (FOX).", "pages": "p. 34 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013360", "title": "Keep Repeating: It's Only a Classic...", "pages": "pp. 16-21, 60-61 (8 p)", "here": true}, {"id": "upfiperiod_013361", "title": "Book to the Future: Part Two", "pages": "pp. 24-29 (6 p)", "here": false}, {"id": "upfiperiod_013362", "title": "Darker Nights When Batman Returns", "pages": "pp. 30-33, 62 (5 p)", "here": false}, {"id": "upfiperiod_013363", "title": "The Video Eye of Dr. Cyclops. <em>Scanners II: The New Order</em> (FOX).", "pages": "p. 34 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013361", "title": "Book to the Future: Part Two"}
 citations: {"chicago": "David A. Szulkin, “Keep Repeating: It's Only a Classic,” <em>Fangoria</em> no. 114 (July 1992): 16–21, 60–61.", "mla": "Szulkin, David A.. “Keep Repeating: It's Only a Classic.” <em>Fangoria</em>, no. 114, July 1992, pp. 16–21, 60–61.", "apa": "Szulkin, D. A. (1992, July). Keep Repeating: It's Only a Classic. <em>Fangoria</em>(114), 16–21, 60–61."}

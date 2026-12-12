@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Eyes wide open."
-title_html: "Rushes - Eyes wide open."
+title: "Rushes. Eyes wide open."
+title_html: "Rushes. Eyes wide open."
 permalink: "/articles/upfiperiod_008346.html"
 objectid: "upfiperiod_008346"
 article_identifier: "UPFI-TCC-PER-00123.002"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 2
 issue_total: 93
-nearby: [{"id": "upfiperiod_008345", "title": "Editorial - Strike it rich.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_008346", "title": "Rushes - Eyes wide open.", "pages": "pp. 4-5 (1 p)", "here": true}, {"id": "upfiperiod_008347", "title": "Rushes - Operation testify.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008348", "title": "Rushes - Killer class.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008349", "title": "Rushes - The adminrable Crichton.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008345", "title": "Editorial - Strike it rich."}
-next: {"id": "upfiperiod_008347", "title": "Rushes - Operation testify."}
-citations: {"chicago": "“Rushes - Eyes wide open,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 4–5.", "mla": "“Rushes - Eyes wide open.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, pp. 4–5.", "apa": "(2001, Feb). Rushes - Eyes wide open. <em>Sight and Sound</em>, <em>11</em>(2), 4–5."}
+nearby: [{"id": "upfiperiod_008345", "title": "Editorial. Strike it rich.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_008346", "title": "Rushes. Eyes wide open.", "pages": "pp. 4-5 (1 p)", "here": true}, {"id": "upfiperiod_008347", "title": "Rushes. Operation testify.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008348", "title": "Rushes. Killer class.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008349", "title": "Rushes. The adminrable Crichton.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008345", "title": "Editorial. Strike it rich."}
+next: {"id": "upfiperiod_008347", "title": "Rushes. Operation testify."}
+citations: {"chicago": "“Rushes. Eyes wide open,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 4–5.", "mla": "“Rushes. Eyes wide open.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, pp. 4–5.", "apa": "(2001, Feb). Rushes. Eyes wide open. <em>Sight and Sound</em>, <em>11</em>(2), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

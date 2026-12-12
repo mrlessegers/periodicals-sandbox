@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Mice time - 7 Minutes: The Life and Death of the American Cartoon."
-title_html: "Books - Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>."
+title: "Books. Mice time - 7 Minutes: The Life and Death of the American Cartoon."
+title_html: "Books. Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>."
 permalink: "/articles/upfiperiod_004223.html"
 objectid: "upfiperiod_004223"
 article_identifier: "UPFI-TCC-PER-00086.016"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 16
 issue_total: 116
-nearby: [{"id": "upfiperiod_004220", "title": "Books - Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_004221", "title": "Books - Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_004222", "title": "Books - Learned readers - <em>British Television Drama in the 1980s</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_004223", "title": "Books - Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.", "pages": "pp. 33-34 (2 p)", "here": true}, {"id": "upfiperiod_004224", "title": "Books - Unfashionably macho - <em>Robert Shaw: The Price of Success</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_004225", "title": "Reviews - <em>A Bronx Tale</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004226", "title": "Reviews - <em>La Crise</em>.", "pages": "pp. 37-38 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004222", "title": "Books - Learned readers - <em>British Television Drama in the 1980s</em>."}
-next: {"id": "upfiperiod_004224", "title": "Books - Unfashionably macho - <em>Robert Shaw: The Price of Success</em>."}
-citations: {"chicago": "Simon Louvish, “Books - Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 33–34.", "mla": "Louvish, Simon. “Books - Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, pp. 33–34.", "apa": "Louvish, S. (1994, Mar). Books - Mice time - 7 Minutes: The Life and Death of the American Cartoon. <em>Sight and Sound</em>, <em>4</em>(3), 33–34."}
+nearby: [{"id": "upfiperiod_004220", "title": "Books. Pumping ironies - <em>Spectacular Bodies: Gender, Genre, and the Action Cinema</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_004221", "title": "Books. Dimpled depravity - <em>Mornings in the Dark: A Graham Greene Film Reader</em>.", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_004222", "title": "Books. Learned readers - <em>British Television Drama in the 1980s</em>.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_004223", "title": "Books. Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.", "pages": "pp. 33-34 (2 p)", "here": true}, {"id": "upfiperiod_004224", "title": "Books. Unfashionably macho - <em>Robert Shaw: The Price of Success</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_004225", "title": "Reviews. <em>A Bronx Tale</em>.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_004226", "title": "Reviews. <em>La Crise</em>.", "pages": "pp. 37-38 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004222", "title": "Books. Learned readers - <em>British Television Drama in the 1980s</em>."}
+next: {"id": "upfiperiod_004224", "title": "Books. Unfashionably macho - <em>Robert Shaw: The Price of Success</em>."}
+citations: {"chicago": "Simon Louvish, “Books. Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 33–34.", "mla": "Louvish, Simon. “Books. Mice time - <em>7 Minutes: The Life and Death of the American Cartoon</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, pp. 33–34.", "apa": "Louvish, S. (1994, Mar). Books. Mice time - 7 Minutes: The Life and Death of the American Cartoon. <em>Sight and Sound</em>, <em>4</em>(3), 33–34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

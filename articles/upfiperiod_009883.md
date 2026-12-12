@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Critic's choice - Eight film critics rate recent and upcoming releases."
-title_html: "Critic's choice - Eight film critics rate recent and upcoming releases. "
+title: "Critic's choice. Eight film critics rate recent and upcoming releases."
+title_html: "Critic's choice. Eight film critics rate recent and upcoming releases."
 permalink: "/articles/upfiperiod_009883.html"
 objectid: "upfiperiod_009883"
 article_identifier: "UPFI-TCC-PER-00148.022"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 22
 issue_total: 71
-nearby: [{"id": "upfiperiod_009880", "title": "The accidental auteurist - The uncertainty principle - Corneliu Porumboiu and the Romanian resurgence.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009881", "title": "Sound - Bright future: anvil: the heavy metal band that won't go away.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009882", "title": "Vision - Don't look now: the not-so-pleasant dreams of Aida Ruilova.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009883", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_009884", "title": "Brief encounters - All fired up: Jason Reitman, son of Ivan, talks busines and other family affairs.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009885", "title": "Animal planet.", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_009886", "title": "The Haneke code: talking shop, theory, and practice with the director of The White Ribbon.", "pages": "pp. 26-31 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_009882", "title": "Vision - Don't look now: the not-so-pleasant dreams of Aida Ruilova."}
-next: {"id": "upfiperiod_009884", "title": "Brief encounters - All fired up: Jason Reitman, son of Ivan, talks busines and other family affairs."}
-citations: {"chicago": "“Critic's choice - Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 18.", "mla": "“Critic's choice - Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 18.", "apa": "(2009, Nov-Dec). Critic's choice - Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>45</em>(6), 18."}
+nearby: [{"id": "upfiperiod_009880", "title": "The accidental auteurist - The uncertainty principle - Corneliu Porumboiu and the Romanian resurgence.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009881", "title": "Sound. Bright future: anvil: the heavy metal band that won't go away.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009882", "title": "Vision. Don't look now: the not-so-pleasant dreams of Aida Ruilova.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009883", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 18 (1 p)", "here": true}, {"id": "upfiperiod_009884", "title": "Brief encounters. All fired up: Jason Reitman, son of Ivan, talks busines and other family affairs.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009885", "title": "Animal planet.", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_009886", "title": "The Haneke code: talking shop, theory, and practice with the director of The White Ribbon.", "pages": "pp. 26-31 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_009882", "title": "Vision. Don't look now: the not-so-pleasant dreams of Aida Ruilova."}
+next: {"id": "upfiperiod_009884", "title": "Brief encounters. All fired up: Jason Reitman, son of Ivan, talks busines and other family affairs."}
+citations: {"chicago": "“Critic's choice. Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 18.", "mla": "“Critic's choice. Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 18.", "apa": "(2009, Nov-Dec). Critic's choice. Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>45</em>(6), 18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

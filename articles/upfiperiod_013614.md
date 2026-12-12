@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Incubus."
-title_html: "Nightmare Library - <em>Incubus</em>."
+title: "Nightmare Library. Incubus."
+title_html: "Nightmare Library. <em>Incubus</em>."
 permalink: "/articles/upfiperiod_013614.html"
 objectid: "upfiperiod_013614"
 article_identifier: "UPFI-TCC-PER-00265.018"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 18
 issue_total: 20
-nearby: [{"id": "upfiperiod_013611", "title": "Guns and Monsters", "pages": "pp. 58-61, 82 (5 p)", "here": false}, {"id": "upfiperiod_013612", "title": "Worlds of Altered Reality", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_013613", "title": "99.9 Percent Pure Horror", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_013614", "title": "Nightmare Library - <em>Incubus</em>.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_013615", "title": "Nightmare Library - <em>Screams & Nightmares: The Films of Wes Craven</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013616", "title": "Nightmare Library - <em>Rod Serling's Night Gallery: An After-Hours Tour</em>.", "pages": "p. 75 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013611", "title": "Guns and Monsters", "pages": "pp. 58-61, 82 (5 p)", "here": false}, {"id": "upfiperiod_013612", "title": "Worlds of Altered Reality", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_013613", "title": "99.9 Percent Pure Horror", "pages": "pp. 70-73 (4 p)", "here": false}, {"id": "upfiperiod_013614", "title": "Nightmare Library. <em>Incubus</em>.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_013615", "title": "Nightmare Library. <em>Screams & Nightmares: The Films of Wes Craven</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013616", "title": "Nightmare Library. <em>Rod Serling's Night Gallery: An After-Hours Tour</em>.", "pages": "p. 75 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013613", "title": "99.9 Percent Pure Horror"}
-next: {"id": "upfiperiod_013615", "title": "Nightmare Library - <em>Screams & Nightmares: The Films of Wes Craven</em>."}
-citations: {"chicago": "Linda Marotta, “Nightmare Library - <em>Incubus</em>,” <em>Fangoria</em> no. 183 (June 1999): 75.", "mla": "Marotta, Linda. “Nightmare Library - <em>Incubus</em>.” <em>Fangoria</em>, no. 183, June 1999, p. 75.", "apa": "Marotta, L. (1999, June). Nightmare Library - Incubus. <em>Fangoria</em>(183), 75."}
+next: {"id": "upfiperiod_013615", "title": "Nightmare Library. <em>Screams & Nightmares: The Films of Wes Craven</em>."}
+citations: {"chicago": "Linda Marotta, “Nightmare Library. <em>Incubus</em>,” <em>Fangoria</em> no. 183 (June 1999): 75.", "mla": "Marotta, Linda. “Nightmare Library. <em>Incubus</em>.” <em>Fangoria</em>, no. 183, June 1999, p. 75.", "apa": "Marotta, L. (1999, June). Nightmare Library. Incubus. <em>Fangoria</em>(183), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

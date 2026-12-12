@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Next of kin."
-title_html: "Opening shots - Next of kin."
+title: "Opening shots. Next of kin."
+title_html: "Opening shots. Next of kin."
 permalink: "/articles/upfiperiod_010534.html"
 objectid: "upfiperiod_010534"
 article_identifier: "UPFI-TCC-PER-00156.006"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 6
 issue_total: 84
-nearby: [{"id": "upfiperiod_010531", "title": "Opening shots - Hot property - Closed system.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010532", "title": "Opening shots - Reverse angle.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010533", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (6 p)", "here": false}, {"id": "upfiperiod_010534", "title": "Opening shots - Next of kin.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010535", "title": "Opening shots - Kid's stuff.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010536", "title": "Opening shots - Alex Cox's 10,000 ways to die - Mexican standoff.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010537", "title": "Opening shots - The last 10 films I've seen: James Gray.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010533", "title": "Opening shots - Short ends."}
-next: {"id": "upfiperiod_010535", "title": "Opening shots - Kid's stuff."}
-citations: {"chicago": "“Opening shots - Next of kin,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 8.", "mla": "“Opening shots - Next of kin.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 8.", "apa": "(2014, May-June). Opening shots - Next of kin. <em>Film Comment</em>, <em>50</em>(3), 8."}
+nearby: [{"id": "upfiperiod_010531", "title": "Opening shots. Hot property - Closed system.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010532", "title": "Opening shots. Reverse angle.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010533", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (6 p)", "here": false}, {"id": "upfiperiod_010534", "title": "Opening shots. Next of kin.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010535", "title": "Opening shots. Kid's stuff.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010536", "title": "Opening shots. Alex Cox's 10,000 ways to die - Mexican standoff.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010537", "title": "Opening shots. The last 10 films I've seen: James Gray.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010533", "title": "Opening shots. Short ends."}
+next: {"id": "upfiperiod_010535", "title": "Opening shots. Kid's stuff."}
+citations: {"chicago": "“Opening shots. Next of kin,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 8.", "mla": "“Opening shots. Next of kin.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 8.", "apa": "(2014, May-June). Opening shots. Next of kin. <em>Film Comment</em>, <em>50</em>(3), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

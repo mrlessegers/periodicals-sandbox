@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Khodorkovsky."
-title_html: "Short Takes - Khodorkovsky."
+title: "Short Takes. Khodorkovsky."
+title_html: "Short Takes. Khodorkovsky."
 permalink: "/articles/upfiperiod_002685.html"
 objectid: "upfiperiod_002685"
 article_identifier: "UPFI-TCC-PER-00068.032"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 32
 issue_total: 34
-nearby: [{"id": "upfiperiod_002682", "title": "Book Reviews - American Film and Society Since 1945.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002683", "title": "Short Takes - A Boatload of Irishmen.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002684", "title": "Short Takes - Addiction Incorporated.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002685", "title": "Short Takes - Khodorkovsky.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002686", "title": "Short Takes - Under Fire: Journalists in Combat.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002687", "title": "Short Takes - Where Soldiers Come From.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002684", "title": "Short Takes - Addiction Incorporated."}
-next: {"id": "upfiperiod_002686", "title": "Short Takes - Under Fire: Journalists in Combat."}
-citations: {"chicago": "Louis Menashe, “Short Takes - Khodorkovsky,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 72.", "mla": "Menashe, Louis. “Short Takes - Khodorkovsky.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, p. 72.", "apa": "Menashe, L. (2012, Spring). Short Takes - Khodorkovsky. <em>Cineaste</em>, <em>37</em>(2), 72."}
+nearby: [{"id": "upfiperiod_002682", "title": "Book Reviews. American Film and Society Since 1945.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002683", "title": "Short Takes. A Boatload of Irishmen.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002684", "title": "Short Takes. Addiction Incorporated.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002685", "title": "Short Takes. Khodorkovsky.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002686", "title": "Short Takes. Under Fire: Journalists in Combat.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002687", "title": "Short Takes. Where Soldiers Come From.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002684", "title": "Short Takes. Addiction Incorporated."}
+next: {"id": "upfiperiod_002686", "title": "Short Takes. Under Fire: Journalists in Combat."}
+citations: {"chicago": "Louis Menashe, “Short Takes. Khodorkovsky,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 72.", "mla": "Menashe, Louis. “Short Takes. Khodorkovsky.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, p. 72.", "apa": "Menashe, L. (2012, Spring). Short Takes. Khodorkovsky. <em>Cineaste</em>, <em>37</em>(2), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

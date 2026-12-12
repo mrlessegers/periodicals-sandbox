@@ -26,7 +26,7 @@ issue_year: "1995"
 link_external: ""
 position: 3
 issue_total: 91
-nearby: [{"id": "upfiperiod_006034", "title": "Editorial - More than 'The Woodlanders.'", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006035", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006036", "title": "Cyber-Notes - Futureproof.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_006037", "title": "Virtual Fears.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006038", "title": "Dots & Sickles.", "pages": "pp. 10, 12 (2 p)", "here": false}, {"id": "upfiperiod_006039", "title": "Dr. No.", "pages": "pp. 10-11 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_006034", "title": "Editorial. More than 'The Woodlanders.'", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006035", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_006036", "title": "Cyber-Notes - Futureproof.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_006037", "title": "Virtual Fears.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006038", "title": "Dots & Sickles.", "pages": "pp. 10, 12 (2 p)", "here": false}, {"id": "upfiperiod_006039", "title": "Dr. No.", "pages": "pp. 10-11 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_006035", "title": "The Business."}
 next: {"id": "upfiperiod_006037", "title": "Virtual Fears."}
 citations: {"chicago": "Chris Jones, “Cyber-Notes - Futureproof,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 5.", "mla": "Jones, Chris. “Cyber-Notes - Futureproof.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 5.", "apa": "Jones, C. (1995, Dec). Cyber-Notes - Futureproof. <em>Sight and Sound</em>, <em>5</em>(12), 5."}

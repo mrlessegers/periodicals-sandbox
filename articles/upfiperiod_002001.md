@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 20
 issue_total: 30
-nearby: [{"id": "upfiperiod_001998", "title": "Festivals - Pesaro.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_001999", "title": "Festivals - Singapore.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002000", "title": "Festivals - Tashkent.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002001", "title": "Cannes at 50!", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_002002", "title": "A Hectic Jubilee.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002003", "title": "Cannes at 50! - The Films.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002004", "title": "Awards.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002000", "title": "Festivals - Tashkent."}
+nearby: [{"id": "upfiperiod_001998", "title": "Festivals. Pesaro.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_001999", "title": "Festivals. Singapore.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002000", "title": "Festivals. Tashkent.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002001", "title": "Cannes at 50!", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_002002", "title": "A Hectic Jubilee.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_002003", "title": "Cannes at 50! - The Films.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002004", "title": "Awards.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002000", "title": "Festivals. Tashkent."}
 next: {"id": "upfiperiod_002002", "title": "A Hectic Jubilee."}
 citations: {"chicago": "Mehmet Basutcu, “Cannes at 50!,” <em>Cinemaya: The Asian Film Quarterly</em> 37, no. 1 (Summer 1997): 56.", "mla": "Basutcu, Mehmet. “Cannes at 50!.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 37, no. 1, Summer 1997, p. 56.", "apa": "Basutcu, M. (1997, Summer). Cannes at 50!. <em>Cinemaya: The Asian Film Quarterly</em>, <em>37</em>(1), 56."}
 location: "Teddy Co Periodical Collection Section"

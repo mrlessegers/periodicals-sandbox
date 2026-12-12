@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Wicked City (FOX LORBER)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Wicked City</em> (FOX LORBER)."
+title: "The Video Eye of Dr. Cyclops. The Wicked City (FOX LORBER)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Wicked City</em> (FOX LORBER)."
 permalink: "/articles/upfiperiod_013459.html"
 objectid: "upfiperiod_013459"
 article_identifier: "UPFI-TCC-PER-00258.016"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 16
 issue_total: 21
-nearby: [{"id": "upfiperiod_013456", "title": "The Video Eye of Dr. Cyclops - <em>Witchboard: The Possession</em> (REPUBLIC).", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_013457", "title": "The Video Eye of Dr. Cyclops - <em>Death Machine</em> (VIDMARK).", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_013458", "title": "The Video Eye of Dr. Cyclops - <em>Xtro 3</em> (TRIBORO).", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_013459", "title": "The Video Eye of Dr. Cyclops - <em>The Wicked City</em> (FOX LORBER).", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_013460", "title": "Laser Spotlight", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_013461", "title": "The Demolitionist Blows You Away", "pages": "pp. 50-54 (5 p)", "here": false}, {"id": "upfiperiod_013462", "title": "Notes from the Underground: Mississippi Blood", "pages": "pp. 56-59 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_013458", "title": "The Video Eye of Dr. Cyclops - <em>Xtro 3</em> (TRIBORO)."}
+nearby: [{"id": "upfiperiod_013456", "title": "The Video Eye of Dr. Cyclops. <em>Witchboard: The Possession</em> (REPUBLIC).", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_013457", "title": "The Video Eye of Dr. Cyclops. <em>Death Machine</em> (VIDMARK).", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_013458", "title": "The Video Eye of Dr. Cyclops. <em>Xtro 3</em> (TRIBORO).", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_013459", "title": "The Video Eye of Dr. Cyclops. <em>The Wicked City</em> (FOX LORBER).", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_013460", "title": "Laser Spotlight", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_013461", "title": "The Demolitionist Blows You Away", "pages": "pp. 50-54 (5 p)", "here": false}, {"id": "upfiperiod_013462", "title": "Notes from the Underground: Mississippi Blood", "pages": "pp. 56-59 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_013458", "title": "The Video Eye of Dr. Cyclops. <em>Xtro 3</em> (TRIBORO)."}
 next: {"id": "upfiperiod_013460", "title": "Laser Spotlight"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Wicked City</em> (FOX LORBER),” <em>Fangoria</em> no. 152 (May 1996): 47.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Wicked City</em> (FOX LORBER).” <em>Fangoria</em>, no. 152, May 1996, p. 47.", "apa": "(1996, May). The Video Eye of Dr. Cyclops - The Wicked City (FOX LORBER). <em>Fangoria</em>(152), 47."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Wicked City</em> (FOX LORBER),” <em>Fangoria</em> no. 152 (May 1996): 47.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Wicked City</em> (FOX LORBER).” <em>Fangoria</em>, no. 152, May 1996, p. 47.", "apa": "(1996, May). The Video Eye of Dr. Cyclops. The Wicked City (FOX LORBER). <em>Fangoria</em>(152), 47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

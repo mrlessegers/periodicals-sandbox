@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Q&A."
-title_html: "Video - <em>Q&A</em>."
+title: "Video. Q&A."
+title_html: "Video. <em>Q&A</em>."
 permalink: "/articles/upfiperiod_003267.html"
 objectid: "upfiperiod_003267"
 article_identifier: "UPFI-TCC-PER-00078.117"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 117
 issue_total: 145
-nearby: [{"id": "upfiperiod_003264", "title": "Video - <em>On a Clear Day You Can See Forever</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003265", "title": "Video - <em>Pacific Heights</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003266", "title": "Video - <em>Paint Your Wagon</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_003267", "title": "Video - <em>Q&A</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003268", "title": "Video - <em>Reform School Girl</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003269", "title": "Video - <em>The Sheltering Sky</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003270", "title": "Video - <em>Stepping Out</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003266", "title": "Video - <em>Paint Your Wagon</em>."}
-next: {"id": "upfiperiod_003268", "title": "Video - <em>Reform School Girl</em>."}
-citations: {"chicago": "William Green, “Video - <em>Q&A</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video - <em>Q&A</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video - Q&A. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
+nearby: [{"id": "upfiperiod_003264", "title": "Video. <em>On a Clear Day You Can See Forever</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003265", "title": "Video. <em>Pacific Heights</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003266", "title": "Video. <em>Paint Your Wagon</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_003267", "title": "Video. <em>Q&A</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003268", "title": "Video. <em>Reform School Girl</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003269", "title": "Video. <em>The Sheltering Sky</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003270", "title": "Video. <em>Stepping Out</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003266", "title": "Video. <em>Paint Your Wagon</em>."}
+next: {"id": "upfiperiod_003268", "title": "Video. <em>Reform School Girl</em>."}
+citations: {"chicago": "William Green, “Video. <em>Q&A</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video. <em>Q&A</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video. Q&A. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

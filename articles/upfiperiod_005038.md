@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Abgeschminkt (Making Up)."
-title_html: "Reviews - <em>Abgeschminkt (Making Up)</em>."
+title: "Reviews. Abgeschminkt (Making Up)."
+title_html: "Reviews. <em>Abgeschminkt (Making Up)</em>."
 permalink: "/articles/upfiperiod_005038.html"
 objectid: "upfiperiod_005038"
 article_identifier: "UPFI-TCC-PER-00093.016"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 16
 issue_total: 109
-nearby: [{"id": "upfiperiod_005035", "title": "Books - Unutterable jest- <em>Woody Allen on Woody Allen</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005036", "title": "Books - Donnish and delirious - <em>Chuck Jones: A Flurry of Drawings</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005037", "title": "Obsession - And the insides come tumbling out.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005038", "title": "Reviews - <em>Abgeschminkt (Making Up)</em>.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_005039", "title": "Reviews - <em>Above the Rim</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005040", "title": "Reviews - <em>Ahfei Zhenjuang (Days of Being Wild)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005041", "title": "Reviews - <em>Caro Diario (Dear Diary)</em>.", "pages": "pp. 42-43 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005037", "title": "Obsession - And the insides come tumbling out."}
-next: {"id": "upfiperiod_005039", "title": "Reviews - <em>Above the Rim</em>."}
-citations: {"chicago": "Lizzie Francke, “Reviews - <em>Abgeschminkt (Making Up)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 40.", "mla": "Francke, Lizzie. “Reviews - <em>Abgeschminkt (Making Up)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 40.", "apa": "Francke, L. (1994, Dec). Reviews - Abgeschminkt (Making Up). <em>Sight and Sound</em>, <em>4</em>(12), 40."}
+nearby: [{"id": "upfiperiod_005035", "title": "Books. Unutterable jest- <em>Woody Allen on Woody Allen</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005036", "title": "Books. Donnish and delirious - <em>Chuck Jones: A Flurry of Drawings</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005037", "title": "Obsession. And the insides come tumbling out.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005038", "title": "Reviews. <em>Abgeschminkt (Making Up)</em>.", "pages": "p. 40 (1 p)", "here": true}, {"id": "upfiperiod_005039", "title": "Reviews. <em>Above the Rim</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005040", "title": "Reviews. <em>Ahfei Zhenjuang (Days of Being Wild)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005041", "title": "Reviews. <em>Caro Diario (Dear Diary)</em>.", "pages": "pp. 42-43 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005037", "title": "Obsession. And the insides come tumbling out."}
+next: {"id": "upfiperiod_005039", "title": "Reviews. <em>Above the Rim</em>."}
+citations: {"chicago": "Lizzie Francke, “Reviews. <em>Abgeschminkt (Making Up)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 40.", "mla": "Francke, Lizzie. “Reviews. <em>Abgeschminkt (Making Up)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 40.", "apa": "Francke, L. (1994, Dec). Reviews. Abgeschminkt (Making Up). <em>Sight and Sound</em>, <em>4</em>(12), 40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

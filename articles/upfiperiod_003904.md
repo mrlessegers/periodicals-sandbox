@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Private Wars."
-title_html: "Video - <em>Private Wars</em>."
+title: "Video. Private Wars."
+title_html: "Video. <em>Private Wars</em>."
 permalink: "/articles/upfiperiod_003904.html"
 objectid: "upfiperiod_003904"
 article_identifier: "UPFI-TCC-PER-00083.070"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 70
 issue_total: 143
-nearby: [{"id": "upfiperiod_003901", "title": "Video - <em>The Outfit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003902", "title": "Video - <em>The Philadelpia Experiment 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003903", "title": "Video - <em>The Prisoner</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003904", "title": "Video - <em>Private Wars</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003905", "title": "Video - <em>Running Cool</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003906", "title": "Video - <em>School Ties</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003907", "title": "Video - <em>Witchboard: The Return</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003903", "title": "Video - <em>The Prisoner</em>."}
-next: {"id": "upfiperiod_003905", "title": "Video - <em>Running Cool</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Private Wars</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Kermode, Mark. “Video - <em>Private Wars</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Kermode, M. (1993, Dec). Video - Private Wars. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
+nearby: [{"id": "upfiperiod_003901", "title": "Video. <em>The Outfit</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003902", "title": "Video. <em>The Philadelpia Experiment 2</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003903", "title": "Video. <em>The Prisoner</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003904", "title": "Video. <em>Private Wars</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003905", "title": "Video. <em>Running Cool</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003906", "title": "Video. <em>School Ties</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003907", "title": "Video. <em>Witchboard: The Return</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003903", "title": "Video. <em>The Prisoner</em>."}
+next: {"id": "upfiperiod_003905", "title": "Video. <em>Running Cool</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Private Wars</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Kermode, Mark. “Video. <em>Private Wars</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Kermode, M. (1993, Dec). Video. Private Wars. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

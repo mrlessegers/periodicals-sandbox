@@ -26,7 +26,7 @@ issue_year: "2000"
 link_external: ""
 position: 21
 issue_total: 22
-nearby: [{"id": "upfiperiod_013634", "title": "Nightmare Library - <em>Regeneration</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013635", "title": "Nightmare Library - <em>Forgotten Horrors: The Definitive Edition</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013636", "title": "Aured Rises from the Tomb!", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_013637", "title": "DVD & Laser Spotlight", "pages": "pp. 72-73 (2 p)", "here": true}, {"id": "upfiperiod_013638", "title": "Snails and Smiles", "pages": "pp. 74-77, 82 (5 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013634", "title": "Nightmare Library. <em>Regeneration</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013635", "title": "Nightmare Library. <em>Forgotten Horrors: The Definitive Edition</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013636", "title": "Aured Rises from the Tomb!", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_013637", "title": "DVD & Laser Spotlight", "pages": "pp. 72-73 (2 p)", "here": true}, {"id": "upfiperiod_013638", "title": "Snails and Smiles", "pages": "pp. 74-77, 82 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_013636", "title": "Aured Rises from the Tomb!"}
 next: {"id": "upfiperiod_013638", "title": "Snails and Smiles"}
 citations: {"chicago": "Michael Gingold and Matthew Kiernan, “DVD & Laser Spotlight,” <em>Fangoria</em> no. 189 (Jan 2000): 72–73.", "mla": "Gingold, Michael, and Matthew Kiernan. “DVD & Laser Spotlight.” <em>Fangoria</em>, no. 189, Jan 2000, pp. 72–73.", "apa": "Gingold, M. & Kiernan, M. (2000, Jan). DVD & Laser Spotlight. <em>Fangoria</em>(189), 72–73."}

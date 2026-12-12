@@ -26,9 +26,9 @@ issue_year: "1999"
 link_external: ""
 position: 2
 issue_total: 43
-nearby: [{"id": "upfiperiod_001431", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001432", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001433", "title": "Hollywood Gothic - Terminator 2 3-D.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001434", "title": "Obituaries - Hurd Hatfield.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001435", "title": "Obituaries - David Manners.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001431", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001432", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_001433", "title": "Hollywood Gothic. Terminator 2 3-D.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001434", "title": "Obituaries. Hurd Hatfield.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001435", "title": "Obituaries. David Manners.", "pages": "p. 5 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001431", "title": "Editorial."}
-next: {"id": "upfiperiod_001433", "title": "Hollywood Gothic - Terminator 2 3-D."}
+next: {"id": "upfiperiod_001433", "title": "Hollywood Gothic. Terminator 2 3-D."}
 citations: {"chicago": "Jay Stevenson, “Release Schedule,” <em>Cinefantastique</em> 31, no. 4 (Apr 1999): 4.", "mla": "Stevenson, Jay. “Release Schedule.” <em>Cinefantastique</em>, vol. 31, no. 4, Apr 1999, p. 4.", "apa": "Stevenson, J. (1999, Apr). Release Schedule. <em>Cinefantastique</em>, <em>31</em>(4), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

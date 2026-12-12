@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Felling Minnesota."
-title_html: "Video - Felling Minnesota."
+title: "Video. Felling Minnesota."
+title_html: "Video. Felling Minnesota."
 permalink: "/articles/upfiperiod_007011.html"
 objectid: "upfiperiod_007011"
 article_identifier: "UPFI-TCC-PER-00110.050"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 50
 issue_total: 90
-nearby: [{"id": "upfiperiod_007008", "title": "Video - The kingdom/ riget.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007009", "title": "Video - Billy Madison.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007010", "title": "Video - The craft.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007011", "title": "Video - Felling Minnesota.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007012", "title": "Video - The first wives club.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007013", "title": "Video - THe glimmer man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007014", "title": "Video - The last of the high kings.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007010", "title": "Video - The craft."}
-next: {"id": "upfiperiod_007012", "title": "Video - The first wives club."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Felling Minnesota,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Felling Minnesota.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video - Felling Minnesota. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
+nearby: [{"id": "upfiperiod_007008", "title": "Video. The kingdom/ riget.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007009", "title": "Video. Billy Madison.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007010", "title": "Video. The craft.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007011", "title": "Video. Felling Minnesota.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007012", "title": "Video. The first wives club.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007013", "title": "Video. THe glimmer man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007014", "title": "Video. The last of the high kings.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007010", "title": "Video. The craft."}
+next: {"id": "upfiperiod_007012", "title": "Video. The first wives club."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Felling Minnesota,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Felling Minnesota.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, July). Video. Felling Minnesota. <em>Sight and Sound</em>, <em>7</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

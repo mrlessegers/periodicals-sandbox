@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Far and Away."
-title_html: "Video - <em>Far and Away</em>."
+title: "Video. Far and Away."
+title_html: "Video. <em>Far and Away</em>."
 permalink: "/articles/upfiperiod_003497.html"
 objectid: "upfiperiod_003497"
 article_identifier: "UPFI-TCC-PER-00080.049"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 49
 issue_total: 94
-nearby: [{"id": "upfiperiod_003494", "title": "Reviews - <em>Traces of Red</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003495", "title": "Video - <em>Blue Ice</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003496", "title": "Video - <em>The Cutting Edge</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003497", "title": "Video - <em>Far and Away</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003498", "title": "Video - <em>Gladiator</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003499", "title": "Video - <em>THe Inner Circle</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003500", "title": "Video - <em>Johnny Suede</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003496", "title": "Video - <em>The Cutting Edge</em>."}
-next: {"id": "upfiperiod_003498", "title": "Video - <em>Gladiator</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Far and Away</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 60.", "mla": "Kermode, Mark. “Video - <em>Far and Away</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 60.", "apa": "Kermode, M. (1993, Feb). Video - Far and Away. <em>Sight and Sound</em>, <em>3</em>(2), 60."}
+nearby: [{"id": "upfiperiod_003494", "title": "Reviews. <em>Traces of Red</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003495", "title": "Video. <em>Blue Ice</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003496", "title": "Video. <em>The Cutting Edge</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003497", "title": "Video. <em>Far and Away</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003498", "title": "Video. <em>Gladiator</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003499", "title": "Video. <em>THe Inner Circle</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003500", "title": "Video. <em>Johnny Suede</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003496", "title": "Video. <em>The Cutting Edge</em>."}
+next: {"id": "upfiperiod_003498", "title": "Video. <em>Gladiator</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Far and Away</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 60.", "mla": "Kermode, Mark. “Video. <em>Far and Away</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 60.", "apa": "Kermode, M. (1993, Feb). Video. Far and Away. <em>Sight and Sound</em>, <em>3</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

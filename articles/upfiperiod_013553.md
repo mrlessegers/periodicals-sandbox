@@ -26,8 +26,8 @@ issue_year: "1998"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_013550", "title": "Nightmare Library - <em>Iron Shadows</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013551", "title": "Nightmare Library - <em>Monsters in the Closet: Homosexuality and the Horror Film</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013552", "title": "Nightmare Library - <em>Black Oak 1: Genesis</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013553", "title": "Laser Spotlight", "pages": "pp. 76-78 (3 p)", "here": true}]
-prev: {"id": "upfiperiod_013552", "title": "Nightmare Library - <em>Black Oak 1: Genesis</em>."}
+nearby: [{"id": "upfiperiod_013550", "title": "Nightmare Library. <em>Iron Shadows</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013551", "title": "Nightmare Library. <em>Monsters in the Closet: Homosexuality and the Horror Film</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013552", "title": "Nightmare Library. <em>Black Oak 1: Genesis</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013553", "title": "Laser Spotlight", "pages": "pp. 76-78 (3 p)", "here": true}]
+prev: {"id": "upfiperiod_013552", "title": "Nightmare Library. <em>Black Oak 1: Genesis</em>."}
 next: null
 citations: {"chicago": "Michael Gingold and Matthew Kiernan, “Laser Spotlight,” <em>Fangoria</em> no. 172 (May 1998): 76–78.", "mla": "Gingold, Michael, and Matthew Kiernan. “Laser Spotlight.” <em>Fangoria</em>, no. 172, May 1998, pp. 76–78.", "apa": "Gingold, M. & Kiernan, M. (1998, May). Laser Spotlight. <em>Fangoria</em>(172), 76–78."}
 location: "Teddy Co Periodical Collection Section"

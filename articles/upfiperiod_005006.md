@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Orlando."
-title_html: "Video - <em>Orlando</em>."
+title: "Video. Orlando."
+title_html: "Video. <em>Orlando</em>."
 permalink: "/articles/upfiperiod_005006.html"
 objectid: "upfiperiod_005006"
 article_identifier: "UPFI-TCC-PER-00092.097"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 97
 issue_total: 112
-nearby: [{"id": "upfiperiod_005003", "title": "Video - <em>The Moon in the Gutter (La Lune dans le caniveau)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005004", "title": "Video - <em>Montenegro</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005005", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005006", "title": "Video - <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005007", "title": "Video - <em>Nowhere to Run</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005008", "title": "Video - <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005009", "title": "Video - <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>.", "pages": "p. 63 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005003", "title": "Video. <em>The Moon in the Gutter (La Lune dans le caniveau)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005004", "title": "Video. <em>Montenegro</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005005", "title": "Endnotes.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005006", "title": "Video. <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005007", "title": "Video. <em>Nowhere to Run</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005008", "title": "Video. <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005009", "title": "Video. <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>.", "pages": "p. 63 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_005005", "title": "Endnotes."}
-next: {"id": "upfiperiod_005007", "title": "Video - <em>Nowhere to Run</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Orlando</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Orlando</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - Orlando. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
+next: {"id": "upfiperiod_005007", "title": "Video. <em>Nowhere to Run</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Orlando</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Orlando</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. Orlando. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

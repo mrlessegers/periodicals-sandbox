@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Die Hard with a Vengeance."
-title_html: "Video - <em>Die Hard with a Vengeance</em>."
+title: "Video. Die Hard with a Vengeance."
+title_html: "Video. <em>Die Hard with a Vengeance</em>."
 permalink: "/articles/upfiperiod_006166.html"
 objectid: "upfiperiod_006166"
 article_identifier: "UPFI-TCC-PER-00103.041"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 41
 issue_total: 103
-nearby: [{"id": "upfiperiod_006163", "title": "Video - <em>The Young Poisoner's Handbook</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006164", "title": "Video - <em>Carrington</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006165", "title": "Video - <em>Faraway, So Close (In weiter Ferne, so nah!)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006166", "title": "Video - <em>Die Hard with a Vengeance</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006167", "title": "Rental - <em>Beyond Rangoon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006168", "title": "Rental - <em>Exquisite Tenderness</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006169", "title": "Rental - <em>Free Willy 2</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006165", "title": "Video - <em>Faraway, So Close (In weiter Ferne, so nah!)</em>."}
-next: {"id": "upfiperiod_006167", "title": "Rental - <em>Beyond Rangoon</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Die Hard with a Vengeance</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 57.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Die Hard with a Vengeance</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 57.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Video - Die Hard with a Vengeance. <em>Sight and Sound</em>, <em>6</em>(3), 57."}
+nearby: [{"id": "upfiperiod_006163", "title": "Video. <em>The Young Poisoner's Handbook</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006164", "title": "Video. <em>Carrington</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006165", "title": "Video. <em>Faraway, So Close (In weiter Ferne, so nah!)</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_006166", "title": "Video. <em>Die Hard with a Vengeance</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006167", "title": "Rental. <em>Beyond Rangoon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006168", "title": "Rental. <em>Exquisite Tenderness</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006169", "title": "Rental. <em>Free Willy 2</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006165", "title": "Video. <em>Faraway, So Close (In weiter Ferne, so nah!)</em>."}
+next: {"id": "upfiperiod_006167", "title": "Rental. <em>Beyond Rangoon</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Die Hard with a Vengeance</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 57.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Die Hard with a Vengeance</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 57.", "apa": "Kermode, M. & Macnab, G. (1996, Mar). Video. Die Hard with a Vengeance. <em>Sight and Sound</em>, <em>6</em>(3), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

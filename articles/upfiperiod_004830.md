@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Wyatt Earp."
-title_html: "Reviews - <em>Wyatt Earp</em>."
+title: "Reviews. Wyatt Earp."
+title_html: "Reviews. <em>Wyatt Earp</em>."
 permalink: "/articles/upfiperiod_004830.html"
 objectid: "upfiperiod_004830"
 article_identifier: "UPFI-TCC-PER-00091.033"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 33
 issue_total: 111
-nearby: [{"id": "upfiperiod_004827", "title": "Reviews - <em>When a Man Loves a Woman</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_004828", "title": "Reviews - <em>Where Sleeping Dogs Lie</em>.", "pages": "p. 51 (2 p)", "here": false}, {"id": "upfiperiod_004829", "title": "Reviews - <em>Wolf</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004830", "title": "Reviews - <em>Wyatt Earp</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_004831", "title": "Reviews - <em>Zero Practice</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004832", "title": "Reviews - <em>Woodstock: 3 Days of peace and music: The Director's Cut</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004833", "title": "Video - <em>Road Flower</em>.", "pages": "p. 56 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004829", "title": "Reviews - <em>Wolf</em>."}
-next: {"id": "upfiperiod_004831", "title": "Reviews - <em>Zero Practice</em>."}
-citations: {"chicago": "Philip Kemp, “Reviews - <em>Wyatt Earp</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 53–54.", "mla": "Kemp, Philip. “Reviews - <em>Wyatt Earp</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, pp. 53–54.", "apa": "Kemp, P. (1994, Sept). Reviews - Wyatt Earp. <em>Sight and Sound</em>, <em>4</em>(9), 53–54."}
+nearby: [{"id": "upfiperiod_004827", "title": "Reviews. <em>When a Man Loves a Woman</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_004828", "title": "Reviews. <em>Where Sleeping Dogs Lie</em>.", "pages": "p. 51 (2 p)", "here": false}, {"id": "upfiperiod_004829", "title": "Reviews. <em>Wolf</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_004830", "title": "Reviews. <em>Wyatt Earp</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_004831", "title": "Reviews. <em>Zero Practice</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_004832", "title": "Reviews. <em>Woodstock: 3 Days of peace and music: The Director's Cut</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004833", "title": "Video. <em>Road Flower</em>.", "pages": "p. 56 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004829", "title": "Reviews. <em>Wolf</em>."}
+next: {"id": "upfiperiod_004831", "title": "Reviews. <em>Zero Practice</em>."}
+citations: {"chicago": "Philip Kemp, “Reviews. <em>Wyatt Earp</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 53–54.", "mla": "Kemp, Philip. “Reviews. <em>Wyatt Earp</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, pp. 53–54.", "apa": "Kemp, P. (1994, Sept). Reviews. Wyatt Earp. <em>Sight and Sound</em>, <em>4</em>(9), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

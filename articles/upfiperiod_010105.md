@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Screenings - A burning hot summer."
-title_html: "Screenings - A burning hot summer."
+title: "Screenings. A burning hot summer."
+title_html: "Screenings. A burning hot summer."
 permalink: "/articles/upfiperiod_010105.html"
 objectid: "upfiperiod_010105"
 article_identifier: "UPFI-TCC-PER-00151.035"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 35
 issue_total: 70
-nearby: [{"id": "upfiperiod_010102", "title": "Festivals - Cannes - The eye of the beholder: Bernardo Bertolucci's latest Oedipal close encounter Me and You.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_010103", "title": "Festivals - Cannes - Tough luck: the paltry payoffs of playing it safe.", "pages": "pp. 64-66 (2 p)", "here": false}, {"id": "upfiperiod_010104", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_010105", "title": "Screenings - A burning hot summer.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_010106", "title": "Screenings - Killer joe.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_010107", "title": "Screenings - The do-deca-pentathlon.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010108", "title": "Screenings - Farewell my queen.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010104", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. "}
-next: {"id": "upfiperiod_010106", "title": "Screenings - Killer joe."}
-citations: {"chicago": "Kent Jones, “Screenings - A burning hot summer,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 68–69.", "mla": "Jones, Kent. “Screenings - A burning hot summer.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, pp. 68–69.", "apa": "Jones, K. (2012, July-Aug). Screenings - A burning hot summer. <em>Film Comment</em>, <em>48</em>(4), 68–69."}
+nearby: [{"id": "upfiperiod_010102", "title": "Festivals. Cannes - The eye of the beholder: Bernardo Bertolucci's latest Oedipal close encounter Me and You.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_010103", "title": "Festivals. Cannes - Tough luck: the paltry payoffs of playing it safe.", "pages": "pp. 64-66 (2 p)", "here": false}, {"id": "upfiperiod_010104", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_010105", "title": "Screenings. A burning hot summer.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_010106", "title": "Screenings. Killer joe.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_010107", "title": "Screenings. The do-deca-pentathlon.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010108", "title": "Screenings. Farewell my queen.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010104", "title": "Critic's choice. Eight film critics rate recent and upcoming releases."}
+next: {"id": "upfiperiod_010106", "title": "Screenings. Killer joe."}
+citations: {"chicago": "Kent Jones, “Screenings. A burning hot summer,” <em>Film Comment</em> 48, no. 4 (July-Aug 2012): 68–69.", "mla": "Jones, Kent. “Screenings. A burning hot summer.” <em>Film Comment</em>, vol. 48, no. 4, July-Aug 2012, pp. 68–69.", "apa": "Jones, K. (2012, July-Aug). Screenings. A burning hot summer. <em>Film Comment</em>, <em>48</em>(4), 68–69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

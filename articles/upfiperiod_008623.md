@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Nobody knows."
-title_html: "Reviews - Nobody knows."
+title: "Reviews. Nobody knows."
+title_html: "Reviews. Nobody knows."
 permalink: "/articles/upfiperiod_008623.html"
 objectid: "upfiperiod_008623"
 article_identifier: "UPFI-TCC-PER-00125.075"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 75
 issue_total: 91
-nearby: [{"id": "upfiperiod_008620", "title": "Reviews - The iron giant.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_008621", "title": "Reviews - Johnny Guitar.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008622", "title": "Reviews - Mahler.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008623", "title": "Reviews - Nobody knows.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008624", "title": "Reviews - One from the heart.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008625", "title": "Reviews - The ascent of man.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008626", "title": "Reviews - Day of the triffids.", "pages": "p. 85 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008622", "title": "Reviews - Mahler."}
-next: {"id": "upfiperiod_008624", "title": "Reviews - One from the heart."}
-citations: {"chicago": "Kate Stables, “Reviews - Nobody knows,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 85.", "mla": "Stables, Kate. “Reviews - Nobody knows.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 85.", "apa": "Stables, K. (2005, June). Reviews - Nobody knows. <em>Sight and Sound</em>, <em>15</em>(6), 85."}
+nearby: [{"id": "upfiperiod_008620", "title": "Reviews. The iron giant.", "pages": "pp. 84-85 (2 p)", "here": false}, {"id": "upfiperiod_008621", "title": "Reviews. Johnny Guitar.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008622", "title": "Reviews. Mahler.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008623", "title": "Reviews. Nobody knows.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008624", "title": "Reviews. One from the heart.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008625", "title": "Reviews. The ascent of man.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008626", "title": "Reviews. Day of the triffids.", "pages": "p. 85 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008622", "title": "Reviews. Mahler."}
+next: {"id": "upfiperiod_008624", "title": "Reviews. One from the heart."}
+citations: {"chicago": "Kate Stables, “Reviews. Nobody knows,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 85.", "mla": "Stables, Kate. “Reviews. Nobody knows.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, p. 85.", "apa": "Stables, K. (2005, June). Reviews. Nobody knows. <em>Sight and Sound</em>, <em>15</em>(6), 85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

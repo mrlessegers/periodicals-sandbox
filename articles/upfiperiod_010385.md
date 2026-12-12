@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editors' bests - Gavin Smith."
-title_html: "Editors' bests - Gavin Smith."
+title: "Editors' bests. Gavin Smith."
+title_html: "Editors' bests. Gavin Smith."
 permalink: "/articles/upfiperiod_010385.html"
 objectid: "upfiperiod_010385"
 article_identifier: "UPFI-TCC-PER-00154.029"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 29
 issue_total: 99
-nearby: [{"id": "upfiperiod_010382", "title": "Final cut 2013: the editors and contributors look back on the year in movies.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010383", "title": "20 best films of 2013.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010384", "title": "20 best films without distribution.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010385", "title": "Editors' bests - Gavin Smith.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_010386", "title": "Editors' bests - Laura Kern.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010387", "title": "Editors' bests - Kent Jones.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010388", "title": "Editors' bests - Nicolas Rapold.", "pages": "p. 43 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010382", "title": "Final cut 2013: the editors and contributors look back on the year in movies.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010383", "title": "20 best films of 2013.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010384", "title": "20 best films without distribution.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010385", "title": "Editors' bests. Gavin Smith.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_010386", "title": "Editors' bests. Laura Kern.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010387", "title": "Editors' bests. Kent Jones.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010388", "title": "Editors' bests. Nicolas Rapold.", "pages": "p. 43 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010384", "title": "20 best films without distribution."}
-next: {"id": "upfiperiod_010386", "title": "Editors' bests - Laura Kern."}
-citations: {"chicago": "Gavin Smith, “Editors' bests - Gavin Smith,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 43.", "mla": "Smith, Gavin. “Editors' bests - Gavin Smith.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 43.", "apa": "Smith, G. (2014, Jan-Feb). Editors' bests - Gavin Smith. <em>Film Comment</em>, <em>50</em>(1), 43."}
+next: {"id": "upfiperiod_010386", "title": "Editors' bests. Laura Kern."}
+citations: {"chicago": "Gavin Smith, “Editors' bests. Gavin Smith,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 43.", "mla": "Smith, Gavin. “Editors' bests. Gavin Smith.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 43.", "apa": "Smith, G. (2014, Jan-Feb). Editors' bests. Gavin Smith. <em>Film Comment</em>, <em>50</em>(1), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

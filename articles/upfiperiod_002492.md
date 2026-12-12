@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - Bal-Can-Can."
-title_html: "Balkan Films of Note - Bal-Can-Can."
+title: "Balkan Films of Note. Bal-Can-Can."
+title_html: "Balkan Films of Note. Bal-Can-Can."
 permalink: "/articles/upfiperiod_002492.html"
 objectid: "upfiperiod_002492"
 article_identifier: "UPFI-TCC-PER-00064.018"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 18
 issue_total: 56
-nearby: [{"id": "upfiperiod_002489", "title": "Balkan Films of Note - Cordon.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note - Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note - A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note - Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note - Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note - Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note - The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002491", "title": "Balkan Films of Note - A Touch of Spice."}
-next: {"id": "upfiperiod_002493", "title": "Balkan Films of Note - Lost and Found."}
-citations: {"chicago": "Zoran Samardzija, “Balkan Films of Note - Bal-Can-Can,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 57.", "mla": "Samardzija, Zoran. “Balkan Films of Note - Bal-Can-Can.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 57.", "apa": "Samardzija, Z. (2007, Summer). Balkan Films of Note - Bal-Can-Can. <em>Cineaste</em>, <em>32</em>(3), 57."}
+nearby: [{"id": "upfiperiod_002489", "title": "Balkan Films of Note. Cordon.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note. Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note. A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_002492", "title": "Balkan Films of Note. Bal-Can-Can.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_002493", "title": "Balkan Films of Note. Lost and Found.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002494", "title": "Balkan Films of Note. Gravehopping.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_002495", "title": "Balkan Films of Note. The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002491", "title": "Balkan Films of Note. A Touch of Spice."}
+next: {"id": "upfiperiod_002493", "title": "Balkan Films of Note. Lost and Found."}
+citations: {"chicago": "Zoran Samardzija, “Balkan Films of Note. Bal-Can-Can,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 57.", "mla": "Samardzija, Zoran. “Balkan Films of Note. Bal-Can-Can.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, p. 57.", "apa": "Samardzija, Z. (2007, Summer). Balkan Films of Note. Bal-Can-Can. <em>Cineaste</em>, <em>32</em>(3), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

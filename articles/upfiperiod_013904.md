@@ -26,7 +26,7 @@ issue_year: "2002"
 link_external: ""
 position: 1
 issue_total: 22
-nearby: [{"id": "upfiperiod_013904", "title": "Speaking in Wormtongues", "pages": "pp. 20-23, 82 (5 p)", "here": true}, {"id": "upfiperiod_013905", "title": "Urban's Legends", "pages": "pp. 24-27, 80 (5 p)", "here": false}, {"id": "upfiperiod_013906", "title": "The Video Eye of Dr. Cyclops - <em>Dahmer</em> (FIRST LOOK).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013907", "title": "The Video Eye of Dr. Cyclops - <em>Crocodile 2: Death Swamp</em> (LIONS GATE).", "pages": "p. 28 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013904", "title": "Speaking in Wormtongues", "pages": "pp. 20-23, 82 (5 p)", "here": true}, {"id": "upfiperiod_013905", "title": "Urban's Legends", "pages": "pp. 24-27, 80 (5 p)", "here": false}, {"id": "upfiperiod_013906", "title": "The Video Eye of Dr. Cyclops. <em>Dahmer</em> (FIRST LOOK).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013907", "title": "The Video Eye of Dr. Cyclops. <em>Crocodile 2: Death Swamp</em> (LIONS GATE).", "pages": "p. 28 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013905", "title": "Urban's Legends"}
 citations: {"chicago": "Abbie Bernstein, “Speaking in Wormtongues,” <em>Fangoria</em> no. 218 (Nov 2002): 20–23, 82.", "mla": "Bernstein, Abbie. “Speaking in Wormtongues.” <em>Fangoria</em>, no. 218, Nov 2002, pp. 20–23, 82.", "apa": "Bernstein, A. (2002, Nov). Speaking in Wormtongues. <em>Fangoria</em>(218), 20–23, 82."}

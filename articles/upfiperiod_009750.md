@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Screen Play: Reservoir Dogs."
-title_html: "Opening shots - Screen Play: Reservoir Dogs. "
+title: "Opening shots. Screen Play: Reservoir Dogs."
+title_html: "Opening shots. Screen Play: Reservoir Dogs."
 permalink: "/articles/upfiperiod_009750.html"
 objectid: "upfiperiod_009750"
 article_identifier: "UPFI-TCC-PER-00146.014"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 14
 issue_total: 65
-nearby: [{"id": "upfiperiod_009747", "title": "Opening shots - Milestone. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009748", "title": "Opening shots - Back In The Saddle. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009749", "title": "Opening shots - Site Specifics: Rouge. ", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009750", "title": "Opening shots - Screen Play: Reservoir Dogs. ", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009751", "title": "Guilty pleasures - Simpsons ceator Matt Groening's fearless favorites. ", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009752", "title": "Art of the real - The first Iraq documentary to give us the big picture: On the War Path.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009753", "title": "Playbill - Pole Position. ", "pages": "p. 14 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009749", "title": "Opening shots - Site Specifics: Rouge. "}
+nearby: [{"id": "upfiperiod_009747", "title": "Opening shots. Milestone.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009748", "title": "Opening shots. Back In The Saddle.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009749", "title": "Opening shots. Site Specifics: Rouge.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_009750", "title": "Opening shots. Screen Play: Reservoir Dogs.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_009751", "title": "Guilty pleasures - Simpsons ceator Matt Groening's fearless favorites. ", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009752", "title": "Art of the real - The first Iraq documentary to give us the big picture: On the War Path.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009753", "title": "Playbill. Pole Position.", "pages": "p. 14 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009749", "title": "Opening shots. Site Specifics: Rouge."}
 next: {"id": "upfiperiod_009751", "title": "Guilty pleasures - Simpsons ceator Matt Groening's fearless favorites. "}
-citations: {"chicago": "Edward E. Crouse, “Opening shots - Screen Play: Reservoir Dogs,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 8.", "mla": "Crouse, Edward E.. “Opening shots - Screen Play: Reservoir Dogs.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 8.", "apa": "Crouse, E. E. (2007, July-Aug). Opening shots - Screen Play: Reservoir Dogs. <em>Film Comment</em>, <em>43</em>(4), 8."}
+citations: {"chicago": "Edward E. Crouse, “Opening shots. Screen Play: Reservoir Dogs,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 8.", "mla": "Crouse, Edward E.. “Opening shots. Screen Play: Reservoir Dogs.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 8.", "apa": "Crouse, E. E. (2007, July-Aug). Opening shots. Screen Play: Reservoir Dogs. <em>Film Comment</em>, <em>43</em>(4), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

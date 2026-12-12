@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012."
-title_html: "In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012."
+title: "In brief. The sky between the leaves: film reviews, essays & interviews 1992-2012."
+title_html: "In brief. The sky between the leaves: film reviews, essays & interviews 1992-2012."
 permalink: "/articles/upfiperiod_010525.html"
 objectid: "upfiperiod_010525"
 article_identifier: "UPFI-TCC-PER-00155.069"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 69
 issue_total: 71
-nearby: [{"id": "upfiperiod_010522", "title": "Home movies - Avant pick - Deseret & four corners (Austrian film museum, 29.90 euros).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010523", "title": "Readings - The reluctant auteur: genre filmmaker Joe Dante doesn't buy the critical line on his career.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010524", "title": "In brief - Edgar G. Ulmer: A filmmaker at the margins.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010525", "title": "In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010526", "title": "In brief - Videoland: movie culture at the American video store.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010527", "title": "Graphic detail - Anselmo Ballester.", "pages": "p. 80 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010524", "title": "In brief - Edgar G. Ulmer: A filmmaker at the margins."}
-next: {"id": "upfiperiod_010526", "title": "In brief - Videoland: movie culture at the American video store."}
-citations: {"chicago": "David Walsh, “In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 79.", "mla": "Walsh, David. “In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 79.", "apa": "Walsh, D. (2014, Mar-Apr). In brief - The sky between the leaves: film reviews, essays & interviews 1992-2012. <em>Film Comment</em>, <em>50</em>(3), 79."}
+nearby: [{"id": "upfiperiod_010522", "title": "Home movies. Avant pick - Deseret & four corners (Austrian film museum, 29.90 euros).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010523", "title": "Readings. The reluctant auteur: genre filmmaker Joe Dante doesn't buy the critical line on his career.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010524", "title": "In brief. Edgar G. Ulmer: A filmmaker at the margins.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010525", "title": "In brief. The sky between the leaves: film reviews, essays & interviews 1992-2012.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010526", "title": "In brief. Videoland: movie culture at the American video store.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010527", "title": "Graphic detail. Anselmo Ballester.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010524", "title": "In brief. Edgar G. Ulmer: A filmmaker at the margins."}
+next: {"id": "upfiperiod_010526", "title": "In brief. Videoland: movie culture at the American video store."}
+citations: {"chicago": "David Walsh, “In brief. The sky between the leaves: film reviews, essays & interviews 1992-2012,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 79.", "mla": "Walsh, David. “In brief. The sky between the leaves: film reviews, essays & interviews 1992-2012.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 79.", "apa": "Walsh, D. (2014, Mar-Apr). In brief. The sky between the leaves: film reviews, essays & interviews 1992-2012. <em>Film Comment</em>, <em>50</em>(3), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

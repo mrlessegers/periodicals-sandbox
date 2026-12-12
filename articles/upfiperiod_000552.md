@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Spumco - Future Projects."
-title_html: "Spumco - Future Projects."
+title: "Spumco. Future Projects."
+title_html: "Spumco. Future Projects."
 permalink: "/articles/upfiperiod_000552.html"
 objectid: "upfiperiod_000552"
 article_identifier: "UPFI-TCC-PER-00012.015"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 15
 issue_total: 31
-nearby: [{"id": "upfiperiod_000549", "title": "<em>The Dark Half</em> - Visual Effects by V.C.E.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_000550", "title": "Spumco's <em>Red & Stimpy</em> Revolution.", "pages": "pp. 24-27, 29-31, 34, 37-42, 44-48, 50-52, 54-57 (26 p)", "here": false}, {"id": "upfiperiod_000551", "title": "Spumco - Market Research.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_000552", "title": "Spumco - Future Projects.", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_000553", "title": "Spumco - This is Your Life John Kricfalusi.", "pages": "pp. 35-37 (3 p)", "here": false}, {"id": "upfiperiod_000554", "title": "<em>Red & Stimpy</em> - Stimpy's Invention.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_000555", "title": "<em>Red & Stimpy</em> - George Liquor.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_000551", "title": "Spumco - Market Research."}
-next: {"id": "upfiperiod_000553", "title": "Spumco - This is Your Life John Kricfalusi."}
-citations: {"chicago": "Dan Persons, “Spumco - Future Projects,” <em>Cinefantastique</em> 24, no. 1 (June 1993): 32–33.", "mla": "Persons, Dan. “Spumco - Future Projects.” <em>Cinefantastique</em>, vol. 24, no. 1, June 1993, pp. 32–33.", "apa": "Persons, D. (1993, June). Spumco - Future Projects. <em>Cinefantastique</em>, <em>24</em>(1), 32–33."}
+nearby: [{"id": "upfiperiod_000549", "title": "<em>The Dark Half</em> - Visual Effects by V.C.E.", "pages": "p. 23 (1 p)", "here": false}, {"id": "upfiperiod_000550", "title": "Spumco's <em>Red & Stimpy</em> Revolution.", "pages": "pp. 24-27, 29-31, 34, 37-42, 44-48, 50-52, 54-57 (26 p)", "here": false}, {"id": "upfiperiod_000551", "title": "Spumco. Market Research.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_000552", "title": "Spumco. Future Projects.", "pages": "pp. 32-33 (2 p)", "here": true}, {"id": "upfiperiod_000553", "title": "Spumco. This is Your Life John Kricfalusi.", "pages": "pp. 35-37 (3 p)", "here": false}, {"id": "upfiperiod_000554", "title": "<em>Red & Stimpy</em> - Stimpy's Invention.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_000555", "title": "<em>Red & Stimpy</em> - George Liquor.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_000551", "title": "Spumco. Market Research."}
+next: {"id": "upfiperiod_000553", "title": "Spumco. This is Your Life John Kricfalusi."}
+citations: {"chicago": "Dan Persons, “Spumco. Future Projects,” <em>Cinefantastique</em> 24, no. 1 (June 1993): 32–33.", "mla": "Persons, Dan. “Spumco. Future Projects.” <em>Cinefantastique</em>, vol. 24, no. 1, June 1993, pp. 32–33.", "apa": "Persons, D. (1993, June). Spumco. Future Projects. <em>Cinefantastique</em>, <em>24</em>(1), 32–33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Outland."
-title_html: "Software reviews - Outland."
+title: "Software reviews. Outland."
+title_html: "Software reviews. Outland."
 permalink: "/articles/upfiperiod_014438.html"
 objectid: "upfiperiod_014438"
 article_identifier: "UPFI-TCC-PER-00171.034"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 34
 issue_total: 51
-nearby: [{"id": "upfiperiod_014435", "title": "Software reviews - Knights of the round table.", "pages": "p. 125 (1 p)", "here": false}, {"id": "upfiperiod_014436", "title": "Software reviews - Harper.", "pages": "pp. 125-126 (2 p)", "here": false}, {"id": "upfiperiod_014437", "title": "Software reviews - The McConnell story.", "pages": "p. 126 (1 p)", "here": false}, {"id": "upfiperiod_014438", "title": "Software reviews - Outland.", "pages": "p. 126 (1 p)", "here": true}, {"id": "upfiperiod_014439", "title": "Software reviews - New Jack city.", "pages": "p. 127 (1 p)", "here": false}, {"id": "upfiperiod_014440", "title": "Software reviews - Destry rides again.", "pages": "p. 127 (1 p)", "here": false}, {"id": "upfiperiod_014441", "title": "Software reviews - The valley of Gwangi.", "pages": "pp. 127-128 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014437", "title": "Software reviews - The McConnell story."}
-next: {"id": "upfiperiod_014439", "title": "Software reviews - New Jack city."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Outland,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 126.", "mla": "Bennett, Rad. “Software reviews - Outland.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 126.", "apa": "Bennett, R. (1991/1992, Winter). Software reviews - Outland. <em>The Perfect Vision</em>, <em>3</em>(12), 126."}
+nearby: [{"id": "upfiperiod_014435", "title": "Software reviews. Knights of the round table.", "pages": "p. 125 (1 p)", "here": false}, {"id": "upfiperiod_014436", "title": "Software reviews. Harper.", "pages": "pp. 125-126 (2 p)", "here": false}, {"id": "upfiperiod_014437", "title": "Software reviews. The McConnell story.", "pages": "p. 126 (1 p)", "here": false}, {"id": "upfiperiod_014438", "title": "Software reviews. Outland.", "pages": "p. 126 (1 p)", "here": true}, {"id": "upfiperiod_014439", "title": "Software reviews. New Jack city.", "pages": "p. 127 (1 p)", "here": false}, {"id": "upfiperiod_014440", "title": "Software reviews. Destry rides again.", "pages": "p. 127 (1 p)", "here": false}, {"id": "upfiperiod_014441", "title": "Software reviews. The valley of Gwangi.", "pages": "pp. 127-128 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014437", "title": "Software reviews. The McConnell story."}
+next: {"id": "upfiperiod_014439", "title": "Software reviews. New Jack city."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Outland,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 126.", "mla": "Bennett, Rad. “Software reviews. Outland.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 126.", "apa": "Bennett, R. (1991/1992, Winter). Software reviews. Outland. <em>The Perfect Vision</em>, <em>3</em>(12), 126."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

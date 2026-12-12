@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Joy."
-title_html: "Short takes - Joy."
+title: "Short takes. Joy."
+title_html: "Short takes. Joy."
 permalink: "/articles/upfiperiod_010955.html"
 objectid: "upfiperiod_010955"
 article_identifier: "UPFI-TCC-PER-00160.104"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 104
 issue_total: 132
-nearby: [{"id": "upfiperiod_010952", "title": "The witch.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010953", "title": "Short takes - The club.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010954", "title": "Short takes - Embrace of the serpent.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010955", "title": "Short takes - Joy.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010956", "title": "Short takes - Southbound.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010957", "title": "Short takes - The treasure.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010958", "title": "Short takes - Where to invade next.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010954", "title": "Short takes - Embrace of the serpent."}
-next: {"id": "upfiperiod_010956", "title": "Short takes - Southbound."}
-citations: {"chicago": "Nicolas Rapold, “Short takes - Joy,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 72.", "mla": "Rapold, Nicolas. “Short takes - Joy.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 72.", "apa": "Rapold, N. (2016, Jan-Feb). Short takes - Joy. <em>Film Comment</em>, <em>52</em>(1), 72."}
+nearby: [{"id": "upfiperiod_010952", "title": "The witch.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010953", "title": "Short takes. The club.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010954", "title": "Short takes. Embrace of the serpent.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010955", "title": "Short takes. Joy.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010956", "title": "Short takes. Southbound.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010957", "title": "Short takes. The treasure.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010958", "title": "Short takes. Where to invade next.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010954", "title": "Short takes. Embrace of the serpent."}
+next: {"id": "upfiperiod_010956", "title": "Short takes. Southbound."}
+citations: {"chicago": "Nicolas Rapold, “Short takes. Joy,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 72.", "mla": "Rapold, Nicolas. “Short takes. Joy.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 72.", "apa": "Rapold, N. (2016, Jan-Feb). Short takes. Joy. <em>Film Comment</em>, <em>52</em>(1), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

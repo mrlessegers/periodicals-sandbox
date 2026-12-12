@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Terra Incognita - The Garden."
-title_html: "Terra Incognita - The Garden. "
+title: "Terra Incognita. The Garden."
+title_html: "Terra Incognita. The Garden."
 permalink: "/articles/upfiperiod_009653.html"
 objectid: "upfiperiod_009653"
 article_identifier: "UPFI-TCC-PER-00144.040"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 40
 issue_total: 69
-nearby: [{"id": "upfiperiod_009650", "title": "Terra Incognita - L'esquive.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_009651", "title": "Terra Incognita - 5 X 2. ", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009652", "title": "Terra Incognita - Frau Fährt, Mann Schläft. ", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009653", "title": "Terra Incognita - The Garden. ", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_009654", "title": "Terra Incognita - Innocence. ", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009655", "title": "Terra Incognita - Ma Mère. ", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009656", "title": "Terra Incognita - Moth Games. ", "pages": "p. 52 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009652", "title": "Terra Incognita - Frau Fährt, Mann Schläft. "}
-next: {"id": "upfiperiod_009654", "title": "Terra Incognita - Innocence. "}
-citations: {"chicago": "Kent Jones, “Terra Incognita - The Garden,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 52.", "mla": "Jones, Kent. “Terra Incognita - The Garden.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 52.", "apa": "Jones, K. (2005, Jan-Feb). Terra Incognita - The Garden. <em>Film Comment</em>, <em>41</em>(1), 52."}
+nearby: [{"id": "upfiperiod_009650", "title": "Terra Incognita. L'esquive.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_009651", "title": "Terra Incognita. 5 X 2.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009652", "title": "Terra Incognita. Frau Fährt, Mann Schläft. ", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009653", "title": "Terra Incognita. The Garden.", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_009654", "title": "Terra Incognita. Innocence.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009655", "title": "Terra Incognita. Ma Mère.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_009656", "title": "Terra Incognita. Moth Games.", "pages": "p. 52 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009652", "title": "Terra Incognita. Frau Fährt, Mann Schläft. "}
+next: {"id": "upfiperiod_009654", "title": "Terra Incognita. Innocence."}
+citations: {"chicago": "Kent Jones, “Terra Incognita. The Garden,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 52.", "mla": "Jones, Kent. “Terra Incognita. The Garden.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 52.", "apa": "Jones, K. (2005, Jan-Feb). Terra Incognita. The Garden. <em>Film Comment</em>, <em>41</em>(1), 52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

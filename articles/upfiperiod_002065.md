@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Berlin."
-title_html: "Festivals - Berlin."
+title: "Festivals. Berlin."
+title_html: "Festivals. Berlin."
 permalink: "/articles/upfiperiod_002065.html"
 objectid: "upfiperiod_002065"
 article_identifier: "UPFI-TCC-PER-00049.019"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 19
 issue_total: 30
-nearby: [{"id": "upfiperiod_002062", "title": "On Screen - <em>The Hole</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002063", "title": "The 4th Jewish Film Festival - Berlin.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_002064", "title": "The Philippines - Renewed Vigour.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002065", "title": "Festivals - Berlin.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_002066", "title": "Festivals - Cannes.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002067", "title": "Festivals - Fajr.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002068", "title": "Festivals - Fribourg.", "pages": "pp. 54-56 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002062", "title": "On Screen. <em>The Hole</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002063", "title": "The 4th Jewish Film Festival - Berlin.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_002064", "title": "The Philippines - Renewed Vigour.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002065", "title": "Festivals. Berlin.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_002066", "title": "Festivals. Cannes.", "pages": "pp. 51-53 (3 p)", "here": false}, {"id": "upfiperiod_002067", "title": "Festivals. Fajr.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002068", "title": "Festivals. Fribourg.", "pages": "pp. 54-56 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002064", "title": "The Philippines - Renewed Vigour."}
-next: {"id": "upfiperiod_002066", "title": "Festivals - Cannes."}
-citations: {"chicago": "Ron Holloway, “Festivals - Berlin,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 50–51.", "mla": "Holloway, Ron. “Festivals - Berlin.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 50–51.", "apa": "Holloway, R. (1998). Festivals - Berlin. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 50–51."}
+next: {"id": "upfiperiod_002066", "title": "Festivals. Cannes."}
+citations: {"chicago": "Ron Holloway, “Festivals. Berlin,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 50–51.", "mla": "Holloway, Ron. “Festivals. Berlin.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 50–51.", "apa": "Holloway, R. (1998). Festivals. Berlin. <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

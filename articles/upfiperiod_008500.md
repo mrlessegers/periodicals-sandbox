@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Running scared."
-title_html: "Reviews - Running scared."
+title: "Reviews. Running scared."
+title_html: "Reviews. Running scared."
 permalink: "/articles/upfiperiod_008500.html"
 objectid: "upfiperiod_008500"
 article_identifier: "UPFI-TCC-PER-00124.062"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 62
 issue_total: 109
-nearby: [{"id": "upfiperiod_008497", "title": "Reviews - Romance & cigarettes.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_008498", "title": "Reviews - The roost.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_008499", "title": "Reviews - Rumor has it...", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_008500", "title": "Reviews - Running scared.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_008501", "title": "Reviews - Song of songs.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008502", "title": "Reviews - Underworld evolution.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008503", "title": "Reviews - The weather man.", "pages": "pp. 80, 82 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008499", "title": "Reviews - Rumor has it..."}
-next: {"id": "upfiperiod_008501", "title": "Reviews - Song of songs."}
-citations: {"chicago": "Sam Wigley, “Reviews - Running scared,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 77.", "mla": "Wigley, Sam. “Reviews - Running scared.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 77.", "apa": "Wigley, S. (2005, Mar). Reviews - Running scared. <em>Sight and Sound</em>, <em>16</em>(3), 77."}
+nearby: [{"id": "upfiperiod_008497", "title": "Reviews. Romance & cigarettes.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_008498", "title": "Reviews. The roost.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_008499", "title": "Reviews. Rumor has it...", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_008500", "title": "Reviews. Running scared.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_008501", "title": "Reviews. Song of songs.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008502", "title": "Reviews. Underworld evolution.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_008503", "title": "Reviews. The weather man.", "pages": "pp. 80, 82 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008499", "title": "Reviews. Rumor has it..."}
+next: {"id": "upfiperiod_008501", "title": "Reviews. Song of songs."}
+citations: {"chicago": "Sam Wigley, “Reviews. Running scared,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 77.", "mla": "Wigley, Sam. “Reviews. Running scared.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 77.", "apa": "Wigley, S. (2005, Mar). Reviews. Running scared. <em>Sight and Sound</em>, <em>16</em>(3), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

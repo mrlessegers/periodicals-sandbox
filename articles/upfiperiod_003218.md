@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Burden of Proof."
-title_html: "Video - <em>The Burden of Proof</em>."
+title: "Video. The Burden of Proof."
+title_html: "Video. <em>The Burden of Proof</em>."
 permalink: "/articles/upfiperiod_003218.html"
 objectid: "upfiperiod_003218"
 article_identifier: "UPFI-TCC-PER-00078.068"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 68
 issue_total: 145
-nearby: [{"id": "upfiperiod_003215", "title": "Video - <em>Bad Attitudes</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003216", "title": "Video - <em>Battling for Baby</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003217", "title": "Video - <em>Blackmail</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003218", "title": "Video - <em>The Burden of Proof</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003219", "title": "Video - <em>Company Business</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003220", "title": "Video - <em>Crooked Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003221", "title": "Video - <em>Dead in the Water</em>.", "pages": "pp. 66-67 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003217", "title": "Video - <em>Blackmail</em>."}
-next: {"id": "upfiperiod_003219", "title": "Video - <em>Company Business</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>The Burden of Proof</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66.", "mla": "Kermode, Mark. “Video - <em>The Burden of Proof</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 66.", "apa": "Kermode, M. (1992, Sept). Video - The Burden of Proof. <em>Sight and Sound</em>, <em>2</em>(5), 66."}
+nearby: [{"id": "upfiperiod_003215", "title": "Video. <em>Bad Attitudes</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003216", "title": "Video. <em>Battling for Baby</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003217", "title": "Video. <em>Blackmail</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003218", "title": "Video. <em>The Burden of Proof</em>.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_003219", "title": "Video. <em>Company Business</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003220", "title": "Video. <em>Crooked Hearts</em>.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_003221", "title": "Video. <em>Dead in the Water</em>.", "pages": "pp. 66-67 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003217", "title": "Video. <em>Blackmail</em>."}
+next: {"id": "upfiperiod_003219", "title": "Video. <em>Company Business</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>The Burden of Proof</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 66.", "mla": "Kermode, Mark. “Video. <em>The Burden of Proof</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 66.", "apa": "Kermode, M. (1992, Sept). Video. The Burden of Proof. <em>Sight and Sound</em>, <em>2</em>(5), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

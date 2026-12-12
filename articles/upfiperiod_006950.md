@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Scanners."
-title_html: "Video - Scanners."
+title: "Video. Scanners."
+title_html: "Video. Scanners."
 permalink: "/articles/upfiperiod_006950.html"
 objectid: "upfiperiod_006950"
 article_identifier: "UPFI-TCC-PER-00109.090"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 90
 issue_total: 100
-nearby: [{"id": "upfiperiod_006947", "title": "Video - Penny serenade.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006948", "title": "Video - Richard III.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006949", "title": "Video - Santa Fe trail.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006950", "title": "Video - Scanners.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006951", "title": "Video - Small faces.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006952", "title": "Video - Smoke.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006953", "title": "Video - Spy hard.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006949", "title": "Video - Santa Fe trail."}
-next: {"id": "upfiperiod_006951", "title": "Video - Small faces."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Scanners,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Scanners.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - Scanners. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
+nearby: [{"id": "upfiperiod_006947", "title": "Video. Penny serenade.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006948", "title": "Video. Richard III.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006949", "title": "Video. Santa Fe trail.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006950", "title": "Video. Scanners.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006951", "title": "Video. Small faces.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006952", "title": "Video. Smoke.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006953", "title": "Video. Spy hard.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006949", "title": "Video. Santa Fe trail."}
+next: {"id": "upfiperiod_006951", "title": "Video. Small faces."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Scanners,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Scanners.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. Scanners. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - She."
-title_html: "Video - <em>She</em>."
+title: "Video. She."
+title_html: "Video. <em>She</em>."
 permalink: "/articles/upfiperiod_004307.html"
 objectid: "upfiperiod_004307"
 article_identifier: "UPFI-TCC-PER-00086.100"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 100
 issue_total: 116
-nearby: [{"id": "upfiperiod_004304", "title": "Video - <em>The Reptile</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004305", "title": "Video - <em>Saraband for Dead Lovers</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004306", "title": "Video - <em>Scent of a Woman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004307", "title": "Video - <em>She</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004308", "title": "Video - <em>Singles</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004309", "title": "Video - <em>Son of the Sheik</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004310", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004306", "title": "Video - <em>Scent of a Woman</em>."}
-next: {"id": "upfiperiod_004308", "title": "Video - <em>Singles</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>She</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>She</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - She. <em>Sight and Sound</em>, <em>4</em>(3), 62."}
+nearby: [{"id": "upfiperiod_004304", "title": "Video. <em>The Reptile</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004305", "title": "Video. <em>Saraband for Dead Lovers</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004306", "title": "Video. <em>Scent of a Woman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004307", "title": "Video. <em>She</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004308", "title": "Video. <em>Singles</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004309", "title": "Video. <em>Son of the Sheik</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004310", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004306", "title": "Video. <em>Scent of a Woman</em>."}
+next: {"id": "upfiperiod_004308", "title": "Video. <em>Singles</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>She</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>She</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. She. <em>Sight and Sound</em>, <em>4</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

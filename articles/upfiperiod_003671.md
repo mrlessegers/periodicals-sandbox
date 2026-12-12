@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Prince of Darkness."
-title_html: "Video - <em>Prince of Darkness</em>."
+title: "Video. Prince of Darkness."
+title_html: "Video. <em>Prince of Darkness</em>."
 permalink: "/articles/upfiperiod_003671.html"
 objectid: "upfiperiod_003671"
 article_identifier: "UPFI-TCC-PER-00081.128"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 128
 issue_total: 131
-nearby: [{"id": "upfiperiod_003668", "title": "Video - <em>Double Impact</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003669", "title": "Video - <em>The Icicle Thief</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003670", "title": "Video - <em>Pete Kelly's Blues</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003671", "title": "Video - <em>Prince of Darkness</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003672", "title": "Video - <em>Rambo Trilogy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003673", "title": "Video - <em>Volere, Volare</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003670", "title": "Video - <em>Pete Kelly's Blues</em>."}
-next: {"id": "upfiperiod_003672", "title": "Video - <em>Rambo Trilogy</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Prince of Darkness</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 62.", "mla": "Dean, Peter. “Video - <em>Prince of Darkness</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 62.", "apa": "Dean, P. (1993, Mar). Video - Prince of Darkness. <em>Sight and Sound</em>, <em>3</em>(3), 62."}
+nearby: [{"id": "upfiperiod_003668", "title": "Video. <em>Double Impact</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003669", "title": "Video. <em>The Icicle Thief</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003670", "title": "Video. <em>Pete Kelly's Blues</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003671", "title": "Video. <em>Prince of Darkness</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003672", "title": "Video. <em>Rambo Trilogy</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003673", "title": "Video. <em>Volere, Volare</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003674", "title": "Wind Up.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003670", "title": "Video. <em>Pete Kelly's Blues</em>."}
+next: {"id": "upfiperiod_003672", "title": "Video. <em>Rambo Trilogy</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Prince of Darkness</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 62.", "mla": "Dean, Peter. “Video. <em>Prince of Darkness</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 62.", "apa": "Dean, P. (1993, Mar). Video. Prince of Darkness. <em>Sight and Sound</em>, <em>3</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

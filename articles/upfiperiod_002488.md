@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - Kolonel Bunker / Magic Eye."
-title_html: "Balkan Films of Note - Kolonel Bunker / Magic Eye."
+title: "Balkan Films of Note. Kolonel Bunker / Magic Eye."
+title_html: "Balkan Films of Note. Kolonel Bunker / Magic Eye."
 permalink: "/articles/upfiperiod_002488.html"
 objectid: "upfiperiod_002488"
 article_identifier: "UPFI-TCC-PER-00064.014"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 14
 issue_total: 56
-nearby: [{"id": "upfiperiod_002485", "title": "Romanian Documentaries and the Communist Legacy.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002486", "title": "High Profile Yet Invisible: Balkan Cinema on the Festival Circuit.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_002487", "title": "Balkan Films of Note: Reviews of sixteen outstanding Balkan productions, assesing their\npersonal artistic style, use of national cinematic conventions and Balkan sensibilities - Balkanisateur.", "pages": "pp. 51 (1 p)", "here": false}, {"id": "upfiperiod_002488", "title": "Balkan Films of Note - Kolonel Bunker / Magic Eye.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_002489", "title": "Balkan Films of Note - Cordon.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note - Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note - A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002485", "title": "Romanian Documentaries and the Communist Legacy.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002486", "title": "High Profile Yet Invisible: Balkan Cinema on the Festival Circuit.", "pages": "pp. 47-50 (4 p)", "here": false}, {"id": "upfiperiod_002487", "title": "Balkan Films of Note: Reviews of sixteen outstanding Balkan productions, assesing their\npersonal artistic style, use of national cinematic conventions and Balkan sensibilities - Balkanisateur.", "pages": "pp. 51 (1 p)", "here": false}, {"id": "upfiperiod_002488", "title": "Balkan Films of Note. Kolonel Bunker / Magic Eye.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_002489", "title": "Balkan Films of Note. Cordon.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_002490", "title": "Balkan Films of Note. Distant / Climates.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002491", "title": "Balkan Films of Note. A Touch of Spice.", "pages": "p. 56 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_002487", "title": "Balkan Films of Note: Reviews of sixteen outstanding Balkan productions, assesing their\npersonal artistic style, use of national cinematic conventions and Balkan sensibilities - Balkanisateur."}
-next: {"id": "upfiperiod_002489", "title": "Balkan Films of Note - Cordon."}
-citations: {"chicago": "Gareth Jones, “Balkan Films of Note - Kolonel Bunker / Magic Eye,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 52–53.", "mla": "Jones, Gareth. “Balkan Films of Note - Kolonel Bunker / Magic Eye.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 52–53.", "apa": "Jones, G. (2007, Summer). Balkan Films of Note - Kolonel Bunker / Magic Eye. <em>Cineaste</em>, <em>32</em>(3), 52–53."}
+next: {"id": "upfiperiod_002489", "title": "Balkan Films of Note. Cordon."}
+citations: {"chicago": "Gareth Jones, “Balkan Films of Note. Kolonel Bunker / Magic Eye,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 52–53.", "mla": "Jones, Gareth. “Balkan Films of Note. Kolonel Bunker / Magic Eye.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 52–53.", "apa": "Jones, G. (2007, Summer). Balkan Films of Note. Kolonel Bunker / Magic Eye. <em>Cineaste</em>, <em>32</em>(3), 52–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

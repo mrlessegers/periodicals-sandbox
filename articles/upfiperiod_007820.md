@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The deal - Forgotten Bosnia."
-title_html: "The deal - Forgotten Bosnia."
+title: "The deal. Forgotten Bosnia."
+title_html: "The deal. Forgotten Bosnia."
 permalink: "/articles/upfiperiod_007820.html"
 objectid: "upfiperiod_007820"
 article_identifier: "UPFI-TCC-PER-00118.006"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 6
 issue_total: 119
-nearby: [{"id": "upfiperiod_007817", "title": "The deal - Britfilm: Oscar nominations.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007818", "title": "The deal - 'Blade Runner' sequel.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007819", "title": "The deal - Filming the novel.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007820", "title": "The deal - Forgotten Bosnia.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007821", "title": "Rotterdam notes - Pleasure and pain.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007822", "title": "The mouth and the method.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007823", "title": "Massacre of the innocents.", "pages": "pp. 10-13 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_007819", "title": "The deal - Filming the novel."}
+nearby: [{"id": "upfiperiod_007817", "title": "The deal. Britfilm: Oscar nominations.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007818", "title": "The deal. 'Blade Runner' sequel.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007819", "title": "The deal. Filming the novel.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007820", "title": "The deal. Forgotten Bosnia.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_007821", "title": "Rotterdam notes - Pleasure and pain.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007822", "title": "The mouth and the method.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_007823", "title": "Massacre of the innocents.", "pages": "pp. 10-13 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_007819", "title": "The deal. Filming the novel."}
 next: {"id": "upfiperiod_007821", "title": "Rotterdam notes - Pleasure and pain."}
-citations: {"chicago": "“The deal - Forgotten Bosnia,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 5.", "mla": "“The deal - Forgotten Bosnia.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 5.", "apa": "(1998, Mar). The deal - Forgotten Bosnia. <em>Sight and Sound</em>, <em>8</em>(3), 5."}
+citations: {"chicago": "“The deal. Forgotten Bosnia,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 5.", "mla": "“The deal. Forgotten Bosnia.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 5.", "apa": "(1998, Mar). The deal. Forgotten Bosnia. <em>Sight and Sound</em>, <em>8</em>(3), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

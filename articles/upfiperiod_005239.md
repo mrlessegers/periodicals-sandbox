@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Casino trades - Playland."
-title_html: "Books - Casino trades - Playland. "
+title: "Books. Casino trades - Playland."
+title_html: "Books. Casino trades - Playland."
 permalink: "/articles/upfiperiod_005239.html"
 objectid: "upfiperiod_005239"
 article_identifier: "UPFI-TCC-PER-00095.013"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 13
 issue_total: 89
-nearby: [{"id": "upfiperiod_005236", "title": "Everything is Connect.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_005237", "title": "How Did We Get Here?", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_005238", "title": "Books - Pioneer know-how - Script Girls: Women Screenwriters in Hollywood. ", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005239", "title": "Books - Casino trades - Playland. ", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005240", "title": "Books - Sisyphian struggles - Keepers of the Frame: The Film Archives. ", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_005241", "title": "Books - Robust vanities - The Cradle Will Rock. ", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005242", "title": "Obession - The Goons and a bomb on Broadway.", "pages": "p. 39 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005238", "title": "Books - Pioneer know-how - Script Girls: Women Screenwriters in Hollywood. "}
-next: {"id": "upfiperiod_005240", "title": "Books - Sisyphian struggles - Keepers of the Frame: The Film Archives. "}
-citations: {"chicago": "Michael Eaton, “Books - Casino trades - Playland,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 37.", "mla": "Eaton, Michael. “Books - Casino trades - Playland.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 37.", "apa": "Eaton, M. (1995, Feb). Books - Casino trades - Playland. <em>Sight and Sound</em>, <em>5</em>(2), 37."}
+nearby: [{"id": "upfiperiod_005236", "title": "Everything is Connect.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_005237", "title": "How Did We Get Here?", "pages": "pp. 32-34 (3 p)", "here": false}, {"id": "upfiperiod_005238", "title": "Books. Pioneer know-how - Script Girls: Women Screenwriters in Hollywood.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005239", "title": "Books. Casino trades - Playland.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005240", "title": "Books. Sisyphian struggles - Keepers of the Frame: The Film Archives.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_005241", "title": "Books. Robust vanities - The Cradle Will Rock.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_005242", "title": "Obession. The Goons and a bomb on Broadway.", "pages": "p. 39 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005238", "title": "Books. Pioneer know-how - Script Girls: Women Screenwriters in Hollywood."}
+next: {"id": "upfiperiod_005240", "title": "Books. Sisyphian struggles - Keepers of the Frame: The Film Archives."}
+citations: {"chicago": "Michael Eaton, “Books. Casino trades - Playland,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 37.", "mla": "Eaton, Michael. “Books. Casino trades - Playland.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 37.", "apa": "Eaton, M. (1995, Feb). Books. Casino trades - Playland. <em>Sight and Sound</em>, <em>5</em>(2), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

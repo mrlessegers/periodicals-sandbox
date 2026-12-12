@@ -26,7 +26,7 @@ issue_year: "2003"
 link_external: ""
 position: 1
 issue_total: 20
-nearby: [{"id": "upfiperiod_014034", "title": "Newly American Gothika", "pages": "pp. 17-21 (5 p)", "here": true}, {"id": "upfiperiod_014035", "title": "Saw Winners", "pages": "pp. 22-26, 82 (6 p)", "here": false}, {"id": "upfiperiod_014036", "title": "The Video Eye of Dr. Cyclops - <em>The Shunned House</em> (BRAIN DAMAGE).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014037", "title": "The Video Eye of Dr. Cyclops - <em>Killer Buzz</em> (DEJ).", "pages": "p. 30 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014034", "title": "Newly American Gothika", "pages": "pp. 17-21 (5 p)", "here": true}, {"id": "upfiperiod_014035", "title": "Saw Winners", "pages": "pp. 22-26, 82 (6 p)", "here": false}, {"id": "upfiperiod_014036", "title": "The Video Eye of Dr. Cyclops. <em>The Shunned House</em> (BRAIN DAMAGE).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014037", "title": "The Video Eye of Dr. Cyclops. <em>Killer Buzz</em> (DEJ).", "pages": "p. 30 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_014035", "title": "Saw Winners"}
 citations: {"chicago": "Mark Wheaton, “Newly American Gothika,” <em>Fangoria</em> no. 228 (Nov 2003): 17–21.", "mla": "Wheaton, Mark. “Newly American Gothika.” <em>Fangoria</em>, no. 228, Nov 2003, pp. 17–21.", "apa": "Wheaton, M. (2003, Nov). Newly American Gothika. <em>Fangoria</em>(228), 17–21."}

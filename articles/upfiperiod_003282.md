@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Carousel."
-title_html: "Video - <em>Carousel</em>."
+title: "Video. Carousel."
+title_html: "Video. <em>Carousel</em>."
 permalink: "/articles/upfiperiod_003282.html"
 objectid: "upfiperiod_003282"
 article_identifier: "UPFI-TCC-PER-00078.132"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 132
 issue_total: 145
-nearby: [{"id": "upfiperiod_003279", "title": "Video - <em>Knight Withour Armour</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003280", "title": "Video - <em>The Private Life of Henry VIII</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003281", "title": "Video - <em>That Hamilton Woman</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003282", "title": "Video - <em>Carousel</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003283", "title": "Video - <em>The King and I</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003284", "title": "Video - <em>Oklahoma!</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003285", "title": "Video - <em>The Sound of Music</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003281", "title": "Video - <em>That Hamilton Woman</em>."}
-next: {"id": "upfiperiod_003283", "title": "Video - <em>The King and I</em>."}
-citations: {"chicago": "William Green, “Video - <em>Carousel</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video - <em>Carousel</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video - Carousel. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
+nearby: [{"id": "upfiperiod_003279", "title": "Video. <em>Knight Withour Armour</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003280", "title": "Video. <em>The Private Life of Henry VIII</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003281", "title": "Video. <em>That Hamilton Woman</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003282", "title": "Video. <em>Carousel</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003283", "title": "Video. <em>The King and I</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003284", "title": "Video. <em>Oklahoma!</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003285", "title": "Video. <em>The Sound of Music</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003281", "title": "Video. <em>That Hamilton Woman</em>."}
+next: {"id": "upfiperiod_003283", "title": "Video. <em>The King and I</em>."}
+citations: {"chicago": "William Green, “Video. <em>Carousel</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 69.", "mla": "Green, William. “Video. <em>Carousel</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 69.", "apa": "Green, W. (1992, Sept). Video. Carousel. <em>Sight and Sound</em>, <em>2</em>(5), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

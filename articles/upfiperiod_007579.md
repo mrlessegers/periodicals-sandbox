@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Ransom."
-title_html: "Video - Ransom."
+title: "Video. Ransom."
+title_html: "Video. Ransom."
 permalink: "/articles/upfiperiod_007579.html"
 objectid: "upfiperiod_007579"
 article_identifier: "UPFI-TCC-PER-00115.081"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 81
 issue_total: 88
-nearby: [{"id": "upfiperiod_007576", "title": "Video - Mother night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007577", "title": "Video - Overboard.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007578", "title": "Video - The quiet American.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007579", "title": "Video - Ransom.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007580", "title": "Video - Striptease.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007581", "title": "Video - Too late the hero.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007582", "title": "Video - White Christmas.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007578", "title": "Video - The quiet American."}
-next: {"id": "upfiperiod_007580", "title": "Video - Striptease."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Ransom,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Ransom.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - Ransom. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
+nearby: [{"id": "upfiperiod_007576", "title": "Video. Mother night.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007577", "title": "Video. Overboard.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007578", "title": "Video. The quiet American.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007579", "title": "Video. Ransom.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007580", "title": "Video. Striptease.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007581", "title": "Video. Too late the hero.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007582", "title": "Video. White Christmas.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007578", "title": "Video. The quiet American."}
+next: {"id": "upfiperiod_007580", "title": "Video. Striptease."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Ransom,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Ransom.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. Ransom. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

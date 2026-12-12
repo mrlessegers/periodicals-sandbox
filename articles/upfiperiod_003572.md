@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Lorenzo's Oil."
-title_html: "Reviews - <em>Lorenzo's Oil</em>."
+title: "Reviews. Lorenzo's Oil."
+title_html: "Reviews. <em>Lorenzo's Oil</em>."
 permalink: "/articles/upfiperiod_003572.html"
 objectid: "upfiperiod_003572"
 article_identifier: "UPFI-TCC-PER-00081.029"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 29
 issue_total: 131
-nearby: [{"id": "upfiperiod_003569", "title": "Reviews - <em>Jit</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_003570", "title": "Reviews - <em>The Last Days of Chez Nous</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003571", "title": "Reviews - <em>Leon The Pig Farmer</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003572", "title": "Reviews - <em>Lorenzo's Oil</em>.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_003573", "title": "Reviews - <em>Malcolm X</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_003574", "title": "Reviews - <em>Orlando</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_003575", "title": "Reviews - <em>Scent Of A Woman</em>.", "pages": "p. 49 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003571", "title": "Reviews - <em>Leon The Pig Farmer</em>."}
-next: {"id": "upfiperiod_003573", "title": "Reviews - <em>Malcolm X</em>."}
-citations: {"chicago": "Tony Rayns, “Reviews - <em>Lorenzo's Oil</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 45–46.", "mla": "Rayns, Tony. “Reviews - <em>Lorenzo's Oil</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 45–46.", "apa": "Rayns, T. (1993, Mar). Reviews - Lorenzo's Oil. <em>Sight and Sound</em>, <em>3</em>(3), 45–46."}
+nearby: [{"id": "upfiperiod_003569", "title": "Reviews. <em>Jit</em>.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_003570", "title": "Reviews. <em>The Last Days of Chez Nous</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003571", "title": "Reviews. <em>Leon The Pig Farmer</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003572", "title": "Reviews. <em>Lorenzo's Oil</em>.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_003573", "title": "Reviews. <em>Malcolm X</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_003574", "title": "Reviews. <em>Orlando</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_003575", "title": "Reviews. <em>Scent Of A Woman</em>.", "pages": "p. 49 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003571", "title": "Reviews. <em>Leon The Pig Farmer</em>."}
+next: {"id": "upfiperiod_003573", "title": "Reviews. <em>Malcolm X</em>."}
+citations: {"chicago": "Tony Rayns, “Reviews. <em>Lorenzo's Oil</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 45–46.", "mla": "Rayns, Tony. “Reviews. <em>Lorenzo's Oil</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 45–46.", "apa": "Rayns, T. (1993, Mar). Reviews. Lorenzo's Oil. <em>Sight and Sound</em>, <em>3</em>(3), 45–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

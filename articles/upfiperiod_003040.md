@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Off and Running."
-title_html: "Reviews - <em>Off and Running</em>."
+title: "Reviews. Off and Running."
+title_html: "Reviews. <em>Off and Running</em>."
 permalink: "/articles/upfiperiod_003040.html"
 objectid: "upfiperiod_003040"
 article_identifier: "UPFI-TCC-PER-00077.042"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 42
 issue_total: 151
-nearby: [{"id": "upfiperiod_003037", "title": "Reviews - <em>Masala</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003038", "title": "Reviews - <em>Night on Earth</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003039", "title": "Reviews - <em>Noises Off</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003040", "title": "Reviews - <em>Off and Running</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_003041", "title": "Reviews - <em>Pepi, Luci, Bom y otras chcas del monton (Pepi, Luci, Bom...)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_003042", "title": "Reviews - <em>Sleepwalkers</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_003043", "title": "Reviews - <em>Stepkids</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003039", "title": "Reviews - <em>Noises Off</em>."}
-next: {"id": "upfiperiod_003041", "title": "Reviews - <em>Pepi, Luci, Bom y otras chcas del monton (Pepi, Luci, Bom...)</em>."}
-citations: {"chicago": "Kim Newman, “Reviews - <em>Off and Running</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 60–61.", "mla": "Newman, Kim. “Reviews - <em>Off and Running</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, pp. 60–61.", "apa": "Newman, K. (1992, Aug). Reviews - Off and Running. <em>Sight and Sound</em>, <em>2</em>(4), 60–61."}
+nearby: [{"id": "upfiperiod_003037", "title": "Reviews. <em>Masala</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003038", "title": "Reviews. <em>Night on Earth</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003039", "title": "Reviews. <em>Noises Off</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003040", "title": "Reviews. <em>Off and Running</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_003041", "title": "Reviews. <em>Pepi, Luci, Bom y otras chcas del monton (Pepi, Luci, Bom...)</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_003042", "title": "Reviews. <em>Sleepwalkers</em>.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_003043", "title": "Reviews. <em>Stepkids</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003039", "title": "Reviews. <em>Noises Off</em>."}
+next: {"id": "upfiperiod_003041", "title": "Reviews. <em>Pepi, Luci, Bom y otras chcas del monton (Pepi, Luci, Bom...)</em>."}
+citations: {"chicago": "Kim Newman, “Reviews. <em>Off and Running</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 60–61.", "mla": "Newman, Kim. “Reviews. <em>Off and Running</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, pp. 60–61.", "apa": "Newman, K. (1992, Aug). Reviews. Off and Running. <em>Sight and Sound</em>, <em>2</em>(4), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

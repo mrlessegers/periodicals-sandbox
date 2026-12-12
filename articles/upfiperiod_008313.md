@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - East is east."
-title_html: "Video - East is east."
+title: "Video. East is east."
+title_html: "Video. East is east."
 permalink: "/articles/upfiperiod_008313.html"
 objectid: "upfiperiod_008313"
 article_identifier: "UPFI-TCC-PER-00122.069"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 69
 issue_total: 99
-nearby: [{"id": "upfiperiod_008310", "title": "Video - A clockwork orange.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008311", "title": "Video - Complicity.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008312", "title": "Video - Deep blue sea.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008313", "title": "Video - East is east.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008314", "title": "Video - Firestarter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008315", "title": "Video - The general's daughter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008316", "title": "Video - The girl on the bridge/ la fille sur le pont.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008312", "title": "Video - Deep blue sea."}
-next: {"id": "upfiperiod_008314", "title": "Video - Firestarter."}
-citations: {"chicago": "Geoffrey Macnab, “Video - East is east,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 61.", "mla": "Macnab, Geoffrey. “Video - East is east.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 61.", "apa": "Macnab, G. (2000, Dec). Video - East is east. <em>Sight and Sound</em>, <em>10</em>(12), 61."}
+nearby: [{"id": "upfiperiod_008310", "title": "Video. A clockwork orange.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008311", "title": "Video. Complicity.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008312", "title": "Video. Deep blue sea.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008313", "title": "Video. East is east.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008314", "title": "Video. Firestarter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008315", "title": "Video. The general's daughter.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008316", "title": "Video. The girl on the bridge/ la fille sur le pont.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008312", "title": "Video. Deep blue sea."}
+next: {"id": "upfiperiod_008314", "title": "Video. Firestarter."}
+citations: {"chicago": "Geoffrey Macnab, “Video. East is east,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 61.", "mla": "Macnab, Geoffrey. “Video. East is east.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 61.", "apa": "Macnab, G. (2000, Dec). Video. East is east. <em>Sight and Sound</em>, <em>10</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

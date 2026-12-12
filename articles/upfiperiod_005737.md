@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Adventure of Buckaroo Banzai Across the 8th Dimension."
-title_html: "Video - The Adventure of Buckaroo Banzai Across the 8th Dimension."
+title: "Video. The Adventure of Buckaroo Banzai Across the 8th Dimension."
+title_html: "Video. The Adventure of Buckaroo Banzai Across the 8th Dimension."
 permalink: "/articles/upfiperiod_005737.html"
 objectid: "upfiperiod_005737"
 article_identifier: "UPFI-TCC-PER-00099.067"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 67
 issue_total: 109
-nearby: [{"id": "upfiperiod_005734", "title": "Video - The Radioland Murders.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005735", "title": "Video - The Scout.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005736", "title": "Private View - Scream magic.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005737", "title": "Video - The Adventure of Buckaroo Banzai Across the 8th Dimension.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005738", "title": "Video - African Shorts: Denko/Borom Sarret/Le Certificat d'indigence.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005739", "title": "Video - American Yakuza.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005740", "title": "Video - Baby's Day Out.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005736", "title": "Private View - Scream magic."}
-next: {"id": "upfiperiod_005738", "title": "Video - African Shorts: Denko/Borom Sarret/Le Certificat d'indigence."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - The Adventure of Buckaroo Banzai Across the 8th Dimension,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 69.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - The Adventure of Buckaroo Banzai Across the 8th Dimension.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 69.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - The Adventure of Buckaroo Banzai Across the 8th Dimension. <em>Sight and Sound</em>, <em>5</em>(9), 69."}
+nearby: [{"id": "upfiperiod_005734", "title": "Video. The Radioland Murders.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005735", "title": "Video. The Scout.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005736", "title": "Private View. Scream magic.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005737", "title": "Video. The Adventure of Buckaroo Banzai Across the 8th Dimension.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005738", "title": "Video. African Shorts: Denko/Borom Sarret/Le Certificat d'indigence.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005739", "title": "Video. American Yakuza.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005740", "title": "Video. Baby's Day Out.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005736", "title": "Private View. Scream magic."}
+next: {"id": "upfiperiod_005738", "title": "Video. African Shorts: Denko/Borom Sarret/Le Certificat d'indigence."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. The Adventure of Buckaroo Banzai Across the 8th Dimension,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 69.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. The Adventure of Buckaroo Banzai Across the 8th Dimension.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 69.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. The Adventure of Buckaroo Banzai Across the 8th Dimension. <em>Sight and Sound</em>, <em>5</em>(9), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

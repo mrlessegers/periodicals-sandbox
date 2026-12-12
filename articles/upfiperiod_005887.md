@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Play things  - Natural Born Killers, Withnail & I."
-title_html: "Books - Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>."
+title: "Books. Play things  - Natural Born Killers, Withnail & I."
+title_html: "Books. Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>."
 permalink: "/articles/upfiperiod_005887.html"
 objectid: "upfiperiod_005887"
 article_identifier: "UPFI-TCC-PER-00101.012"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 12
 issue_total: 157
-nearby: [{"id": "upfiperiod_005884", "title": "Style and the Hood.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_005885", "title": "The Color of Entertainment.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_005886", "title": "Obsession - Always out of the frame.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005887", "title": "Books - Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_005888", "title": "Books - <em>The American Poet at the Movies: A Critical History</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005889", "title": "Books - <em>Another Fine Dress: Role-Play in the Films of Laurel and Hardy</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005890", "title": "Books - <em>Autuer/Provacteur: The Films of Denys Arcand</em>.", "pages": "p. 36 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005886", "title": "Obsession - Always out of the frame."}
-next: {"id": "upfiperiod_005888", "title": "Books - <em>The American Poet at the Movies: A Critical History</em>."}
-citations: {"chicago": "Will Self, “Books - Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 34–35.", "mla": "Self, Will. “Books - Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, pp. 34–35.", "apa": "Self, W. (1995, Nov). Books - Play things  - Natural Born Killers, Withnail & I. <em>Sight and Sound</em>, <em>5</em>(11), 34–35."}
+nearby: [{"id": "upfiperiod_005884", "title": "Style and the Hood.", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_005885", "title": "The Color of Entertainment.", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_005886", "title": "Obsession. Always out of the frame.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_005887", "title": "Books. Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_005888", "title": "Books. <em>The American Poet at the Movies: A Critical History</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005889", "title": "Books. <em>Another Fine Dress: Role-Play in the Films of Laurel and Hardy</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005890", "title": "Books. <em>Autuer/Provacteur: The Films of Denys Arcand</em>.", "pages": "p. 36 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005886", "title": "Obsession. Always out of the frame."}
+next: {"id": "upfiperiod_005888", "title": "Books. <em>The American Poet at the Movies: A Critical History</em>."}
+citations: {"chicago": "Will Self, “Books. Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 34–35.", "mla": "Self, Will. “Books. Play things  - <em>Natural Born Killers</em>, <em>Withnail & I</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, pp. 34–35.", "apa": "Self, W. (1995, Nov). Books. Play things  - Natural Born Killers, Withnail & I. <em>Sight and Sound</em>, <em>5</em>(11), 34–35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

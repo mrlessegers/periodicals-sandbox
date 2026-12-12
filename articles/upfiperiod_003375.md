@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Indio II: The Revolt."
-title_html: "Video - <em>Indio II: The Revolt</em>."
+title: "Video. Indio II: The Revolt."
+title_html: "Video. <em>Indio II: The Revolt</em>."
 permalink: "/articles/upfiperiod_003375.html"
 objectid: "upfiperiod_003375"
 article_identifier: "UPFI-TCC-PER-00079.079"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 79
 issue_total: 151
-nearby: [{"id": "upfiperiod_003372", "title": "Video - <em>Femine Chemistry</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003373", "title": "Video - <em>Forced March</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003374", "title": "Video - <em>Fugutive Among Us</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003375", "title": "Video - <em>Indio II: The Revolt</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003376", "title": "Video - <em>Into the Badlands</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003377", "title": "Video - <em>The Killing Zone</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003378", "title": "Video - <em>Lady Dragon</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003374", "title": "Video - <em>Fugutive Among Us</em>."}
-next: {"id": "upfiperiod_003376", "title": "Video - <em>Into the Badlands</em>."}
-citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video - <em>Indio II: The Revolt</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 67.", "mla": "Kermode, Mark, and Trevor Johnston. “Video - <em>Indio II: The Revolt</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 67.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video - Indio II: The Revolt. <em>Sight and Sound</em>, <em>2</em>(6), 67."}
+nearby: [{"id": "upfiperiod_003372", "title": "Video. <em>Femine Chemistry</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003373", "title": "Video. <em>Forced March</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003374", "title": "Video. <em>Fugutive Among Us</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003375", "title": "Video. <em>Indio II: The Revolt</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003376", "title": "Video. <em>Into the Badlands</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003377", "title": "Video. <em>The Killing Zone</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003378", "title": "Video. <em>Lady Dragon</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003374", "title": "Video. <em>Fugutive Among Us</em>."}
+next: {"id": "upfiperiod_003376", "title": "Video. <em>Into the Badlands</em>."}
+citations: {"chicago": "Mark Kermode and Trevor Johnston, “Video. <em>Indio II: The Revolt</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 67.", "mla": "Kermode, Mark, and Trevor Johnston. “Video. <em>Indio II: The Revolt</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 67.", "apa": "Kermode, M. & Johnston, T. (1992, Oct). Video. Indio II: The Revolt. <em>Sight and Sound</em>, <em>2</em>(6), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

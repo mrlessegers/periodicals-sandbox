@@ -26,9 +26,9 @@ issue_year: "2004"
 link_external: ""
 position: 1
 issue_total: 53
-nearby: [{"id": "upfiperiod_009560", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009561", "title": "Opening shots - Vincent Gallo Superstar.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009562", "title": "Opening shots - Angst Alert. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009563", "title": "Opening shots - Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009560", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009561", "title": "Opening shots. Vincent Gallo Superstar.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009562", "title": "Opening shots. Angst Alert.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009563", "title": "Opening shots. Distributor Wanted: Whisky, Romeo, Zulu - Ground Control.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009561", "title": "Opening shots - Vincent Gallo Superstar."}
+next: {"id": "upfiperiod_009561", "title": "Opening shots. Vincent Gallo Superstar."}
 citations: {"chicago": "Gavin Smith, “Editor's letter,” <em>Film Comment</em> 40, no. 6 (Nov-Dec 2004): 4.", "mla": "Smith, Gavin. “Editor's letter.” <em>Film Comment</em>, vol. 40, no. 6, Nov-Dec 2004, p. 4.", "apa": "Smith, G. (2004, Nov-Dec). Editor's letter. <em>Film Comment</em>, <em>40</em>(6), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

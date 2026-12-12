@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Beijing Bicycle (Shi Qi Sui De Dan Che)."
-title_html: "On Screen - <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>."
+title: "On Screen. Beijing Bicycle (Shi Qi Sui De Dan Che)."
+title_html: "On Screen. <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>."
 permalink: "/articles/upfiperiod_002152.html"
 objectid: "upfiperiod_002152"
 article_identifier: "UPFI-TCC-PER-00052.006"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 6
 issue_total: 34
-nearby: [{"id": "upfiperiod_002149", "title": "Monrak Transistor: On Location with Pen-Ek Ratnaruan.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_002150", "title": "Zulfikar Mussakov: Humour in the Absence of Hope and Laughter.", "pages": "pp. 14-16 (3 p)", "here": false}, {"id": "upfiperiod_002151", "title": "Yusuf Razykov: Imperfect Paradise.", "pages": "pp. 17-19 (3 p)", "here": false}, {"id": "upfiperiod_002152", "title": "On Screen - <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_002153", "title": "On Screen - <em>From the Queen to the Chief Executive</em>.", "pages": "pp. 21-23 (3 p)", "here": false}, {"id": "upfiperiod_002154", "title": "On Screen - <em>The Girl (Ek Je Aachhey Kanya)</em>.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_002155", "title": "On Screen - <em>Moonsoon Wedding</em>.", "pages": "pp. 24-25 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002149", "title": "Monrak Transistor: On Location with Pen-Ek Ratnaruan.", "pages": "pp. 11-13 (3 p)", "here": false}, {"id": "upfiperiod_002150", "title": "Zulfikar Mussakov: Humour in the Absence of Hope and Laughter.", "pages": "pp. 14-16 (3 p)", "here": false}, {"id": "upfiperiod_002151", "title": "Yusuf Razykov: Imperfect Paradise.", "pages": "pp. 17-19 (3 p)", "here": false}, {"id": "upfiperiod_002152", "title": "On Screen. <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>.", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_002153", "title": "On Screen. <em>From the Queen to the Chief Executive</em>.", "pages": "pp. 21-23 (3 p)", "here": false}, {"id": "upfiperiod_002154", "title": "On Screen. <em>The Girl (Ek Je Aachhey Kanya)</em>.", "pages": "pp. 23-24 (2 p)", "here": false}, {"id": "upfiperiod_002155", "title": "On Screen. <em>Moonsoon Wedding</em>.", "pages": "pp. 24-25 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002151", "title": "Yusuf Razykov: Imperfect Paradise."}
-next: {"id": "upfiperiod_002153", "title": "On Screen - <em>From the Queen to the Chief Executive</em>."}
-citations: {"chicago": "Chris Berry, “On Screen - <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 53, no. 1 (Autumn 2001): 20–21.", "mla": "Berry, Chris. “On Screen - <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 53, no. 1, Autumn 2001, pp. 20–21.", "apa": "Berry, C. (2001, Autumn). On Screen - Beijing Bicycle (Shi Qi Sui De Dan Che). <em>Cinemaya: The Asian Film Quarterly</em>, <em>53</em>(1), 20–21."}
+next: {"id": "upfiperiod_002153", "title": "On Screen. <em>From the Queen to the Chief Executive</em>."}
+citations: {"chicago": "Chris Berry, “On Screen. <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 53, no. 1 (Autumn 2001): 20–21.", "mla": "Berry, Chris. “On Screen. <em>Beijing Bicycle (Shi Qi Sui De Dan Che)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 53, no. 1, Autumn 2001, pp. 20–21.", "apa": "Berry, C. (2001, Autumn). On Screen. Beijing Bicycle (Shi Qi Sui De Dan Che). <em>Cinemaya: The Asian Film Quarterly</em>, <em>53</em>(1), 20–21."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

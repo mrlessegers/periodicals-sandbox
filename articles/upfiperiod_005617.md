@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Crooklyn."
-title_html: "Video - Crooklyn."
+title: "Video. Crooklyn."
+title_html: "Video. Crooklyn."
 permalink: "/articles/upfiperiod_005617.html"
 objectid: "upfiperiod_005617"
 article_identifier: "UPFI-TCC-PER-00098.095"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 95
 issue_total: 147
-nearby: [{"id": "upfiperiod_005614", "title": "Video - Theater of Blood.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005615", "title": "Video - D.O.A.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005616", "title": "Video - Above the Rim.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005617", "title": "Video - Crooklyn.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005618", "title": "Video - Dream Lover.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005619", "title": "Video - A Good Man in Africa.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005620", "title": "Video - Interview with a Vampire: The Vampire Chronicles.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005616", "title": "Video - Above the Rim."}
-next: {"id": "upfiperiod_005618", "title": "Video - Dream Lover."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Crooklyn,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Crooklyn.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Crooklyn. <em>Sight and Sound</em>, <em>5</em>(8), 60."}
+nearby: [{"id": "upfiperiod_005614", "title": "Video. Theater of Blood.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005615", "title": "Video. D.O.A.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005616", "title": "Video. Above the Rim.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005617", "title": "Video. Crooklyn.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005618", "title": "Video. Dream Lover.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005619", "title": "Video. A Good Man in Africa.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005620", "title": "Video. Interview with a Vampire: The Vampire Chronicles.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005616", "title": "Video. Above the Rim."}
+next: {"id": "upfiperiod_005618", "title": "Video. Dream Lover."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Crooklyn,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Crooklyn.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Crooklyn. <em>Sight and Sound</em>, <em>5</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

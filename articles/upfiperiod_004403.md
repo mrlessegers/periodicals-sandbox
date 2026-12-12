@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Chess Playes (Shatranj ke Khilari)."
-title_html: "Video - <em>The Chess Playes (Shatranj ke Khilari)</em>."
+title: "Video. The Chess Playes (Shatranj ke Khilari)."
+title_html: "Video. <em>The Chess Playes (Shatranj ke Khilari)</em>."
 permalink: "/articles/upfiperiod_004403.html"
 objectid: "upfiperiod_004403"
 article_identifier: "UPFI-TCC-PER-00087.079"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 79
 issue_total: 121
-nearby: [{"id": "upfiperiod_004400", "title": "Video - <em>Bambi</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004401", "title": "Video - <em>Blow-Up</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004402", "title": "Video - <em>Candyman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004403", "title": "Video - <em>The Chess Playes (Shatranj ke Khilari)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004404", "title": "Video - <em>Un Chien Andalou</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004405", "title": "Video - <em>Death in Venice</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004406", "title": "Video - <em>Don's Party</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004402", "title": "Video - <em>Candyman</em>."}
-next: {"id": "upfiperiod_004404", "title": "Video - <em>Un Chien Andalou</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Chess Playes (Shatranj ke Khilari)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Chess Playes (Shatranj ke Khilari)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - The Chess Playes (Shatranj ke Khilari). <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+nearby: [{"id": "upfiperiod_004400", "title": "Video. <em>Bambi</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004401", "title": "Video. <em>Blow-Up</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004402", "title": "Video. <em>Candyman</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004403", "title": "Video. <em>The Chess Playes (Shatranj ke Khilari)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004404", "title": "Video. <em>Un Chien Andalou</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004405", "title": "Video. <em>Death in Venice</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004406", "title": "Video. <em>Don's Party</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004402", "title": "Video. <em>Candyman</em>."}
+next: {"id": "upfiperiod_004404", "title": "Video. <em>Un Chien Andalou</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Chess Playes (Shatranj ke Khilari)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Chess Playes (Shatranj ke Khilari)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. The Chess Playes (Shatranj ke Khilari). <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

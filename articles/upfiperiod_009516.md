@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening Shots - OutKasting."
-title_html: "Opening Shots - OutKasting."
+title: "Opening Shots. OutKasting."
+title_html: "Opening Shots. OutKasting."
 permalink: "/articles/upfiperiod_009516.html"
 objectid: "upfiperiod_009516"
 article_identifier: "UPFI-TCC-PER-00142.006"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 6
 issue_total: 48
-nearby: [{"id": "upfiperiod_009513", "title": "Opening Shots - Silent Scream. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009514", "title": "Opening Shots - Coldcocked.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009515", "title": "Opening Shots - All I Need Is Love. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009516", "title": "Opening Shots - OutKasting.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009517", "title": "Opening Shots - Short Ends. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009518", "title": "Frame-Up.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009519", "title": "Opening Shots - Daniel Handler's Guilty Pleasures. ", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009515", "title": "Opening Shots - All I Need Is Love. "}
-next: {"id": "upfiperiod_009517", "title": "Opening Shots - Short Ends. "}
-citations: {"chicago": "“Opening Shots - OutKasting,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 6.", "mla": "“Opening Shots - OutKasting.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 6.", "apa": "(2004, Sept-Oct). Opening Shots - OutKasting. <em>Film Comment</em>, <em>40</em>(5), 6."}
+nearby: [{"id": "upfiperiod_009513", "title": "Opening Shots. Silent Scream.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009514", "title": "Opening Shots. Coldcocked.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009515", "title": "Opening Shots. All I Need Is Love.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009516", "title": "Opening Shots. OutKasting.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009517", "title": "Opening Shots. Short Ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009518", "title": "Frame-Up.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009519", "title": "Opening Shots. Daniel Handler's Guilty Pleasures.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009515", "title": "Opening Shots. All I Need Is Love."}
+next: {"id": "upfiperiod_009517", "title": "Opening Shots. Short Ends."}
+citations: {"chicago": "“Opening Shots. OutKasting,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 6.", "mla": "“Opening Shots. OutKasting.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 6.", "apa": "(2004, Sept-Oct). Opening Shots. OutKasting. <em>Film Comment</em>, <em>40</em>(5), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

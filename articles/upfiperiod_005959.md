@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - The Sound Production Handbook."
-title_html: "Books - <em>The Sound Production Handbook</em>."
+title: "Books. The Sound Production Handbook."
+title_html: "Books. <em>The Sound Production Handbook</em>."
 permalink: "/articles/upfiperiod_005959.html"
 objectid: "upfiperiod_005959"
 article_identifier: "UPFI-TCC-PER-00101.084"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 84
 issue_total: 157
-nearby: [{"id": "upfiperiod_005956", "title": "Books - <em>Media Courses UK 1996</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005957", "title": "Books - <em>Micro-Budget Hollywood: Budgeting (and Making) Feature Films for $50,000 to $500,000</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005958", "title": "Books - <em>One Hundred Years of Cinema</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005959", "title": "Books - <em>The Sound Production Handbook</em>.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_005960", "title": "Books - <em>The Virgin Encyclopedia of the Movies</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005961", "title": "Books - <em>The UItimate Directory of Silent Screen Performers: A Necrology of Births and Deaths and Essays on 50 Lost Players</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005962", "title": "Reviews - <em>Exquisite Tenderness</em>.", "pages": "p. 40 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005958", "title": "Books - <em>One Hundred Years of Cinema</em>."}
-next: {"id": "upfiperiod_005960", "title": "Books - <em>The Virgin Encyclopedia of the Movies</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>The Sound Production Handbook</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 39.", "mla": "Christie, Ian, et al. “Books - <em>The Sound Production Handbook</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 39.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - The Sound Production Handbook. <em>Sight and Sound</em>, <em>5</em>(11), 39."}
+nearby: [{"id": "upfiperiod_005956", "title": "Books. <em>Media Courses UK 1996</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005957", "title": "Books. <em>Micro-Budget Hollywood: Budgeting (and Making) Feature Films for $50,000 to $500,000</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005958", "title": "Books. <em>One Hundred Years of Cinema</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005959", "title": "Books. <em>The Sound Production Handbook</em>.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_005960", "title": "Books. <em>The Virgin Encyclopedia of the Movies</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005961", "title": "Books. <em>The UItimate Directory of Silent Screen Performers: A Necrology of Births and Deaths and Essays on 50 Lost Players</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005962", "title": "Reviews. <em>Exquisite Tenderness</em>.", "pages": "p. 40 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005958", "title": "Books. <em>One Hundred Years of Cinema</em>."}
+next: {"id": "upfiperiod_005960", "title": "Books. <em>The Virgin Encyclopedia of the Movies</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>The Sound Production Handbook</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 39.", "mla": "Christie, Ian, et al. “Books. <em>The Sound Production Handbook</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 39.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. The Sound Production Handbook. <em>Sight and Sound</em>, <em>5</em>(11), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

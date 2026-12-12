@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Double X."
-title_html: "Video - <em>Double X</em>."
+title: "Video. Double X."
+title_html: "Video. <em>Double X</em>."
 permalink: "/articles/upfiperiod_003590.html"
 objectid: "upfiperiod_003590"
 article_identifier: "UPFI-TCC-PER-00081.047"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 47
 issue_total: 131
-nearby: [{"id": "upfiperiod_003587", "title": "Video - <em>Alien<sup>3</sup></em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003588", "title": "Video - <em>Aunt Julia and the Scriptwriter</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003589", "title": "Video - <em>Beethoven</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003590", "title": "Video - <em>Double X</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003591", "title": "Video - <em>Henry: Portrait of a Serial Killer</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003592", "title": "Video - <em>Immaculate Conception</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003593", "title": "Video - <em>Lethal Weapon 3</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003589", "title": "Video - <em>Beethoven</em>."}
-next: {"id": "upfiperiod_003591", "title": "Video - <em>Henry: Portrait of a Serial Killer</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Double X</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 58.", "mla": "Kermode, Mark. “Video - <em>Double X</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 58.", "apa": "Kermode, M. (1993, Mar). Video - Double X. <em>Sight and Sound</em>, <em>3</em>(3), 58."}
+nearby: [{"id": "upfiperiod_003587", "title": "Video. <em>Alien<sup>3</sup></em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003588", "title": "Video. <em>Aunt Julia and the Scriptwriter</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003589", "title": "Video. <em>Beethoven</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003590", "title": "Video. <em>Double X</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003591", "title": "Video. <em>Henry: Portrait of a Serial Killer</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003592", "title": "Video. <em>Immaculate Conception</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003593", "title": "Video. <em>Lethal Weapon 3</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003589", "title": "Video. <em>Beethoven</em>."}
+next: {"id": "upfiperiod_003591", "title": "Video. <em>Henry: Portrait of a Serial Killer</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Double X</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 58.", "mla": "Kermode, Mark. “Video. <em>Double X</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 58.", "apa": "Kermode, M. (1993, Mar). Video. Double X. <em>Sight and Sound</em>, <em>3</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

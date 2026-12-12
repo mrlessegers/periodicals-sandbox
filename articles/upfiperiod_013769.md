@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The Beast That Was Max."
-title_html: "Nightmare Library - <em>The Beast That Was Max</em>."
+title: "Nightmare Library. The Beast That Was Max."
+title_html: "Nightmare Library. <em>The Beast That Was Max</em>."
 permalink: "/articles/upfiperiod_013769.html"
 objectid: "upfiperiod_013769"
 article_identifier: "UPFI-TCC-PER-00272.019"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 19
 issue_total: 24
-nearby: [{"id": "upfiperiod_013766", "title": "DVD Dungeon", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013767", "title": "Genre Survivor", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_013768", "title": "Nightmare Library - <em>The Association</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013769", "title": "Nightmare Library - <em>The Beast That Was Max</em>.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_013770", "title": "Nightmare Library - <em>Narcissus in Chains</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013771", "title": "Nightmare Library - <em>The Essential Stephen King</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013772", "title": "Nightmare Library - <em>The Peter Cushing Companion</em>.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013768", "title": "Nightmare Library - <em>The Association</em>."}
-next: {"id": "upfiperiod_013770", "title": "Nightmare Library - <em>Narcissus in Chains</em>."}
-citations: {"chicago": "Thomas Deja, “Nightmare Library - <em>The Beast That Was Max</em>,” <em>Fangoria</em> no. 207 (Oct 2001): 74.", "mla": "Deja, Thomas. “Nightmare Library - <em>The Beast That Was Max</em>.” <em>Fangoria</em>, no. 207, Oct 2001, p. 74.", "apa": "Deja, T. (2001, Oct). Nightmare Library - The Beast That Was Max. <em>Fangoria</em>(207), 74."}
+nearby: [{"id": "upfiperiod_013766", "title": "DVD Dungeon", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013767", "title": "Genre Survivor", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_013768", "title": "Nightmare Library. <em>The Association</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013769", "title": "Nightmare Library. <em>The Beast That Was Max</em>.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_013770", "title": "Nightmare Library. <em>Narcissus in Chains</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013771", "title": "Nightmare Library. <em>The Essential Stephen King</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013772", "title": "Nightmare Library. <em>The Peter Cushing Companion</em>.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013768", "title": "Nightmare Library. <em>The Association</em>."}
+next: {"id": "upfiperiod_013770", "title": "Nightmare Library. <em>Narcissus in Chains</em>."}
+citations: {"chicago": "Thomas Deja, “Nightmare Library. <em>The Beast That Was Max</em>,” <em>Fangoria</em> no. 207 (Oct 2001): 74.", "mla": "Deja, Thomas. “Nightmare Library. <em>The Beast That Was Max</em>.” <em>Fangoria</em>, no. 207, Oct 2001, p. 74.", "apa": "Deja, T. (2001, Oct). Nightmare Library. The Beast That Was Max. <em>Fangoria</em>(207), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

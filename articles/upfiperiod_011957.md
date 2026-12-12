@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore."
-title_html: "DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore."
+title: "DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore."
+title_html: "DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore."
 permalink: "/articles/upfiperiod_011957.html"
 objectid: "upfiperiod_011957"
 article_identifier: "UPFI-TCC-PER-00169.012"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 12
 issue_total: 28
-nearby: [{"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}, {"id": "upfiperiod_011955", "title": "DVDs - Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}, {"id": "upfiperiod_011956", "title": "DVDs - Black zoo.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_011957", "title": "DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore.", "pages": "pp. 47-50 (4 p)", "here": true}, {"id": "upfiperiod_011958", "title": "DVDs - Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_011959", "title": "DVDs - Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011960", "title": "DVDs - Cool it baby / mini-skirt love / venus in furs.", "pages": "pp. 53-57 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_011956", "title": "DVDs - Black zoo."}
-next: {"id": "upfiperiod_011958", "title": "DVDs - Caperucita y pulgarcito contro los monstruos."}
-citations: {"chicago": "John Charles, “DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 47–50.", "mla": "Charles, John. “DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 47–50.", "apa": "Charles, J. (2012, Mar-Apr). DVDs - The blood triology; Herschell Gordon Lewis: the godfather of gore. <em>Video Watchdog</em>, <em>1</em>(167), 47–50."}
+nearby: [{"id": "upfiperiod_011954", "title": "Joseph Middleton reflections on through the looking glass.", "pages": "pp. 26-39 (13 p)", "here": false}, {"id": "upfiperiod_011955", "title": "DVDs. Bad girls of film noir, volume 2.", "pages": "pp. 40-45 (6 p)", "here": false}, {"id": "upfiperiod_011956", "title": "DVDs. Black zoo.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_011957", "title": "DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore.", "pages": "pp. 47-50 (4 p)", "here": true}, {"id": "upfiperiod_011958", "title": "DVDs. Caperucita y pulgarcito contro los monstruos.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_011959", "title": "DVDs. Case 39.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_011960", "title": "DVDs. Cool it baby / mini-skirt love / venus in furs.", "pages": "pp. 53-57 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_011956", "title": "DVDs. Black zoo."}
+next: {"id": "upfiperiod_011958", "title": "DVDs. Caperucita y pulgarcito contro los monstruos."}
+citations: {"chicago": "John Charles, “DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 47–50.", "mla": "Charles, John. “DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 47–50.", "apa": "Charles, J. (2012, Mar-Apr). DVDs. The blood triology; Herschell Gordon Lewis: the godfather of gore. <em>Video Watchdog</em>, <em>1</em>(167), 47–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

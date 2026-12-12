@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Carmen McRae: live (1986)."
-title_html: "Software reviews - Carmen McRae: live (1986)."
+title: "Software reviews. Carmen McRae: live (1986)."
+title_html: "Software reviews. Carmen McRae: live (1986)."
 permalink: "/articles/upfiperiod_014398.html"
 objectid: "upfiperiod_014398"
 article_identifier: "UPFI-TCC-PER-00170.060"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 60
 issue_total: 66
-nearby: [{"id": "upfiperiod_014395", "title": "Software reviews - The adventure of Tom Sawyer (1938).", "pages": "p. 137 (1 p)", "here": false}, {"id": "upfiperiod_014396", "title": "Software reviews - Teenage mutant ninja turtles, the movie (1990).", "pages": "pp. 137-138 (2 p)", "here": false}, {"id": "upfiperiod_014397", "title": "Software reviews - Willie Wonka and the chocolate factory (1971).", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014398", "title": "Software reviews - Carmen McRae: live (1986).", "pages": "pp. 138-139 (2 p)", "here": true}, {"id": "upfiperiod_014399", "title": "Software reviews - Rossini: La Gazza Ladra (1987).", "pages": "p. 139 (1 p)", "here": false}, {"id": "upfiperiod_014400", "title": "Software reviews - Rossini: La Cenerentola (1988).", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014401", "title": "Software reviews - Destination universe (1989).", "pages": "pp. 140-141 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_014397", "title": "Software reviews - Willie Wonka and the chocolate factory (1971)."}
-next: {"id": "upfiperiod_014399", "title": "Software reviews - Rossini: La Gazza Ladra (1987)."}
-citations: {"chicago": "Rad Bennett, “Software reviews - Carmen McRae: live (1986),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 138–139.", "mla": "Bennett, Rad. “Software reviews - Carmen McRae: live (1986).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 138–139.", "apa": "Bennett, R. (1991, Fall). Software reviews - Carmen McRae: live (1986). <em>The Perfect Vision</em>, <em>3</em>(11), 138–139."}
+nearby: [{"id": "upfiperiod_014395", "title": "Software reviews. The adventure of Tom Sawyer (1938).", "pages": "p. 137 (1 p)", "here": false}, {"id": "upfiperiod_014396", "title": "Software reviews. Teenage mutant ninja turtles, the movie (1990).", "pages": "pp. 137-138 (2 p)", "here": false}, {"id": "upfiperiod_014397", "title": "Software reviews. Willie Wonka and the chocolate factory (1971).", "pages": "p. 138 (1 p)", "here": false}, {"id": "upfiperiod_014398", "title": "Software reviews. Carmen McRae: live (1986).", "pages": "pp. 138-139 (2 p)", "here": true}, {"id": "upfiperiod_014399", "title": "Software reviews. Rossini: La Gazza Ladra (1987).", "pages": "p. 139 (1 p)", "here": false}, {"id": "upfiperiod_014400", "title": "Software reviews. Rossini: La Cenerentola (1988).", "pages": "pp. 139-140 (2 p)", "here": false}, {"id": "upfiperiod_014401", "title": "Software reviews. Destination universe (1989).", "pages": "pp. 140-141 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_014397", "title": "Software reviews. Willie Wonka and the chocolate factory (1971)."}
+next: {"id": "upfiperiod_014399", "title": "Software reviews. Rossini: La Gazza Ladra (1987)."}
+citations: {"chicago": "Rad Bennett, “Software reviews. Carmen McRae: live (1986),” <em>The Perfect Vision</em> 3, no. 11 (Fall 1991): 138–139.", "mla": "Bennett, Rad. “Software reviews. Carmen McRae: live (1986).” <em>The Perfect Vision</em>, vol. 3, no. 11, Fall 1991, pp. 138–139.", "apa": "Bennett, R. (1991, Fall). Software reviews. Carmen McRae: live (1986). <em>The Perfect Vision</em>, <em>3</em>(11), 138–139."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Snake Island (DEJ)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Snake Island</em> (DEJ)."
+title: "The Video Eye of Dr. Cyclops. Snake Island (DEJ)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Snake Island</em> (DEJ)."
 permalink: "/articles/upfiperiod_014018.html"
 objectid: "upfiperiod_014018"
 article_identifier: "UPFI-TCC-PER-00284.007"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 7
 issue_total: 22
-nearby: [{"id": "upfiperiod_014015", "title": "Love in the Blood", "pages": "pp. 35-39 (5 p)", "here": false}, {"id": "upfiperiod_014016", "title": "The Video Eye of Dr. Cyclops - <em>Killer Me</em> (VANGUARD).", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_014017", "title": "The Video Eye of Dr. Cyclops - <em>Inhabited</em> (VELOCITY).", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_014018", "title": "The Video Eye of Dr. Cyclops - <em>Snake Island</em> (DEJ).", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_014019", "title": "The Video Eye of Dr. Cyclops - <em>Double Vision</em> (COLUMBIA TRISTAR).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_014020", "title": "The Video Eye of Dr. Cyclops - <em>Slash</em> (FIRST LOOK).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_014021", "title": "Undead and Unconventional", "pages": "pp. 42-49 (8 p)", "here": false}]
-prev: {"id": "upfiperiod_014017", "title": "The Video Eye of Dr. Cyclops - <em>Inhabited</em> (VELOCITY)."}
-next: {"id": "upfiperiod_014019", "title": "The Video Eye of Dr. Cyclops - <em>Double Vision</em> (COLUMBIA TRISTAR)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Snake Island</em> (DEJ),” <em>Fangoria</em> no. 227 (Oct 2003): 41.", "mla": "“The Video Eye of Dr. Cyclops - <em>Snake Island</em> (DEJ).” <em>Fangoria</em>, no. 227, Oct 2003, p. 41.", "apa": "(2003, Oct). The Video Eye of Dr. Cyclops - Snake Island (DEJ). <em>Fangoria</em>(227), 41."}
+nearby: [{"id": "upfiperiod_014015", "title": "Love in the Blood", "pages": "pp. 35-39 (5 p)", "here": false}, {"id": "upfiperiod_014016", "title": "The Video Eye of Dr. Cyclops. <em>Killer Me</em> (VANGUARD).", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_014017", "title": "The Video Eye of Dr. Cyclops. <em>Inhabited</em> (VELOCITY).", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_014018", "title": "The Video Eye of Dr. Cyclops. <em>Snake Island</em> (DEJ).", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_014019", "title": "The Video Eye of Dr. Cyclops. <em>Double Vision</em> (COLUMBIA TRISTAR).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_014020", "title": "The Video Eye of Dr. Cyclops. <em>Slash</em> (FIRST LOOK).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_014021", "title": "Undead and Unconventional", "pages": "pp. 42-49 (8 p)", "here": false}]
+prev: {"id": "upfiperiod_014017", "title": "The Video Eye of Dr. Cyclops. <em>Inhabited</em> (VELOCITY)."}
+next: {"id": "upfiperiod_014019", "title": "The Video Eye of Dr. Cyclops. <em>Double Vision</em> (COLUMBIA TRISTAR)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Snake Island</em> (DEJ),” <em>Fangoria</em> no. 227 (Oct 2003): 41.", "mla": "“The Video Eye of Dr. Cyclops. <em>Snake Island</em> (DEJ).” <em>Fangoria</em>, no. 227, Oct 2003, p. 41.", "apa": "(2003, Oct). The Video Eye of Dr. Cyclops. Snake Island (DEJ). <em>Fangoria</em>(227), 41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

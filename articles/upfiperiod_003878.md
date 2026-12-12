@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bad Behaviour."
-title_html: "Video - <em>Bad Behaviour</em>."
+title: "Video. Bad Behaviour."
+title_html: "Video. <em>Bad Behaviour</em>."
 permalink: "/articles/upfiperiod_003878.html"
 objectid: "upfiperiod_003878"
 article_identifier: "UPFI-TCC-PER-00083.044"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 44
 issue_total: 143
-nearby: [{"id": "upfiperiod_003875", "title": "Reviews - <em>Shuttlecock</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003876", "title": "Reviews - <em>Wide Eyed and Legless</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_003877", "title": "Video - <em>Alive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003878", "title": "Video - <em>Bad Behaviour</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003879", "title": "Video - <em>Boxing Helena</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003880", "title": "Video - <em>Frauds</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003881", "title": "Video - <em>Indecent Proposal</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003877", "title": "Video - <em>Alive</em>."}
-next: {"id": "upfiperiod_003879", "title": "Video - <em>Boxing Helena</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Bad Behaviour</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video - <em>Bad Behaviour</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video - Bad Behaviour. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
+nearby: [{"id": "upfiperiod_003875", "title": "Reviews. <em>Shuttlecock</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003876", "title": "Reviews. <em>Wide Eyed and Legless</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_003877", "title": "Video. <em>Alive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003878", "title": "Video. <em>Bad Behaviour</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_003879", "title": "Video. <em>Boxing Helena</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003880", "title": "Video. <em>Frauds</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003881", "title": "Video. <em>Indecent Proposal</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003877", "title": "Video. <em>Alive</em>."}
+next: {"id": "upfiperiod_003879", "title": "Video. <em>Boxing Helena</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Bad Behaviour</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 58.", "mla": "Kermode, Mark. “Video. <em>Bad Behaviour</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 58.", "apa": "Kermode, M. (1993, Dec). Video. Bad Behaviour. <em>Sight and Sound</em>, <em>3</em>(12), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

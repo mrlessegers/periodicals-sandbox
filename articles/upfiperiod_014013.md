@@ -26,7 +26,7 @@ issue_year: "2003"
 link_external: ""
 position: 2
 issue_total: 22
-nearby: [{"id": "upfiperiod_014012", "title": "The Texas Chainsaw Massacre Cuts Again", "pages": "pp. 16-21, 90 (7 p)", "here": false}, {"id": "upfiperiod_014013", "title": "Inmate of Gothika", "pages": "pp. 23-26 (4 p)", "here": true}, {"id": "upfiperiod_014014", "title": "Kill Bill: Samurai Fiction", "pages": "pp. 28-32, 88 (6 p)", "here": false}, {"id": "upfiperiod_014015", "title": "Love in the Blood", "pages": "pp. 35-39 (5 p)", "here": false}, {"id": "upfiperiod_014016", "title": "The Video Eye of Dr. Cyclops - <em>Killer Me</em> (VANGUARD).", "pages": "p. 40 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014012", "title": "The Texas Chainsaw Massacre Cuts Again", "pages": "pp. 16-21, 90 (7 p)", "here": false}, {"id": "upfiperiod_014013", "title": "Inmate of Gothika", "pages": "pp. 23-26 (4 p)", "here": true}, {"id": "upfiperiod_014014", "title": "Kill Bill: Samurai Fiction", "pages": "pp. 28-32, 88 (6 p)", "here": false}, {"id": "upfiperiod_014015", "title": "Love in the Blood", "pages": "pp. 35-39 (5 p)", "here": false}, {"id": "upfiperiod_014016", "title": "The Video Eye of Dr. Cyclops. <em>Killer Me</em> (VANGUARD).", "pages": "p. 40 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014012", "title": "The Texas Chainsaw Massacre Cuts Again"}
 next: {"id": "upfiperiod_014014", "title": "Kill Bill: Samurai Fiction"}
 citations: {"chicago": "Mark Wheaton, “Inmate of Gothika,” <em>Fangoria</em> no. 227 (Oct 2003): 23–26.", "mla": "Wheaton, Mark. “Inmate of Gothika.” <em>Fangoria</em>, no. 227, Oct 2003, pp. 23–26.", "apa": "Wheaton, M. (2003, Oct). Inmate of Gothika. <em>Fangoria</em>(227), 23–26."}

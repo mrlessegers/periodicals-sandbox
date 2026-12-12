@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Vampyros Lesbos."
-title_html: "Video - <em>Vampyros Lesbos</em>."
+title: "Video. Vampyros Lesbos."
+title_html: "Video. <em>Vampyros Lesbos</em>."
 permalink: "/articles/upfiperiod_006627.html"
 objectid: "upfiperiod_006627"
 article_identifier: "UPFI-TCC-PER-00106.144"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 144
 issue_total: 144
-nearby: [{"id": "upfiperiod_006624", "title": "Video - <em>Heroes Shed No Tears</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006625", "title": "Video - <em>She Killed In Ecstasy/Mrs Hyde/Sie Toete in Ekstase</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006626", "title": "Video - <em>The Triple Cross</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006627", "title": "Video - <em>Vampyros Lesbos</em>.", "pages": "p. 68 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_006626", "title": "Video - <em>The Triple Cross</em>."}
+nearby: [{"id": "upfiperiod_006624", "title": "Video. <em>Heroes Shed No Tears</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006625", "title": "Video. <em>She Killed In Ecstasy/Mrs Hyde/Sie Toete in Ekstase</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006626", "title": "Video. <em>The Triple Cross</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006627", "title": "Video. <em>Vampyros Lesbos</em>.", "pages": "p. 68 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_006626", "title": "Video. <em>The Triple Cross</em>."}
 next: null
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Vampyros Lesbos</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Vampyros Lesbos</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video - Vampyros Lesbos. <em>Sight and Sound</em>, <em>7</em>(2), 68."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Vampyros Lesbos</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 68.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Vampyros Lesbos</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 68.", "apa": "Tunney, T. & Macnab, G. (1997, Feb). Video. Vampyros Lesbos. <em>Sight and Sound</em>, <em>7</em>(2), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

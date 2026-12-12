@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Unforgiven."
-title_html: "Reviews - Unforgiven."
+title: "Reviews. Unforgiven."
+title_html: "Reviews. Unforgiven."
 permalink: "/articles/upfiperiod_008813.html"
 objectid: "upfiperiod_008813"
 article_identifier: "UPFI-TCC-PER-00127.078"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 78
 issue_total: 104
-nearby: [{"id": "upfiperiod_008810", "title": "Reviews - Tinker Bell and the pirate fairy.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008811", "title": "Reviews - Tom at the farm.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008812", "title": "Reviews - Under the skin.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008813", "title": "Reviews - Unforgiven.", "pages": "p. 90 (1 p)", "here": true}, {"id": "upfiperiod_008814", "title": "Reviews - Visitors.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_008815", "title": "Reviews - Winter's tale.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008816", "title": "Reviews - The zero theorem .", "pages": "p. 92 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008812", "title": "Reviews - Under the skin."}
-next: {"id": "upfiperiod_008814", "title": "Reviews - Visitors."}
-citations: {"chicago": "Tony Rayns, “Reviews - Unforgiven,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 90.", "mla": "Rayns, Tony. “Reviews - Unforgiven.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 90.", "apa": "Rayns, T. (2014, Apr). Reviews - Unforgiven. <em>Sight and Sound</em>, <em>24</em>(4), 90."}
+nearby: [{"id": "upfiperiod_008810", "title": "Reviews. Tinker Bell and the pirate fairy.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008811", "title": "Reviews. Tom at the farm.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008812", "title": "Reviews. Under the skin.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008813", "title": "Reviews. Unforgiven.", "pages": "p. 90 (1 p)", "here": true}, {"id": "upfiperiod_008814", "title": "Reviews. Visitors.", "pages": "pp. 90-91 (2 p)", "here": false}, {"id": "upfiperiod_008815", "title": "Reviews. Winter's tale.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008816", "title": "Reviews. The zero theorem .", "pages": "p. 92 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008812", "title": "Reviews. Under the skin."}
+next: {"id": "upfiperiod_008814", "title": "Reviews. Visitors."}
+citations: {"chicago": "Tony Rayns, “Reviews. Unforgiven,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 90.", "mla": "Rayns, Tony. “Reviews. Unforgiven.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 90.", "apa": "Rayns, T. (2014, Apr). Reviews. Unforgiven. <em>Sight and Sound</em>, <em>24</em>(4), 90."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,7 +26,7 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 37
-nearby: [{"id": "upfiperiod_001324", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_001325", "title": "<em>Psycho</em> - Desecrating a Masterpiece?", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001326", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001327", "title": "Hollywood Gothic - Before Dusk Till Dawn.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001324", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_001325", "title": "<em>Psycho</em> - Desecrating a Masterpiece?", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001326", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001327", "title": "Hollywood Gothic. Before Dusk Till Dawn.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001325", "title": "<em>Psycho</em> - Desecrating a Masterpiece?"}
 citations: {"chicago": "Steve Biodrowski, “Editorial,” <em>Cinefantastique</em> 30, no. 11 (Dec 1998): 2.", "mla": "Biodrowski, Steve. “Editorial.” <em>Cinefantastique</em>, vol. 30, no. 11, Dec 1998, p. 2.", "apa": "Biodrowski, S. (1998, Dec). Editorial. <em>Cinefantastique</em>, <em>30</em>(11), 2."}

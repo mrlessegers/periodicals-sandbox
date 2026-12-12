@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Bucket of Blood."
-title_html: "Video - <em>A Bucket of Blood</em>."
+title: "Video. A Bucket of Blood."
+title_html: "Video. <em>A Bucket of Blood</em>."
 permalink: "/articles/upfiperiod_006435.html"
 objectid: "upfiperiod_006435"
 article_identifier: "UPFI-TCC-PER-00105.043"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 43
 issue_total: 90
-nearby: [{"id": "upfiperiod_006432", "title": "Video - <em>Primal Fear</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006433", "title": "Video - <em>The Rock</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006434", "title": "Video - <em>Dr. Jekyll And Mr. Hyde</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006435", "title": "Video - <em>A Bucket of Blood</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006436", "title": "Video - <em>Copycat</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006437", "title": "Video - <em>Empire Records</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006438", "title": "Video - <em>From Dusk till Dawn</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006434", "title": "Video - <em>Dr. Jekyll And Mr. Hyde</em>."}
-next: {"id": "upfiperiod_006436", "title": "Video - <em>Copycat</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>A Bucket of Blood</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>A Bucket of Blood</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video - A Bucket of Blood. <em>Sight and Sound</em>, <em>7</em>(1), 59."}
+nearby: [{"id": "upfiperiod_006432", "title": "Video. <em>Primal Fear</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006433", "title": "Video. <em>The Rock</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006434", "title": "Video. <em>Dr. Jekyll And Mr. Hyde</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_006435", "title": "Video. <em>A Bucket of Blood</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_006436", "title": "Video. <em>Copycat</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006437", "title": "Video. <em>Empire Records</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_006438", "title": "Video. <em>From Dusk till Dawn</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006434", "title": "Video. <em>Dr. Jekyll And Mr. Hyde</em>."}
+next: {"id": "upfiperiod_006436", "title": "Video. <em>Copycat</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>A Bucket of Blood</em>,” <em>Sight and Sound</em> 7, no. 1 (Jan 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>A Bucket of Blood</em>.” <em>Sight and Sound</em>, vol. 7, no. 1, Jan 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Jan). Video. A Bucket of Blood. <em>Sight and Sound</em>, <em>7</em>(1), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

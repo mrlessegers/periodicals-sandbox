@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Next Generation - Guess Q's Coming to Dinner?"
-title_html: "The Next Generation - Guess Q's Coming to Dinner?"
+title: "The Next Generation. Guess Q's Coming to Dinner?"
+title_html: "The Next Generation. Guess Q's Coming to Dinner?"
 permalink: "/articles/upfiperiod_000625.html"
 objectid: "upfiperiod_000625"
 article_identifier: "UPFI-TCC-PER-00014.017"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 17
 issue_total: 52
-nearby: [{"id": "upfiperiod_000622", "title": "The Next Generation - Chain of Command.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_000623", "title": "The Next Generation - Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation - Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": true}, {"id": "upfiperiod_000626", "title": "The Next Generation - Alien Makeups.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000627", "title": "<em>Star Trek</em> - The Board and the Art of the Pitch.", "pages": "pp. 52-55 (4 p)", "here": false}, {"id": "upfiperiod_000628", "title": "The Next Generation - The Making of \"Tapestry\".", "pages": "pp. 56-57 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_000622", "title": "The Next Generation. Chain of Command.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_000623", "title": "The Next Generation. Brent Spiner on Data", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_000625", "title": "The Next Generation. Guess Q's Coming to Dinner?", "pages": "pp. 47-49 (3 p)", "here": true}, {"id": "upfiperiod_000626", "title": "The Next Generation. Alien Makeups.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000627", "title": "<em>Star Trek</em> - The Board and the Art of the Pitch.", "pages": "pp. 52-55 (4 p)", "here": false}, {"id": "upfiperiod_000628", "title": "The Next Generation. The Making of \"Tapestry\".", "pages": "pp. 56-57 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_000624", "title": "<em>Star Trek</em> - The Acting Ensemble."}
-next: {"id": "upfiperiod_000626", "title": "The Next Generation - Alien Makeups."}
-citations: {"chicago": "Mark A. Altman, “The Next Generation - Guess Q's Coming to Dinner?,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 47–49.", "mla": "Altman, Mark A.. “The Next Generation - Guess Q's Coming to Dinner?.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, pp. 47–49.", "apa": "Altman, M. A. (1993, Oct). The Next Generation - Guess Q's Coming to Dinner?. <em>Cinefantastique</em>, <em>24</em>(3&4), 47–49."}
+next: {"id": "upfiperiod_000626", "title": "The Next Generation. Alien Makeups."}
+citations: {"chicago": "Mark A. Altman, “The Next Generation. Guess Q's Coming to Dinner?,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 47–49.", "mla": "Altman, Mark A.. “The Next Generation. Guess Q's Coming to Dinner?.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, pp. 47–49.", "apa": "Altman, M. A. (1993, Oct). The Next Generation. Guess Q's Coming to Dinner?. <em>Cinefantastique</em>, <em>24</em>(3&4), 47–49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Jumanji welcome to the jungle."
-title_html: "Reviews - Jumanji welcome to the jungle."
+title: "Reviews. Jumanji welcome to the jungle."
+title_html: "Reviews. Jumanji welcome to the jungle."
 permalink: "/articles/upfiperiod_009150.html"
 objectid: "upfiperiod_009150"
 article_identifier: "UPFI-TCC-PER-00131.032"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 32
 issue_total: 72
-nearby: [{"id": "upfiperiod_009147", "title": "Reviews - Glory.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_009148", "title": "Reviews - The greatest showman.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009149", "title": "Reviews - Journey's end.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009150", "title": "Reviews - Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_009151", "title": "Reviews - Jupiter's moon.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009152", "title": "Reviews - Last flag flying.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_009153", "title": "Reviews - Lies we tell.", "pages": "pp. 66-67 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009149", "title": "Reviews - Journey's end."}
-next: {"id": "upfiperiod_009151", "title": "Reviews - Jupiter's moon."}
-citations: {"chicago": "Kate Stables, “Reviews - Jumanji welcome to the jungle,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 63.", "mla": "Stables, Kate. “Reviews - Jumanji welcome to the jungle.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 63.", "apa": "Stables, K. (2018, Feb). Reviews - Jumanji welcome to the jungle. <em>Sight and Sound</em>, <em>28</em>(2), 63."}
+nearby: [{"id": "upfiperiod_009147", "title": "Reviews. Glory.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_009148", "title": "Reviews. The greatest showman.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009149", "title": "Reviews. Journey's end.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009150", "title": "Reviews. Jumanji welcome to the jungle.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_009151", "title": "Reviews. Jupiter's moon.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009152", "title": "Reviews. Last flag flying.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_009153", "title": "Reviews. Lies we tell.", "pages": "pp. 66-67 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009149", "title": "Reviews. Journey's end."}
+next: {"id": "upfiperiod_009151", "title": "Reviews. Jupiter's moon."}
+citations: {"chicago": "Kate Stables, “Reviews. Jumanji welcome to the jungle,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 63.", "mla": "Stables, Kate. “Reviews. Jumanji welcome to the jungle.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 63.", "apa": "Stables, K. (2018, Feb). Reviews. Jumanji welcome to the jungle. <em>Sight and Sound</em>, <em>28</em>(2), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

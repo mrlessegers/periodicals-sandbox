@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Nightwatch."
-title_html: "Video - <em>Nightwatch</em>."
+title: "Video. Nightwatch."
+title_html: "Video. <em>Nightwatch</em>."
 permalink: "/articles/upfiperiod_006341.html"
 objectid: "upfiperiod_006341"
 article_identifier: "UPFI-TCC-PER-00104.112"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 112
 issue_total: 162
-nearby: [{"id": "upfiperiod_006338", "title": "Video - <em>Clueless</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006339", "title": "Video - <em>High Learning</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006340", "title": "Video - <em>The Neon Bible</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006341", "title": "Video - <em>Nightwatch</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006342", "title": "Video - <em>Nine Months</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006343", "title": "Video - <em>Panther</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006344", "title": "Video - <em>The Scarlet Letter</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006340", "title": "Video - <em>The Neon Bible</em>."}
-next: {"id": "upfiperiod_006342", "title": "Video - <em>Nine Months</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>Nightwatch</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>Nightwatch</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 68.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - Nightwatch. <em>Sight and Sound</em>, <em>6</em>(5), 68."}
+nearby: [{"id": "upfiperiod_006338", "title": "Video. <em>Clueless</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006339", "title": "Video. <em>High Learning</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006340", "title": "Video. <em>The Neon Bible</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006341", "title": "Video. <em>Nightwatch</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_006342", "title": "Video. <em>Nine Months</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006343", "title": "Video. <em>Panther</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_006344", "title": "Video. <em>The Scarlet Letter</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006340", "title": "Video. <em>The Neon Bible</em>."}
+next: {"id": "upfiperiod_006342", "title": "Video. <em>Nine Months</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>Nightwatch</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>Nightwatch</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 68.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. Nightwatch. <em>Sight and Sound</em>, <em>6</em>(5), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

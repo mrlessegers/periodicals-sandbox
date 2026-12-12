@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Off the Shelf - In Brief: Who the Hell's In It."
-title_html: "Off the Shelf - In Brief: Who the Hell's In It."
+title: "Off the Shelf. In Brief: Who the Hell's In It."
+title_html: "Off the Shelf. In Brief: Who the Hell's In It."
 permalink: "/articles/upfiperiod_009548.html"
 objectid: "upfiperiod_009548"
 article_identifier: "UPFI-TCC-PER-00142.038"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 38
 issue_total: 48
-nearby: [{"id": "upfiperiod_009545", "title": "Off the Shelf - The Dictator as Movie Mogul.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009546", "title": "Off the Shelf - In Brief: Abel Ferrara: The Moral Vision.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009547", "title": "Off the Shelf - In Brief: I, Fatty. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009548", "title": "Off the Shelf - In Brief: Who the Hell's In It.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009549", "title": "Pick. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009550", "title": "Recommended. ", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009551", "title": "Top 10 New Titles. ", "pages": "p. 78 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009547", "title": "Off the Shelf - In Brief: I, Fatty. "}
+nearby: [{"id": "upfiperiod_009545", "title": "Off the Shelf. The Dictator as Movie Mogul.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009546", "title": "Off the Shelf. In Brief: Abel Ferrara: The Moral Vision.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009547", "title": "Off the Shelf. In Brief: I, Fatty. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009548", "title": "Off the Shelf. In Brief: Who the Hell's In It.", "pages": "p. 77 (1 p)", "here": true}, {"id": "upfiperiod_009549", "title": "Pick. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009550", "title": "Recommended. ", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009551", "title": "Top 10 New Titles. ", "pages": "p. 78 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009547", "title": "Off the Shelf. In Brief: I, Fatty. "}
 next: {"id": "upfiperiod_009549", "title": "Pick. "}
-citations: {"chicago": "Kent Jones, “Off the Shelf - In Brief: Who the Hell's In It,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 77.", "mla": "Jones, Kent. “Off the Shelf - In Brief: Who the Hell's In It.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 77.", "apa": "Jones, K. (2004, Sept-Oct). Off the Shelf - In Brief: Who the Hell's In It. <em>Film Comment</em>, <em>40</em>(5), 77."}
+citations: {"chicago": "Kent Jones, “Off the Shelf. In Brief: Who the Hell's In It,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 77.", "mla": "Jones, Kent. “Off the Shelf. In Brief: Who the Hell's In It.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, p. 77.", "apa": "Jones, K. (2004, Sept-Oct). Off the Shelf. In Brief: Who the Hell's In It. <em>Film Comment</em>, <em>40</em>(5), 77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

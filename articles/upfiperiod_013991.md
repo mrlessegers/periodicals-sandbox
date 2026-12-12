@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Wither's Rain."
-title_html: "Nightmare Library - <em>Wither's Rain</em>."
+title: "Nightmare Library. Wither's Rain."
+title_html: "Nightmare Library. <em>Wither's Rain</em>."
 permalink: "/articles/upfiperiod_013991.html"
 objectid: "upfiperiod_013991"
 article_identifier: "UPFI-TCC-PER-00282.021"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 21
 issue_total: 21
-nearby: [{"id": "upfiperiod_013988", "title": "Scarecrow Corn Stalks", "pages": "pp. 72-73, 82 (3 p)", "here": false}, {"id": "upfiperiod_013989", "title": "Nightmare Library - <em>The Birds and the Bees</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013990", "title": "Nightmare Library - <em>The Fury and the Power</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013991", "title": "Nightmare Library - <em>Wither's Rain</em>.", "pages": "p. 74 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_013990", "title": "Nightmare Library - <em>The Fury and the Power</em>."}
+nearby: [{"id": "upfiperiod_013988", "title": "Scarecrow Corn Stalks", "pages": "pp. 72-73, 82 (3 p)", "here": false}, {"id": "upfiperiod_013989", "title": "Nightmare Library. <em>The Birds and the Bees</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013990", "title": "Nightmare Library. <em>The Fury and the Power</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013991", "title": "Nightmare Library. <em>Wither's Rain</em>.", "pages": "p. 74 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_013990", "title": "Nightmare Library. <em>The Fury and the Power</em>."}
 next: null
-citations: {"chicago": "Peter Orr, “Nightmare Library - <em>Wither's Rain</em>,” <em>Fangoria</em> no. 221 (Apr 2003): 74.", "mla": "Orr, Peter. “Nightmare Library - <em>Wither's Rain</em>.” <em>Fangoria</em>, no. 221, Apr 2003, p. 74.", "apa": "Orr, P. (2003, Apr). Nightmare Library - Wither's Rain. <em>Fangoria</em>(221), 74."}
+citations: {"chicago": "Peter Orr, “Nightmare Library. <em>Wither's Rain</em>,” <em>Fangoria</em> no. 221 (Apr 2003): 74.", "mla": "Orr, Peter. “Nightmare Library. <em>Wither's Rain</em>.” <em>Fangoria</em>, no. 221, Apr 2003, p. 74.", "apa": "Orr, P. (2003, Apr). Nightmare Library. Wither's Rain. <em>Fangoria</em>(221), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

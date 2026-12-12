@@ -26,7 +26,7 @@ issue_year: "2002"
 link_external: ""
 position: 1
 issue_total: 23
-nearby: [{"id": "upfiperiod_013863", "title": "Casting the Web", "pages": "pp. 18-22 (5 p)", "here": true}, {"id": "upfiperiod_013864", "title": "Who Are They?", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_013865", "title": "Signs of (Alien) Life", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_013866", "title": "The Video Eye of Dr. Cyclops - <em>The Attic Expeditions</em> (FIRST LOOK).", "pages": "p. 32 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013863", "title": "Casting the Web", "pages": "pp. 18-22 (5 p)", "here": true}, {"id": "upfiperiod_013864", "title": "Who Are They?", "pages": "pp. 24-27 (4 p)", "here": false}, {"id": "upfiperiod_013865", "title": "Signs of (Alien) Life", "pages": "pp. 28-31 (4 p)", "here": false}, {"id": "upfiperiod_013866", "title": "The Video Eye of Dr. Cyclops. <em>The Attic Expeditions</em> (FIRST LOOK).", "pages": "p. 32 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013864", "title": "Who Are They?"}
 citations: {"chicago": "Abbie Bernstein, “Casting the Web,” <em>Fangoria</em> no. 215 (Aug 2002): 18–22.", "mla": "Bernstein, Abbie. “Casting the Web.” <em>Fangoria</em>, no. 215, Aug 2002, pp. 18–22.", "apa": "Bernstein, A. (2002, Aug). Casting the Web. <em>Fangoria</em>(215), 18–22."}

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - The NewTek video toaster 4000 workstation: personal video production comes to your desktop."
-title_html: "Hardware reviews - The NewTek video toaster 4000 workstation: personal video production comes to your desktop."
+title: "Hardware reviews. The NewTek video toaster 4000 workstation: personal video production comes to your desktop."
+title_html: "Hardware reviews. The NewTek video toaster 4000 workstation: personal video production comes to your desktop."
 permalink: "/articles/upfiperiod_014685.html"
 objectid: "upfiperiod_014685"
 article_identifier: "UPFI-TCC-PER-00177.017"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 17
 issue_total: 37
-nearby: [{"id": "upfiperiod_014682", "title": "Hardware reviews - The Vidikron crystal one projector.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_014683", "title": "Hardware reviews - A word about LCD technology.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_014684", "title": "Hardware reviews - The JVC super VHS HR-S6900U: .", "pages": "pp. 73-78 (6 p)", "here": false}, {"id": "upfiperiod_014685", "title": "Hardware reviews - The NewTek video toaster 4000 workstation: personal video production comes to your desktop.", "pages": "pp. 79-82 (4 p)", "here": true}, {"id": "upfiperiod_014686", "title": "Hardware reviews - Nerd alert.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_014687", "title": "Satelites mini guide.", "pages": "pp. 83-94 (12 p)", "here": false}, {"id": "upfiperiod_014688", "title": "Intermission - The perfect vision epic issue survey.", "pages": "pp. 96-100 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014684", "title": "Hardware reviews - The JVC super VHS HR-S6900U: ."}
-next: {"id": "upfiperiod_014686", "title": "Hardware reviews - Nerd alert."}
-citations: {"chicago": "Mark J. Peterson, “Hardware reviews - The NewTek video toaster 4000 workstation: personal video production comes to your desktop,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 79–82.", "mla": "Peterson, Mark J.. “Hardware reviews - The NewTek video toaster 4000 workstation: personal video production comes to your desktop.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 79–82.", "apa": "Peterson, M. J. (1994, July). Hardware reviews - The NewTek video toaster 4000 workstation: personal video production comes to your desktop. <em>The Perfect Vision</em>, <em>6</em>(22), 79–82."}
+nearby: [{"id": "upfiperiod_014682", "title": "Hardware reviews. The Vidikron crystal one projector.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_014683", "title": "Hardware reviews. A word about LCD technology.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_014684", "title": "Hardware reviews. The JVC super VHS HR-S6900U: .", "pages": "pp. 73-78 (6 p)", "here": false}, {"id": "upfiperiod_014685", "title": "Hardware reviews. The NewTek video toaster 4000 workstation: personal video production comes to your desktop.", "pages": "pp. 79-82 (4 p)", "here": true}, {"id": "upfiperiod_014686", "title": "Hardware reviews. Nerd alert.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_014687", "title": "Satelites mini guide.", "pages": "pp. 83-94 (12 p)", "here": false}, {"id": "upfiperiod_014688", "title": "Intermission - The perfect vision epic issue survey.", "pages": "pp. 96-100 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014684", "title": "Hardware reviews. The JVC super VHS HR-S6900U: ."}
+next: {"id": "upfiperiod_014686", "title": "Hardware reviews. Nerd alert."}
+citations: {"chicago": "Mark J. Peterson, “Hardware reviews. The NewTek video toaster 4000 workstation: personal video production comes to your desktop,” <em>The Perfect Vision</em> 6, no. 22 (July 1994): 79–82.", "mla": "Peterson, Mark J.. “Hardware reviews. The NewTek video toaster 4000 workstation: personal video production comes to your desktop.” <em>The Perfect Vision</em>, vol. 6, no. 22, July 1994, pp. 79–82.", "apa": "Peterson, M. J. (1994, July). Hardware reviews. The NewTek video toaster 4000 workstation: personal video production comes to your desktop. <em>The Perfect Vision</em>, <em>6</em>(22), 79–82."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

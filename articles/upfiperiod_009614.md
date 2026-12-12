@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editor's letter - the D-word."
-title_html: "Editor's letter - the D-word."
+title: "Editor's letter. the D-word."
+title_html: "Editor's letter. the D-word."
 permalink: "/articles/upfiperiod_009614.html"
 objectid: "upfiperiod_009614"
 article_identifier: "UPFI-TCC-PER-00144.001"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 1
 issue_total: 69
-nearby: [{"id": "upfiperiod_009614", "title": "Editor's letter - the D-word.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009615", "title": "Opening shots - Picture Perfect. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009616", "title": "Opening shots - Police Blotter.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009617", "title": "Opening shots - Cannes Heat.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009614", "title": "Editor's letter. the D-word.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009615", "title": "Opening shots. Picture Perfect.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009616", "title": "Opening shots. Police Blotter.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009617", "title": "Opening shots. Cannes Heat.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009615", "title": "Opening shots - Picture Perfect. "}
-citations: {"chicago": "Gavin Smith, “Editor's letter - the D-word,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 4.", "mla": "Smith, Gavin. “Editor's letter - the D-word.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 4.", "apa": "Smith, G. (2005, Jan-Feb). Editor's letter - the D-word. <em>Film Comment</em>, <em>41</em>(1), 4."}
+next: {"id": "upfiperiod_009615", "title": "Opening shots. Picture Perfect."}
+citations: {"chicago": "Gavin Smith, “Editor's letter. the D-word,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 4.", "mla": "Smith, Gavin. “Editor's letter. the D-word.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 4.", "apa": "Smith, G. (2005, Jan-Feb). Editor's letter. the D-word. <em>Film Comment</em>, <em>41</em>(1), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

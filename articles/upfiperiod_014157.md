@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "VideoGram - Invasion of the Body Snatchers (REPUBLIC HOME VIDEO)."
-title_html: "VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO)."
+title: "VideoGram. Invasion of the Body Snatchers (REPUBLIC HOME VIDEO)."
+title_html: "VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO)."
 permalink: "/articles/upfiperiod_014157.html"
 objectid: "upfiperiod_014157"
 article_identifier: "UPFI-TCC-PER-00298.038"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 38
 issue_total: 48
-nearby: [{"id": "upfiperiod_014154", "title": "The Bookshelf - <em>Jane Fonda</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014155", "title": "The Bookshelf - <em>Actors: A Celebration</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014156", "title": "The Bookshelf - <em>A Collector's Guide to Movie Memorabilia</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014157", "title": "VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": true}, {"id": "upfiperiod_014158", "title": "VideoGram - <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014160", "title": "VideoGram - <em>Hamlet</em> (PARAMOUNT HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014156", "title": "The Bookshelf - <em>A Collector's Guide to Movie Memorabilia</em>."}
-next: {"id": "upfiperiod_014158", "title": "VideoGram - <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO)."}
-citations: {"chicago": "Mike Maginot, “VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 115.", "mla": "Maginot, Mike. “VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 115.", "apa": "Maginot, M. (1988, Oct). VideoGram - Invasion of the Body Snatchers (REPUBLIC HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 115."}
+nearby: [{"id": "upfiperiod_014154", "title": "The Bookshelf. <em>Jane Fonda</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014155", "title": "The Bookshelf. <em>Actors: A Celebration</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014156", "title": "The Bookshelf. <em>A Collector's Guide to Movie Memorabilia</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014157", "title": "VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": true}, {"id": "upfiperiod_014158", "title": "VideoGram. <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014160", "title": "VideoGram. <em>Hamlet</em> (PARAMOUNT HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014156", "title": "The Bookshelf. <em>A Collector's Guide to Movie Memorabilia</em>."}
+next: {"id": "upfiperiod_014158", "title": "VideoGram. <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO)."}
+citations: {"chicago": "Mike Maginot, “VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 115.", "mla": "Maginot, Mike. “VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 115.", "apa": "Maginot, M. (1988, Oct). VideoGram. Invasion of the Body Snatchers (REPUBLIC HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 115."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

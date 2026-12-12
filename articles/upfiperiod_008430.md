@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "HomeMovies - Aardman classics."
-title_html: "HomeMovies - Aardman classics."
+title: "HomeMovies. Aardman classics."
+title_html: "HomeMovies. Aardman classics."
 permalink: "/articles/upfiperiod_008430.html"
 objectid: "upfiperiod_008430"
 article_identifier: "UPFI-TCC-PER-00123.086"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 86
 issue_total: 93
-nearby: [{"id": "upfiperiod_008427", "title": "HomeMovies - Supercop/Chaoji jingcha.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008428", "title": "HomeMovies - Touch of evil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008429", "title": "HomeMovies - The virgin suicides.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008430", "title": "HomeMovies - Aardman classics.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008431", "title": "HomeMovies - British transport films collection volume 4: engineering.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008432", "title": "HomeMovies - British transport films collection volume 5: this sceptred isle - Scotland.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008433", "title": "HomeMovies - History of the avant-garde: Britain in the twenties.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008429", "title": "HomeMovies - The virgin suicides."}
-next: {"id": "upfiperiod_008431", "title": "HomeMovies - British transport films collection volume 4: engineering."}
-citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies - Aardman classics,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 62.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies - Aardman classics.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 62.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies - Aardman classics. <em>Sight and Sound</em>, <em>11</em>(2), 62."}
+nearby: [{"id": "upfiperiod_008427", "title": "HomeMovies. Supercop/Chaoji jingcha.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008428", "title": "HomeMovies. Touch of evil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008429", "title": "HomeMovies. The virgin suicides.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008430", "title": "HomeMovies. Aardman classics.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008431", "title": "HomeMovies. British transport films collection volume 4: engineering.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008432", "title": "HomeMovies. British transport films collection volume 5: this sceptred isle - Scotland.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008433", "title": "HomeMovies. History of the avant-garde: Britain in the twenties.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008429", "title": "HomeMovies. The virgin suicides."}
+next: {"id": "upfiperiod_008431", "title": "HomeMovies. British transport films collection volume 4: engineering."}
+citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies. Aardman classics,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 62.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies. Aardman classics.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 62.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies. Aardman classics. <em>Sight and Sound</em>, <em>11</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

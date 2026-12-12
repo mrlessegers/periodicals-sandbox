@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - The man who wasn't there."
-title_html: "DVDs - The man who wasn't there."
+title: "DVDs. The man who wasn't there."
+title_html: "DVDs. The man who wasn't there."
 permalink: "/articles/upfiperiod_011846.html"
 objectid: "upfiperiod_011846"
 article_identifier: "UPFI-TCC-PER-00165.022"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 22
 issue_total: 30
-nearby: [{"id": "upfiperiod_011843", "title": "DVDs - Cat people.", "pages": "pp. 48-52 (5 p)", "here": false}, {"id": "upfiperiod_011844", "title": "DVDs - Confessions of a psycho cat.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011845", "title": "DVDs - The incredible Mr. Limpet.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_011846", "title": "DVDs - The man who wasn't there.", "pages": "pp. 57-59 (3 p)", "here": true}, {"id": "upfiperiod_011847", "title": "DVDs - Them!", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011848", "title": "DVDs - To the devil a daughter.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_011849", "title": "DVDs - Dark water.", "pages": "pp. 62-64 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011845", "title": "DVDs - The incredible Mr. Limpet."}
-next: {"id": "upfiperiod_011847", "title": "DVDs - Them!"}
-citations: {"chicago": "Kim Newman, “DVDs - The man who wasn't there,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 57–59.", "mla": "Newman, Kim. “DVDs - The man who wasn't there.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 57–59.", "apa": "Newman, K. (2003, May). DVDs - The man who wasn't there. <em>Video Watchdog</em>, <em>1</em>(95), 57–59."}
+nearby: [{"id": "upfiperiod_011843", "title": "DVDs. Cat people.", "pages": "pp. 48-52 (5 p)", "here": false}, {"id": "upfiperiod_011844", "title": "DVDs. Confessions of a psycho cat.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011845", "title": "DVDs. The incredible Mr. Limpet.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_011846", "title": "DVDs. The man who wasn't there.", "pages": "pp. 57-59 (3 p)", "here": true}, {"id": "upfiperiod_011847", "title": "DVDs. Them!", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011848", "title": "DVDs. To the devil a daughter.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_011849", "title": "DVDs. Dark water.", "pages": "pp. 62-64 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011845", "title": "DVDs. The incredible Mr. Limpet."}
+next: {"id": "upfiperiod_011847", "title": "DVDs. Them!"}
+citations: {"chicago": "Kim Newman, “DVDs. The man who wasn't there,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 57–59.", "mla": "Newman, Kim. “DVDs. The man who wasn't there.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 57–59.", "apa": "Newman, K. (2003, May). DVDs. The man who wasn't there. <em>Video Watchdog</em>, <em>1</em>(95), 57–59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

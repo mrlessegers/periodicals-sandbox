@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Anita Loos."
-title_html: "The Bookshelf - <em>Anita Loos</em>."
+title: "The Bookshelf. Anita Loos."
+title_html: "The Bookshelf. <em>Anita Loos</em>."
 permalink: "/articles/upfiperiod_014108.html"
 objectid: "upfiperiod_014108"
 article_identifier: "UPFI-TCC-PER-00300.006"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 6
 issue_total: 31
-nearby: [{"id": "upfiperiod_014105", "title": "The Bookshelf - <em>Shot/Countershot</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014106", "title": "The Bookshelf - <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014107", "title": "The Bookshelf - <em>Mae West</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014108", "title": "The Bookshelf - <em>Anita Loos</em>.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_014109", "title": "The Bookshelf - <em>The Complete Films of Ingrid Bergman</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014110", "title": "The Bookshelf - <em>Barbra: The Second Decade</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014111", "title": "The Bookshelf - <em>Barbra: An Actress Who Sings</em>.", "pages": "p. 22 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014107", "title": "The Bookshelf - <em>Mae West</em>."}
-next: {"id": "upfiperiod_014109", "title": "The Bookshelf - <em>The Complete Films of Ingrid Bergman</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Anita Loos</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 22.", "mla": "George, George L.. “The Bookshelf - <em>Anita Loos</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 22.", "apa": "George, G. L. (1989, Sept). The Bookshelf - Anita Loos. <em>American Cinematographer</em>, <em>70</em>(9), 22."}
+nearby: [{"id": "upfiperiod_014105", "title": "The Bookshelf. <em>Shot/Countershot</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014106", "title": "The Bookshelf. <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014107", "title": "The Bookshelf. <em>Mae West</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014108", "title": "The Bookshelf. <em>Anita Loos</em>.", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_014109", "title": "The Bookshelf. <em>The Complete Films of Ingrid Bergman</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014110", "title": "The Bookshelf. <em>Barbra: The Second Decade</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014111", "title": "The Bookshelf. <em>Barbra: An Actress Who Sings</em>.", "pages": "p. 22 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014107", "title": "The Bookshelf. <em>Mae West</em>."}
+next: {"id": "upfiperiod_014109", "title": "The Bookshelf. <em>The Complete Films of Ingrid Bergman</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Anita Loos</em>,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 22.", "mla": "George, George L.. “The Bookshelf. <em>Anita Loos</em>.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, p. 22.", "apa": "George, G. L. (1989, Sept). The Bookshelf. Anita Loos. <em>American Cinematographer</em>, <em>70</em>(9), 22."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

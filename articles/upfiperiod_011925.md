@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Ramsey's Rambles - Valhalla rising."
-title_html: "Ramsey's Rambles - Valhalla rising."
+title: "Ramsey's Rambles. Valhalla rising."
+title_html: "Ramsey's Rambles. Valhalla rising."
 permalink: "/articles/upfiperiod_011925.html"
 objectid: "upfiperiod_011925"
 article_identifier: "UPFI-TCC-PER-00168.011"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 11
 issue_total: 31
-nearby: [{"id": "upfiperiod_011922", "title": "Dog bytes - Shame, shame, everybody knows your name.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011923", "title": "Dog bytes - Terminal island.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011924", "title": "Dog bytes - A town called panic.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011925", "title": "Ramsey's Rambles - Valhalla rising.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}, {"id": "upfiperiod_011927", "title": "The mimsy farmer experience.", "pages": "pp. 20-43 (24 p)", "here": false}, {"id": "upfiperiod_011928", "title": "DVD spotlight - Columbia pictures film noir classics I.", "pages": "pp. 44-53 (10 p)", "here": false}]
-prev: {"id": "upfiperiod_011924", "title": "Dog bytes - A town called panic."}
+nearby: [{"id": "upfiperiod_011922", "title": "Dog bytes. Shame, shame, everybody knows your name.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011923", "title": "Dog bytes. Terminal island.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011924", "title": "Dog bytes. A town called panic.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011925", "title": "Ramsey's Rambles. Valhalla rising.", "pages": "pp. 12-13 (2 p)", "here": true}, {"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}, {"id": "upfiperiod_011927", "title": "The mimsy farmer experience.", "pages": "pp. 20-43 (24 p)", "here": false}, {"id": "upfiperiod_011928", "title": "DVD spotlight. Columbia pictures film noir classics I.", "pages": "pp. 44-53 (10 p)", "here": false}]
+prev: {"id": "upfiperiod_011924", "title": "Dog bytes. A town called panic."}
 next: {"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death."}
-citations: {"chicago": "Ramsey Campbell, “Ramsey's Rambles - Valhalla rising,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 12–13.", "mla": "Campbell, Ramsey. “Ramsey's Rambles - Valhalla rising.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 12–13.", "apa": "Campbell, R. (2011, Mar-Apr). Ramsey's Rambles - Valhalla rising. <em>Video Watchdog</em>, <em>1</em>(161), 12–13."}
+citations: {"chicago": "Ramsey Campbell, “Ramsey's Rambles. Valhalla rising,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 12–13.", "mla": "Campbell, Ramsey. “Ramsey's Rambles. Valhalla rising.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, pp. 12–13.", "apa": "Campbell, R. (2011, Mar-Apr). Ramsey's Rambles. Valhalla rising. <em>Video Watchdog</em>, <em>1</em>(161), 12–13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Film comment's trivial top 20."
-title_html: "Opening shots - Film comment's trivial top 20."
+title: "Opening shots. Film comment's trivial top 20."
+title_html: "Opening shots. Film comment's trivial top 20."
 permalink: "/articles/upfiperiod_010154.html"
 objectid: "upfiperiod_010154"
 article_identifier: "UPFI-TCC-PER-00152.013"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 13
 issue_total: 146
-nearby: [{"id": "upfiperiod_010151", "title": "Opening shots - Northern promises.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010152", "title": "Opening shots - Site specifics - Music of the spheres.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010153", "title": "Opening shots - The last 10 films I've seen: Michael Apted.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010154", "title": "Opening shots - Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010155", "title": "Opening shots - Running on empty - no ideas? no problem.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010156", "title": "Olaf's world - United we stand: notes on lists, polls, and the trouble with  masterpieces.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_010157", "title": "Encore - Writer of the purple sage: unearthing hearts of the west, another new Hollywood treasure.", "pages": "pp. 14-15 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_010153", "title": "Opening shots - The last 10 films I've seen: Michael Apted."}
-next: {"id": "upfiperiod_010155", "title": "Opening shots - Running on empty - no ideas? no problem."}
-citations: {"chicago": "“Opening shots - Film comment's trivial top 20,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 11.", "mla": "“Opening shots - Film comment's trivial top 20.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 11.", "apa": "(2013, Jan-Feb). Opening shots - Film comment's trivial top 20. <em>Film Comment</em>, <em>49</em>(1), 11."}
+nearby: [{"id": "upfiperiod_010151", "title": "Opening shots. Northern promises.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010152", "title": "Opening shots. Site specifics - Music of the spheres.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010153", "title": "Opening shots. The last 10 films I've seen: Michael Apted.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010154", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010155", "title": "Opening shots. Running on empty - no ideas? no problem.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010156", "title": "Olaf's world. United we stand: notes on lists, polls, and the trouble with  masterpieces.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_010157", "title": "Encore. Writer of the purple sage: unearthing hearts of the west, another new Hollywood treasure.", "pages": "pp. 14-15 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_010153", "title": "Opening shots. The last 10 films I've seen: Michael Apted."}
+next: {"id": "upfiperiod_010155", "title": "Opening shots. Running on empty - no ideas? no problem."}
+citations: {"chicago": "“Opening shots. Film comment's trivial top 20,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 11.", "mla": "“Opening shots. Film comment's trivial top 20.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 11.", "apa": "(2013, Jan-Feb). Opening shots. Film comment's trivial top 20. <em>Film Comment</em>, <em>49</em>(1), 11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

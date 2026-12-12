@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Woman Scorned."
-title_html: "Video - <em>A Woman Scorned</em>."
+title: "Video. A Woman Scorned."
+title_html: "Video. <em>A Woman Scorned</em>."
 permalink: "/articles/upfiperiod_003235.html"
 objectid: "upfiperiod_003235"
 article_identifier: "UPFI-TCC-PER-00078.085"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 85
 issue_total: 145
-nearby: [{"id": "upfiperiod_003232", "title": "Video - <em>Summer Vacation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003233", "title": "Video - <em>White Lies</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003234", "title": "Video - <em>Wildflower</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003235", "title": "Video - <em>A Woman Scorned</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003236", "title": "Video - <em>The Abyss</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003237", "title": "Video - <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003238", "title": "Video - <em>Air America</em>.", "pages": "p. 67 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003234", "title": "Video - <em>Wildflower</em>."}
-next: {"id": "upfiperiod_003236", "title": "Video - <em>The Abyss</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>A Woman Scorned</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video - <em>A Woman Scorned</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video - A Woman Scorned. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
+nearby: [{"id": "upfiperiod_003232", "title": "Video. <em>Summer Vacation</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003233", "title": "Video. <em>White Lies</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003234", "title": "Video. <em>Wildflower</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003235", "title": "Video. <em>A Woman Scorned</em>.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_003236", "title": "Video. <em>The Abyss</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003237", "title": "Video. <em>The Adventure of Milo and Otis (Koneko Monogatari)</em>.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_003238", "title": "Video. <em>Air America</em>.", "pages": "p. 67 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003234", "title": "Video. <em>Wildflower</em>."}
+next: {"id": "upfiperiod_003236", "title": "Video. <em>The Abyss</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>A Woman Scorned</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 67.", "mla": "Kermode, Mark. “Video. <em>A Woman Scorned</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 67.", "apa": "Kermode, M. (1992, Sept). Video. A Woman Scorned. <em>Sight and Sound</em>, <em>2</em>(5), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

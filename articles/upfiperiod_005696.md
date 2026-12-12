@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - Free Willy 2."
-title_html: "Review - Free Willy 2."
+title: "Review. Free Willy 2."
+title_html: "Review. Free Willy 2."
 permalink: "/articles/upfiperiod_005696.html"
 objectid: "upfiperiod_005696"
 article_identifier: "UPFI-TCC-PER-00099.026"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 26
 issue_total: 109
-nearby: [{"id": "upfiperiod_005693", "title": "Review - The City of Lost Children.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_005694", "title": "Review - Dolores Claiborne.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_005695", "title": "Review - Fall Time.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_005696", "title": "Review - Free Willy 2.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_005697", "title": "Review - Hold Me Thrill Me Kiss Me.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_005698", "title": "Review - Jason's Lyric.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_005699", "title": "Review - Jeanna la Pucelle (Joan of Arc).", "pages": "pp. 54-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005695", "title": "Review - Fall Time."}
-next: {"id": "upfiperiod_005697", "title": "Review - Hold Me Thrill Me Kiss Me."}
-citations: {"chicago": "Verina Glaessner, “Review - Free Willy 2,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 51–52.", "mla": "Glaessner, Verina. “Review - Free Willy 2.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, pp. 51–52.", "apa": "Glaessner, V. (1995, Sept). Review - Free Willy 2. <em>Sight and Sound</em>, <em>5</em>(9), 51–52."}
+nearby: [{"id": "upfiperiod_005693", "title": "Review. The City of Lost Children.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_005694", "title": "Review. Dolores Claiborne.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_005695", "title": "Review. Fall Time.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_005696", "title": "Review. Free Willy 2.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_005697", "title": "Review. Hold Me Thrill Me Kiss Me.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_005698", "title": "Review. Jason's Lyric.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_005699", "title": "Review. Jeanna la Pucelle (Joan of Arc).", "pages": "pp. 54-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005695", "title": "Review. Fall Time."}
+next: {"id": "upfiperiod_005697", "title": "Review. Hold Me Thrill Me Kiss Me."}
+citations: {"chicago": "Verina Glaessner, “Review. Free Willy 2,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 51–52.", "mla": "Glaessner, Verina. “Review. Free Willy 2.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, pp. 51–52.", "apa": "Glaessner, V. (1995, Sept). Review. Free Willy 2. <em>Sight and Sound</em>, <em>5</em>(9), 51–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

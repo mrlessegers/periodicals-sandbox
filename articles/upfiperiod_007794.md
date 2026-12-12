@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The fastest gun alive."
-title_html: "Video - The fastest gun alive."
+title: "Video. The fastest gun alive."
+title_html: "Video. The fastest gun alive."
 permalink: "/articles/upfiperiod_007794.html"
 objectid: "upfiperiod_007794"
 article_identifier: "UPFI-TCC-PER-00117.110"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 110
 issue_total: 129
-nearby: [{"id": "upfiperiod_007791", "title": "Video - Ashes and diamonds/Popiol I diament.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007792", "title": "Video - The birdman of Alcatraz.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007793", "title": "Video - Drifiting clouds/ kauas pilvet karkaavat/ au loin s'en vont les nuages.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007794", "title": "Video - The fastest gun alive.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007795", "title": "Video - Fled.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007796", "title": "Video - A generation (pokolenie).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007797", "title": "Video - Goodbye, Mr. Chips.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007793", "title": "Video - Drifiting clouds/ kauas pilvet karkaavat/ au loin s'en vont les nuages."}
-next: {"id": "upfiperiod_007795", "title": "Video - Fled."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The fastest gun alive,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The fastest gun alive.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - The fastest gun alive. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
+nearby: [{"id": "upfiperiod_007791", "title": "Video. Ashes and diamonds/Popiol I diament.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007792", "title": "Video. The birdman of Alcatraz.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007793", "title": "Video. Drifiting clouds/ kauas pilvet karkaavat/ au loin s'en vont les nuages.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007794", "title": "Video. The fastest gun alive.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007795", "title": "Video. Fled.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007796", "title": "Video. A generation (pokolenie).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007797", "title": "Video. Goodbye, Mr. Chips.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007793", "title": "Video. Drifiting clouds/ kauas pilvet karkaavat/ au loin s'en vont les nuages."}
+next: {"id": "upfiperiod_007795", "title": "Video. Fled."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The fastest gun alive,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The fastest gun alive.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. The fastest gun alive. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Missent youth."
-title_html: "Opening shots - Missent youth."
+title: "Opening shots. Missent youth."
+title_html: "Opening shots. Missent youth."
 permalink: "/articles/upfiperiod_010147.html"
 objectid: "upfiperiod_010147"
 article_identifier: "UPFI-TCC-PER-00152.006"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 6
 issue_total: 146
-nearby: [{"id": "upfiperiod_010144", "title": "Opening shots - Setting scores.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010145", "title": "Opening shots - Short ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010146", "title": "Opening shots - Hot property - Station to station.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010147", "title": "Opening shots - Missent youth.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010148", "title": "Opening shots - You are there.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010149", "title": "Opening shots - Alex Cox's 10,000 ways to die - Police story.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010150", "title": "Opening shots - The last 10 films I've seen: Laura Dern.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010146", "title": "Opening shots - Hot property - Station to station."}
-next: {"id": "upfiperiod_010148", "title": "Opening shots - You are there."}
-citations: {"chicago": "“Opening shots - Missent youth,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 8.", "mla": "“Opening shots - Missent youth.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 8.", "apa": "(2013, Jan-Feb). Opening shots - Missent youth. <em>Film Comment</em>, <em>49</em>(1), 8."}
+nearby: [{"id": "upfiperiod_010144", "title": "Opening shots. Setting scores.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010145", "title": "Opening shots. Short ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010146", "title": "Opening shots. Hot property - Station to station.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010147", "title": "Opening shots. Missent youth.", "pages": "p. 8 (1 p)", "here": true}, {"id": "upfiperiod_010148", "title": "Opening shots. You are there.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010149", "title": "Opening shots. Alex Cox's 10,000 ways to die - Police story.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010150", "title": "Opening shots. The last 10 films I've seen: Laura Dern.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010146", "title": "Opening shots. Hot property - Station to station."}
+next: {"id": "upfiperiod_010148", "title": "Opening shots. You are there."}
+citations: {"chicago": "“Opening shots. Missent youth,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 8.", "mla": "“Opening shots. Missent youth.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 8.", "apa": "(2013, Jan-Feb). Opening shots. Missent youth. <em>Film Comment</em>, <em>49</em>(1), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

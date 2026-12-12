@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north."
-title_html: "Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north."
+title: "Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north."
+title_html: "Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north."
 permalink: "/articles/upfiperiod_008546.html"
 objectid: "upfiperiod_008546"
 article_identifier: "UPFI-TCC-PER-00124.108"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 108
 issue_total: 109
-nearby: [{"id": "upfiperiod_008543", "title": "Reviews - Whisky.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008544", "title": "Reviews - Wolf creek.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008545", "title": "Reviews - Yes.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008546", "title": "Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north.", "pages": "p. 94 (1 p)", "here": true}, {"id": "upfiperiod_008547", "title": "Reivews - Altman on Altman.", "pages": "p. 94 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008545", "title": "Reviews - Yes."}
+nearby: [{"id": "upfiperiod_008543", "title": "Reviews. Whisky.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008544", "title": "Reviews. Wolf creek.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008545", "title": "Reviews. Yes.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_008546", "title": "Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north.", "pages": "p. 94 (1 p)", "here": true}, {"id": "upfiperiod_008547", "title": "Reivews - Altman on Altman.", "pages": "p. 94 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008545", "title": "Reviews. Yes."}
 next: {"id": "upfiperiod_008547", "title": "Reivews - Altman on Altman."}
-citations: {"chicago": "Mark Sinker, “Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 94.", "mla": "Sinker, Mark. “Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 94.", "apa": "Sinker, M. (2005, Mar). Reviews - Buffy the vampire slayer; doctor Who; the office; our friends in the north. <em>Sight and Sound</em>, <em>16</em>(3), 94."}
+citations: {"chicago": "Mark Sinker, “Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 94.", "mla": "Sinker, Mark. “Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 94.", "apa": "Sinker, M. (2005, Mar). Reviews. Buffy the vampire slayer; doctor Who; the office; our friends in the north. <em>Sight and Sound</em>, <em>16</em>(3), 94."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

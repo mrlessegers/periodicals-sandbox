@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Even Horizon."
-title_html: "Editorial - Even Horizon."
+title: "Editorial. Even Horizon."
+title_html: "Editorial. Even Horizon."
 permalink: "/articles/upfiperiod_008439.html"
 objectid: "upfiperiod_008439"
 article_identifier: "UPFI-TCC-PER-00124.001"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 1
 issue_total: 109
-nearby: [{"id": "upfiperiod_008439", "title": "Editorial - Even Horizon.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008440", "title": "Rushes - The Renault French film festival.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008441", "title": "Rushes - The London Australian film festival.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008442", "title": "Rushes - !Viva! 12th Spanish and Latin American film festival.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008439", "title": "Editorial. Even Horizon.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_008440", "title": "Rushes. The Renault French film festival.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_008441", "title": "Rushes. The London Australian film festival.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_008442", "title": "Rushes. !Viva! 12th Spanish and Latin American film festival.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_008440", "title": "Rushes - The Renault French film festival."}
-citations: {"chicago": "Nick James, “Editorial - Even Horizon,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 3.", "mla": "James, Nick. “Editorial - Even Horizon.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 3.", "apa": "James, N. (2005, Mar). Editorial - Even Horizon. <em>Sight and Sound</em>, <em>16</em>(3), 3."}
+next: {"id": "upfiperiod_008440", "title": "Rushes. The Renault French film festival."}
+citations: {"chicago": "Nick James, “Editorial. Even Horizon,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 3.", "mla": "James, Nick. “Editorial. Even Horizon.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 3.", "apa": "James, N. (2005, Mar). Editorial. Even Horizon. <em>Sight and Sound</em>, <em>16</em>(3), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

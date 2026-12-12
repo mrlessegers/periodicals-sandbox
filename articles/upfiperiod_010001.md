@@ -26,9 +26,9 @@ issue_year: "2012"
 link_external: ""
 position: 1
 issue_total: 69
-nearby: [{"id": "upfiperiod_010001", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010002", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010003", "title": "Opening shots - Fixed bayonet.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010004", "title": "Opening shots - Cri de coeur.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010001", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010002", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010003", "title": "Opening shots. Fixed bayonet.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010004", "title": "Opening shots. Cri de coeur.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_010002", "title": "Opening shots - Must-see movies."}
+next: {"id": "upfiperiod_010002", "title": "Opening shots. Must-see movies."}
 citations: {"chicago": "David Kehr, “Editorial,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 4.", "mla": "Kehr, David. “Editorial.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 4.", "apa": "Kehr, D. (2012, May-June). Editorial. <em>Film Comment</em>, <em>47</em>(3), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

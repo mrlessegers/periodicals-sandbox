@@ -26,8 +26,8 @@ issue_year: "2004"
 link_external: ""
 position: 3
 issue_total: 57
-nearby: [{"id": "upfiperiod_009453", "title": "Editor's letter - 11/2.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009454", "title": "Opening shots - it's Valhalla Time.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009455", "title": "Opening shots -  Homme Fatale.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009456", "title": "Opening shots -  Bad Sex.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009457", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009458", "title": "Opening shots -  24-Hour Party Person.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009454", "title": "Opening shots - it's Valhalla Time."}
+nearby: [{"id": "upfiperiod_009453", "title": "Editor's letter. 11/2.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_009454", "title": "Opening shots. it's Valhalla Time.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009455", "title": "Opening shots -  Homme Fatale.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_009456", "title": "Opening shots -  Bad Sex.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009457", "title": "Chatterbox. ", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009458", "title": "Opening shots -  24-Hour Party Person.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009454", "title": "Opening shots. it's Valhalla Time."}
 next: {"id": "upfiperiod_009456", "title": "Opening shots -  Bad Sex."}
 citations: {"chicago": "“Opening shots -  Homme Fatale,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 6.", "mla": "“Opening shots -  Homme Fatale.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 6.", "apa": "(2004, July-Aug). Opening shots -  Homme Fatale. <em>Film Comment</em>, <em>40</em>(4), 6."}
 location: "Teddy Co Periodical Collection Section"

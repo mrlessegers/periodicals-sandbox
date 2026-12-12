@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Heavenly Creatures."
-title_html: "Reviews - Heavenly Creatures."
+title: "Reviews. Heavenly Creatures."
+title_html: "Reviews. Heavenly Creatures."
 permalink: "/articles/upfiperiod_005249.html"
 objectid: "upfiperiod_005249"
 article_identifier: "UPFI-TCC-PER-00095.023"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 23
 issue_total: 89
-nearby: [{"id": "upfiperiod_005246", "title": "Reviews - Clean, Shaven.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005247", "title": "Reviews - Dallas Doll.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005248", "title": "Reviews - George Balanchine's The Nutcracker.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005249", "title": "Reviews - Heavenly Creatures.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_005250", "title": "Reviews - Interview with the Vampire: The Vampire Chronicles.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_005251", "title": "Reviews - Leon.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005252", "title": "Reviews - Only You.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005248", "title": "Reviews - George Balanchine's The Nutcracker."}
-next: {"id": "upfiperiod_005250", "title": "Reviews - Interview with the Vampire: The Vampire Chronicles."}
-citations: {"chicago": "Stella Bruzzi, “Reviews - Heavenly Creatures,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 45–46.", "mla": "Bruzzi, Stella. “Reviews - Heavenly Creatures.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, pp. 45–46.", "apa": "Bruzzi, S. (1995, Feb). Reviews - Heavenly Creatures. <em>Sight and Sound</em>, <em>5</em>(2), 45–46."}
+nearby: [{"id": "upfiperiod_005246", "title": "Reviews. Clean, Shaven.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005247", "title": "Reviews. Dallas Doll.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005248", "title": "Reviews. George Balanchine's The Nutcracker.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005249", "title": "Reviews. Heavenly Creatures.", "pages": "pp. 45-46 (2 p)", "here": true}, {"id": "upfiperiod_005250", "title": "Reviews. Interview with the Vampire: The Vampire Chronicles.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_005251", "title": "Reviews. Leon.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_005252", "title": "Reviews. Only You.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005248", "title": "Reviews. George Balanchine's The Nutcracker."}
+next: {"id": "upfiperiod_005250", "title": "Reviews. Interview with the Vampire: The Vampire Chronicles."}
+citations: {"chicago": "Stella Bruzzi, “Reviews. Heavenly Creatures,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 45–46.", "mla": "Bruzzi, Stella. “Reviews. Heavenly Creatures.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, pp. 45–46.", "apa": "Bruzzi, S. (1995, Feb). Reviews. Heavenly Creatures. <em>Sight and Sound</em>, <em>5</em>(2), 45–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hollywood Gothic - Terminator 2 3-D."
-title_html: "Hollywood Gothic - Terminator 2 3-D."
+title: "Hollywood Gothic. Terminator 2 3-D."
+title_html: "Hollywood Gothic. Terminator 2 3-D."
 permalink: "/articles/upfiperiod_001433.html"
 objectid: "upfiperiod_001433"
 article_identifier: "UPFI-TCC-PER-00032.003"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 3
 issue_total: 43
-nearby: [{"id": "upfiperiod_001431", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001432", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001433", "title": "Hollywood Gothic - Terminator 2 3-D.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001434", "title": "Obituaries - Hurd Hatfield.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001435", "title": "Obituaries - David Manners.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001436", "title": "Stuart Little.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001431", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_001432", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001433", "title": "Hollywood Gothic. Terminator 2 3-D.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001434", "title": "Obituaries. Hurd Hatfield.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001435", "title": "Obituaries. David Manners.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001436", "title": "Stuart Little.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001432", "title": "Release Schedule."}
-next: {"id": "upfiperiod_001434", "title": "Obituaries - Hurd Hatfield."}
-citations: {"chicago": "Frank Barron, “Hollywood Gothic - Terminator 2 3-D,” <em>Cinefantastique</em> 31, no. 4 (Apr 1999): 5.", "mla": "Barron, Frank. “Hollywood Gothic - Terminator 2 3-D.” <em>Cinefantastique</em>, vol. 31, no. 4, Apr 1999, p. 5.", "apa": "Barron, F. (1999, Apr). Hollywood Gothic - Terminator 2 3-D. <em>Cinefantastique</em>, <em>31</em>(4), 5."}
+next: {"id": "upfiperiod_001434", "title": "Obituaries. Hurd Hatfield."}
+citations: {"chicago": "Frank Barron, “Hollywood Gothic. Terminator 2 3-D,” <em>Cinefantastique</em> 31, no. 4 (Apr 1999): 5.", "mla": "Barron, Frank. “Hollywood Gothic. Terminator 2 3-D.” <em>Cinefantastique</em>, vol. 31, no. 4, Apr 1999, p. 5.", "apa": "Barron, F. (1999, Apr). Hollywood Gothic. Terminator 2 3-D. <em>Cinefantastique</em>, <em>31</em>(4), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

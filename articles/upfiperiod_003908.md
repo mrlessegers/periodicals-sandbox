@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bitter Moon (Lunes de fiel)."
-title_html: "Video - <em>Bitter Moon (Lunes de fiel)</em>."
+title: "Video. Bitter Moon (Lunes de fiel)."
+title_html: "Video. <em>Bitter Moon (Lunes de fiel)</em>."
 permalink: "/articles/upfiperiod_003908.html"
 objectid: "upfiperiod_003908"
 article_identifier: "UPFI-TCC-PER-00083.074"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 74
 issue_total: 143
-nearby: [{"id": "upfiperiod_003905", "title": "Video - <em>Running Cool</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003906", "title": "Video - <em>School Ties</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003907", "title": "Video - <em>Witchboard: The Return</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003908", "title": "Video - <em>Bitter Moon (Lunes de fiel)</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003909", "title": "Video - <em>Bob Roberts</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003910", "title": "Video - <em>City of Joy</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003911", "title": "Video - <em>Come on, George!</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003907", "title": "Video - <em>Witchboard: The Return</em>."}
-next: {"id": "upfiperiod_003909", "title": "Video - <em>Bob Roberts</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Bitter Moon (Lunes de fiel)</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Dean, Peter. “Video - <em>Bitter Moon (Lunes de fiel)</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Dean, P. (1993, Dec). Video - Bitter Moon (Lunes de fiel). <em>Sight and Sound</em>, <em>3</em>(12), 60."}
+nearby: [{"id": "upfiperiod_003905", "title": "Video. <em>Running Cool</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003906", "title": "Video. <em>School Ties</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003907", "title": "Video. <em>Witchboard: The Return</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003908", "title": "Video. <em>Bitter Moon (Lunes de fiel)</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003909", "title": "Video. <em>Bob Roberts</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003910", "title": "Video. <em>City of Joy</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003911", "title": "Video. <em>Come on, George!</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003907", "title": "Video. <em>Witchboard: The Return</em>."}
+next: {"id": "upfiperiod_003909", "title": "Video. <em>Bob Roberts</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Bitter Moon (Lunes de fiel)</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Dean, Peter. “Video. <em>Bitter Moon (Lunes de fiel)</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Dean, P. (1993, Dec). Video. Bitter Moon (Lunes de fiel). <em>Sight and Sound</em>, <em>3</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

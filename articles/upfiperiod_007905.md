@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Deep crimson/ profundo carmesi."
-title_html: "Video - Deep crimson/ profundo carmesi."
+title: "Video. Deep crimson/ profundo carmesi."
+title_html: "Video. Deep crimson/ profundo carmesi."
 permalink: "/articles/upfiperiod_007905.html"
 objectid: "upfiperiod_007905"
 article_identifier: "UPFI-TCC-PER-00118.091"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 91
 issue_total: 119
-nearby: [{"id": "upfiperiod_007902", "title": "Video - Beautiful girls.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007903", "title": "Video - Bio-dome.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007904", "title": "Video - Daylight.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007905", "title": "Video - Deep crimson/ profundo carmesi.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007906", "title": "Video - The evening star.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007907", "title": "Video - The first wives club.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007908", "title": "Video - Flirting with disaster.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007904", "title": "Video - Daylight."}
-next: {"id": "upfiperiod_007906", "title": "Video - The evening star."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Deep crimson/ profundo carmesi,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Deep crimson/ profundo carmesi.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Deep crimson/ profundo carmesi. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
+nearby: [{"id": "upfiperiod_007902", "title": "Video. Beautiful girls.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007903", "title": "Video. Bio-dome.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007904", "title": "Video. Daylight.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007905", "title": "Video. Deep crimson/ profundo carmesi.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007906", "title": "Video. The evening star.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007907", "title": "Video. The first wives club.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007908", "title": "Video. Flirting with disaster.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007904", "title": "Video. Daylight."}
+next: {"id": "upfiperiod_007906", "title": "Video. The evening star."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Deep crimson/ profundo carmesi,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Deep crimson/ profundo carmesi.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Deep crimson/ profundo carmesi. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

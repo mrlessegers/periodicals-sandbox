@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Snapper."
-title_html: "Video - <em>The Snapper</em>."
+title: "Video. The Snapper."
+title_html: "Video. <em>The Snapper</em>."
 permalink: "/articles/upfiperiod_005011.html"
 objectid: "upfiperiod_005011"
 article_identifier: "UPFI-TCC-PER-00092.102"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 102
 issue_total: 112
-nearby: [{"id": "upfiperiod_005008", "title": "Video - <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005009", "title": "Video - <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005010", "title": "Video - <em>Siegfried</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005011", "title": "Video - <em>The Snapper</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005012", "title": "Video - <em>Some Came Running</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005013", "title": "Video - <em>Speedy</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005014", "title": "Video - <em>State of Siege (Etat de siege)</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005010", "title": "Video - <em>Siegfried</em>."}
-next: {"id": "upfiperiod_005012", "title": "Video - <em>Some Came Running</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Snapper</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Snapper</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - The Snapper. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
+nearby: [{"id": "upfiperiod_005008", "title": "Video. <em>Raising Cain</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005009", "title": "Video. <em>The Scent of Green Papay (L'Odeur de la papaye verte/Mui Du Du Xanh)</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005010", "title": "Video. <em>Siegfried</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005011", "title": "Video. <em>The Snapper</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005012", "title": "Video. <em>Some Came Running</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005013", "title": "Video. <em>Speedy</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005014", "title": "Video. <em>State of Siege (Etat de siege)</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005010", "title": "Video. <em>Siegfried</em>."}
+next: {"id": "upfiperiod_005012", "title": "Video. <em>Some Came Running</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Snapper</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Snapper</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. The Snapper. <em>Sight and Sound</em>, <em>4</em>(10), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

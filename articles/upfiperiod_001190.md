@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema - The Gore Score."
-title_html: "Cinema - The Gore Score."
+title: "Cinema. The Gore Score."
+title_html: "Cinema. The Gore Score."
 permalink: "/articles/upfiperiod_001190.html"
 objectid: "upfiperiod_001190"
 article_identifier: "UPFI-TCC-PER-00027.030"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 30
 issue_total: 40
-nearby: [{"id": "upfiperiod_001187", "title": "Bug Wrangler.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001188", "title": "<em>Sphere</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_001189", "title": "<em>Cube</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_001190", "title": "Cinema - The Gore Score.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_001191", "title": "Reissues, Revivals, and Restorations: \"Kiss Me, Deadly\"", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001192", "title": "<em>Senseless</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001193", "title": "Borderland - The Blues Brothers vs. The Spice Girls.", "pages": "p. 53 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001187", "title": "Bug Wrangler.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001188", "title": "<em>Sphere</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_001189", "title": "<em>Cube</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_001190", "title": "Cinema. The Gore Score.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_001191", "title": "Reissues, Revivals, and Restorations: \"Kiss Me, Deadly\"", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001192", "title": "<em>Senseless</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001193", "title": "Borderland - The Blues Brothers vs. The Spice Girls.", "pages": "p. 53 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001189", "title": "<em>Cube</em>."}
 next: {"id": "upfiperiod_001191", "title": "Reissues, Revivals, and Restorations: \"Kiss Me, Deadly\""}
-citations: {"chicago": "Steve Biodrowski, “Cinema - The Gore Score,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 51.", "mla": "Biodrowski, Steve. “Cinema - The Gore Score.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 51.", "apa": "Biodrowski, S. (1998, June). Cinema - The Gore Score. <em>Cinefantastique</em>, <em>30</em>(2), 51."}
+citations: {"chicago": "Steve Biodrowski, “Cinema. The Gore Score,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 51.", "mla": "Biodrowski, Steve. “Cinema. The Gore Score.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 51.", "apa": "Biodrowski, S. (1998, June). Cinema. The Gore Score. <em>Cinefantastique</em>, <em>30</em>(2), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

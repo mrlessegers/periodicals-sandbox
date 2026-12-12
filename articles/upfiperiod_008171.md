@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The last days of disco."
-title_html: "Reviews - The last days of disco."
+title: "Reviews. The last days of disco."
+title_html: "Reviews. The last days of disco."
 permalink: "/articles/upfiperiod_008171.html"
 objectid: "upfiperiod_008171"
 article_identifier: "UPFI-TCC-PER-00121.033"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 33
 issue_total: 105
-nearby: [{"id": "upfiperiod_008168", "title": "Reviews - Hands/ ladoni.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008169", "title": "Reviews - The horse whisperer.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008170", "title": "Reviews - The land girls.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008171", "title": "Reviews - The last days of disco.", "pages": "pp. 44-46 (2 p)", "here": true}, {"id": "upfiperiod_008172", "title": "Reviews - Lethal weapon 4.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_008173", "title": "Reviews - Lock, stock, and two smoking barrels.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_008174", "title": "Reviews - Love is the devil study for a portrait of Francis Bacon/ai no akuma.", "pages": "pp. 47-48 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008170", "title": "Reviews - The land girls."}
-next: {"id": "upfiperiod_008172", "title": "Reviews - Lethal weapon 4."}
-citations: {"chicago": "Rob White, “Reviews - The last days of disco,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 44–46.", "mla": "White, Rob. “Reviews - The last days of disco.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, pp. 44–46.", "apa": "White, R. (1998, Sept). Reviews - The last days of disco. <em>Sight and Sound</em>, <em>8</em>(9), 44–46."}
+nearby: [{"id": "upfiperiod_008168", "title": "Reviews. Hands/ ladoni.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008169", "title": "Reviews. The horse whisperer.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_008170", "title": "Reviews. The land girls.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008171", "title": "Reviews. The last days of disco.", "pages": "pp. 44-46 (2 p)", "here": true}, {"id": "upfiperiod_008172", "title": "Reviews. Lethal weapon 4.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_008173", "title": "Reviews. Lock, stock, and two smoking barrels.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_008174", "title": "Reviews. Love is the devil study for a portrait of Francis Bacon/ai no akuma.", "pages": "pp. 47-48 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008170", "title": "Reviews. The land girls."}
+next: {"id": "upfiperiod_008172", "title": "Reviews. Lethal weapon 4."}
+citations: {"chicago": "Rob White, “Reviews. The last days of disco,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 44–46.", "mla": "White, Rob. “Reviews. The last days of disco.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, pp. 44–46.", "apa": "White, R. (1998, Sept). Reviews. The last days of disco. <em>Sight and Sound</em>, <em>8</em>(9), 44–46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - That Man from Rio."
-title_html: "Staff Recommendations - That Man from Rio."
+title: "Staff Recommendations. That Man from Rio."
+title_html: "Staff Recommendations. That Man from Rio."
 permalink: "/articles/upfiperiod_002786.html"
 objectid: "upfiperiod_002786"
 article_identifier: "UPFI-TCC-PER-00071.026"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 26
 issue_total: 38
-nearby: [{"id": "upfiperiod_002783", "title": "Staff Recommendations - Limelight.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002784", "title": "Staff Recommendations - Our Man in Tehran.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002785", "title": "Staff Recommendations - The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations - That Man from Rio.", "pages": "pp. 68 (1 p)", "here": true}, {"id": "upfiperiod_002787", "title": "Book Reviews - A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002788", "title": "Book Reviews - The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002789", "title": "Book Reviews - Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002785", "title": "Staff Recommendations - The River."}
-next: {"id": "upfiperiod_002787", "title": "Book Reviews - A Kim Jong-II Production."}
-citations: {"chicago": "Gary Crowdus, “Staff Recommendations - That Man from Rio,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 68.", "mla": "Crowdus, Gary. “Staff Recommendations - That Man from Rio.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, p. 68.", "apa": "Crowdus, G. (2015, Fall). Staff Recommendations - That Man from Rio. <em>Cineaste</em>, <em>40</em>(4), 68."}
+nearby: [{"id": "upfiperiod_002783", "title": "Staff Recommendations. Limelight.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002784", "title": "Staff Recommendations. Our Man in Tehran.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002785", "title": "Staff Recommendations. The River.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002786", "title": "Staff Recommendations. That Man from Rio.", "pages": "pp. 68 (1 p)", "here": true}, {"id": "upfiperiod_002787", "title": "Book Reviews. A Kim Jong-II Production.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002788", "title": "Book Reviews. The Experience Machine: Stan VanDerBeek's Movie-Drome / Cinema Beyond Territory: Inflight Entertainment and Atmospheres of Globalisation.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002789", "title": "Book Reviews. Andre Bazin's New Media.", "pages": "pp. 72-73 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002785", "title": "Staff Recommendations. The River."}
+next: {"id": "upfiperiod_002787", "title": "Book Reviews. A Kim Jong-II Production."}
+citations: {"chicago": "Gary Crowdus, “Staff Recommendations. That Man from Rio,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 68.", "mla": "Crowdus, Gary. “Staff Recommendations. That Man from Rio.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, p. 68.", "apa": "Crowdus, G. (2015, Fall). Staff Recommendations. That Man from Rio. <em>Cineaste</em>, <em>40</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

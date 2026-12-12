@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Waterland."
-title_html: "Reviews - <em>Waterland</em>."
+title: "Reviews. Waterland."
+title_html: "Reviews. <em>Waterland</em>."
 permalink: "/articles/upfiperiod_003196.html"
 objectid: "upfiperiod_003196"
 article_identifier: "UPFI-TCC-PER-00078.046"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 46
 issue_total: 145
-nearby: [{"id": "upfiperiod_003193", "title": "Reviews - <em>Stone Cold</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003194", "title": "Reviews - <em>Swoon</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_003195", "title": "Reviews - <em>Universal Soldier</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003196", "title": "Reviews - <em>Waterland</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_003197", "title": "Reviews - <em>White Sands</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003198", "title": "Reviews - <em>Without You I'm Nothing</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003199", "title": "Reviews - <em>The Death of Stalinism in Bohemia</em>.", "pages": "p. 64 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003195", "title": "Reviews - <em>Universal Soldier</em>."}
-next: {"id": "upfiperiod_003197", "title": "Reviews - <em>White Sands</em>."}
-citations: {"chicago": "Richard Combs, “Reviews - <em>Waterland</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 60–61.", "mla": "Combs, Richard. “Reviews - <em>Waterland</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 60–61.", "apa": "Combs, R. (1992, Sept). Reviews - Waterland. <em>Sight and Sound</em>, <em>2</em>(5), 60–61."}
+nearby: [{"id": "upfiperiod_003193", "title": "Reviews. <em>Stone Cold</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_003194", "title": "Reviews. <em>Swoon</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_003195", "title": "Reviews. <em>Universal Soldier</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003196", "title": "Reviews. <em>Waterland</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_003197", "title": "Reviews. <em>White Sands</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003198", "title": "Reviews. <em>Without You I'm Nothing</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003199", "title": "Reviews. <em>The Death of Stalinism in Bohemia</em>.", "pages": "p. 64 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003195", "title": "Reviews. <em>Universal Soldier</em>."}
+next: {"id": "upfiperiod_003197", "title": "Reviews. <em>White Sands</em>."}
+citations: {"chicago": "Richard Combs, “Reviews. <em>Waterland</em>,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 60–61.", "mla": "Combs, Richard. “Reviews. <em>Waterland</em>.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, pp. 60–61.", "apa": "Combs, R. (1992, Sept). Reviews. Waterland. <em>Sight and Sound</em>, <em>2</em>(5), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

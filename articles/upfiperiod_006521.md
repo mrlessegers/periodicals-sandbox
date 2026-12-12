@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Women on the Verge of a Nervous Breakdown."
-title_html: "Books - <em>Women on the Verge of a Nervous Breakdown</em>."
+title: "Books. Women on the Verge of a Nervous Breakdown."
+title_html: "Books. <em>Women on the Verge of a Nervous Breakdown</em>."
 permalink: "/articles/upfiperiod_006521.html"
 objectid: "upfiperiod_006521"
 article_identifier: "UPFI-TCC-PER-00106.038"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 38
 issue_total: 144
-nearby: [{"id": "upfiperiod_006518", "title": "Books - <em>Don't Look Now</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006519", "title": "Books - <em>Easy Rider</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006520", "title": "Books - <em>The Terminator</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006521", "title": "Books - <em>Women on the Verge of a Nervous Breakdown</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006522", "title": "Books - <em>Too Much of a Good Thing: Mae West as Cultural Icon</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006523", "title": "Books - <em>Brief Encounter: Lesbians and Gays in British Cinema 1930-1971</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006524", "title": "Books - <em>Burns Falls and Crashes: Interviews with Movie Stunt Performers</em>.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006520", "title": "Books - <em>The Terminator</em>."}
-next: {"id": "upfiperiod_006522", "title": "Books - <em>Too Much of a Good Thing: Mae West as Cultural Icon</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Women on the Verge of a Nervous Breakdown</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 35.", "mla": "Christie, Ian, et al. “Books - <em>Women on the Verge of a Nervous Breakdown</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Women on the Verge of a Nervous Breakdown. <em>Sight and Sound</em>, <em>7</em>(2), 35."}
+nearby: [{"id": "upfiperiod_006518", "title": "Books. <em>Don't Look Now</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006519", "title": "Books. <em>Easy Rider</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006520", "title": "Books. <em>The Terminator</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006521", "title": "Books. <em>Women on the Verge of a Nervous Breakdown</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006522", "title": "Books. <em>Too Much of a Good Thing: Mae West as Cultural Icon</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006523", "title": "Books. <em>Brief Encounter: Lesbians and Gays in British Cinema 1930-1971</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006524", "title": "Books. <em>Burns Falls and Crashes: Interviews with Movie Stunt Performers</em>.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006520", "title": "Books. <em>The Terminator</em>."}
+next: {"id": "upfiperiod_006522", "title": "Books. <em>Too Much of a Good Thing: Mae West as Cultural Icon</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Women on the Verge of a Nervous Breakdown</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 35.", "mla": "Christie, Ian, et al. “Books. <em>Women on the Verge of a Nervous Breakdown</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Women on the Verge of a Nervous Breakdown. <em>Sight and Sound</em>, <em>7</em>(2), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

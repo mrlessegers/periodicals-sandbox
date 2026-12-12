@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Thumbelina."
-title_html: "Reviews - <em>Thumbelina</em>."
+title: "Reviews. Thumbelina."
+title_html: "Reviews. <em>Thumbelina</em>."
 permalink: "/articles/upfiperiod_004719.html"
 objectid: "upfiperiod_004719"
 article_identifier: "UPFI-TCC-PER-00090.035"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 35
 issue_total: 112
-nearby: [{"id": "upfiperiod_004716", "title": "Reviews - <em>3-4x Jugatsu (San tai Yon x Jugatsu) (Boiling Point)</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_004717", "title": "Reviews - <em>The Sandlot Kids</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004718", "title": "Reviews - <em>Sirens</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004719", "title": "Reviews - <em>Thumbelina</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_004720", "title": "Reviews - <em>Snow White and the Seven Dwarfs</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_004721", "title": "Reviews - <em>A Landing on the Sun</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004722", "title": "Reviews - <em>Sin Bin</em>.", "pages": "p. 57 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004718", "title": "Reviews - <em>Sirens</em>."}
-next: {"id": "upfiperiod_004720", "title": "Reviews - <em>Snow White and the Seven Dwarfs</em>."}
-citations: {"chicago": "Andrew Pulver, “Reviews - <em>Thumbelina</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 54–55.", "mla": "Pulver, Andrew. “Reviews - <em>Thumbelina</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 54–55.", "apa": "Pulver, A. (1994, Aug). Reviews - Thumbelina. <em>Sight and Sound</em>, <em>4</em>(8), 54–55."}
+nearby: [{"id": "upfiperiod_004716", "title": "Reviews. <em>3-4x Jugatsu (San tai Yon x Jugatsu) (Boiling Point)</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_004717", "title": "Reviews. <em>The Sandlot Kids</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_004718", "title": "Reviews. <em>Sirens</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_004719", "title": "Reviews. <em>Thumbelina</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_004720", "title": "Reviews. <em>Snow White and the Seven Dwarfs</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_004721", "title": "Reviews. <em>A Landing on the Sun</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004722", "title": "Reviews. <em>Sin Bin</em>.", "pages": "p. 57 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004718", "title": "Reviews. <em>Sirens</em>."}
+next: {"id": "upfiperiod_004720", "title": "Reviews. <em>Snow White and the Seven Dwarfs</em>."}
+citations: {"chicago": "Andrew Pulver, “Reviews. <em>Thumbelina</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 54–55.", "mla": "Pulver, Andrew. “Reviews. <em>Thumbelina</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, pp. 54–55.", "apa": "Pulver, A. (1994, Aug). Reviews. Thumbelina. <em>Sight and Sound</em>, <em>4</em>(8), 54–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

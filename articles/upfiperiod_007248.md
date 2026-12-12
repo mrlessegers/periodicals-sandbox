@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Dakota."
-title_html: "Video - Dakota."
+title: "Video. Dakota."
+title_html: "Video. Dakota."
 permalink: "/articles/upfiperiod_007248.html"
 objectid: "upfiperiod_007248"
 article_identifier: "UPFI-TCC-PER-00112.070"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 70
 issue_total: 90
-nearby: [{"id": "upfiperiod_007245", "title": "Video - Angel baby.", "pages": "", "here": false}, {"id": "upfiperiod_007246", "title": "Video - Bogus bandits/The devil's brother.", "pages": "", "here": false}, {"id": "upfiperiod_007247", "title": "Video - Buffalo Bill and the indians or sitting bull's history lesson.", "pages": "", "here": false}, {"id": "upfiperiod_007248", "title": "Video - Dakota.", "pages": "", "here": true}, {"id": "upfiperiod_007249", "title": "Video - Dead man.", "pages": "", "here": false}, {"id": "upfiperiod_007250", "title": "Video - Down periscope.", "pages": "", "here": false}, {"id": "upfiperiod_007251", "title": "Video - Extase.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007247", "title": "Video - Buffalo Bill and the indians or sitting bull's history lesson."}
-next: {"id": "upfiperiod_007249", "title": "Video - Dead man."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Dakota,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Dakota.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Dakota. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007245", "title": "Video. Angel baby.", "pages": "", "here": false}, {"id": "upfiperiod_007246", "title": "Video. Bogus bandits/The devil's brother.", "pages": "", "here": false}, {"id": "upfiperiod_007247", "title": "Video. Buffalo Bill and the indians or sitting bull's history lesson.", "pages": "", "here": false}, {"id": "upfiperiod_007248", "title": "Video. Dakota.", "pages": "", "here": true}, {"id": "upfiperiod_007249", "title": "Video. Dead man.", "pages": "", "here": false}, {"id": "upfiperiod_007250", "title": "Video. Down periscope.", "pages": "", "here": false}, {"id": "upfiperiod_007251", "title": "Video. Extase.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007247", "title": "Video. Buffalo Bill and the indians or sitting bull's history lesson."}
+next: {"id": "upfiperiod_007249", "title": "Video. Dead man."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Dakota,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Dakota.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Dakota. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

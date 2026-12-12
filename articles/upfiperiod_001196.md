@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Bibliofile - Pinocchio."
-title_html: "Bibliofile - <em>Pinocchio</em>."
+title: "Bibliofile. Pinocchio."
+title_html: "Bibliofile. <em>Pinocchio</em>."
 permalink: "/articles/upfiperiod_001196.html"
 objectid: "upfiperiod_001196"
 article_identifier: "UPFI-TCC-PER-00027.036"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 36
 issue_total: 40
-nearby: [{"id": "upfiperiod_001193", "title": "Borderland - The Blues Brothers vs. The Spice Girls.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_001194", "title": "The Watcher - Quantity Over Quality.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_001195", "title": "Art House - The Bright, The Dark, and the Ugly.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_001196", "title": "Bibliofile - <em>Pinocchio</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_001197", "title": "Soundtrax - Kino's Silent Horrors.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_001198", "title": "Fant-Asia: The Fancy Fighting of Fant-Asia.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_001199", "title": "Laserblast - <em>Monty Python's Life of Brian</em>.", "pages": "pp. 59-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001195", "title": "Art House - The Bright, The Dark, and the Ugly."}
-next: {"id": "upfiperiod_001197", "title": "Soundtrax - Kino's Silent Horrors."}
-citations: {"chicago": "Dan Scapperotti, “Bibliofile - <em>Pinocchio</em>,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 56.", "mla": "Scapperotti, Dan. “Bibliofile - <em>Pinocchio</em>.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 56.", "apa": "Scapperotti, D. (1998, June). Bibliofile - Pinocchio. <em>Cinefantastique</em>, <em>30</em>(2), 56."}
+nearby: [{"id": "upfiperiod_001193", "title": "Borderland - The Blues Brothers vs. The Spice Girls.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_001194", "title": "The Watcher. Quantity Over Quality.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_001195", "title": "Art House. The Bright, The Dark, and the Ugly.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_001196", "title": "Bibliofile. <em>Pinocchio</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_001197", "title": "Soundtrax. Kino's Silent Horrors.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_001198", "title": "Fant-Asia: The Fancy Fighting of Fant-Asia.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_001199", "title": "Laserblast. <em>Monty Python's Life of Brian</em>.", "pages": "pp. 59-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001195", "title": "Art House. The Bright, The Dark, and the Ugly."}
+next: {"id": "upfiperiod_001197", "title": "Soundtrax. Kino's Silent Horrors."}
+citations: {"chicago": "Dan Scapperotti, “Bibliofile. <em>Pinocchio</em>,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 56.", "mla": "Scapperotti, Dan. “Bibliofile. <em>Pinocchio</em>.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 56.", "apa": "Scapperotti, D. (1998, June). Bibliofile. Pinocchio. <em>Cinefantastique</em>, <em>30</em>(2), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

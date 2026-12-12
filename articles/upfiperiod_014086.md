@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Leonard Maltin's TV Movies and Video Guide, 1989."
-title_html: "The Bookshelf - <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>."
+title: "The Bookshelf. Leonard Maltin's TV Movies and Video Guide, 1989."
+title_html: "The Bookshelf. <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>."
 permalink: "/articles/upfiperiod_014086.html"
 objectid: "upfiperiod_014086"
 article_identifier: "UPFI-TCC-PER-00299.019"
@@ -26,10 +26,10 @@ issue_year: "1989"
 link_external: ""
 position: 19
 issue_total: 35
-nearby: [{"id": "upfiperiod_014083", "title": "The Bookshelf - <em>Outrageous Conduct</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014084", "title": "The Bookshelf - <em>Black Frames</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014085", "title": "The Bookshelf - <em>The Willow Sourcebook</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014086", "title": "The Bookshelf - <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_014087", "title": "The Friendly Flavor of Mystic Pizza", "pages": "pp. 30-34 (5 p)", "here": false}, {"id": "upfiperiod_014088", "title": "Silent Movies and the Kodascope Libraries", "pages": "pp. 36-40 (5 p)", "here": false}, {"id": "upfiperiod_014089", "title": "Suitors - Strangers in a Strange Land", "pages": "pp. 42-46 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014085", "title": "The Bookshelf - <em>The Willow Sourcebook</em>."}
+nearby: [{"id": "upfiperiod_014083", "title": "The Bookshelf. <em>Outrageous Conduct</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014084", "title": "The Bookshelf. <em>Black Frames</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014085", "title": "The Bookshelf. <em>The Willow Sourcebook</em>.", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_014086", "title": "The Bookshelf. <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>.", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_014087", "title": "The Friendly Flavor of Mystic Pizza", "pages": "pp. 30-34 (5 p)", "here": false}, {"id": "upfiperiod_014088", "title": "Silent Movies and the Kodascope Libraries", "pages": "pp. 36-40 (5 p)", "here": false}, {"id": "upfiperiod_014089", "title": "Suitors - Strangers in a Strange Land", "pages": "pp. 42-46 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014085", "title": "The Bookshelf. <em>The Willow Sourcebook</em>."}
 next: {"id": "upfiperiod_014087", "title": "The Friendly Flavor of Mystic Pizza"}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 28.", "mla": "George, George L.. “The Bookshelf - <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 28.", "apa": "George, G. L. (1989, Jan). The Bookshelf - Leonard Maltin's TV Movies and Video Guide, 1989. <em>American Cinematographer</em>, <em>70</em>(1), 28."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>,” <em>American Cinematographer</em> 70, no. 1 (Jan 1989): 28.", "mla": "George, George L.. “The Bookshelf. <em>Leonard Maltin's TV Movies and Video Guide, 1989</em>.” <em>American Cinematographer</em>, vol. 70, no. 1, Jan 1989, p. 28.", "apa": "George, G. L. (1989, Jan). The Bookshelf. Leonard Maltin's TV Movies and Video Guide, 1989. <em>American Cinematographer</em>, <em>70</em>(1), 28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

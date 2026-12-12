@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Jack Reacher never go back."
-title_html: "Reviews - Jack Reacher never go back."
+title: "Reviews. Jack Reacher never go back."
+title_html: "Reviews. Jack Reacher never go back."
 permalink: "/articles/upfiperiod_009075.html"
 objectid: "upfiperiod_009075"
 article_identifier: "UPFI-TCC-PER-00130.047"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 47
 issue_total: 89
-nearby: [{"id": "upfiperiod_009072", "title": "Reviews - The innocents.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009073", "title": "Reviews - Into the inferno.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009074", "title": "Reviews - I, Olga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009075", "title": "Reviews - Jack Reacher never go back.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009076", "title": "Reviews - Magnus.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_009077", "title": "Reviews - Miss Peregrine's home for peculiar children.", "pages": "pp. 80-81 (2 p)", "here": false}, {"id": "upfiperiod_009078", "title": "Reviews - M.S. Dhoni the untold story.", "pages": "p. 81 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009074", "title": "Reviews - I, Olga."}
-next: {"id": "upfiperiod_009076", "title": "Reviews - Magnus."}
-citations: {"chicago": "Henry K. Miller, “Reviews - Jack Reacher never go back,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 79.", "mla": "Miller, Henry K.. “Reviews - Jack Reacher never go back.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 79.", "apa": "Miller, H. K. (2016, Dec). Reviews - Jack Reacher never go back. <em>Sight and Sound</em>, <em>26</em>(12), 79."}
+nearby: [{"id": "upfiperiod_009072", "title": "Reviews. The innocents.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009073", "title": "Reviews. Into the inferno.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_009074", "title": "Reviews. I, Olga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009075", "title": "Reviews. Jack Reacher never go back.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009076", "title": "Reviews. Magnus.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_009077", "title": "Reviews. Miss Peregrine's home for peculiar children.", "pages": "pp. 80-81 (2 p)", "here": false}, {"id": "upfiperiod_009078", "title": "Reviews. M.S. Dhoni the untold story.", "pages": "p. 81 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009074", "title": "Reviews. I, Olga."}
+next: {"id": "upfiperiod_009076", "title": "Reviews. Magnus."}
+citations: {"chicago": "Henry K. Miller, “Reviews. Jack Reacher never go back,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 79.", "mla": "Miller, Henry K.. “Reviews. Jack Reacher never go back.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 79.", "apa": "Miller, H. K. (2016, Dec). Reviews. Jack Reacher never go back. <em>Sight and Sound</em>, <em>26</em>(12), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

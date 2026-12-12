@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - White Hunter Black Heart."
-title_html: "Video - <em>White Hunter Black Heart</em>."
+title: "Video. White Hunter Black Heart."
+title_html: "Video. <em>White Hunter Black Heart</em>."
 permalink: "/articles/upfiperiod_003128.html"
 objectid: "upfiperiod_003128"
 article_identifier: "UPFI-TCC-PER-00077.130"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 130
 issue_total: 151
-nearby: [{"id": "upfiperiod_003125", "title": "Video - <em>Uptown Saturday Night</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003126", "title": "Video - <em>Uptopia (aka Atoll K/Robinson Crusoeland)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003127", "title": "Video - <em>When the Whales Came</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003128", "title": "Video - <em>White Hunter Black Heart</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003129", "title": "Video - <em>Diamonds Are Forever</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003130", "title": "Video - <em>Dr. No</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003131", "title": "Video - <em>From Russia with Love</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003127", "title": "Video - <em>When the Whales Came</em>."}
-next: {"id": "upfiperiod_003129", "title": "Video - <em>Diamonds Are Forever</em>."}
-citations: {"chicago": "William Green, “Video - <em>White Hunter Black Heart</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video - <em>White Hunter Black Heart</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video - White Hunter Black Heart. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
+nearby: [{"id": "upfiperiod_003125", "title": "Video. <em>Uptown Saturday Night</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003126", "title": "Video. <em>Uptopia (aka Atoll K/Robinson Crusoeland)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003127", "title": "Video. <em>When the Whales Came</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003128", "title": "Video. <em>White Hunter Black Heart</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_003129", "title": "Video. <em>Diamonds Are Forever</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003130", "title": "Video. <em>Dr. No</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003131", "title": "Video. <em>From Russia with Love</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003127", "title": "Video. <em>When the Whales Came</em>."}
+next: {"id": "upfiperiod_003129", "title": "Video. <em>Diamonds Are Forever</em>."}
+citations: {"chicago": "William Green, “Video. <em>White Hunter Black Heart</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 69.", "mla": "Green, William. “Video. <em>White Hunter Black Heart</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 69.", "apa": "Green, W. (1992, Aug). Video. White Hunter Black Heart. <em>Sight and Sound</em>, <em>2</em>(4), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

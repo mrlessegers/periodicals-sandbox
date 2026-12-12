@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Staggered."
-title_html: "Video - Staggered."
+title: "Video. Staggered."
+title_html: "Video. Staggered."
 permalink: "/articles/upfiperiod_005190.html"
 objectid: "upfiperiod_005190"
 article_identifier: "UPFI-TCC-PER-00094.058"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 58
 issue_total: 93
-nearby: [{"id": "upfiperiod_005187", "title": "Video - Police Academy: Mission to Moscow.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005188", "title": "Video - Reality Bites.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005189", "title": "Video - The Sandlot Kids.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005190", "title": "Video - Staggered.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005191", "title": "Video - Thumbelina.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005192", "title": "Video - Bachelor Jamboree.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005193", "title": "Video - Ebbtide.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005189", "title": "Video - The Sandlot Kids."}
-next: {"id": "upfiperiod_005191", "title": "Video - Thumbelina."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Staggered,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video - Staggered.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Staggered. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
+nearby: [{"id": "upfiperiod_005187", "title": "Video. Police Academy: Mission to Moscow.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005188", "title": "Video. Reality Bites.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005189", "title": "Video. The Sandlot Kids.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005190", "title": "Video. Staggered.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005191", "title": "Video. Thumbelina.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005192", "title": "Video. Bachelor Jamboree.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005193", "title": "Video. Ebbtide.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005189", "title": "Video. The Sandlot Kids."}
+next: {"id": "upfiperiod_005191", "title": "Video. Thumbelina."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Staggered,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video. Staggered.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Staggered. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

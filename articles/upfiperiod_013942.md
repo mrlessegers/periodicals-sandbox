@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - White Apples."
-title_html: "Nightmare Library - <em>White Apples</em>."
+title: "Nightmare Library. White Apples."
+title_html: "Nightmare Library. <em>White Apples</em>."
 permalink: "/articles/upfiperiod_013942.html"
 objectid: "upfiperiod_013942"
 article_identifier: "UPFI-TCC-PER-00280.016"
@@ -26,10 +26,10 @@ issue_year: "2002"
 link_external: ""
 position: 16
 issue_total: 21
-nearby: [{"id": "upfiperiod_013939", "title": "Black Serenade: A Song of Death", "pages": "pp. 54-57, 82 (5 p)", "here": false}, {"id": "upfiperiod_013940", "title": "DVD Dungeon", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_013941", "title": "Slaughter on a Budget", "pages": "pp. 62-66, 80 (6 p)", "here": false}, {"id": "upfiperiod_013942", "title": "Nightmare Library - <em>White Apples</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_013943", "title": "Nightmare Library - <em>By the Light of the Moon</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013944", "title": "Nightmare Library - <em>The Haunted Air</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013945", "title": "Nightmare Library - <em>Underland</em>.", "pages": "p. 69 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013939", "title": "Black Serenade: A Song of Death", "pages": "pp. 54-57, 82 (5 p)", "here": false}, {"id": "upfiperiod_013940", "title": "DVD Dungeon", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_013941", "title": "Slaughter on a Budget", "pages": "pp. 62-66, 80 (6 p)", "here": false}, {"id": "upfiperiod_013942", "title": "Nightmare Library. <em>White Apples</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_013943", "title": "Nightmare Library. <em>By the Light of the Moon</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013944", "title": "Nightmare Library. <em>The Haunted Air</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013945", "title": "Nightmare Library. <em>Underland</em>.", "pages": "p. 69 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013941", "title": "Slaughter on a Budget"}
-next: {"id": "upfiperiod_013943", "title": "Nightmare Library - <em>By the Light of the Moon</em>."}
-citations: {"chicago": "Bram Eisenthal, “Nightmare Library - <em>White Apples</em>,” <em>Fangoria</em> no. 219 (Jan 2002): 68.", "mla": "Eisenthal, Bram. “Nightmare Library - <em>White Apples</em>.” <em>Fangoria</em>, no. 219, Jan 2002, p. 68.", "apa": "Eisenthal, B. (2002, Jan). Nightmare Library - White Apples. <em>Fangoria</em>(219), 68."}
+next: {"id": "upfiperiod_013943", "title": "Nightmare Library. <em>By the Light of the Moon</em>."}
+citations: {"chicago": "Bram Eisenthal, “Nightmare Library. <em>White Apples</em>,” <em>Fangoria</em> no. 219 (Jan 2002): 68.", "mla": "Eisenthal, Bram. “Nightmare Library. <em>White Apples</em>.” <em>Fangoria</em>, no. 219, Jan 2002, p. 68.", "apa": "Eisenthal, B. (2002, Jan). Nightmare Library. White Apples. <em>Fangoria</em>(219), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

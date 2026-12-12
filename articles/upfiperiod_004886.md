@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Laura."
-title_html: "Video - <em>Laura</em>."
+title: "Video. Laura."
+title_html: "Video. <em>Laura</em>."
 permalink: "/articles/upfiperiod_004886.html"
 objectid: "upfiperiod_004886"
 article_identifier: "UPFI-TCC-PER-00091.089"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 89
 issue_total: 111
-nearby: [{"id": "upfiperiod_004883", "title": "Video - <em>Iron Maze</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004884", "title": "Video - <em>It Happened Here</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004885", "title": "Video - <em>Jane Eyre</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004886", "title": "Video - <em>Laura</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004887", "title": "Video - <em>A Little Night Music</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004888", "title": "Video - <em>Mape of the Human Heart</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004889", "title": "Video - <em>My Grandad's Vampire</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004885", "title": "Video - <em>Jane Eyre</em>."}
-next: {"id": "upfiperiod_004887", "title": "Video - <em>A Little Night Music</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Laura</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Laura</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Laura. <em>Sight and Sound</em>, <em>4</em>(9), 60."}
+nearby: [{"id": "upfiperiod_004883", "title": "Video. <em>Iron Maze</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004884", "title": "Video. <em>It Happened Here</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004885", "title": "Video. <em>Jane Eyre</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004886", "title": "Video. <em>Laura</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004887", "title": "Video. <em>A Little Night Music</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004888", "title": "Video. <em>Mape of the Human Heart</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004889", "title": "Video. <em>My Grandad's Vampire</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004885", "title": "Video. <em>Jane Eyre</em>."}
+next: {"id": "upfiperiod_004887", "title": "Video. <em>A Little Night Music</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Laura</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Laura</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Laura. <em>Sight and Sound</em>, <em>4</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

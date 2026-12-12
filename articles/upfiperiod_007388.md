@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Ozu's Tokyo story; Spike Lee's do the right thing."
-title_html: "Books - Ozu's Tokyo story; Spike Lee's do the right thing."
+title: "Books. Ozu's Tokyo story; Spike Lee's do the right thing."
+title_html: "Books. Ozu's Tokyo story; Spike Lee's do the right thing."
 permalink: "/articles/upfiperiod_007388.html"
 objectid: "upfiperiod_007388"
 article_identifier: "UPFI-TCC-PER-00114.025"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 25
 issue_total: 134
-nearby: [{"id": "upfiperiod_007385", "title": "Books - Mexican cinema/Mexican woman, 1940-1950.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007386", "title": "Books - Monsters in the closet: homosexuality and the horror film.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007387", "title": "Books - Movies as politics.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007388", "title": "Books - Ozu's Tokyo story; Spike Lee's do the right thing.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007389", "title": "Books - Rhetoric and representation in nonfiction films.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007390", "title": "Books - Short orders: film writing.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_007391", "title": "Books - Spielberg's holocaust: critical perspectiveson Schindler's list.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007387", "title": "Books - Movies as politics."}
-next: {"id": "upfiperiod_007389", "title": "Books - Rhetoric and representation in nonfiction films."}
-citations: {"chicago": "Ian Christie, “Books - Ozu's Tokyo story; Spike Lee's do the right thing,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 31.", "mla": "Christie, Ian. “Books - Ozu's Tokyo story; Spike Lee's do the right thing.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 31.", "apa": "Christie, I. (1997, Nov). Books - Ozu's Tokyo story; Spike Lee's do the right thing. <em>Sight and Sound</em>, <em>7</em>(11), 31."}
+nearby: [{"id": "upfiperiod_007385", "title": "Books. Mexican cinema/Mexican woman, 1940-1950.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007386", "title": "Books. Monsters in the closet: homosexuality and the horror film.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007387", "title": "Books. Movies as politics.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007388", "title": "Books. Ozu's Tokyo story; Spike Lee's do the right thing.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_007389", "title": "Books. Rhetoric and representation in nonfiction films.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_007390", "title": "Books. Short orders: film writing.", "pages": "pp. 31-32 (2 p)", "here": false}, {"id": "upfiperiod_007391", "title": "Books. Spielberg's holocaust: critical perspectiveson Schindler's list.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007387", "title": "Books. Movies as politics."}
+next: {"id": "upfiperiod_007389", "title": "Books. Rhetoric and representation in nonfiction films."}
+citations: {"chicago": "Ian Christie, “Books. Ozu's Tokyo story; Spike Lee's do the right thing,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 31.", "mla": "Christie, Ian. “Books. Ozu's Tokyo story; Spike Lee's do the right thing.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 31.", "apa": "Christie, I. (1997, Nov). Books. Ozu's Tokyo story; Spike Lee's do the right thing. <em>Sight and Sound</em>, <em>7</em>(11), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

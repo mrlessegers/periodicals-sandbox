@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Rich in Love."
-title_html: "Video  - <em>Rich in Love</em>."
+title: "Video . Rich in Love."
+title_html: "Video . <em>Rich in Love</em>."
 permalink: "/articles/upfiperiod_004034.html"
 objectid: "upfiperiod_004034"
 article_identifier: "UPFI-TCC-PER-00084.056"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 56
 issue_total: 123
-nearby: [{"id": "upfiperiod_004031", "title": "Video  - <em>Fire in the Sky</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004032", "title": "Video  - <em>Groundhog Day</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004033", "title": "Video  - <em>Last Action Hero</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004034", "title": "Video  - <em>Rich in Love</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004035", "title": "Video  - <em>The Snapper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004036", "title": "Video  - <em>South Central</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004037", "title": "Video  - <em>Swing Kids</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004033", "title": "Video  - <em>Last Action Hero</em>."}
-next: {"id": "upfiperiod_004035", "title": "Video  - <em>The Snapper</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>Rich in Love</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video  - <em>Rich in Love</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video  - Rich in Love. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
+nearby: [{"id": "upfiperiod_004031", "title": "Video . <em>Fire in the Sky</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004032", "title": "Video . <em>Groundhog Day</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004033", "title": "Video . <em>Last Action Hero</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004034", "title": "Video . <em>Rich in Love</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004035", "title": "Video . <em>The Snapper</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004036", "title": "Video . <em>South Central</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004037", "title": "Video . <em>Swing Kids</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004033", "title": "Video . <em>Last Action Hero</em>."}
+next: {"id": "upfiperiod_004035", "title": "Video . <em>The Snapper</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>Rich in Love</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video . <em>Rich in Love</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video . Rich in Love. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - When a Man Loves a Woman."
-title_html: "Video - <em>When a Man Loves a Woman</em>."
+title: "Video. When a Man Loves a Woman."
+title_html: "Video. <em>When a Man Loves a Woman</em>."
 permalink: "/articles/upfiperiod_006124.html"
 objectid: "upfiperiod_006124"
 article_identifier: "UPFI-TCC-PER-00102.091"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 91
 issue_total: 91
-nearby: [{"id": "upfiperiod_006121", "title": "Video - <em>The Specialist</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006122", "title": "Video - <em>Star Wars</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006123", "title": "Video - <em>The Valley of Gwangi</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006124", "title": "Video - <em>When a Man Loves a Woman</em>.", "pages": "p. 63 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_006123", "title": "Video - <em>The Valley of Gwangi</em>."}
+nearby: [{"id": "upfiperiod_006121", "title": "Video. <em>The Specialist</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006122", "title": "Video. <em>Star Wars</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006123", "title": "Video. <em>The Valley of Gwangi</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_006124", "title": "Video. <em>When a Man Loves a Woman</em>.", "pages": "p. 63 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_006123", "title": "Video. <em>The Valley of Gwangi</em>."}
 next: null
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>When a Man Loves a Woman</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>When a Man Loves a Woman</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video - When a Man Loves a Woman. <em>Sight and Sound</em>, <em>5</em>(12), 63."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>When a Man Loves a Woman</em>,” <em>Sight and Sound</em> 5, no. 12 (Dec 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>When a Man Loves a Woman</em>.” <em>Sight and Sound</em>, vol. 5, no. 12, Dec 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Dec). Video. When a Man Loves a Woman. <em>Sight and Sound</em>, <em>5</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

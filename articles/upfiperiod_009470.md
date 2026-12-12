@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Sound and Vision - Phil Towle."
-title_html: "Sound and Vision - Phil Towle."
+title: "Sound and Vision. Phil Towle."
+title_html: "Sound and Vision. Phil Towle."
 permalink: "/articles/upfiperiod_009470.html"
 objectid: "upfiperiod_009470"
 article_identifier: "UPFI-TCC-PER-00141.018"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 18
 issue_total: 57
-nearby: [{"id": "upfiperiod_009467", "title": "My Guilty Pleasures. ", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009468", "title": "Olaf's World - Sohrab Shahid Saless. ", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009469", "title": "First Look -  Michael Mann's Collateral: Join Tom Cruise For A Nocturnal White-Knuckle Thrill Ride. ", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009470", "title": "Sound and Vision - Phil Towle.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_009471", "title": "Sound and Vision - Jon Routson", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009472", "title": "Movie of the Moment - Fahrenheit 9/11: This means war! ", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_009473", "title": "The Ending Is Up to You. ", "pages": "pp. 21-26 (6 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009467", "title": "My Guilty Pleasures. ", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009468", "title": "Olaf's World. Sohrab Shahid Saless.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009469", "title": "First Look -  Michael Mann's Collateral: Join Tom Cruise For A Nocturnal White-Knuckle Thrill Ride. ", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009470", "title": "Sound and Vision. Phil Towle.", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_009471", "title": "Sound and Vision. Jon Routson", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009472", "title": "Movie of the Moment. Fahrenheit 9/11: This means war!", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_009473", "title": "The Ending Is Up to You. ", "pages": "pp. 21-26 (6 p)", "here": false}]
 prev: {"id": "upfiperiod_009469", "title": "First Look -  Michael Mann's Collateral: Join Tom Cruise For A Nocturnal White-Knuckle Thrill Ride. "}
-next: {"id": "upfiperiod_009471", "title": "Sound and Vision - Jon Routson"}
-citations: {"chicago": "Chris Chang, “Sound and Vision - Phil Towle,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 16.", "mla": "Chang, Chris. “Sound and Vision - Phil Towle.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 16.", "apa": "Chang, C. (2004, July-Aug). Sound and Vision - Phil Towle. <em>Film Comment</em>, <em>40</em>(4), 16."}
+next: {"id": "upfiperiod_009471", "title": "Sound and Vision. Jon Routson"}
+citations: {"chicago": "Chris Chang, “Sound and Vision. Phil Towle,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 16.", "mla": "Chang, Chris. “Sound and Vision. Phil Towle.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 16.", "apa": "Chang, C. (2004, July-Aug). Sound and Vision. Phil Towle. <em>Film Comment</em>, <em>40</em>(4), 16."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

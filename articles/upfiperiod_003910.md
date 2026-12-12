@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - City of Joy."
-title_html: "Video - <em>City of Joy</em>."
+title: "Video. City of Joy."
+title_html: "Video. <em>City of Joy</em>."
 permalink: "/articles/upfiperiod_003910.html"
 objectid: "upfiperiod_003910"
 article_identifier: "UPFI-TCC-PER-00083.076"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 76
 issue_total: 143
-nearby: [{"id": "upfiperiod_003907", "title": "Video - <em>Witchboard: The Return</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003908", "title": "Video - <em>Bitter Moon (Lunes de fiel)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003909", "title": "Video - <em>Bob Roberts</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003910", "title": "Video - <em>City of Joy</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003911", "title": "Video - <em>Come on, George!</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003912", "title": "Video - <em>The Cowboy and the Lady</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003913", "title": "Video - <em>Crazy Love</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003909", "title": "Video - <em>Bob Roberts</em>."}
-next: {"id": "upfiperiod_003911", "title": "Video - <em>Come on, George!</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>City of Joy</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Dean, Peter. “Video - <em>City of Joy</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Dean, P. (1993, Dec). Video - City of Joy. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
+nearby: [{"id": "upfiperiod_003907", "title": "Video. <em>Witchboard: The Return</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003908", "title": "Video. <em>Bitter Moon (Lunes de fiel)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003909", "title": "Video. <em>Bob Roberts</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003910", "title": "Video. <em>City of Joy</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_003911", "title": "Video. <em>Come on, George!</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003912", "title": "Video. <em>The Cowboy and the Lady</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003913", "title": "Video. <em>Crazy Love</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003909", "title": "Video. <em>Bob Roberts</em>."}
+next: {"id": "upfiperiod_003911", "title": "Video. <em>Come on, George!</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>City of Joy</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 60.", "mla": "Dean, Peter. “Video. <em>City of Joy</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 60.", "apa": "Dean, P. (1993, Dec). Video. City of Joy. <em>Sight and Sound</em>, <em>3</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

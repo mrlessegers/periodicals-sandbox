@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Robotrix."
-title_html: "Video - Robotrix."
+title: "Video. Robotrix."
+title_html: "Video. Robotrix."
 permalink: "/articles/upfiperiod_007267.html"
 objectid: "upfiperiod_007267"
 article_identifier: "UPFI-TCC-PER-00112.089"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 89
 issue_total: 90
-nearby: [{"id": "upfiperiod_007264", "title": "Video - Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}, {"id": "upfiperiod_007265", "title": "Video - The wedding party.", "pages": "", "here": false}, {"id": "upfiperiod_007266", "title": "Video - In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}, {"id": "upfiperiod_007267", "title": "Video - Robotrix.", "pages": "", "here": true}, {"id": "upfiperiod_007268", "title": "Video - Sex and zen.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_007266", "title": "Video - In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas."}
-next: {"id": "upfiperiod_007268", "title": "Video - Sex and zen."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Robotrix,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Robotrix.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video - Robotrix. <em>Sight and Sound</em>, <em>7</em>(9)."}
+nearby: [{"id": "upfiperiod_007264", "title": "Video. Wheel of fortune/a man betrayed/ citadel of crime.", "pages": "", "here": false}, {"id": "upfiperiod_007265", "title": "Video. The wedding party.", "pages": "", "here": false}, {"id": "upfiperiod_007266", "title": "Video. In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas.", "pages": "", "here": false}, {"id": "upfiperiod_007267", "title": "Video. Robotrix.", "pages": "", "here": true}, {"id": "upfiperiod_007268", "title": "Video. Sex and zen.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_007266", "title": "Video. In the folds of the flesh/ nelle pieghe della carne/ mansion sangriamente/ endemoniadas."}
+next: {"id": "upfiperiod_007268", "title": "Video. Sex and zen."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Robotrix,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997).", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Robotrix.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997.", "apa": "Tunney, T. & Macnab, G. (1997, Sept). Video. Robotrix. <em>Sight and Sound</em>, <em>7</em>(9)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

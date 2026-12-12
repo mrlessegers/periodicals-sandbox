@@ -26,8 +26,8 @@ issue_year: "1993"
 link_external: ""
 position: 2
 issue_total: 158
-nearby: [{"id": "upfiperiod_003676", "title": "Editorial - Moral panic: the sequel.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003677", "title": "Accidental Auteur.", "pages": "pp. 4-8 (5 p)", "here": true}, {"id": "upfiperiod_003678", "title": "Juke Box and Johnny Boy.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003679", "title": "Fellini and Popular Culture.", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_003680", "title": "Fellini in Conversation.", "pages": "pp. 15-16 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003676", "title": "Editorial - Moral panic: the sequel."}
+nearby: [{"id": "upfiperiod_003676", "title": "Editorial. Moral panic: the sequel.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003677", "title": "Accidental Auteur.", "pages": "pp. 4-8 (5 p)", "here": true}, {"id": "upfiperiod_003678", "title": "Juke Box and Johnny Boy.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003679", "title": "Fellini and Popular Culture.", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_003680", "title": "Fellini in Conversation.", "pages": "pp. 15-16 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003676", "title": "Editorial. Moral panic: the sequel."}
 next: {"id": "upfiperiod_003678", "title": "Juke Box and Johnny Boy."}
 citations: {"chicago": "James Saynor, “Accidental Auteur,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 4–8.", "mla": "Saynor, James. “Accidental Auteur.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 4–8.", "apa": "Saynor, J. (1993, Apr). Accidental Auteur. <em>Sight and Sound</em>, <em>3</em>(4), 4–8."}
 location: "Teddy Co Periodical Collection Section"

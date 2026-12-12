@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Prey."
-title_html: "Video - Prey."
+title: "Video. Prey."
+title_html: "Video. Prey."
 permalink: "/articles/upfiperiod_005657.html"
 objectid: "upfiperiod_005657"
 article_identifier: "UPFI-TCC-PER-00098.135"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 135
 issue_total: 147
-nearby: [{"id": "upfiperiod_005654", "title": "Video - Kuroneko (Yabu NO Naka No Kuroneko).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005655", "title": "Video - Mystery Train.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005657", "title": "Video - Prey.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005658", "title": "Video - Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video - Scarlet Street.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005660", "title": "Video - Success is the Best Revenge.", "pages": "p. 63 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005654", "title": "Video. Kuroneko (Yabu NO Naka No Kuroneko).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005655", "title": "Video. Mystery Train.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005657", "title": "Video. Prey.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005658", "title": "Video. Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video. Scarlet Street.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005660", "title": "Video. Success is the Best Revenge.", "pages": "p. 63 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_005656", "title": "The Adjuster."}
-next: {"id": "upfiperiod_005658", "title": "Video - Rebel Without a Cause."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Prey,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Prey.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Prey. <em>Sight and Sound</em>, <em>5</em>(8), 63."}
+next: {"id": "upfiperiod_005658", "title": "Video. Rebel Without a Cause."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Prey,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Prey.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Prey. <em>Sight and Sound</em>, <em>5</em>(8), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

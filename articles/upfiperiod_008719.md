@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - If war should come: GPO film unit collection volume 3."
-title_html: "Reviews - If war should come: GPO film unit collection volume 3."
+title: "Reviews. If war should come: GPO film unit collection volume 3."
+title_html: "Reviews. If war should come: GPO film unit collection volume 3."
 permalink: "/articles/upfiperiod_008719.html"
 objectid: "upfiperiod_008719"
 article_identifier: "UPFI-TCC-PER-00126.079"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 79
 issue_total: 94
-nearby: [{"id": "upfiperiod_008716", "title": "Reviews - Diary for my children.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008717", "title": "Reviews - Gervaise.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008718", "title": "Reviews - The human condition.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008719", "title": "Reviews - If war should come: GPO film unit collection volume 3.", "pages": "pp. 86-87 (2 p)", "here": true}, {"id": "upfiperiod_008720", "title": "Reviews - The last days of disco.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008721", "title": "Reviews - Man of violence.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008718", "title": "Reviews - The human condition."}
-next: {"id": "upfiperiod_008720", "title": "Reviews - The last days of disco."}
-citations: {"chicago": "Kate Stables, “Reviews - If war should come: GPO film unit collection volume 3,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 86–87.", "mla": "Stables, Kate. “Reviews - If war should come: GPO film unit collection volume 3.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 86–87.", "apa": "Stables, K. (2009, Nov). Reviews - If war should come: GPO film unit collection volume 3. <em>Sight and Sound</em>, <em>19</em>(11), 86–87."}
+nearby: [{"id": "upfiperiod_008716", "title": "Reviews. Diary for my children.", "pages": "pp. 85-86 (2 p)", "here": false}, {"id": "upfiperiod_008717", "title": "Reviews. Gervaise.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008718", "title": "Reviews. The human condition.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008719", "title": "Reviews. If war should come: GPO film unit collection volume 3.", "pages": "pp. 86-87 (2 p)", "here": true}, {"id": "upfiperiod_008720", "title": "Reviews. The last days of disco.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008721", "title": "Reviews. Man of violence.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008718", "title": "Reviews. The human condition."}
+next: {"id": "upfiperiod_008720", "title": "Reviews. The last days of disco."}
+citations: {"chicago": "Kate Stables, “Reviews. If war should come: GPO film unit collection volume 3,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 86–87.", "mla": "Stables, Kate. “Reviews. If war should come: GPO film unit collection volume 3.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 86–87.", "apa": "Stables, K. (2009, Nov). Reviews. If war should come: GPO film unit collection volume 3. <em>Sight and Sound</em>, <em>19</em>(11), 86–87."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

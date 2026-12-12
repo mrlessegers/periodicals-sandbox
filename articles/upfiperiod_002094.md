@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Pusan."
-title_html: "Festivals - Pusan."
+title: "Festivals. Pusan."
+title_html: "Festivals. Pusan."
 permalink: "/articles/upfiperiod_002094.html"
 objectid: "upfiperiod_002094"
 article_identifier: "UPFI-TCC-PER-00050.017"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 17
 issue_total: 38
-nearby: [{"id": "upfiperiod_002091", "title": "Festivals - Cinefan.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002092", "title": "Festivals - Hawaii.", "pages": "pp. 41-43 (3 p)", "here": false}, {"id": "upfiperiod_002093", "title": "Festivals - Montreal.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_002094", "title": "Festivals - Pusan.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_002095", "title": "Festivals - La Rochelle.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002096", "title": "Festivals - San Sebastian/Donostia.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002097", "title": "Festivals - Toronto.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002093", "title": "Festivals - Montreal."}
-next: {"id": "upfiperiod_002095", "title": "Festivals - La Rochelle."}
-citations: {"chicago": "Aruna Vasudev, “Festivals - Pusan,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 44–45.", "mla": "Vasudev, Aruna. “Festivals - Pusan.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 44–45.", "apa": "Vasudev, A. (1999, Winter). Festivals - Pusan. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 44–45."}
+nearby: [{"id": "upfiperiod_002091", "title": "Festivals. Cinefan.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002092", "title": "Festivals. Hawaii.", "pages": "pp. 41-43 (3 p)", "here": false}, {"id": "upfiperiod_002093", "title": "Festivals. Montreal.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_002094", "title": "Festivals. Pusan.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_002095", "title": "Festivals. La Rochelle.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002096", "title": "Festivals. San Sebastian/Donostia.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002097", "title": "Festivals. Toronto.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002093", "title": "Festivals. Montreal."}
+next: {"id": "upfiperiod_002095", "title": "Festivals. La Rochelle."}
+citations: {"chicago": "Aruna Vasudev, “Festivals. Pusan,” <em>Cinemaya: The Asian Film Quarterly</em> 46, no. 1 (Winter 1999): 44–45.", "mla": "Vasudev, Aruna. “Festivals. Pusan.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 46, no. 1, Winter 1999, pp. 44–45.", "apa": "Vasudev, A. (1999, Winter). Festivals. Pusan. <em>Cinemaya: The Asian Film Quarterly</em>, <em>46</em>(1), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

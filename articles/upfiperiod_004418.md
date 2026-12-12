@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Lie (Mensonge)."
-title_html: "Video - <em>The Lie (Mensonge)</em>."
+title: "Video. The Lie (Mensonge)."
+title_html: "Video. <em>The Lie (Mensonge)</em>."
 permalink: "/articles/upfiperiod_004418.html"
 objectid: "upfiperiod_004418"
 article_identifier: "UPFI-TCC-PER-00087.094"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 94
 issue_total: 121
-nearby: [{"id": "upfiperiod_004415", "title": "Video - <em>The Lacemaker (La Dentelliere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004416", "title": "Video - <em>Lady Caroline Lamb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004417", "title": "Video - <em>Leap of Faith</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004418", "title": "Video - <em>The Lie (Mensonge)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004419", "title": "Video - <em>Life to the Scaffold (L'Ascenseur pur l'enchafaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004420", "title": "Video - <em>Like Water for Chocolate (Como agua para chocolate)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004421", "title": "Video - <em>Lonely Hearts</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004417", "title": "Video - <em>Leap of Faith</em>."}
-next: {"id": "upfiperiod_004419", "title": "Video - <em>Life to the Scaffold (L'Ascenseur pur l'enchafaud)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Lie (Mensonge)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Lie (Mensonge)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - The Lie (Mensonge). <em>Sight and Sound</em>, <em>4</em>(4), 62."}
+nearby: [{"id": "upfiperiod_004415", "title": "Video. <em>The Lacemaker (La Dentelliere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004416", "title": "Video. <em>Lady Caroline Lamb</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004417", "title": "Video. <em>Leap of Faith</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004418", "title": "Video. <em>The Lie (Mensonge)</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004419", "title": "Video. <em>Life to the Scaffold (L'Ascenseur pur l'enchafaud)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004420", "title": "Video. <em>Like Water for Chocolate (Como agua para chocolate)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004421", "title": "Video. <em>Lonely Hearts</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004417", "title": "Video. <em>Leap of Faith</em>."}
+next: {"id": "upfiperiod_004419", "title": "Video. <em>Life to the Scaffold (L'Ascenseur pur l'enchafaud)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Lie (Mensonge)</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Lie (Mensonge)</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. The Lie (Mensonge). <em>Sight and Sound</em>, <em>4</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

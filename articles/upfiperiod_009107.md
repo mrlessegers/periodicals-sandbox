@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The legend of King Arthur."
-title_html: "Reviews - The legend of King Arthur."
+title: "Reviews. The legend of King Arthur."
+title_html: "Reviews. The legend of King Arthur."
 permalink: "/articles/upfiperiod_009107.html"
 objectid: "upfiperiod_009107"
 article_identifier: "UPFI-TCC-PER-00130.079"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 79
 issue_total: 89
-nearby: [{"id": "upfiperiod_009104", "title": "Reviews - Paris blues.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009105", "title": "Reviews - People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": false}, {"id": "upfiperiod_009106", "title": "Reviews - The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews - The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": true}, {"id": "upfiperiod_009108", "title": "Reviews - The organization.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009109", "title": "Reviews - Films by Douglas Sirk.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009110", "title": "Reviews - The story of the last chrysanthemum.", "pages": "p. 101 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009106", "title": "Reviews - The justice game."}
-next: {"id": "upfiperiod_009108", "title": "Reviews - The organization."}
-citations: {"chicago": "Robert Hanks, “Reviews - The legend of King Arthur,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 100.", "mla": "Hanks, Robert. “Reviews - The legend of King Arthur.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 100.", "apa": "Hanks, R. (2016, Dec). Reviews - The legend of King Arthur. <em>Sight and Sound</em>, <em>26</em>(12), 100."}
+nearby: [{"id": "upfiperiod_009104", "title": "Reviews. Paris blues.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009105", "title": "Reviews. People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": false}, {"id": "upfiperiod_009106", "title": "Reviews. The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews. The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": true}, {"id": "upfiperiod_009108", "title": "Reviews. The organization.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009109", "title": "Reviews. Films by Douglas Sirk.", "pages": "p. 101 (1 p)", "here": false}, {"id": "upfiperiod_009110", "title": "Reviews. The story of the last chrysanthemum.", "pages": "p. 101 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009106", "title": "Reviews. The justice game."}
+next: {"id": "upfiperiod_009108", "title": "Reviews. The organization."}
+citations: {"chicago": "Robert Hanks, “Reviews. The legend of King Arthur,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 100.", "mla": "Hanks, Robert. “Reviews. The legend of King Arthur.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 100.", "apa": "Hanks, R. (2016, Dec). Reviews. The legend of King Arthur. <em>Sight and Sound</em>, <em>26</em>(12), 100."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

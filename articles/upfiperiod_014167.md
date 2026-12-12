@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "VideoGram - David Bowie: Glass Spider (MPI HOME VIDEO)."
-title_html: "VideoGram - <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO)."
+title: "VideoGram. David Bowie: Glass Spider (MPI HOME VIDEO)."
+title_html: "VideoGram. <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO)."
 permalink: "/articles/upfiperiod_014167.html"
 objectid: "upfiperiod_014167"
 article_identifier: "UPFI-TCC-PER-00298.048"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 48
 issue_total: 48
-nearby: [{"id": "upfiperiod_014164", "title": "VideoGram - <em>Underworld U.S.A.</em> (RCA/COLUMBIA HOME VIDEO).", "pages": "pp. 116, 118 (2 p)", "here": false}, {"id": "upfiperiod_014165", "title": "VideoGram - <em>Isadora</em> (MCA HOME VIDEO).", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_014166", "title": "VideoGram - <em>Nova: Visions of the Deep</em> (VESTRON VIDEO).", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_014167", "title": "VideoGram - <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO).", "pages": "p. 118 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_014166", "title": "VideoGram - <em>Nova: Visions of the Deep</em> (VESTRON VIDEO)."}
+nearby: [{"id": "upfiperiod_014164", "title": "VideoGram. <em>Underworld U.S.A.</em> (RCA/COLUMBIA HOME VIDEO).", "pages": "pp. 116, 118 (2 p)", "here": false}, {"id": "upfiperiod_014165", "title": "VideoGram. <em>Isadora</em> (MCA HOME VIDEO).", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_014166", "title": "VideoGram. <em>Nova: Visions of the Deep</em> (VESTRON VIDEO).", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_014167", "title": "VideoGram. <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO).", "pages": "p. 118 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_014166", "title": "VideoGram. <em>Nova: Visions of the Deep</em> (VESTRON VIDEO)."}
 next: null
-citations: {"chicago": "Mike Maginot, “VideoGram - <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 118.", "mla": "Maginot, Mike. “VideoGram - <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 118.", "apa": "Maginot, M. (1988, Oct). VideoGram - David Bowie: Glass Spider (MPI HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 118."}
+citations: {"chicago": "Mike Maginot, “VideoGram. <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO),” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 118.", "mla": "Maginot, Mike. “VideoGram. <em>David Bowie: Glass Spider</em> (MPI HOME VIDEO).” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 118.", "apa": "Maginot, M. (1988, Oct). VideoGram. David Bowie: Glass Spider (MPI HOME VIDEO). <em>American Cinematographer</em>, <em>69</em>(10), 118."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

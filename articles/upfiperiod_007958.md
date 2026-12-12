@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Jackie Brown."
-title_html: "Reviews - Jackie Brown."
+title: "Reviews. Jackie Brown."
+title_html: "Reviews. Jackie Brown."
 permalink: "/articles/upfiperiod_007958.html"
 objectid: "upfiperiod_007958"
 article_identifier: "UPFI-TCC-PER-00119.024"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 24
 issue_total: 97
-nearby: [{"id": "upfiperiod_007955", "title": "Reviews - Desperate measures.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007956", "title": "Reviews - Different for girls.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007957", "title": "Reviews - Gummo.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007958", "title": "Reviews - Jackie Brown.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007959", "title": "Reviews - Junk mail/ budbringeren/ postbudet der vidste for meget.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007960", "title": "Reviews - Kundun.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007961", "title": "Reviews - Love etc.", "pages": "p. 42 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007957", "title": "Reviews - Gummo."}
-next: {"id": "upfiperiod_007959", "title": "Reviews - Junk mail/ budbringeren/ postbudet der vidste for meget."}
-citations: {"chicago": "Stella Bruzzi, “Reviews - Jackie Brown,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 39–40.", "mla": "Bruzzi, Stella. “Reviews - Jackie Brown.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 39–40.", "apa": "Bruzzi, S. (1998, Apr). Reviews - Jackie Brown. <em>Sight and Sound</em>, <em>8</em>(4), 39–40."}
+nearby: [{"id": "upfiperiod_007955", "title": "Reviews. Desperate measures.", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007956", "title": "Reviews. Different for girls.", "pages": "pp. 37-38 (2 p)", "here": false}, {"id": "upfiperiod_007957", "title": "Reviews. Gummo.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_007958", "title": "Reviews. Jackie Brown.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_007959", "title": "Reviews. Junk mail/ budbringeren/ postbudet der vidste for meget.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_007960", "title": "Reviews. Kundun.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007961", "title": "Reviews. Love etc.", "pages": "p. 42 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007957", "title": "Reviews. Gummo."}
+next: {"id": "upfiperiod_007959", "title": "Reviews. Junk mail/ budbringeren/ postbudet der vidste for meget."}
+citations: {"chicago": "Stella Bruzzi, “Reviews. Jackie Brown,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 39–40.", "mla": "Bruzzi, Stella. “Reviews. Jackie Brown.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 39–40.", "apa": "Bruzzi, S. (1998, Apr). Reviews. Jackie Brown. <em>Sight and Sound</em>, <em>8</em>(4), 39–40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

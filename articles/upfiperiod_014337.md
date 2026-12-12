@@ -26,9 +26,9 @@ issue_year: "1984"
 link_external: ""
 position: 26
 issue_total: 27
-nearby: [{"id": "upfiperiod_014334", "title": "Russell Boyd", "pages": "pp. 81-88 (8 p)", "here": false}, {"id": "upfiperiod_014335", "title": "B/W Stock Footage for <em>The Jesse Owens Story</em>", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014336", "title": "Communications & Synchronization for Ronstadt Concert", "pages": "pp. 93-100 (8 p)", "here": false}, {"id": "upfiperiod_014337", "title": "Digital Sound for Film and Video", "pages": "pp. 101-106 (6 p)", "here": true}, {"id": "upfiperiod_014338", "title": "Personal Favorite - <em>Shanghai Express</em>.", "pages": "p. 120 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014334", "title": "Russell Boyd", "pages": "pp. 81-88 (8 p)", "here": false}, {"id": "upfiperiod_014335", "title": "B/W Stock Footage for <em>The Jesse Owens Story</em>", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014336", "title": "Communications & Synchronization for Ronstadt Concert", "pages": "pp. 93-100 (8 p)", "here": false}, {"id": "upfiperiod_014337", "title": "Digital Sound for Film and Video", "pages": "pp. 101-106 (6 p)", "here": true}, {"id": "upfiperiod_014338", "title": "Personal Favorite. <em>Shanghai Express</em>.", "pages": "p. 120 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014336", "title": "Communications & Synchronization for Ronstadt Concert"}
-next: {"id": "upfiperiod_014338", "title": "Personal Favorite - <em>Shanghai Express</em>."}
+next: {"id": "upfiperiod_014338", "title": "Personal Favorite. <em>Shanghai Express</em>."}
 citations: {"chicago": "Ed Schilling, “Digital Sound for Film and Video,” <em>American Cinematographer</em> 65, no. 11 (Dec 1984): 101–106.", "mla": "Schilling, Ed. “Digital Sound for Film and Video.” <em>American Cinematographer</em>, vol. 65, no. 11, Dec 1984, pp. 101–106.", "apa": "Schilling, E. (1984, Dec). Digital Sound for Film and Video. <em>American Cinematographer</em>, <em>65</em>(11), 101–106."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Muppet Christmas Carol."
-title_html: "Video - <em>The Muppet Christmas Carol</em>."
+title: "Video. The Muppet Christmas Carol."
+title_html: "Video. <em>The Muppet Christmas Carol</em>."
 permalink: "/articles/upfiperiod_003943.html"
 objectid: "upfiperiod_003943"
 article_identifier: "UPFI-TCC-PER-00083.109"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 109
 issue_total: 143
-nearby: [{"id": "upfiperiod_003940", "title": "Video - <em>Man Bites Dog (C'est arrive pres de chez vosu)/Pas de C4 pour Daniel Daniel</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003941", "title": "Video - <em>Miditerraneo</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003942", "title": "Video - <em>Moral Thoughts</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003943", "title": "Video - <em>The Muppet Christmas Carol</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003944", "title": "Video - <em>The Mystery of Edwin Drood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003945", "title": "Video - <em>Nana</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003946", "title": "Video - <em>Night of the Earth</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003942", "title": "Video - <em>Moral Thoughts</em>."}
-next: {"id": "upfiperiod_003944", "title": "Video - <em>The Mystery of Edwin Drood</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>The Muppet Christmas Carol</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video - <em>The Muppet Christmas Carol</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video - The Muppet Christmas Carol. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
+nearby: [{"id": "upfiperiod_003940", "title": "Video. <em>Man Bites Dog (C'est arrive pres de chez vosu)/Pas de C4 pour Daniel Daniel</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003941", "title": "Video. <em>Miditerraneo</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003942", "title": "Video. <em>Moral Thoughts</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003943", "title": "Video. <em>The Muppet Christmas Carol</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003944", "title": "Video. <em>The Mystery of Edwin Drood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003945", "title": "Video. <em>Nana</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003946", "title": "Video. <em>Night of the Earth</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003942", "title": "Video. <em>Moral Thoughts</em>."}
+next: {"id": "upfiperiod_003944", "title": "Video. <em>The Mystery of Edwin Drood</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>The Muppet Christmas Carol</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video. <em>The Muppet Christmas Carol</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video. The Muppet Christmas Carol. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

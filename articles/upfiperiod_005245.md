@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Black Beauty."
-title_html: "Reviews - Black Beauty."
+title: "Reviews. Black Beauty."
+title_html: "Reviews. Black Beauty."
 permalink: "/articles/upfiperiod_005245.html"
 objectid: "upfiperiod_005245"
 article_identifier: "UPFI-TCC-PER-00095.019"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 19
 issue_total: 89
-nearby: [{"id": "upfiperiod_005242", "title": "Obession - The Goons and a bomb on Broadway.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005243", "title": "Reviews - Bandit Queen.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005244", "title": "Reviews - Barcelona.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_005245", "title": "Reviews - Black Beauty.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_005246", "title": "Reviews - Clean, Shaven.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005247", "title": "Reviews - Dallas Doll.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005248", "title": "Reviews - George Balanchine's The Nutcracker.", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005244", "title": "Reviews - Barcelona."}
-next: {"id": "upfiperiod_005246", "title": "Reviews - Clean, Shaven."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - Black Beauty,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 42.", "mla": "Macnab, Geoffrey. “Reviews - Black Beauty.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 42.", "apa": "Macnab, G. (1995, Feb). Reviews - Black Beauty. <em>Sight and Sound</em>, <em>5</em>(2), 42."}
+nearby: [{"id": "upfiperiod_005242", "title": "Obession. The Goons and a bomb on Broadway.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_005243", "title": "Reviews. Bandit Queen.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005244", "title": "Reviews. Barcelona.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_005245", "title": "Reviews. Black Beauty.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_005246", "title": "Reviews. Clean, Shaven.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_005247", "title": "Reviews. Dallas Doll.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_005248", "title": "Reviews. George Balanchine's The Nutcracker.", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005244", "title": "Reviews. Barcelona."}
+next: {"id": "upfiperiod_005246", "title": "Reviews. Clean, Shaven."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. Black Beauty,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 42.", "mla": "Macnab, Geoffrey. “Reviews. Black Beauty.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 42.", "apa": "Macnab, G. (1995, Feb). Reviews. Black Beauty. <em>Sight and Sound</em>, <em>5</em>(2), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

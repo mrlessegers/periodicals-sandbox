@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Hair."
-title_html: "Video - <em>Hair</em>."
+title: "Video. Hair."
+title_html: "Video. <em>Hair</em>."
 permalink: "/articles/upfiperiod_004182.html"
 objectid: "upfiperiod_004182"
 article_identifier: "UPFI-TCC-PER-00085.080"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 80
 issue_total: 104
-nearby: [{"id": "upfiperiod_004179", "title": "Video - <em>Le Fille de l'air</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004180", "title": "Video - <em>Le Frisson des vampire</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004181", "title": "Video - <em>Graveyard Shift</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004182", "title": "Video - <em>Hair</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004183", "title": "Video - <em>House of Angels (Anglagard)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004184", "title": "Video - <em>Intolerance</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004185", "title": "Video - <em>Longtime Companion</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004181", "title": "Video - <em>Graveyard Shift</em>."}
-next: {"id": "upfiperiod_004183", "title": "Video - <em>House of Angels (Anglagard)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Hair</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 70.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Hair</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 70.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video - Hair. <em>Sight and Sound</em>, <em>4</em>(2), 70."}
+nearby: [{"id": "upfiperiod_004179", "title": "Video. <em>Le Fille de l'air</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004180", "title": "Video. <em>Le Frisson des vampire</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004181", "title": "Video. <em>Graveyard Shift</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004182", "title": "Video. <em>Hair</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004183", "title": "Video. <em>House of Angels (Anglagard)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004184", "title": "Video. <em>Intolerance</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004185", "title": "Video. <em>Longtime Companion</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004181", "title": "Video. <em>Graveyard Shift</em>."}
+next: {"id": "upfiperiod_004183", "title": "Video. <em>House of Angels (Anglagard)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Hair</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 70.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Hair</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 70.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video. Hair. <em>Sight and Sound</em>, <em>4</em>(2), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

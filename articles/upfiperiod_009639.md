@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Movies That Mattered - Moolaadé/Vera Drake."
-title_html: "Movies That Mattered - Moolaadé/Vera Drake.  "
+title: "Movies That Mattered. Moolaadé/Vera Drake."
+title_html: "Movies That Mattered. Moolaadé/Vera Drake."
 permalink: "/articles/upfiperiod_009639.html"
 objectid: "upfiperiod_009639"
 article_identifier: "UPFI-TCC-PER-00144.026"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 26
 issue_total: 69
-nearby: [{"id": "upfiperiod_009636", "title": "Final Cut 2004: The Editors and Contributors Look Back On The Year In Movies. ", "pages": "pp. 44-51 (8 p)", "here": false}, {"id": "upfiperiod_009637", "title": "Movies That Mattered - Fahrenheit 9/11.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_009638", "title": "Movies That Mattered - The Big Red One: The Reconstruction. ", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_009639", "title": "Movies That Mattered - Moolaadé/Vera Drake.  ", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_009640", "title": "Movies That Mattered - Year of the doc redux.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_009641", "title": "Movies That Mattered - Kinsey.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_009642", "title": "Movies That Mattered - Tarnation/The Saddest Music In The World. ", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009638", "title": "Movies That Mattered - The Big Red One: The Reconstruction. "}
-next: {"id": "upfiperiod_009640", "title": "Movies That Mattered - Year of the doc redux."}
-citations: {"chicago": "Amy Taubin, “Movies That Mattered - Moolaadé/Vera Drake,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 46–47.", "mla": "Taubin, Amy. “Movies That Mattered - Moolaadé/Vera Drake.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, pp. 46–47.", "apa": "Taubin, A. (2005, Jan-Feb). Movies That Mattered - Moolaadé/Vera Drake. <em>Film Comment</em>, <em>41</em>(1), 46–47."}
+nearby: [{"id": "upfiperiod_009636", "title": "Final Cut 2004: The Editors and Contributors Look Back On The Year In Movies. ", "pages": "pp. 44-51 (8 p)", "here": false}, {"id": "upfiperiod_009637", "title": "Movies That Mattered. Fahrenheit 9/11.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_009638", "title": "Movies That Mattered. The Big Red One: The Reconstruction.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_009639", "title": "Movies That Mattered. Moolaadé/Vera Drake.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_009640", "title": "Movies That Mattered. Year of the doc redux.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_009641", "title": "Movies That Mattered. Kinsey.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_009642", "title": "Movies That Mattered. Tarnation/The Saddest Music In The World.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009638", "title": "Movies That Mattered. The Big Red One: The Reconstruction."}
+next: {"id": "upfiperiod_009640", "title": "Movies That Mattered. Year of the doc redux."}
+citations: {"chicago": "Amy Taubin, “Movies That Mattered. Moolaadé/Vera Drake,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 46–47.", "mla": "Taubin, Amy. “Movies That Mattered. Moolaadé/Vera Drake.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, pp. 46–47.", "apa": "Taubin, A. (2005, Jan-Feb). Movies That Mattered. Moolaadé/Vera Drake. <em>Film Comment</em>, <em>41</em>(1), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

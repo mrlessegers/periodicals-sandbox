@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Distinguished Gentleman."
-title_html: "Video - <em>The Distinguished Gentleman</em>."
+title: "Video. The Distinguished Gentleman."
+title_html: "Video. <em>The Distinguished Gentleman</em>."
 permalink: "/articles/upfiperiod_004766.html"
 objectid: "upfiperiod_004766"
 article_identifier: "UPFI-TCC-PER-00090.082"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 82
 issue_total: 112
-nearby: [{"id": "upfiperiod_004763", "title": "Video - <em>Crush</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004764", "title": "Video - <em>Cup Final (Genmar Gavia)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004765", "title": "Video - <em>The Diary of Lady M (Le Journal de Lady M)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004766", "title": "Video - <em>The Distinguished Gentleman</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004767", "title": "Video - <em>L'Eternel retour (Love Eternal)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004768", "title": "Video - <em>Flipper</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004769", "title": "Video - <em>The Getaway</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004765", "title": "Video - <em>The Diary of Lady M (Le Journal de Lady M)</em>."}
-next: {"id": "upfiperiod_004767", "title": "Video - <em>L'Eternel retour (Love Eternal)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Distinguished Gentleman</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Distinguished Gentleman</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - The Distinguished Gentleman. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
+nearby: [{"id": "upfiperiod_004763", "title": "Video. <em>Crush</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004764", "title": "Video. <em>Cup Final (Genmar Gavia)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004765", "title": "Video. <em>The Diary of Lady M (Le Journal de Lady M)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004766", "title": "Video. <em>The Distinguished Gentleman</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004767", "title": "Video. <em>L'Eternel retour (Love Eternal)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004768", "title": "Video. <em>Flipper</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004769", "title": "Video. <em>The Getaway</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004765", "title": "Video. <em>The Diary of Lady M (Le Journal de Lady M)</em>."}
+next: {"id": "upfiperiod_004767", "title": "Video. <em>L'Eternel retour (Love Eternal)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Distinguished Gentleman</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Distinguished Gentleman</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 62.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. The Distinguished Gentleman. <em>Sight and Sound</em>, <em>4</em>(8), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

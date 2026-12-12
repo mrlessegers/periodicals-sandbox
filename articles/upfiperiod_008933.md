@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - The bright side."
-title_html: "Editorial - The bright side."
+title: "Editorial. The bright side."
+title_html: "Editorial. The bright side."
 permalink: "/articles/upfiperiod_008933.html"
 objectid: "upfiperiod_008933"
 article_identifier: "UPFI-TCC-PER-00129.001"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 1
 issue_total: 95
-nearby: [{"id": "upfiperiod_008933", "title": "Editorial - The bright side.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008934", "title": "Rushes - Material girl.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008935", "title": "Rushes - Barry Lyndon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008936", "title": "Rushes - Jazz on film.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008933", "title": "Editorial. The bright side.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008934", "title": "Rushes. Material girl.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008935", "title": "Rushes. Barry Lyndon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008936", "title": "Rushes. Jazz on film.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_008934", "title": "Rushes - Material girl."}
-citations: {"chicago": "Nick James, “Editorial - The bright side,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 5.", "mla": "James, Nick. “Editorial - The bright side.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 5.", "apa": "James, N. (2016, Aug). Editorial - The bright side. <em>Sight and Sound</em>, <em>26</em>(8), 5."}
+next: {"id": "upfiperiod_008934", "title": "Rushes. Material girl."}
+citations: {"chicago": "Nick James, “Editorial. The bright side,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 5.", "mla": "James, Nick. “Editorial. The bright side.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 5.", "apa": "James, N. (2016, Aug). Editorial. The bright side. <em>Sight and Sound</em>, <em>26</em>(8), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Player."
-title_html: "Video - <em>The Player</em>."
+title: "Video. The Player."
+title_html: "Video. <em>The Player</em>."
 permalink: "/articles/upfiperiod_003947.html"
 objectid: "upfiperiod_003947"
 article_identifier: "UPFI-TCC-PER-00083.113"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 113
 issue_total: 143
-nearby: [{"id": "upfiperiod_003944", "title": "Video - <em>The Mystery of Edwin Drood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003945", "title": "Video - <em>Nana</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003946", "title": "Video - <em>Night of the Earth</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003947", "title": "Video - <em>The Player</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003948", "title": "Video - <em>The Pleasure Principle</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003949", "title": "Video - <em>The Prince and the Pauper</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_003950", "title": "Video - <em>Les Quatre Cents Coups (The Four Hundred Blows)/Les Mistons (The Brats)</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003946", "title": "Video - <em>Night of the Earth</em>."}
-next: {"id": "upfiperiod_003948", "title": "Video - <em>The Pleasure Principle</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>The Player</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video - <em>The Player</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video - The Player. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
+nearby: [{"id": "upfiperiod_003944", "title": "Video. <em>The Mystery of Edwin Drood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003945", "title": "Video. <em>Nana</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003946", "title": "Video. <em>Night of the Earth</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003947", "title": "Video. <em>The Player</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003948", "title": "Video. <em>The Pleasure Principle</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003949", "title": "Video. <em>The Prince and the Pauper</em>.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_003950", "title": "Video. <em>Les Quatre Cents Coups (The Four Hundred Blows)/Les Mistons (The Brats)</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003946", "title": "Video. <em>Night of the Earth</em>."}
+next: {"id": "upfiperiod_003948", "title": "Video. <em>The Pleasure Principle</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>The Player</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video. <em>The Player</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video. The Player. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

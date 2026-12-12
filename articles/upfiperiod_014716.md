@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film journal - Cult memories."
-title_html: "Film journal - Cult memories."
+title: "Film journal. Cult memories."
+title_html: "Film journal. Cult memories."
 permalink: "/articles/upfiperiod_014716.html"
 objectid: "upfiperiod_014716"
 article_identifier: "UPFI-TCC-PER-00178.011"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 11
 issue_total: 36
-nearby: [{"id": "upfiperiod_014713", "title": "Editorial notes - In Issue 22, in the review of the Vidikron Crystal One Projector.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014714", "title": "Film journal - 25 years ago... the wild bunch an appreciation update.", "pages": "pp. 24-42 (19 p)", "here": false}, {"id": "upfiperiod_014715", "title": "Film journal - The various versions of the wild bunch.", "pages": "pp. 44-58 (15 p)", "here": false}, {"id": "upfiperiod_014716", "title": "Film journal - Cult memories.", "pages": "pp. 59-63 (5 p)", "here": true}, {"id": "upfiperiod_014717", "title": "Cult films.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_014718", "title": "Informed voices - Beverly Garland.", "pages": "pp. 66-72 (7 p)", "here": false}, {"id": "upfiperiod_014719", "title": "Informed voices - Russ Meyer.", "pages": "pp. 73-76 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014715", "title": "Film journal - The various versions of the wild bunch."}
+nearby: [{"id": "upfiperiod_014713", "title": "Editorial notes. In Issue 22, in the review of the Vidikron Crystal One Projector.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014714", "title": "Film journal. 25 years ago... the wild bunch an appreciation update.", "pages": "pp. 24-42 (19 p)", "here": false}, {"id": "upfiperiod_014715", "title": "Film journal. The various versions of the wild bunch.", "pages": "pp. 44-58 (15 p)", "here": false}, {"id": "upfiperiod_014716", "title": "Film journal. Cult memories.", "pages": "pp. 59-63 (5 p)", "here": true}, {"id": "upfiperiod_014717", "title": "Cult films.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_014718", "title": "Informed voices. Beverly Garland.", "pages": "pp. 66-72 (7 p)", "here": false}, {"id": "upfiperiod_014719", "title": "Informed voices. Russ Meyer.", "pages": "pp. 73-76 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014715", "title": "Film journal. The various versions of the wild bunch."}
 next: {"id": "upfiperiod_014717", "title": "Cult films."}
-citations: {"chicago": "Barbara Steele, “Film journal - Cult memories,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 59–63.", "mla": "Steele, Barbara. “Film journal - Cult memories.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 59–63.", "apa": "Steele, B. (1994, Oct). Film journal - Cult memories. <em>The Perfect Vision</em>, <em>6</em>(23), 59–63."}
+citations: {"chicago": "Barbara Steele, “Film journal. Cult memories,” <em>The Perfect Vision</em> 6, no. 23 (Oct 1994): 59–63.", "mla": "Steele, Barbara. “Film journal. Cult memories.” <em>The Perfect Vision</em>, vol. 6, no. 23, Oct 1994, pp. 59–63.", "apa": "Steele, B. (1994, Oct). Film journal. Cult memories. <em>The Perfect Vision</em>, <em>6</em>(23), 59–63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - The Human Condition."
-title_html: "DVD Reviews - The Human Condition."
+title: "DVD Reviews. The Human Condition."
+title_html: "DVD Reviews. The Human Condition."
 permalink: "/articles/upfiperiod_002548.html"
 objectid: "upfiperiod_002548"
 article_identifier: "UPFI-TCC-PER-00065.017"
@@ -26,10 +26,10 @@ issue_year: "2010"
 link_external: ""
 position: 17
 issue_total: 35
-nearby: [{"id": "upfiperiod_002545", "title": "Film Reviews - No One Knows About Persian Cats.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_002546", "title": "Film Reviews - Dogtooth.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002547", "title": "DVD Reviews - Capitalism: A Love Story.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002548", "title": "DVD Reviews - The Human Condition.", "pages": "pp. 53-55 (3 p)", "here": true}, {"id": "upfiperiod_002549", "title": "DVD Reviews - Private Century.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002550", "title": "Staff Recommendations - Bigger Than Life.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002551", "title": "Staff Recommendations - The Last Stage.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002547", "title": "DVD Reviews - Capitalism: A Love Story."}
-next: {"id": "upfiperiod_002549", "title": "DVD Reviews - Private Century."}
-citations: {"chicago": "Catherine Russell, “DVD Reviews - The Human Condition,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 53–55.", "mla": "Russell, Catherine. “DVD Reviews - The Human Condition.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, pp. 53–55.", "apa": "Russell, C. (2010, Summer). DVD Reviews - The Human Condition. <em>Cineaste</em>, <em>35</em>(3), 53–55."}
+nearby: [{"id": "upfiperiod_002545", "title": "Film Reviews. No One Knows About Persian Cats.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_002546", "title": "Film Reviews. Dogtooth.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002547", "title": "DVD Reviews. Capitalism: A Love Story.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002548", "title": "DVD Reviews. The Human Condition.", "pages": "pp. 53-55 (3 p)", "here": true}, {"id": "upfiperiod_002549", "title": "DVD Reviews. Private Century.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002550", "title": "Staff Recommendations. Bigger Than Life.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002551", "title": "Staff Recommendations. The Last Stage.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002547", "title": "DVD Reviews. Capitalism: A Love Story."}
+next: {"id": "upfiperiod_002549", "title": "DVD Reviews. Private Century."}
+citations: {"chicago": "Catherine Russell, “DVD Reviews. The Human Condition,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 53–55.", "mla": "Russell, Catherine. “DVD Reviews. The Human Condition.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, pp. 53–55.", "apa": "Russell, C. (2010, Summer). DVD Reviews. The Human Condition. <em>Cineaste</em>, <em>35</em>(3), 53–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

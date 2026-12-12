@@ -26,7 +26,7 @@ issue_year: "2003"
 link_external: ""
 position: 23
 issue_total: 23
-nearby: [{"id": "upfiperiod_013967", "title": "Nightmare Library - <em>The Forgotten</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013968", "title": "Nightmare Library - <em>Eaten Alive! Italian Cannibal and Zombie Movies</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013969", "title": "Legend of the Phantom Rider: Galloping Gore", "pages": "pp. 66-70 (5 p)", "here": false}, {"id": "upfiperiod_013970", "title": "To Be a Dragon Fighter", "pages": "pp. 72-74, 80 (4 p)", "here": true}]
+nearby: [{"id": "upfiperiod_013967", "title": "Nightmare Library. <em>The Forgotten</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013968", "title": "Nightmare Library. <em>Eaten Alive! Italian Cannibal and Zombie Movies</em>.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_013969", "title": "Legend of the Phantom Rider: Galloping Gore", "pages": "pp. 66-70 (5 p)", "here": false}, {"id": "upfiperiod_013970", "title": "To Be a Dragon Fighter", "pages": "pp. 72-74, 80 (4 p)", "here": true}]
 prev: {"id": "upfiperiod_013969", "title": "Legend of the Phantom Rider: Galloping Gore"}
 next: null
 citations: {"chicago": "Robert DiTillio, “To Be a Dragon Fighter,” <em>Fangoria</em> no. 220 (Mar 2003): 72–74, 80.", "mla": "DiTillio, Robert. “To Be a Dragon Fighter.” <em>Fangoria</em>, no. 220, Mar 2003, pp. 72–74, 80.", "apa": "DiTillio, R. (2003, Mar). To Be a Dragon Fighter. <em>Fangoria</em>(220), 72–74, 80."}

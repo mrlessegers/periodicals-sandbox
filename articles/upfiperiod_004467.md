@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Four Weddings and a Funeral."
-title_html: "Reviews - <em>Four Weddings and a Funeral</em>."
+title: "Reviews. Four Weddings and a Funeral."
+title_html: "Reviews. <em>Four Weddings and a Funeral</em>."
 permalink: "/articles/upfiperiod_004467.html"
 objectid: "upfiperiod_004467"
 article_identifier: "UPFI-TCC-PER-00088.021"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 21
 issue_total: 124
-nearby: [{"id": "upfiperiod_004464", "title": "Reviews - <em>The Crow</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004465", "title": "Reviews - <em>Dangerous Game</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_004466", "title": "Reviews - <em>A Dangerous Woman</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_004467", "title": "Reviews - <em>Four Weddings and a Funeral</em>.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_004468", "title": "Reviews - <em>Gadael Lenin (Leaving Lenin)</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004469", "title": "Reviews - <em>Grumpy Old Men</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004470", "title": "Reviews - <em>Hercules Returns</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004466", "title": "Reviews - <em>A Dangerous Woman</em>."}
-next: {"id": "upfiperiod_004468", "title": "Reviews - <em>Gadael Lenin (Leaving Lenin)</em>."}
-citations: {"chicago": "Caren Myers, “Reviews - <em>Four Weddings and a Funeral</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 47.", "mla": "Myers, Caren. “Reviews - <em>Four Weddings and a Funeral</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 47.", "apa": "Myers, C. (1994, June). Reviews - Four Weddings and a Funeral. <em>Sight and Sound</em>, <em>4</em>(6), 47."}
+nearby: [{"id": "upfiperiod_004464", "title": "Reviews. <em>The Crow</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_004465", "title": "Reviews. <em>Dangerous Game</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_004466", "title": "Reviews. <em>A Dangerous Woman</em>.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_004467", "title": "Reviews. <em>Four Weddings and a Funeral</em>.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_004468", "title": "Reviews. <em>Gadael Lenin (Leaving Lenin)</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_004469", "title": "Reviews. <em>Grumpy Old Men</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_004470", "title": "Reviews. <em>Hercules Returns</em>.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004466", "title": "Reviews. <em>A Dangerous Woman</em>."}
+next: {"id": "upfiperiod_004468", "title": "Reviews. <em>Gadael Lenin (Leaving Lenin)</em>."}
+citations: {"chicago": "Caren Myers, “Reviews. <em>Four Weddings and a Funeral</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 47.", "mla": "Myers, Caren. “Reviews. <em>Four Weddings and a Funeral</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 47.", "apa": "Myers, C. (1994, June). Reviews. Four Weddings and a Funeral. <em>Sight and Sound</em>, <em>4</em>(6), 47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

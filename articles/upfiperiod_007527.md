@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Picture perfect."
-title_html: "Reviews - Picture perfect."
+title: "Reviews. Picture perfect."
+title_html: "Reviews. Picture perfect."
 permalink: "/articles/upfiperiod_007527.html"
 objectid: "upfiperiod_007527"
 article_identifier: "UPFI-TCC-PER-00115.029"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 29
 issue_total: 88
-nearby: [{"id": "upfiperiod_007524", "title": "Reviews - The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews - One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007526", "title": "Reviews - Paradise road.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007527", "title": "Reviews - Picture perfect.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_007528", "title": "Reviews - Regeneration.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007529", "title": "Reviews - Seven years in Tibet.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007530", "title": "Reviews - The tango lesson.", "pages": "pp. 54-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007526", "title": "Reviews - Paradise road."}
-next: {"id": "upfiperiod_007528", "title": "Reviews - Regeneration."}
-citations: {"chicago": "Philip Kemp, “Reviews - Picture perfect,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 51.", "mla": "Kemp, Philip. “Reviews - Picture perfect.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 51.", "apa": "Kemp, P. (1997, Dec). Reviews - Picture perfect. <em>Sight and Sound</em>, <em>7</em>(12), 51."}
+nearby: [{"id": "upfiperiod_007524", "title": "Reviews. The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews. One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007526", "title": "Reviews. Paradise road.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007527", "title": "Reviews. Picture perfect.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_007528", "title": "Reviews. Regeneration.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_007529", "title": "Reviews. Seven years in Tibet.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007530", "title": "Reviews. The tango lesson.", "pages": "pp. 54-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007526", "title": "Reviews. Paradise road."}
+next: {"id": "upfiperiod_007528", "title": "Reviews. Regeneration."}
+citations: {"chicago": "Philip Kemp, “Reviews. Picture perfect,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 51.", "mla": "Kemp, Philip. “Reviews. Picture perfect.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 51.", "apa": "Kemp, P. (1997, Dec). Reviews. Picture perfect. <em>Sight and Sound</em>, <em>7</em>(12), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

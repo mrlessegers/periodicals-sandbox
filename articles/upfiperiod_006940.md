@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fargo."
-title_html: "Video - Fargo."
+title: "Video. Fargo."
+title_html: "Video. Fargo."
 permalink: "/articles/upfiperiod_006940.html"
 objectid: "upfiperiod_006940"
 article_identifier: "UPFI-TCC-PER-00109.080"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 80
 issue_total: 100
-nearby: [{"id": "upfiperiod_006937", "title": "Video - Desperado.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006938", "title": "Video - Eskimo nell.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006939", "title": "Video - 55 days at Peking.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006940", "title": "Video - Fargo.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006941", "title": "Video - The grass is greener.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006942", "title": "Video - Ice cold in Alex.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006943", "title": "Video - In a year of 13 moons (in einem jahr mit 13 monden).", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006939", "title": "Video - 55 days at Peking."}
-next: {"id": "upfiperiod_006941", "title": "Video - The grass is greener."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Fargo,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Fargo.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - Fargo. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
+nearby: [{"id": "upfiperiod_006937", "title": "Video. Desperado.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006938", "title": "Video. Eskimo nell.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006939", "title": "Video. 55 days at Peking.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006940", "title": "Video. Fargo.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006941", "title": "Video. The grass is greener.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006942", "title": "Video. Ice cold in Alex.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006943", "title": "Video. In a year of 13 moons (in einem jahr mit 13 monden).", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006939", "title": "Video. 55 days at Peking."}
+next: {"id": "upfiperiod_006941", "title": "Video. The grass is greener."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Fargo,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 70.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Fargo.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 70.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. Fargo. <em>Sight and Sound</em>, <em>7</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

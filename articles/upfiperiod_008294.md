@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Stuart Little."
-title_html: "Video - Stuart Little."
+title: "Video. Stuart Little."
+title_html: "Video. Stuart Little."
 permalink: "/articles/upfiperiod_008294.html"
 objectid: "upfiperiod_008294"
 article_identifier: "UPFI-TCC-PER-00122.050"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 50
 issue_total: 99
-nearby: [{"id": "upfiperiod_008291", "title": "Video - Any given Sunday.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008292", "title": "Video - Deuce Bigalow: male gigolo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008293", "title": "Video - Down to you.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008294", "title": "Video - Stuart Little.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008295", "title": "Video - Final destination.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008296", "title": "Video - Hanging up.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008297", "title": "Video - House!", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008293", "title": "Video - Down to you."}
-next: {"id": "upfiperiod_008295", "title": "Video - Final destination."}
-citations: {"chicago": "Danny Leigh, “Video - Stuart Little,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video - Stuart Little.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video - Stuart Little. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
+nearby: [{"id": "upfiperiod_008291", "title": "Video. Any given Sunday.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008292", "title": "Video. Deuce Bigalow: male gigolo.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008293", "title": "Video. Down to you.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008294", "title": "Video. Stuart Little.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_008295", "title": "Video. Final destination.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008296", "title": "Video. Hanging up.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008297", "title": "Video. House!", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008293", "title": "Video. Down to you."}
+next: {"id": "upfiperiod_008295", "title": "Video. Final destination."}
+citations: {"chicago": "Danny Leigh, “Video. Stuart Little,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 60.", "mla": "Leigh, Danny. “Video. Stuart Little.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 60.", "apa": "Leigh, D. (2000, Dec). Video. Stuart Little. <em>Sight and Sound</em>, <em>10</em>(12), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

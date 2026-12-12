@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Judgement at Nuremberg."
-title_html: "Video - Judgement at Nuremberg."
+title: "Video. Judgement at Nuremberg."
+title_html: "Video. Judgement at Nuremberg."
 permalink: "/articles/upfiperiod_007799.html"
 objectid: "upfiperiod_007799"
 article_identifier: "UPFI-TCC-PER-00117.115"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 115
 issue_total: 129
-nearby: [{"id": "upfiperiod_007796", "title": "Video - A generation (pokolenie).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007797", "title": "Video - Goodbye, Mr. Chips.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007798", "title": "Video - It's a wonderful life.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007799", "title": "Video - Judgement at Nuremberg.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007800", "title": "Video - Michael.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007801", "title": "Video - The mirror has two faces.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007802", "title": "Video - One plus one.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007798", "title": "Video - It's a wonderful life."}
-next: {"id": "upfiperiod_007800", "title": "Video - Michael."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Judgement at Nuremberg,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Judgement at Nuremberg.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Judgement at Nuremberg. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
+nearby: [{"id": "upfiperiod_007796", "title": "Video. A generation (pokolenie).", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007797", "title": "Video. Goodbye, Mr. Chips.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007798", "title": "Video. It's a wonderful life.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007799", "title": "Video. Judgement at Nuremberg.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007800", "title": "Video. Michael.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007801", "title": "Video. The mirror has two faces.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007802", "title": "Video. One plus one.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007798", "title": "Video. It's a wonderful life."}
+next: {"id": "upfiperiod_007800", "title": "Video. Michael."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Judgement at Nuremberg,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Judgement at Nuremberg.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Judgement at Nuremberg. <em>Sight and Sound</em>, <em>8</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

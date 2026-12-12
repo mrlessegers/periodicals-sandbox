@@ -26,7 +26,7 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 38
-nearby: [{"id": "upfiperiod_001122", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001123", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001124", "title": "Hollywood Gothic - Invasion America.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001125", "title": "Hollywood Gothic - Genre Genies.", "pages": "pp. 5-6 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001122", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001123", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001124", "title": "Hollywood Gothic. Invasion America.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001125", "title": "Hollywood Gothic. Genre Genies.", "pages": "pp. 5-6 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001123", "title": "Release Schedule."}
 citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 30, no. 1 (May 1998): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 30, no. 1, May 1998, p. 3.", "apa": "Clarke, F. S. (1998, May). Editorial. <em>Cinefantastique</em>, <em>30</em>(1), 3."}

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Captain America civil war."
-title_html: "Reviews - Captain America civil war."
+title: "Reviews. Captain America civil war."
+title_html: "Reviews. Captain America civil war."
 permalink: "/articles/upfiperiod_008882.html"
 objectid: "upfiperiod_008882"
 article_identifier: "UPFI-TCC-PER-00128.042"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 42
 issue_total: 91
-nearby: [{"id": "upfiperiod_008879", "title": "Reviews - Baskin.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008880", "title": "Reviews - Blood orange.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008881", "title": "Reviews - The boss.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008882", "title": "Reviews - Captain America civil war.", "pages": "pp. 71-72 (2 p)", "here": true}, {"id": "upfiperiod_008883", "title": "Reviews - The colony.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_008884", "title": "Reviews - Crazy about Tiffany's.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008885", "title": "Reviews - The darkness.", "pages": "pp. 73-74 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008881", "title": "Reviews - The boss."}
-next: {"id": "upfiperiod_008883", "title": "Reviews - The colony."}
-citations: {"chicago": "Chris Evans, “Reviews - Captain America civil war,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 71–72.", "mla": "Evans, Chris. “Reviews - Captain America civil war.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 71–72.", "apa": "Evans, C. (2016, July). Reviews - Captain America civil war. <em>Sight and Sound</em>, <em>26</em>(7), 71–72."}
+nearby: [{"id": "upfiperiod_008879", "title": "Reviews. Baskin.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008880", "title": "Reviews. Blood orange.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_008881", "title": "Reviews. The boss.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_008882", "title": "Reviews. Captain America civil war.", "pages": "pp. 71-72 (2 p)", "here": true}, {"id": "upfiperiod_008883", "title": "Reviews. The colony.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_008884", "title": "Reviews. Crazy about Tiffany's.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_008885", "title": "Reviews. The darkness.", "pages": "pp. 73-74 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008881", "title": "Reviews. The boss."}
+next: {"id": "upfiperiod_008883", "title": "Reviews. The colony."}
+citations: {"chicago": "Chris Evans, “Reviews. Captain America civil war,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 71–72.", "mla": "Evans, Chris. “Reviews. Captain America civil war.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, pp. 71–72.", "apa": "Evans, C. (2016, July). Reviews. Captain America civil war. <em>Sight and Sound</em>, <em>26</em>(7), 71–72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

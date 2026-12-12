@@ -26,9 +26,9 @@ issue_year: "1997"
 link_external: ""
 position: 5
 issue_total: 41
-nearby: [{"id": "upfiperiod_000987", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_000988", "title": "Hollywood Gothic - Contact.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000989", "title": "Hollywood Gothic - Loving the Dead.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000990", "title": "<em>Starship Troopers</em>.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_000991", "title": "<em>Obituaries - Jordan Cronenweth</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000992", "title": "<em>Obituaries - Jack Nance</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000993", "title": "<em>The Hunger</em>.", "pages": "p. 7 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_000989", "title": "Hollywood Gothic - Loving the Dead."}
-next: {"id": "upfiperiod_000991", "title": "<em>Obituaries - Jordan Cronenweth</em>."}
+nearby: [{"id": "upfiperiod_000987", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_000988", "title": "Hollywood Gothic. Contact.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000989", "title": "Hollywood Gothic. Loving the Dead.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000990", "title": "<em>Starship Troopers</em>.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_000991", "title": "<em>Obituaries. Jordan Cronenweth</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000992", "title": "<em>Obituaries. Jack Nance</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000993", "title": "<em>The Hunger</em>.", "pages": "p. 7 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_000989", "title": "Hollywood Gothic. Loving the Dead."}
+next: {"id": "upfiperiod_000991", "title": "<em>Obituaries. Jordan Cronenweth</em>."}
 citations: {"chicago": "Dan Persons, “<em>Starship Troopers</em>,” <em>Cinefantastique</em> 28, no. 10 (Apr 1997): 6.", "mla": "Persons, Dan. “<em>Starship Troopers</em>.” <em>Cinefantastique</em>, vol. 28, no. 10, Apr 1997, p. 6.", "apa": "Persons, D. (1997, Apr). Starship Troopers. <em>Cinefantastique</em>, <em>28</em>(10), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

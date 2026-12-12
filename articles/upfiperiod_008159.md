@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Television - Eire 3."
-title_html: "Television - Eire 3."
+title: "Television. Eire 3."
+title_html: "Television. Eire 3."
 permalink: "/articles/upfiperiod_008159.html"
 objectid: "upfiperiod_008159"
 article_identifier: "UPFI-TCC-PER-00121.021"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 21
 issue_total: 105
-nearby: [{"id": "upfiperiod_008156", "title": "Television - Declaration of independence.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008157", "title": "Television - In the fast lane.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008158", "title": "Television - View from the high street.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008159", "title": "Television - Eire 3.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_008160", "title": "Television - Are we beng served?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_008161", "title": "Reviews - On the beach - Saving private Ryan.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_008162", "title": "Reviews - All the little animals.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008158", "title": "Television - View from the high street."}
-next: {"id": "upfiperiod_008160", "title": "Television - Are we beng served?"}
-citations: {"chicago": "Ray Cathode, “Television - Eire 3,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 32.", "mla": "Cathode, Ray. “Television - Eire 3.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 32.", "apa": "Cathode, R. (1998, Sept). Television - Eire 3. <em>Sight and Sound</em>, <em>8</em>(9), 32."}
+nearby: [{"id": "upfiperiod_008156", "title": "Television. Declaration of independence.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008157", "title": "Television. In the fast lane.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008158", "title": "Television. View from the high street.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_008159", "title": "Television. Eire 3.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_008160", "title": "Television. Are we beng served?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_008161", "title": "Reviews. On the beach - Saving private Ryan.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_008162", "title": "Reviews. All the little animals.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008158", "title": "Television. View from the high street."}
+next: {"id": "upfiperiod_008160", "title": "Television. Are we beng served?"}
+citations: {"chicago": "Ray Cathode, “Television. Eire 3,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 32.", "mla": "Cathode, Ray. “Television. Eire 3.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, p. 32.", "apa": "Cathode, R. (1998, Sept). Television. Eire 3. <em>Sight and Sound</em>, <em>8</em>(9), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

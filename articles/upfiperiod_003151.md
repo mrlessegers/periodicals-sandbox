@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - After the fall."
-title_html: "Editorial - After the fall."
+title: "Editorial. After the fall."
+title_html: "Editorial. After the fall."
 permalink: "/articles/upfiperiod_003151.html"
 objectid: "upfiperiod_003151"
 article_identifier: "UPFI-TCC-PER-00078.001"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 1
 issue_total: 145
-nearby: [{"id": "upfiperiod_003151", "title": "Editorial - After the fall.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003152", "title": "Television - Hall of mirrors.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003153", "title": "London - Touch of evil.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003154", "title": "Once Upon a Time in Paris.", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_003151", "title": "Editorial. After the fall.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003152", "title": "Television. Hall of mirrors.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003153", "title": "London. Touch of evil.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003154", "title": "Once Upon a Time in Paris.", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_003152", "title": "Television - Hall of mirrors."}
-citations: {"chicago": "Philip Dodd, “Editorial - After the fall,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 3.", "mla": "Dodd, Philip. “Editorial - After the fall.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 3.", "apa": "Dodd, P. (1992, Sept). Editorial - After the fall. <em>Sight and Sound</em>, <em>2</em>(5), 3."}
+next: {"id": "upfiperiod_003152", "title": "Television. Hall of mirrors."}
+citations: {"chicago": "Philip Dodd, “Editorial. After the fall,” <em>Sight and Sound</em> 2, no. 5 (Sept 1992): 3.", "mla": "Dodd, Philip. “Editorial. After the fall.” <em>Sight and Sound</em>, vol. 2, no. 5, Sept 1992, p. 3.", "apa": "Dodd, P. (1992, Sept). Editorial. After the fall. <em>Sight and Sound</em>, <em>2</em>(5), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

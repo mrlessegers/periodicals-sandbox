@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Bad neighbours."
-title_html: "Reviews - Bad neighbours."
+title: "Reviews. Bad neighbours."
+title_html: "Reviews. Bad neighbours."
 permalink: "/articles/upfiperiod_008876.html"
 objectid: "upfiperiod_008876"
 article_identifier: "UPFI-TCC-PER-00128.036"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 36
 issue_total: 91
-nearby: [{"id": "upfiperiod_008873", "title": "Reviews - Adult life skills.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008874", "title": "Reviews - Alice through the looking glass.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008875", "title": "Reviews - Angry birds.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008876", "title": "Reviews - Bad neighbours.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_008877", "title": "Reviews - Bang gang (a modern love story).", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008878", "title": "Reviews - Barbershop a fresh cut.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008879", "title": "Reviews - Baskin.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008875", "title": "Reviews - Angry birds."}
-next: {"id": "upfiperiod_008877", "title": "Reviews - Bang gang (a modern love story)."}
-citations: {"chicago": "Jasper Sharp, “Reviews - Bad neighbours,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 67.", "mla": "Sharp, Jasper. “Reviews - Bad neighbours.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 67.", "apa": "Sharp, J. (2016, July). Reviews - Bad neighbours. <em>Sight and Sound</em>, <em>26</em>(7), 67."}
+nearby: [{"id": "upfiperiod_008873", "title": "Reviews. Adult life skills.", "pages": "p. 66 (1 p)", "here": false}, {"id": "upfiperiod_008874", "title": "Reviews. Alice through the looking glass.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_008875", "title": "Reviews. Angry birds.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_008876", "title": "Reviews. Bad neighbours.", "pages": "p. 67 (1 p)", "here": true}, {"id": "upfiperiod_008877", "title": "Reviews. Bang gang (a modern love story).", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_008878", "title": "Reviews. Barbershop a fresh cut.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_008879", "title": "Reviews. Baskin.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008875", "title": "Reviews. Angry birds."}
+next: {"id": "upfiperiod_008877", "title": "Reviews. Bang gang (a modern love story)."}
+citations: {"chicago": "Jasper Sharp, “Reviews. Bad neighbours,” <em>Sight and Sound</em> 26, no. 7 (July 2016): 67.", "mla": "Sharp, Jasper. “Reviews. Bad neighbours.” <em>Sight and Sound</em>, vol. 26, no. 7, July 2016, p. 67.", "apa": "Sharp, J. (2016, July). Reviews. Bad neighbours. <em>Sight and Sound</em>, <em>26</em>(7), 67."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

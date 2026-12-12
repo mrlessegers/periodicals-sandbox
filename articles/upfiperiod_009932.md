@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Closing shots - The Film Society of Lincoln Center special events."
-title_html: "Closing shots - The Film Society of Lincoln Center special events."
+title: "Closing shots. The Film Society of Lincoln Center special events."
+title_html: "Closing shots. The Film Society of Lincoln Center special events."
 permalink: "/articles/upfiperiod_009932.html"
 objectid: "upfiperiod_009932"
 article_identifier: "UPFI-TCC-PER-00148.071"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 71
 issue_total: 71
-nearby: [{"id": "upfiperiod_009929", "title": "In brief - Robert Bresson: a passion for film.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009930", "title": "The New Yorker theater and other scenes from a life at the movies.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009931", "title": "The moment of Psycho: how Alfred Hitchcock taught America to love murder.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009932", "title": "Closing shots - The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": true}]
+nearby: [{"id": "upfiperiod_009929", "title": "In brief. Robert Bresson: a passion for film.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009930", "title": "The New Yorker theater and other scenes from a life at the movies.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009931", "title": "The moment of Psycho: how Alfred Hitchcock taught America to love murder.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009932", "title": "Closing shots. The Film Society of Lincoln Center special events.", "pages": "p. 80 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_009931", "title": "The moment of Psycho: how Alfred Hitchcock taught America to love murder."}
 next: null
-citations: {"chicago": "“Closing shots - The Film Society of Lincoln Center special events,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 80.", "mla": "“Closing shots - The Film Society of Lincoln Center special events.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 80.", "apa": "(2009, Nov-Dec). Closing shots - The Film Society of Lincoln Center special events. <em>Film Comment</em>, <em>45</em>(6), 80."}
+citations: {"chicago": "“Closing shots. The Film Society of Lincoln Center special events,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 80.", "mla": "“Closing shots. The Film Society of Lincoln Center special events.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 80.", "apa": "(2009, Nov-Dec). Closing shots. The Film Society of Lincoln Center special events. <em>Film Comment</em>, <em>45</em>(6), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

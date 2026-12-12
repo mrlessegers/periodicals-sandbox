@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Tribeca: Downtown Moves Up."
-title_html: "Festivals - Tribeca: Downtown Moves Up. "
+title: "Festivals. Tribeca: Downtown Moves Up."
+title_html: "Festivals. Tribeca: Downtown Moves Up."
 permalink: "/articles/upfiperiod_009489.html"
 objectid: "upfiperiod_009489"
 article_identifier: "UPFI-TCC-PER-00141.037"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 37
 issue_total: 57
-nearby: [{"id": "upfiperiod_009486", "title": "Festivals - Cannes: Tough Love. ", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_009487", "title": "Festivals - Cannes: Nouvelle Vie. ", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009488", "title": "Cannes: Critics Choice. ", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009489", "title": "Festivals - Tribeca: Downtown Moves Up. ", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_009490", "title": "Storyboard - King of Handcuffs: New Fiction.", "pages": "pp. 66-71 (6 p)", "here": false}, {"id": "upfiperiod_009491", "title": "Review - Red Lights. ", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009492", "title": "Review - Los Angeles Plays Itself. ", "pages": "pp. 72-73 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009486", "title": "Festivals. Cannes: Tough Love.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_009487", "title": "Festivals. Cannes: Nouvelle Vie.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_009488", "title": "Cannes: Critics Choice. ", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_009489", "title": "Festivals. Tribeca: Downtown Moves Up.", "pages": "p. 64 (1 p)", "here": true}, {"id": "upfiperiod_009490", "title": "Storyboard. King of Handcuffs: New Fiction.", "pages": "pp. 66-71 (6 p)", "here": false}, {"id": "upfiperiod_009491", "title": "Review. Red Lights.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009492", "title": "Review. Los Angeles Plays Itself.", "pages": "pp. 72-73 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_009488", "title": "Cannes: Critics Choice. "}
-next: {"id": "upfiperiod_009490", "title": "Storyboard - King of Handcuffs: New Fiction."}
-citations: {"chicago": "Amy Taubin, “Festivals - Tribeca: Downtown Moves Up,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 64.", "mla": "Taubin, Amy. “Festivals - Tribeca: Downtown Moves Up.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 64.", "apa": "Taubin, A. (2004, July-Aug). Festivals - Tribeca: Downtown Moves Up. <em>Film Comment</em>, <em>40</em>(4), 64."}
+next: {"id": "upfiperiod_009490", "title": "Storyboard. King of Handcuffs: New Fiction."}
+citations: {"chicago": "Amy Taubin, “Festivals. Tribeca: Downtown Moves Up,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 64.", "mla": "Taubin, Amy. “Festivals. Tribeca: Downtown Moves Up.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 64.", "apa": "Taubin, A. (2004, July-Aug). Festivals. Tribeca: Downtown Moves Up. <em>Film Comment</em>, <em>40</em>(4), 64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

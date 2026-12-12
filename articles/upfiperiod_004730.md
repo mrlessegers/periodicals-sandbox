@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Le Jour se leve."
-title_html: "Video - <em>Le Jour se leve</em>."
+title: "Video. Le Jour se leve."
+title_html: "Video. <em>Le Jour se leve</em>."
 permalink: "/articles/upfiperiod_004730.html"
 objectid: "upfiperiod_004730"
 article_identifier: "UPFI-TCC-PER-00090.046"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 46
 issue_total: 112
-nearby: [{"id": "upfiperiod_004727", "title": "Video - <em>Mac</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004728", "title": "Video - <em>The Killing Box</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004729", "title": "Video - <em>Seduction: The Cruel Woman (Verfuhrung: die Grausame Frau)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004730", "title": "Video - <em>Le Jour se leve</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004731", "title": "Video - <em>The Refrigerator</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004732", "title": "Video - <em>Carlito's Way</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004733", "title": "Video - <em>The Age of Innoncence</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004729", "title": "Video - <em>Seduction: The Cruel Woman (Verfuhrung: die Grausame Frau)</em>."}
-next: {"id": "upfiperiod_004731", "title": "Video - <em>The Refrigerator</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Le Jour se leve</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Le Jour se leve</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Le Jour se leve. <em>Sight and Sound</em>, <em>4</em>(8), 59."}
+nearby: [{"id": "upfiperiod_004727", "title": "Video. <em>Mac</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004728", "title": "Video. <em>The Killing Box</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004729", "title": "Video. <em>Seduction: The Cruel Woman (Verfuhrung: die Grausame Frau)</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004730", "title": "Video. <em>Le Jour se leve</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_004731", "title": "Video. <em>The Refrigerator</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004732", "title": "Video. <em>Carlito's Way</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004733", "title": "Video. <em>The Age of Innoncence</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004729", "title": "Video. <em>Seduction: The Cruel Woman (Verfuhrung: die Grausame Frau)</em>."}
+next: {"id": "upfiperiod_004731", "title": "Video. <em>The Refrigerator</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Le Jour se leve</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Le Jour se leve</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Le Jour se leve. <em>Sight and Sound</em>, <em>4</em>(8), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

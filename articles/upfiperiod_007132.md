@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Welcome to the dollhouse."
-title_html: "Video - Welcome to the dollhouse."
+title: "Video. Welcome to the dollhouse."
+title_html: "Video. Welcome to the dollhouse."
 permalink: "/articles/upfiperiod_007132.html"
 objectid: "upfiperiod_007132"
 article_identifier: "UPFI-TCC-PER-00111.080"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 80
 issue_total: 125
-nearby: [{"id": "upfiperiod_007129", "title": "Video - Savage.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007130", "title": "Video - Caught.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007131", "title": "Video - Mother night.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007132", "title": "Video - Welcome to the dollhouse.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007133", "title": "Video - Stardust memories.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007134", "title": "Video - Letter from an unknown woman.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007135", "title": "Video - The crow: city of angels.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007131", "title": "Video - Mother night."}
-next: {"id": "upfiperiod_007133", "title": "Video - Stardust memories."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Welcome to the dollhouse,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Welcome to the dollhouse.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video - Welcome to the dollhouse. <em>Sight and Sound</em>, <em>7</em>(8), 59."}
+nearby: [{"id": "upfiperiod_007129", "title": "Video. Savage.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007130", "title": "Video. Caught.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007131", "title": "Video. Mother night.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007132", "title": "Video. Welcome to the dollhouse.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007133", "title": "Video. Stardust memories.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007134", "title": "Video. Letter from an unknown woman.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007135", "title": "Video. The crow: city of angels.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007131", "title": "Video. Mother night."}
+next: {"id": "upfiperiod_007133", "title": "Video. Stardust memories."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Welcome to the dollhouse,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Welcome to the dollhouse.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video. Welcome to the dollhouse. <em>Sight and Sound</em>, <em>7</em>(8), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

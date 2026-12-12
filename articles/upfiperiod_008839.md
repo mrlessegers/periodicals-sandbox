@@ -26,8 +26,8 @@ issue_year: "2014"
 link_external: ""
 position: 104
 issue_total: 104
-nearby: [{"id": "upfiperiod_008836", "title": "Books - Pan's labyrinth.", "pages": "p. 105 (1 p)", "here": false}, {"id": "upfiperiod_008837", "title": "Books - Hip hop on film.", "pages": "p. 106 (1 p)", "here": false}, {"id": "upfiperiod_008838", "title": "Books - Holocaust interactions.", "pages": "p. 106 (1 p)", "here": false}, {"id": "upfiperiod_008839", "title": "After hours.", "pages": "p. 106 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_008838", "title": "Books - Holocaust interactions."}
+nearby: [{"id": "upfiperiod_008836", "title": "Books. Pan's labyrinth.", "pages": "p. 105 (1 p)", "here": false}, {"id": "upfiperiod_008837", "title": "Books. Hip hop on film.", "pages": "p. 106 (1 p)", "here": false}, {"id": "upfiperiod_008838", "title": "Books. Holocaust interactions.", "pages": "p. 106 (1 p)", "here": false}, {"id": "upfiperiod_008839", "title": "After hours.", "pages": "p. 106 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_008838", "title": "Books. Holocaust interactions."}
 next: null
 citations: {"chicago": "Danny Leigh, “After hours,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 106.", "mla": "Leigh, Danny. “After hours.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 106.", "apa": "Leigh, D. (2014, Apr). After hours. <em>Sight and Sound</em>, <em>24</em>(4), 106."}
 location: "Teddy Co Periodical Collection Section"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Baby on Board."
-title_html: "Video - <em>Baby on Board</em>."
+title: "Video. Baby on Board."
+title_html: "Video. <em>Baby on Board</em>."
 permalink: "/articles/upfiperiod_004869.html"
 objectid: "upfiperiod_004869"
 article_identifier: "UPFI-TCC-PER-00091.072"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 72
 issue_total: 111
-nearby: [{"id": "upfiperiod_004866", "title": "Video - <em>Open Fire</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004867", "title": "Video - <em>Royce</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004868", "title": "Video - <em>The Assassins (US Title: The Point of No Return)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004869", "title": "Video - <em>Baby on Board</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004870", "title": "Video - <em>The Birth of a Nation</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004871", "title": "Video - <em>Chronicle of a Summer (Chronique d'un ete)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004872", "title": "Video - <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004868", "title": "Video - <em>The Assassins (US Title: The Point of No Return)</em>."}
-next: {"id": "upfiperiod_004870", "title": "Video - <em>The Birth of a Nation</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Baby on Board</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Baby on Board</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Baby on Board. <em>Sight and Sound</em>, <em>4</em>(9), 60."}
+nearby: [{"id": "upfiperiod_004866", "title": "Video. <em>Open Fire</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004867", "title": "Video. <em>Royce</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004868", "title": "Video. <em>The Assassins (US Title: The Point of No Return)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004869", "title": "Video. <em>Baby on Board</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004870", "title": "Video. <em>The Birth of a Nation</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004871", "title": "Video. <em>Chronicle of a Summer (Chronique d'un ete)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004872", "title": "Video. <em>Cinema Paradiso: The Special Edition (Nouvo CInema Paradiso)</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004868", "title": "Video. <em>The Assassins (US Title: The Point of No Return)</em>."}
+next: {"id": "upfiperiod_004870", "title": "Video. <em>The Birth of a Nation</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Baby on Board</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Baby on Board</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Baby on Board. <em>Sight and Sound</em>, <em>4</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

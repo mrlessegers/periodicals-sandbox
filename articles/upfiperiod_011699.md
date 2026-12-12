@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - A bay of blood."
-title_html: "Video tapevine - A bay of blood."
+title: "Video tapevine. A bay of blood."
+title_html: "Video tapevine. A bay of blood."
 permalink: "/articles/upfiperiod_011699.html"
 objectid: "upfiperiod_011699"
 article_identifier: "UPFI-TCC-PER-00162.009"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 9
 issue_total: 51
-nearby: [{"id": "upfiperiod_011696", "title": "Watchdog news - Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011697", "title": "Watchdog news - Sources.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011698", "title": "Video tapevine - Baiser voles.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_011699", "title": "Video tapevine - A bay of blood.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011700", "title": "Video tapevine - The case of the scorpion's tail.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011701", "title": "Video tapevine - Cabeza de vaca.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_011702", "title": "Video tapevine - Caged heat 3000.", "pages": "pp. 12-13 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011698", "title": "Video tapevine - Baiser voles."}
-next: {"id": "upfiperiod_011700", "title": "Video tapevine - The case of the scorpion's tail."}
-citations: {"chicago": "Brad Stevens, “Video tapevine - A bay of blood,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 10–11.", "mla": "Stevens, Brad. “Video tapevine - A bay of blood.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 10–11.", "apa": "Stevens, B. (1996, Mar-Apr). Video tapevine - A bay of blood. <em>Video Watchdog</em>, <em>1</em>(32), 10–11."}
+nearby: [{"id": "upfiperiod_011696", "title": "Watchdog news. Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011697", "title": "Watchdog news. Sources.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011698", "title": "Video tapevine. Baiser voles.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_011699", "title": "Video tapevine. A bay of blood.", "pages": "pp. 10-11 (2 p)", "here": true}, {"id": "upfiperiod_011700", "title": "Video tapevine. The case of the scorpion's tail.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011701", "title": "Video tapevine. Cabeza de vaca.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_011702", "title": "Video tapevine. Caged heat 3000.", "pages": "pp. 12-13 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011698", "title": "Video tapevine. Baiser voles."}
+next: {"id": "upfiperiod_011700", "title": "Video tapevine. The case of the scorpion's tail."}
+citations: {"chicago": "Brad Stevens, “Video tapevine. A bay of blood,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 10–11.", "mla": "Stevens, Brad. “Video tapevine. A bay of blood.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 10–11.", "apa": "Stevens, B. (1996, Mar-Apr). Video tapevine. A bay of blood. <em>Video Watchdog</em>, <em>1</em>(32), 10–11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

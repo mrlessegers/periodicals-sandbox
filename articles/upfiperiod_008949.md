@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema of punk - The filth and the fury."
-title_html: "Cinema of punk - The filth and the fury."
+title: "Cinema of punk. The filth and the fury."
+title_html: "Cinema of punk. The filth and the fury."
 permalink: "/articles/upfiperiod_008949.html"
 objectid: "upfiperiod_008949"
 article_identifier: "UPFI-TCC-PER-00129.017"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 17
 issue_total: 95
-nearby: [{"id": "upfiperiod_008946", "title": "The industry - The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry - The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals - The world at war.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_008949", "title": "Cinema of punk - The filth and the fury.", "pages": "pp. 20-23 (4 p)", "here": true}, {"id": "upfiperiod_008950", "title": "Cinema of punk - Gangs of New York.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_008951", "title": "Cinema of punk - Thurston Moore's Top 10 punk rock films.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_008952", "title": "Cinema of punk - England's dreaming.", "pages": "pp. 26-27 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008948", "title": "Festivals - The world at war."}
-next: {"id": "upfiperiod_008950", "title": "Cinema of punk - Gangs of New York."}
-citations: {"chicago": "Joh Savage, “Cinema of punk - The filth and the fury,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 20–23.", "mla": "Savage, Joh. “Cinema of punk - The filth and the fury.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 20–23.", "apa": "Savage, J. (2016, Aug). Cinema of punk - The filth and the fury. <em>Sight and Sound</em>, <em>26</em>(8), 20–23."}
+nearby: [{"id": "upfiperiod_008946", "title": "The industry. The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry. The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals. The world at war.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_008949", "title": "Cinema of punk. The filth and the fury.", "pages": "pp. 20-23 (4 p)", "here": true}, {"id": "upfiperiod_008950", "title": "Cinema of punk. Gangs of New York.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_008951", "title": "Cinema of punk. Thurston Moore's Top 10 punk rock films.", "pages": "p. 25 (1 p)", "here": false}, {"id": "upfiperiod_008952", "title": "Cinema of punk. England's dreaming.", "pages": "pp. 26-27 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008948", "title": "Festivals. The world at war."}
+next: {"id": "upfiperiod_008950", "title": "Cinema of punk. Gangs of New York."}
+citations: {"chicago": "Joh Savage, “Cinema of punk. The filth and the fury,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 20–23.", "mla": "Savage, Joh. “Cinema of punk. The filth and the fury.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, pp. 20–23.", "apa": "Savage, J. (2016, Aug). Cinema of punk. The filth and the fury. <em>Sight and Sound</em>, <em>26</em>(8), 20–23."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

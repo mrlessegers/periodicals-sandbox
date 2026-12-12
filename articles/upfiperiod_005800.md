@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obsession - Eternal yearning."
-title_html: "Obsession - Eternal yearning."
+title: "Obsession. Eternal yearning."
+title_html: "Obsession. Eternal yearning."
 permalink: "/articles/upfiperiod_005800.html"
 objectid: "upfiperiod_005800"
 article_identifier: "UPFI-TCC-PER-00100.020"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 20
 issue_total: 94
-nearby: [{"id": "upfiperiod_005797", "title": "Sexuality and the Heritage.", "pages": "pp. 32-34 (2 p)", "here": false}, {"id": "upfiperiod_005798", "title": "Films for a Spanish Republic", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005799", "title": "Gunfire.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_005800", "title": "Obsession - Eternal yearning.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_005801", "title": "Reviews - <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews - <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_005803", "title": "Reviews - <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005797", "title": "Sexuality and the Heritage.", "pages": "pp. 32-34 (2 p)", "here": false}, {"id": "upfiperiod_005798", "title": "Films for a Spanish Republic", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005799", "title": "Gunfire.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_005800", "title": "Obsession. Eternal yearning.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_005801", "title": "Reviews. <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews. <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_005803", "title": "Reviews. <em>Clueless</em>.", "pages": "p. 46 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_005799", "title": "Gunfire."}
-next: {"id": "upfiperiod_005801", "title": "Reviews - <em>Canadian Bacon</em>."}
-citations: {"chicago": "Benjamin Ross, “Obsession - Eternal yearning,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 42.", "mla": "Ross, Benjamin. “Obsession - Eternal yearning.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 42.", "apa": "Ross, B. (1995, Oct). Obsession - Eternal yearning. <em>Sight and Sound</em>, <em>5</em>(10), 42."}
+next: {"id": "upfiperiod_005801", "title": "Reviews. <em>Canadian Bacon</em>."}
+citations: {"chicago": "Benjamin Ross, “Obsession. Eternal yearning,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 42.", "mla": "Ross, Benjamin. “Obsession. Eternal yearning.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, p. 42.", "apa": "Ross, B. (1995, Oct). Obsession. Eternal yearning. <em>Sight and Sound</em>, <em>5</em>(10), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

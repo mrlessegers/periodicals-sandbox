@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - National lampoon's dad's weekend off."
-title_html: "Video - National lampoon's dad's weekend off."
+title: "Video. National lampoon's dad's weekend off."
+title_html: "Video. National lampoon's dad's weekend off."
 permalink: "/articles/upfiperiod_007653.html"
 objectid: "upfiperiod_007653"
 article_identifier: "UPFI-TCC-PER-00116.066"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 66
 issue_total: 96
-nearby: [{"id": "upfiperiod_007650", "title": "Video - The invader.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007651", "title": "Video - Lookin' Italian.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007652", "title": "Video - Mother.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007653", "title": "Video - National lampoon's dad's weekend off.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007654", "title": "Private view - an emotional rollercoaster.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007655", "title": "Video - Ratchet.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007656", "title": "Video - Ai no borel/ empire of passion.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007652", "title": "Video - Mother."}
-next: {"id": "upfiperiod_007654", "title": "Private view - an emotional rollercoaster."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - National lampoon's dad's weekend off,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - National lampoon's dad's weekend off.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - National lampoon's dad's weekend off. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
+nearby: [{"id": "upfiperiod_007650", "title": "Video. The invader.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007651", "title": "Video. Lookin' Italian.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007652", "title": "Video. Mother.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007653", "title": "Video. National lampoon's dad's weekend off.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007654", "title": "Private view. an emotional rollercoaster.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007655", "title": "Video. Ratchet.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007656", "title": "Video. Ai no borel/ empire of passion.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007652", "title": "Video. Mother."}
+next: {"id": "upfiperiod_007654", "title": "Private view. an emotional rollercoaster."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. National lampoon's dad's weekend off,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. National lampoon's dad's weekend off.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. National lampoon's dad's weekend off. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Enthusiasm."
-title_html: "DVD Reviews - Enthusiasm."
+title: "DVD Reviews. Enthusiasm."
+title_html: "DVD Reviews. Enthusiasm."
 permalink: "/articles/upfiperiod_002455.html"
 objectid: "upfiperiod_002455"
 article_identifier: "UPFI-TCC-PER-00063.021"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 21
 issue_total: 39
-nearby: [{"id": "upfiperiod_002452", "title": "DVD Reviews - Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_002453", "title": "DVD Reviews - The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews - The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002455", "title": "DVD Reviews - Enthusiasm.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002456", "title": "DVD Reviews - Hands Over the City.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002457", "title": "DVD Reviews - I Was a Teenage Movie Maker.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002458", "title": "DVD Reviews - The Naked Spur.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002454", "title": "DVD Reviews - The Best of Youth."}
-next: {"id": "upfiperiod_002456", "title": "DVD Reviews - Hands Over the City."}
-citations: {"chicago": "G. J. Buckell, “DVD Reviews - Enthusiasm,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 72.", "mla": "Buckell, G. J.. “DVD Reviews - Enthusiasm.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 72.", "apa": "Buckell, G. J. (2006, Winter). DVD Reviews - Enthusiasm. <em>Cineaste</em>, <em>32</em>(1), 72."}
+nearby: [{"id": "upfiperiod_002452", "title": "DVD Reviews. Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_002453", "title": "DVD Reviews. The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews. The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002455", "title": "DVD Reviews. Enthusiasm.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002456", "title": "DVD Reviews. Hands Over the City.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002457", "title": "DVD Reviews. I Was a Teenage Movie Maker.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_002458", "title": "DVD Reviews. The Naked Spur.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002454", "title": "DVD Reviews. The Best of Youth."}
+next: {"id": "upfiperiod_002456", "title": "DVD Reviews. Hands Over the City."}
+citations: {"chicago": "G. J. Buckell, “DVD Reviews. Enthusiasm,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 72.", "mla": "Buckell, G. J.. “DVD Reviews. Enthusiasm.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, p. 72.", "apa": "Buckell, G. J. (2006, Winter). DVD Reviews. Enthusiasm. <em>Cineaste</em>, <em>32</em>(1), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - The Best Government Money Can Buy?"
-title_html: "Short Takes - The Best Government Money Can Buy?"
+title: "Short Takes. The Best Government Money Can Buy?"
+title_html: "Short Takes. The Best Government Money Can Buy?"
 permalink: "/articles/upfiperiod_002597.html"
 objectid: "upfiperiod_002597"
 article_identifier: "UPFI-TCC-PER-00066.030"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 30
 issue_total: 34
-nearby: [{"id": "upfiperiod_002594", "title": "Book Reviews - They Live.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_002595", "title": "Book Reviews - Soul Searching: Black-Themed Cinema from the March on Washington to the Rise of Blaxploitation.", "pages": "pp. 66-68 (2 p)", "here": false}, {"id": "upfiperiod_002596", "title": "Book Reviews - Frederick Wiseman.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_002597", "title": "Short Takes - The Best Government Money Can Buy?", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002598", "title": "Short Takes - Disco and Atomic War.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002599", "title": "Short Takes - The Desert of Forbidden Art.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002600", "title": "Short Takes - Henri-Georges Clouzot's Inferno.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002596", "title": "Book Reviews - Frederick Wiseman."}
-next: {"id": "upfiperiod_002598", "title": "Short Takes - Disco and Atomic War."}
-citations: {"chicago": "Nicolas Forster, “Short Takes - The Best Government Money Can Buy?,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 72.", "mla": "Forster, Nicolas. “Short Takes - The Best Government Money Can Buy?.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 72.", "apa": "Forster, N. (2011, Summer). Short Takes - The Best Government Money Can Buy?. <em>Cineaste</em>, <em>36</em>(3), 72."}
+nearby: [{"id": "upfiperiod_002594", "title": "Book Reviews. They Live.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_002595", "title": "Book Reviews. Soul Searching: Black-Themed Cinema from the March on Washington to the Rise of Blaxploitation.", "pages": "pp. 66-68 (2 p)", "here": false}, {"id": "upfiperiod_002596", "title": "Book Reviews. Frederick Wiseman.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_002597", "title": "Short Takes. The Best Government Money Can Buy?", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002598", "title": "Short Takes. Disco and Atomic War.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002599", "title": "Short Takes. The Desert of Forbidden Art.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002600", "title": "Short Takes. Henri-Georges Clouzot's Inferno.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002596", "title": "Book Reviews. Frederick Wiseman."}
+next: {"id": "upfiperiod_002598", "title": "Short Takes. Disco and Atomic War."}
+citations: {"chicago": "Nicolas Forster, “Short Takes. The Best Government Money Can Buy?,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 72.", "mla": "Forster, Nicolas. “Short Takes. The Best Government Money Can Buy?.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 72.", "apa": "Forster, N. (2011, Summer). Short Takes. The Best Government Money Can Buy?. <em>Cineaste</em>, <em>36</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

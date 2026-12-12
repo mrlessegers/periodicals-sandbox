@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obituaries - Roddy McDowall."
-title_html: "Obituaries - Roddy McDowall."
+title: "Obituaries. Roddy McDowall."
+title_html: "Obituaries. Roddy McDowall."
 permalink: "/articles/upfiperiod_001367.html"
 objectid: "upfiperiod_001367"
 article_identifier: "UPFI-TCC-PER-00031.006"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 6
 issue_total: 68
-nearby: [{"id": "upfiperiod_001364", "title": "Hollywood Gothic - Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001365", "title": "Obituaries - Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries - Jean Marais.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001367", "title": "Obituaries - Roddy McDowall.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001368", "title": "Lavander Castle.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001369", "title": "Land of the Lost.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001370", "title": "Genre Alive & Well.", "pages": "p. 6 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001366", "title": "Obituaries - Jean Marais."}
+nearby: [{"id": "upfiperiod_001364", "title": "Hollywood Gothic. Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001365", "title": "Obituaries. Bob Kane.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001366", "title": "Obituaries. Jean Marais.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001367", "title": "Obituaries. Roddy McDowall.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_001368", "title": "Lavander Castle.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001369", "title": "Land of the Lost.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001370", "title": "Genre Alive & Well.", "pages": "p. 6 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001366", "title": "Obituaries. Jean Marais."}
 next: {"id": "upfiperiod_001368", "title": "Lavander Castle."}
-citations: {"chicago": "Jay Stevenson, “Obituaries - Roddy McDowall,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 5.", "mla": "Stevenson, Jay. “Obituaries - Roddy McDowall.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 5.", "apa": "Stevenson, J. (1999, Feb). Obituaries - Roddy McDowall. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 5."}
+citations: {"chicago": "Jay Stevenson, “Obituaries. Roddy McDowall,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 5.", "mla": "Stevenson, Jay. “Obituaries. Roddy McDowall.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 5.", "apa": "Stevenson, J. (1999, Feb). Obituaries. Roddy McDowall. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

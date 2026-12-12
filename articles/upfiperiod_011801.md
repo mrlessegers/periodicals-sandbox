@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - The woman who came back."
-title_html: "Video tapevine - The woman who came back."
+title: "Video tapevine. The woman who came back."
+title_html: "Video tapevine. The woman who came back."
 permalink: "/articles/upfiperiod_011801.html"
 objectid: "upfiperiod_011801"
 article_identifier: "UPFI-TCC-PER-00164.020"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 20
 issue_total: 43
-nearby: [{"id": "upfiperiod_011798", "title": "Video tapevine - Schlock!", "pages": "pp. 22-24 (3 p)", "here": false}, {"id": "upfiperiod_011799", "title": "Video tapevine - Sofi.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_011800", "title": "Video tapevine - Two-lane blacktop.", "pages": "pp. 25-27 (3 p)", "here": false}, {"id": "upfiperiod_011801", "title": "Video tapevine - The woman who came back.", "pages": "pp. 27-28 (2 p)", "here": true}, {"id": "upfiperiod_011802", "title": "Tapes from the attic - The deadly and the beautiful.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_011803", "title": "\"Viddy well?\" a look at the Stanley Kubrick collection.", "pages": "pp. 28-42 (15 p)", "here": false}, {"id": "upfiperiod_011804", "title": "Discs - Bay of blod.", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011800", "title": "Video tapevine - Two-lane blacktop."}
-next: {"id": "upfiperiod_011802", "title": "Tapes from the attic - The deadly and the beautiful."}
-citations: {"chicago": "Richard Harland Smith, “Video tapevine - The woman who came back,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 27–28.", "mla": "Smith, Richard Harland. “Video tapevine - The woman who came back.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 27–28.", "apa": "Smith, R. H. (2000, Apr). Video tapevine - The woman who came back. <em>Video Watchdog</em>, <em>1</em>(58), 27–28."}
+nearby: [{"id": "upfiperiod_011798", "title": "Video tapevine. Schlock!", "pages": "pp. 22-24 (3 p)", "here": false}, {"id": "upfiperiod_011799", "title": "Video tapevine. Sofi.", "pages": "pp. 24-25 (2 p)", "here": false}, {"id": "upfiperiod_011800", "title": "Video tapevine. Two-lane blacktop.", "pages": "pp. 25-27 (3 p)", "here": false}, {"id": "upfiperiod_011801", "title": "Video tapevine. The woman who came back.", "pages": "pp. 27-28 (2 p)", "here": true}, {"id": "upfiperiod_011802", "title": "Tapes from the attic. The deadly and the beautiful.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_011803", "title": "\"Viddy well?\" a look at the Stanley Kubrick collection.", "pages": "pp. 28-42 (15 p)", "here": false}, {"id": "upfiperiod_011804", "title": "Discs. Bay of blod.", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011800", "title": "Video tapevine. Two-lane blacktop."}
+next: {"id": "upfiperiod_011802", "title": "Tapes from the attic. The deadly and the beautiful."}
+citations: {"chicago": "Richard Harland Smith, “Video tapevine. The woman who came back,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 27–28.", "mla": "Smith, Richard Harland. “Video tapevine. The woman who came back.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 27–28.", "apa": "Smith, R. H. (2000, Apr). Video tapevine. The woman who came back. <em>Video Watchdog</em>, <em>1</em>(58), 27–28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

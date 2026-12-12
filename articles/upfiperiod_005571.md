@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Muriel's Wedding."
-title_html: "Books - Muriel's Wedding."
+title: "Books. Muriel's Wedding."
+title_html: "Books. Muriel's Wedding."
 permalink: "/articles/upfiperiod_005571.html"
 objectid: "upfiperiod_005571"
 article_identifier: "UPFI-TCC-PER-00098.049"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 49
 issue_total: 147
-nearby: [{"id": "upfiperiod_005568", "title": "Books - Science Fiction Audiences: Watching Doctor Who and Star Trek.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005569", "title": "Books - Barcelon and Metropolitan: Tales of Two Cities.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005570", "title": "Books - Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books - Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005572", "title": "Books - Naked and Other Screenplays.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005573", "title": "Books - Rob Roy.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005574", "title": "Books - Screen Writings: Scripts and Texts by Independent Filmmakers.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005570", "title": "Books - Don Juan De Marco."}
-next: {"id": "upfiperiod_005572", "title": "Books - Naked and Other Screenplays."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Muriel's Wedding,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books - Muriel's Wedding.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Muriel's Wedding. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
+nearby: [{"id": "upfiperiod_005568", "title": "Books. Science Fiction Audiences: Watching Doctor Who and Star Trek.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005569", "title": "Books. Barcelon and Metropolitan: Tales of Two Cities.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005570", "title": "Books. Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books. Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005572", "title": "Books. Naked and Other Screenplays.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005573", "title": "Books. Rob Roy.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005574", "title": "Books. Screen Writings: Scripts and Texts by Independent Filmmakers.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005570", "title": "Books. Don Juan De Marco."}
+next: {"id": "upfiperiod_005572", "title": "Books. Naked and Other Screenplays."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Muriel's Wedding,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books. Muriel's Wedding.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Muriel's Wedding. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

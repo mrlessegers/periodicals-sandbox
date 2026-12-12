@@ -26,8 +26,8 @@ issue_year: "2003"
 link_external: ""
 position: 7
 issue_total: 31
-nearby: [{"id": "upfiperiod_009307", "title": "First Look: Liberty and Homeland.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009308", "title": "Sound and Vision - Demonlover. ", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009309", "title": "Sound and Vision - Manhatta. ", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009310", "title": "Critics Choice.", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_009311", "title": "Discovery: Diego Lerman.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009312", "title": "Movie of the Moment: Demonlover.", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_009313", "title": "Part of the Problem. ", "pages": "pp. 26-33 (8 p)", "here": false}]
-prev: {"id": "upfiperiod_009309", "title": "Sound and Vision - Manhatta. "}
+nearby: [{"id": "upfiperiod_009307", "title": "First Look: Liberty and Homeland.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009308", "title": "Sound and Vision. Demonlover.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009309", "title": "Sound and Vision. Manhatta.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_009310", "title": "Critics Choice.", "pages": "p. 19 (1 p)", "here": true}, {"id": "upfiperiod_009311", "title": "Discovery: Diego Lerman.", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_009312", "title": "Movie of the Moment: Demonlover.", "pages": "pp. 22-25 (4 p)", "here": false}, {"id": "upfiperiod_009313", "title": "Part of the Problem. ", "pages": "pp. 26-33 (8 p)", "here": false}]
+prev: {"id": "upfiperiod_009309", "title": "Sound and Vision. Manhatta."}
 next: {"id": "upfiperiod_009311", "title": "Discovery: Diego Lerman."}
 citations: {"chicago": "“Critics Choice,” <em>Film Comment</em> 39, no. 5 (Sept-Oct 2003): 19.", "mla": "“Critics Choice.” <em>Film Comment</em>, vol. 39, no. 5, Sept-Oct 2003, p. 19.", "apa": "(2003, Sept-Oct). Critics Choice. <em>Film Comment</em>, <em>39</em>(5), 19."}
 location: "Teddy Co Periodical Collection Section"

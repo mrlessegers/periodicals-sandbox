@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Tombstone."
-title_html: "Video - <em>Tombstone</em>."
+title: "Video. Tombstone."
+title_html: "Video. <em>Tombstone</em>."
 permalink: "/articles/upfiperiod_004852.html"
 objectid: "upfiperiod_004852"
 article_identifier: "UPFI-TCC-PER-00091.055"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 55
 issue_total: 111
-nearby: [{"id": "upfiperiod_004849", "title": "Video - <em>The Remains of the Day</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004850", "title": "Video - <em>The Saint of Fort Washington</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004851", "title": "Video - <em>The Three Musketeers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004852", "title": "Video - <em>Tombstone</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004853", "title": "Video - <em>Alien Intruder</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004854", "title": "Video - <em>Arctic Blue</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004855", "title": "Video - <em>Babewatch</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004851", "title": "Video - <em>The Three Musketeers</em>."}
-next: {"id": "upfiperiod_004853", "title": "Video - <em>Alien Intruder</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Tombstone</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Tombstone</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video - Tombstone. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
+nearby: [{"id": "upfiperiod_004849", "title": "Video. <em>The Remains of the Day</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004850", "title": "Video. <em>The Saint of Fort Washington</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004851", "title": "Video. <em>The Three Musketeers</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004852", "title": "Video. <em>Tombstone</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004853", "title": "Video. <em>Alien Intruder</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004854", "title": "Video. <em>Arctic Blue</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004855", "title": "Video. <em>Babewatch</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004851", "title": "Video. <em>The Three Musketeers</em>."}
+next: {"id": "upfiperiod_004853", "title": "Video. <em>Alien Intruder</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Tombstone</em>,” <em>Sight and Sound</em> 4, no. 9 (Sept 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Tombstone</em>.” <em>Sight and Sound</em>, vol. 4, no. 9, Sept 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Sept). Video. Tombstone. <em>Sight and Sound</em>, <em>4</em>(9), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

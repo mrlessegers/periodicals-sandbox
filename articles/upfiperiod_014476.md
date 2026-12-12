@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - Home satellite industry update."
-title_html: "Hardware reviews - Home satellite industry update."
+title: "Hardware reviews. Home satellite industry update."
+title_html: "Hardware reviews. Home satellite industry update."
 permalink: "/articles/upfiperiod_014476.html"
 objectid: "upfiperiod_014476"
 article_identifier: "UPFI-TCC-PER-00172.021"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 21
 issue_total: 51
-nearby: [{"id": "upfiperiod_014473", "title": "Hardware reviews - The M&K MX-1000CC sub-woofing out those lows.", "pages": "pp. 82-86 (5 p)", "here": false}, {"id": "upfiperiod_014474", "title": "Hardware reviews - The Canon L1 camcorder going to great lengths.", "pages": "pp. 87-91 (5 p)", "here": false}, {"id": "upfiperiod_014475", "title": "Hardware reviews - Home satellite dishes for the city dwellers three winners.", "pages": "pp. 92-96 (5 p)", "here": false}, {"id": "upfiperiod_014476", "title": "Hardware reviews - Home satellite industry update.", "pages": "p. 97 (1 p)", "here": true}, {"id": "upfiperiod_014477", "title": "Hardware reviews - Magic elixirs, love potions, and snake oil or how I learned to stop worrying and love my laserdiscs.", "pages": "pp. 98-100 (3 p)", "here": false}, {"id": "upfiperiod_014478", "title": "Software reviews - Terminator a question of time and space David Morrell finds it's all relative.", "pages": "pp. 102-107 (6 p)", "here": false}, {"id": "upfiperiod_014479", "title": "Software reviews - HP's ten bst films of 1991.", "pages": "pp. 108-11 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_014475", "title": "Hardware reviews - Home satellite dishes for the city dwellers three winners."}
-next: {"id": "upfiperiod_014477", "title": "Hardware reviews - Magic elixirs, love potions, and snake oil or how I learned to stop worrying and love my laserdiscs."}
-citations: {"chicago": "Charles Wood, “Hardware reviews - Home satellite industry update,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 97.", "mla": "Wood, Charles. “Hardware reviews - Home satellite industry update.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, p. 97.", "apa": "Wood, C. (1992, Spring). Hardware reviews - Home satellite industry update. <em>The Perfect Vision</em>, <em>4</em>(13), 97."}
+nearby: [{"id": "upfiperiod_014473", "title": "Hardware reviews. The M&K MX-1000CC sub-woofing out those lows.", "pages": "pp. 82-86 (5 p)", "here": false}, {"id": "upfiperiod_014474", "title": "Hardware reviews. The Canon L1 camcorder going to great lengths.", "pages": "pp. 87-91 (5 p)", "here": false}, {"id": "upfiperiod_014475", "title": "Hardware reviews. Home satellite dishes for the city dwellers three winners.", "pages": "pp. 92-96 (5 p)", "here": false}, {"id": "upfiperiod_014476", "title": "Hardware reviews. Home satellite industry update.", "pages": "p. 97 (1 p)", "here": true}, {"id": "upfiperiod_014477", "title": "Hardware reviews. Magic elixirs, love potions, and snake oil or how I learned to stop worrying and love my laserdiscs.", "pages": "pp. 98-100 (3 p)", "here": false}, {"id": "upfiperiod_014478", "title": "Software reviews. Terminator a question of time and space David Morrell finds it's all relative.", "pages": "pp. 102-107 (6 p)", "here": false}, {"id": "upfiperiod_014479", "title": "Software reviews. HP's ten bst films of 1991.", "pages": "pp. 108-11 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_014475", "title": "Hardware reviews. Home satellite dishes for the city dwellers three winners."}
+next: {"id": "upfiperiod_014477", "title": "Hardware reviews. Magic elixirs, love potions, and snake oil or how I learned to stop worrying and love my laserdiscs."}
+citations: {"chicago": "Charles Wood, “Hardware reviews. Home satellite industry update,” <em>The Perfect Vision</em> 4, no. 13 (Spring 1992): 97.", "mla": "Wood, Charles. “Hardware reviews. Home satellite industry update.” <em>The Perfect Vision</em>, vol. 4, no. 13, Spring 1992, p. 97.", "apa": "Wood, C. (1992, Spring). Hardware reviews. Home satellite industry update. <em>The Perfect Vision</em>, <em>4</em>(13), 97."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Hawks and Sparrows (Uccellacci e uccellini)."
-title_html: "Video - Hawks and Sparrows (Uccellacci e uccellini)."
+title: "Video. Hawks and Sparrows (Uccellacci e uccellini)."
+title_html: "Video. Hawks and Sparrows (Uccellacci e uccellini)."
 permalink: "/articles/upfiperiod_005420.html"
 objectid: "upfiperiod_005420"
 article_identifier: "UPFI-TCC-PER-00096.104"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 104
 issue_total: 108
-nearby: [{"id": "upfiperiod_005417", "title": "Video - Dirty Ho (Lantou He).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005418", "title": "Video - A Girl Called Keetje Tippel (Keetje Tippel).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005419", "title": "Video - Hard Boiled : The Last Blood.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005420", "title": "Video - Hawks and Sparrows (Uccellacci e uccellini).", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005421", "title": "Video - The Holy Virgin vs the Evil Dead.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005422", "title": "Video - Lethal Panther.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005423", "title": "Video - The Monastery of Sendomir (Klostret I Sendomir).", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005419", "title": "Video - Hard Boiled : The Last Blood."}
-next: {"id": "upfiperiod_005421", "title": "Video - The Holy Virgin vs the Evil Dead."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Hawks and Sparrows (Uccellacci e uccellini),” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - Hawks and Sparrows (Uccellacci e uccellini).” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 63.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Hawks and Sparrows (Uccellacci e uccellini). <em>Sight and Sound</em>, <em>5</em>(3), 63."}
+nearby: [{"id": "upfiperiod_005417", "title": "Video. Dirty Ho (Lantou He).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005418", "title": "Video. A Girl Called Keetje Tippel (Keetje Tippel).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005419", "title": "Video. Hard Boiled : The Last Blood.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005420", "title": "Video. Hawks and Sparrows (Uccellacci e uccellini).", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005421", "title": "Video. The Holy Virgin vs the Evil Dead.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005422", "title": "Video. Lethal Panther.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005423", "title": "Video. The Monastery of Sendomir (Klostret I Sendomir).", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005419", "title": "Video. Hard Boiled : The Last Blood."}
+next: {"id": "upfiperiod_005421", "title": "Video. The Holy Virgin vs the Evil Dead."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Hawks and Sparrows (Uccellacci e uccellini),” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. Hawks and Sparrows (Uccellacci e uccellini).” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 63.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Hawks and Sparrows (Uccellacci e uccellini). <em>Sight and Sound</em>, <em>5</em>(3), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

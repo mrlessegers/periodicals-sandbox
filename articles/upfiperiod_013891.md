@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Ax 'Em (YORK URBAN)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Ax 'Em</em> (YORK URBAN)."
+title: "The Video Eye of Dr. Cyclops. Ax 'Em (YORK URBAN)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Ax 'Em</em> (YORK URBAN)."
 permalink: "/articles/upfiperiod_013891.html"
 objectid: "upfiperiod_013891"
 article_identifier: "UPFI-TCC-PER-00278.007"
@@ -26,10 +26,10 @@ issue_year: "2002"
 link_external: ""
 position: 7
 issue_total: 19
-nearby: [{"id": "upfiperiod_013888", "title": "The Video Eye of Dr. Cyclops - <em>Teenage Caveman</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013889", "title": "The Video Eye of Dr. Cyclops - <em>American Psycho II: All American Girl</em> (LIONS GATE).", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_013890", "title": "The Video Eye of Dr. Cyclops - <em>Rachel's Attic</em> (VISION FACTORY).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013891", "title": "The Video Eye of Dr. Cyclops - <em>Ax 'Em</em> (YORK URBAN).", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_013892", "title": "Ghost Ship: Evil Floats", "pages": "pp. 34-39 (6 p)", "here": false}, {"id": "upfiperiod_013893", "title": "Buffy and Angel's Hall of Fame", "pages": "pp. 40-44 (5 p)", "here": false}, {"id": "upfiperiod_013894", "title": "Grounded in Terminal Invasion", "pages": "pp. 46-49, 80 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013890", "title": "The Video Eye of Dr. Cyclops - <em>Rachel's Attic</em> (VISION FACTORY)."}
+nearby: [{"id": "upfiperiod_013888", "title": "The Video Eye of Dr. Cyclops. <em>Teenage Caveman</em> (COLUMBIA TRISTAR).", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_013889", "title": "The Video Eye of Dr. Cyclops. <em>American Psycho II: All American Girl</em> (LIONS GATE).", "pages": "pp. 32-33 (2 p)", "here": false}, {"id": "upfiperiod_013890", "title": "The Video Eye of Dr. Cyclops. <em>Rachel's Attic</em> (VISION FACTORY).", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_013891", "title": "The Video Eye of Dr. Cyclops. <em>Ax 'Em</em> (YORK URBAN).", "pages": "p. 33 (1 p)", "here": true}, {"id": "upfiperiod_013892", "title": "Ghost Ship: Evil Floats", "pages": "pp. 34-39 (6 p)", "here": false}, {"id": "upfiperiod_013893", "title": "Buffy and Angel's Hall of Fame", "pages": "pp. 40-44 (5 p)", "here": false}, {"id": "upfiperiod_013894", "title": "Grounded in Terminal Invasion", "pages": "pp. 46-49, 80 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013890", "title": "The Video Eye of Dr. Cyclops. <em>Rachel's Attic</em> (VISION FACTORY)."}
 next: {"id": "upfiperiod_013892", "title": "Ghost Ship: Evil Floats"}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Ax 'Em</em> (YORK URBAN),” <em>Fangoria</em> no. 216 (Sept 2002): 33.", "mla": "“The Video Eye of Dr. Cyclops - <em>Ax 'Em</em> (YORK URBAN).” <em>Fangoria</em>, no. 216, Sept 2002, p. 33.", "apa": "(2002, Sept). The Video Eye of Dr. Cyclops - Ax 'Em (YORK URBAN). <em>Fangoria</em>(216), 33."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Ax 'Em</em> (YORK URBAN),” <em>Fangoria</em> no. 216 (Sept 2002): 33.", "mla": "“The Video Eye of Dr. Cyclops. <em>Ax 'Em</em> (YORK URBAN).” <em>Fangoria</em>, no. 216, Sept 2002, p. 33.", "apa": "(2002, Sept). The Video Eye of Dr. Cyclops. Ax 'Em (YORK URBAN). <em>Fangoria</em>(216), 33."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Andre."
-title_html: "Video - Andre."
+title: "Video. Andre."
+title_html: "Video. Andre."
 permalink: "/articles/upfiperiod_005720.html"
 objectid: "upfiperiod_005720"
 article_identifier: "UPFI-TCC-PER-00099.050"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 50
 issue_total: 109
-nearby: [{"id": "upfiperiod_005717", "title": "Video - Lola.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005718", "title": "Video - A Better Tomorrow.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005719", "title": "Video - The Tempest.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005720", "title": "Video - Andre.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005721", "title": "Video - I.Q.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005722", "title": "Video - Just Cause.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005723", "title": "Video - The Neverending Story III.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005719", "title": "Video - The Tempest."}
-next: {"id": "upfiperiod_005721", "title": "Video - I.Q."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Andre,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Andre.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 68.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - Andre. <em>Sight and Sound</em>, <em>5</em>(9), 68."}
+nearby: [{"id": "upfiperiod_005717", "title": "Video. Lola.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005718", "title": "Video. A Better Tomorrow.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005719", "title": "Video. The Tempest.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005720", "title": "Video. Andre.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005721", "title": "Video. I.Q.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005722", "title": "Video. Just Cause.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005723", "title": "Video. The Neverending Story III.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005719", "title": "Video. The Tempest."}
+next: {"id": "upfiperiod_005721", "title": "Video. I.Q."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Andre,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 68.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Andre.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 68.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. Andre. <em>Sight and Sound</em>, <em>5</em>(9), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

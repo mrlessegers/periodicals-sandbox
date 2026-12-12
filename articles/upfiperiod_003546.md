@@ -26,8 +26,8 @@ issue_year: "1993"
 link_external: ""
 position: 3
 issue_total: 131
-nearby: [{"id": "upfiperiod_003544", "title": "Editorial - Video times.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003545", "title": "Festivals - Ice pix.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003546", "title": "Johannesburg - Beyond the haze.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003547", "title": "Heroes and Memories.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003548", "title": "Immortal Longing.", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_003549", "title": "Lonesome Tonight.", "pages": "pp. 14-17 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_003545", "title": "Festivals - Ice pix."}
+nearby: [{"id": "upfiperiod_003544", "title": "Editorial. Video times.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003545", "title": "Festivals. Ice pix.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003546", "title": "Johannesburg - Beyond the haze.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_003547", "title": "Heroes and Memories.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_003548", "title": "Immortal Longing.", "pages": "pp. 10-12 (3 p)", "here": false}, {"id": "upfiperiod_003549", "title": "Lonesome Tonight.", "pages": "pp. 14-17 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_003545", "title": "Festivals. Ice pix."}
 next: {"id": "upfiperiod_003547", "title": "Heroes and Memories."}
 citations: {"chicago": "Lizzie Francke, “Johannesburg - Beyond the haze,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 5.", "mla": "Francke, Lizzie. “Johannesburg - Beyond the haze.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 5.", "apa": "Francke, L. (1993, Mar). Johannesburg - Beyond the haze. <em>Sight and Sound</em>, <em>3</em>(3), 5."}
 location: "Teddy Co Periodical Collection Section"

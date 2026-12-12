@@ -26,8 +26,8 @@ issue_year: "2018"
 link_external: ""
 position: 72
 issue_total: 72
-nearby: [{"id": "upfiperiod_009187", "title": "Books - Movies that mattered.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009188", "title": "Books - The films of Terence Fisher.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009189", "title": "Books - I am (not) a number.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_009190", "title": "Wild strawberries.", "pages": "p. 96 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_009189", "title": "Books - I am (not) a number."}
+nearby: [{"id": "upfiperiod_009187", "title": "Books. Movies that mattered.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009188", "title": "Books. The films of Terence Fisher.", "pages": "p. 92 (1 p)", "here": false}, {"id": "upfiperiod_009189", "title": "Books. I am (not) a number.", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_009190", "title": "Wild strawberries.", "pages": "p. 96 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_009189", "title": "Books. I am (not) a number."}
 next: null
 citations: {"chicago": "Adam Scovel, “Wild strawberries,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 96.", "mla": "Scovel, Adam. “Wild strawberries.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 96.", "apa": "Scovel, A. (2018, Feb). Wild strawberries. <em>Sight and Sound</em>, <em>28</em>(2), 96."}
 location: "Teddy Co Periodical Collection Section"

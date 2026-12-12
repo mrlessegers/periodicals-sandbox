@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Locarno."
-title_html: "Festivals - Locarno."
+title: "Festivals. Locarno."
+title_html: "Festivals. Locarno."
 permalink: "/articles/upfiperiod_001939.html"
 objectid: "upfiperiod_001939"
 article_identifier: "UPFI-TCC-PER-00045.019"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 19
 issue_total: 29
-nearby: [{"id": "upfiperiod_001936", "title": "Hong Kong 1997 Testing the Waters.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_001937", "title": "Festivals - Fukuoka.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_001938", "title": "Festivals - Karlovy Vary.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001939", "title": "Festivals - Locarno.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_001940", "title": "Festivals - Montreal.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001941", "title": "Festivals - Pusan.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001942", "title": "Festivals - San Sebastian.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001938", "title": "Festivals - Karlovy Vary."}
-next: {"id": "upfiperiod_001940", "title": "Festivals - Montreal."}
-citations: {"chicago": "Yves Thoraval, “Festivals - Locarno,” <em>Cinemaya: The Asian Film Quarterly</em> 34, no. 1 (Autumn 1996): 44–45.", "mla": "Thoraval, Yves. “Festivals - Locarno.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 34, no. 1, Autumn 1996, pp. 44–45.", "apa": "Thoraval, Y. (1996, Autumn). Festivals - Locarno. <em>Cinemaya: The Asian Film Quarterly</em>, <em>34</em>(1), 44–45."}
+nearby: [{"id": "upfiperiod_001936", "title": "Hong Kong 1997 Testing the Waters.", "pages": "pp. 38-41 (4 p)", "here": false}, {"id": "upfiperiod_001937", "title": "Festivals. Fukuoka.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_001938", "title": "Festivals. Karlovy Vary.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_001939", "title": "Festivals. Locarno.", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_001940", "title": "Festivals. Montreal.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001941", "title": "Festivals. Pusan.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_001942", "title": "Festivals. San Sebastian.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001938", "title": "Festivals. Karlovy Vary."}
+next: {"id": "upfiperiod_001940", "title": "Festivals. Montreal."}
+citations: {"chicago": "Yves Thoraval, “Festivals. Locarno,” <em>Cinemaya: The Asian Film Quarterly</em> 34, no. 1 (Autumn 1996): 44–45.", "mla": "Thoraval, Yves. “Festivals. Locarno.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 34, no. 1, Autumn 1996, pp. 44–45.", "apa": "Thoraval, Y. (1996, Autumn). Festivals. Locarno. <em>Cinemaya: The Asian Film Quarterly</em>, <em>34</em>(1), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

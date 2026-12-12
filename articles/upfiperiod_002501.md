@@ -26,9 +26,9 @@ issue_year: "2007"
 link_external: ""
 position: 27
 issue_total: 56
-nearby: [{"id": "upfiperiod_002498", "title": "Balkan Films of Note - 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note - Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note - Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": true}, {"id": "upfiperiod_002502", "title": "Film Reviews - Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002503", "title": "Film Reviews - The Good Shepherd / Breach.", "pages": "pp. 68-70 (4 p)", "here": false}, {"id": "upfiperiod_002504", "title": "Film Reviews - Into Great Silence.", "pages": "pp. 71-73 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002500", "title": "Balkan Films of Note - Das Fraulen."}
-next: {"id": "upfiperiod_002502", "title": "Film Reviews - Amazing Grace."}
+nearby: [{"id": "upfiperiod_002498", "title": "Balkan Films of Note. 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note. Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note. Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": true}, {"id": "upfiperiod_002502", "title": "Film Reviews. Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002503", "title": "Film Reviews. The Good Shepherd / Breach.", "pages": "pp. 68-70 (4 p)", "here": false}, {"id": "upfiperiod_002504", "title": "Film Reviews. Into Great Silence.", "pages": "pp. 71-73 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002500", "title": "Balkan Films of Note. Das Fraulen."}
+next: {"id": "upfiperiod_002502", "title": "Film Reviews. Amazing Grace."}
 citations: {"chicago": "No byline., “Balkan Cinema Resources,” <em>Cineaste</em> 32, no. 3 (Summer 2007).", "mla": "No byline.. “Balkan Cinema Resources.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007.", "apa": "No byline. (2007, Summer). Balkan Cinema Resources. <em>Cineaste</em>, <em>32</em>(3)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

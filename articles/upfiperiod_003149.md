@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "If... - Virtual Berlin."
-title_html: "If... - Virtual Berlin."
+title: "If.... Virtual Berlin."
+title_html: "If.... Virtual Berlin."
 permalink: "/articles/upfiperiod_003149.html"
 objectid: "upfiperiod_003149"
 article_identifier: "UPFI-TCC-PER-00077.151"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 151
 issue_total: 151
-nearby: [{"id": "upfiperiod_003146", "title": "Video - <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video - <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003148", "title": "Video - <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003149", "title": "If... - Virtual Berlin.", "pages": "p. 72 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_003148", "title": "Video - <em>Wildcats</em>."}
+nearby: [{"id": "upfiperiod_003146", "title": "Video. <em>Hust-a-bye Baby</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003147", "title": "Video. <em>Lean on Me</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003148", "title": "Video. <em>Wildcats</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003149", "title": "If.... Virtual Berlin.", "pages": "p. 72 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_003148", "title": "Video. <em>Wildcats</em>."}
 next: null
-citations: {"chicago": "Benjamin Woolley, “If... - Virtual Berlin,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 72.", "mla": "Woolley, Benjamin. “If... - Virtual Berlin.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 72.", "apa": "Woolley, B. (1992, Aug). If... - Virtual Berlin. <em>Sight and Sound</em>, <em>2</em>(4), 72."}
+citations: {"chicago": "Benjamin Woolley, “If.... Virtual Berlin,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 72.", "mla": "Woolley, Benjamin. “If.... Virtual Berlin.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 72.", "apa": "Woolley, B. (1992, Aug). If.... Virtual Berlin. <em>Sight and Sound</em>, <em>2</em>(4), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

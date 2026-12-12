@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Lilies."
-title_html: "Reviews - Lilies."
+title: "Reviews. Lilies."
+title_html: "Reviews. Lilies."
 permalink: "/articles/upfiperiod_007624.html"
 objectid: "upfiperiod_007624"
 article_identifier: "UPFI-TCC-PER-00116.037"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 37
 issue_total: 96
-nearby: [{"id": "upfiperiod_007621", "title": "Reviews - Incognito.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007622", "title": "Reviews - Kissed.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007623", "title": "Reviews - Kitchen/ wo ai chufang.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007624", "title": "Reviews - Lilies.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_007625", "title": "Reviews - My mother's courage/ mutters courage.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007626", "title": "Reviews - Persons unknown.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007627", "title": "Reviews - Pretty village pretty flame/ lepa sela lepo gore.", "pages": "p. 51 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007623", "title": "Reviews - Kitchen/ wo ai chufang."}
-next: {"id": "upfiperiod_007625", "title": "Reviews - My mother's courage/ mutters courage."}
-citations: {"chicago": "Rob White, “Reviews - Lilies,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 49.", "mla": "White, Rob. “Reviews - Lilies.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 49.", "apa": "White, R. (1998, Jan). Reviews - Lilies. <em>Sight and Sound</em>, <em>8</em>(1), 49."}
+nearby: [{"id": "upfiperiod_007621", "title": "Reviews. Incognito.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_007622", "title": "Reviews. Kissed.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007623", "title": "Reviews. Kitchen/ wo ai chufang.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007624", "title": "Reviews. Lilies.", "pages": "p. 49 (1 p)", "here": true}, {"id": "upfiperiod_007625", "title": "Reviews. My mother's courage/ mutters courage.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_007626", "title": "Reviews. Persons unknown.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_007627", "title": "Reviews. Pretty village pretty flame/ lepa sela lepo gore.", "pages": "p. 51 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007623", "title": "Reviews. Kitchen/ wo ai chufang."}
+next: {"id": "upfiperiod_007625", "title": "Reviews. My mother's courage/ mutters courage."}
+citations: {"chicago": "Rob White, “Reviews. Lilies,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 49.", "mla": "White, Rob. “Reviews. Lilies.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 49.", "apa": "White, R. (1998, Jan). Reviews. Lilies. <em>Sight and Sound</em>, <em>8</em>(1), 49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

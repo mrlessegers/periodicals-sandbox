@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Chasing Sleep (TRIMARK)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Chasing Sleep</em> (TRIMARK)."
+title: "The Video Eye of Dr. Cyclops. Chasing Sleep (TRIMARK)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Chasing Sleep</em> (TRIMARK)."
 permalink: "/articles/upfiperiod_013799.html"
 objectid: "upfiperiod_013799"
 article_identifier: "UPFI-TCC-PER-00274.003"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 3
 issue_total: 22
-nearby: [{"id": "upfiperiod_013797", "title": "Queen", "pages": "pp. 16-20, 82 (6 p)", "here": false}, {"id": "upfiperiod_013798", "title": "Blade 2: Fear the Reapers", "pages": "pp. 22-26, 82 (6 p)", "here": false}, {"id": "upfiperiod_013799", "title": "The Video Eye of Dr. Cyclops - <em>Chasing Sleep</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops - <em>Tremors 3: Back to Perfection</em> (UNIVERSAL).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013801", "title": "The Video Eye of Dr. Cyclops - <em>Final Stab</em> (CITY HEAT).", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_013802", "title": "The Video Eye of Dr. Cyclops - <em>Replicant</em> (ARTISAN).", "pages": "p. 29 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013797", "title": "Queen", "pages": "pp. 16-20, 82 (6 p)", "here": false}, {"id": "upfiperiod_013798", "title": "Blade 2: Fear the Reapers", "pages": "pp. 22-26, 82 (6 p)", "here": false}, {"id": "upfiperiod_013799", "title": "The Video Eye of Dr. Cyclops. <em>Chasing Sleep</em> (TRIMARK).", "pages": "p. 28 (1 p)", "here": true}, {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops. <em>Tremors 3: Back to Perfection</em> (UNIVERSAL).", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_013801", "title": "The Video Eye of Dr. Cyclops. <em>Final Stab</em> (CITY HEAT).", "pages": "pp. 28-29 (2 p)", "here": false}, {"id": "upfiperiod_013802", "title": "The Video Eye of Dr. Cyclops. <em>Replicant</em> (ARTISAN).", "pages": "p. 29 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013798", "title": "Blade 2: Fear the Reapers"}
-next: {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops - <em>Tremors 3: Back to Perfection</em> (UNIVERSAL)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Chasing Sleep</em> (TRIMARK),” <em>Fangoria</em> no. 210 (Mar 2001): 28.", "mla": "“The Video Eye of Dr. Cyclops - <em>Chasing Sleep</em> (TRIMARK).” <em>Fangoria</em>, no. 210, Mar 2001, p. 28.", "apa": "(2001, Mar). The Video Eye of Dr. Cyclops - Chasing Sleep (TRIMARK). <em>Fangoria</em>(210), 28."}
+next: {"id": "upfiperiod_013800", "title": "The Video Eye of Dr. Cyclops. <em>Tremors 3: Back to Perfection</em> (UNIVERSAL)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Chasing Sleep</em> (TRIMARK),” <em>Fangoria</em> no. 210 (Mar 2001): 28.", "mla": "“The Video Eye of Dr. Cyclops. <em>Chasing Sleep</em> (TRIMARK).” <em>Fangoria</em>, no. 210, Mar 2001, p. 28.", "apa": "(2001, Mar). The Video Eye of Dr. Cyclops. Chasing Sleep (TRIMARK). <em>Fangoria</em>(210), 28."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

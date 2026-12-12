@@ -26,7 +26,7 @@ issue_year: "2001"
 link_external: ""
 position: 1
 issue_total: 29
-nearby: [{"id": "upfiperiod_002117", "title": "Editorial.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002118", "title": "Chinese Cinema: 1999-2000 - Four Traditions, Four Masterpieces.", "pages": "pp. 4-12 (9 p)", "here": false}, {"id": "upfiperiod_002119", "title": "Shuhaimi Baba: A Woman's Work is Never Done.", "pages": "pp. 13-21 (9 p)", "here": false}, {"id": "upfiperiod_002120", "title": "On Screen - <em>Twelve Nights (Shier Ye)</em>.", "pages": "pp. 22-24 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002117", "title": "Editorial.", "pages": "p. 1 (1 p)", "here": true}, {"id": "upfiperiod_002118", "title": "Chinese Cinema: 1999-2000 - Four Traditions, Four Masterpieces.", "pages": "pp. 4-12 (9 p)", "here": false}, {"id": "upfiperiod_002119", "title": "Shuhaimi Baba: A Woman's Work is Never Done.", "pages": "pp. 13-21 (9 p)", "here": false}, {"id": "upfiperiod_002120", "title": "On Screen. <em>Twelve Nights (Shier Ye)</em>.", "pages": "pp. 22-24 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_002118", "title": "Chinese Cinema: 1999-2000 - Four Traditions, Four Masterpieces."}
 citations: {"chicago": "Aruna Vasudev, “Editorial,” <em>Cinemaya: The Asian Film Quarterly</em> 51, no. 1 (Spring 2001): 1.", "mla": "Vasudev, Aruna. “Editorial.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 51, no. 1, Spring 2001, p. 1.", "apa": "Vasudev, A. (2001, Spring). Editorial. <em>Cinemaya: The Asian Film Quarterly</em>, <em>51</em>(1), 1."}

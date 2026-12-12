@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Head above water."
-title_html: "Video - Head above water."
+title: "Video. Head above water."
+title_html: "Video. Head above water."
 permalink: "/articles/upfiperiod_007988.html"
 objectid: "upfiperiod_007988"
 article_identifier: "UPFI-TCC-PER-00119.054"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 54
 issue_total: 97
-nearby: [{"id": "upfiperiod_007985", "title": "Video - Contact.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007986", "title": "Video - 8 heads in a duffel bag.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007987", "title": "Video - Event horizon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007988", "title": "Video - Head above water.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007989", "title": "Video - The leading man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007990", "title": "Video - Lost highway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007991", "title": "Video - My best friend's wedding.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007987", "title": "Video - Event horizon."}
-next: {"id": "upfiperiod_007989", "title": "Video - The leading man."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Head above water,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Head above water.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Head above water. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
+nearby: [{"id": "upfiperiod_007985", "title": "Video. Contact.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007986", "title": "Video. 8 heads in a duffel bag.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007987", "title": "Video. Event horizon.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007988", "title": "Video. Head above water.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007989", "title": "Video. The leading man.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007990", "title": "Video. Lost highway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007991", "title": "Video. My best friend's wedding.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007987", "title": "Video. Event horizon."}
+next: {"id": "upfiperiod_007989", "title": "Video. The leading man."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Head above water,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Head above water.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Head above water. <em>Sight and Sound</em>, <em>8</em>(4), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

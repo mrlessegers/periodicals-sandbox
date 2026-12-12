@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Nantes."
-title_html: "Festivals - Nantes."
+title: "Festivals. Nantes."
+title_html: "Festivals. Nantes."
 permalink: "/articles/upfiperiod_002133.html"
 objectid: "upfiperiod_002133"
 article_identifier: "UPFI-TCC-PER-00051.017"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 17
 issue_total: 29
-nearby: [{"id": "upfiperiod_002130", "title": "Festivals - Faces of Love: Moscow.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002131", "title": "Festivals - Hawaii.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002132", "title": "Festivals - Mumbai.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002133", "title": "Festivals - Nantes.", "pages": "pp. 53-55 (3 p)", "here": true}, {"id": "upfiperiod_002134", "title": "Festivals - Oslo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_002135", "title": "Festivals - Thessaloniki.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002136", "title": "Festivals - Vancouver.", "pages": "pp. 57-59 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002132", "title": "Festivals - Mumbai."}
-next: {"id": "upfiperiod_002134", "title": "Festivals - Oslo."}
-citations: {"chicago": "Max Tessier, “Festivals - Nantes,” <em>Cinemaya: The Asian Film Quarterly</em> 51, no. 1 (Spring 2001): 53–55.", "mla": "Tessier, Max. “Festivals - Nantes.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 51, no. 1, Spring 2001, pp. 53–55.", "apa": "Tessier, M. (2001, Spring). Festivals - Nantes. <em>Cinemaya: The Asian Film Quarterly</em>, <em>51</em>(1), 53–55."}
+nearby: [{"id": "upfiperiod_002130", "title": "Festivals. Faces of Love: Moscow.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_002131", "title": "Festivals. Hawaii.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002132", "title": "Festivals. Mumbai.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002133", "title": "Festivals. Nantes.", "pages": "pp. 53-55 (3 p)", "here": true}, {"id": "upfiperiod_002134", "title": "Festivals. Oslo.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_002135", "title": "Festivals. Thessaloniki.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_002136", "title": "Festivals. Vancouver.", "pages": "pp. 57-59 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002132", "title": "Festivals. Mumbai."}
+next: {"id": "upfiperiod_002134", "title": "Festivals. Oslo."}
+citations: {"chicago": "Max Tessier, “Festivals. Nantes,” <em>Cinemaya: The Asian Film Quarterly</em> 51, no. 1 (Spring 2001): 53–55.", "mla": "Tessier, Max. “Festivals. Nantes.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 51, no. 1, Spring 2001, pp. 53–55.", "apa": "Tessier, M. (2001, Spring). Festivals. Nantes. <em>Cinemaya: The Asian Film Quarterly</em>, <em>51</em>(1), 53–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

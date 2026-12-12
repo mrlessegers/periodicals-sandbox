@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "HomeMovies - History of the avant-garde: Britain in the thirties."
-title_html: "HomeMovies - History of the avant-garde: Britain in the thirties."
+title: "HomeMovies. History of the avant-garde: Britain in the thirties."
+title_html: "HomeMovies. History of the avant-garde: Britain in the thirties."
 permalink: "/articles/upfiperiod_008434.html"
 objectid: "upfiperiod_008434"
 article_identifier: "UPFI-TCC-PER-00123.090"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 90
 issue_total: 93
-nearby: [{"id": "upfiperiod_008431", "title": "HomeMovies - British transport films collection volume 4: engineering.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008432", "title": "HomeMovies - British transport films collection volume 5: this sceptred isle - Scotland.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008433", "title": "HomeMovies - History of the avant-garde: Britain in the twenties.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008434", "title": "HomeMovies - History of the avant-garde: Britain in the thirties.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008435", "title": "HomeMovies - The hound of the Baskervilles.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008436", "title": "HomeMovies - Surf Nazis must die", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008437", "title": "HomeMovies - Zatoichi breaks out/zatoichi royaburi.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008433", "title": "HomeMovies - History of the avant-garde: Britain in the twenties."}
-next: {"id": "upfiperiod_008435", "title": "HomeMovies - The hound of the Baskervilles."}
-citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies - History of the avant-garde: Britain in the thirties,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 62.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies - History of the avant-garde: Britain in the thirties.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 62.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies - History of the avant-garde: Britain in the thirties. <em>Sight and Sound</em>, <em>11</em>(2), 62."}
+nearby: [{"id": "upfiperiod_008431", "title": "HomeMovies. British transport films collection volume 4: engineering.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008432", "title": "HomeMovies. British transport films collection volume 5: this sceptred isle - Scotland.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008433", "title": "HomeMovies. History of the avant-garde: Britain in the twenties.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008434", "title": "HomeMovies. History of the avant-garde: Britain in the thirties.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008435", "title": "HomeMovies. The hound of the Baskervilles.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008436", "title": "HomeMovies. Surf Nazis must die", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008437", "title": "HomeMovies. Zatoichi breaks out/zatoichi royaburi.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008433", "title": "HomeMovies. History of the avant-garde: Britain in the twenties."}
+next: {"id": "upfiperiod_008435", "title": "HomeMovies. The hound of the Baskervilles."}
+citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies. History of the avant-garde: Britain in the thirties,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 62.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies. History of the avant-garde: Britain in the thirties.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 62.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies. History of the avant-garde: Britain in the thirties. <em>Sight and Sound</em>, <em>11</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

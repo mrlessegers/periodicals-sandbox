@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Soapdish."
-title_html: "Video  - <em>Soapdish</em>."
+title: "Video . Soapdish."
+title_html: "Video . <em>Soapdish</em>."
 permalink: "/articles/upfiperiod_004087.html"
 objectid: "upfiperiod_004087"
 article_identifier: "UPFI-TCC-PER-00084.109"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 109
 issue_total: 123
-nearby: [{"id": "upfiperiod_004084", "title": "Video  - <em>Pure Luck</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004085", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004086", "title": "Video  - <em>Shout</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004087", "title": "Video  - <em>Soapdish</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004088", "title": "Video  - <em>We're No Angels</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004089", "title": "Video  - <em>White Palace</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004090", "title": "Video  - <em>The Attendant/Caught Looking</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004086", "title": "Video  - <em>Shout</em>."}
-next: {"id": "upfiperiod_004088", "title": "Video  - <em>We're No Angels</em>."}
-citations: {"chicago": "Peter Dean, “Video  - <em>Soapdish</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 63.", "mla": "Dean, Peter. “Video  - <em>Soapdish</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 63.", "apa": "Dean, P. (1994, Jan). Video  - Soapdish. <em>Sight and Sound</em>, <em>4</em>(1), 63."}
+nearby: [{"id": "upfiperiod_004084", "title": "Video . <em>Pure Luck</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004085", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004086", "title": "Video . <em>Shout</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004087", "title": "Video . <em>Soapdish</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004088", "title": "Video . <em>We're No Angels</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004089", "title": "Video . <em>White Palace</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004090", "title": "Video . <em>The Attendant/Caught Looking</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004086", "title": "Video . <em>Shout</em>."}
+next: {"id": "upfiperiod_004088", "title": "Video . <em>We're No Angels</em>."}
+citations: {"chicago": "Peter Dean, “Video . <em>Soapdish</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 63.", "mla": "Dean, Peter. “Video . <em>Soapdish</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 63.", "apa": "Dean, P. (1994, Jan). Video . Soapdish. <em>Sight and Sound</em>, <em>4</em>(1), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Fausto."
-title_html: "Reviews - <em>Fausto</em>."
+title: "Reviews. Fausto."
+title_html: "Reviews. <em>Fausto</em>."
 permalink: "/articles/upfiperiod_004593.html"
 objectid: "upfiperiod_004593"
 article_identifier: "UPFI-TCC-PER-00089.022"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 22
 issue_total: 112
-nearby: [{"id": "upfiperiod_004590", "title": "Reviews - <em>Beverly Hills Cop III</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_004591", "title": "Reviews - <em>The Chase</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_004592", "title": "Reviews - <em>Como ser mujer y no morir en el intento (How To Be A Woman And Not Die In The Attempt)</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_004593", "title": "Reviews - <em>Fausto</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_004594", "title": "Reviews - <em>The Getaway</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_004595", "title": "Reviews - <em>Go Fish</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004596", "title": "Reviews - <em>Hedd Wyn</em>.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004592", "title": "Reviews - <em>Como ser mujer y no morir en el intento (How To Be A Woman And Not Die In The Attempt)</em>."}
-next: {"id": "upfiperiod_004594", "title": "Reviews - <em>The Getaway</em>."}
-citations: {"chicago": "Martin Bright, “Reviews - <em>Fausto</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 40–41.", "mla": "Bright, Martin. “Reviews - <em>Fausto</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, pp. 40–41.", "apa": "Bright, M. (1994, July). Reviews - Fausto. <em>Sight and Sound</em>, <em>4</em>(7), 40–41."}
+nearby: [{"id": "upfiperiod_004590", "title": "Reviews. <em>Beverly Hills Cop III</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_004591", "title": "Reviews. <em>The Chase</em>.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_004592", "title": "Reviews. <em>Como ser mujer y no morir en el intento (How To Be A Woman And Not Die In The Attempt)</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_004593", "title": "Reviews. <em>Fausto</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_004594", "title": "Reviews. <em>The Getaway</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_004595", "title": "Reviews. <em>Go Fish</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004596", "title": "Reviews. <em>Hedd Wyn</em>.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004592", "title": "Reviews. <em>Como ser mujer y no morir en el intento (How To Be A Woman And Not Die In The Attempt)</em>."}
+next: {"id": "upfiperiod_004594", "title": "Reviews. <em>The Getaway</em>."}
+citations: {"chicago": "Martin Bright, “Reviews. <em>Fausto</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 40–41.", "mla": "Bright, Martin. “Reviews. <em>Fausto</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, pp. 40–41.", "apa": "Bright, M. (1994, July). Reviews. Fausto. <em>Sight and Sound</em>, <em>4</em>(7), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

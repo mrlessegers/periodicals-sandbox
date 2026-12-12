@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - A United Kingdom."
-title_html: "Reviews - A United Kingdom."
+title: "Reviews. A United Kingdom."
+title_html: "Reviews. A United Kingdom."
 permalink: "/articles/upfiperiod_009089.html"
 objectid: "upfiperiod_009089"
 article_identifier: "UPFI-TCC-PER-00130.061"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 61
 issue_total: 89
-nearby: [{"id": "upfiperiod_009086", "title": "Reviews - A street cat named Bob.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_009087", "title": "Reviews - Sully.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_009088", "title": "Reviews - 13th.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009089", "title": "Reviews - A United Kingdom.", "pages": "p. 89 (1 p)", "here": true}, {"id": "upfiperiod_009090", "title": "Reviews - The unknown girl.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_009091", "title": "Reviews - The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews - We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009088", "title": "Reviews - 13th."}
-next: {"id": "upfiperiod_009090", "title": "Reviews - The unknown girl."}
-citations: {"chicago": "Kate Stables, “Reviews - A United Kingdom,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 89.", "mla": "Stables, Kate. “Reviews - A United Kingdom.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 89.", "apa": "Stables, K. (2016, Dec). Reviews - A United Kingdom. <em>Sight and Sound</em>, <em>26</em>(12), 89."}
+nearby: [{"id": "upfiperiod_009086", "title": "Reviews. A street cat named Bob.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_009087", "title": "Reviews. Sully.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_009088", "title": "Reviews. 13th.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009089", "title": "Reviews. A United Kingdom.", "pages": "p. 89 (1 p)", "here": true}, {"id": "upfiperiod_009090", "title": "Reviews. The unknown girl.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_009091", "title": "Reviews. The wailing.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_009092", "title": "Reviews. We are the the flesh.", "pages": "pp. 91-92 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009088", "title": "Reviews. 13th."}
+next: {"id": "upfiperiod_009090", "title": "Reviews. The unknown girl."}
+citations: {"chicago": "Kate Stables, “Reviews. A United Kingdom,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 89.", "mla": "Stables, Kate. “Reviews. A United Kingdom.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 89.", "apa": "Stables, K. (2016, Dec). Reviews. A United Kingdom. <em>Sight and Sound</em>, <em>26</em>(12), 89."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

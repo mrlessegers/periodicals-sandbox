@@ -26,9 +26,9 @@ issue_year: "1986"
 link_external: ""
 position: 12
 issue_total: 37
-nearby: [{"id": "upfiperiod_002870", "title": "In the Picture - Edinburgh.", "pages": "p. 227 (1 p)", "here": false}, {"id": "upfiperiod_002871", "title": "Delicate systems.", "pages": "pp. 228-230 (2 p)", "here": false}, {"id": "upfiperiod_002872", "title": "The Anniversary Stakes.", "pages": "pp. 231-232 (2 p)", "here": false}, {"id": "upfiperiod_002873", "title": "The Boys from Tiberias.", "pages": "pp. 234-238 (5 p)", "here": true}, {"id": "upfiperiod_002874", "title": "Double Takes - LFF thirty.", "pages": "p. 239 (1 p)", "here": false}, {"id": "upfiperiod_002875", "title": "Double Takes - Russian roulette. ", "pages": "pp. 239-240 (2 p)", "here": false}, {"id": "upfiperiod_002876", "title": "Double Takes - High tecs. ", "pages": "pp. 240-241 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002870", "title": "In the Picture. Edinburgh.", "pages": "p. 227 (1 p)", "here": false}, {"id": "upfiperiod_002871", "title": "Delicate systems.", "pages": "pp. 228-230 (2 p)", "here": false}, {"id": "upfiperiod_002872", "title": "The Anniversary Stakes.", "pages": "pp. 231-232 (2 p)", "here": false}, {"id": "upfiperiod_002873", "title": "The Boys from Tiberias.", "pages": "pp. 234-238 (5 p)", "here": true}, {"id": "upfiperiod_002874", "title": "Double Takes. LFF thirty.", "pages": "p. 239 (1 p)", "here": false}, {"id": "upfiperiod_002875", "title": "Double Takes. Russian roulette.", "pages": "pp. 239-240 (2 p)", "here": false}, {"id": "upfiperiod_002876", "title": "Double Takes. High tecs.", "pages": "pp. 240-241 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002872", "title": "The Anniversary Stakes."}
-next: {"id": "upfiperiod_002874", "title": "Double Takes - LFF thirty."}
+next: {"id": "upfiperiod_002874", "title": "Double Takes. LFF thirty."}
 citations: {"chicago": "Alan Stanbrook, “The Boys from Tiberias,” <em>Sight and Sound</em> 55, no. 4 (Autumn 1986): 234–238.", "mla": "Stanbrook, Alan. “The Boys from Tiberias.” <em>Sight and Sound</em>, vol. 55, no. 4, Autumn 1986, pp. 234–238.", "apa": "Stanbrook, A. (1986, Autumn). The Boys from Tiberias. <em>Sight and Sound</em>, <em>55</em>(4), 234–238."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

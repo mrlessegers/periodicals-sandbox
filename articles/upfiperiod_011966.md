@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Paradox."
-title_html: "DVDs - Paradox."
+title: "DVDs. Paradox."
+title_html: "DVDs. Paradox."
 permalink: "/articles/upfiperiod_011966.html"
 objectid: "upfiperiod_011966"
 article_identifier: "UPFI-TCC-PER-00169.021"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 21
 issue_total: 28
-nearby: [{"id": "upfiperiod_011963", "title": "DVDs - Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs - A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011965", "title": "DVDs - Vampire circus.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_011966", "title": "DVDs - Paradox.", "pages": "pp. 67-68 (2 p)", "here": true}, {"id": "upfiperiod_011967", "title": "DVDs - The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_011968", "title": "Ramsey's rambles - Wooden crosses.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011969", "title": "Audio watchdog - A trip to the moon.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011965", "title": "DVDs - Vampire circus."}
-next: {"id": "upfiperiod_011967", "title": "DVDs - The scarlet blade / The brigand of Kandahar."}
-citations: {"chicago": "David Kalat, “DVDs - Paradox,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 67–68.", "mla": "Kalat, David. “DVDs - Paradox.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 67–68.", "apa": "Kalat, D. (2012, Mar-Apr). DVDs - Paradox. <em>Video Watchdog</em>, <em>1</em>(167), 67–68."}
+nearby: [{"id": "upfiperiod_011963", "title": "DVDs. Scream 4.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_011964", "title": "DVDs. A Serbian film.", "pages": "pp. 61-64 (4 p)", "here": false}, {"id": "upfiperiod_011965", "title": "DVDs. Vampire circus.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_011966", "title": "DVDs. Paradox.", "pages": "pp. 67-68 (2 p)", "here": true}, {"id": "upfiperiod_011967", "title": "DVDs. The scarlet blade / The brigand of Kandahar.", "pages": "pp. 68-71 (4 p)", "here": false}, {"id": "upfiperiod_011968", "title": "Ramsey's rambles. Wooden crosses.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011969", "title": "Audio watchdog. A trip to the moon.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011965", "title": "DVDs. Vampire circus."}
+next: {"id": "upfiperiod_011967", "title": "DVDs. The scarlet blade / The brigand of Kandahar."}
+citations: {"chicago": "David Kalat, “DVDs. Paradox,” <em>Video Watchdog</em> 1, no. 167 (Mar-Apr 2012): 67–68.", "mla": "Kalat, David. “DVDs. Paradox.” <em>Video Watchdog</em>, vol. 1, no. 167, Mar-Apr 2012, pp. 67–68.", "apa": "Kalat, D. (2012, Mar-Apr). DVDs. Paradox. <em>Video Watchdog</em>, <em>1</em>(167), 67–68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

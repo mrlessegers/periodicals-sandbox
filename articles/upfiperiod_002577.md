@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Aurora."
-title_html: "Film Reviews - Aurora."
+title: "Film Reviews. Aurora."
+title_html: "Film Reviews. Aurora."
 permalink: "/articles/upfiperiod_002577.html"
 objectid: "upfiperiod_002577"
 article_identifier: "UPFI-TCC-PER-00066.010"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 10
 issue_total: 34
-nearby: [{"id": "upfiperiod_002574", "title": "Rewriting Fairy Tales, Revisiting Female Identity: An Interview with Catherine Breillat.", "pages": "pp. 32-35 (4 p)", "here": false}, {"id": "upfiperiod_002575", "title": "Japan's Nuclear Nightmare: How the Bomb Became a Beast Called Godzilla.", "pages": "pp. 36-40 (4 p)", "here": false}, {"id": "upfiperiod_002576", "title": "Film Reviews - Carancho.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002577", "title": "Film Reviews - Aurora.", "pages": "pp. 42-44 (3 p)", "here": true}, {"id": "upfiperiod_002578", "title": "Film Reviews - The Princess of Montpenier.", "pages": "pp. 44-47 (3 p)", "here": false}, {"id": "upfiperiod_002579", "title": "Cinema Can Open Windows: An Interview with Bertrand Tavernier.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_002580", "title": "Film Reviews - In a Better World.", "pages": "pp. 47-49 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002576", "title": "Film Reviews - Carancho."}
-next: {"id": "upfiperiod_002578", "title": "Film Reviews - The Princess of Montpenier."}
-citations: {"chicago": "Monica Filimon, “Film Reviews - Aurora,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 42–44.", "mla": "Filimon, Monica. “Film Reviews - Aurora.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, pp. 42–44.", "apa": "Filimon, M. (2011, Summer). Film Reviews - Aurora. <em>Cineaste</em>, <em>36</em>(3), 42–44."}
+nearby: [{"id": "upfiperiod_002574", "title": "Rewriting Fairy Tales, Revisiting Female Identity: An Interview with Catherine Breillat.", "pages": "pp. 32-35 (4 p)", "here": false}, {"id": "upfiperiod_002575", "title": "Japan's Nuclear Nightmare: How the Bomb Became a Beast Called Godzilla.", "pages": "pp. 36-40 (4 p)", "here": false}, {"id": "upfiperiod_002576", "title": "Film Reviews. Carancho.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002577", "title": "Film Reviews. Aurora.", "pages": "pp. 42-44 (3 p)", "here": true}, {"id": "upfiperiod_002578", "title": "Film Reviews. The Princess of Montpenier.", "pages": "pp. 44-47 (3 p)", "here": false}, {"id": "upfiperiod_002579", "title": "Cinema Can Open Windows: An Interview with Bertrand Tavernier.", "pages": "p. 46 (1 p)", "here": false}, {"id": "upfiperiod_002580", "title": "Film Reviews. In a Better World.", "pages": "pp. 47-49 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002576", "title": "Film Reviews. Carancho."}
+next: {"id": "upfiperiod_002578", "title": "Film Reviews. The Princess of Montpenier."}
+citations: {"chicago": "Monica Filimon, “Film Reviews. Aurora,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 42–44.", "mla": "Filimon, Monica. “Film Reviews. Aurora.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, pp. 42–44.", "apa": "Filimon, M. (2011, Summer). Film Reviews. Aurora. <em>Cineaste</em>, <em>36</em>(3), 42–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

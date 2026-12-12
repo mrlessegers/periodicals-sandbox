@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The ghost and the darkness."
-title_html: "Video - The ghost and the darkness."
+title: "Video. The ghost and the darkness."
+title_html: "Video. The ghost and the darkness."
 permalink: "/articles/upfiperiod_007912.html"
 objectid: "upfiperiod_007912"
 article_identifier: "UPFI-TCC-PER-00118.098"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 98
 issue_total: 119
-nearby: [{"id": "upfiperiod_007909", "title": "Video - The frighteners.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007910", "title": "Video - The full monty.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007911", "title": "Video - The gay divorcee.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007912", "title": "Video - The ghost and the darkness.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007913", "title": "Video - Head.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007914", "title": "Video - Magic in the weather.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007915", "title": "Video - Metro.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007911", "title": "Video - The gay divorcee."}
-next: {"id": "upfiperiod_007913", "title": "Video - Head."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The ghost and the darkness,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The ghost and the darkness.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - The ghost and the darkness. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
+nearby: [{"id": "upfiperiod_007909", "title": "Video. The frighteners.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007910", "title": "Video. The full monty.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007911", "title": "Video. The gay divorcee.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007912", "title": "Video. The ghost and the darkness.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007913", "title": "Video. Head.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007914", "title": "Video. Magic in the weather.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007915", "title": "Video. Metro.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007911", "title": "Video. The gay divorcee."}
+next: {"id": "upfiperiod_007913", "title": "Video. Head."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The ghost and the darkness,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The ghost and the darkness.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. The ghost and the darkness. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

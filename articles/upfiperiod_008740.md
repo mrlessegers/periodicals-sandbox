@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Bradfod film festival."
-title_html: "Rushes - Bradfod film festival."
+title: "Rushes. Bradfod film festival."
+title_html: "Rushes. Bradfod film festival."
 permalink: "/articles/upfiperiod_008740.html"
 objectid: "upfiperiod_008740"
 article_identifier: "UPFI-TCC-PER-00127.005"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 5
 issue_total: 104
-nearby: [{"id": "upfiperiod_008737", "title": "Rushes - Flare path.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008738", "title": "Rushes - Studio Ghibli.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008739", "title": "Rushes - Five came back.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008740", "title": "Rushes - Bradfod film festival.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_008741", "title": "Rushes - Chris Marker.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008742", "title": "Rushes - Flatpack film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008743", "title": "Rushes - Anatomy of a movie: the lego movie.", "pages": "p. 7 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008739", "title": "Rushes - Five came back."}
-next: {"id": "upfiperiod_008741", "title": "Rushes - Chris Marker."}
-citations: {"chicago": "“Rushes - Bradfod film festival,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 7.", "mla": "“Rushes - Bradfod film festival.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 7.", "apa": "(2014, Apr). Rushes - Bradfod film festival. <em>Sight and Sound</em>, <em>24</em>(4), 7."}
+nearby: [{"id": "upfiperiod_008737", "title": "Rushes. Flare path.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008738", "title": "Rushes. Studio Ghibli.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008739", "title": "Rushes. Five came back.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008740", "title": "Rushes. Bradfod film festival.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_008741", "title": "Rushes. Chris Marker.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008742", "title": "Rushes. Flatpack film festival.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008743", "title": "Rushes. Anatomy of a movie: the lego movie.", "pages": "p. 7 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008739", "title": "Rushes. Five came back."}
+next: {"id": "upfiperiod_008741", "title": "Rushes. Chris Marker."}
+citations: {"chicago": "“Rushes. Bradfod film festival,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 7.", "mla": "“Rushes. Bradfod film festival.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 7.", "apa": "(2014, Apr). Rushes. Bradfod film festival. <em>Sight and Sound</em>, <em>24</em>(4), 7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - The Square."
-title_html: "Short Takes - The Square."
+title: "Short Takes. The Square."
+title_html: "Short Takes. The Square."
 permalink: "/articles/upfiperiod_002759.html"
 objectid: "upfiperiod_002759"
 article_identifier: "UPFI-TCC-PER-00070.036"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 36
 issue_total: 36
-nearby: [{"id": "upfiperiod_002756", "title": "Short Takes - Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002757", "title": "Short Takes - My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002758", "title": "Short Takes - People of a Feather.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002759", "title": "Short Takes - The Square.", "pages": "p. 72 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_002758", "title": "Short Takes - People of a Feather."}
+nearby: [{"id": "upfiperiod_002756", "title": "Short Takes. Kinderblock 66: Return to Buchenwald.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002757", "title": "Short Takes. My Father and the Man in Black.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002758", "title": "Short Takes. People of a Feather.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002759", "title": "Short Takes. The Square.", "pages": "p. 72 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_002758", "title": "Short Takes. People of a Feather."}
 next: null
-citations: {"chicago": "Jason Michelitch, “Short Takes - The Square,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Michelitch, Jason. “Short Takes - The Square.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Michelitch, J. (2014, Spring). Short Takes - The Square. <em>Cineaste</em>, <em>39</em>(2), 72."}
+citations: {"chicago": "Jason Michelitch, “Short Takes. The Square,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 72.", "mla": "Michelitch, Jason. “Short Takes. The Square.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, p. 72.", "apa": "Michelitch, J. (2014, Spring). Short Takes. The Square. <em>Cineaste</em>, <em>39</em>(2), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

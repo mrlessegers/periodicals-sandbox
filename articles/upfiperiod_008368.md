@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Hollywood gone shopping."
-title_html: "Books - Hollywood gone shopping."
+title: "Books. Hollywood gone shopping."
+title_html: "Books. Hollywood gone shopping."
 permalink: "/articles/upfiperiod_008368.html"
 objectid: "upfiperiod_008368"
 article_identifier: "UPFI-TCC-PER-00123.024"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 24
 issue_total: 93
-nearby: [{"id": "upfiperiod_008365", "title": "Books - Film, television, and the left 1950-1970.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_008366", "title": "Books - John Grierson: life, contributions, influence.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008367", "title": "Books - The Hitchcock murders.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008368", "title": "Books - Hollywood gone shopping.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_008369", "title": "Books - My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books - Julie Christie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008371", "title": "Books - Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008367", "title": "Books - The Hitchcock murders."}
-next: {"id": "upfiperiod_008369", "title": "Books - My first movie."}
-citations: {"chicago": "Peter Matthews, “Books - Hollywood gone shopping,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 30.", "mla": "Matthews, Peter. “Books - Hollywood gone shopping.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 30.", "apa": "Matthews, P. (2001, Feb). Books - Hollywood gone shopping. <em>Sight and Sound</em>, <em>11</em>(2), 30."}
+nearby: [{"id": "upfiperiod_008365", "title": "Books. Film, television, and the left 1950-1970.", "pages": "pp. 29-30 (2 p)", "here": false}, {"id": "upfiperiod_008366", "title": "Books. John Grierson: life, contributions, influence.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008367", "title": "Books. The Hitchcock murders.", "pages": "p. 29 (1 p)", "here": false}, {"id": "upfiperiod_008368", "title": "Books. Hollywood gone shopping.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_008369", "title": "Books. My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books. Julie Christie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008371", "title": "Books. Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008367", "title": "Books. The Hitchcock murders."}
+next: {"id": "upfiperiod_008369", "title": "Books. My first movie."}
+citations: {"chicago": "Peter Matthews, “Books. Hollywood gone shopping,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 30.", "mla": "Matthews, Peter. “Books. Hollywood gone shopping.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 30.", "apa": "Matthews, P. (2001, Feb). Books. Hollywood gone shopping. <em>Sight and Sound</em>, <em>11</em>(2), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

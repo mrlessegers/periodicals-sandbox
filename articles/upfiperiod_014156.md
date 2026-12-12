@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - A Collector's Guide to Movie Memorabilia."
-title_html: "The Bookshelf - <em>A Collector's Guide to Movie Memorabilia</em>."
+title: "The Bookshelf. A Collector's Guide to Movie Memorabilia."
+title_html: "The Bookshelf. <em>A Collector's Guide to Movie Memorabilia</em>."
 permalink: "/articles/upfiperiod_014156.html"
 objectid: "upfiperiod_014156"
 article_identifier: "UPFI-TCC-PER-00298.037"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 37
 issue_total: 48
-nearby: [{"id": "upfiperiod_014153", "title": "The Bookshelf - <em>Norma</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014154", "title": "The Bookshelf - <em>Jane Fonda</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014155", "title": "The Bookshelf - <em>Actors: A Celebration</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014156", "title": "The Bookshelf - <em>A Collector's Guide to Movie Memorabilia</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014157", "title": "VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014158", "title": "VideoGram - <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram - <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014155", "title": "The Bookshelf - <em>Actors: A Celebration</em>."}
-next: {"id": "upfiperiod_014157", "title": "VideoGram - <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO)."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>A Collector's Guide to Movie Memorabilia</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 32.", "mla": "George, George L.. “The Bookshelf - <em>A Collector's Guide to Movie Memorabilia</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 32.", "apa": "George, G. L. (1988, Oct). The Bookshelf - A Collector's Guide to Movie Memorabilia. <em>American Cinematographer</em>, <em>69</em>(10), 32."}
+nearby: [{"id": "upfiperiod_014153", "title": "The Bookshelf. <em>Norma</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014154", "title": "The Bookshelf. <em>Jane Fonda</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014155", "title": "The Bookshelf. <em>Actors: A Celebration</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014156", "title": "The Bookshelf. <em>A Collector's Guide to Movie Memorabilia</em>.", "pages": "p. 32 (1 p)", "here": true}, {"id": "upfiperiod_014157", "title": "VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014158", "title": "VideoGram. <em>The Incredible Shrinking Man</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_014159", "title": "VideoGram. <em>Son of Dracula</em> (MCA HOME VIDEO).", "pages": "p. 115 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014155", "title": "The Bookshelf. <em>Actors: A Celebration</em>."}
+next: {"id": "upfiperiod_014157", "title": "VideoGram. <em>Invasion of the Body Snatchers</em> (REPUBLIC HOME VIDEO)."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>A Collector's Guide to Movie Memorabilia</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 32.", "mla": "George, George L.. “The Bookshelf. <em>A Collector's Guide to Movie Memorabilia</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 32.", "apa": "George, G. L. (1988, Oct). The Bookshelf. A Collector's Guide to Movie Memorabilia. <em>American Cinematographer</em>, <em>69</em>(10), 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

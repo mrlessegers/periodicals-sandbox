@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Night Angel (FRIES)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Night Angel</em> (FRIES)."
+title: "The Video Eye of Dr. Cyclops. Night Angel (FRIES)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Night Angel</em> (FRIES)."
 permalink: "/articles/upfiperiod_011088.html"
 objectid: "upfiperiod_011088"
 article_identifier: "UPFI-TCC-PER-00251.014"
@@ -26,10 +26,10 @@ issue_year: "1991"
 link_external: ""
 position: 14
 issue_total: 22
-nearby: [{"id": "upfiperiod_011085", "title": "The Video Eye of Dr. Cyclops - <em>Lisa</em> (CBS/FOX).", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_011086", "title": "The Video Eye of Dr. Cyclops - <em>Def by Temptation</em> (SGE).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_011087", "title": "The Video Eye of Dr. Cyclops - <em>Girlfriend from Hell</em> (LIVE).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_011088", "title": "The Video Eye of Dr. Cyclops - <em>Night Angel</em> (FRIES).", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_011089", "title": "Why Silence was Golden.", "pages": "pp. 42-45 (4 p)", "here": false}, {"id": "upfiperiod_011090", "title": "Revenge of the Monster Model Kits. ", "pages": "pp. 46-49, 67 (5 p)", "here": false}, {"id": "upfiperiod_011091", "title": "The Mark of Naschy - Part One.", "pages": "pp. 50-55, 61 (7 p)", "here": false}]
-prev: {"id": "upfiperiod_011087", "title": "The Video Eye of Dr. Cyclops - <em>Girlfriend from Hell</em> (LIVE)."}
+nearby: [{"id": "upfiperiod_011085", "title": "The Video Eye of Dr. Cyclops. <em>Lisa</em> (CBS/FOX).", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_011086", "title": "The Video Eye of Dr. Cyclops. <em>Def by Temptation</em> (SGE).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_011087", "title": "The Video Eye of Dr. Cyclops. <em>Girlfriend from Hell</em> (LIVE).", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_011088", "title": "The Video Eye of Dr. Cyclops. <em>Night Angel</em> (FRIES).", "pages": "p. 41 (1 p)", "here": true}, {"id": "upfiperiod_011089", "title": "Why Silence was Golden.", "pages": "pp. 42-45 (4 p)", "here": false}, {"id": "upfiperiod_011090", "title": "Revenge of the Monster Model Kits. ", "pages": "pp. 46-49, 67 (5 p)", "here": false}, {"id": "upfiperiod_011091", "title": "The Mark of Naschy - Part One.", "pages": "pp. 50-55, 61 (7 p)", "here": false}]
+prev: {"id": "upfiperiod_011087", "title": "The Video Eye of Dr. Cyclops. <em>Girlfriend from Hell</em> (LIVE)."}
 next: {"id": "upfiperiod_011089", "title": "Why Silence was Golden."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Night Angel</em> (FRIES),” <em>Fangoria</em> no. 103 (June 1991): 41.", "mla": "“The Video Eye of Dr. Cyclops - <em>Night Angel</em> (FRIES).” <em>Fangoria</em>, no. 103, June 1991, p. 41.", "apa": "(1991, June). The Video Eye of Dr. Cyclops - Night Angel (FRIES). <em>Fangoria</em>(103), 41."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Night Angel</em> (FRIES),” <em>Fangoria</em> no. 103 (June 1991): 41.", "mla": "“The Video Eye of Dr. Cyclops. <em>Night Angel</em> (FRIES).” <em>Fangoria</em>, no. 103, June 1991, p. 41.", "apa": "(1991, June). The Video Eye of Dr. Cyclops. Night Angel (FRIES). <em>Fangoria</em>(103), 41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

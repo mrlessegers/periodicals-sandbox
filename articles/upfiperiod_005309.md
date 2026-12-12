@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Wing and a Prayer."
-title_html: "Video - A Wing and a Prayer."
+title: "Video. A Wing and a Prayer."
+title_html: "Video. A Wing and a Prayer."
 permalink: "/articles/upfiperiod_005309.html"
 objectid: "upfiperiod_005309"
 article_identifier: "UPFI-TCC-PER-00095.083"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 83
 issue_total: 89
-nearby: [{"id": "upfiperiod_005306", "title": "Video - The Saint of Fort Washington.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005307", "title": "Video - Seasons of the Witch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005308", "title": "Video - Stalingrad.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005309", "title": "Video - A Wing and a Prayer.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005310", "title": "Video - Winder of Our Dreams.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005311", "title": "Video - Working Girls.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005312", "title": "Video - A Better Tomorrow.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005308", "title": "Video - Stalingrad."}
-next: {"id": "upfiperiod_005310", "title": "Video - Winder of Our Dreams."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - A Wing and a Prayer,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - A Wing and a Prayer.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - A Wing and a Prayer. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
+nearby: [{"id": "upfiperiod_005306", "title": "Video. The Saint of Fort Washington.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005307", "title": "Video. Seasons of the Witch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005308", "title": "Video. Stalingrad.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005309", "title": "Video. A Wing and a Prayer.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005310", "title": "Video. Winder of Our Dreams.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005311", "title": "Video. Working Girls.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005312", "title": "Video. A Better Tomorrow.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005308", "title": "Video. Stalingrad."}
+next: {"id": "upfiperiod_005310", "title": "Video. Winder of Our Dreams."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. A Wing and a Prayer,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. A Wing and a Prayer.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. A Wing and a Prayer. <em>Sight and Sound</em>, <em>5</em>(2), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

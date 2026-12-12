@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "On Screen - Three Corners (Tatsulok)."
-title_html: "On Screen - <em>Three Corners (Tatsulok)</em>."
+title: "On Screen. Three Corners (Tatsulok)."
+title_html: "On Screen. <em>Three Corners (Tatsulok)</em>."
 permalink: "/articles/upfiperiod_002060.html"
 objectid: "upfiperiod_002060"
 article_identifier: "UPFI-TCC-PER-00049.014"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 14
 issue_total: 30
-nearby: [{"id": "upfiperiod_002057", "title": "On Screen - <em>Spring in my Hometown (Arumdaun Sijul)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_002058", "title": "On Screen - <em>Jogho</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002059", "title": "On Screen - <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002060", "title": "On Screen - <em>Three Corners (Tatsulok)</em>.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_002061", "title": "On Screen - <em>Flowers of Shanghai (Hai Shang Hua)</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_002062", "title": "On Screen - <em>The Hole</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002063", "title": "The 4th Jewish Film Festival - Berlin.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002059", "title": "On Screen - <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>."}
-next: {"id": "upfiperiod_002061", "title": "On Screen - <em>Flowers of Shanghai (Hai Shang Hua)</em>."}
-citations: {"chicago": "Noel Vera, “On Screen - <em>Three Corners (Tatsulok)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 42–43.", "mla": "Vera, Noel. “On Screen - <em>Three Corners (Tatsulok)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 42–43.", "apa": "Vera, N. (1998). On Screen - Three Corners (Tatsulok). <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 42–43."}
+nearby: [{"id": "upfiperiod_002057", "title": "On Screen. <em>Spring in my Hometown (Arumdaun Sijul)</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_002058", "title": "On Screen. <em>Jogho</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_002059", "title": "On Screen. <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_002060", "title": "On Screen. <em>Three Corners (Tatsulok)</em>.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_002061", "title": "On Screen. <em>Flowers of Shanghai (Hai Shang Hua)</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_002062", "title": "On Screen. <em>The Hole</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_002063", "title": "The 4th Jewish Film Festival - Berlin.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002059", "title": "On Screen. <em>In the Navel of the Sea (Sa Pusod ng Dagat)</em>."}
+next: {"id": "upfiperiod_002061", "title": "On Screen. <em>Flowers of Shanghai (Hai Shang Hua)</em>."}
+citations: {"chicago": "Noel Vera, “On Screen. <em>Three Corners (Tatsulok)</em>,” <em>Cinemaya: The Asian Film Quarterly</em> 41, no. 1 (1998): 42–43.", "mla": "Vera, Noel. “On Screen. <em>Three Corners (Tatsulok)</em>.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 41, no. 1, 1998, pp. 42–43.", "apa": "Vera, N. (1998). On Screen. Three Corners (Tatsulok). <em>Cinemaya: The Asian Film Quarterly</em>, <em>41</em>(1), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

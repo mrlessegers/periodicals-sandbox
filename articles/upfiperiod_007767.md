@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The devil's own."
-title_html: "Video - The devil's own."
+title: "Video. The devil's own."
+title_html: "Video. The devil's own."
 permalink: "/articles/upfiperiod_007767.html"
 objectid: "upfiperiod_007767"
 article_identifier: "UPFI-TCC-PER-00117.083"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 83
 issue_total: 129
-nearby: [{"id": "upfiperiod_007764", "title": "Video - Big night.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007765", "title": "Video - Crying freeman.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007766", "title": "Video - Dangerous ground.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007767", "title": "Video - The devil's own.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007768", "title": "Video - Entertaining angels the Dorothy Day story.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007769", "title": "Video - The fifth element/ le cinquieme element.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007770", "title": "Video - High school high.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007766", "title": "Video - Dangerous ground."}
-next: {"id": "upfiperiod_007768", "title": "Video - Entertaining angels the Dorothy Day story."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The devil's own,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The devil's own.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - The devil's own. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
+nearby: [{"id": "upfiperiod_007764", "title": "Video. Big night.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007765", "title": "Video. Crying freeman.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007766", "title": "Video. Dangerous ground.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007767", "title": "Video. The devil's own.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007768", "title": "Video. Entertaining angels the Dorothy Day story.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007769", "title": "Video. The fifth element/ le cinquieme element.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007770", "title": "Video. High school high.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007766", "title": "Video. Dangerous ground."}
+next: {"id": "upfiperiod_007768", "title": "Video. Entertaining angels the Dorothy Day story."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The devil's own,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The devil's own.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. The devil's own. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

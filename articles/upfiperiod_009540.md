@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Los Angeles Film Festival: left coast."
-title_html: "Festivals - Los Angeles Film Festival: left coast. "
+title: "Festivals. Los Angeles Film Festival: left coast."
+title_html: "Festivals. Los Angeles Film Festival: left coast."
 permalink: "/articles/upfiperiod_009540.html"
 objectid: "upfiperiod_009540"
 article_identifier: "UPFI-TCC-PER-00142.030"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 30
 issue_total: 48
-nearby: [{"id": "upfiperiod_009537", "title": "Orpheus ascending. ", "pages": "pp.58-62 (5 p)", "here": false}, {"id": "upfiperiod_009538", "title": "Cinema arcadia. ", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009539", "title": "Poughkeepsie powwow.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_009540", "title": "Festivals - Los Angeles Film Festival: left coast. ", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_009541", "title": "Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009542", "title": "Review - Anatomy of Hell.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009543", "title": "Review - Vanity Fair. ", "pages": "pp. 72-73 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009537", "title": "Orpheus ascending. ", "pages": "pp.58-62 (5 p)", "here": false}, {"id": "upfiperiod_009538", "title": "Cinema arcadia. ", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009539", "title": "Poughkeepsie powwow.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_009540", "title": "Festivals. Los Angeles Film Festival: left coast.", "pages": "pp. 69-70 (2 p)", "here": true}, {"id": "upfiperiod_009541", "title": "Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009542", "title": "Review. Anatomy of Hell.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009543", "title": "Review. Vanity Fair.", "pages": "pp. 72-73 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_009539", "title": "Poughkeepsie powwow."}
-next: {"id": "upfiperiod_009541", "title": "Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star."}
-citations: {"chicago": "Robert Koehler, “Festivals - Los Angeles Film Festival: left coast,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 69–70.", "mla": "Koehler, Robert. “Festivals - Los Angeles Film Festival: left coast.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, pp. 69–70.", "apa": "Koehler, R. (2004, Sept-Oct). Festivals - Los Angeles Film Festival: left coast. <em>Film Comment</em>, <em>40</em>(5), 69–70."}
+next: {"id": "upfiperiod_009541", "title": "Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star."}
+citations: {"chicago": "Robert Koehler, “Festivals. Los Angeles Film Festival: left coast,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 69–70.", "mla": "Koehler, Robert. “Festivals. Los Angeles Film Festival: left coast.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, pp. 69–70.", "apa": "Koehler, R. (2004, Sept-Oct). Festivals. Los Angeles Film Festival: left coast. <em>Film Comment</em>, <em>40</em>(5), 69–70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

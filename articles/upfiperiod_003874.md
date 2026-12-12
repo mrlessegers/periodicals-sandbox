@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Sam and me."
-title_html: "Reviews - <em>Sam and me</em>."
+title: "Reviews. Sam and me."
+title_html: "Reviews. <em>Sam and me</em>."
 permalink: "/articles/upfiperiod_003874.html"
 objectid: "upfiperiod_003874"
 article_identifier: "UPFI-TCC-PER-00083.040"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 40
 issue_total: 143
-nearby: [{"id": "upfiperiod_003871", "title": "Reviews - <em>Closing Numbers</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003872", "title": "Reviews - <em>A Foreign Field</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003873", "title": "Reviews - <em>One Man's War</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003874", "title": "Reviews - <em>Sam and me</em>.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_003875", "title": "Reviews - <em>Shuttlecock</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003876", "title": "Reviews - <em>Wide Eyed and Legless</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_003877", "title": "Video - <em>Alive</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003873", "title": "Reviews - <em>One Man's War</em>."}
-next: {"id": "upfiperiod_003875", "title": "Reviews - <em>Shuttlecock</em>."}
-citations: {"chicago": "Lizzie Francke, “Reviews - <em>Sam and me</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 55–56.", "mla": "Francke, Lizzie. “Reviews - <em>Sam and me</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, pp. 55–56.", "apa": "Francke, L. (1993, Dec). Reviews - Sam and me. <em>Sight and Sound</em>, <em>3</em>(12), 55–56."}
+nearby: [{"id": "upfiperiod_003871", "title": "Reviews. <em>Closing Numbers</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003872", "title": "Reviews. <em>A Foreign Field</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003873", "title": "Reviews. <em>One Man's War</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003874", "title": "Reviews. <em>Sam and me</em>.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_003875", "title": "Reviews. <em>Shuttlecock</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003876", "title": "Reviews. <em>Wide Eyed and Legless</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_003877", "title": "Video. <em>Alive</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003873", "title": "Reviews. <em>One Man's War</em>."}
+next: {"id": "upfiperiod_003875", "title": "Reviews. <em>Shuttlecock</em>."}
+citations: {"chicago": "Lizzie Francke, “Reviews. <em>Sam and me</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 55–56.", "mla": "Francke, Lizzie. “Reviews. <em>Sam and me</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, pp. 55–56.", "apa": "Francke, L. (1993, Dec). Reviews. Sam and me. <em>Sight and Sound</em>, <em>3</em>(12), 55–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

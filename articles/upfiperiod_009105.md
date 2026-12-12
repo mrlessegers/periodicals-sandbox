@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - People of the mountains."
-title_html: "Reviews - People of the mountains."
+title: "Reviews. People of the mountains."
+title_html: "Reviews. People of the mountains."
 permalink: "/articles/upfiperiod_009105.html"
 objectid: "upfiperiod_009105"
 article_identifier: "UPFI-TCC-PER-00130.077"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 77
 issue_total: 89
-nearby: [{"id": "upfiperiod_009102", "title": "Reviews - Matinee.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_009103", "title": "Reviews - Odds against tomorrow.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009104", "title": "Reviews - Paris blues.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009105", "title": "Reviews - People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": true}, {"id": "upfiperiod_009106", "title": "Reviews - The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews - The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009108", "title": "Reviews - The organization.", "pages": "p. 100 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009104", "title": "Reviews - Paris blues."}
-next: {"id": "upfiperiod_009106", "title": "Reviews - The justice game."}
-citations: {"chicago": "Trevor Johnston, “Reviews - People of the mountains,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 99 & 101.", "mla": "Johnston, Trevor. “Reviews - People of the mountains.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 99 & 101.", "apa": "Johnston, T. (2016, Dec). Reviews - People of the mountains. <em>Sight and Sound</em>, <em>26</em>(12), 99 & 101."}
+nearby: [{"id": "upfiperiod_009102", "title": "Reviews. Matinee.", "pages": "pp. 98-99 (2 p)", "here": false}, {"id": "upfiperiod_009103", "title": "Reviews. Odds against tomorrow.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009104", "title": "Reviews. Paris blues.", "pages": "p. 99 (1 p)", "here": false}, {"id": "upfiperiod_009105", "title": "Reviews. People of the mountains.", "pages": "pp. 99 & 101 (2 p)", "here": true}, {"id": "upfiperiod_009106", "title": "Reviews. The justice game.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009107", "title": "Reviews. The legend of King Arthur.", "pages": "p. 100 (1 p)", "here": false}, {"id": "upfiperiod_009108", "title": "Reviews. The organization.", "pages": "p. 100 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009104", "title": "Reviews. Paris blues."}
+next: {"id": "upfiperiod_009106", "title": "Reviews. The justice game."}
+citations: {"chicago": "Trevor Johnston, “Reviews. People of the mountains,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 99 & 101.", "mla": "Johnston, Trevor. “Reviews. People of the mountains.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 99 & 101.", "apa": "Johnston, T. (2016, Dec). Reviews. People of the mountains. <em>Sight and Sound</em>, <em>26</em>(12), 99 & 101."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

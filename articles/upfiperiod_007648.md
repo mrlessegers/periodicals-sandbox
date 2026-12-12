@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - I'm not rappaport."
-title_html: "Video - I'm not rappaport."
+title: "Video. I'm not rappaport."
+title_html: "Video. I'm not rappaport."
 permalink: "/articles/upfiperiod_007648.html"
 objectid: "upfiperiod_007648"
 article_identifier: "UPFI-TCC-PER-00116.061"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 61
 issue_total: 96
-nearby: [{"id": "upfiperiod_007645", "title": "Video - Private parts.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007646", "title": "Video - The relic.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007647", "title": "Video - Shadow conspiracy.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007648", "title": "Video - I'm not rappaport.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007649", "title": "Video - Idiot box.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007650", "title": "Video - The invader.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007651", "title": "Video - Lookin' Italian.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007647", "title": "Video - Shadow conspiracy."}
-next: {"id": "upfiperiod_007649", "title": "Video - Idiot box."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - I'm not rappaport,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - I'm not rappaport.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - I'm not rappaport. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
+nearby: [{"id": "upfiperiod_007645", "title": "Video. Private parts.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007646", "title": "Video. The relic.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007647", "title": "Video. Shadow conspiracy.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007648", "title": "Video. I'm not rappaport.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007649", "title": "Video. Idiot box.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007650", "title": "Video. The invader.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007651", "title": "Video. Lookin' Italian.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007647", "title": "Video. Shadow conspiracy."}
+next: {"id": "upfiperiod_007649", "title": "Video. Idiot box."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. I'm not rappaport,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. I'm not rappaport.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. I'm not rappaport. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

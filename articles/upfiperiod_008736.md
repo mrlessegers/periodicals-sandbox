@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Made in Britain."
-title_html: "Editorial - Made in Britain."
+title: "Editorial. Made in Britain."
+title_html: "Editorial. Made in Britain."
 permalink: "/articles/upfiperiod_008736.html"
 objectid: "upfiperiod_008736"
 article_identifier: "UPFI-TCC-PER-00127.001"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 1
 issue_total: 104
-nearby: [{"id": "upfiperiod_008736", "title": "Editorial - Made in Britain.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008737", "title": "Rushes - Flare path.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008738", "title": "Rushes - Studio Ghibli.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008739", "title": "Rushes - Five came back.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008736", "title": "Editorial. Made in Britain.", "pages": "p. 5 (1 p)", "here": true}, {"id": "upfiperiod_008737", "title": "Rushes. Flare path.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_008738", "title": "Rushes. Studio Ghibli.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_008739", "title": "Rushes. Five came back.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_008737", "title": "Rushes - Flare path."}
-citations: {"chicago": "Nick James, “Editorial - Made in Britain,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 5.", "mla": "James, Nick. “Editorial - Made in Britain.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 5.", "apa": "James, N. (2014, Apr). Editorial - Made in Britain. <em>Sight and Sound</em>, <em>24</em>(4), 5."}
+next: {"id": "upfiperiod_008737", "title": "Rushes. Flare path."}
+citations: {"chicago": "Nick James, “Editorial. Made in Britain,” <em>Sight and Sound</em> 24, no. 4 (Apr 2014): 5.", "mla": "James, Nick. “Editorial. Made in Britain.” <em>Sight and Sound</em>, vol. 24, no. 4, Apr 2014, p. 5.", "apa": "James, N. (2014, Apr). Editorial. Made in Britain. <em>Sight and Sound</em>, <em>24</em>(4), 5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

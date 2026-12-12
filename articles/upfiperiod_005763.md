@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - La Reine Margot."
-title_html: "Video - La Reine Margot."
+title: "Video. La Reine Margot."
+title_html: "Video. La Reine Margot."
 permalink: "/articles/upfiperiod_005763.html"
 objectid: "upfiperiod_005763"
 article_identifier: "UPFI-TCC-PER-00099.093"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 93
 issue_total: 109
-nearby: [{"id": "upfiperiod_005760", "title": "Video - Pirates.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005761", "title": "Video - Que la bete meure.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005762", "title": "Video - Razorback.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005763", "title": "Video - La Reine Margot.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005764", "title": "Video - Rookie of the Year.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005765", "title": "Video - La Rupture.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005766", "title": "Video - The Sandlot Kids.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005762", "title": "Video - Razorback."}
-next: {"id": "upfiperiod_005764", "title": "Video - Rookie of the Year."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - La Reine Margot,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - La Reine Margot.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video - La Reine Margot. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
+nearby: [{"id": "upfiperiod_005760", "title": "Video. Pirates.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005761", "title": "Video. Que la bete meure.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005762", "title": "Video. Razorback.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005763", "title": "Video. La Reine Margot.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_005764", "title": "Video. Rookie of the Year.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005765", "title": "Video. La Rupture.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_005766", "title": "Video. The Sandlot Kids.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005762", "title": "Video. Razorback."}
+next: {"id": "upfiperiod_005764", "title": "Video. Rookie of the Year."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. La Reine Margot,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. La Reine Margot.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 70.", "apa": "Kermode, M. & Macnab, G. (1995, Sept). Video. La Reine Margot. <em>Sight and Sound</em>, <em>5</em>(9), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

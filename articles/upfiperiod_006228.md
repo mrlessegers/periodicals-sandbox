@@ -26,8 +26,8 @@ issue_year: "1996"
 link_external: ""
 position: 103
 issue_total: 103
-nearby: [{"id": "upfiperiod_006225", "title": "Retail Premiere - <em>Stagefright</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006226", "title": "Retail Premiere - <em>Time to Kill (Tempo di uccidere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006227", "title": "Retail Premiere - <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006228", "title": "End Notes.", "pages": "p. 62 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_006227", "title": "Retail Premiere - <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>."}
+nearby: [{"id": "upfiperiod_006225", "title": "Retail Premiere. <em>Stagefright</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006226", "title": "Retail Premiere. <em>Time to Kill (Tempo di uccidere)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006227", "title": "Retail Premiere. <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006228", "title": "End Notes.", "pages": "p. 62 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_006227", "title": "Retail Premiere. <em>Ugly, Dirty and Bad (Brutti, sporchi e cattivi)</em>."}
 next: null
 citations: {"chicago": "Mark Kermode, “End Notes,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 62.", "mla": "Kermode, Mark. “End Notes.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, p. 62.", "apa": "Kermode, M. (1996, Mar). End Notes. <em>Sight and Sound</em>, <em>6</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"

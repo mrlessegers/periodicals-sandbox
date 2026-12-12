@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Star Trek Generations."
-title_html: "Video - Star Trek Generations."
+title: "Video. Star Trek Generations."
+title_html: "Video. Star Trek Generations."
 permalink: "/articles/upfiperiod_005623.html"
 objectid: "upfiperiod_005623"
 article_identifier: "UPFI-TCC-PER-00098.101"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 101
 issue_total: 147
-nearby: [{"id": "upfiperiod_005620", "title": "Video - Interview with a Vampire: The Vampire Chronicles.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005621", "title": "Video - Only You.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005622", "title": "Video - Solitaire for 2.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005623", "title": "Video - Star Trek Generations.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005624", "title": "Video - Timecop.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005625", "title": "Video - Automatic.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005626", "title": "Video - Cops and Robbersons.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005622", "title": "Video - Solitaire for 2."}
-next: {"id": "upfiperiod_005624", "title": "Video - Timecop."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Star Trek Generations,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Star Trek Generations.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Star Trek Generations. <em>Sight and Sound</em>, <em>5</em>(8), 60."}
+nearby: [{"id": "upfiperiod_005620", "title": "Video. Interview with a Vampire: The Vampire Chronicles.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005621", "title": "Video. Only You.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005622", "title": "Video. Solitaire for 2.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005623", "title": "Video. Star Trek Generations.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005624", "title": "Video. Timecop.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005625", "title": "Video. Automatic.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005626", "title": "Video. Cops and Robbersons.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005622", "title": "Video. Solitaire for 2."}
+next: {"id": "upfiperiod_005624", "title": "Video. Timecop."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Star Trek Generations,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 60.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Star Trek Generations.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 60.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Star Trek Generations. <em>Sight and Sound</em>, <em>5</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

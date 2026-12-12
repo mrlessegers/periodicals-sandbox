@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Sets in Motion: Art Direction and Film Narrative."
-title_html: "Books - <em>Sets in Motion: Art Direction and Film Narrative</em>."
+title: "Books. Sets in Motion: Art Direction and Film Narrative."
+title_html: "Books. <em>Sets in Motion: Art Direction and Film Narrative</em>."
 permalink: "/articles/upfiperiod_005920.html"
 objectid: "upfiperiod_005920"
 article_identifier: "UPFI-TCC-PER-00101.045"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 45
 issue_total: 157
-nearby: [{"id": "upfiperiod_005917", "title": "Books - <em>Pirandello and Film</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005918", "title": "Books - <em>Psycho: Behind the Scenes of the Classic Chiller</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005919", "title": "Books - <em>Reel Families: A Social History of Amateur Film</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005920", "title": "Books - <em>Sets in Motion: Art Direction and Film Narrative</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005921", "title": "Books - <em>Thomas Edison and His Kinetographic Motion Pictures</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005922", "title": "Books - <em>Visions of the Past: The Challenge of Film to Our Idea of History</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005923", "title": "Books - <em>Whom God Wishes To Destroy: Francis Coppola and the New Hollywood</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005919", "title": "Books - <em>Reel Families: A Social History of Amateur Film</em>."}
-next: {"id": "upfiperiod_005921", "title": "Books - <em>Thomas Edison and His Kinetographic Motion Pictures</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Sets in Motion: Art Direction and Film Narrative</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 37.", "mla": "Christie, Ian, et al. “Books - <em>Sets in Motion: Art Direction and Film Narrative</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Sets in Motion: Art Direction and Film Narrative. <em>Sight and Sound</em>, <em>5</em>(11), 37."}
+nearby: [{"id": "upfiperiod_005917", "title": "Books. <em>Pirandello and Film</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005918", "title": "Books. <em>Psycho: Behind the Scenes of the Classic Chiller</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005919", "title": "Books. <em>Reel Families: A Social History of Amateur Film</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005920", "title": "Books. <em>Sets in Motion: Art Direction and Film Narrative</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_005921", "title": "Books. <em>Thomas Edison and His Kinetographic Motion Pictures</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005922", "title": "Books. <em>Visions of the Past: The Challenge of Film to Our Idea of History</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005923", "title": "Books. <em>Whom God Wishes To Destroy: Francis Coppola and the New Hollywood</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005919", "title": "Books. <em>Reel Families: A Social History of Amateur Film</em>."}
+next: {"id": "upfiperiod_005921", "title": "Books. <em>Thomas Edison and His Kinetographic Motion Pictures</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Sets in Motion: Art Direction and Film Narrative</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 37.", "mla": "Christie, Ian, et al. “Books. <em>Sets in Motion: Art Direction and Film Narrative</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Sets in Motion: Art Direction and Film Narrative. <em>Sight and Sound</em>, <em>5</em>(11), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

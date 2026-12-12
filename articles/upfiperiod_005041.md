@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Caro Diario (Dear Diary)."
-title_html: "Reviews - <em>Caro Diario (Dear Diary)</em>."
+title: "Reviews. Caro Diario (Dear Diary)."
+title_html: "Reviews. <em>Caro Diario (Dear Diary)</em>."
 permalink: "/articles/upfiperiod_005041.html"
 objectid: "upfiperiod_005041"
 article_identifier: "UPFI-TCC-PER-00093.019"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 19
 issue_total: 109
-nearby: [{"id": "upfiperiod_005038", "title": "Reviews - <em>Abgeschminkt (Making Up)</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005039", "title": "Reviews - <em>Above the Rim</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005040", "title": "Reviews - <em>Ahfei Zhenjuang (Days of Being Wild)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005041", "title": "Reviews - <em>Caro Diario (Dear Diary)</em>.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_005042", "title": "Reviews - <em>Corrina, Corrina</em>.", "pages": "pp.43-44 (2 p)", "here": false}, {"id": "upfiperiod_005043", "title": "Reviews - <em>Crooklyn</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005044", "title": "Reviews - <em>Dream Lover</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005040", "title": "Reviews - <em>Ahfei Zhenjuang (Days of Being Wild)</em>."}
-next: {"id": "upfiperiod_005042", "title": "Reviews - <em>Corrina, Corrina</em>."}
-citations: {"chicago": "Peter Aspden, “Reviews - <em>Caro Diario (Dear Diary)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 42–43.", "mla": "Aspden, Peter. “Reviews - <em>Caro Diario (Dear Diary)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, pp. 42–43.", "apa": "Aspden, P. (1994, Dec). Reviews - Caro Diario (Dear Diary). <em>Sight and Sound</em>, <em>4</em>(12), 42–43."}
+nearby: [{"id": "upfiperiod_005038", "title": "Reviews. <em>Abgeschminkt (Making Up)</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_005039", "title": "Reviews. <em>Above the Rim</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_005040", "title": "Reviews. <em>Ahfei Zhenjuang (Days of Being Wild)</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_005041", "title": "Reviews. <em>Caro Diario (Dear Diary)</em>.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_005042", "title": "Reviews. <em>Corrina, Corrina</em>.", "pages": "pp.43-44 (2 p)", "here": false}, {"id": "upfiperiod_005043", "title": "Reviews. <em>Crooklyn</em>.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_005044", "title": "Reviews. <em>Dream Lover</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005040", "title": "Reviews. <em>Ahfei Zhenjuang (Days of Being Wild)</em>."}
+next: {"id": "upfiperiod_005042", "title": "Reviews. <em>Corrina, Corrina</em>."}
+citations: {"chicago": "Peter Aspden, “Reviews. <em>Caro Diario (Dear Diary)</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 42–43.", "mla": "Aspden, Peter. “Reviews. <em>Caro Diario (Dear Diary)</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, pp. 42–43.", "apa": "Aspden, P. (1994, Dec). Reviews. Caro Diario (Dear Diary). <em>Sight and Sound</em>, <em>4</em>(12), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

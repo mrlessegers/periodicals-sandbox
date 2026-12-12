@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - My New Gun."
-title_html: "Video - <em>My New Gun</em>."
+title: "Video. My New Gun."
+title_html: "Video. <em>My New Gun</em>."
 permalink: "/articles/upfiperiod_004964.html"
 objectid: "upfiperiod_004964"
 article_identifier: "UPFI-TCC-PER-00092.055"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 55
 issue_total: 112
-nearby: [{"id": "upfiperiod_004961", "title": "Video - <em>The Joy Luck Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004962", "title": "Video - <em>Kalifornia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004963", "title": "Video - <em>Mr Wonderful</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004964", "title": "Video - <em>My New Gun</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004965", "title": "Video - <em>On Deadly Ground</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004966", "title": "Video - <em>Philadelphia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004967", "title": "Video - <em>Sister Act 2: Back in the Habit</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004963", "title": "Video - <em>Mr Wonderful</em>."}
-next: {"id": "upfiperiod_004965", "title": "Video - <em>On Deadly Ground</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>My New Gun</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>My New Gun</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - My New Gun. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
+nearby: [{"id": "upfiperiod_004961", "title": "Video. <em>The Joy Luck Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004962", "title": "Video. <em>Kalifornia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004963", "title": "Video. <em>Mr Wonderful</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004964", "title": "Video. <em>My New Gun</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004965", "title": "Video. <em>On Deadly Ground</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004966", "title": "Video. <em>Philadelphia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004967", "title": "Video. <em>Sister Act 2: Back in the Habit</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004963", "title": "Video. <em>Mr Wonderful</em>."}
+next: {"id": "upfiperiod_004965", "title": "Video. <em>On Deadly Ground</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>My New Gun</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>My New Gun</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. My New Gun. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Defining an Identity - Class of Opposites."
-title_html: "Defining an Identity - Class of Opposites."
+title: "Defining an Identity. Class of Opposites."
+title_html: "Defining an Identity. Class of Opposites."
 permalink: "/articles/upfiperiod_001600.html"
 objectid: "upfiperiod_001600"
 article_identifier: "UPFI-TCC-PER-00035.030"
@@ -26,10 +26,10 @@ issue_year: "1990"
 link_external: ""
 position: 30
 issue_total: 40
-nearby: [{"id": "upfiperiod_001597", "title": "Defining an Identity - Asian Cinema May Be An Imagined Object But...", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001598", "title": "Defining an Identity - Is There Such a Thing as An Asian Cinema?", "pages": "pp. 55-59 (5 p)", "here": false}, {"id": "upfiperiod_001599", "title": "Defining an Identity - The Principle of Difference.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_001600", "title": "Defining an Identity - Class of Opposites.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_001601", "title": "Newsreel - The well known film scholar and writer DONALD RICHIE, was honoured with the 1990 Mel Nevikoff Award for outstanding contribution to cinema.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001602", "title": "Newsreel - MODFILM (FRANCE) and the VIETNAMESE CINEMA UNION have launched preparations for the co-production of a feature film on Dien Bien Phu.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001603", "title": "Newsreel - Kirgizian director TOLOMUSH OKEYEV's recent failures <em>Mani's Love</em> and <em>Mirages of Love</em> have failed to deter him.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001599", "title": "Defining an Identity - The Principle of Difference."}
-next: {"id": "upfiperiod_001601", "title": "Newsreel - The well known film scholar and writer DONALD RICHIE, was honoured with the 1990 Mel Nevikoff Award for outstanding contribution to cinema."}
-citations: {"chicago": "Houshang Golmakani, “Defining an Identity - Class of Opposites,” <em>Cinemaya: The Asian Film Quarterly</em> 8, no. 1 (Summer-July-Sept 1990): 60–61.", "mla": "Golmakani, Houshang. “Defining an Identity - Class of Opposites.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 8, no. 1, Summer-July-Sept 1990, pp. 60–61.", "apa": "Golmakani, H. (1990, Summer-July-Sept). Defining an Identity - Class of Opposites. <em>Cinemaya: The Asian Film Quarterly</em>, <em>8</em>(1), 60–61."}
+nearby: [{"id": "upfiperiod_001597", "title": "Defining an Identity. Asian Cinema May Be An Imagined Object But...", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_001598", "title": "Defining an Identity. Is There Such a Thing as An Asian Cinema?", "pages": "pp. 55-59 (5 p)", "here": false}, {"id": "upfiperiod_001599", "title": "Defining an Identity. The Principle of Difference.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_001600", "title": "Defining an Identity. Class of Opposites.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_001601", "title": "Newsreel. The well known film scholar and writer DONALD RICHIE, was honoured with the 1990 Mel Nevikoff Award for outstanding contribution to cinema.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001602", "title": "Newsreel. MODFILM (FRANCE) and the VIETNAMESE CINEMA UNION have launched preparations for the co-production of a feature film on Dien Bien Phu.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001603", "title": "Newsreel. Kirgizian director TOLOMUSH OKEYEV's recent failures <em>Mani's Love</em> and <em>Mirages of Love</em> have failed to deter him.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001599", "title": "Defining an Identity. The Principle of Difference."}
+next: {"id": "upfiperiod_001601", "title": "Newsreel. The well known film scholar and writer DONALD RICHIE, was honoured with the 1990 Mel Nevikoff Award for outstanding contribution to cinema."}
+citations: {"chicago": "Houshang Golmakani, “Defining an Identity. Class of Opposites,” <em>Cinemaya: The Asian Film Quarterly</em> 8, no. 1 (Summer-July-Sept 1990): 60–61.", "mla": "Golmakani, Houshang. “Defining an Identity. Class of Opposites.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 8, no. 1, Summer-July-Sept 1990, pp. 60–61.", "apa": "Golmakani, H. (1990, Summer-July-Sept). Defining an Identity. Class of Opposites. <em>Cinemaya: The Asian Film Quarterly</em>, <em>8</em>(1), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

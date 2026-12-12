@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Shooting fish."
-title_html: "Reviews - Shooting fish."
+title: "Reviews. Shooting fish."
+title_html: "Reviews. Shooting fish."
 permalink: "/articles/upfiperiod_007298.html"
 objectid: "upfiperiod_007298"
 article_identifier: "UPFI-TCC-PER-00113.029"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 29
 issue_total: 93
-nearby: [{"id": "upfiperiod_007295", "title": "Reviews - Last summer in the Hamptons.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007296", "title": "Reviews - Nil by Mouth.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_007297", "title": "Reviews - Pusher.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007298", "title": "Reviews - Shooting fish.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_007299", "title": "Reviews - Spawn.", "pages": "pp. 57-59 (2 p)", "here": false}, {"id": "upfiperiod_007300", "title": "Reviews - SubUrbia.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_007301", "title": "Reviews - The sweet hereafter.", "pages": "pp. 60-61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007297", "title": "Reviews - Pusher."}
-next: {"id": "upfiperiod_007299", "title": "Reviews - Spawn."}
-citations: {"chicago": "Ben Thompson, “Reviews - Shooting fish,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 56–57.", "mla": "Thompson, Ben. “Reviews - Shooting fish.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 56–57.", "apa": "Thompson, B. (1997, Oct). Reviews - Shooting fish. <em>Sight and Sound</em>, <em>7</em>(10), 56–57."}
+nearby: [{"id": "upfiperiod_007295", "title": "Reviews. Last summer in the Hamptons.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007296", "title": "Reviews. Nil by Mouth.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_007297", "title": "Reviews. Pusher.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_007298", "title": "Reviews. Shooting fish.", "pages": "pp. 56-57 (2 p)", "here": true}, {"id": "upfiperiod_007299", "title": "Reviews. Spawn.", "pages": "pp. 57-59 (2 p)", "here": false}, {"id": "upfiperiod_007300", "title": "Reviews. SubUrbia.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_007301", "title": "Reviews. The sweet hereafter.", "pages": "pp. 60-61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007297", "title": "Reviews. Pusher."}
+next: {"id": "upfiperiod_007299", "title": "Reviews. Spawn."}
+citations: {"chicago": "Ben Thompson, “Reviews. Shooting fish,” <em>Sight and Sound</em> 7, no. 10 (Oct 1997): 56–57.", "mla": "Thompson, Ben. “Reviews. Shooting fish.” <em>Sight and Sound</em>, vol. 7, no. 10, Oct 1997, pp. 56–57.", "apa": "Thompson, B. (1997, Oct). Reviews. Shooting fish. <em>Sight and Sound</em>, <em>7</em>(10), 56–57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

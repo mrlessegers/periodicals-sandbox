@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Prospects for Political Cinema Today - Kelly Reichardt."
-title_html: "The Prospects for Political Cinema Today - Kelly Reichardt."
+title: "The Prospects for Political Cinema Today. Kelly Reichardt."
+title_html: "The Prospects for Political Cinema Today. Kelly Reichardt."
 permalink: "/articles/upfiperiod_002616.html"
 objectid: "upfiperiod_002616"
 article_identifier: "UPFI-TCC-PER-00067.014"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 14
 issue_total: 50
-nearby: [{"id": "upfiperiod_002613", "title": "The Prospects for Political Cinema Today - John Hughes.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_002614", "title": "The Prospects for Political Cinema Today - Pere Portabella.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today - Sally Potter.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002616", "title": "The Prospects for Political Cinema Today - Kelly Reichardt.", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today - John Sayles.", "pages": "pp. 15-16 (1 p)", "here": false}, {"id": "upfiperiod_002618", "title": "The Prospects for Political Cinema Today - Travis Wilkerson.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_002619", "title": "Filming Dengerously: An Interview with David Cronenberg.", "pages": "pp. 18-22 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today - Sally Potter."}
-next: {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today - John Sayles."}
-citations: {"chicago": "Kelly Reichardt, “The Prospects for Political Cinema Today - Kelly Reichardt,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 15.", "mla": "Reichardt, Kelly. “The Prospects for Political Cinema Today - Kelly Reichardt.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, p. 15.", "apa": "Reichardt, K. (2011, Winter). The Prospects for Political Cinema Today - Kelly Reichardt. <em>Cineaste</em>, <em>37</em>(1), 15."}
+nearby: [{"id": "upfiperiod_002613", "title": "The Prospects for Political Cinema Today. John Hughes.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_002614", "title": "The Prospects for Political Cinema Today. Pere Portabella.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today. Sally Potter.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_002616", "title": "The Prospects for Political Cinema Today. Kelly Reichardt.", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today. John Sayles.", "pages": "pp. 15-16 (1 p)", "here": false}, {"id": "upfiperiod_002618", "title": "The Prospects for Political Cinema Today. Travis Wilkerson.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_002619", "title": "Filming Dengerously: An Interview with David Cronenberg.", "pages": "pp. 18-22 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_002615", "title": "The Prospects for Political Cinema Today. Sally Potter."}
+next: {"id": "upfiperiod_002617", "title": "The Prospects for Political Cinema Today. John Sayles."}
+citations: {"chicago": "Kelly Reichardt, “The Prospects for Political Cinema Today. Kelly Reichardt,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 15.", "mla": "Reichardt, Kelly. “The Prospects for Political Cinema Today. Kelly Reichardt.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, p. 15.", "apa": "Reichardt, K. (2011, Winter). The Prospects for Political Cinema Today. Kelly Reichardt. <em>Cineaste</em>, <em>37</em>(1), 15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

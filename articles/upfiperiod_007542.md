@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The promise/ das versprechen."
-title_html: "Video - The promise/ das versprechen."
+title: "Video. The promise/ das versprechen."
+title_html: "Video. The promise/ das versprechen."
 permalink: "/articles/upfiperiod_007542.html"
 objectid: "upfiperiod_007542"
 article_identifier: "UPFI-TCC-PER-00115.044"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 44
 issue_total: 88
-nearby: [{"id": "upfiperiod_007539", "title": "Video - Mon homme.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007540", "title": "Video - Space truckers.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007541", "title": "Video - Kansas city.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007542", "title": "Video - The promise/ das versprechen.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007543", "title": "Video - Adrenaline fear the rush.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007544", "title": "Video - Eddie.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007545", "title": "Video - It takes two.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007541", "title": "Video - Kansas city."}
-next: {"id": "upfiperiod_007543", "title": "Video - Adrenaline fear the rush."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The promise/ das versprechen,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The promise/ das versprechen.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - The promise/ das versprechen. <em>Sight and Sound</em>, <em>7</em>(12), 59."}
+nearby: [{"id": "upfiperiod_007539", "title": "Video. Mon homme.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007540", "title": "Video. Space truckers.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007541", "title": "Video. Kansas city.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007542", "title": "Video. The promise/ das versprechen.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_007543", "title": "Video. Adrenaline fear the rush.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007544", "title": "Video. Eddie.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007545", "title": "Video. It takes two.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007541", "title": "Video. Kansas city."}
+next: {"id": "upfiperiod_007543", "title": "Video. Adrenaline fear the rush."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The promise/ das versprechen,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 59.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The promise/ das versprechen.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 59.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. The promise/ das versprechen. <em>Sight and Sound</em>, <em>7</em>(12), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

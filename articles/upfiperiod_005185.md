@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Naked Gun 33 1/2: The Final Insult."
-title_html: "Video - Naked Gun 33 1/2: The Final Insult."
+title: "Video. Naked Gun 33 1/2: The Final Insult."
+title_html: "Video. Naked Gun 33 1/2: The Final Insult."
 permalink: "/articles/upfiperiod_005185.html"
 objectid: "upfiperiod_005185"
 article_identifier: "UPFI-TCC-PER-00094.053"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 53
 issue_total: 93
-nearby: [{"id": "upfiperiod_005182", "title": "Video - Tiger on the Beat.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005183", "title": "Video - Beyond Bedlam.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005184", "title": "Video - A Business Affair.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005185", "title": "Video - Naked Gun 33 1/2: The Final Insult.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005186", "title": "Video - The Paper.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005187", "title": "Video - Police Academy: Mission to Moscow.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005188", "title": "Video - Reality Bites.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005184", "title": "Video - A Business Affair."}
-next: {"id": "upfiperiod_005186", "title": "Video - The Paper."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Naked Gun 33 1/2: The Final Insult,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video - Naked Gun 33 1/2: The Final Insult.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Naked Gun 33 1/2: The Final Insult. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
+nearby: [{"id": "upfiperiod_005182", "title": "Video. Tiger on the Beat.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_005183", "title": "Video. Beyond Bedlam.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005184", "title": "Video. A Business Affair.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005185", "title": "Video. Naked Gun 33 1/2: The Final Insult.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_005186", "title": "Video. The Paper.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005187", "title": "Video. Police Academy: Mission to Moscow.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_005188", "title": "Video. Reality Bites.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005184", "title": "Video. A Business Affair."}
+next: {"id": "upfiperiod_005186", "title": "Video. The Paper."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Naked Gun 33 1/2: The Final Insult,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video. Naked Gun 33 1/2: The Final Insult.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 68.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Naked Gun 33 1/2: The Final Insult. <em>Sight and Sound</em>, <em>5</em>(1), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

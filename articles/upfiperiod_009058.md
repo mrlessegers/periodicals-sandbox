@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Chi-Raq."
-title_html: "Reviews - Chi-Raq."
+title: "Reviews. Chi-Raq."
+title_html: "Reviews. Chi-Raq."
 permalink: "/articles/upfiperiod_009058.html"
 objectid: "upfiperiod_009058"
 article_identifier: "UPFI-TCC-PER-00130.030"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 30
 issue_total: 89
-nearby: [{"id": "upfiperiod_009055", "title": "Reviews - The accountant.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009056", "title": "Reviews - American pastoral.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009057", "title": "Reviews - Burn burn burn.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_009058", "title": "Reviews - Chi-Raq.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_009059", "title": "Reviews - Creepy.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_009060", "title": "Reviews - The darkest universe.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009061", "title": "Reviews - Dog eat dog.", "pages": "pp. 68-69 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009057", "title": "Reviews - Burn burn burn."}
-next: {"id": "upfiperiod_009059", "title": "Reviews - Creepy."}
-citations: {"chicago": "Nick Pinkerton, “Reviews - Chi-Raq,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 66.", "mla": "Pinkerton, Nick. “Reviews - Chi-Raq.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 66.", "apa": "Pinkerton, N. (2016, Dec). Reviews - Chi-Raq. <em>Sight and Sound</em>, <em>26</em>(12), 66."}
+nearby: [{"id": "upfiperiod_009055", "title": "Reviews. The accountant.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_009056", "title": "Reviews. American pastoral.", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_009057", "title": "Reviews. Burn burn burn.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_009058", "title": "Reviews. Chi-Raq.", "pages": "p. 66 (1 p)", "here": true}, {"id": "upfiperiod_009059", "title": "Reviews. Creepy.", "pages": "p. 67 (1 p)", "here": false}, {"id": "upfiperiod_009060", "title": "Reviews. The darkest universe.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009061", "title": "Reviews. Dog eat dog.", "pages": "pp. 68-69 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009057", "title": "Reviews. Burn burn burn."}
+next: {"id": "upfiperiod_009059", "title": "Reviews. Creepy."}
+citations: {"chicago": "Nick Pinkerton, “Reviews. Chi-Raq,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 66.", "mla": "Pinkerton, Nick. “Reviews. Chi-Raq.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 66.", "apa": "Pinkerton, N. (2016, Dec). Reviews. Chi-Raq. <em>Sight and Sound</em>, <em>26</em>(12), 66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

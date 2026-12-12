@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - My Life."
-title_html: "Reviews - <em>My Life</em>."
+title: "Reviews. My Life."
+title_html: "Reviews. <em>My Life</em>."
 permalink: "/articles/upfiperiod_004356.html"
 objectid: "upfiperiod_004356"
 article_identifier: "UPFI-TCC-PER-00087.032"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 32
 issue_total: 121
-nearby: [{"id": "upfiperiod_004353", "title": "Reviews - <em>Kalifornia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004354", "title": "Reviews - <em>Man's Best Friend</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_004355", "title": "Reviews - <em>The Music of Chance</em>.", "pages": "pp. 46-48 (2 p)", "here": false}, {"id": "upfiperiod_004356", "title": "Reviews - <em>My Life</em>.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_004357", "title": "Reviews - <em>L'Odeur de la Papaye Verte (Mui Du Du Xanh/The Scent of Green Papaya)</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004358", "title": "Reviews - <em>Petain</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_004359", "title": "Reviews - <em>Sister Act 2: Back in the Habit</em>.", "pages": "pp. 51-52 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004355", "title": "Reviews - <em>The Music of Chance</em>."}
-next: {"id": "upfiperiod_004357", "title": "Reviews - <em>L'Odeur de la Papaye Verte (Mui Du Du Xanh/The Scent of Green Papaya)</em>."}
-citations: {"chicago": "Philip Strick, “Reviews - <em>My Life</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 48–49.", "mla": "Strick, Philip. “Reviews - <em>My Life</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 48–49.", "apa": "Strick, P. (1994, Apr). Reviews - My Life. <em>Sight and Sound</em>, <em>4</em>(4), 48–49."}
+nearby: [{"id": "upfiperiod_004353", "title": "Reviews. <em>Kalifornia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004354", "title": "Reviews. <em>Man's Best Friend</em>.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_004355", "title": "Reviews. <em>The Music of Chance</em>.", "pages": "pp. 46-48 (2 p)", "here": false}, {"id": "upfiperiod_004356", "title": "Reviews. <em>My Life</em>.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_004357", "title": "Reviews. <em>L'Odeur de la Papaye Verte (Mui Du Du Xanh/The Scent of Green Papaya)</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_004358", "title": "Reviews. <em>Petain</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_004359", "title": "Reviews. <em>Sister Act 2: Back in the Habit</em>.", "pages": "pp. 51-52 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004355", "title": "Reviews. <em>The Music of Chance</em>."}
+next: {"id": "upfiperiod_004357", "title": "Reviews. <em>L'Odeur de la Papaye Verte (Mui Du Du Xanh/The Scent of Green Papaya)</em>."}
+citations: {"chicago": "Philip Strick, “Reviews. <em>My Life</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 48–49.", "mla": "Strick, Philip. “Reviews. <em>My Life</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, pp. 48–49.", "apa": "Strick, P. (1994, Apr). Reviews. My Life. <em>Sight and Sound</em>, <em>4</em>(4), 48–49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

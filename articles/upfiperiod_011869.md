@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - The booth."
-title_html: "DVDs - The booth."
+title: "DVDs. The booth."
+title_html: "DVDs. The booth."
 permalink: "/articles/upfiperiod_011869.html"
 objectid: "upfiperiod_011869"
 article_identifier: "UPFI-TCC-PER-00166.015"
@@ -26,10 +26,10 @@ issue_year: "2008"
 link_external: ""
 position: 15
 issue_total: 31
-nearby: [{"id": "upfiperiod_011866", "title": "Ramsey's rambles - Story of a love affair.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_011867", "title": "Rodd dana: the actor with a 3-d name.", "pages": "pp. 16-37 (22 p)", "here": false}, {"id": "upfiperiod_011868", "title": "DVD spotlight - The Lawrence Jordan album.", "pages": "pp. 38-44 (7 p)", "here": false}, {"id": "upfiperiod_011869", "title": "DVDs - The booth.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_011870", "title": "DVDs - Crypt of terror: horror from south of the border, vol. 1; vacation of terror; vacation of terror 2; hell's trap; cemetery of terror; grave robbers; the demon rat; don't panic.", "pages": "pp. 47-54 (8 p)", "here": false}, {"id": "upfiperiod_011871", "title": "DVDs - Hatchet.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_011872", "title": "DVDs - Houdini.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011868", "title": "DVD spotlight - The Lawrence Jordan album."}
-next: {"id": "upfiperiod_011870", "title": "DVDs - Crypt of terror: horror from south of the border, vol. 1; vacation of terror; vacation of terror 2; hell's trap; cemetery of terror; grave robbers; the demon rat; don't panic."}
-citations: {"chicago": "David Kalat, “DVDs - The booth,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 47.", "mla": "Kalat, David. “DVDs - The booth.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, p. 47.", "apa": "Kalat, D. (2008, Sept). DVDs - The booth. <em>Video Watchdog</em>, <em>1</em>(143), 47."}
+nearby: [{"id": "upfiperiod_011866", "title": "Ramsey's rambles. Story of a love affair.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_011867", "title": "Rodd dana: the actor with a 3-d name.", "pages": "pp. 16-37 (22 p)", "here": false}, {"id": "upfiperiod_011868", "title": "DVD spotlight. The Lawrence Jordan album.", "pages": "pp. 38-44 (7 p)", "here": false}, {"id": "upfiperiod_011869", "title": "DVDs. The booth.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_011870", "title": "DVDs. Crypt of terror: horror from south of the border, vol. 1; vacation of terror; vacation of terror 2; hell's trap; cemetery of terror; grave robbers; the demon rat; don't panic.", "pages": "pp. 47-54 (8 p)", "here": false}, {"id": "upfiperiod_011871", "title": "DVDs. Hatchet.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_011872", "title": "DVDs. Houdini.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011868", "title": "DVD spotlight. The Lawrence Jordan album."}
+next: {"id": "upfiperiod_011870", "title": "DVDs. Crypt of terror: horror from south of the border, vol. 1; vacation of terror; vacation of terror 2; hell's trap; cemetery of terror; grave robbers; the demon rat; don't panic."}
+citations: {"chicago": "David Kalat, “DVDs. The booth,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 47.", "mla": "Kalat, David. “DVDs. The booth.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, p. 47.", "apa": "Kalat, D. (2008, Sept). DVDs. The booth. <em>Video Watchdog</em>, <em>1</em>(143), 47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

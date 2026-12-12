@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Jerry Maguire."
-title_html: "Video - Jerry Maguire."
+title: "Video. Jerry Maguire."
+title_html: "Video. Jerry Maguire."
 permalink: "/articles/upfiperiod_007667.html"
 objectid: "upfiperiod_007667"
 article_identifier: "UPFI-TCC-PER-00116.080"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 80
 issue_total: 96
-nearby: [{"id": "upfiperiod_007664", "title": "Video - Fever pitch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007665", "title": "Video - Home alone/home alone 2: lost in New York.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007666", "title": "Video - In name only.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007667", "title": "Video - Jerry Maguire.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007668", "title": "Video - Licence to kill.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007669", "title": "Video - The living daylights.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007670", "title": "Video - Men, women: user's manual/ hommes femmes: mode d'emploi.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007666", "title": "Video - In name only."}
-next: {"id": "upfiperiod_007668", "title": "Video - Licence to kill."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Jerry Maguire,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Jerry Maguire.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - Jerry Maguire. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
+nearby: [{"id": "upfiperiod_007664", "title": "Video. Fever pitch.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007665", "title": "Video. Home alone/home alone 2: lost in New York.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007666", "title": "Video. In name only.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007667", "title": "Video. Jerry Maguire.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007668", "title": "Video. Licence to kill.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007669", "title": "Video. The living daylights.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007670", "title": "Video. Men, women: user's manual/ hommes femmes: mode d'emploi.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007666", "title": "Video. In name only."}
+next: {"id": "upfiperiod_007668", "title": "Video. Licence to kill."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Jerry Maguire,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Jerry Maguire.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. Jerry Maguire. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

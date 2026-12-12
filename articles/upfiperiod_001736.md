@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Tamagata."
-title_html: "Festivals - Tamagata."
+title: "Festivals. Tamagata."
+title_html: "Festivals. Tamagata."
 permalink: "/articles/upfiperiod_001736.html"
 objectid: "upfiperiod_001736"
 article_identifier: "UPFI-TCC-PER-00039.019"
@@ -26,10 +26,10 @@ issue_year: "1993-1994"
 link_external: ""
 position: 19
 issue_total: 28
-nearby: [{"id": "upfiperiod_001733", "title": "Festivals - New York.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_001734", "title": "Festivals - Shanghai.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001735", "title": "Festivals - Turin.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001736", "title": "Festivals - Tamagata.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_001737", "title": "Festivals - Udaipur.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_001738", "title": "The Third International Netpac Conference.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001739", "title": "Syrian Cinema: A Difficult Self-Assertion.", "pages": "pp. 48-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_001735", "title": "Festivals - Turin."}
-next: {"id": "upfiperiod_001737", "title": "Festivals - Udaipur."}
-citations: {"chicago": "Stepher Teo, “Festivals - Tamagata,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 43–44.", "mla": "Teo, Stepher. “Festivals - Tamagata.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 43–44.", "apa": "Teo, S. (1993-1994, Winter). Festivals - Tamagata. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 43–44."}
+nearby: [{"id": "upfiperiod_001733", "title": "Festivals. New York.", "pages": "pp. 39-41 (3 p)", "here": false}, {"id": "upfiperiod_001734", "title": "Festivals. Shanghai.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_001735", "title": "Festivals. Turin.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_001736", "title": "Festivals. Tamagata.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_001737", "title": "Festivals. Udaipur.", "pages": "p. 45 (1 p)", "here": false}, {"id": "upfiperiod_001738", "title": "The Third International Netpac Conference.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_001739", "title": "Syrian Cinema: A Difficult Self-Assertion.", "pages": "pp. 48-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_001735", "title": "Festivals. Turin."}
+next: {"id": "upfiperiod_001737", "title": "Festivals. Udaipur."}
+citations: {"chicago": "Stepher Teo, “Festivals. Tamagata,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 43–44.", "mla": "Teo, Stepher. “Festivals. Tamagata.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 43–44.", "apa": "Teo, S. (1993-1994, Winter). Festivals. Tamagata. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

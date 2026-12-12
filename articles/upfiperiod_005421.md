@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Holy Virgin vs the Evil Dead."
-title_html: "Video - The Holy Virgin vs the Evil Dead."
+title: "Video. The Holy Virgin vs the Evil Dead."
+title_html: "Video. The Holy Virgin vs the Evil Dead."
 permalink: "/articles/upfiperiod_005421.html"
 objectid: "upfiperiod_005421"
 article_identifier: "UPFI-TCC-PER-00096.105"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 105
 issue_total: 108
-nearby: [{"id": "upfiperiod_005418", "title": "Video - A Girl Called Keetje Tippel (Keetje Tippel).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005419", "title": "Video - Hard Boiled : The Last Blood.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005420", "title": "Video - Hawks and Sparrows (Uccellacci e uccellini).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005421", "title": "Video - The Holy Virgin vs the Evil Dead.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005422", "title": "Video - Lethal Panther.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005423", "title": "Video - The Monastery of Sendomir (Klostret I Sendomir).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005424", "title": "Video - Wagner.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005420", "title": "Video - Hawks and Sparrows (Uccellacci e uccellini)."}
-next: {"id": "upfiperiod_005422", "title": "Video - Lethal Panther."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - The Holy Virgin vs the Evil Dead,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - The Holy Virgin vs the Evil Dead.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 63.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - The Holy Virgin vs the Evil Dead. <em>Sight and Sound</em>, <em>5</em>(3), 63."}
+nearby: [{"id": "upfiperiod_005418", "title": "Video. A Girl Called Keetje Tippel (Keetje Tippel).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005419", "title": "Video. Hard Boiled : The Last Blood.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005420", "title": "Video. Hawks and Sparrows (Uccellacci e uccellini).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005421", "title": "Video. The Holy Virgin vs the Evil Dead.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005422", "title": "Video. Lethal Panther.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005423", "title": "Video. The Monastery of Sendomir (Klostret I Sendomir).", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005424", "title": "Video. Wagner.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005420", "title": "Video. Hawks and Sparrows (Uccellacci e uccellini)."}
+next: {"id": "upfiperiod_005422", "title": "Video. Lethal Panther."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. The Holy Virgin vs the Evil Dead,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. The Holy Virgin vs the Evil Dead.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 63.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. The Holy Virgin vs the Evil Dead. <em>Sight and Sound</em>, <em>5</em>(3), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

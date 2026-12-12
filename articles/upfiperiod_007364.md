@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Development hell."
-title_html: "Editorial - Development hell."
+title: "Editorial. Development hell."
+title_html: "Editorial. Development hell."
 permalink: "/articles/upfiperiod_007364.html"
 objectid: "upfiperiod_007364"
 article_identifier: "UPFI-TCC-PER-00114.001"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 1
 issue_total: 134
-nearby: [{"id": "upfiperiod_007364", "title": "Editorial - Development hell.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007365", "title": "The business - No sex in Austria... Depardieu directs... Imamura's 'liver doctor.'", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007366", "title": "Sarajevo notes - Bomb culture.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007367", "title": "L.A. lurid.", "pages": "pp. 6-9 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007364", "title": "Editorial. Development hell.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_007365", "title": "The business. No sex in Austria... Depardieu directs... Imamura's 'liver doctor.'", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_007366", "title": "Sarajevo notes - Bomb culture.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007367", "title": "L.A. lurid.", "pages": "pp. 6-9 (4 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_007365", "title": "The business - No sex in Austria... Depardieu directs... Imamura's 'liver doctor.'"}
-citations: {"chicago": "Nick James, “Editorial - Development hell,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 3.", "mla": "James, Nick. “Editorial - Development hell.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 3.", "apa": "James, N. (1997, Nov). Editorial - Development hell. <em>Sight and Sound</em>, <em>7</em>(11), 3."}
+next: {"id": "upfiperiod_007365", "title": "The business. No sex in Austria... Depardieu directs... Imamura's 'liver doctor.'"}
+citations: {"chicago": "Nick James, “Editorial. Development hell,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 3.", "mla": "James, Nick. “Editorial. Development hell.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 3.", "apa": "James, N. (1997, Nov). Editorial. Development hell. <em>Sight and Sound</em>, <em>7</em>(11), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

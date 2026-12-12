@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Providence."
-title_html: "Video - <em>Providence</em>."
+title: "Video. Providence."
+title_html: "Video. <em>Providence</em>."
 permalink: "/articles/upfiperiod_004554.html"
 objectid: "upfiperiod_004554"
 article_identifier: "UPFI-TCC-PER-00088.108"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 108
 issue_total: 124
-nearby: [{"id": "upfiperiod_004551", "title": "Video - <em>The Northerners (De Noorderlingen)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004552", "title": "Video - <em>Obsession</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004553", "title": "Video - <em>Petain</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004554", "title": "Video - <em>Providence</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004555", "title": "Video - <em>Querelle</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004556", "title": "Endnotes.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004557", "title": "Video - <em>The Rebel</em>.", "pages": "p. 71 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004553", "title": "Video - <em>Petain</em>."}
-next: {"id": "upfiperiod_004555", "title": "Video - <em>Querelle</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Providence</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video - <em>Providence</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video - Providence. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
+nearby: [{"id": "upfiperiod_004551", "title": "Video. <em>The Northerners (De Noorderlingen)</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004552", "title": "Video. <em>Obsession</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004553", "title": "Video. <em>Petain</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004554", "title": "Video. <em>Providence</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004555", "title": "Video. <em>Querelle</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004556", "title": "Endnotes.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004557", "title": "Video. <em>The Rebel</em>.", "pages": "p. 71 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004553", "title": "Video. <em>Petain</em>."}
+next: {"id": "upfiperiod_004555", "title": "Video. <em>Querelle</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Providence</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video. <em>Providence</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video. Providence. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

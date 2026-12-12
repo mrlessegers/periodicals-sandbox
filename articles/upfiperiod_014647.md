@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film journal - 55 days with Nick Ray."
-title_html: "Film journal - 55 days with Nick Ray."
+title: "Film journal. 55 days with Nick Ray."
+title_html: "Film journal. 55 days with Nick Ray."
 permalink: "/articles/upfiperiod_014647.html"
 objectid: "upfiperiod_014647"
 article_identifier: "UPFI-TCC-PER-00176.020"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 20
 issue_total: 41
-nearby: [{"id": "upfiperiod_014644", "title": "Informed voices - Peter Newbrook.", "pages": "pp. 61-63 (3 p)", "here": false}, {"id": "upfiperiod_014645", "title": "Informed voices - Jack Cardiff.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_014646", "title": "Informed voices - Ronald Neame.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_014647", "title": "Film journal - 55 days with Nick Ray.", "pages": "pp. 71-79 (9 p)", "here": true}, {"id": "upfiperiod_014648", "title": "The loss of light as video projectors age - video aspect ratios.", "pages": "pp. 80-83 (4 p)", "here": false}, {"id": "upfiperiod_014649", "title": "Hardware reviews - THX-rated the end of high end audio quality?", "pages": "pp. 84-91 (8 p)", "here": false}, {"id": "upfiperiod_014650", "title": "Hardware reviews - Department of higher criticism THX: what it is, and what it ain't.", "pages": "pp. 92-97 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_014646", "title": "Informed voices - Ronald Neame."}
+nearby: [{"id": "upfiperiod_014644", "title": "Informed voices. Peter Newbrook.", "pages": "pp. 61-63 (3 p)", "here": false}, {"id": "upfiperiod_014645", "title": "Informed voices. Jack Cardiff.", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_014646", "title": "Informed voices. Ronald Neame.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_014647", "title": "Film journal. 55 days with Nick Ray.", "pages": "pp. 71-79 (9 p)", "here": true}, {"id": "upfiperiod_014648", "title": "The loss of light as video projectors age - video aspect ratios.", "pages": "pp. 80-83 (4 p)", "here": false}, {"id": "upfiperiod_014649", "title": "Hardware reviews. THX-rated the end of high end audio quality?", "pages": "pp. 84-91 (8 p)", "here": false}, {"id": "upfiperiod_014650", "title": "Hardware reviews. Department of higher criticism THX: what it is, and what it ain't.", "pages": "pp. 92-97 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_014646", "title": "Informed voices. Ronald Neame."}
 next: {"id": "upfiperiod_014648", "title": "The loss of light as video projectors age - video aspect ratios."}
-citations: {"chicago": "Mel Neuhaus, “Film journal - 55 days with Nick Ray,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 71–79.", "mla": "Neuhaus, Mel. “Film journal - 55 days with Nick Ray.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 71–79.", "apa": "Neuhaus, M. (1994, Spring). Film journal - 55 days with Nick Ray. <em>The Perfect Vision</em>, <em>6</em>(21), 71–79."}
+citations: {"chicago": "Mel Neuhaus, “Film journal. 55 days with Nick Ray,” <em>The Perfect Vision</em> 6, no. 21 (Spring 1994): 71–79.", "mla": "Neuhaus, Mel. “Film journal. 55 days with Nick Ray.” <em>The Perfect Vision</em>, vol. 6, no. 21, Spring 1994, pp. 71–79.", "apa": "Neuhaus, M. (1994, Spring). Film journal. 55 days with Nick Ray. <em>The Perfect Vision</em>, <em>6</em>(21), 71–79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

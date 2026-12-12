@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - To live and die in L.A. - The end of violence."
-title_html: "Reviews - To live and die in L.A. - The end of violence."
+title: "Reviews. To live and die in L.A. - The end of violence."
+title_html: "Reviews. To live and die in L.A. - The end of violence."
 permalink: "/articles/upfiperiod_007609.html"
 objectid: "upfiperiod_007609"
 article_identifier: "UPFI-TCC-PER-00116.022"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 22
 issue_total: 96
-nearby: [{"id": "upfiperiod_007606", "title": "Television - Faithless and fancy free.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007607", "title": "Television - Box fresh.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007608", "title": "Drama not crisis.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007609", "title": "Reviews - To live and die in L.A. - The end of violence.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_007610", "title": "Reviews - Boggie nights..", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007611", "title": "Reviews - Def jam's how to be a player.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_007612", "title": "Reviews - The devil's advocate.", "pages": "p. 38 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_007606", "title": "Television. Faithless and fancy free.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007607", "title": "Television. Box fresh.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_007608", "title": "Drama not crisis.", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_007609", "title": "Reviews. To live and die in L.A. - The end of violence.", "pages": "pp. 34-35 (2 p)", "here": true}, {"id": "upfiperiod_007610", "title": "Reviews. Boggie nights..", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_007611", "title": "Reviews. Def jam's how to be a player.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_007612", "title": "Reviews. The devil's advocate.", "pages": "p. 38 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_007608", "title": "Drama not crisis."}
-next: {"id": "upfiperiod_007610", "title": "Reviews - Boggie nights.."}
-citations: {"chicago": "Nick Roddick, “Reviews - To live and die in L.A. - The end of violence,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 34–35.", "mla": "Roddick, Nick. “Reviews - To live and die in L.A. - The end of violence.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, pp. 34–35.", "apa": "Roddick, N. (1998, Jan). Reviews - To live and die in L.A. - The end of violence. <em>Sight and Sound</em>, <em>8</em>(1), 34–35."}
+next: {"id": "upfiperiod_007610", "title": "Reviews. Boggie nights.."}
+citations: {"chicago": "Nick Roddick, “Reviews. To live and die in L.A. - The end of violence,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 34–35.", "mla": "Roddick, Nick. “Reviews. To live and die in L.A. - The end of violence.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, pp. 34–35.", "apa": "Roddick, N. (1998, Jan). Reviews. To live and die in L.A. - The end of violence. <em>Sight and Sound</em>, <em>8</em>(1), 34–35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

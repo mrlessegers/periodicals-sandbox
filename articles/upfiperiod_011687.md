@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Audio watchdog - Sex sex sex."
-title_html: "Audio watchdog - Sex sex sex."
+title: "Audio watchdog. Sex sex sex."
+title_html: "Audio watchdog. Sex sex sex."
 permalink: "/articles/upfiperiod_011687.html"
 objectid: "upfiperiod_011687"
 article_identifier: "UPFI-TCC-PER-00161.050"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 50
 issue_total: 53
-nearby: [{"id": "upfiperiod_011684", "title": "Audio watchdog - The beat goes on.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011685", "title": "Audio watchdog - Ennio and friends.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011686", "title": "Audio watchdog - Me & Ruggero: down by the boneyard.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011687", "title": "Audio watchdog - Sex sex sex.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_011688", "title": "Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_011689", "title": "Biblio watchdog - Bizarre sinema! sexploitation filmmakers.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011690", "title": "Biblio watchdog - More gore score: brave new horrors.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011686", "title": "Audio watchdog - Me & Ruggero: down by the boneyard."}
-next: {"id": "upfiperiod_011688", "title": "Biblio watchdog - Laughing screaming: modern Hollywood horror and comedy."}
-citations: {"chicago": "Douglas E. Winter, “Audio watchdog - Sex sex sex,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 74.", "mla": "Winter, Douglas E.. “Audio watchdog - Sex sex sex.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 74.", "apa": "Winter, D. E. (1995, Sept-Dec). Audio watchdog - Sex sex sex. <em>Video Watchdog</em>, <em>1</em>(30), 74."}
+nearby: [{"id": "upfiperiod_011684", "title": "Audio watchdog. The beat goes on.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011685", "title": "Audio watchdog. Ennio and friends.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011686", "title": "Audio watchdog. Me & Ruggero: down by the boneyard.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_011687", "title": "Audio watchdog. Sex sex sex.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_011688", "title": "Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_011689", "title": "Biblio watchdog. Bizarre sinema! sexploitation filmmakers.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011690", "title": "Biblio watchdog. More gore score: brave new horrors.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011686", "title": "Audio watchdog. Me & Ruggero: down by the boneyard."}
+next: {"id": "upfiperiod_011688", "title": "Biblio watchdog. Laughing screaming: modern Hollywood horror and comedy."}
+citations: {"chicago": "Douglas E. Winter, “Audio watchdog. Sex sex sex,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 74.", "mla": "Winter, Douglas E.. “Audio watchdog. Sex sex sex.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, p. 74.", "apa": "Winter, D. E. (1995, Sept-Dec). Audio watchdog. Sex sex sex. <em>Video Watchdog</em>, <em>1</em>(30), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

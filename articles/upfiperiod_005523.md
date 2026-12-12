@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - After the screens."
-title_html: "Editorial - After the screens."
+title: "Editorial. After the screens."
+title_html: "Editorial. After the screens."
 permalink: "/articles/upfiperiod_005523.html"
 objectid: "upfiperiod_005523"
 article_identifier: "UPFI-TCC-PER-00098.001"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 1
 issue_total: 147
-nearby: [{"id": "upfiperiod_005523", "title": "Editorial - After the screens.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005525", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005526", "title": "Big and Loud.", "pages": "pp. 6-10 (5 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005523", "title": "Editorial. After the screens.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005525", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_005526", "title": "Big and Loud.", "pages": "pp. 6-10 (5 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_005524", "title": "Brussels Notes - Africa's future film."}
-citations: {"chicago": "Philip Dodd, “Editorial - After the screens,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 3.", "mla": "Dodd, Philip. “Editorial - After the screens.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 3.", "apa": "Dodd, P. (1995, Aug). Editorial - After the screens. <em>Sight and Sound</em>, <em>5</em>(8), 3."}
+citations: {"chicago": "Philip Dodd, “Editorial. After the screens,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 3.", "mla": "Dodd, Philip. “Editorial. After the screens.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 3.", "apa": "Dodd, P. (1995, Aug). Editorial. After the screens. <em>Sight and Sound</em>, <em>5</em>(8), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Headhunters."
-title_html: "Short takes - Headhunters."
+title: "Short takes. Headhunters."
+title_html: "Short takes. Headhunters."
 permalink: "/articles/upfiperiod_010039.html"
 objectid: "upfiperiod_010039"
 article_identifier: "UPFI-TCC-PER-00150.039"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 39
 issue_total: 69
-nearby: [{"id": "upfiperiod_010036", "title": "Screenings - 5 broken cameras.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010037", "title": "Screenings - Bernie.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010038", "title": "Short takes - Bonsai.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010039", "title": "Short takes - Headhunters.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010040", "title": "Short takes - Hysteria.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010041", "title": "Short takes - I wish.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010042", "title": "Short takes - Marina Abramovic: the artist is present.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010038", "title": "Short takes - Bonsai."}
-next: {"id": "upfiperiod_010040", "title": "Short takes - Hysteria."}
-citations: {"chicago": "Ann Olsson, “Short takes - Headhunters,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 72.", "mla": "Olsson, Ann. “Short takes - Headhunters.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 72.", "apa": "Olsson, A. (2012, May-June). Short takes - Headhunters. <em>Film Comment</em>, <em>47</em>(3), 72."}
+nearby: [{"id": "upfiperiod_010036", "title": "Screenings. 5 broken cameras.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_010037", "title": "Screenings. Bernie.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010038", "title": "Short takes. Bonsai.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010039", "title": "Short takes. Headhunters.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010040", "title": "Short takes. Hysteria.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010041", "title": "Short takes. I wish.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010042", "title": "Short takes. Marina Abramovic: the artist is present.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010038", "title": "Short takes. Bonsai."}
+next: {"id": "upfiperiod_010040", "title": "Short takes. Hysteria."}
+citations: {"chicago": "Ann Olsson, “Short takes. Headhunters,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 72.", "mla": "Olsson, Ann. “Short takes. Headhunters.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 72.", "apa": "Olsson, A. (2012, May-June). Short takes. Headhunters. <em>Film Comment</em>, <em>47</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

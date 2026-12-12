@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - Groundhog Day."
-title_html: "Video  - <em>Groundhog Day</em>."
+title: "Video . Groundhog Day."
+title_html: "Video . <em>Groundhog Day</em>."
 permalink: "/articles/upfiperiod_004032.html"
 objectid: "upfiperiod_004032"
 article_identifier: "UPFI-TCC-PER-00084.054"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 54
 issue_total: 123
-nearby: [{"id": "upfiperiod_004029", "title": "Video  - <em>Crush</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004030", "title": "Video  - <em>Falling Down</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004031", "title": "Video  - <em>Fire in the Sky</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004032", "title": "Video  - <em>Groundhog Day</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004033", "title": "Video  - <em>Last Action Hero</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004034", "title": "Video  - <em>Rich in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004035", "title": "Video  - <em>The Snapper</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004031", "title": "Video  - <em>Fire in the Sky</em>."}
-next: {"id": "upfiperiod_004033", "title": "Video  - <em>Last Action Hero</em>."}
-citations: {"chicago": "Mark Kermode, “Video  - <em>Groundhog Day</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video  - <em>Groundhog Day</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video  - Groundhog Day. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
+nearby: [{"id": "upfiperiod_004029", "title": "Video . <em>Crush</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004030", "title": "Video . <em>Falling Down</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004031", "title": "Video . <em>Fire in the Sky</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004032", "title": "Video . <em>Groundhog Day</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004033", "title": "Video . <em>Last Action Hero</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004034", "title": "Video . <em>Rich in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004035", "title": "Video . <em>The Snapper</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004031", "title": "Video . <em>Fire in the Sky</em>."}
+next: {"id": "upfiperiod_004033", "title": "Video . <em>Last Action Hero</em>."}
+citations: {"chicago": "Mark Kermode, “Video . <em>Groundhog Day</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 60.", "mla": "Kermode, Mark. “Video . <em>Groundhog Day</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 60.", "apa": "Kermode, M. (1994, Jan). Video . Groundhog Day. <em>Sight and Sound</em>, <em>4</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

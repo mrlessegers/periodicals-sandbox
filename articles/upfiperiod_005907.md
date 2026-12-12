@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Poetics of Cinema."
-title_html: "Books - <em>Poetics of Cinema</em>."
+title: "Books. Poetics of Cinema."
+title_html: "Books. <em>Poetics of Cinema</em>."
 permalink: "/articles/upfiperiod_005907.html"
 objectid: "upfiperiod_005907"
 article_identifier: "UPFI-TCC-PER-00101.032"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 32
 issue_total: 157
-nearby: [{"id": "upfiperiod_005904", "title": "Books - <em>Odd Man Out</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005905", "title": "Books - <em>Pier Paolo Pasolini: Contemporary Perspectives</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005906", "title": "Books - <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005907", "title": "Books - <em>Poetics of Cinema</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005908", "title": "Books - <em>Preston Sturges's Vision of America: Critical Analyses of Fourteen Films</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005909", "title": "Books - <em>Projection 4 1/2</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005910", "title": "Books - <em>Queen of the 'B's: Ida Lupino Behind the Camera</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005906", "title": "Books - <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>."}
-next: {"id": "upfiperiod_005908", "title": "Books - <em>Preston Sturges's Vision of America: Critical Analyses of Fourteen Films</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Poetics of Cinema</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books - <em>Poetics of Cinema</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Poetics of Cinema. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
+nearby: [{"id": "upfiperiod_005904", "title": "Books. <em>Odd Man Out</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005905", "title": "Books. <em>Pier Paolo Pasolini: Contemporary Perspectives</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005906", "title": "Books. <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005907", "title": "Books. <em>Poetics of Cinema</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005908", "title": "Books. <em>Preston Sturges's Vision of America: Critical Analyses of Fourteen Films</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005909", "title": "Books. <em>Projection 4 1/2</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_005910", "title": "Books. <em>Queen of the 'B's: Ida Lupino Behind the Camera</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005906", "title": "Books. <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>."}
+next: {"id": "upfiperiod_005908", "title": "Books. <em>Preston Sturges's Vision of America: Critical Analyses of Fourteen Films</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Poetics of Cinema</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books. <em>Poetics of Cinema</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Poetics of Cinema. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

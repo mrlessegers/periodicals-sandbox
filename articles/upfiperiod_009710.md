@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Festivals - Venice: Confusion Reigns Supreme."
-title_html: "Festivals - Venice: Confusion Reigns Supreme. "
+title: "Festivals. Venice: Confusion Reigns Supreme."
+title_html: "Festivals. Venice: Confusion Reigns Supreme."
 permalink: "/articles/upfiperiod_009710.html"
 objectid: "upfiperiod_009710"
 article_identifier: "UPFI-TCC-PER-00145.027"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 27
 issue_total: 52
-nearby: [{"id": "upfiperiod_009707", "title": "Rules of Engagement: Morgan Fisher's cinema of refusal and reflexivity.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_009708", "title": "Waking Life.", "pages": "pp. 46-49 (4 p)", "here": false}, {"id": "upfiperiod_009709", "title": "Extreme Prejudice: Transgressive cinema from Anthony Mann's prototypical The Furies to the terminal postmodernism of Kill Bill and Sin City. ", "pages": "pp. 50-55 (6 p)", "here": false}, {"id": "upfiperiod_009710", "title": "Festivals - Venice: Confusion Reigns Supreme. ", "pages": "pp. 56-61 (6 p)", "here": true}, {"id": "upfiperiod_009711", "title": "Festivals - Toronto: Big Deals and Little Movies. ", "pages": "pp. 62-64 (3 p)", "here": false}, {"id": "upfiperiod_009712", "title": "Festivals - Toronto: Living in the Moment. ", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_009713", "title": "Festivals - Toronto: All You Can Eat.", "pages": "pp. 68-69 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009707", "title": "Rules of Engagement: Morgan Fisher's cinema of refusal and reflexivity.", "pages": "pp. 42-44 (3 p)", "here": false}, {"id": "upfiperiod_009708", "title": "Waking Life.", "pages": "pp. 46-49 (4 p)", "here": false}, {"id": "upfiperiod_009709", "title": "Extreme Prejudice: Transgressive cinema from Anthony Mann's prototypical The Furies to the terminal postmodernism of Kill Bill and Sin City. ", "pages": "pp. 50-55 (6 p)", "here": false}, {"id": "upfiperiod_009710", "title": "Festivals. Venice: Confusion Reigns Supreme.", "pages": "pp. 56-61 (6 p)", "here": true}, {"id": "upfiperiod_009711", "title": "Festivals. Toronto: Big Deals and Little Movies.", "pages": "pp. 62-64 (3 p)", "here": false}, {"id": "upfiperiod_009712", "title": "Festivals. Toronto: Living in the Moment.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_009713", "title": "Festivals. Toronto: All You Can Eat.", "pages": "pp. 68-69 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_009709", "title": "Extreme Prejudice: Transgressive cinema from Anthony Mann's prototypical The Furies to the terminal postmodernism of Kill Bill and Sin City. "}
-next: {"id": "upfiperiod_009711", "title": "Festivals - Toronto: Big Deals and Little Movies. "}
-citations: {"chicago": "Olaf Möller, “Festivals - Venice: Confusion Reigns Supreme,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 56–61.", "mla": "Möller, Olaf. “Festivals - Venice: Confusion Reigns Supreme.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, pp. 56–61.", "apa": "Möller, O. (2005, Nov-Dec). Festivals - Venice: Confusion Reigns Supreme. <em>Film Comment</em>, <em>41</em>(6), 56–61."}
+next: {"id": "upfiperiod_009711", "title": "Festivals. Toronto: Big Deals and Little Movies."}
+citations: {"chicago": "Olaf Möller, “Festivals. Venice: Confusion Reigns Supreme,” <em>Film Comment</em> 41, no. 6 (Nov-Dec 2005): 56–61.", "mla": "Möller, Olaf. “Festivals. Venice: Confusion Reigns Supreme.” <em>Film Comment</em>, vol. 41, no. 6, Nov-Dec 2005, pp. 56–61.", "apa": "Möller, O. (2005, Nov-Dec). Festivals. Venice: Confusion Reigns Supreme. <em>Film Comment</em>, <em>41</em>(6), 56–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

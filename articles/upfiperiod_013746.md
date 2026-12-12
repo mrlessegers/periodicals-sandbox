@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - American Gods."
-title_html: "Nightmare Library - <em>American Gods</em>."
+title: "Nightmare Library. American Gods."
+title_html: "Nightmare Library. <em>American Gods</em>."
 permalink: "/articles/upfiperiod_013746.html"
 objectid: "upfiperiod_013746"
 article_identifier: "UPFI-TCC-PER-00271.019"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 19
 issue_total: 23
-nearby: [{"id": "upfiperiod_013743", "title": "Dead Creatures: Parkinson's Disease", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_013744", "title": "DVD Dungeon", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013745", "title": "Carnivals of Cruelty", "pages": "pp. 70-73, 82 (5 p)", "here": false}, {"id": "upfiperiod_013746", "title": "Nightmare Library - <em>American Gods</em>.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_013747", "title": "Nightmare Library - <em>The Last Vampire</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013748", "title": "Nightmare Library - <em>Amnesia</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013749", "title": "Nightmare Library - <em>The White Room</em>.", "pages": "p. 75 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013743", "title": "Dead Creatures: Parkinson's Disease", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_013744", "title": "DVD Dungeon", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013745", "title": "Carnivals of Cruelty", "pages": "pp. 70-73, 82 (5 p)", "here": false}, {"id": "upfiperiod_013746", "title": "Nightmare Library. <em>American Gods</em>.", "pages": "p. 74 (1 p)", "here": true}, {"id": "upfiperiod_013747", "title": "Nightmare Library. <em>The Last Vampire</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013748", "title": "Nightmare Library. <em>Amnesia</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013749", "title": "Nightmare Library. <em>The White Room</em>.", "pages": "p. 75 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013745", "title": "Carnivals of Cruelty"}
-next: {"id": "upfiperiod_013747", "title": "Nightmare Library - <em>The Last Vampire</em>."}
-citations: {"chicago": "Bram Eisenthal, “Nightmare Library - <em>American Gods</em>,” <em>Fangoria</em> no. 206 (Sept 2001): 74.", "mla": "Eisenthal, Bram. “Nightmare Library - <em>American Gods</em>.” <em>Fangoria</em>, no. 206, Sept 2001, p. 74.", "apa": "Eisenthal, B. (2001, Sept). Nightmare Library - American Gods. <em>Fangoria</em>(206), 74."}
+next: {"id": "upfiperiod_013747", "title": "Nightmare Library. <em>The Last Vampire</em>."}
+citations: {"chicago": "Bram Eisenthal, “Nightmare Library. <em>American Gods</em>,” <em>Fangoria</em> no. 206 (Sept 2001): 74.", "mla": "Eisenthal, Bram. “Nightmare Library. <em>American Gods</em>.” <em>Fangoria</em>, no. 206, Sept 2001, p. 74.", "apa": "Eisenthal, B. (2001, Sept). Nightmare Library. American Gods. <em>Fangoria</em>(206), 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

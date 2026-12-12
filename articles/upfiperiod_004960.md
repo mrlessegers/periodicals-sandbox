@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The House of the Spirits."
-title_html: "Video - <em>The House of the Spirits</em>."
+title: "Video. The House of the Spirits."
+title_html: "Video. <em>The House of the Spirits</em>."
 permalink: "/articles/upfiperiod_004960.html"
 objectid: "upfiperiod_004960"
 article_identifier: "UPFI-TCC-PER-00092.051"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 51
 issue_total: 112
-nearby: [{"id": "upfiperiod_004957", "title": "Video - <em>Benefit of the Doubt</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004958", "title": "Video - <em>Flight of the Innocent (La Corsa dell'innocente)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004959", "title": "Video - <em>Hear No Evil</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004960", "title": "Video - <em>The House of the Spirits</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004961", "title": "Video - <em>The Joy Luck Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004962", "title": "Video - <em>Kalifornia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004963", "title": "Video - <em>Mr Wonderful</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004959", "title": "Video - <em>Hear No Evil</em>."}
-next: {"id": "upfiperiod_004961", "title": "Video - <em>The Joy Luck Club</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The House of the Spirits</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The House of the Spirits</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video - The House of the Spirits. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
+nearby: [{"id": "upfiperiod_004957", "title": "Video. <em>Benefit of the Doubt</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004958", "title": "Video. <em>Flight of the Innocent (La Corsa dell'innocente)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004959", "title": "Video. <em>Hear No Evil</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004960", "title": "Video. <em>The House of the Spirits</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004961", "title": "Video. <em>The Joy Luck Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004962", "title": "Video. <em>Kalifornia</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004963", "title": "Video. <em>Mr Wonderful</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004959", "title": "Video. <em>Hear No Evil</em>."}
+next: {"id": "upfiperiod_004961", "title": "Video. <em>The Joy Luck Club</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The House of the Spirits</em>,” <em>Sight and Sound</em> 4, no. 10 (Oct 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The House of the Spirits</em>.” <em>Sight and Sound</em>, vol. 4, no. 10, Oct 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Oct). Video. The House of the Spirits. <em>Sight and Sound</em>, <em>4</em>(10), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

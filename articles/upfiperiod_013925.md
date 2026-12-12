@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Laws of the Blood: Deceptions."
-title_html: "Nightmare Library - <em>Laws of the Blood: Deceptions</em>."
+title: "Nightmare Library. Laws of the Blood: Deceptions."
+title_html: "Nightmare Library. <em>Laws of the Blood: Deceptions</em>."
 permalink: "/articles/upfiperiod_013925.html"
 objectid: "upfiperiod_013925"
 article_identifier: "UPFI-TCC-PER-00279.022"
@@ -26,10 +26,10 @@ issue_year: "2002"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_013922", "title": "Nightmare Library - <em>The Return</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013923", "title": "Nightmare Library - <em>Four Dark Nights</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013924", "title": "Nightmare Library - <em>Unidentified</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013925", "title": "Nightmare Library - <em>Laws of the Blood: Deceptions</em>.", "pages": "p. 75 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_013924", "title": "Nightmare Library - <em>Unidentified</em>."}
+nearby: [{"id": "upfiperiod_013922", "title": "Nightmare Library. <em>The Return</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013923", "title": "Nightmare Library. <em>Four Dark Nights</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013924", "title": "Nightmare Library. <em>Unidentified</em>.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_013925", "title": "Nightmare Library. <em>Laws of the Blood: Deceptions</em>.", "pages": "p. 75 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_013924", "title": "Nightmare Library. <em>Unidentified</em>."}
 next: null
-citations: {"chicago": "Thomas Deja, “Nightmare Library - <em>Laws of the Blood: Deceptions</em>,” <em>Fangoria</em> no. 218 (Nov 2002): 75.", "mla": "Deja, Thomas. “Nightmare Library - <em>Laws of the Blood: Deceptions</em>.” <em>Fangoria</em>, no. 218, Nov 2002, p. 75.", "apa": "Deja, T. (2002, Nov). Nightmare Library - Laws of the Blood: Deceptions. <em>Fangoria</em>(218), 75."}
+citations: {"chicago": "Thomas Deja, “Nightmare Library. <em>Laws of the Blood: Deceptions</em>,” <em>Fangoria</em> no. 218 (Nov 2002): 75.", "mla": "Deja, Thomas. “Nightmare Library. <em>Laws of the Blood: Deceptions</em>.” <em>Fangoria</em>, no. 218, Nov 2002, p. 75.", "apa": "Deja, T. (2002, Nov). Nightmare Library. Laws of the Blood: Deceptions. <em>Fangoria</em>(218), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

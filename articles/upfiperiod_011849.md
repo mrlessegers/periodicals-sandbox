@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - Dark water."
-title_html: "DVDs - Dark water."
+title: "DVDs. Dark water."
+title_html: "DVDs. Dark water."
 permalink: "/articles/upfiperiod_011849.html"
 objectid: "upfiperiod_011849"
 article_identifier: "UPFI-TCC-PER-00165.025"
@@ -26,10 +26,10 @@ issue_year: "2003"
 link_external: ""
 position: 25
 issue_total: 30
-nearby: [{"id": "upfiperiod_011846", "title": "DVDs - The man who wasn't there.", "pages": "pp. 57-59 (3 p)", "here": false}, {"id": "upfiperiod_011847", "title": "DVDs - Them!", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011848", "title": "DVDs - To the devil a daughter.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_011849", "title": "DVDs - Dark water.", "pages": "pp. 62-64 (3 p)", "here": true}, {"id": "upfiperiod_011850", "title": "DVDs - School killer.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011851", "title": "DVDs - The vampire; Alucarda.", "pages": "pp. 66-70 (5 p)", "here": false}, {"id": "upfiperiod_011852", "title": "Audio watchdog - The best and the rest of 2002.", "pages": "pp. 71-73 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011848", "title": "DVDs - To the devil a daughter."}
-next: {"id": "upfiperiod_011850", "title": "DVDs - School killer."}
-citations: {"chicago": "Bill Cooke, “DVDs - Dark water,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 62–64.", "mla": "Cooke, Bill. “DVDs - Dark water.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 62–64.", "apa": "Cooke, B. (2003, May). DVDs - Dark water. <em>Video Watchdog</em>, <em>1</em>(95), 62–64."}
+nearby: [{"id": "upfiperiod_011846", "title": "DVDs. The man who wasn't there.", "pages": "pp. 57-59 (3 p)", "here": false}, {"id": "upfiperiod_011847", "title": "DVDs. Them!", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_011848", "title": "DVDs. To the devil a daughter.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_011849", "title": "DVDs. Dark water.", "pages": "pp. 62-64 (3 p)", "here": true}, {"id": "upfiperiod_011850", "title": "DVDs. School killer.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_011851", "title": "DVDs. The vampire; Alucarda.", "pages": "pp. 66-70 (5 p)", "here": false}, {"id": "upfiperiod_011852", "title": "Audio watchdog. The best and the rest of 2002.", "pages": "pp. 71-73 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011848", "title": "DVDs. To the devil a daughter."}
+next: {"id": "upfiperiod_011850", "title": "DVDs. School killer."}
+citations: {"chicago": "Bill Cooke, “DVDs. Dark water,” <em>Video Watchdog</em> 1, no. 95 (May 2003): 62–64.", "mla": "Cooke, Bill. “DVDs. Dark water.” <em>Video Watchdog</em>, vol. 1, no. 95, May 2003, pp. 62–64.", "apa": "Cooke, B. (2003, May). DVDs. Dark water. <em>Video Watchdog</em>, <em>1</em>(95), 62–64."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Puerto Escondido."
-title_html: "Video - <em>Puerto Escondido</em>."
+title: "Video. Puerto Escondido."
+title_html: "Video. <em>Puerto Escondido</em>."
 permalink: "/articles/upfiperiod_004434.html"
 objectid: "upfiperiod_004434"
 article_identifier: "UPFI-TCC-PER-00087.110"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 110
 issue_total: 121
-nearby: [{"id": "upfiperiod_004431", "title": "Video - <em>One False Move</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004432", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004433", "title": "Video - <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004434", "title": "Video - <em>Puerto Escondido</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004435", "title": "Video - <em>Rhubarb/The Bargee</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004436", "title": "Video - <em>Ruby Cairo</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004437", "title": "Video - <em>Seems Like Old Times</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004433", "title": "Video - <em>Orlando</em>."}
-next: {"id": "upfiperiod_004435", "title": "Video - <em>Rhubarb/The Bargee</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Puerto Escondido</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Puerto Escondido</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video - Puerto Escondido. <em>Sight and Sound</em>, <em>4</em>(4), 63."}
+nearby: [{"id": "upfiperiod_004431", "title": "Video. <em>One False Move</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004432", "title": "Wind Up.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004433", "title": "Video. <em>Orlando</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004434", "title": "Video. <em>Puerto Escondido</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_004435", "title": "Video. <em>Rhubarb/The Bargee</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004436", "title": "Video. <em>Ruby Cairo</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_004437", "title": "Video. <em>Seems Like Old Times</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004433", "title": "Video. <em>Orlando</em>."}
+next: {"id": "upfiperiod_004435", "title": "Video. <em>Rhubarb/The Bargee</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Puerto Escondido</em>,” <em>Sight and Sound</em> 4, no. 4 (Apr 1994): 63.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Puerto Escondido</em>.” <em>Sight and Sound</em>, vol. 4, no. 4, Apr 1994, p. 63.", "apa": "Kermode, M. & Dean, P. (1994, Apr). Video. Puerto Escondido. <em>Sight and Sound</em>, <em>4</em>(4), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

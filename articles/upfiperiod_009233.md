@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - 'Legend to Leper' - The Kid Stays in the Picture."
-title_html: "Books - 'Legend to Leper' - The Kid Stays in the Picture."
+title: "Books. 'Legend to Leper' - The Kid Stays in the Picture."
+title_html: "Books. 'Legend to Leper' - The Kid Stays in the Picture."
 permalink: "/articles/upfiperiod_009233.html"
 objectid: "upfiperiod_009233"
 article_identifier: "UPFI-TCC-PER-00133.019"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 19
 issue_total: 20
-nearby: [{"id": "upfiperiod_009230", "title": "1994 Winners & Sinners.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_009231", "title": "The Joyous Pessimism of Barbet Schroeder.", "pages": "pp. 64-75 (12 p)", "here": false}, {"id": "upfiperiod_009232", "title": "Charley with a y.", "pages": "pp. 76-81 (6 p)", "here": false}, {"id": "upfiperiod_009233", "title": "Books - 'Legend to Leper' - The Kid Stays in the Picture.", "pages": "pp. 82-85 (4 p)", "here": true}, {"id": "upfiperiod_009234", "title": "Handheld Heaven, Agitprop Purgatory. ", "pages": "pp. 87-88 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009230", "title": "1994 Winners & Sinners.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_009231", "title": "The Joyous Pessimism of Barbet Schroeder.", "pages": "pp. 64-75 (12 p)", "here": false}, {"id": "upfiperiod_009232", "title": "Charley with a y.", "pages": "pp. 76-81 (6 p)", "here": false}, {"id": "upfiperiod_009233", "title": "Books. 'Legend to Leper' - The Kid Stays in the Picture.", "pages": "pp. 82-85 (4 p)", "here": true}, {"id": "upfiperiod_009234", "title": "Handheld Heaven, Agitprop Purgatory. ", "pages": "pp. 87-88 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_009232", "title": "Charley with a y."}
 next: {"id": "upfiperiod_009234", "title": "Handheld Heaven, Agitprop Purgatory. "}
-citations: {"chicago": "Steven Bach, “Books - 'Legend to Leper' - The Kid Stays in the Picture,” <em>Film Comment</em> 31, no. 2 (Mar-Apr 1995): 82–85.", "mla": "Bach, Steven. “Books - 'Legend to Leper' - The Kid Stays in the Picture.” <em>Film Comment</em>, vol. 31, no. 2, Mar-Apr 1995, pp. 82–85.", "apa": "Bach, S. (1995, Mar-Apr). Books - 'Legend to Leper' - The Kid Stays in the Picture. <em>Film Comment</em>, <em>31</em>(2), 82–85."}
+citations: {"chicago": "Steven Bach, “Books. 'Legend to Leper' - The Kid Stays in the Picture,” <em>Film Comment</em> 31, no. 2 (Mar-Apr 1995): 82–85.", "mla": "Bach, Steven. “Books. 'Legend to Leper' - The Kid Stays in the Picture.” <em>Film Comment</em>, vol. 31, no. 2, Mar-Apr 1995, pp. 82–85.", "apa": "Bach, S. (1995, Mar-Apr). Books. 'Legend to Leper' - The Kid Stays in the Picture. <em>Film Comment</em>, <em>31</em>(2), 82–85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

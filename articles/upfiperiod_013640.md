@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Riki-Oh: The Story of Ricky (TOKYO SHOCK)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK)."
+title: "The Video Eye of Dr. Cyclops. Riki-Oh: The Story of Ricky (TOKYO SHOCK)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK)."
 permalink: "/articles/upfiperiod_013640.html"
 objectid: "upfiperiod_013640"
 article_identifier: "UPFI-TCC-PER-00267.002"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 2
 issue_total: 24
-nearby: [{"id": "upfiperiod_013639", "title": "Take Me to the Others Side", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_013640", "title": "The Video Eye of Dr. Cyclops - <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK).", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_013641", "title": "The Video Eye of Dr. Cyclops - <em>Mr. Vampire</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013642", "title": "The Video Eye of Dr. Cyclops - <em>Erotic Ghost Story</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013643", "title": "The Video Eye of Dr. Cyclops - <em>Warlock: The End of Innocence</em> (TRIMARK).", "pages": "pp. 16-17 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013639", "title": "Take Me to the Others Side", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_013640", "title": "The Video Eye of Dr. Cyclops. <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK).", "pages": "p. 16 (1 p)", "here": true}, {"id": "upfiperiod_013641", "title": "The Video Eye of Dr. Cyclops. <em>Mr. Vampire</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013642", "title": "The Video Eye of Dr. Cyclops. <em>Erotic Ghost Story</em> (TAI SENG).", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_013643", "title": "The Video Eye of Dr. Cyclops. <em>Warlock: The End of Innocence</em> (TRIMARK).", "pages": "pp. 16-17 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_013639", "title": "Take Me to the Others Side"}
-next: {"id": "upfiperiod_013641", "title": "The Video Eye of Dr. Cyclops - <em>Mr. Vampire</em> (TAI SENG)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK),” <em>Fangoria</em> no. 190 (Mar 2000): 16.", "mla": "“The Video Eye of Dr. Cyclops - <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK).” <em>Fangoria</em>, no. 190, Mar 2000, p. 16.", "apa": "(2000, Mar). The Video Eye of Dr. Cyclops - Riki-Oh: The Story of Ricky (TOKYO SHOCK). <em>Fangoria</em>(190), 16."}
+next: {"id": "upfiperiod_013641", "title": "The Video Eye of Dr. Cyclops. <em>Mr. Vampire</em> (TAI SENG)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK),” <em>Fangoria</em> no. 190 (Mar 2000): 16.", "mla": "“The Video Eye of Dr. Cyclops. <em>Riki-Oh: The Story of Ricky</em> (TOKYO SHOCK).” <em>Fangoria</em>, no. 190, Mar 2000, p. 16.", "apa": "(2000, Mar). The Video Eye of Dr. Cyclops. Riki-Oh: The Story of Ricky (TOKYO SHOCK). <em>Fangoria</em>(190), 16."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

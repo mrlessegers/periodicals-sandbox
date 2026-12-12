@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Bhaji on the Beach."
-title_html: "Video - Bhaji on the Beach."
+title: "Video. Bhaji on the Beach."
+title_html: "Video. Bhaji on the Beach."
 permalink: "/articles/upfiperiod_005289.html"
 objectid: "upfiperiod_005289"
 article_identifier: "UPFI-TCC-PER-00095.063"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 63
 issue_total: 89
-nearby: [{"id": "upfiperiod_005286", "title": "Video - One Wedding and Lots of Funerals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005287", "title": "Video - Savate.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005288", "title": "Video - When the Bough Breaks.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005289", "title": "Video - Bhaji on the Beach.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005290", "title": "Video - Body melt.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005291", "title": "Video - City of Women (La Citta dela donne).", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005292", "title": "Video - Equinox.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005288", "title": "Video - When the Bough Breaks."}
-next: {"id": "upfiperiod_005290", "title": "Video - Body melt."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Bhaji on the Beach,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Bhaji on the Beach.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Bhaji on the Beach. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005286", "title": "Video. One Wedding and Lots of Funerals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005287", "title": "Video. Savate.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005288", "title": "Video. When the Bough Breaks.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005289", "title": "Video. Bhaji on the Beach.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005290", "title": "Video. Body melt.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005291", "title": "Video. City of Women (La Citta dela donne).", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005292", "title": "Video. Equinox.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005288", "title": "Video. When the Bough Breaks."}
+next: {"id": "upfiperiod_005290", "title": "Video. Body melt."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Bhaji on the Beach,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Bhaji on the Beach.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Bhaji on the Beach. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

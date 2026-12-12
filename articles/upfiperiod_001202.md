@@ -26,7 +26,7 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 59
-nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic - Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic - Long Dark Knight.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001202", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001203", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001204", "title": "Hollywood Gothic. Angel, Back from Hell.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001205", "title": "Hollywood Gothic. Long Dark Knight.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001203", "title": "Release Schedule."}
 citations: {"chicago": "Steve Biodrowski, “Editorial,” <em>Cinefantastique</em> 30, no. 7 & 8 (Oct 1998): 3.", "mla": "Biodrowski, Steve. “Editorial.” <em>Cinefantastique</em>, vol. 30, no. 7 & 8, Oct 1998, p. 3.", "apa": "Biodrowski, S. (1998, Oct). Editorial. <em>Cinefantastique</em>, <em>30</em>(7 & 8), 3."}

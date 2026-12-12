@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Last lives."
-title_html: "Video - Last lives."
+title: "Video. Last lives."
+title_html: "Video. Last lives."
 permalink: "/articles/upfiperiod_007465.html"
 objectid: "upfiperiod_007465"
 article_identifier: "UPFI-TCC-PER-00114.102"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 102
 issue_total: 134
-nearby: [{"id": "upfiperiod_007462", "title": "Video - Goodbye America.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007463", "title": "Video - Homeboyz.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007464", "title": "Video - Honey, we shrunk ourselves!", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007465", "title": "Video - Last lives.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007466", "title": "Video - Portraits of innocence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007467", "title": "Video - Suspicious minds.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007468", "title": "Private view - Battling for integrity.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007464", "title": "Video - Honey, we shrunk ourselves!"}
-next: {"id": "upfiperiod_007466", "title": "Video - Portraits of innocence."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Last lives,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Last lives.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - Last lives. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
+nearby: [{"id": "upfiperiod_007462", "title": "Video. Goodbye America.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007463", "title": "Video. Homeboyz.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007464", "title": "Video. Honey, we shrunk ourselves!", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007465", "title": "Video. Last lives.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007466", "title": "Video. Portraits of innocence.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007467", "title": "Video. Suspicious minds.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007468", "title": "Private view. Battling for integrity.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007464", "title": "Video. Honey, we shrunk ourselves!"}
+next: {"id": "upfiperiod_007466", "title": "Video. Portraits of innocence."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Last lives,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Last lives.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. Last lives. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

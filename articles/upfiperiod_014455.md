@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Hasta la Vista pan-and-scan the terminator revisted."
-title_html: "Software reviews - Hasta la Vista pan-and-scan the terminator revisted."
+title: "Software reviews. Hasta la Vista pan-and-scan the terminator revisted."
+title_html: "Software reviews. Hasta la Vista pan-and-scan the terminator revisted."
 permalink: "/articles/upfiperiod_014455.html"
 objectid: "upfiperiod_014455"
 article_identifier: "UPFI-TCC-PER-00171.051"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 51
 issue_total: 51
-nearby: [{"id": "upfiperiod_014452", "title": "Software reviews - Chaplin's early years - the essanay films.", "pages": "pp. 137-148 (12 p)", "here": false}, {"id": "upfiperiod_014453", "title": "Software reviews - RCA Columbia and its color scheme glory.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014454", "title": "Software reviews - On the cannals of Venice.", "pages": "pp. 152-153 (2 p)", "here": false}, {"id": "upfiperiod_014455", "title": "Software reviews - Hasta la Vista pan-and-scan the terminator revisted.", "pages": "p. 154 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_014454", "title": "Software reviews - On the cannals of Venice."}
+nearby: [{"id": "upfiperiod_014452", "title": "Software reviews. Chaplin's early years - the essanay films.", "pages": "pp. 137-148 (12 p)", "here": false}, {"id": "upfiperiod_014453", "title": "Software reviews. RCA Columbia and its color scheme glory.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014454", "title": "Software reviews. On the cannals of Venice.", "pages": "pp. 152-153 (2 p)", "here": false}, {"id": "upfiperiod_014455", "title": "Software reviews. Hasta la Vista pan-and-scan the terminator revisted.", "pages": "p. 154 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_014454", "title": "Software reviews. On the cannals of Venice."}
 next: null
-citations: {"chicago": "Jim Millick, “Software reviews - Hasta la Vista pan-and-scan the terminator revisted,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 154.", "mla": "Millick, Jim. “Software reviews - Hasta la Vista pan-and-scan the terminator revisted.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 154.", "apa": "Millick, J. (1991/1992, Winter). Software reviews - Hasta la Vista pan-and-scan the terminator revisted. <em>The Perfect Vision</em>, <em>3</em>(12), 154."}
+citations: {"chicago": "Jim Millick, “Software reviews. Hasta la Vista pan-and-scan the terminator revisted,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 154.", "mla": "Millick, Jim. “Software reviews. Hasta la Vista pan-and-scan the terminator revisted.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, p. 154.", "apa": "Millick, J. (1991/1992, Winter). Software reviews. Hasta la Vista pan-and-scan the terminator revisted. <em>The Perfect Vision</em>, <em>3</em>(12), 154."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

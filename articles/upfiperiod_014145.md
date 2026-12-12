@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Encyclopedia of Musical Films."
-title_html: "The Bookshelf - <em>Encyclopedia of Musical Films</em>."
+title: "The Bookshelf. Encyclopedia of Musical Films."
+title_html: "The Bookshelf. <em>Encyclopedia of Musical Films</em>."
 permalink: "/articles/upfiperiod_014145.html"
 objectid: "upfiperiod_014145"
 article_identifier: "UPFI-TCC-PER-00298.026"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 26
 issue_total: 48
-nearby: [{"id": "upfiperiod_014142", "title": "The Bookshelf - <em>Reel Politics</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014143", "title": "The Bookshelf - <em>American History/American Film</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014144", "title": "The Bookshelf - <em>Howard Hawks: A Jungian Study</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014145", "title": "The Bookshelf - <em>Encyclopedia of Musical Films</em>.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_014146", "title": "The Bookshelf - <em>The Dead That Walk</em>.", "pages": "pp. 30, 32 (2 p)", "here": false}, {"id": "upfiperiod_014147", "title": "The Bookshelf - <em>Dorothy Parker: What Fresh Hell Is This?</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014148", "title": "The Bookshelf - <em>Au Revoir Les Enfants</em>.", "pages": "p. 32 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014144", "title": "The Bookshelf - <em>Howard Hawks: A Jungian Study</em>."}
-next: {"id": "upfiperiod_014146", "title": "The Bookshelf - <em>The Dead That Walk</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Encyclopedia of Musical Films</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 30.", "mla": "George, George L.. “The Bookshelf - <em>Encyclopedia of Musical Films</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 30.", "apa": "George, G. L. (1988, Oct). The Bookshelf - Encyclopedia of Musical Films. <em>American Cinematographer</em>, <em>69</em>(10), 30."}
+nearby: [{"id": "upfiperiod_014142", "title": "The Bookshelf. <em>Reel Politics</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014143", "title": "The Bookshelf. <em>American History/American Film</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014144", "title": "The Bookshelf. <em>Howard Hawks: A Jungian Study</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014145", "title": "The Bookshelf. <em>Encyclopedia of Musical Films</em>.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_014146", "title": "The Bookshelf. <em>The Dead That Walk</em>.", "pages": "pp. 30, 32 (2 p)", "here": false}, {"id": "upfiperiod_014147", "title": "The Bookshelf. <em>Dorothy Parker: What Fresh Hell Is This?</em>.", "pages": "p. 32 (1 p)", "here": false}, {"id": "upfiperiod_014148", "title": "The Bookshelf. <em>Au Revoir Les Enfants</em>.", "pages": "p. 32 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014144", "title": "The Bookshelf. <em>Howard Hawks: A Jungian Study</em>."}
+next: {"id": "upfiperiod_014146", "title": "The Bookshelf. <em>The Dead That Walk</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Encyclopedia of Musical Films</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 30.", "mla": "George, George L.. “The Bookshelf. <em>Encyclopedia of Musical Films</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 30.", "apa": "George, G. L. (1988, Oct). The Bookshelf. Encyclopedia of Musical Films. <em>American Cinematographer</em>, <em>69</em>(10), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

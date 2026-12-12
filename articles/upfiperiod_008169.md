@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The horse whisperer."
-title_html: "Reviews - The horse whisperer."
+title: "Reviews. The horse whisperer."
+title_html: "Reviews. The horse whisperer."
 permalink: "/articles/upfiperiod_008169.html"
 objectid: "upfiperiod_008169"
 article_identifier: "UPFI-TCC-PER-00121.031"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 31
 issue_total: 105
-nearby: [{"id": "upfiperiod_008166", "title": "Reviews - Character/ karakter.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008167", "title": "Reviews - Cousin Bette.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_008168", "title": "Reviews - Hands/ ladoni.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008169", "title": "Reviews - The horse whisperer.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_008170", "title": "Reviews - The land girls.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008171", "title": "Reviews - The last days of disco.", "pages": "pp. 44-46 (2 p)", "here": false}, {"id": "upfiperiod_008172", "title": "Reviews - Lethal weapon 4.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008168", "title": "Reviews - Hands/ ladoni."}
-next: {"id": "upfiperiod_008170", "title": "Reviews - The land girls."}
-citations: {"chicago": "Peter Matthews, “Reviews - The horse whisperer,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 42–43.", "mla": "Matthews, Peter. “Reviews - The horse whisperer.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, pp. 42–43.", "apa": "Matthews, P. (1998, Sept). Reviews - The horse whisperer. <em>Sight and Sound</em>, <em>8</em>(9), 42–43."}
+nearby: [{"id": "upfiperiod_008166", "title": "Reviews. Character/ karakter.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_008167", "title": "Reviews. Cousin Bette.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_008168", "title": "Reviews. Hands/ ladoni.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_008169", "title": "Reviews. The horse whisperer.", "pages": "pp. 42-43 (2 p)", "here": true}, {"id": "upfiperiod_008170", "title": "Reviews. The land girls.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_008171", "title": "Reviews. The last days of disco.", "pages": "pp. 44-46 (2 p)", "here": false}, {"id": "upfiperiod_008172", "title": "Reviews. Lethal weapon 4.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008168", "title": "Reviews. Hands/ ladoni."}
+next: {"id": "upfiperiod_008170", "title": "Reviews. The land girls."}
+citations: {"chicago": "Peter Matthews, “Reviews. The horse whisperer,” <em>Sight and Sound</em> 8, no. 9 (Sept 1998): 42–43.", "mla": "Matthews, Peter. “Reviews. The horse whisperer.” <em>Sight and Sound</em>, vol. 8, no. 9, Sept 1998, pp. 42–43.", "apa": "Matthews, P. (1998, Sept). Reviews. The horse whisperer. <em>Sight and Sound</em>, <em>8</em>(9), 42–43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

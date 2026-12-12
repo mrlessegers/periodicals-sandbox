@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 109
-nearby: [{"id": "upfiperiod_005023", "title": "Editorial - On the run.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005024", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005025", "title": "Vancouver Notes - Northern exposure.", "pages": "p. 5  (1 p)", "here": false}, {"id": "upfiperiod_005026", "title": "Oliver Stone: Why do I have to provoke?", "pages": "pp. 8-12 (5 p)", "here": false}, {"id": "upfiperiod_005027", "title": "Learning to Scream.", "pages": "pp. 14-17 (4 p)", "here": false}]
-prev: {"id": "upfiperiod_005023", "title": "Editorial - On the run."}
+nearby: [{"id": "upfiperiod_005023", "title": "Editorial. On the run.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005024", "title": "The Business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005025", "title": "Vancouver Notes - Northern exposure.", "pages": "p. 5  (1 p)", "here": false}, {"id": "upfiperiod_005026", "title": "Oliver Stone: Why do I have to provoke?", "pages": "pp. 8-12 (5 p)", "here": false}, {"id": "upfiperiod_005027", "title": "Learning to Scream.", "pages": "pp. 14-17 (4 p)", "here": false}]
+prev: {"id": "upfiperiod_005023", "title": "Editorial. On the run."}
 next: {"id": "upfiperiod_005025", "title": "Vancouver Notes - Northern exposure."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, pp. 4–5.", "apa": "(1994, Dec). The Business. <em>Sight and Sound</em>, <em>4</em>(12), 4–5."}
 location: "Teddy Co Periodical Collection Section"

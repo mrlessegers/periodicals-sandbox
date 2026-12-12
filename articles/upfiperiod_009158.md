@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Renegades."
-title_html: "Reviews - Renegades."
+title: "Reviews. Renegades."
+title_html: "Reviews. Renegades."
 permalink: "/articles/upfiperiod_009158.html"
 objectid: "upfiperiod_009158"
 article_identifier: "UPFI-TCC-PER-00131.040"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 40
 issue_total: 72
-nearby: [{"id": "upfiperiod_009155", "title": "Reviews - Makala.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009156", "title": "Reviews - Phantom thread.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009157", "title": "Reviews - The post.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009158", "title": "Reviews - Renegades.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_009159", "title": "Reviews - Rey.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009160", "title": "Reviews - Roman J. Israel, Esq.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009161", "title": "Reviews - Song of granite.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009157", "title": "Reviews - The post."}
-next: {"id": "upfiperiod_009159", "title": "Reviews - Rey."}
-citations: {"chicago": "Trevor Johnston, “Reviews - Renegades,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 71.", "mla": "Johnston, Trevor. “Reviews - Renegades.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 71.", "apa": "Johnston, T. (2018, Feb). Reviews - Renegades. <em>Sight and Sound</em>, <em>28</em>(2), 71."}
+nearby: [{"id": "upfiperiod_009155", "title": "Reviews. Makala.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_009156", "title": "Reviews. Phantom thread.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009157", "title": "Reviews. The post.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_009158", "title": "Reviews. Renegades.", "pages": "p. 71 (1 p)", "here": true}, {"id": "upfiperiod_009159", "title": "Reviews. Rey.", "pages": "pp. 71-72 (2 p)", "here": false}, {"id": "upfiperiod_009160", "title": "Reviews. Roman J. Israel, Esq.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009161", "title": "Reviews. Song of granite.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009157", "title": "Reviews. The post."}
+next: {"id": "upfiperiod_009159", "title": "Reviews. Rey."}
+citations: {"chicago": "Trevor Johnston, “Reviews. Renegades,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 71.", "mla": "Johnston, Trevor. “Reviews. Renegades.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 71.", "apa": "Johnston, T. (2018, Feb). Reviews. Renegades. <em>Sight and Sound</em>, <em>28</em>(2), 71."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

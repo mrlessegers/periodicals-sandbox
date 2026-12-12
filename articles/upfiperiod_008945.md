@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - Art imitating life."
-title_html: "Rushes - Art imitating life."
+title: "Rushes. Art imitating life."
+title_html: "Rushes. Art imitating life."
 permalink: "/articles/upfiperiod_008945.html"
 objectid: "upfiperiod_008945"
 article_identifier: "UPFI-TCC-PER-00129.013"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 13
 issue_total: 95
-nearby: [{"id": "upfiperiod_008942", "title": "Rushes - The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008943", "title": "Rushes - Trouble at home.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008944", "title": "Rushes - The geography of light.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_008945", "title": "Rushes - Art imitating life.", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_008946", "title": "The industry - The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry - The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals - The world at war.", "pages": "p. 18 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008944", "title": "Rushes - The geography of light."}
-next: {"id": "upfiperiod_008946", "title": "The industry - The hard stop."}
-citations: {"chicago": "Mark Cousins, “Rushes - Art imitating life,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 15.", "mla": "Cousins, Mark. “Rushes - Art imitating life.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 15.", "apa": "Cousins, M. (2016, Aug). Rushes - Art imitating life. <em>Sight and Sound</em>, <em>26</em>(8), 15."}
+nearby: [{"id": "upfiperiod_008942", "title": "Rushes. The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_008943", "title": "Rushes. Trouble at home.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008944", "title": "Rushes. The geography of light.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_008945", "title": "Rushes. Art imitating life.", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_008946", "title": "The industry. The hard stop.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_008947", "title": "The industry. The numbers: Polish films.", "pages": "p. 17 (1 p)", "here": false}, {"id": "upfiperiod_008948", "title": "Festivals. The world at war.", "pages": "p. 18 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008944", "title": "Rushes. The geography of light."}
+next: {"id": "upfiperiod_008946", "title": "The industry. The hard stop."}
+citations: {"chicago": "Mark Cousins, “Rushes. Art imitating life,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 15.", "mla": "Cousins, Mark. “Rushes. Art imitating life.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 15.", "apa": "Cousins, M. (2016, Aug). Rushes. Art imitating life. <em>Sight and Sound</em>, <em>26</em>(8), 15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

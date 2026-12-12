@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - The Prophecy II (DIMENSION)."
-title_html: "The Video Eye of Dr. Cyclops - <em>The Prophecy II</em> (DIMENSION)."
+title: "The Video Eye of Dr. Cyclops. The Prophecy II (DIMENSION)."
+title_html: "The Video Eye of Dr. Cyclops. <em>The Prophecy II</em> (DIMENSION)."
 permalink: "/articles/upfiperiod_013543.html"
 objectid: "upfiperiod_013543"
 article_identifier: "UPFI-TCC-PER-00262.012"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 12
 issue_total: 22
-nearby: [{"id": "upfiperiod_013540", "title": "Alias Gore and Pain", "pages": "pp. 57-62 (6 p)", "here": false}, {"id": "upfiperiod_013541", "title": "Love Hurts for Tortured Hearts", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_013542", "title": "Review: Hysteria", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013543", "title": "The Video Eye of Dr. Cyclops - <em>The Prophecy II</em> (DIMENSION).", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_013544", "title": "The Video Eye of Dr. Cyclops - <em>Habitat</em> (A-PIX).", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013545", "title": "The Video Eye of Dr. Cyclops - <em>The Vicious Sweet</em> (SALT CITY).", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_013546", "title": "The Video Eye of Dr. Cyclops - <em>The Creeps</em> (FULL MOON).", "pages": "p. 71 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013540", "title": "Alias Gore and Pain", "pages": "pp. 57-62 (6 p)", "here": false}, {"id": "upfiperiod_013541", "title": "Love Hurts for Tortured Hearts", "pages": "pp. 64-65 (2 p)", "here": false}, {"id": "upfiperiod_013542", "title": "Review: Hysteria", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013543", "title": "The Video Eye of Dr. Cyclops. <em>The Prophecy II</em> (DIMENSION).", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_013544", "title": "The Video Eye of Dr. Cyclops. <em>Habitat</em> (A-PIX).", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_013545", "title": "The Video Eye of Dr. Cyclops. <em>The Vicious Sweet</em> (SALT CITY).", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_013546", "title": "The Video Eye of Dr. Cyclops. <em>The Creeps</em> (FULL MOON).", "pages": "p. 71 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013542", "title": "Review: Hysteria"}
-next: {"id": "upfiperiod_013544", "title": "The Video Eye of Dr. Cyclops - <em>Habitat</em> (A-PIX)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>The Prophecy II</em> (DIMENSION),” <em>Fangoria</em> no. 172 (May 1998): 70.", "mla": "“The Video Eye of Dr. Cyclops - <em>The Prophecy II</em> (DIMENSION).” <em>Fangoria</em>, no. 172, May 1998, p. 70.", "apa": "(1998, May). The Video Eye of Dr. Cyclops - The Prophecy II (DIMENSION). <em>Fangoria</em>(172), 70."}
+next: {"id": "upfiperiod_013544", "title": "The Video Eye of Dr. Cyclops. <em>Habitat</em> (A-PIX)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>The Prophecy II</em> (DIMENSION),” <em>Fangoria</em> no. 172 (May 1998): 70.", "mla": "“The Video Eye of Dr. Cyclops. <em>The Prophecy II</em> (DIMENSION).” <em>Fangoria</em>, no. 172, May 1998, p. 70.", "apa": "(1998, May). The Video Eye of Dr. Cyclops. The Prophecy II (DIMENSION). <em>Fangoria</em>(172), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

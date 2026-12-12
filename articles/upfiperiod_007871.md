@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The ugly."
-title_html: "Reviews - The ugly."
+title: "Reviews. The ugly."
+title_html: "Reviews. The ugly."
 permalink: "/articles/upfiperiod_007871.html"
 objectid: "upfiperiod_007871"
 article_identifier: "UPFI-TCC-PER-00118.057"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 57
 issue_total: 119
-nearby: [{"id": "upfiperiod_007868", "title": "Reviews - Mrs Dalloway.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007869", "title": "Reviews - Paws.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007870", "title": "Reviews - This is the sea.", "pages": "pp. 55-56 (1 p)", "here": false}, {"id": "upfiperiod_007871", "title": "Reviews - The ugly.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_007872", "title": "Reviews - Wag the dog.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007873", "title": "Video - Tom Tunney discovers the pleasures of reunions.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007874", "title": "Video - Geoffrey Macnab visits theatrical boarding house and assesses an Italian western and a Hong Kong mafia.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007870", "title": "Reviews - This is the sea."}
-next: {"id": "upfiperiod_007872", "title": "Reviews - Wag the dog."}
-citations: {"chicago": "Kim Newman, “Reviews - The ugly,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 56.", "mla": "Newman, Kim. “Reviews - The ugly.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 56.", "apa": "Newman, K. (1998, Mar). Reviews - The ugly. <em>Sight and Sound</em>, <em>8</em>(3), 56."}
+nearby: [{"id": "upfiperiod_007868", "title": "Reviews. Mrs Dalloway.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007869", "title": "Reviews. Paws.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_007870", "title": "Reviews. This is the sea.", "pages": "pp. 55-56 (1 p)", "here": false}, {"id": "upfiperiod_007871", "title": "Reviews. The ugly.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_007872", "title": "Reviews. Wag the dog.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007873", "title": "Video. Tom Tunney discovers the pleasures of reunions.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007874", "title": "Video. Geoffrey Macnab visits theatrical boarding house and assesses an Italian western and a Hong Kong mafia.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007870", "title": "Reviews. This is the sea."}
+next: {"id": "upfiperiod_007872", "title": "Reviews. Wag the dog."}
+citations: {"chicago": "Kim Newman, “Reviews. The ugly,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 56.", "mla": "Newman, Kim. “Reviews. The ugly.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 56.", "apa": "Newman, K. (1998, Mar). Reviews. The ugly. <em>Sight and Sound</em>, <em>8</em>(3), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

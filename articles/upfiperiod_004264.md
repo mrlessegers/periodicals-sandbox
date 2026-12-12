@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Night We Never Met."
-title_html: "Video - <em>The Night We Never Met</em>."
+title: "Video. The Night We Never Met."
+title_html: "Video. <em>The Night We Never Met</em>."
 permalink: "/articles/upfiperiod_004264.html"
 objectid: "upfiperiod_004264"
 article_identifier: "UPFI-TCC-PER-00086.057"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 57
 issue_total: 116
-nearby: [{"id": "upfiperiod_004261", "title": "Video - <em>Made in America</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004262", "title": "Video - <em>El Mariachi</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004263", "title": "Video - <em>Much Ado About Nothing</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004264", "title": "Video - <em>The Night We Never Met</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004265", "title": "Video - <em>Sliver</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004266", "title": "Video - <em>All Tied Up</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004267", "title": "Video - <em>Black Belt</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004263", "title": "Video - <em>Much Ado About Nothing</em>."}
-next: {"id": "upfiperiod_004265", "title": "Video - <em>Sliver</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Night We Never Met</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Night We Never Met</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - The Night We Never Met. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
+nearby: [{"id": "upfiperiod_004261", "title": "Video. <em>Made in America</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004262", "title": "Video. <em>El Mariachi</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004263", "title": "Video. <em>Much Ado About Nothing</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004264", "title": "Video. <em>The Night We Never Met</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004265", "title": "Video. <em>Sliver</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004266", "title": "Video. <em>All Tied Up</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004267", "title": "Video. <em>Black Belt</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004263", "title": "Video. <em>Much Ado About Nothing</em>."}
+next: {"id": "upfiperiod_004265", "title": "Video. <em>Sliver</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Night We Never Met</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Night We Never Met</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. The Night We Never Met. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

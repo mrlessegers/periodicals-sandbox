@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The Pelican Brief."
-title_html: "Reviews - <em>The Pelican Brief</em>."
+title: "Reviews. The Pelican Brief."
+title_html: "Reviews. <em>The Pelican Brief</em>."
 permalink: "/articles/upfiperiod_004233.html"
 objectid: "upfiperiod_004233"
 article_identifier: "UPFI-TCC-PER-00086.026"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 26
 issue_total: 116
-nearby: [{"id": "upfiperiod_004230", "title": "Reviews - <em>In the Name of the Father</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_004231", "title": "Reviews - <em>Kafka</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004232", "title": "Reviews - <em>De Noorderlinger (The Northerners)</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_004233", "title": "Reviews - <em>The Pelican Brief</em>.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_004234", "title": "Reviews - <em>Philadelphia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004235", "title": "Reviews - <em>Schindler's List</em>.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_004236", "title": "Reviews - <em>Shadowlands</em>.", "pages": "pp. 48-49 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_004232", "title": "Reviews - <em>De Noorderlinger (The Northerners)</em>."}
-next: {"id": "upfiperiod_004234", "title": "Reviews - <em>Philadelphia</em>."}
-citations: {"chicago": "Lizzie Francke, “Reviews - <em>The Pelican Brief</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 44.", "mla": "Francke, Lizzie. “Reviews - <em>The Pelican Brief</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 44.", "apa": "Francke, L. (1994, Mar). Reviews - The Pelican Brief. <em>Sight and Sound</em>, <em>4</em>(3), 44."}
+nearby: [{"id": "upfiperiod_004230", "title": "Reviews. <em>In the Name of the Father</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_004231", "title": "Reviews. <em>Kafka</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_004232", "title": "Reviews. <em>De Noorderlinger (The Northerners)</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_004233", "title": "Reviews. <em>The Pelican Brief</em>.", "pages": "p. 44 (1 p)", "here": true}, {"id": "upfiperiod_004234", "title": "Reviews. <em>Philadelphia</em>.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_004235", "title": "Reviews. <em>Schindler's List</em>.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_004236", "title": "Reviews. <em>Shadowlands</em>.", "pages": "pp. 48-49 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_004232", "title": "Reviews. <em>De Noorderlinger (The Northerners)</em>."}
+next: {"id": "upfiperiod_004234", "title": "Reviews. <em>Philadelphia</em>."}
+citations: {"chicago": "Lizzie Francke, “Reviews. <em>The Pelican Brief</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 44.", "mla": "Francke, Lizzie. “Reviews. <em>The Pelican Brief</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 44.", "apa": "Francke, L. (1994, Mar). Reviews. The Pelican Brief. <em>Sight and Sound</em>, <em>4</em>(3), 44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

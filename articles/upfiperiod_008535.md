@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Searching for the wrong eyed Jesus."
-title_html: "Reviews - Searching for the wrong eyed Jesus."
+title: "Reviews. Searching for the wrong eyed Jesus."
+title_html: "Reviews. Searching for the wrong eyed Jesus."
 permalink: "/articles/upfiperiod_008535.html"
 objectid: "upfiperiod_008535"
 article_identifier: "UPFI-TCC-PER-00124.097"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 97
 issue_total: 109
-nearby: [{"id": "upfiperiod_008532", "title": "Reviews - The fresh prince of Bel-Air - season 2.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_008533", "title": "Reviews - Look around you - series 2.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_008534", "title": "Reviews - 21 jump street - season 3.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_008535", "title": "Reviews - Searching for the wrong eyed Jesus.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008536", "title": "Reviews - Shadowlands.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008537", "title": "Reviews - Sky blue.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008538", "title": "Reviews - A slightly pregnant man.", "pages": "p. 91 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008534", "title": "Reviews - 21 jump street - season 3."}
-next: {"id": "upfiperiod_008536", "title": "Reviews - Shadowlands."}
-citations: {"chicago": "James Bell, “Reviews - Searching for the wrong eyed Jesus,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 91.", "mla": "Bell, James. “Reviews - Searching for the wrong eyed Jesus.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 91.", "apa": "Bell, J. (2005, Mar). Reviews - Searching for the wrong eyed Jesus. <em>Sight and Sound</em>, <em>16</em>(3), 91."}
+nearby: [{"id": "upfiperiod_008532", "title": "Reviews. The fresh prince of Bel-Air - season 2.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_008533", "title": "Reviews. Look around you - series 2.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_008534", "title": "Reviews. 21 jump street - season 3.", "pages": "p. 90 (1 p)", "here": false}, {"id": "upfiperiod_008535", "title": "Reviews. Searching for the wrong eyed Jesus.", "pages": "p. 91 (1 p)", "here": true}, {"id": "upfiperiod_008536", "title": "Reviews. Shadowlands.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008537", "title": "Reviews. Sky blue.", "pages": "p. 91 (1 p)", "here": false}, {"id": "upfiperiod_008538", "title": "Reviews. A slightly pregnant man.", "pages": "p. 91 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008534", "title": "Reviews. 21 jump street - season 3."}
+next: {"id": "upfiperiod_008536", "title": "Reviews. Shadowlands."}
+citations: {"chicago": "James Bell, “Reviews. Searching for the wrong eyed Jesus,” <em>Sight and Sound</em> 16, no. 3 (Mar 2005): 91.", "mla": "Bell, James. “Reviews. Searching for the wrong eyed Jesus.” <em>Sight and Sound</em>, vol. 16, no. 3, Mar 2005, p. 91.", "apa": "Bell, J. (2005, Mar). Reviews. Searching for the wrong eyed Jesus. <em>Sight and Sound</em>, <em>16</em>(3), 91."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

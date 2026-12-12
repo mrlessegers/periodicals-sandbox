@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - love jones."
-title_html: "Reviews  - love jones."
+title: "Reviews . love jones."
+title_html: "Reviews . love jones."
 permalink: "/articles/upfiperiod_006986.html"
 objectid: "upfiperiod_006986"
 article_identifier: "UPFI-TCC-PER-00110.025"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 25
 issue_total: 90
-nearby: [{"id": "upfiperiod_006983", "title": "Reviews  - Intimate relations.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006984", "title": "Reviews  - Kama sutra a tale of love.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006985", "title": "Reviews  - The lost world jurassic park.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_006986", "title": "Reviews  - love jones.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_006987", "title": "Reviews  - Madame butterfly.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_006988", "title": "Reviews  - Marvin's room.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_006989", "title": "Reviews  - Murder at 1600.", "pages": "p. 49 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006985", "title": "Reviews  - The lost world jurassic park."}
-next: {"id": "upfiperiod_006987", "title": "Reviews  - Madame butterfly."}
-citations: {"chicago": "John Wrathall, “Reviews  - love jones,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 46–47.", "mla": "Wrathall, John. “Reviews  - love jones.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, pp. 46–47.", "apa": "Wrathall, J. (1997, July). Reviews  - love jones. <em>Sight and Sound</em>, <em>7</em>(7), 46–47."}
+nearby: [{"id": "upfiperiod_006983", "title": "Reviews . Intimate relations.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006984", "title": "Reviews . Kama sutra a tale of love.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_006985", "title": "Reviews . The lost world jurassic park.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_006986", "title": "Reviews . love jones.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_006987", "title": "Reviews . Madame butterfly.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_006988", "title": "Reviews . Marvin's room.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_006989", "title": "Reviews . Murder at 1600.", "pages": "p. 49 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006985", "title": "Reviews . The lost world jurassic park."}
+next: {"id": "upfiperiod_006987", "title": "Reviews . Madame butterfly."}
+citations: {"chicago": "John Wrathall, “Reviews . love jones,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 46–47.", "mla": "Wrathall, John. “Reviews . love jones.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, pp. 46–47.", "apa": "Wrathall, J. (1997, July). Reviews . love jones. <em>Sight and Sound</em>, <em>7</em>(7), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

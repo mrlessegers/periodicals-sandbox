@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Video Camera Techniques."
-title_html: "The Bookshelf - <em>Video Camera Techniques</em>."
+title: "The Bookshelf. Video Camera Techniques."
+title_html: "The Bookshelf. <em>Video Camera Techniques</em>."
 permalink: "/articles/upfiperiod_014284.html"
 objectid: "upfiperiod_014284"
 article_identifier: "UPFI-TCC-PER-00296.002"
@@ -26,10 +26,10 @@ issue_year: "1984"
 link_external: ""
 position: 2
 issue_total: 29
-nearby: [{"id": "upfiperiod_014283", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014284", "title": "The Bookshelf - <em>Video Camera Techniques</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014285", "title": "The Bookshelf - <em>The Independent Film/Videomakers Guide</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014286", "title": "The Bookshelf - <em>Film/Video Budgets</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014287", "title": "The Bookshelf - <em>Illustrated Guide to Film Directors</em>.", "pages": "p. 20 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014283", "title": "From the Editor", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_014284", "title": "The Bookshelf. <em>Video Camera Techniques</em>.", "pages": "p. 20 (1 p)", "here": true}, {"id": "upfiperiod_014285", "title": "The Bookshelf. <em>The Independent Film/Videomakers Guide</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014286", "title": "The Bookshelf. <em>Film/Video Budgets</em>.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_014287", "title": "The Bookshelf. <em>Illustrated Guide to Film Directors</em>.", "pages": "p. 20 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014283", "title": "From the Editor"}
-next: {"id": "upfiperiod_014285", "title": "The Bookshelf - <em>The Independent Film/Videomakers Guide</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Video Camera Techniques</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 20.", "mla": "George, George L.. “The Bookshelf - <em>Video Camera Techniques</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 20.", "apa": "George, G. L. (1984, Nov). The Bookshelf - Video Camera Techniques. <em>American Cinematographer</em>, <em>65</em>(10), 20."}
+next: {"id": "upfiperiod_014285", "title": "The Bookshelf. <em>The Independent Film/Videomakers Guide</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Video Camera Techniques</em>,” <em>American Cinematographer</em> 65, no. 10 (Nov 1984): 20.", "mla": "George, George L.. “The Bookshelf. <em>Video Camera Techniques</em>.” <em>American Cinematographer</em>, vol. 65, no. 10, Nov 1984, p. 20.", "apa": "George, G. L. (1984, Nov). The Bookshelf. Video Camera Techniques. <em>American Cinematographer</em>, <em>65</em>(10), 20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Art House - Beating the Odds."
-title_html: "Art House - Beating the Odds."
+title: "Art House. Beating the Odds."
+title_html: "Art House. Beating the Odds."
 permalink: "/articles/upfiperiod_001412.html"
 objectid: "upfiperiod_001412"
 article_identifier: "UPFI-TCC-PER-00031.051"
@@ -26,10 +26,10 @@ issue_year: "1999"
 link_external: ""
 position: 51
 issue_total: 68
-nearby: [{"id": "upfiperiod_001409", "title": "Animation auteur Mark Osborne gets MORE stop-motion on the IMAX screen.", "pages": "p. 112 (1 p)", "here": false}, {"id": "upfiperiod_001410", "title": "<em>More</em>.", "pages": "p. 113 (1 p)", "here": false}, {"id": "upfiperiod_001411", "title": "Cinema - Over the Rainbow.", "pages": "p. 113 (1 p)", "here": false}, {"id": "upfiperiod_001412", "title": "Art House - Beating the Odds.", "pages": "p. 114 (1 p)", "here": true}, {"id": "upfiperiod_001413", "title": "<em>Beloved</em>.", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_001414", "title": "<em>Air Bud: Golden Receiver</em>.", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_001415", "title": "<em>I Still Know What You Did Last Summer</em>.", "pages": "p. 116 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_001411", "title": "Cinema - Over the Rainbow."}
+nearby: [{"id": "upfiperiod_001409", "title": "Animation auteur Mark Osborne gets MORE stop-motion on the IMAX screen.", "pages": "p. 112 (1 p)", "here": false}, {"id": "upfiperiod_001410", "title": "<em>More</em>.", "pages": "p. 113 (1 p)", "here": false}, {"id": "upfiperiod_001411", "title": "Cinema. Over the Rainbow.", "pages": "p. 113 (1 p)", "here": false}, {"id": "upfiperiod_001412", "title": "Art House. Beating the Odds.", "pages": "p. 114 (1 p)", "here": true}, {"id": "upfiperiod_001413", "title": "<em>Beloved</em>.", "pages": "p. 115 (1 p)", "here": false}, {"id": "upfiperiod_001414", "title": "<em>Air Bud: Golden Receiver</em>.", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_001415", "title": "<em>I Still Know What You Did Last Summer</em>.", "pages": "p. 116 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_001411", "title": "Cinema. Over the Rainbow."}
 next: {"id": "upfiperiod_001413", "title": "<em>Beloved</em>."}
-citations: {"chicago": "Dan Persons, “Art House - Beating the Odds,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 114.", "mla": "Persons, Dan. “Art House - Beating the Odds.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 114.", "apa": "Persons, D. (1999, Feb). Art House - Beating the Odds. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 114."}
+citations: {"chicago": "Dan Persons, “Art House. Beating the Odds,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 114.", "mla": "Persons, Dan. “Art House. Beating the Odds.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 114.", "apa": "Persons, D. (1999, Feb). Art House. Beating the Odds. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 114."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1998"
 link_external: ""
 position: 34
 issue_total: 38
-nearby: [{"id": "upfiperiod_001152", "title": "<em>Deep Rising</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_001153", "title": "<em>Eden</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001154", "title": "<em>Fallen</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001155", "title": "<em>The Ugly</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_001156", "title": "Soundtrax - Music to Crash to.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\"", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>.", "pages": "p. 61 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001152", "title": "<em>Deep Rising</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_001153", "title": "<em>Eden</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001154", "title": "<em>Fallen</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001155", "title": "<em>The Ugly</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_001156", "title": "Soundtrax. Music to Crash to.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\"", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>.", "pages": "p. 61 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001154", "title": "<em>Fallen</em>."}
-next: {"id": "upfiperiod_001156", "title": "Soundtrax - Music to Crash to."}
+next: {"id": "upfiperiod_001156", "title": "Soundtrax. Music to Crash to."}
 citations: {"chicago": "Paul Wardle, “<em>The Ugly</em>,” <em>Cinefantastique</em> 30, no. 1 (May 1998): 59.", "mla": "Wardle, Paul. “<em>The Ugly</em>.” <em>Cinefantastique</em>, vol. 30, no. 1, May 1998, p. 59.", "apa": "Wardle, P. (1998, May). The Ugly. <em>Cinefantastique</em>, <em>30</em>(1), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

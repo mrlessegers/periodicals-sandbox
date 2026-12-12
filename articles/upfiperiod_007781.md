@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Double take."
-title_html: "Video - Double take."
+title: "Video. Double take."
+title_html: "Video. Double take."
 permalink: "/articles/upfiperiod_007781.html"
 objectid: "upfiperiod_007781"
 article_identifier: "UPFI-TCC-PER-00117.097"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 97
 issue_total: 129
-nearby: [{"id": "upfiperiod_007778", "title": "Video - Below utopia.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007779", "title": "Video - Bullet.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007780", "title": "Video - Contagious.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007781", "title": "Video - Double take.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007782", "title": "Video - Firehouse.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007783", "title": "Video - Joyride.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007784", "title": "Video - The killing grounds.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007780", "title": "Video - Contagious."}
-next: {"id": "upfiperiod_007782", "title": "Video - Firehouse."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Double take,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Double take.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video - Double take. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
+nearby: [{"id": "upfiperiod_007778", "title": "Video. Below utopia.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007779", "title": "Video. Bullet.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007780", "title": "Video. Contagious.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007781", "title": "Video. Double take.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007782", "title": "Video. Firehouse.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007783", "title": "Video. Joyride.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007784", "title": "Video. The killing grounds.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007780", "title": "Video. Contagious."}
+next: {"id": "upfiperiod_007782", "title": "Video. Firehouse."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Double take,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Double take.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Feb). Video. Double take. <em>Sight and Sound</em>, <em>8</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

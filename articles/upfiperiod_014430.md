@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Hardware reviews - The great line double shoot-out."
-title_html: "Hardware reviews - The great line double shoot-out."
+title: "Hardware reviews. The great line double shoot-out."
+title_html: "Hardware reviews. The great line double shoot-out."
 permalink: "/articles/upfiperiod_014430.html"
 objectid: "upfiperiod_014430"
 article_identifier: "UPFI-TCC-PER-00171.026"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 26
 issue_total: 51
-nearby: [{"id": "upfiperiod_014427", "title": "Hardware reviews - The Pulsa Prodigy 200XL projector.", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014428", "title": "Hardware reviews - Shure HTS home theater system.", "pages": "pp. 92-98 (7 p)", "here": false}, {"id": "upfiperiod_014429", "title": "Hardware reviews - The Lexicon CP-3 surround sound processor.", "pages": "pp. 98-105 (8 p)", "here": false}, {"id": "upfiperiod_014430", "title": "Hardware reviews - The great line double shoot-out.", "pages": "pp. 105-110 (6 p)", "here": true}, {"id": "upfiperiod_014431", "title": "Hardware reviews - Line doubler comparison setup.", "pages": "pp. 111-114 (4 p)", "here": false}, {"id": "upfiperiod_014432", "title": "Hardware reviews - The technical side of line doublers.", "pages": "pp. 114-116 (3 p)", "here": false}, {"id": "upfiperiod_014433", "title": "Software reviews - It's a mad, mad, mad, mad work: the first epic screen comedy.", "pages": "pp. 117-122 (6 p)", "here": false}]
-prev: {"id": "upfiperiod_014429", "title": "Hardware reviews - The Lexicon CP-3 surround sound processor."}
-next: {"id": "upfiperiod_014431", "title": "Hardware reviews - Line doubler comparison setup."}
-citations: {"chicago": "Russell McMurtray, “Hardware reviews - The great line double shoot-out,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 105–110.", "mla": "McMurtray, Russell. “Hardware reviews - The great line double shoot-out.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 105–110.", "apa": "McMurtray, R. (1991/1992, Winter). Hardware reviews - The great line double shoot-out. <em>The Perfect Vision</em>, <em>3</em>(12), 105–110."}
+nearby: [{"id": "upfiperiod_014427", "title": "Hardware reviews. The Pulsa Prodigy 200XL projector.", "pages": "pp. 89-92 (4 p)", "here": false}, {"id": "upfiperiod_014428", "title": "Hardware reviews. Shure HTS home theater system.", "pages": "pp. 92-98 (7 p)", "here": false}, {"id": "upfiperiod_014429", "title": "Hardware reviews. The Lexicon CP-3 surround sound processor.", "pages": "pp. 98-105 (8 p)", "here": false}, {"id": "upfiperiod_014430", "title": "Hardware reviews. The great line double shoot-out.", "pages": "pp. 105-110 (6 p)", "here": true}, {"id": "upfiperiod_014431", "title": "Hardware reviews. Line doubler comparison setup.", "pages": "pp. 111-114 (4 p)", "here": false}, {"id": "upfiperiod_014432", "title": "Hardware reviews. The technical side of line doublers.", "pages": "pp. 114-116 (3 p)", "here": false}, {"id": "upfiperiod_014433", "title": "Software reviews. It's a mad, mad, mad, mad work: the first epic screen comedy.", "pages": "pp. 117-122 (6 p)", "here": false}]
+prev: {"id": "upfiperiod_014429", "title": "Hardware reviews. The Lexicon CP-3 surround sound processor."}
+next: {"id": "upfiperiod_014431", "title": "Hardware reviews. Line doubler comparison setup."}
+citations: {"chicago": "Russell McMurtray, “Hardware reviews. The great line double shoot-out,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 105–110.", "mla": "McMurtray, Russell. “Hardware reviews. The great line double shoot-out.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 105–110.", "apa": "McMurtray, R. (1991/1992, Winter). Hardware reviews. The great line double shoot-out. <em>The Perfect Vision</em>, <em>3</em>(12), 105–110."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

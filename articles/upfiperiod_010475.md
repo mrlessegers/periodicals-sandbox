@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Critic's choice - Eight film critics rate recent and upcoming releases."
-title_html: "Critic's choice - Eight film critics rate recent and upcoming releases. "
+title: "Critic's choice. Eight film critics rate recent and upcoming releases."
+title_html: "Critic's choice. Eight film critics rate recent and upcoming releases."
 permalink: "/articles/upfiperiod_010475.html"
 objectid: "upfiperiod_010475"
 article_identifier: "UPFI-TCC-PER-00155.019"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 19
 issue_total: 71
-nearby: [{"id": "upfiperiod_010472", "title": "Opening shots - Restoration row - Feature archive: matchmaking Mamma.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010473", "title": "Reader's poll - The last world.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_010474", "title": "20 best films of 2013.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_010475", "title": "Critic's choice - Eight film critics rate recent and upcoming releases. ", "pages": "p. 13 (1 p)", "here": true}, {"id": "upfiperiod_010476", "title": "Olaf's world - The path of most resistance: thriller specialist Yves Boisset has a knack for pointing out awkward political truths. ", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_010477", "title": "Encore - Labyrinths: reality is up for grabs in Raul Ruiz's life is a dream and the blind owl.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_010478", "title": "Sound - Cosmic trio: Michael Snow goes live.", "pages": "p. 18 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010472", "title": "Opening shots. Restoration row - Feature archive: matchmaking Mamma.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010473", "title": "Reader's poll - The last world.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_010474", "title": "20 best films of 2013.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_010475", "title": "Critic's choice. Eight film critics rate recent and upcoming releases.", "pages": "p. 13 (1 p)", "here": true}, {"id": "upfiperiod_010476", "title": "Olaf's world. The path of most resistance: thriller specialist Yves Boisset has a knack for pointing out awkward political truths.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_010477", "title": "Encore. Labyrinths: reality is up for grabs in Raul Ruiz's life is a dream and the blind owl.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_010478", "title": "Sound. Cosmic trio: Michael Snow goes live.", "pages": "p. 18 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010474", "title": "20 best films of 2013."}
-next: {"id": "upfiperiod_010476", "title": "Olaf's world - The path of most resistance: thriller specialist Yves Boisset has a knack for pointing out awkward political truths. "}
-citations: {"chicago": "“Critic's choice - Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 13.", "mla": "“Critic's choice - Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 13.", "apa": "(2014, Mar-Apr). Critic's choice - Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>50</em>(3), 13."}
+next: {"id": "upfiperiod_010476", "title": "Olaf's world. The path of most resistance: thriller specialist Yves Boisset has a knack for pointing out awkward political truths."}
+citations: {"chicago": "“Critic's choice. Eight film critics rate recent and upcoming releases,” <em>Film Comment</em> 50, no. 3 (Mar-Apr 2014): 13.", "mla": "“Critic's choice. Eight film critics rate recent and upcoming releases.” <em>Film Comment</em>, vol. 50, no. 3, Mar-Apr 2014, p. 13.", "apa": "(2014, Mar-Apr). Critic's choice. Eight film critics rate recent and upcoming releases. <em>Film Comment</em>, <em>50</em>(3), 13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Caught in the Act."
-title_html: "Video - <em>Caught in the Act</em>."
+title: "Video. Caught in the Act."
+title_html: "Video. <em>Caught in the Act</em>."
 permalink: "/articles/upfiperiod_004155.html"
 objectid: "upfiperiod_004155"
 article_identifier: "UPFI-TCC-PER-00085.053"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 53
 issue_total: 104
-nearby: [{"id": "upfiperiod_004152", "title": "Video - <em>Passenger 57</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004153", "title": "Video - <em>The Vanishing</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004154", "title": "Video - <em>A Case For Murder</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004155", "title": "Video - <em>Caught in the Act</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004156", "title": "Video - <em>Day of Atonement</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004157", "title": "Video - <em>Illegal Entry</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004158", "title": "Video - <em>The Last Mafia Marriage</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004154", "title": "Video - <em>A Case For Murder</em>."}
-next: {"id": "upfiperiod_004156", "title": "Video - <em>Day of Atonement</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Caught in the Act</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Caught in the Act</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 68.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video - Caught in the Act. <em>Sight and Sound</em>, <em>4</em>(2), 68."}
+nearby: [{"id": "upfiperiod_004152", "title": "Video. <em>Passenger 57</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004153", "title": "Video. <em>The Vanishing</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004154", "title": "Video. <em>A Case For Murder</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004155", "title": "Video. <em>Caught in the Act</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_004156", "title": "Video. <em>Day of Atonement</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004157", "title": "Video. <em>Illegal Entry</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004158", "title": "Video. <em>The Last Mafia Marriage</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004154", "title": "Video. <em>A Case For Murder</em>."}
+next: {"id": "upfiperiod_004156", "title": "Video. <em>Day of Atonement</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Caught in the Act</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 68.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Caught in the Act</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 68.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video. Caught in the Act. <em>Sight and Sound</em>, <em>4</em>(2), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

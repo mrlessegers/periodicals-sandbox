@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "If... - Teen machines."
-title_html: "If... - Teen machines."
+title: "If.... Teen machines."
+title_html: "If.... Teen machines."
 permalink: "/articles/upfiperiod_003447.html"
 objectid: "upfiperiod_003447"
 article_identifier: "UPFI-TCC-PER-00079.151"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 151
 issue_total: 151
-nearby: [{"id": "upfiperiod_003444", "title": "Video - <em>Rene la canne</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003445", "title": "Video - <em>Terror by Night</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003446", "title": "Video - <em>Laurel & Hardy Shorts; Twice Two/Unaccustomed As We Are/Berth Marks (Tape 1); One Good Turn/County Hispital/Blotto (Tape 2)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003447", "title": "If... - Teen machines.", "pages": "p. 72 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_003446", "title": "Video - <em>Laurel & Hardy Shorts; Twice Two/Unaccustomed As We Are/Berth Marks (Tape 1); One Good Turn/County Hispital/Blotto (Tape 2)</em>."}
+nearby: [{"id": "upfiperiod_003444", "title": "Video. <em>Rene la canne</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003445", "title": "Video. <em>Terror by Night</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003446", "title": "Video. <em>Laurel & Hardy Shorts; Twice Two/Unaccustomed As We Are/Berth Marks (Tape 1); One Good Turn/County Hispital/Blotto (Tape 2)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_003447", "title": "If.... Teen machines.", "pages": "p. 72 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_003446", "title": "Video. <em>Laurel & Hardy Shorts; Twice Two/Unaccustomed As We Are/Berth Marks (Tape 1); One Good Turn/County Hispital/Blotto (Tape 2)</em>."}
 next: null
-citations: {"chicago": "Benjamin Woolley, “If... - Teen machines,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 72.", "mla": "Woolley, Benjamin. “If... - Teen machines.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 72.", "apa": "Woolley, B. (1992, Oct). If... - Teen machines. <em>Sight and Sound</em>, <em>2</em>(6), 72."}
+citations: {"chicago": "Benjamin Woolley, “If.... Teen machines,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 72.", "mla": "Woolley, Benjamin. “If.... Teen machines.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 72.", "apa": "Woolley, B. (1992, Oct). If.... Teen machines. <em>Sight and Sound</em>, <em>2</em>(6), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

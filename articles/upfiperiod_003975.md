@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Warning."
-title_html: "Video - <em>The Warning</em>."
+title: "Video. The Warning."
+title_html: "Video. <em>The Warning</em>."
 permalink: "/articles/upfiperiod_003975.html"
 objectid: "upfiperiod_003975"
 article_identifier: "UPFI-TCC-PER-00083.141"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 141
 issue_total: 143
-nearby: [{"id": "upfiperiod_003972", "title": "Video - <em>Night of the Deamon</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003973", "title": "Video - <em>Prozzie</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003974", "title": "Video - <em>Raffles</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003975", "title": "Video - <em>The Warning</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_003976", "title": "Video - <em>Audrey Hepburn Collection: Breakfast at Tiffany's/Funny Face/Roman Holiday/Sabrina Affair</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003977", "title": "Video - <em>Clint Eastwood Western Collection: The Beguiled/High Plain Drifter/Joe Kidd/Two Mules For Sister Sara</em>.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003974", "title": "Video - <em>Raffles</em>."}
-next: {"id": "upfiperiod_003976", "title": "Video - <em>Audrey Hepburn Collection: Breakfast at Tiffany's/Funny Face/Roman Holiday/Sabrina Affair</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>The Warning</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 63.", "mla": "Dean, Peter. “Video - <em>The Warning</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 63.", "apa": "Dean, P. (1993, Dec). Video - The Warning. <em>Sight and Sound</em>, <em>3</em>(12), 63."}
+nearby: [{"id": "upfiperiod_003972", "title": "Video. <em>Night of the Deamon</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003973", "title": "Video. <em>Prozzie</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003974", "title": "Video. <em>Raffles</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003975", "title": "Video. <em>The Warning</em>.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_003976", "title": "Video. <em>Audrey Hepburn Collection: Breakfast at Tiffany's/Funny Face/Roman Holiday/Sabrina Affair</em>.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_003977", "title": "Video. <em>Clint Eastwood Western Collection: The Beguiled/High Plain Drifter/Joe Kidd/Two Mules For Sister Sara</em>.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003974", "title": "Video. <em>Raffles</em>."}
+next: {"id": "upfiperiod_003976", "title": "Video. <em>Audrey Hepburn Collection: Breakfast at Tiffany's/Funny Face/Roman Holiday/Sabrina Affair</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>The Warning</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 63.", "mla": "Dean, Peter. “Video. <em>The Warning</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 63.", "apa": "Dean, P. (1993, Dec). Video. The Warning. <em>Sight and Sound</em>, <em>3</em>(12), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

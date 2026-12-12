@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Moral panic: the sequel."
-title_html: "Editorial - Moral panic: the sequel."
+title: "Editorial. Moral panic: the sequel."
+title_html: "Editorial. Moral panic: the sequel."
 permalink: "/articles/upfiperiod_003676.html"
 objectid: "upfiperiod_003676"
 article_identifier: "UPFI-TCC-PER-00082.001"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 1
 issue_total: 158
-nearby: [{"id": "upfiperiod_003676", "title": "Editorial - Moral panic: the sequel.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003677", "title": "Accidental Auteur.", "pages": "pp. 4-8 (5 p)", "here": false}, {"id": "upfiperiod_003678", "title": "Juke Box and Johnny Boy.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003679", "title": "Fellini and Popular Culture.", "pages": "pp. 12-14 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_003676", "title": "Editorial. Moral panic: the sequel.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003677", "title": "Accidental Auteur.", "pages": "pp. 4-8 (5 p)", "here": false}, {"id": "upfiperiod_003678", "title": "Juke Box and Johnny Boy.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_003679", "title": "Fellini and Popular Culture.", "pages": "pp. 12-14 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_003677", "title": "Accidental Auteur."}
-citations: {"chicago": "Philip Dodd, “Editorial - Moral panic: the sequel,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 3.", "mla": "Dodd, Philip. “Editorial - Moral panic: the sequel.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 3.", "apa": "Dodd, P. (1993, Apr). Editorial - Moral panic: the sequel. <em>Sight and Sound</em>, <em>3</em>(4), 3."}
+citations: {"chicago": "Philip Dodd, “Editorial. Moral panic: the sequel,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 3.", "mla": "Dodd, Philip. “Editorial. Moral panic: the sequel.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 3.", "apa": "Dodd, P. (1993, Apr). Editorial. Moral panic: the sequel. <em>Sight and Sound</em>, <em>3</em>(4), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

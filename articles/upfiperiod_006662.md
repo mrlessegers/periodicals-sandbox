@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - William Shakespeare's Romeo + Juliet."
-title_html: "Reviews - <em>William Shakespeare's Romeo + Juliet</em>."
+title: "Reviews. William Shakespeare's Romeo + Juliet."
+title_html: "Reviews. <em>William Shakespeare's Romeo + Juliet</em>."
 permalink: "/articles/upfiperiod_006662.html"
 objectid: "upfiperiod_006662"
 article_identifier: "UPFI-TCC-PER-00107.034"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 34
 issue_total: 97
-nearby: [{"id": "upfiperiod_006659", "title": "Reviews - <em>Total Eclipse</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006660", "title": "Reviews - <em>Trojan Eddie</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_006661", "title": "Reviews - <em>Twin Town</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006662", "title": "Reviews - <em>William Shakespeare's Romeo + Juliet</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_006663", "title": "Video - <em>Anne Frank Remembered</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006664", "title": "Video - <em>High Noon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006665", "title": "Video - <em>The Postman Always Rings Twice</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006661", "title": "Reviews - <em>Twin Town</em>."}
-next: {"id": "upfiperiod_006663", "title": "Video - <em>Anne Frank Remembered</em>."}
-citations: {"chicago": "Peter Matthews, “Reviews - <em>William Shakespeare's Romeo + Juliet</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 54–55.", "mla": "Matthews, Peter. “Reviews - <em>William Shakespeare's Romeo + Juliet</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, pp. 54–55.", "apa": "Matthews, P. (1997, Apr). Reviews - William Shakespeare's Romeo + Juliet. <em>Sight and Sound</em>, <em>7</em>(4), 54–55."}
+nearby: [{"id": "upfiperiod_006659", "title": "Reviews. <em>Total Eclipse</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_006660", "title": "Reviews. <em>Trojan Eddie</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_006661", "title": "Reviews. <em>Twin Town</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_006662", "title": "Reviews. <em>William Shakespeare's Romeo + Juliet</em>.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_006663", "title": "Video. <em>Anne Frank Remembered</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006664", "title": "Video. <em>High Noon</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_006665", "title": "Video. <em>The Postman Always Rings Twice</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006661", "title": "Reviews. <em>Twin Town</em>."}
+next: {"id": "upfiperiod_006663", "title": "Video. <em>Anne Frank Remembered</em>."}
+citations: {"chicago": "Peter Matthews, “Reviews. <em>William Shakespeare's Romeo + Juliet</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 54–55.", "mla": "Matthews, Peter. “Reviews. <em>William Shakespeare's Romeo + Juliet</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, pp. 54–55.", "apa": "Matthews, P. (1997, Apr). Reviews. William Shakespeare's Romeo + Juliet. <em>Sight and Sound</em>, <em>7</em>(4), 54–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

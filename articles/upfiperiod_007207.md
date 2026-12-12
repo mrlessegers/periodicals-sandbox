@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - My best friend's wedding."
-title_html: "Reviews - My best friend's wedding."
+title: "Reviews. My best friend's wedding."
+title_html: "Reviews. My best friend's wedding."
 permalink: "/articles/upfiperiod_007207.html"
 objectid: "upfiperiod_007207"
 article_identifier: "UPFI-TCC-PER-00112.029"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 29
 issue_total: 90
-nearby: [{"id": "upfiperiod_007204", "title": "Reviews - Lost highway.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007205", "title": "Reviews - Love! valour! compassion!", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_007206", "title": "Reviews - Mrs. Brown.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_007207", "title": "Reviews - My best friend's wedding.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_007208", "title": "Reviews - Night falls on Manhattan.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_007209", "title": "Reviews - 187.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007210", "title": "Reviews - Photographing fairies.", "pages": "pp. 53-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007206", "title": "Reviews - Mrs. Brown."}
-next: {"id": "upfiperiod_007208", "title": "Reviews - Night falls on Manhattan."}
-citations: {"chicago": "Darren Arnold, “Reviews - My best friend's wedding,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 50–51.", "mla": "Arnold, Darren. “Reviews - My best friend's wedding.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 50–51.", "apa": "Arnold, D. (1997, Sept). Reviews - My best friend's wedding. <em>Sight and Sound</em>, <em>7</em>(9), 50–51."}
+nearby: [{"id": "upfiperiod_007204", "title": "Reviews. Lost highway.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_007205", "title": "Reviews. Love! valour! compassion!", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_007206", "title": "Reviews. Mrs. Brown.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_007207", "title": "Reviews. My best friend's wedding.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_007208", "title": "Reviews. Night falls on Manhattan.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_007209", "title": "Reviews. 187.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007210", "title": "Reviews. Photographing fairies.", "pages": "pp. 53-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007206", "title": "Reviews. Mrs. Brown."}
+next: {"id": "upfiperiod_007208", "title": "Reviews. Night falls on Manhattan."}
+citations: {"chicago": "Darren Arnold, “Reviews. My best friend's wedding,” <em>Sight and Sound</em> 7, no. 9 (Sept 1997): 50–51.", "mla": "Arnold, Darren. “Reviews. My best friend's wedding.” <em>Sight and Sound</em>, vol. 7, no. 9, Sept 1997, pp. 50–51.", "apa": "Arnold, D. (1997, Sept). Reviews. My best friend's wedding. <em>Sight and Sound</em>, <em>7</em>(9), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

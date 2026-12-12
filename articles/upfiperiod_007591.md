@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The deal - Licensed to sell"
-title_html: "The deal - Licensed to sell"
+title: "The deal. Licensed to sell"
+title_html: "The deal. Licensed to sell"
 permalink: "/articles/upfiperiod_007591.html"
 objectid: "upfiperiod_007591"
 article_identifier: "UPFI-TCC-PER-00116.004"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 4
 issue_total: 96
-nearby: [{"id": "upfiperiod_007588", "title": "Editorial - A tale of two citadels.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007589", "title": "The deal - The general line.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007590", "title": "The deal - 4-3 = ?.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007591", "title": "The deal - Licensed to sell", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_007592", "title": "The deal - Gone with the windy.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007593", "title": "The deal - Journey to the end of the nightwatch.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007594", "title": "The deal - Starship stormtroopers.", "pages": "p. 5 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007590", "title": "The deal - 4-3 = ?."}
-next: {"id": "upfiperiod_007592", "title": "The deal - Gone with the windy."}
-citations: {"chicago": "“The deal - Licensed to sell,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 4.", "mla": "“The deal - Licensed to sell.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 4.", "apa": "(1998, Jan). The deal - Licensed to sell. <em>Sight and Sound</em>, <em>8</em>(1), 4."}
+nearby: [{"id": "upfiperiod_007588", "title": "Editorial. A tale of two citadels.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_007589", "title": "The deal. The general line.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007590", "title": "The deal. 4-3 = ?.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_007591", "title": "The deal. Licensed to sell", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_007592", "title": "The deal. Gone with the windy.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007593", "title": "The deal. Journey to the end of the nightwatch.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_007594", "title": "The deal. Starship stormtroopers.", "pages": "p. 5 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007590", "title": "The deal. 4-3 = ?."}
+next: {"id": "upfiperiod_007592", "title": "The deal. Gone with the windy."}
+citations: {"chicago": "“The deal. Licensed to sell,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 4.", "mla": "“The deal. Licensed to sell.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 4.", "apa": "(1998, Jan). The deal. Licensed to sell. <em>Sight and Sound</em>, <em>8</em>(1), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

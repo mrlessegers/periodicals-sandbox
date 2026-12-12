@@ -26,8 +26,8 @@ issue_year: "2003"
 link_external: ""
 position: 20
 issue_total: 20
-nearby: [{"id": "upfiperiod_014008", "title": "Nightmare Library - <em>Ring</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014009", "title": "Nightmare Library - <em>The Dwelling</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014010", "title": "Nightmare Library - <em>The Blind Mirror</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014011", "title": "Box Office Gross", "pages": "pp. 70-75 (6 p)", "here": true}]
-prev: {"id": "upfiperiod_014010", "title": "Nightmare Library - <em>The Blind Mirror</em>."}
+nearby: [{"id": "upfiperiod_014008", "title": "Nightmare Library. <em>Ring</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014009", "title": "Nightmare Library. <em>The Dwelling</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014010", "title": "Nightmare Library. <em>The Blind Mirror</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_014011", "title": "Box Office Gross", "pages": "pp. 70-75 (6 p)", "here": true}]
+prev: {"id": "upfiperiod_014010", "title": "Nightmare Library. <em>The Blind Mirror</em>."}
 next: null
 citations: {"chicago": "David Konow, “Box Office Gross,” <em>Fangoria</em> no. 223 (June 2003): 70–75.", "mla": "Konow, David. “Box Office Gross.” <em>Fangoria</em>, no. 223, June 2003, pp. 70–75.", "apa": "Konow, D. (2003, June). Box Office Gross. <em>Fangoria</em>(223), 70–75."}
 location: "Teddy Co Periodical Collection Section"

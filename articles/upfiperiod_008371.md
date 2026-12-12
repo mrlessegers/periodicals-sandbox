@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Missing reels: lost films of American and European cinema."
-title_html: "Books - Missing reels: lost films of American and European cinema."
+title: "Books. Missing reels: lost films of American and European cinema."
+title_html: "Books. Missing reels: lost films of American and European cinema."
 permalink: "/articles/upfiperiod_008371.html"
 objectid: "upfiperiod_008371"
 article_identifier: "UPFI-TCC-PER-00123.027"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 27
 issue_total: 93
-nearby: [{"id": "upfiperiod_008368", "title": "Books - Hollywood gone shopping.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008369", "title": "Books - My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books - Julie Christie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008371", "title": "Books - Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_008372", "title": "Books - New developments in film theory.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008373", "title": "Books - Planet Hong Kong: popular cinema and the art of entertainment.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008374", "title": "Books - Wes Craven's last house on the left: the making of a classic.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008370", "title": "Books - Julie Christie."}
-next: {"id": "upfiperiod_008372", "title": "Books - New developments in film theory."}
-citations: {"chicago": "Charlotte O'Sullivan, “Books - Missing reels: lost films of American and European cinema,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 30.", "mla": "O'Sullivan, Charlotte. “Books - Missing reels: lost films of American and European cinema.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 30.", "apa": "O'Sullivan, C. (2001, Feb). Books - Missing reels: lost films of American and European cinema. <em>Sight and Sound</em>, <em>11</em>(2), 30."}
+nearby: [{"id": "upfiperiod_008368", "title": "Books. Hollywood gone shopping.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008369", "title": "Books. My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books. Julie Christie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008371", "title": "Books. Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_008372", "title": "Books. New developments in film theory.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008373", "title": "Books. Planet Hong Kong: popular cinema and the art of entertainment.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008374", "title": "Books. Wes Craven's last house on the left: the making of a classic.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008370", "title": "Books. Julie Christie."}
+next: {"id": "upfiperiod_008372", "title": "Books. New developments in film theory."}
+citations: {"chicago": "Charlotte O'Sullivan, “Books. Missing reels: lost films of American and European cinema,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 30.", "mla": "O'Sullivan, Charlotte. “Books. Missing reels: lost films of American and European cinema.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 30.", "apa": "O'Sullivan, C. (2001, Feb). Books. Missing reels: lost films of American and European cinema. <em>Sight and Sound</em>, <em>11</em>(2), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

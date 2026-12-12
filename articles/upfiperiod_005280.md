@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Renaissance Man."
-title_html: "Video - Renaissance Man."
+title: "Video. Renaissance Man."
+title_html: "Video. Renaissance Man."
 permalink: "/articles/upfiperiod_005280.html"
 objectid: "upfiperiod_005280"
 article_identifier: "UPFI-TCC-PER-00095.054"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 54
 issue_total: 89
-nearby: [{"id": "upfiperiod_005277", "title": "Video - Look Who's Talking Now.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005278", "title": "Video - Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video - My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005280", "title": "Video - Renaissance Man.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005281", "title": "Video - Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video - Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005283", "title": "Video - Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005279", "title": "Video - My Father, the Hero."}
-next: {"id": "upfiperiod_005281", "title": "Video - Blue Tiger."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Renaissance Man,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Renaissance Man.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Renaissance Man. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
+nearby: [{"id": "upfiperiod_005277", "title": "Video. Look Who's Talking Now.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005278", "title": "Video. Maverick.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005279", "title": "Video. My Father, the Hero.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005280", "title": "Video. Renaissance Man.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005281", "title": "Video. Blue Tiger.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005282", "title": "Video. Codename: Assassin.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005283", "title": "Video. Harmful Intent.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005279", "title": "Video. My Father, the Hero."}
+next: {"id": "upfiperiod_005281", "title": "Video. Blue Tiger."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Renaissance Man,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Renaissance Man.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Renaissance Man. <em>Sight and Sound</em>, <em>5</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 62
 issue_total: 104
-nearby: [{"id": "upfiperiod_004161", "title": "Video - <em>Rage: King of Fire II</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004162", "title": "Video - <em>Remote Control</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004163", "title": "Video - <em>12:01</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_004164", "title": "Nouvelle Prague.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_004165", "title": "Video - <em>With Hostile Intent</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004166", "title": "Video - <em>Being at Home with Claude</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004167", "title": "Video - <em>A Blode in Love (Lasky Jedne Plavolasky)</em>.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004163", "title": "Video - <em>12:01</em>."}
-next: {"id": "upfiperiod_004165", "title": "Video - <em>With Hostile Intent</em>."}
+nearby: [{"id": "upfiperiod_004161", "title": "Video. <em>Rage: King of Fire II</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004162", "title": "Video. <em>Remote Control</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_004163", "title": "Video. <em>12:01</em>.", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_004164", "title": "Nouvelle Prague.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_004165", "title": "Video. <em>With Hostile Intent</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004166", "title": "Video. <em>Being at Home with Claude</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004167", "title": "Video. <em>A Blode in Love (Lasky Jedne Plavolasky)</em>.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004163", "title": "Video. <em>12:01</em>."}
+next: {"id": "upfiperiod_004165", "title": "Video. <em>With Hostile Intent</em>."}
 citations: {"chicago": "Jenny Diski, “Nouvelle Prague,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 69.", "mla": "Diski, Jenny. “Nouvelle Prague.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 69.", "apa": "Diski, J. (1994, Feb). Nouvelle Prague. <em>Sight and Sound</em>, <em>4</em>(2), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The industry - The numbers: my scientology movie."
-title_html: "The industry - The numbers: my scientology movie."
+title: "The industry. The numbers: my scientology movie."
+title_html: "The industry. The numbers: my scientology movie."
 permalink: "/articles/upfiperiod_009039.html"
 objectid: "upfiperiod_009039"
 article_identifier: "UPFI-TCC-PER-00130.011"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 11
 issue_total: 89
-nearby: [{"id": "upfiperiod_009036", "title": "Rushes - Masked and anonymous.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009037", "title": "Rushes - It's all true.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009038", "title": "The industry - Bleed for this.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009039", "title": "The industry - The numbers: my scientology movie.", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_009040", "title": "The natural.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_009041", "title": "Poetry in motion.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_009042", "title": "The man of destiny.", "pages": "pp. 24-30 (7 p)", "here": false}]
-prev: {"id": "upfiperiod_009038", "title": "The industry - Bleed for this."}
+nearby: [{"id": "upfiperiod_009036", "title": "Rushes. Masked and anonymous.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_009037", "title": "Rushes. It's all true.", "pages": "p. 13 (1 p)", "here": false}, {"id": "upfiperiod_009038", "title": "The industry. Bleed for this.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009039", "title": "The industry. The numbers: my scientology movie.", "pages": "p. 15 (1 p)", "here": true}, {"id": "upfiperiod_009040", "title": "The natural.", "pages": "pp. 16-19 (4 p)", "here": false}, {"id": "upfiperiod_009041", "title": "Poetry in motion.", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_009042", "title": "The man of destiny.", "pages": "pp. 24-30 (7 p)", "here": false}]
+prev: {"id": "upfiperiod_009038", "title": "The industry. Bleed for this."}
 next: {"id": "upfiperiod_009040", "title": "The natural."}
-citations: {"chicago": "Charles Gant, “The industry - The numbers: my scientology movie,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 15.", "mla": "Gant, Charles. “The industry - The numbers: my scientology movie.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 15.", "apa": "Gant, C. (2016, Dec). The industry - The numbers: my scientology movie. <em>Sight and Sound</em>, <em>26</em>(12), 15."}
+citations: {"chicago": "Charles Gant, “The industry. The numbers: my scientology movie,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 15.", "mla": "Gant, Charles. “The industry. The numbers: my scientology movie.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 15.", "apa": "Gant, C. (2016, Dec). The industry. The numbers: my scientology movie. <em>Sight and Sound</em>, <em>26</em>(12), 15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

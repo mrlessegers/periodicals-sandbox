@@ -26,7 +26,7 @@ issue_year: "2002"
 link_external: ""
 position: 22
 issue_total: 22
-nearby: [{"id": "upfiperiod_013837", "title": "Nightmare Library - <em>The Golems of Gotham</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013838", "title": "Nightmare Library - <em>The Mummy in Fact, Fiction and Film</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013839", "title": "It's Not a Horror Film! Insomnia Reawakens", "pages": "pp. 69-72 (4 p)", "here": false}, {"id": "upfiperiod_013840", "title": "Elvira's Haunted Hills Busts Out", "pages": "pp. 75-78 (4 p)", "here": true}]
+nearby: [{"id": "upfiperiod_013837", "title": "Nightmare Library. <em>The Golems of Gotham</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013838", "title": "Nightmare Library. <em>The Mummy in Fact, Fiction and Film</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_013839", "title": "It's Not a Horror Film! Insomnia Reawakens", "pages": "pp. 69-72 (4 p)", "here": false}, {"id": "upfiperiod_013840", "title": "Elvira's Haunted Hills Busts Out", "pages": "pp. 75-78 (4 p)", "here": true}]
 prev: {"id": "upfiperiod_013839", "title": "It's Not a Horror Film! Insomnia Reawakens"}
 next: null
 citations: {"chicago": "Jason Paul Collum, “Elvira's Haunted Hills Busts Out,” <em>Fangoria</em> no. 212 (May 2002): 75–78.", "mla": "Collum, Jason Paul. “Elvira's Haunted Hills Busts Out.” <em>Fangoria</em>, no. 212, May 2002, pp. 75–78.", "apa": "Collum, J. P. (2002, May). Elvira's Haunted Hills Busts Out. <em>Fangoria</em>(212), 75–78."}

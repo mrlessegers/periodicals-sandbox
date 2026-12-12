@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - By the light of the silvery moon."
-title_html: "Video - By the light of the silvery moon."
+title: "Video. By the light of the silvery moon."
+title_html: "Video. By the light of the silvery moon."
 permalink: "/articles/upfiperiod_008006.html"
 objectid: "upfiperiod_008006"
 article_identifier: "UPFI-TCC-PER-00119.072"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 72
 issue_total: 97
-nearby: [{"id": "upfiperiod_008003", "title": "Video - Basquiat.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008004", "title": "Video - Black Narcissus.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008005", "title": "Private view - Growing pains.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008006", "title": "Video - By the light of the silvery moon.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008007", "title": "Video - Calamity Jane.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008008", "title": "Video - Camelot.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008009", "title": "Video - Death rides a horse/Da vomo a vomo.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008005", "title": "Private view - Growing pains."}
-next: {"id": "upfiperiod_008007", "title": "Video - Calamity Jane."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - By the light of the silvery moon,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - By the light of the silvery moon.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - By the light of the silvery moon. <em>Sight and Sound</em>, <em>8</em>(4), 61."}
+nearby: [{"id": "upfiperiod_008003", "title": "Video. Basquiat.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008004", "title": "Video. Black Narcissus.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_008005", "title": "Private view. Growing pains.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008006", "title": "Video. By the light of the silvery moon.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_008007", "title": "Video. Calamity Jane.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008008", "title": "Video. Camelot.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_008009", "title": "Video. Death rides a horse/Da vomo a vomo.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008005", "title": "Private view. Growing pains."}
+next: {"id": "upfiperiod_008007", "title": "Video. Calamity Jane."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. By the light of the silvery moon,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 61.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. By the light of the silvery moon.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 61.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. By the light of the silvery moon. <em>Sight and Sound</em>, <em>8</em>(4), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

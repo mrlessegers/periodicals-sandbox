@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - All the right noises."
-title_html: "Reviews - All the right noises."
+title: "Reviews. All the right noises."
+title_html: "Reviews. All the right noises."
 permalink: "/articles/upfiperiod_008712.html"
 objectid: "upfiperiod_008712"
 article_identifier: "UPFI-TCC-PER-00126.072"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 72
 issue_total: 94
-nearby: [{"id": "upfiperiod_008709", "title": "Reviews - Welcome.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008710", "title": "Reviews - Whiteout.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008711", "title": "Close-up - England expects: that Hamilton woman; Alexander Korda's private lies.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008712", "title": "Reviews - All the right noises.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008713", "title": "Reviews - Butterfly kiss.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008714", "title": "Reviews - Delta.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008715", "title": "Reviews - Diaries notes and sketches (aka Walden).", "pages": "p. 85 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008709", "title": "Reviews. Welcome.", "pages": "p. 81 (1 p)", "here": false}, {"id": "upfiperiod_008710", "title": "Reviews. Whiteout.", "pages": "p. 82 (1 p)", "here": false}, {"id": "upfiperiod_008711", "title": "Close-up - England expects: that Hamilton woman; Alexander Korda's private lies.", "pages": "p. 84 (1 p)", "here": false}, {"id": "upfiperiod_008712", "title": "Reviews. All the right noises.", "pages": "p. 85 (1 p)", "here": true}, {"id": "upfiperiod_008713", "title": "Reviews. Butterfly kiss.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008714", "title": "Reviews. Delta.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008715", "title": "Reviews. Diaries notes and sketches (aka Walden).", "pages": "p. 85 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_008711", "title": "Close-up - England expects: that Hamilton woman; Alexander Korda's private lies."}
-next: {"id": "upfiperiod_008713", "title": "Reviews - Butterfly kiss."}
-citations: {"chicago": "Geoffrey Macnab, “Reviews - All the right noises,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 85.", "mla": "Macnab, Geoffrey. “Reviews - All the right noises.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 85.", "apa": "Macnab, G. (2009, Nov). Reviews - All the right noises. <em>Sight and Sound</em>, <em>19</em>(11), 85."}
+next: {"id": "upfiperiod_008713", "title": "Reviews. Butterfly kiss."}
+citations: {"chicago": "Geoffrey Macnab, “Reviews. All the right noises,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 85.", "mla": "Macnab, Geoffrey. “Reviews. All the right noises.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 85.", "apa": "Macnab, G. (2009, Nov). Reviews. All the right noises. <em>Sight and Sound</em>, <em>19</em>(11), 85."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

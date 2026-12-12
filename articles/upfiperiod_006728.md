@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Business - Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged..."
-title_html: "The Business - Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged..."
+title: "The Business. Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged..."
+title_html: "The Business. Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged..."
 permalink: "/articles/upfiperiod_006728.html"
 objectid: "upfiperiod_006728"
 article_identifier: "UPFI-TCC-PER-00108.002"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 2
 issue_total: 133
-nearby: [{"id": "upfiperiod_006727", "title": "Editorial - Neuroses.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006728", "title": "The Business - Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged...", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_006729", "title": "Hong Kong Notes - Hong Kong's greatest hits.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006730", "title": "The Infiltrator.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006731", "title": "Ali's Rumble.", "pages": "pp. 10-12 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_006727", "title": "Editorial - Neuroses."}
-next: {"id": "upfiperiod_006729", "title": "Hong Kong Notes - Hong Kong's greatest hits."}
-citations: {"chicago": "“The Business - Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 4–5.", "mla": "“The Business - Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, pp. 4–5.", "apa": "(1997, May). The Business - Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged. <em>Sight and Sound</em>, <em>7</em>(5), 4–5."}
+nearby: [{"id": "upfiperiod_006727", "title": "Editorial. Neuroses.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_006728", "title": "The Business. Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged...", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_006729", "title": "Hong Kong Notes. Hong Kong's greatest hits.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_006730", "title": "The Infiltrator.", "pages": "pp. 6-9 (4 p)", "here": false}, {"id": "upfiperiod_006731", "title": "Ali's Rumble.", "pages": "pp. 10-12 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_006727", "title": "Editorial. Neuroses."}
+next: {"id": "upfiperiod_006729", "title": "Hong Kong Notes. Hong Kong's greatest hits."}
+citations: {"chicago": "“The Business. Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 4–5.", "mla": "“The Business. Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, pp. 4–5.", "apa": "(1997, May). The Business. Streisand's snub... Sayles' 'Men with Guns'... Willis unplugged. <em>Sight and Sound</em>, <em>7</em>(5), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

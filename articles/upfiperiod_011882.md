@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVDs - The victim."
-title_html: "DVDs - The victim."
+title: "DVDs. The victim."
+title_html: "DVDs. The victim."
 permalink: "/articles/upfiperiod_011882.html"
 objectid: "upfiperiod_011882"
 article_identifier: "UPFI-TCC-PER-00166.028"
@@ -26,10 +26,10 @@ issue_year: "2008"
 link_external: ""
 position: 28
 issue_total: 31
-nearby: [{"id": "upfiperiod_011879", "title": "DVDs - Serenity collector's edition.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_011880", "title": "DVDs - I lunghi capelli della morte.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011881", "title": "DVDs - Sam's song.", "pages": "pp. 72-66* (3 p)", "here": false}, {"id": "upfiperiod_011882", "title": "DVDs - The victim.", "pages": "pp. 66-68 (3 p)", "here": true}, {"id": "upfiperiod_011883", "title": "DVDs - Black narcissus.", "pages": "pp. 68-73* (2 p)", "here": false}, {"id": "upfiperiod_011884", "title": "Audio watchdog - Horror All'italiana.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011885", "title": "Biblio watchdog - Orson Welles remembered.", "pages": "pp. 76-77 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011881", "title": "DVDs - Sam's song."}
-next: {"id": "upfiperiod_011883", "title": "DVDs - Black narcissus."}
-citations: {"chicago": "David Kalat, “DVDs - The victim,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 66–68.", "mla": "Kalat, David. “DVDs - The victim.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 66–68.", "apa": "Kalat, D. (2008, Sept). DVDs - The victim. <em>Video Watchdog</em>, <em>1</em>(143), 66–68."}
+nearby: [{"id": "upfiperiod_011879", "title": "DVDs. Serenity collector's edition.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_011880", "title": "DVDs. I lunghi capelli della morte.", "pages": "pp. 70-72 (3 p)", "here": false}, {"id": "upfiperiod_011881", "title": "DVDs. Sam's song.", "pages": "pp. 72-66* (3 p)", "here": false}, {"id": "upfiperiod_011882", "title": "DVDs. The victim.", "pages": "pp. 66-68 (3 p)", "here": true}, {"id": "upfiperiod_011883", "title": "DVDs. Black narcissus.", "pages": "pp. 68-73* (2 p)", "here": false}, {"id": "upfiperiod_011884", "title": "Audio watchdog. Horror All'italiana.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011885", "title": "Biblio watchdog. Orson Welles remembered.", "pages": "pp. 76-77 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011881", "title": "DVDs. Sam's song."}
+next: {"id": "upfiperiod_011883", "title": "DVDs. Black narcissus."}
+citations: {"chicago": "David Kalat, “DVDs. The victim,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 66–68.", "mla": "Kalat, David. “DVDs. The victim.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 66–68.", "apa": "Kalat, D. (2008, Sept). DVDs. The victim. <em>Video Watchdog</em>, <em>1</em>(143), 66–68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

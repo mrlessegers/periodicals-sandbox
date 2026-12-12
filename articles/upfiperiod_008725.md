@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Neither the Sea Nor the Sand."
-title_html: "Reviews - Neither the Sea Nor the Sand."
+title: "Reviews. Neither the Sea Nor the Sand."
+title_html: "Reviews. Neither the Sea Nor the Sand."
 permalink: "/articles/upfiperiod_008725.html"
 objectid: "upfiperiod_008725"
 article_identifier: "UPFI-TCC-PER-00126.085"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 85
 issue_total: 94
-nearby: [{"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008723", "title": "Nozone - Love among the ruins.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_008724", "title": "Reviews - Model shop.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008725", "title": "Reviews - Neither the Sea Nor the Sand.", "pages": "p. 89 (1 p)", "here": true}, {"id": "upfiperiod_008726", "title": "Reviews - Films by Tiny Richardson: Look back in anger; Mademoiselle; Joseph Andrews.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008727", "title": "Reviews - Films by Jacques Rivette: Jeanne la pucelle I: the battles; Jeanne la pucelle II: the prisons; Secret defense.", "pages": "pp. 89-90 (2 p)", "here": false}, {"id": "upfiperiod_008728", "title": "Reviews - Face to face.", "pages": "p. 91 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008724", "title": "Reviews - Model shop."}
-next: {"id": "upfiperiod_008726", "title": "Reviews - Films by Tiny Richardson: Look back in anger; Mademoiselle; Joseph Andrews."}
-citations: {"chicago": "Michael Atkinson, “Reviews - Neither the Sea Nor the Sand,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 89.", "mla": "Atkinson, Michael. “Reviews - Neither the Sea Nor the Sand.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 89.", "apa": "Atkinson, M. (2009, Nov). Reviews - Neither the Sea Nor the Sand. <em>Sight and Sound</em>, <em>19</em>(11), 89."}
+nearby: [{"id": "upfiperiod_008722", "title": "Rediscovery - Bier buddies: Husbands", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008723", "title": "Nozone. Love among the ruins.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_008724", "title": "Reviews. Model shop.", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_008725", "title": "Reviews. Neither the Sea Nor the Sand.", "pages": "p. 89 (1 p)", "here": true}, {"id": "upfiperiod_008726", "title": "Reviews. Films by Tiny Richardson: Look back in anger; Mademoiselle; Joseph Andrews.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_008727", "title": "Reviews. Films by Jacques Rivette: Jeanne la pucelle I: the battles; Jeanne la pucelle II: the prisons; Secret defense.", "pages": "pp. 89-90 (2 p)", "here": false}, {"id": "upfiperiod_008728", "title": "Reviews. Face to face.", "pages": "p. 91 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008724", "title": "Reviews. Model shop."}
+next: {"id": "upfiperiod_008726", "title": "Reviews. Films by Tiny Richardson: Look back in anger; Mademoiselle; Joseph Andrews."}
+citations: {"chicago": "Michael Atkinson, “Reviews. Neither the Sea Nor the Sand,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 89.", "mla": "Atkinson, Michael. “Reviews. Neither the Sea Nor the Sand.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 89.", "apa": "Atkinson, M. (2009, Nov). Reviews. Neither the Sea Nor the Sand. <em>Sight and Sound</em>, <em>19</em>(11), 89."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

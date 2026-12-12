@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Shooting Robert King."
-title_html: "Reviews - Shooting Robert King."
+title: "Reviews. Shooting Robert King."
+title_html: "Reviews. Shooting Robert King."
 permalink: "/articles/upfiperiod_008704.html"
 objectid: "upfiperiod_008704"
 article_identifier: "UPFI-TCC-PER-00126.064"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 64
 issue_total: 94
-nearby: [{"id": "upfiperiod_008701", "title": "Reviews - Passchendaele.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_008702", "title": "Reviews - Pontypool.", "pages": "p .75 (1 p)", "here": false}, {"id": "upfiperiod_008703", "title": "Reviews - The red baron.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_008704", "title": "Reviews - Shooting Robert King.", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_008705", "title": "Reviews - Sorority Row.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008706", "title": "Reviews - Tales from the golden age.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_008707", "title": "Reviews - Thirst.", "pages": "p. 79 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008703", "title": "Reviews - The red baron."}
-next: {"id": "upfiperiod_008705", "title": "Reviews - Sorority Row."}
-citations: {"chicago": "Sophie Ivan, “Reviews - Shooting Robert King,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 76–77.", "mla": "Ivan, Sophie. “Reviews - Shooting Robert King.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 76–77.", "apa": "Ivan, S. (2009, Nov). Reviews - Shooting Robert King. <em>Sight and Sound</em>, <em>19</em>(11), 76–77."}
+nearby: [{"id": "upfiperiod_008701", "title": "Reviews. Passchendaele.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_008702", "title": "Reviews. Pontypool.", "pages": "p .75 (1 p)", "here": false}, {"id": "upfiperiod_008703", "title": "Reviews. The red baron.", "pages": "pp. 75-76 (2 p)", "here": false}, {"id": "upfiperiod_008704", "title": "Reviews. Shooting Robert King.", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_008705", "title": "Reviews. Sorority Row.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_008706", "title": "Reviews. Tales from the golden age.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_008707", "title": "Reviews. Thirst.", "pages": "p. 79 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008703", "title": "Reviews. The red baron."}
+next: {"id": "upfiperiod_008705", "title": "Reviews. Sorority Row."}
+citations: {"chicago": "Sophie Ivan, “Reviews. Shooting Robert King,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 76–77.", "mla": "Ivan, Sophie. “Reviews. Shooting Robert King.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, pp. 76–77.", "apa": "Ivan, S. (2009, Nov). Reviews. Shooting Robert King. <em>Sight and Sound</em>, <em>19</em>(11), 76–77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

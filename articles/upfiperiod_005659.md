@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Scarlet Street."
-title_html: "Video - Scarlet Street."
+title: "Video. Scarlet Street."
+title_html: "Video. Scarlet Street."
 permalink: "/articles/upfiperiod_005659.html"
 objectid: "upfiperiod_005659"
 article_identifier: "UPFI-TCC-PER-00098.137"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 137
 issue_total: 147
-nearby: [{"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005657", "title": "Video - Prey.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005658", "title": "Video - Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video - Scarlet Street.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005660", "title": "Video - Success is the Best Revenge.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005661", "title": "Video - Taste the Blood of Dracula.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005662", "title": "Video - That Night in Varnennes (La Nuit de Varennes).", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005658", "title": "Video - Rebel Without a Cause."}
-next: {"id": "upfiperiod_005660", "title": "Video - Success is the Best Revenge."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - Scarlet Street,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - Scarlet Street.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video - Scarlet Street. <em>Sight and Sound</em>, <em>5</em>(8), 63."}
+nearby: [{"id": "upfiperiod_005656", "title": "The Adjuster.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005657", "title": "Video. Prey.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005658", "title": "Video. Rebel Without a Cause.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005659", "title": "Video. Scarlet Street.", "pages": "p. 63 (1 p)", "here": true}, {"id": "upfiperiod_005660", "title": "Video. Success is the Best Revenge.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005661", "title": "Video. Taste the Blood of Dracula.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_005662", "title": "Video. That Night in Varnennes (La Nuit de Varennes).", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005658", "title": "Video. Rebel Without a Cause."}
+next: {"id": "upfiperiod_005660", "title": "Video. Success is the Best Revenge."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. Scarlet Street,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 63.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. Scarlet Street.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 63.", "apa": "Kermode, M. & Macnab, G. (1995, Aug). Video. Scarlet Street. <em>Sight and Sound</em>, <em>5</em>(8), 63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

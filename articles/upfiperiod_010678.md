@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In brief - Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity."
-title_html: "In brief - Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity."
+title: "In brief. Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity."
+title_html: "In brief. Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity."
 permalink: "/articles/upfiperiod_010678.html"
 objectid: "upfiperiod_010678"
 article_identifier: "UPFI-TCC-PER-00157.065"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 65
 issue_total: 67
-nearby: [{"id": "upfiperiod_010675", "title": "Home movies - Small screen - Ghost stories for Christmas (BFI, £36.15) - Old haunts revisted.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_010676", "title": "Readings - Founding father: a man with a mission.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010677", "title": "In brief - Brainquake.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010678", "title": "In brief - Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010679", "title": "In brief - Watching them be: star presence on the screen from Garbo to Balthazar.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010680", "title": "Graphic detail - Hans Hillman.", "pages": "p. 80 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010677", "title": "In brief - Brainquake."}
-next: {"id": "upfiperiod_010679", "title": "In brief - Watching them be: star presence on the screen from Garbo to Balthazar."}
-citations: {"chicago": "Michael Cowan, “In brief - Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 79.", "mla": "Cowan, Michael. “In brief - Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 79.", "apa": "Cowan, M. (2014, July-Aug). In brief - Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity. <em>Film Comment</em>, <em>50</em>(4), 79."}
+nearby: [{"id": "upfiperiod_010675", "title": "Home movies. Small screen - Ghost stories for Christmas (BFI, £36.15) - Old haunts revisted.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_010676", "title": "Readings. Founding father: a man with a mission.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_010677", "title": "In brief. Brainquake.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010678", "title": "In brief. Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_010679", "title": "In brief. Watching them be: star presence on the screen from Garbo to Balthazar.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_010680", "title": "Graphic detail. Hans Hillman.", "pages": "p. 80 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010677", "title": "In brief. Brainquake."}
+next: {"id": "upfiperiod_010679", "title": "In brief. Watching them be: star presence on the screen from Garbo to Balthazar."}
+citations: {"chicago": "Michael Cowan, “In brief. Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 79.", "mla": "Cowan, Michael. “In brief. Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 79.", "apa": "Cowan, M. (2014, July-Aug). In brief. Walter Ruttmann and the cinema of multiplicity: Avant-garde - Advertising - Modernity. <em>Film Comment</em>, <em>50</em>(4), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

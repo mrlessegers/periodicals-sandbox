@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Public Access."
-title_html: "Video - Public Access. "
+title: "Video. Public Access."
+title_html: "Video. Public Access."
 permalink: "/articles/upfiperiod_005266.html"
 objectid: "upfiperiod_005266"
 article_identifier: "UPFI-TCC-PER-00095.040"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 40
 issue_total: 89
-nearby: [{"id": "upfiperiod_005263", "title": "Video - Bad Lieutenant. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005264", "title": "Video - The Return of Jafar. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005265", "title": "Video - London. ", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005266", "title": "Video - Public Access. ", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005267", "title": "Video - Darkness in Tallinn (Tallinn pimeduses). ", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005268", "title": "Video - The Puppetmaster (Hsimeng Rensheng). ", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005269", "title": "Video - Faust. ", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005265", "title": "Video - London. "}
-next: {"id": "upfiperiod_005267", "title": "Video - Darkness in Tallinn (Tallinn pimeduses). "}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Public Access,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - Public Access.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Public Access. <em>Sight and Sound</em>, <em>5</em>(2), 58."}
+nearby: [{"id": "upfiperiod_005263", "title": "Video. Bad Lieutenant.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005264", "title": "Video. The Return of Jafar.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005265", "title": "Video. London.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_005266", "title": "Video. Public Access.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_005267", "title": "Video. Darkness in Tallinn (Tallinn pimeduses).", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005268", "title": "Video. The Puppetmaster (Hsimeng Rensheng).", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005269", "title": "Video. Faust.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005265", "title": "Video. London."}
+next: {"id": "upfiperiod_005267", "title": "Video. Darkness in Tallinn (Tallinn pimeduses)."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Public Access,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. Public Access.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 58.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Public Access. <em>Sight and Sound</em>, <em>5</em>(2), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

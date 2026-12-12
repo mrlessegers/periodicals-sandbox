@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Chaplin's early years - the essanay films."
-title_html: "Software reviews - Chaplin's early years - the essanay films."
+title: "Software reviews. Chaplin's early years - the essanay films."
+title_html: "Software reviews. Chaplin's early years - the essanay films."
 permalink: "/articles/upfiperiod_014452.html"
 objectid: "upfiperiod_014452"
 article_identifier: "UPFI-TCC-PER-00171.048"
@@ -26,10 +26,10 @@ issue_year: "1991/1992"
 link_external: ""
 position: 48
 issue_total: 51
-nearby: [{"id": "upfiperiod_014449", "title": "Software reviews - The shining.", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014450", "title": "Software reviews - Music.", "pages": "pp. 132-133 (2 p)", "here": false}, {"id": "upfiperiod_014451", "title": "Software reviews - The incomparable Jacqueline du Pre.", "pages": "pp. 134-136 (3 p)", "here": false}, {"id": "upfiperiod_014452", "title": "Software reviews - Chaplin's early years - the essanay films.", "pages": "pp. 137-148 (12 p)", "here": true}, {"id": "upfiperiod_014453", "title": "Software reviews - RCA Columbia and its color scheme glory.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014454", "title": "Software reviews - On the cannals of Venice.", "pages": "pp. 152-153 (2 p)", "here": false}, {"id": "upfiperiod_014455", "title": "Software reviews - Hasta la Vista pan-and-scan the terminator revisted.", "pages": "p. 154 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014451", "title": "Software reviews - The incomparable Jacqueline du Pre."}
-next: {"id": "upfiperiod_014453", "title": "Software reviews - RCA Columbia and its color scheme glory."}
-citations: {"chicago": "Alice Artzt, “Software reviews - Chaplin's early years - the essanay films,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 137–148.", "mla": "Artzt, Alice. “Software reviews - Chaplin's early years - the essanay films.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 137–148.", "apa": "Artzt, A. (1991/1992, Winter). Software reviews - Chaplin's early years - the essanay films. <em>The Perfect Vision</em>, <em>3</em>(12), 137–148."}
+nearby: [{"id": "upfiperiod_014449", "title": "Software reviews. The shining.", "pages": "p. 131 (1 p)", "here": false}, {"id": "upfiperiod_014450", "title": "Software reviews. Music.", "pages": "pp. 132-133 (2 p)", "here": false}, {"id": "upfiperiod_014451", "title": "Software reviews. The incomparable Jacqueline du Pre.", "pages": "pp. 134-136 (3 p)", "here": false}, {"id": "upfiperiod_014452", "title": "Software reviews. Chaplin's early years - the essanay films.", "pages": "pp. 137-148 (12 p)", "here": true}, {"id": "upfiperiod_014453", "title": "Software reviews. RCA Columbia and its color scheme glory.", "pages": "pp. 148-150 (3 p)", "here": false}, {"id": "upfiperiod_014454", "title": "Software reviews. On the cannals of Venice.", "pages": "pp. 152-153 (2 p)", "here": false}, {"id": "upfiperiod_014455", "title": "Software reviews. Hasta la Vista pan-and-scan the terminator revisted.", "pages": "p. 154 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014451", "title": "Software reviews. The incomparable Jacqueline du Pre."}
+next: {"id": "upfiperiod_014453", "title": "Software reviews. RCA Columbia and its color scheme glory."}
+citations: {"chicago": "Alice Artzt, “Software reviews. Chaplin's early years - the essanay films,” <em>The Perfect Vision</em> 3, no. 12 (Winter 1991/1992): 137–148.", "mla": "Artzt, Alice. “Software reviews. Chaplin's early years - the essanay films.” <em>The Perfect Vision</em>, vol. 3, no. 12, Winter 1991/1992, pp. 137–148.", "apa": "Artzt, A. (1991/1992, Winter). Software reviews. Chaplin's early years - the essanay films. <em>The Perfect Vision</em>, <em>3</em>(12), 137–148."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

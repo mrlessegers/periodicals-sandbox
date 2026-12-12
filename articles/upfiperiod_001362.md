@@ -26,7 +26,7 @@ issue_year: "1999"
 link_external: ""
 position: 1
 issue_total: 68
-nearby: [{"id": "upfiperiod_001362", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001363", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001364", "title": "Hollywood Gothic - Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001365", "title": "Obituaries - Bob Kane.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001362", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001363", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001364", "title": "Hollywood Gothic. Dark Knight 2000.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001365", "title": "Obituaries. Bob Kane.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001363", "title": "Release Schedule."}
 citations: {"chicago": "Steve Biodrowski, “Editorial,” <em>Cinefantastique</em> 31, no. 1 & 2 (Feb 1999): 3.", "mla": "Biodrowski, Steve. “Editorial.” <em>Cinefantastique</em>, vol. 31, no. 1 & 2, Feb 1999, p. 3.", "apa": "Biodrowski, S. (1999, Feb). Editorial. <em>Cinefantastique</em>, <em>31</em>(1 & 2), 3."}

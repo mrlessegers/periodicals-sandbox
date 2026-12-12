@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Black Diamond Rush."
-title_html: "Reviews - <em>Black Diamond Rush</em>."
+title: "Reviews. Black Diamond Rush."
+title_html: "Reviews. <em>Black Diamond Rush</em>."
 permalink: "/articles/upfiperiod_003859.html"
 objectid: "upfiperiod_003859"
 article_identifier: "UPFI-TCC-PER-00083.025"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 25
 issue_total: 143
-nearby: [{"id": "upfiperiod_003856", "title": "Reviews - <em>Amongst Friends</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003857", "title": "Reviews - <em>Assassin of the Tsar</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003858", "title": "Reviews - <em>Benefit of the Doubt</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003859", "title": "Reviews - <em>Black Diamond Rush</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_003860", "title": "Reviews - <em>CB4</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003861", "title": "Reviews - <em>The Concierge</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_003862", "title": "Reviews - <em>Demolition Man</em>.", "pages": "pp. 44-45 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003858", "title": "Reviews - <em>Benefit of the Doubt</em>."}
-next: {"id": "upfiperiod_003860", "title": "Reviews - <em>CB4</em>."}
-citations: {"chicago": "Peter Dean, “Reviews - <em>Black Diamond Rush</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 42.", "mla": "Dean, Peter. “Reviews - <em>Black Diamond Rush</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 42.", "apa": "Dean, P. (1993, Dec). Reviews - Black Diamond Rush. <em>Sight and Sound</em>, <em>3</em>(12), 42."}
+nearby: [{"id": "upfiperiod_003856", "title": "Reviews. <em>Amongst Friends</em>.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_003857", "title": "Reviews. <em>Assassin of the Tsar</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_003858", "title": "Reviews. <em>Benefit of the Doubt</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003859", "title": "Reviews. <em>Black Diamond Rush</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_003860", "title": "Reviews. <em>CB4</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_003861", "title": "Reviews. <em>The Concierge</em>.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_003862", "title": "Reviews. <em>Demolition Man</em>.", "pages": "pp. 44-45 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003858", "title": "Reviews. <em>Benefit of the Doubt</em>."}
+next: {"id": "upfiperiod_003860", "title": "Reviews. <em>CB4</em>."}
+citations: {"chicago": "Peter Dean, “Reviews. <em>Black Diamond Rush</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 42.", "mla": "Dean, Peter. “Reviews. <em>Black Diamond Rush</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 42.", "apa": "Dean, P. (1993, Dec). Reviews. Black Diamond Rush. <em>Sight and Sound</em>, <em>3</em>(12), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

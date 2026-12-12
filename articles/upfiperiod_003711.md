@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - A Midnight Clear."
-title_html: "Reviews - <em>A Midnight Clear</em>."
+title: "Reviews. A Midnight Clear."
+title_html: "Reviews. <em>A Midnight Clear</em>."
 permalink: "/articles/upfiperiod_003711.html"
 objectid: "upfiperiod_003711"
 article_identifier: "UPFI-TCC-PER-00082.036"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 36
 issue_total: 158
-nearby: [{"id": "upfiperiod_003708", "title": "Reviews - <em>Indochine</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_003709", "title": "Reviews - <em>Leap of Faith</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003710", "title": "Reviews - <em>Mediterraneo</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003711", "title": "Reviews - <em>A Midnight Clear</em>.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_003712", "title": "Reviews - <em>Night of the Living Dead</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003713", "title": "Reviews - <em>One False Move</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003714", "title": "Reviews - <em>Oxen (The Ox)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003710", "title": "Reviews - <em>Mediterraneo</em>."}
-next: {"id": "upfiperiod_003712", "title": "Reviews - <em>Night of the Living Dead</em>."}
-citations: {"chicago": "Farrah Anwar, “Reviews - <em>A Midnight Clear</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 51.", "mla": "Anwar, Farrah. “Reviews - <em>A Midnight Clear</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 51.", "apa": "Anwar, F. (1993, Apr). Reviews - A Midnight Clear. <em>Sight and Sound</em>, <em>3</em>(4), 51."}
+nearby: [{"id": "upfiperiod_003708", "title": "Reviews. <em>Indochine</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_003709", "title": "Reviews. <em>Leap of Faith</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003710", "title": "Reviews. <em>Mediterraneo</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003711", "title": "Reviews. <em>A Midnight Clear</em>.", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_003712", "title": "Reviews. <em>Night of the Living Dead</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003713", "title": "Reviews. <em>One False Move</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003714", "title": "Reviews. <em>Oxen (The Ox)</em>.", "pages": "pp. 53-54 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003710", "title": "Reviews. <em>Mediterraneo</em>."}
+next: {"id": "upfiperiod_003712", "title": "Reviews. <em>Night of the Living Dead</em>."}
+citations: {"chicago": "Farrah Anwar, “Reviews. <em>A Midnight Clear</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 51.", "mla": "Anwar, Farrah. “Reviews. <em>A Midnight Clear</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, p. 51.", "apa": "Anwar, F. (1993, Apr). Reviews. A Midnight Clear. <em>Sight and Sound</em>, <em>3</em>(4), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

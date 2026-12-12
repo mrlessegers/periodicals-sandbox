@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Poetry."
-title_html: "DVD Reviews - Poetry."
+title: "DVD Reviews. Poetry."
+title_html: "DVD Reviews. Poetry."
 permalink: "/articles/upfiperiod_002632.html"
 objectid: "upfiperiod_002632"
 article_identifier: "UPFI-TCC-PER-00067.030"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 30
 issue_total: 50
-nearby: [{"id": "upfiperiod_002629", "title": "Film Reviews - Granito: How to Nail a Dictator.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_002630", "title": "Film Reviews - Mysteries of Lisbon.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002631", "title": "Film Reviews - Tinker Tailor Soldier Spy.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002632", "title": "DVD Reviews - Poetry.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_002633", "title": "DVD Reviews - Cul-de-Sac.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002634", "title": "DVD Reviews - Strike.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_002635", "title": "DVD Reviews - David Holzman's Diary.", "pages": "pp. 64-66 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002631", "title": "Film Reviews - Tinker Tailor Soldier Spy."}
-next: {"id": "upfiperiod_002633", "title": "DVD Reviews - Cul-de-Sac."}
-citations: {"chicago": "Borah Chung, “DVD Reviews - Poetry,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 61–62.", "mla": "Chung, Borah. “DVD Reviews - Poetry.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 61–62.", "apa": "Chung, B. (2011, Winter). DVD Reviews - Poetry. <em>Cineaste</em>, <em>37</em>(1), 61–62."}
+nearby: [{"id": "upfiperiod_002629", "title": "Film Reviews. Granito: How to Nail a Dictator.", "pages": "pp. 55-57 (3 p)", "here": false}, {"id": "upfiperiod_002630", "title": "Film Reviews. Mysteries of Lisbon.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_002631", "title": "Film Reviews. Tinker Tailor Soldier Spy.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002632", "title": "DVD Reviews. Poetry.", "pages": "pp. 61-62 (2 p)", "here": true}, {"id": "upfiperiod_002633", "title": "DVD Reviews. Cul-de-Sac.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002634", "title": "DVD Reviews. Strike.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_002635", "title": "DVD Reviews. David Holzman's Diary.", "pages": "pp. 64-66 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002631", "title": "Film Reviews. Tinker Tailor Soldier Spy."}
+next: {"id": "upfiperiod_002633", "title": "DVD Reviews. Cul-de-Sac."}
+citations: {"chicago": "Borah Chung, “DVD Reviews. Poetry,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 61–62.", "mla": "Chung, Borah. “DVD Reviews. Poetry.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 61–62.", "apa": "Chung, B. (2011, Winter). DVD Reviews. Poetry. <em>Cineaste</em>, <em>37</em>(1), 61–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

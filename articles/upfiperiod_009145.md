@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Ferdinand."
-title_html: "Reviews - Ferdinand."
+title: "Reviews. Ferdinand."
+title_html: "Reviews. Ferdinand."
 permalink: "/articles/upfiperiod_009145.html"
 objectid: "upfiperiod_009145"
 article_identifier: "UPFI-TCC-PER-00131.027"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 27
 issue_total: 72
-nearby: [{"id": "upfiperiod_009142", "title": "Reviews - Darkest hour.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_009143", "title": "Reviews - Downsizing.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_009144", "title": "Reviews - Eric Claption life in 12 bars.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009145", "title": "Reviews - Ferdinand.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_009146", "title": "Reviews - The final year.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009147", "title": "Reviews - Glory.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_009148", "title": "Reviews - The greatest showman.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009144", "title": "Reviews - Eric Claption life in 12 bars."}
-next: {"id": "upfiperiod_009146", "title": "Reviews - The final year."}
-citations: {"chicago": "Andrew Osmond, “Reviews - Ferdinand,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 60.", "mla": "Osmond, Andrew. “Reviews - Ferdinand.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 60.", "apa": "Osmond, A. (2018, Feb). Reviews - Ferdinand. <em>Sight and Sound</em>, <em>28</em>(2), 60."}
+nearby: [{"id": "upfiperiod_009142", "title": "Reviews. Darkest hour.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_009143", "title": "Reviews. Downsizing.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_009144", "title": "Reviews. Eric Claption life in 12 bars.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_009145", "title": "Reviews. Ferdinand.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_009146", "title": "Reviews. The final year.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_009147", "title": "Reviews. Glory.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_009148", "title": "Reviews. The greatest showman.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009144", "title": "Reviews. Eric Claption life in 12 bars."}
+next: {"id": "upfiperiod_009146", "title": "Reviews. The final year."}
+citations: {"chicago": "Andrew Osmond, “Reviews. Ferdinand,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 60.", "mla": "Osmond, Andrew. “Reviews. Ferdinand.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 60.", "apa": "Osmond, A. (2018, Feb). Reviews. Ferdinand. <em>Sight and Sound</em>, <em>28</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -26,8 +26,8 @@ issue_year: "2014"
 link_external: ""
 position: 43
 issue_total: 67
-nearby: [{"id": "upfiperiod_010653", "title": "Short takes - Love is strange.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010654", "title": "Short takes - Magic in the moonlight.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010655", "title": "Short takes - Mood indigo.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010656", "title": "Top 10. ", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010657", "title": "Recommended.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010658", "title": "On demand.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010659", "title": "Top 20 blu-ray.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010655", "title": "Short takes - Mood indigo."}
+nearby: [{"id": "upfiperiod_010653", "title": "Short takes. Love is strange.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010654", "title": "Short takes. Magic in the moonlight.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010655", "title": "Short takes. Mood indigo.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_010656", "title": "Top 10. ", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_010657", "title": "Recommended.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010658", "title": "On demand.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010659", "title": "Top 20 blu-ray.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010655", "title": "Short takes. Mood indigo."}
 next: {"id": "upfiperiod_010657", "title": "Recommended."}
 citations: {"chicago": "“Top 10,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 72.", "mla": "“Top 10.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 72.", "apa": "(2014, July-Aug). Top 10. <em>Film Comment</em>, <em>50</em>(4), 72."}
 location: "Teddy Co Periodical Collection Section"

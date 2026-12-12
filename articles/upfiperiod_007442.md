@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Muder in mind."
-title_html: "Video - Muder in mind."
+title: "Video. Muder in mind."
+title_html: "Video. Muder in mind."
 permalink: "/articles/upfiperiod_007442.html"
 objectid: "upfiperiod_007442"
 article_identifier: "UPFI-TCC-PER-00114.079"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 79
 issue_total: 134
-nearby: [{"id": "upfiperiod_007439", "title": "Video - The addiction.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007440", "title": "Video - Shine.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007441", "title": "Video - The funeral.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007442", "title": "Video - Muder in mind.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_007443", "title": "Video - The wrong man.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007444", "title": "Video - Les parapluies de Cherbourg/the umbrellas of Cherbourg/die regenchirme von Cherbourg.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007445", "title": "Video - A self-made hero/un heros tres discret.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007441", "title": "Video - The funeral."}
-next: {"id": "upfiperiod_007443", "title": "Video - The wrong man."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Muder in mind,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Muder in mind.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - Muder in mind. <em>Sight and Sound</em>, <em>7</em>(11), 58."}
+nearby: [{"id": "upfiperiod_007439", "title": "Video. The addiction.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007440", "title": "Video. Shine.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007441", "title": "Video. The funeral.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007442", "title": "Video. Muder in mind.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_007443", "title": "Video. The wrong man.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007444", "title": "Video. Les parapluies de Cherbourg/the umbrellas of Cherbourg/die regenchirme von Cherbourg.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007445", "title": "Video. A self-made hero/un heros tres discret.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007441", "title": "Video. The funeral."}
+next: {"id": "upfiperiod_007443", "title": "Video. The wrong man."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Muder in mind,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 58.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Muder in mind.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 58.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. Muder in mind. <em>Sight and Sound</em>, <em>7</em>(11), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

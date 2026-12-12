@@ -26,7 +26,7 @@ issue_year: "2003"
 link_external: ""
 position: 1
 issue_total: 23
-nearby: [{"id": "upfiperiod_013948", "title": "Tremors: The Series - You'll Dig This Show", "pages": "pp. 16-19 (4 p)", "here": true}, {"id": "upfiperiod_013949", "title": "Another Heaven: A Different Kind of Hell", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_013950", "title": "The Video Eye of Dr. Cyclops - <em>Dog Soldiers</em> (ARTISAN).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013951", "title": "The Video Eye of Dr. Cyclops - <em>Hellraiser: Hellseeker</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_013948", "title": "Tremors: The Series - You'll Dig This Show", "pages": "pp. 16-19 (4 p)", "here": true}, {"id": "upfiperiod_013949", "title": "Another Heaven: A Different Kind of Hell", "pages": "pp. 20-23 (4 p)", "here": false}, {"id": "upfiperiod_013950", "title": "The Video Eye of Dr. Cyclops. <em>Dog Soldiers</em> (ARTISAN).", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_013951", "title": "The Video Eye of Dr. Cyclops. <em>Hellraiser: Hellseeker</em> (DIMENSION).", "pages": "p. 24 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013949", "title": "Another Heaven: A Different Kind of Hell"}
 citations: {"chicago": "Abbie Bernstein, “Tremors: The Series - You'll Dig This Show,” <em>Fangoria</em> no. 220 (Mar 2003): 16–19.", "mla": "Bernstein, Abbie. “Tremors: The Series - You'll Dig This Show.” <em>Fangoria</em>, no. 220, Mar 2003, pp. 16–19.", "apa": "Bernstein, A. (2003, Mar). Tremors: The Series - You'll Dig This Show. <em>Fangoria</em>(220), 16–19."}

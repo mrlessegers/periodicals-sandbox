@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Science Fiction Audiences: Watching Doctor Who and Star Trek."
-title_html: "Books - Science Fiction Audiences: Watching Doctor Who and Star Trek."
+title: "Books. Science Fiction Audiences: Watching Doctor Who and Star Trek."
+title_html: "Books. Science Fiction Audiences: Watching Doctor Who and Star Trek."
 permalink: "/articles/upfiperiod_005568.html"
 objectid: "upfiperiod_005568"
 article_identifier: "UPFI-TCC-PER-00098.046"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 46
 issue_total: 147
-nearby: [{"id": "upfiperiod_005565", "title": "Books - In Front of the Children: Screen Entertainment and Young Audiences.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005566", "title": "Books - Television, Ethnicity, and Cultural Change.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005567", "title": "Books - White Guys: Studies in Postmodern Domination & Difference.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005568", "title": "Books - Science Fiction Audiences: Watching Doctor Who and Star Trek.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005569", "title": "Books - Barcelon and Metropolitan: Tales of Two Cities.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005570", "title": "Books - Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books - Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005567", "title": "Books - White Guys: Studies in Postmodern Domination & Difference."}
-next: {"id": "upfiperiod_005569", "title": "Books - Barcelon and Metropolitan: Tales of Two Cities."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Science Fiction Audiences: Watching Doctor Who and Star Trek,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 34.", "mla": "Christie, Ian, et al. “Books - Science Fiction Audiences: Watching Doctor Who and Star Trek.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Science Fiction Audiences: Watching Doctor Who and Star Trek. <em>Sight and Sound</em>, <em>5</em>(8), 34."}
+nearby: [{"id": "upfiperiod_005565", "title": "Books. In Front of the Children: Screen Entertainment and Young Audiences.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005566", "title": "Books. Television, Ethnicity, and Cultural Change.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005567", "title": "Books. White Guys: Studies in Postmodern Domination & Difference.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_005568", "title": "Books. Science Fiction Audiences: Watching Doctor Who and Star Trek.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_005569", "title": "Books. Barcelon and Metropolitan: Tales of Two Cities.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005570", "title": "Books. Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books. Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005567", "title": "Books. White Guys: Studies in Postmodern Domination & Difference."}
+next: {"id": "upfiperiod_005569", "title": "Books. Barcelon and Metropolitan: Tales of Two Cities."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Science Fiction Audiences: Watching Doctor Who and Star Trek,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 34.", "mla": "Christie, Ian, et al. “Books. Science Fiction Audiences: Watching Doctor Who and Star Trek.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 34.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Science Fiction Audiences: Watching Doctor Who and Star Trek. <em>Sight and Sound</em>, <em>5</em>(8), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

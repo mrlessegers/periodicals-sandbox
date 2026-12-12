@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Stromboli/Stromboli, terra di dio."
-title_html: "Video - Stromboli/Stromboli, terra di dio."
+title: "Video. Stromboli/Stromboli, terra di dio."
+title_html: "Video. Stromboli/Stromboli, terra di dio."
 permalink: "/articles/upfiperiod_008026.html"
 objectid: "upfiperiod_008026"
 article_identifier: "UPFI-TCC-PER-00119.092"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 92
 issue_total: 97
-nearby: [{"id": "upfiperiod_008023", "title": "Video - Ruthless.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008024", "title": "Video - Space truckers.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008025", "title": "Video - A star is born.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008026", "title": "Video - Stromboli/Stromboli, terra di dio.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008027", "title": "Video - Tea for two.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008028", "title": "Video - To have and have not.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008029", "title": "Video - Turbulence.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008025", "title": "Video - A star is born."}
-next: {"id": "upfiperiod_008027", "title": "Video - Tea for two."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Stromboli/Stromboli, terra di dio,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Stromboli/Stromboli, terra di dio.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video - Stromboli/Stromboli, terra di dio. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
+nearby: [{"id": "upfiperiod_008023", "title": "Video. Ruthless.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008024", "title": "Video. Space truckers.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008025", "title": "Video. A star is born.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008026", "title": "Video. Stromboli/Stromboli, terra di dio.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008027", "title": "Video. Tea for two.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008028", "title": "Video. To have and have not.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008029", "title": "Video. Turbulence.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008025", "title": "Video. A star is born."}
+next: {"id": "upfiperiod_008027", "title": "Video. Tea for two."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Stromboli/Stromboli, terra di dio,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Stromboli/Stromboli, terra di dio.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Apr). Video. Stromboli/Stromboli, terra di dio. <em>Sight and Sound</em>, <em>8</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

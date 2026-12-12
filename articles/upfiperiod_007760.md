@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The woodlanders."
-title_html: "Reviews - The woodlanders."
+title: "Reviews. The woodlanders."
+title_html: "Reviews. The woodlanders."
 permalink: "/articles/upfiperiod_007760.html"
 objectid: "upfiperiod_007760"
 article_identifier: "UPFI-TCC-PER-00117.076"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 76
 issue_total: 129
-nearby: [{"id": "upfiperiod_007757", "title": "Reviews - Traveller.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007758", "title": "Reviews - Up \"n\" under.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007759", "title": "Reviews - The winner.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007760", "title": "Reviews - The woodlanders.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_007761", "title": "Reviews - Written on the wind.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007762", "title": "Video - Tom Tunney checks out of the American dream.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007763", "title": "Video - Geoffrey Macnab admires Wajda's classic trilogy.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007759", "title": "Reviews - The winner."}
-next: {"id": "upfiperiod_007761", "title": "Reviews - Written on the wind."}
-citations: {"chicago": "Peter Kemp, “Reviews - The woodlanders,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 56.", "mla": "Kemp, Peter. “Reviews - The woodlanders.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 56.", "apa": "Kemp, P. (1998, Feb). Reviews - The woodlanders. <em>Sight and Sound</em>, <em>8</em>(2), 56."}
+nearby: [{"id": "upfiperiod_007757", "title": "Reviews. Traveller.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007758", "title": "Reviews. Up \"n\" under.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007759", "title": "Reviews. The winner.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_007760", "title": "Reviews. The woodlanders.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_007761", "title": "Reviews. Written on the wind.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007762", "title": "Video. Tom Tunney checks out of the American dream.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_007763", "title": "Video. Geoffrey Macnab admires Wajda's classic trilogy.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007759", "title": "Reviews. The winner."}
+next: {"id": "upfiperiod_007761", "title": "Reviews. Written on the wind."}
+citations: {"chicago": "Peter Kemp, “Reviews. The woodlanders,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 56.", "mla": "Kemp, Peter. “Reviews. The woodlanders.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, p. 56.", "apa": "Kemp, P. (1998, Feb). Reviews. The woodlanders. <em>Sight and Sound</em>, <em>8</em>(2), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

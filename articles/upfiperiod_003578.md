@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Toys."
-title_html: "Reviews - <em>Toys</em>."
+title: "Reviews. Toys."
+title_html: "Reviews. <em>Toys</em>."
 permalink: "/articles/upfiperiod_003578.html"
 objectid: "upfiperiod_003578"
 article_identifier: "UPFI-TCC-PER-00081.035"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 35
 issue_total: 131
-nearby: [{"id": "upfiperiod_003575", "title": "Reviews - <em>Scent Of A Woman</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_003576", "title": "Reviews - <em>Stay Tuned</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003577", "title": "Reviews - <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003578", "title": "Reviews - <em>Toys</em>.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_003579", "title": "Reviews - <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003580", "title": "Reviews - <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003581", "title": "Reviews - <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003577", "title": "Reviews - <em>Tale of a Vampire</em>."}
-next: {"id": "upfiperiod_003579", "title": "Reviews - <em>Triple Bogey on a Par Five Hole</em>."}
-citations: {"chicago": "Kim Newman, “Reviews - <em>Toys</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 51–52.", "mla": "Newman, Kim. “Reviews - <em>Toys</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 51–52.", "apa": "Newman, K. (1993, Mar). Reviews - Toys. <em>Sight and Sound</em>, <em>3</em>(3), 51–52."}
+nearby: [{"id": "upfiperiod_003575", "title": "Reviews. <em>Scent Of A Woman</em>.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_003576", "title": "Reviews. <em>Stay Tuned</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003577", "title": "Reviews. <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003578", "title": "Reviews. <em>Toys</em>.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_003579", "title": "Reviews. <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_003580", "title": "Reviews. <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003581", "title": "Reviews. <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003577", "title": "Reviews. <em>Tale of a Vampire</em>."}
+next: {"id": "upfiperiod_003579", "title": "Reviews. <em>Triple Bogey on a Par Five Hole</em>."}
+citations: {"chicago": "Kim Newman, “Reviews. <em>Toys</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 51–52.", "mla": "Newman, Kim. “Reviews. <em>Toys</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 51–52.", "apa": "Newman, K. (1993, Mar). Reviews. Toys. <em>Sight and Sound</em>, <em>3</em>(3), 51–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

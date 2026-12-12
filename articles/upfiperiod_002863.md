@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "In the Picture - An Antibes affair."
-title_html: "In the Picture - An Antibes affair."
+title: "In the Picture. An Antibes affair."
+title_html: "In the Picture. An Antibes affair."
 permalink: "/articles/upfiperiod_002863.html"
 objectid: "upfiperiod_002863"
 article_identifier: "UPFI-TCC-PER-00073.002"
@@ -26,10 +26,10 @@ issue_year: "1986"
 link_external: ""
 position: 2
 issue_total: 37
-nearby: [{"id": "upfiperiod_002862", "title": "In the Picture - Russell's Romantics.", "pages": "p. 222 (1 p)", "here": false}, {"id": "upfiperiod_002863", "title": "In the Picture - An Antibes affair.", "pages": "pp. 222-223 (2 p)", "here": true}, {"id": "upfiperiod_002864", "title": "In the Picture -  L.A. graft.", "pages": "pp. 223-224 (2 p)", "here": false}, {"id": "upfiperiod_002865", "title": "In the Picture -  Cinematheque.", "pages": "p. 224 (1 p)", "here": false}, {"id": "upfiperiod_002866", "title": "In the Picture - Polish perspectives.", "pages": "pp. 224-225 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002862", "title": "In the Picture - Russell's Romantics."}
+nearby: [{"id": "upfiperiod_002862", "title": "In the Picture. Russell's Romantics.", "pages": "p. 222 (1 p)", "here": false}, {"id": "upfiperiod_002863", "title": "In the Picture. An Antibes affair.", "pages": "pp. 222-223 (2 p)", "here": true}, {"id": "upfiperiod_002864", "title": "In the Picture -  L.A. graft.", "pages": "pp. 223-224 (2 p)", "here": false}, {"id": "upfiperiod_002865", "title": "In the Picture -  Cinematheque.", "pages": "p. 224 (1 p)", "here": false}, {"id": "upfiperiod_002866", "title": "In the Picture. Polish perspectives.", "pages": "pp. 224-225 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002862", "title": "In the Picture. Russell's Romantics."}
 next: {"id": "upfiperiod_002864", "title": "In the Picture -  L.A. graft."}
-citations: {"chicago": "Quentin Falk, “In the Picture - An Antibes affair,” <em>Sight and Sound</em> 55, no. 4 (Autumn 1986): 222–223.", "mla": "Falk, Quentin. “In the Picture - An Antibes affair.” <em>Sight and Sound</em>, vol. 55, no. 4, Autumn 1986, pp. 222–223.", "apa": "Falk, Q. (1986, Autumn). In the Picture - An Antibes affair. <em>Sight and Sound</em>, <em>55</em>(4), 222–223."}
+citations: {"chicago": "Quentin Falk, “In the Picture. An Antibes affair,” <em>Sight and Sound</em> 55, no. 4 (Autumn 1986): 222–223.", "mla": "Falk, Quentin. “In the Picture. An Antibes affair.” <em>Sight and Sound</em>, vol. 55, no. 4, Autumn 1986, pp. 222–223.", "apa": "Falk, Q. (1986, Autumn). In the Picture. An Antibes affair. <em>Sight and Sound</em>, <em>55</em>(4), 222–223."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

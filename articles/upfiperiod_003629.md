@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Django."
-title_html: "Video - <em>Django</em>."
+title: "Video. Django."
+title_html: "Video. <em>Django</em>."
 permalink: "/articles/upfiperiod_003629.html"
 objectid: "upfiperiod_003629"
 article_identifier: "UPFI-TCC-PER-00081.086"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 86
 issue_total: 131
-nearby: [{"id": "upfiperiod_003626", "title": "Video - <em>Celine and Julie Go Boating (Celine et Julie vont en bateau)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003627", "title": "Video - <em>Delta Force 2: The Colombian Connection</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003628", "title": "Video - <em>Delta Force 3: The Killing Game</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003629", "title": "Video - <em>Django</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_003630", "title": "Video - <em>Doc Hollywood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003631", "title": "Video - <em>Double Impact</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003632", "title": "Video - <em>A Good Marriage (Le Beau Mariage)</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003628", "title": "Video - <em>Delta Force 3: The Killing Game</em>."}
-next: {"id": "upfiperiod_003630", "title": "Video - <em>Doc Hollywood</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Django</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60–61.", "mla": "Dean, Peter. “Video - <em>Django</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 60–61.", "apa": "Dean, P. (1993, Mar). Video - Django. <em>Sight and Sound</em>, <em>3</em>(3), 60–61."}
+nearby: [{"id": "upfiperiod_003626", "title": "Video. <em>Celine and Julie Go Boating (Celine et Julie vont en bateau)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003627", "title": "Video. <em>Delta Force 2: The Colombian Connection</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003628", "title": "Video. <em>Delta Force 3: The Killing Game</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_003629", "title": "Video. <em>Django</em>.", "pages": "pp. 60-61 (2 p)", "here": true}, {"id": "upfiperiod_003630", "title": "Video. <em>Doc Hollywood</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003631", "title": "Video. <em>Double Impact</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003632", "title": "Video. <em>A Good Marriage (Le Beau Mariage)</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003628", "title": "Video. <em>Delta Force 3: The Killing Game</em>."}
+next: {"id": "upfiperiod_003630", "title": "Video. <em>Doc Hollywood</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Django</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 60–61.", "mla": "Dean, Peter. “Video. <em>Django</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 60–61.", "apa": "Dean, P. (1993, Mar). Video. Django. <em>Sight and Sound</em>, <em>3</em>(3), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

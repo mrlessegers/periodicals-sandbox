@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Blood Simple and Raising Arizona."
-title_html: "Books - <em>Blood Simple and Raising Arizona</em>."
+title: "Books. Blood Simple and Raising Arizona."
+title_html: "Books. <em>Blood Simple and Raising Arizona</em>."
 permalink: "/articles/upfiperiod_006545.html"
 objectid: "upfiperiod_006545"
 article_identifier: "UPFI-TCC-PER-00106.062"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 62
 issue_total: 144
-nearby: [{"id": "upfiperiod_006542", "title": "Books - <em>The Making of Evita</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006543", "title": "Books - <em>The Marx Brothers Encyclopedia</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006544", "title": "Books - <em>Sex and Sen & A Bullet in the Head: The Essential Guide to Hong Kong's Mind-Bending Films</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006545", "title": "Books - <em>Blood Simple and Raising Arizona</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006546", "title": "Books - <em>Crash</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006547", "title": "Books - <em>Flirting With Disaster and Spanking the Monkey</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006548", "title": "Books - <em>Hamlet by William Shakespeare</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006544", "title": "Books - <em>Sex and Sen & A Bullet in the Head: The Essential Guide to Hong Kong's Mind-Bending Films</em>."}
-next: {"id": "upfiperiod_006546", "title": "Books - <em>Crash</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Blood Simple and Raising Arizona</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 37.", "mla": "Christie, Ian, et al. “Books - <em>Blood Simple and Raising Arizona</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Blood Simple and Raising Arizona. <em>Sight and Sound</em>, <em>7</em>(2), 37."}
+nearby: [{"id": "upfiperiod_006542", "title": "Books. <em>The Making of Evita</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006543", "title": "Books. <em>The Marx Brothers Encyclopedia</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006544", "title": "Books. <em>Sex and Sen & A Bullet in the Head: The Essential Guide to Hong Kong's Mind-Bending Films</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006545", "title": "Books. <em>Blood Simple and Raising Arizona</em>.", "pages": "p. 37 (1 p)", "here": true}, {"id": "upfiperiod_006546", "title": "Books. <em>Crash</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006547", "title": "Books. <em>Flirting With Disaster and Spanking the Monkey</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006548", "title": "Books. <em>Hamlet by William Shakespeare</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006544", "title": "Books. <em>Sex and Sen & A Bullet in the Head: The Essential Guide to Hong Kong's Mind-Bending Films</em>."}
+next: {"id": "upfiperiod_006546", "title": "Books. <em>Crash</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Blood Simple and Raising Arizona</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 37.", "mla": "Christie, Ian, et al. “Books. <em>Blood Simple and Raising Arizona</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 37.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Blood Simple and Raising Arizona. <em>Sight and Sound</em>, <em>7</em>(2), 37."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

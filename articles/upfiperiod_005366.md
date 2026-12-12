@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Angie."
-title_html: "Video - Angie."
+title: "Video. Angie."
+title_html: "Video. Angie."
 permalink: "/articles/upfiperiod_005366.html"
 objectid: "upfiperiod_005366"
 article_identifier: "UPFI-TCC-PER-00096.050"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 50
 issue_total: 108
-nearby: [{"id": "upfiperiod_005363", "title": "Video - F.T.W.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005364", "title": "Video - The Red Squirrel (La ardilla roja).", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005365", "title": "Video - The Air Up There.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005366", "title": "Video - Angie.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005367", "title": "Video - Baby's Day Out.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005368", "title": "Video - Bad Girls.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005369", "title": "Video - Beverly Hills Cop III.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005365", "title": "Video - The Air Up There."}
-next: {"id": "upfiperiod_005367", "title": "Video - Baby's Day Out."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Angie,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - Angie.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Angie. <em>Sight and Sound</em>, <em>5</em>(3), 60."}
+nearby: [{"id": "upfiperiod_005363", "title": "Video. F.T.W.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005364", "title": "Video. The Red Squirrel (La ardilla roja).", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005365", "title": "Video. The Air Up There.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005366", "title": "Video. Angie.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005367", "title": "Video. Baby's Day Out.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005368", "title": "Video. Bad Girls.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005369", "title": "Video. Beverly Hills Cop III.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005365", "title": "Video. The Air Up There."}
+next: {"id": "upfiperiod_005367", "title": "Video. Baby's Day Out."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Angie,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. Angie.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 60.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Angie. <em>Sight and Sound</em>, <em>5</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

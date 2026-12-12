@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - The five key: Ali screen appearance."
-title_html: "Rushes - The five key: Ali screen appearance."
+title: "Rushes. The five key: Ali screen appearance."
+title_html: "Rushes. The five key: Ali screen appearance."
 permalink: "/articles/upfiperiod_008942.html"
 objectid: "upfiperiod_008942"
 article_identifier: "UPFI-TCC-PER-00129.010"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 10
 issue_total: 95
-nearby: [{"id": "upfiperiod_008939", "title": "Rushes - Listomania: British Apocalypse.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008940", "title": "Rushes - Quote of the Month: Cary Grant.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008941", "title": "Rushes - Just for the record.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008942", "title": "Rushes - The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": true}, {"id": "upfiperiod_008943", "title": "Rushes - Trouble at home.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008944", "title": "Rushes - The geography of light.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_008945", "title": "Rushes - Art imitating life.", "pages": "p. 15 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008941", "title": "Rushes - Just for the record."}
-next: {"id": "upfiperiod_008943", "title": "Rushes - Trouble at home."}
-citations: {"chicago": "Christina Newland, “Rushes - The five key: Ali screen appearance,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 9.", "mla": "Newland, Christina. “Rushes - The five key: Ali screen appearance.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 9.", "apa": "Newland, C. (2016, Aug). Rushes - The five key: Ali screen appearance. <em>Sight and Sound</em>, <em>26</em>(8), 9."}
+nearby: [{"id": "upfiperiod_008939", "title": "Rushes. Listomania: British Apocalypse.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008940", "title": "Rushes. Quote of the Month: Cary Grant.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_008941", "title": "Rushes. Just for the record.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_008942", "title": "Rushes. The five key: Ali screen appearance.", "pages": "p. 9 (1 p)", "here": true}, {"id": "upfiperiod_008943", "title": "Rushes. Trouble at home.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_008944", "title": "Rushes. The geography of light.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_008945", "title": "Rushes. Art imitating life.", "pages": "p. 15 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008941", "title": "Rushes. Just for the record."}
+next: {"id": "upfiperiod_008943", "title": "Rushes. Trouble at home."}
+citations: {"chicago": "Christina Newland, “Rushes. The five key: Ali screen appearance,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 9.", "mla": "Newland, Christina. “Rushes. The five key: Ali screen appearance.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 9.", "apa": "Newland, C. (2016, Aug). Rushes. The five key: Ali screen appearance. <em>Sight and Sound</em>, <em>26</em>(8), 9."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

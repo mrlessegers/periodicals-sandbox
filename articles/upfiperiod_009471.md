@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Sound and Vision - Jon Routson"
-title_html: "Sound and Vision - Jon Routson"
+title: "Sound and Vision. Jon Routson"
+title_html: "Sound and Vision. Jon Routson"
 permalink: "/articles/upfiperiod_009471.html"
 objectid: "upfiperiod_009471"
 article_identifier: "UPFI-TCC-PER-00141.019"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 19
 issue_total: 57
-nearby: [{"id": "upfiperiod_009468", "title": "Olaf's World - Sohrab Shahid Saless. ", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009469", "title": "First Look -  Michael Mann's Collateral: Join Tom Cruise For A Nocturnal White-Knuckle Thrill Ride. ", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009470", "title": "Sound and Vision - Phil Towle.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009471", "title": "Sound and Vision - Jon Routson", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009472", "title": "Movie of the Moment - Fahrenheit 9/11: This means war! ", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_009473", "title": "The Ending Is Up to You. ", "pages": "pp. 21-26 (6 p)", "here": false}, {"id": "upfiperiod_009474", "title": "Our Bodies, Our Selves.", "pages": "pp. 28-29 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_009470", "title": "Sound and Vision - Phil Towle."}
-next: {"id": "upfiperiod_009472", "title": "Movie of the Moment - Fahrenheit 9/11: This means war! "}
-citations: {"chicago": "Rhonda Lieberman, “Sound and Vision - Jon Routson,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 17.", "mla": "Lieberman, Rhonda. “Sound and Vision - Jon Routson.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 17.", "apa": "Lieberman, R. (2004, July-Aug). Sound and Vision - Jon Routson. <em>Film Comment</em>, <em>40</em>(4), 17."}
+nearby: [{"id": "upfiperiod_009468", "title": "Olaf's World. Sohrab Shahid Saless.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_009469", "title": "First Look -  Michael Mann's Collateral: Join Tom Cruise For A Nocturnal White-Knuckle Thrill Ride. ", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_009470", "title": "Sound and Vision. Phil Towle.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009471", "title": "Sound and Vision. Jon Routson", "pages": "p. 17 (1 p)", "here": true}, {"id": "upfiperiod_009472", "title": "Movie of the Moment. Fahrenheit 9/11: This means war!", "pages": "pp. 18-20 (3 p)", "here": false}, {"id": "upfiperiod_009473", "title": "The Ending Is Up to You. ", "pages": "pp. 21-26 (6 p)", "here": false}, {"id": "upfiperiod_009474", "title": "Our Bodies, Our Selves.", "pages": "pp. 28-29 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_009470", "title": "Sound and Vision. Phil Towle."}
+next: {"id": "upfiperiod_009472", "title": "Movie of the Moment. Fahrenheit 9/11: This means war!"}
+citations: {"chicago": "Rhonda Lieberman, “Sound and Vision. Jon Routson,” <em>Film Comment</em> 40, no. 4 (July-Aug 2004): 17.", "mla": "Lieberman, Rhonda. “Sound and Vision. Jon Routson.” <em>Film Comment</em>, vol. 40, no. 4, July-Aug 2004, p. 17.", "apa": "Lieberman, R. (2004, July-Aug). Sound and Vision. Jon Routson. <em>Film Comment</em>, <em>40</em>(4), 17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

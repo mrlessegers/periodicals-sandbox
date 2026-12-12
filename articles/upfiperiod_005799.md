@@ -26,9 +26,9 @@ issue_year: "1995"
 link_external: ""
 position: 19
 issue_total: 94
-nearby: [{"id": "upfiperiod_005796", "title": "The Wild Bunch: The Script.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_005797", "title": "Sexuality and the Heritage.", "pages": "pp. 32-34 (2 p)", "here": false}, {"id": "upfiperiod_005798", "title": "Films for a Spanish Republic", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005799", "title": "Gunfire.", "pages": "pp. 38-41 (4 p)", "here": true}, {"id": "upfiperiod_005800", "title": "Obsession - Eternal yearning.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005801", "title": "Reviews - <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews - <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_005796", "title": "The Wild Bunch: The Script.", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_005797", "title": "Sexuality and the Heritage.", "pages": "pp. 32-34 (2 p)", "here": false}, {"id": "upfiperiod_005798", "title": "Films for a Spanish Republic", "pages": "pp. 36-37 (2 p)", "here": false}, {"id": "upfiperiod_005799", "title": "Gunfire.", "pages": "pp. 38-41 (4 p)", "here": true}, {"id": "upfiperiod_005800", "title": "Obsession. Eternal yearning.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_005801", "title": "Reviews. <em>Canadian Bacon</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_005802", "title": "Reviews. <em>Clockers</em>.", "pages": "p. 45 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_005798", "title": "Films for a Spanish Republic"}
-next: {"id": "upfiperiod_005800", "title": "Obsession - Eternal yearning."}
+next: {"id": "upfiperiod_005800", "title": "Obsession. Eternal yearning."}
 citations: {"chicago": "Jason Jacobs, “Gunfire,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 38–41.", "mla": "Jacobs, Jason. “Gunfire.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, pp. 38–41.", "apa": "Jacobs, J. (1995, Oct). Gunfire. <em>Sight and Sound</em>, <em>5</em>(10), 38–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

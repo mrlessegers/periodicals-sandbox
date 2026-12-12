@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Home Alone 2: Lost in New York."
-title_html: "Video - <em>Home Alone 2: Lost in New York</em>."
+title: "Video. Home Alone 2: Lost in New York."
+title_html: "Video. <em>Home Alone 2: Lost in New York</em>."
 permalink: "/articles/upfiperiod_003928.html"
 objectid: "upfiperiod_003928"
 article_identifier: "UPFI-TCC-PER-00083.094"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 94
 issue_total: 143
-nearby: [{"id": "upfiperiod_003925", "title": "Video - <em>Glengarry Glen Ross</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003926", "title": "Video - <em>The Great Rock 'n' Roll Swindle</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003927", "title": "Video - <em>High Heels (Tacones Lejanos)</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003928", "title": "Video - <em>Home Alone 2: Lost in New York</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003929", "title": "Video - <em>Housesitter</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003930", "title": "Video - <em>Howards End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003931", "title": "Video - <em>Husbands and Wives</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003927", "title": "Video - <em>High Heels (Tacones Lejanos)</em>."}
-next: {"id": "upfiperiod_003929", "title": "Video - <em>Housesitter</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Home Alone 2: Lost in New York</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video - <em>Home Alone 2: Lost in New York</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video - Home Alone 2: Lost in New York. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
+nearby: [{"id": "upfiperiod_003925", "title": "Video. <em>Glengarry Glen Ross</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003926", "title": "Video. <em>The Great Rock 'n' Roll Swindle</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003927", "title": "Video. <em>High Heels (Tacones Lejanos)</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003928", "title": "Video. <em>Home Alone 2: Lost in New York</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_003929", "title": "Video. <em>Housesitter</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003930", "title": "Video. <em>Howards End</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_003931", "title": "Video. <em>Husbands and Wives</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003927", "title": "Video. <em>High Heels (Tacones Lejanos)</em>."}
+next: {"id": "upfiperiod_003929", "title": "Video. <em>Housesitter</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Home Alone 2: Lost in New York</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 61.", "mla": "Dean, Peter. “Video. <em>Home Alone 2: Lost in New York</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 61.", "apa": "Dean, P. (1993, Dec). Video. Home Alone 2: Lost in New York. <em>Sight and Sound</em>, <em>3</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

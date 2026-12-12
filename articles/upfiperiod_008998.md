@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Precious cargo."
-title_html: "Reviews - Precious cargo."
+title: "Reviews. Precious cargo."
+title_html: "Reviews. Precious cargo."
 permalink: "/articles/upfiperiod_008998.html"
 objectid: "upfiperiod_008998"
 article_identifier: "UPFI-TCC-PER-00129.066"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 66
 issue_total: 95
-nearby: [{"id": "upfiperiod_008995", "title": "Reviews - Minuscule valley of the lost ants.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008996", "title": "Reviews - The neon demon.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008997", "title": "Reviews - Now you see me 2.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008998", "title": "Reviews - Precious cargo.", "pages": "p. 88 (1 p)", "here": true}, {"id": "upfiperiod_008999", "title": "Reviews - The purge election year.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009000", "title": "Reviews - The secret life of pets.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_009001", "title": "Reviews - Summertime.", "pages": "pp. 89-90 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008997", "title": "Reviews - Now you see me 2."}
-next: {"id": "upfiperiod_008999", "title": "Reviews - The purge election year."}
-citations: {"chicago": "Nayman Kemp, “Reviews - Precious cargo,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 88.", "mla": "Kemp, Nayman. “Reviews - Precious cargo.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 88.", "apa": "Kemp, N. (2016, Aug). Reviews - Precious cargo. <em>Sight and Sound</em>, <em>26</em>(8), 88."}
+nearby: [{"id": "upfiperiod_008995", "title": "Reviews. Minuscule valley of the lost ants.", "pages": "p. 86 (1 p)", "here": false}, {"id": "upfiperiod_008996", "title": "Reviews. The neon demon.", "pages": "pp. 86-87 (2 p)", "here": false}, {"id": "upfiperiod_008997", "title": "Reviews. Now you see me 2.", "pages": "p. 87 (1 p)", "here": false}, {"id": "upfiperiod_008998", "title": "Reviews. Precious cargo.", "pages": "p. 88 (1 p)", "here": true}, {"id": "upfiperiod_008999", "title": "Reviews. The purge election year.", "pages": "p. 88 (1 p)", "here": false}, {"id": "upfiperiod_009000", "title": "Reviews. The secret life of pets.", "pages": "p. 89 (1 p)", "here": false}, {"id": "upfiperiod_009001", "title": "Reviews. Summertime.", "pages": "pp. 89-90 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008997", "title": "Reviews. Now you see me 2."}
+next: {"id": "upfiperiod_008999", "title": "Reviews. The purge election year."}
+citations: {"chicago": "Nayman Kemp, “Reviews. Precious cargo,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 88.", "mla": "Kemp, Nayman. “Reviews. Precious cargo.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 88.", "apa": "Kemp, N. (2016, Aug). Reviews. Precious cargo. <em>Sight and Sound</em>, <em>26</em>(8), 88."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

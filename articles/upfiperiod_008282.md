@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Loser."
-title_html: "Reviews - Loser."
+title: "Reviews. Loser."
+title_html: "Reviews. Loser."
 permalink: "/articles/upfiperiod_008282.html"
 objectid: "upfiperiod_008282"
 article_identifier: "UPFI-TCC-PER-00122.038"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 38
 issue_total: 99
-nearby: [{"id": "upfiperiod_008279", "title": "Reviews - Human resources.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008280", "title": "Reviews - Into the arms of strangers stories of the kinder transport.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008281", "title": "Reviews - Judy Berlin.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008282", "title": "Reviews - Loser.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_008283", "title": "Reviews - Pourquoi pas moi?", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008284", "title": "Reviews - The road home.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008285", "title": "Reviews - Siam sunset.", "pages": "pp. 54-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008281", "title": "Reviews - Judy Berlin."}
-next: {"id": "upfiperiod_008283", "title": "Reviews - Pourquoi pas moi?"}
-citations: {"chicago": "Mark Olsen, “Reviews - Loser,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 52–53.", "mla": "Olsen, Mark. “Reviews - Loser.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, pp. 52–53.", "apa": "Olsen, M. (2000, Dec). Reviews - Loser. <em>Sight and Sound</em>, <em>10</em>(12), 52–53."}
+nearby: [{"id": "upfiperiod_008279", "title": "Reviews. Human resources.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008280", "title": "Reviews. Into the arms of strangers stories of the kinder transport.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008281", "title": "Reviews. Judy Berlin.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_008282", "title": "Reviews. Loser.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_008283", "title": "Reviews. Pourquoi pas moi?", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008284", "title": "Reviews. The road home.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_008285", "title": "Reviews. Siam sunset.", "pages": "pp. 54-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008281", "title": "Reviews. Judy Berlin."}
+next: {"id": "upfiperiod_008283", "title": "Reviews. Pourquoi pas moi?"}
+citations: {"chicago": "Mark Olsen, “Reviews. Loser,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 52–53.", "mla": "Olsen, Mark. “Reviews. Loser.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, pp. 52–53.", "apa": "Olsen, M. (2000, Dec). Reviews. Loser. <em>Sight and Sound</em>, <em>10</em>(12), 52–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

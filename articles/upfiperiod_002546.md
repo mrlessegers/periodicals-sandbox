@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Dogtooth."
-title_html: "Film Reviews - Dogtooth."
+title: "Film Reviews. Dogtooth."
+title_html: "Film Reviews. Dogtooth."
 permalink: "/articles/upfiperiod_002546.html"
 objectid: "upfiperiod_002546"
 article_identifier: "UPFI-TCC-PER-00065.015"
@@ -26,10 +26,10 @@ issue_year: "2010"
 link_external: ""
 position: 15
 issue_total: 35
-nearby: [{"id": "upfiperiod_002543", "title": "Film Reviews - The Girl on the Train.", "pages": "pp. 43-45 (3 p)", "here": false}, {"id": "upfiperiod_002544", "title": "Film Reviews - The Red Riding Trilogy.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_002545", "title": "Film Reviews - No One Knows About Persian Cats.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_002546", "title": "Film Reviews - Dogtooth.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_002547", "title": "DVD Reviews - Capitalism: A Love Story.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002548", "title": "DVD Reviews - The Human Condition.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002549", "title": "DVD Reviews - Private Century.", "pages": "pp. 56-57 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002545", "title": "Film Reviews - No One Knows About Persian Cats."}
-next: {"id": "upfiperiod_002547", "title": "DVD Reviews - Capitalism: A Love Story."}
-citations: {"chicago": "Dan Georgakas, “Film Reviews - Dogtooth,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 48–49.", "mla": "Georgakas, Dan. “Film Reviews - Dogtooth.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, pp. 48–49.", "apa": "Georgakas, D. (2010, Summer). Film Reviews - Dogtooth. <em>Cineaste</em>, <em>35</em>(3), 48–49."}
+nearby: [{"id": "upfiperiod_002543", "title": "Film Reviews. The Girl on the Train.", "pages": "pp. 43-45 (3 p)", "here": false}, {"id": "upfiperiod_002544", "title": "Film Reviews. The Red Riding Trilogy.", "pages": "pp. 45-47 (3 p)", "here": false}, {"id": "upfiperiod_002545", "title": "Film Reviews. No One Knows About Persian Cats.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_002546", "title": "Film Reviews. Dogtooth.", "pages": "pp. 48-49 (2 p)", "here": true}, {"id": "upfiperiod_002547", "title": "DVD Reviews. Capitalism: A Love Story.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002548", "title": "DVD Reviews. The Human Condition.", "pages": "pp. 53-55 (3 p)", "here": false}, {"id": "upfiperiod_002549", "title": "DVD Reviews. Private Century.", "pages": "pp. 56-57 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002545", "title": "Film Reviews. No One Knows About Persian Cats."}
+next: {"id": "upfiperiod_002547", "title": "DVD Reviews. Capitalism: A Love Story."}
+citations: {"chicago": "Dan Georgakas, “Film Reviews. Dogtooth,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 48–49.", "mla": "Georgakas, Dan. “Film Reviews. Dogtooth.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, pp. 48–49.", "apa": "Georgakas, D. (2010, Summer). Film Reviews. Dogtooth. <em>Cineaste</em>, <em>35</em>(3), 48–49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

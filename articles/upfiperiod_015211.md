@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinemacabre - Blood of the Vampire / The Hellfire Club (DARK SKY FILMS)."
-title_html: "Cinemacabre - <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS)."
+title: "Cinemacabre. Blood of the Vampire / The Hellfire Club (DARK SKY FILMS)."
+title_html: "Cinemacabre. <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS)."
 permalink: "/articles/upfiperiod_015211.html"
 objectid: "upfiperiod_015211"
 article_identifier: "UPFI-TCC-PER-00507.041"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 41
 issue_total: 66
-nearby: [{"id": "upfiperiod_015208", "title": "Cinemacabre - <em>Tromeo and Juliet: 10th Anniversary Edition</em> (TROMA).", "pages": "pp. 87-88 (2 p)", "here": false}, {"id": "upfiperiod_015209", "title": "Cinemacabre - <em>Baby Blood</em> (ANCHOR BAY).", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_015210", "title": "Cinemacabre - <em>Henry: Portrait of a Serial Killer, Part 2 - Mask of Sanity</em> (DARK SKY FILMS).", "pages": "pp. 89-90 (2 p)", "here": false}, {"id": "upfiperiod_015211", "title": "Cinemacabre - <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS).", "pages": "p. 92 (1 p)", "here": true}, {"id": "upfiperiod_015212", "title": "Cinemacabre - <em>The Phantom</em> (ALPHA VIDEO).", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_015213", "title": "Cinemacabre - <em>Blood Bath</em> (SUBVERSIVE CINEMA).", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_015214", "title": "Cinemacabre - <em>The Brainiac</em> (CASANEGRA).", "pages": "p. 95 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_015210", "title": "Cinemacabre - <em>Henry: Portrait of a Serial Killer, Part 2 - Mask of Sanity</em> (DARK SKY FILMS)."}
-next: {"id": "upfiperiod_015212", "title": "Cinemacabre - <em>The Phantom</em> (ALPHA VIDEO)."}
-citations: {"chicago": "Paul Corupe, “Cinemacabre - <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS),” <em>Rue Morgue</em> no. 61 (Halloween 2006): 92.", "mla": "Corupe, Paul. “Cinemacabre - <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS).” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 92.", "apa": "Corupe, P. (2006, Halloween). Cinemacabre - Blood of the Vampire / The Hellfire Club (DARK SKY FILMS). <em>Rue Morgue</em>(61), 92."}
+nearby: [{"id": "upfiperiod_015208", "title": "Cinemacabre. <em>Tromeo and Juliet: 10th Anniversary Edition</em> (TROMA).", "pages": "pp. 87-88 (2 p)", "here": false}, {"id": "upfiperiod_015209", "title": "Cinemacabre. <em>Baby Blood</em> (ANCHOR BAY).", "pages": "pp. 88-89 (2 p)", "here": false}, {"id": "upfiperiod_015210", "title": "Cinemacabre. <em>Henry: Portrait of a Serial Killer, Part 2 - Mask of Sanity</em> (DARK SKY FILMS).", "pages": "pp. 89-90 (2 p)", "here": false}, {"id": "upfiperiod_015211", "title": "Cinemacabre. <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS).", "pages": "p. 92 (1 p)", "here": true}, {"id": "upfiperiod_015212", "title": "Cinemacabre. <em>The Phantom</em> (ALPHA VIDEO).", "pages": "p. 93 (1 p)", "here": false}, {"id": "upfiperiod_015213", "title": "Cinemacabre. <em>Blood Bath</em> (SUBVERSIVE CINEMA).", "pages": "p. 94 (1 p)", "here": false}, {"id": "upfiperiod_015214", "title": "Cinemacabre. <em>The Brainiac</em> (CASANEGRA).", "pages": "p. 95 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_015210", "title": "Cinemacabre. <em>Henry: Portrait of a Serial Killer, Part 2 - Mask of Sanity</em> (DARK SKY FILMS)."}
+next: {"id": "upfiperiod_015212", "title": "Cinemacabre. <em>The Phantom</em> (ALPHA VIDEO)."}
+citations: {"chicago": "Paul Corupe, “Cinemacabre. <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS),” <em>Rue Morgue</em> no. 61 (Halloween 2006): 92.", "mla": "Corupe, Paul. “Cinemacabre. <em>Blood of the Vampire / The Hellfire Club</em> (DARK SKY FILMS).” <em>Rue Morgue</em>, no. 61, Halloween 2006, p. 92.", "apa": "Corupe, P. (2006, Halloween). Cinemacabre. Blood of the Vampire / The Hellfire Club (DARK SKY FILMS). <em>Rue Morgue</em>(61), 92."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

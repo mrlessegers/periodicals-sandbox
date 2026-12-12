@@ -26,8 +26,8 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 123
-nearby: [{"id": "upfiperiod_003979", "title": "Editorial - Rewinding the panic.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003980", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_003981", "title": "European TV - Licensing lore.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003982", "title": "Future Chic.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_003983", "title": "Sisters in arms.", "pages": "pp. 12-13 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003979", "title": "Editorial - Rewinding the panic."}
+nearby: [{"id": "upfiperiod_003979", "title": "Editorial. Rewinding the panic.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_003980", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_003981", "title": "European TV - Licensing lore.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003982", "title": "Future Chic.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_003983", "title": "Sisters in arms.", "pages": "pp. 12-13 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003979", "title": "Editorial. Rewinding the panic."}
 next: {"id": "upfiperiod_003981", "title": "European TV - Licensing lore."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, pp. 4–5.", "apa": "(1994, Jan). The Business. <em>Sight and Sound</em>, <em>4</em>(1), 4–5."}
 location: "Teddy Co Periodical Collection Section"

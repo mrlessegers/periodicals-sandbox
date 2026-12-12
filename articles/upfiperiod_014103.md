@@ -26,9 +26,9 @@ issue_year: "1989"
 link_external: ""
 position: 1
 issue_total: 31
-nearby: [{"id": "upfiperiod_014103", "title": "What's New", "pages": "pp. 12-18 (7 p)", "here": true}, {"id": "upfiperiod_014104", "title": "The Bookshelf - <em>The Future of an Illusion</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014105", "title": "The Bookshelf - <em>Shot/Countershot</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014106", "title": "The Bookshelf - <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014103", "title": "What's New", "pages": "pp. 12-18 (7 p)", "here": true}, {"id": "upfiperiod_014104", "title": "The Bookshelf. <em>The Future of an Illusion</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014105", "title": "The Bookshelf. <em>Shot/Countershot</em>.", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_014106", "title": "The Bookshelf. <em>Joyless Streets</em>.", "pages": "p. 22 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_014104", "title": "The Bookshelf - <em>The Future of an Illusion</em>."}
+next: {"id": "upfiperiod_014104", "title": "The Bookshelf. <em>The Future of an Illusion</em>."}
 citations: {"chicago": "“What's New,” <em>American Cinematographer</em> 70, no. 9 (Sept 1989): 12–18.", "mla": "“What's New.” <em>American Cinematographer</em>, vol. 70, no. 9, Sept 1989, pp. 12–18.", "apa": "(1989, Sept). What's New. <em>American Cinematographer</em>, <em>70</em>(9), 12–18."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

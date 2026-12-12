@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Legal Reelism: Movies as Legal Texts."
-title_html: "Books - <em>Legal Reelism: Movies as Legal Texts</em>."
+title: "Books. Legal Reelism: Movies as Legal Texts."
+title_html: "Books. <em>Legal Reelism: Movies as Legal Texts</em>."
 permalink: "/articles/upfiperiod_006515.html"
 objectid: "upfiperiod_006515"
 article_identifier: "UPFI-TCC-PER-00106.032"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 32
 issue_total: 144
-nearby: [{"id": "upfiperiod_006512", "title": "Books - <em>Derek Jarman: Dreams of England</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006513", "title": "Books - <em>John Ford's Westerns. A Thematic Analysis, with a Filmography.</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006514", "title": "Books - <em>Imagining Reality: The Faber Book of Documentary</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_006515", "title": "Books - <em>Legal Reelism: Movies as Legal Texts</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006516", "title": "Books - <em>The Ministry of Illusion: Nazi Cinema and Its Afterlife</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006517", "title": "Books - <em>Red, Hot and Blue: A Smithsonia Salute to the American Musical</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006518", "title": "Books - <em>Don't Look Now</em>.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006514", "title": "Books - <em>Imagining Reality: The Faber Book of Documentary</em>."}
-next: {"id": "upfiperiod_006516", "title": "Books - <em>The Ministry of Illusion: Nazi Cinema and Its Afterlife</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Legal Reelism: Movies as Legal Texts</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 35.", "mla": "Christie, Ian, et al. “Books - <em>Legal Reelism: Movies as Legal Texts</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books - Legal Reelism: Movies as Legal Texts. <em>Sight and Sound</em>, <em>7</em>(2), 35."}
+nearby: [{"id": "upfiperiod_006512", "title": "Books. <em>Derek Jarman: Dreams of England</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006513", "title": "Books. <em>John Ford's Westerns. A Thematic Analysis, with a Filmography.</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006514", "title": "Books. <em>Imagining Reality: The Faber Book of Documentary</em>.", "pages": "pp. 34-35 (2 p)", "here": false}, {"id": "upfiperiod_006515", "title": "Books. <em>Legal Reelism: Movies as Legal Texts</em>.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_006516", "title": "Books. <em>The Ministry of Illusion: Nazi Cinema and Its Afterlife</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006517", "title": "Books. <em>Red, Hot and Blue: A Smithsonia Salute to the American Musical</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006518", "title": "Books. <em>Don't Look Now</em>.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006514", "title": "Books. <em>Imagining Reality: The Faber Book of Documentary</em>."}
+next: {"id": "upfiperiod_006516", "title": "Books. <em>The Ministry of Illusion: Nazi Cinema and Its Afterlife</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Legal Reelism: Movies as Legal Texts</em>,” <em>Sight and Sound</em> 7, no. 2 (Feb 1997): 35.", "mla": "Christie, Ian, et al. “Books. <em>Legal Reelism: Movies as Legal Texts</em>.” <em>Sight and Sound</em>, vol. 7, no. 2, Feb 1997, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1997, Feb). Books. Legal Reelism: Movies as Legal Texts. <em>Sight and Sound</em>, <em>7</em>(2), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

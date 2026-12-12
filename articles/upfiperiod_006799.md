@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Scream."
-title_html: "Reviews - <em>Scream</em>."
+title: "Reviews. Scream."
+title_html: "Reviews. <em>Scream</em>."
 permalink: "/articles/upfiperiod_006799.html"
 objectid: "upfiperiod_006799"
 article_identifier: "UPFI-TCC-PER-00108.073"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 73
 issue_total: 133
-nearby: [{"id": "upfiperiod_006796", "title": "Reviews - <em>Metro</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006797", "title": "Reviews - <em>Never Talk to Strangers</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006798", "title": "Reviews - <em>The Saint</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006799", "title": "Reviews - <em>Scream</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_006800", "title": "Reviews - <em>Someone Else's America/L'Amerique des austres</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_006801", "title": "Reviews - <em>Turbulence</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006802", "title": "Reviews - <em>Where We Were Kings</em>.", "pages": "p. 56 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006798", "title": "Reviews - <em>The Saint</em>."}
-next: {"id": "upfiperiod_006800", "title": "Reviews - <em>Someone Else's America/L'Amerique des austres</em>."}
-citations: {"chicago": "Kim Newman, “Reviews - <em>Scream</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 53–54.", "mla": "Newman, Kim. “Reviews - <em>Scream</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, pp. 53–54.", "apa": "Newman, K. (1997, May). Reviews - Scream. <em>Sight and Sound</em>, <em>7</em>(5), 53–54."}
+nearby: [{"id": "upfiperiod_006796", "title": "Reviews. <em>Metro</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_006797", "title": "Reviews. <em>Never Talk to Strangers</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_006798", "title": "Reviews. <em>The Saint</em>.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_006799", "title": "Reviews. <em>Scream</em>.", "pages": "pp. 53-54 (2 p)", "here": true}, {"id": "upfiperiod_006800", "title": "Reviews. <em>Someone Else's America/L'Amerique des austres</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_006801", "title": "Reviews. <em>Turbulence</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_006802", "title": "Reviews. <em>Where We Were Kings</em>.", "pages": "p. 56 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006798", "title": "Reviews. <em>The Saint</em>."}
+next: {"id": "upfiperiod_006800", "title": "Reviews. <em>Someone Else's America/L'Amerique des austres</em>."}
+citations: {"chicago": "Kim Newman, “Reviews. <em>Scream</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 53–54.", "mla": "Newman, Kim. “Reviews. <em>Scream</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, pp. 53–54.", "apa": "Newman, K. (1997, May). Reviews. Scream. <em>Sight and Sound</em>, <em>7</em>(5), 53–54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

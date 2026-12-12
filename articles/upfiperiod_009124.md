@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Rushes - The 24-hour sublime."
-title_html: "Rushes - The 24-hour sublime."
+title: "Rushes. The 24-hour sublime."
+title_html: "Rushes. The 24-hour sublime."
 permalink: "/articles/upfiperiod_009124.html"
 objectid: "upfiperiod_009124"
 article_identifier: "UPFI-TCC-PER-00131.006"
@@ -26,10 +26,10 @@ issue_year: "2018"
 link_external: ""
 position: 6
 issue_total: 72
-nearby: [{"id": "upfiperiod_009121", "title": "Rushes - Songs in the key of life.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009122", "title": "Rushes - The numbers: review of the year.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009123", "title": "Rushes - It shouldn't happen to a vet.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009124", "title": "Rushes - The 24-hour sublime.", "pages": "p. 13 (1 p)", "here": true}, {"id": "upfiperiod_009125", "title": "All shook up.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009126", "title": "Paradise remade.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009127", "title": "Powers of observation.", "pages": "p. 19 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009123", "title": "Rushes - It shouldn't happen to a vet."}
+nearby: [{"id": "upfiperiod_009121", "title": "Rushes. Songs in the key of life.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_009122", "title": "Rushes. The numbers: review of the year.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_009123", "title": "Rushes. It shouldn't happen to a vet.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_009124", "title": "Rushes. The 24-hour sublime.", "pages": "p. 13 (1 p)", "here": true}, {"id": "upfiperiod_009125", "title": "All shook up.", "pages": "pp. 14-15 (2 p)", "here": false}, {"id": "upfiperiod_009126", "title": "Paradise remade.", "pages": "p. 16 (1 p)", "here": false}, {"id": "upfiperiod_009127", "title": "Powers of observation.", "pages": "p. 19 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009123", "title": "Rushes. It shouldn't happen to a vet."}
 next: {"id": "upfiperiod_009125", "title": "All shook up."}
-citations: {"chicago": "Mark Cousins, “Rushes - The 24-hour sublime,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 13.", "mla": "Cousins, Mark. “Rushes - The 24-hour sublime.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 13.", "apa": "Cousins, M. (2018, Feb). Rushes - The 24-hour sublime. <em>Sight and Sound</em>, <em>28</em>(2), 13."}
+citations: {"chicago": "Mark Cousins, “Rushes. The 24-hour sublime,” <em>Sight and Sound</em> 28, no. 2 (Feb 2018): 13.", "mla": "Cousins, Mark. “Rushes. The 24-hour sublime.” <em>Sight and Sound</em>, vol. 28, no. 2, Feb 2018, p. 13.", "apa": "Cousins, M. (2018, Feb). Rushes. The 24-hour sublime. <em>Sight and Sound</em>, <em>28</em>(2), 13."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

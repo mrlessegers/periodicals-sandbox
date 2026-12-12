@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The Mammoth Book of Best New Horror: Volume Twelve."
-title_html: "Nightmare Library - <em>The Mammoth Book of Best New Horror: Volume Twelve</em>."
+title: "Nightmare Library. The Mammoth Book of Best New Horror: Volume Twelve."
+title_html: "Nightmare Library. <em>The Mammoth Book of Best New Horror: Volume Twelve</em>."
 permalink: "/articles/upfiperiod_013817.html"
 objectid: "upfiperiod_013817"
 article_identifier: "UPFI-TCC-PER-00274.021"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 21
 issue_total: 22
-nearby: [{"id": "upfiperiod_013814", "title": "Nightmare Library - <em>Coldheart Canyon</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013815", "title": "Nightmare Library - <em>A Lower Deep</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013816", "title": "Nightmare Library - <em>Martyrs</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013817", "title": "Nightmare Library - <em>The Mammoth Book of Best New Horror: Volume Twelve</em>.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_013818", "title": "Nightmare Library - <em>Demons</em>.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013816", "title": "Nightmare Library - <em>Martyrs</em>."}
-next: {"id": "upfiperiod_013818", "title": "Nightmare Library - <em>Demons</em>."}
-citations: {"chicago": "Don Kaye, “Nightmare Library - <em>The Mammoth Book of Best New Horror: Volume Twelve</em>,” <em>Fangoria</em> no. 210 (Mar 2001): 75.", "mla": "Kaye, Don. “Nightmare Library - <em>The Mammoth Book of Best New Horror: Volume Twelve</em>.” <em>Fangoria</em>, no. 210, Mar 2001, p. 75.", "apa": "Kaye, D. (2001, Mar). Nightmare Library - The Mammoth Book of Best New Horror: Volume Twelve. <em>Fangoria</em>(210), 75."}
+nearby: [{"id": "upfiperiod_013814", "title": "Nightmare Library. <em>Coldheart Canyon</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013815", "title": "Nightmare Library. <em>A Lower Deep</em>.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_013816", "title": "Nightmare Library. <em>Martyrs</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_013817", "title": "Nightmare Library. <em>The Mammoth Book of Best New Horror: Volume Twelve</em>.", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_013818", "title": "Nightmare Library. <em>Demons</em>.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013816", "title": "Nightmare Library. <em>Martyrs</em>."}
+next: {"id": "upfiperiod_013818", "title": "Nightmare Library. <em>Demons</em>."}
+citations: {"chicago": "Don Kaye, “Nightmare Library. <em>The Mammoth Book of Best New Horror: Volume Twelve</em>,” <em>Fangoria</em> no. 210 (Mar 2001): 75.", "mla": "Kaye, Don. “Nightmare Library. <em>The Mammoth Book of Best New Horror: Volume Twelve</em>.” <em>Fangoria</em>, no. 210, Mar 2001, p. 75.", "apa": "Kaye, D. (2001, Mar). Nightmare Library. The Mammoth Book of Best New Horror: Volume Twelve. <em>Fangoria</em>(210), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

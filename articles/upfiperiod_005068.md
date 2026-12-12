@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Innocent Moves."
-title_html: "Video - <em>Innocent Moves</em>."
+title: "Video. Innocent Moves."
+title_html: "Video. <em>Innocent Moves</em>."
 permalink: "/articles/upfiperiod_005068.html"
 objectid: "upfiperiod_005068"
 article_identifier: "UPFI-TCC-PER-00093.046"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 46
 issue_total: 109
-nearby: [{"id": "upfiperiod_005065", "title": "Video - <em>Josh and S.A.M.</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005066", "title": "Video - <em>Shoah</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005067", "title": "Video - <em>Dangerous Game</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005068", "title": "Video - <em>Innocent Moves</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_005069", "title": "Video - <em>The Crow</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005070", "title": "Video - <em>Ace Ventura Pet Detective</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005071", "title": "Video - <em>Back in the USSR</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005067", "title": "Video - <em>Dangerous Game</em>."}
-next: {"id": "upfiperiod_005069", "title": "Video - <em>The Crow</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Innocent Moves</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Innocent Moves</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Innocent Moves. <em>Sight and Sound</em>, <em>4</em>(12), 59."}
+nearby: [{"id": "upfiperiod_005065", "title": "Video. <em>Josh and S.A.M.</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005066", "title": "Video. <em>Shoah</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005067", "title": "Video. <em>Dangerous Game</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005068", "title": "Video. <em>Innocent Moves</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_005069", "title": "Video. <em>The Crow</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005070", "title": "Video. <em>Ace Ventura Pet Detective</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005071", "title": "Video. <em>Back in the USSR</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005067", "title": "Video. <em>Dangerous Game</em>."}
+next: {"id": "upfiperiod_005069", "title": "Video. <em>The Crow</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Innocent Moves</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 59.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Innocent Moves</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 59.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Innocent Moves. <em>Sight and Sound</em>, <em>4</em>(12), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discflix - Blonde crazy."
-title_html: "Discflix - Blonde crazy."
+title: "Discflix. Blonde crazy."
+title_html: "Discflix. Blonde crazy."
 permalink: "/articles/upfiperiod_014884.html"
 objectid: "upfiperiod_014884"
 article_identifier: "UPFI-TCC-PER-00188.006"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 6
 issue_total: 15
-nearby: [{"id": "upfiperiod_014881", "title": "Cinema sourcebook - Thrillers: seven decades of classic film suspense.", "pages": "pp. 13-14, 32 (3 p)", "here": false}, {"id": "upfiperiod_014882", "title": "Videoscan - Black sunday.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014883", "title": "Videoscan - Outside the law.", "pages": "pp. 20 & 32 (2 p)", "here": false}, {"id": "upfiperiod_014884", "title": "Discflix - Blonde crazy.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_014885", "title": "Discflix - The time machine.", "pages": "pp. 24, 26, & 32 (3 p)", "here": false}, {"id": "upfiperiod_014886", "title": "\"Behind badge 174\" the story of Jack Webb and dragnet.", "pages": "pp. 37-42, 78-80, 82, 96-98 (14 p)", "here": false}, {"id": "upfiperiod_014887", "title": "Fumachu the world shall hear from me again!", "pages": "pp. 43-49, 94-95 (9 p)", "here": false}]
-prev: {"id": "upfiperiod_014883", "title": "Videoscan - Outside the law."}
-next: {"id": "upfiperiod_014885", "title": "Discflix - The time machine."}
-citations: {"chicago": "David J. Hogan, “Discflix - Blonde crazy,” <em>Filmfax</em> no. 41 (Oct-Nov 1993): 24.", "mla": "Hogan, David J.. “Discflix - Blonde crazy.” <em>Filmfax</em>, no. 41, Oct-Nov 1993, p. 24.", "apa": "Hogan, D. J. (1993, Oct-Nov). Discflix - Blonde crazy. <em>Filmfax</em>(41), 24."}
+nearby: [{"id": "upfiperiod_014881", "title": "Cinema sourcebook. Thrillers: seven decades of classic film suspense.", "pages": "pp. 13-14, 32 (3 p)", "here": false}, {"id": "upfiperiod_014882", "title": "Videoscan. Black sunday.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014883", "title": "Videoscan. Outside the law.", "pages": "pp. 20 & 32 (2 p)", "here": false}, {"id": "upfiperiod_014884", "title": "Discflix. Blonde crazy.", "pages": "p. 24 (1 p)", "here": true}, {"id": "upfiperiod_014885", "title": "Discflix. The time machine.", "pages": "pp. 24, 26, & 32 (3 p)", "here": false}, {"id": "upfiperiod_014886", "title": "\"Behind badge 174\" the story of Jack Webb and dragnet.", "pages": "pp. 37-42, 78-80, 82, 96-98 (14 p)", "here": false}, {"id": "upfiperiod_014887", "title": "Fumachu the world shall hear from me again!", "pages": "pp. 43-49, 94-95 (9 p)", "here": false}]
+prev: {"id": "upfiperiod_014883", "title": "Videoscan. Outside the law."}
+next: {"id": "upfiperiod_014885", "title": "Discflix. The time machine."}
+citations: {"chicago": "David J. Hogan, “Discflix. Blonde crazy,” <em>Filmfax</em> no. 41 (Oct-Nov 1993): 24.", "mla": "Hogan, David J.. “Discflix. Blonde crazy.” <em>Filmfax</em>, no. 41, Oct-Nov 1993, p. 24.", "apa": "Hogan, D. J. (1993, Oct-Nov). Discflix. Blonde crazy. <em>Filmfax</em>(41), 24."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

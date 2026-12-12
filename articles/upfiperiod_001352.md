@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserblast - James Whale on Disc."
-title_html: "Laserblast - James Whale on Disc."
+title: "Laserblast. James Whale on Disc."
+title_html: "Laserblast. James Whale on Disc."
 permalink: "/articles/upfiperiod_001352.html"
 objectid: "upfiperiod_001352"
 article_identifier: "UPFI-TCC-PER-00030.029"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 29
 issue_total: 37
-nearby: [{"id": "upfiperiod_001349", "title": "<em>Gods and Monsters</em> - Production Design.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_001350", "title": "<em>Gods and Monsters</em> - Makeup.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_001351", "title": "<em>Gods and Monsters</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_001352", "title": "Laserblast - James Whale on Disc.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_001353", "title": "<em>Beloved</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001354", "title": "<em>The Avengers</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_001355", "title": "Art House: Killer Condoms & Cannibal Musicals.", "pages": "p. 54 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001349", "title": "<em>Gods and Monsters</em> - Production Design.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_001350", "title": "<em>Gods and Monsters</em> - Makeup.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_001351", "title": "<em>Gods and Monsters</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_001352", "title": "Laserblast. James Whale on Disc.", "pages": "pp. 51-52 (2 p)", "here": true}, {"id": "upfiperiod_001353", "title": "<em>Beloved</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_001354", "title": "<em>The Avengers</em>.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_001355", "title": "Art House: Killer Condoms & Cannibal Musicals.", "pages": "p. 54 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001351", "title": "<em>Gods and Monsters</em>."}
 next: {"id": "upfiperiod_001353", "title": "<em>Beloved</em>."}
-citations: {"chicago": "Dennis K. Fisher, “Laserblast - James Whale on Disc,” <em>Cinefantastique</em> 30, no. 11 (Dec 1998): 51–52.", "mla": "Fisher, Dennis K.. “Laserblast - James Whale on Disc.” <em>Cinefantastique</em>, vol. 30, no. 11, Dec 1998, pp. 51–52.", "apa": "Fisher, D. K. (1998, Dec). Laserblast - James Whale on Disc. <em>Cinefantastique</em>, <em>30</em>(11), 51–52."}
+citations: {"chicago": "Dennis K. Fisher, “Laserblast. James Whale on Disc,” <em>Cinefantastique</em> 30, no. 11 (Dec 1998): 51–52.", "mla": "Fisher, Dennis K.. “Laserblast. James Whale on Disc.” <em>Cinefantastique</em>, vol. 30, no. 11, Dec 1998, pp. 51–52.", "apa": "Fisher, D. K. (1998, Dec). Laserblast. James Whale on Disc. <em>Cinefantastique</em>, <em>30</em>(11), 51–52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

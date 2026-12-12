@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video  - American Me."
-title_html: "Video  - <em>American Me</em>."
+title: "Video . American Me."
+title_html: "Video . <em>American Me</em>."
 permalink: "/articles/upfiperiod_004056.html"
 objectid: "upfiperiod_004056"
 article_identifier: "UPFI-TCC-PER-00084.078"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 78
 issue_total: 123
-nearby: [{"id": "upfiperiod_004053", "title": "Video  - <em>The Temp</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004054", "title": "Video  - <em>Ace High (I quattro dell'Ave Maria)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004055", "title": "Video  - <em>All I Want for Christmas</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004056", "title": "Video  - <em>American Me</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004057", "title": "Video  - <em>Body Parts</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004058", "title": "Video  - <em>Blue</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004059", "title": "Video  - <em>Brain Donors</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004055", "title": "Video  - <em>All I Want for Christmas</em>."}
-next: {"id": "upfiperiod_004057", "title": "Video  - <em>Body Parts</em>."}
-citations: {"chicago": "Peter Dean, “Video  - <em>American Me</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video  - <em>American Me</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video  - American Me. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
+nearby: [{"id": "upfiperiod_004053", "title": "Video . <em>The Temp</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_004054", "title": "Video . <em>Ace High (I quattro dell'Ave Maria)</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004055", "title": "Video . <em>All I Want for Christmas</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004056", "title": "Video . <em>American Me</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_004057", "title": "Video . <em>Body Parts</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004058", "title": "Video . <em>Blue</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_004059", "title": "Video . <em>Brain Donors</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004055", "title": "Video . <em>All I Want for Christmas</em>."}
+next: {"id": "upfiperiod_004057", "title": "Video . <em>Body Parts</em>."}
+citations: {"chicago": "Peter Dean, “Video . <em>American Me</em>,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 62.", "mla": "Dean, Peter. “Video . <em>American Me</em>.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 62.", "apa": "Dean, P. (1994, Jan). Video . American Me. <em>Sight and Sound</em>, <em>4</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

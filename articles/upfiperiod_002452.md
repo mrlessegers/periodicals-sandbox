@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - Every Little Thing."
-title_html: "DVD Reviews - Every Little Thing."
+title: "DVD Reviews. Every Little Thing."
+title_html: "DVD Reviews. Every Little Thing."
 permalink: "/articles/upfiperiod_002452.html"
 objectid: "upfiperiod_002452"
 article_identifier: "UPFI-TCC-PER-00063.018"
@@ -26,10 +26,10 @@ issue_year: "2006"
 link_external: ""
 position: 18
 issue_total: 39
-nearby: [{"id": "upfiperiod_002449", "title": "DVD Reviews - The 400 Blows.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002450", "title": "DVD Reviews - Portrait of Jason.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_002451", "title": "DVD Reviews - La Bataille du Rail / Forbidden Games.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002452", "title": "DVD Reviews - Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_002453", "title": "DVD Reviews - The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews - The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002455", "title": "DVD Reviews - Enthusiasm.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002451", "title": "DVD Reviews - La Bataille du Rail / Forbidden Games."}
-next: {"id": "upfiperiod_002453", "title": "DVD Reviews - The Rocky Road to Dublin."}
-citations: {"chicago": "Richard Armstrong, “DVD Reviews - Every Little Thing,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 68–69.", "mla": "Armstrong, Richard. “DVD Reviews - Every Little Thing.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 68–69.", "apa": "Armstrong, R. (2006, Winter). DVD Reviews - Every Little Thing. <em>Cineaste</em>, <em>32</em>(1), 68–69."}
+nearby: [{"id": "upfiperiod_002449", "title": "DVD Reviews. The 400 Blows.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002450", "title": "DVD Reviews. Portrait of Jason.", "pages": "p. 65 (1 p)", "here": false}, {"id": "upfiperiod_002451", "title": "DVD Reviews. La Bataille du Rail / Forbidden Games.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002452", "title": "DVD Reviews. Every Little Thing.", "pages": "pp. 68-69 (2 p)", "here": true}, {"id": "upfiperiod_002453", "title": "DVD Reviews. The Rocky Road to Dublin.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_002454", "title": "DVD Reviews. The Best of Youth.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_002455", "title": "DVD Reviews. Enthusiasm.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002451", "title": "DVD Reviews. La Bataille du Rail / Forbidden Games."}
+next: {"id": "upfiperiod_002453", "title": "DVD Reviews. The Rocky Road to Dublin."}
+citations: {"chicago": "Richard Armstrong, “DVD Reviews. Every Little Thing,” <em>Cineaste</em> 32, no. 1 (Winter 2006): 68–69.", "mla": "Armstrong, Richard. “DVD Reviews. Every Little Thing.” <em>Cineaste</em>, vol. 32, no. 1, Winter 2006, pp. 68–69.", "apa": "Armstrong, R. (2006, Winter). DVD Reviews. Every Little Thing. <em>Cineaste</em>, <em>32</em>(1), 68–69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

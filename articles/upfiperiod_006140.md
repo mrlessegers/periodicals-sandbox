@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Casino."
-title_html: "Reviews - <em>Casino</em>."
+title: "Reviews. Casino."
+title_html: "Reviews. <em>Casino</em>."
 permalink: "/articles/upfiperiod_006140.html"
 objectid: "upfiperiod_006140"
 article_identifier: "UPFI-TCC-PER-00103.015"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 15
 issue_total: 103
-nearby: [{"id": "upfiperiod_006137", "title": "Cybernotes - Who owns your face?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006138", "title": "Obituaries.", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_006139", "title": "Reviews - <em>Bed of Roses</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_006140", "title": "Reviews - <em>Casino</em>.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_006141", "title": "Reviews - <em>Fair Game</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006142", "title": "Reviews - <em>French Twist/Gazon Maudit</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006143", "title": "Reviews - <em>Get Shorty</em>.", "pages": "pp. 42-43 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006139", "title": "Reviews - <em>Bed of Roses</em>."}
-next: {"id": "upfiperiod_006141", "title": "Reviews - <em>Fair Game</em>."}
-citations: {"chicago": "Jonathan Rommey, “Reviews - <em>Casino</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 39–40.", "mla": "Rommey, Jonathan. “Reviews - <em>Casino</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 39–40.", "apa": "Rommey, J. (1996, Mar). Reviews - Casino. <em>Sight and Sound</em>, <em>6</em>(3), 39–40."}
+nearby: [{"id": "upfiperiod_006137", "title": "Cybernotes. Who owns your face?", "pages": "p. 33 (1 p)", "here": false}, {"id": "upfiperiod_006138", "title": "Obituaries.", "pages": "pp. 34-36 (3 p)", "here": false}, {"id": "upfiperiod_006139", "title": "Reviews. <em>Bed of Roses</em>.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_006140", "title": "Reviews. <em>Casino</em>.", "pages": "pp. 39-40 (2 p)", "here": true}, {"id": "upfiperiod_006141", "title": "Reviews. <em>Fair Game</em>.", "pages": "pp. 40-41 (2 p)", "here": false}, {"id": "upfiperiod_006142", "title": "Reviews. <em>French Twist/Gazon Maudit</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006143", "title": "Reviews. <em>Get Shorty</em>.", "pages": "pp. 42-43 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006139", "title": "Reviews. <em>Bed of Roses</em>."}
+next: {"id": "upfiperiod_006141", "title": "Reviews. <em>Fair Game</em>."}
+citations: {"chicago": "Jonathan Rommey, “Reviews. <em>Casino</em>,” <em>Sight and Sound</em> 6, no. 3 (Mar 1996): 39–40.", "mla": "Rommey, Jonathan. “Reviews. <em>Casino</em>.” <em>Sight and Sound</em>, vol. 6, no. 3, Mar 1996, pp. 39–40.", "apa": "Rommey, J. (1996, Mar). Reviews. Casino. <em>Sight and Sound</em>, <em>6</em>(3), 39–40."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

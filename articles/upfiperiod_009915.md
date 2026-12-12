@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Surrealist pick - Death in the garden (Microcinema, $29.95)."
-title_html: "Home movies - Surrealist pick - Death in the garden (Microcinema, $29.95)."
+title: "Home movies. Surrealist pick - Death in the garden (Microcinema, $29.95)."
+title_html: "Home movies. Surrealist pick - Death in the garden (Microcinema, $29.95)."
 permalink: "/articles/upfiperiod_009915.html"
 objectid: "upfiperiod_009915"
 article_identifier: "UPFI-TCC-PER-00148.054"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 54
 issue_total: 71
-nearby: [{"id": "upfiperiod_009912", "title": "Home movies - Box-set pick - The Jean-Jacques Beineix collection (Cinema Libre, $99.95).", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009913", "title": "Home movies - Prime-time pick - Edge of darkness (BBC video, $34.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009914", "title": "Home movies - Art-house pick - Il Divo (MPI, $27.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009915", "title": "Home movies - Surrealist pick - Death in the garden (Microcinema, $29.95).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009916", "title": "Hot docs. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009917", "title": "Avant-garde.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009918", "title": "Foreign releases.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009914", "title": "Home movies - Art-house pick - Il Divo (MPI, $27.98)."}
+nearby: [{"id": "upfiperiod_009912", "title": "Home movies. Box-set pick - The Jean-Jacques Beineix collection (Cinema Libre, $99.95).", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009913", "title": "Home movies. Prime-time pick - Edge of darkness (BBC video, $34.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009914", "title": "Home movies. Art-house pick - Il Divo (MPI, $27.98).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009915", "title": "Home movies. Surrealist pick - Death in the garden (Microcinema, $29.95).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_009916", "title": "Hot docs. ", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009917", "title": "Avant-garde.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009918", "title": "Foreign releases.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009914", "title": "Home movies. Art-house pick - Il Divo (MPI, $27.98)."}
 next: {"id": "upfiperiod_009916", "title": "Hot docs. "}
-citations: {"chicago": "Matthew Hubbell, “Home movies - Surrealist pick - Death in the garden (Microcinema, $29.95),” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 75.", "mla": "Hubbell, Matthew. “Home movies - Surrealist pick - Death in the garden (Microcinema, $29.95).” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 75.", "apa": "Hubbell, M. (2009, Nov-Dec). Home movies - Surrealist pick - Death in the garden (Microcinema, $29.95). <em>Film Comment</em>, <em>45</em>(6), 75."}
+citations: {"chicago": "Matthew Hubbell, “Home movies. Surrealist pick - Death in the garden (Microcinema, $29.95),” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 75.", "mla": "Hubbell, Matthew. “Home movies. Surrealist pick - Death in the garden (Microcinema, $29.95).” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 75.", "apa": "Hubbell, M. (2009, Nov-Dec). Home movies. Surrealist pick - Death in the garden (Microcinema, $29.95). <em>Film Comment</em>, <em>45</em>(6), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

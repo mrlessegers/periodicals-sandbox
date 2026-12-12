@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - The Last of the Unjust."
-title_html: "Film Reviews - The Last of the Unjust."
+title: "Film Reviews. The Last of the Unjust."
+title_html: "Film Reviews. The Last of the Unjust."
 permalink: "/articles/upfiperiod_002735.html"
 objectid: "upfiperiod_002735"
 article_identifier: "UPFI-TCC-PER-00070.012"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 12
 issue_total: 36
-nearby: [{"id": "upfiperiod_002732", "title": "Film Reviews - The Unknown Known.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_002733", "title": "Film Reviews - Inside Llewyn Davis.", "pages": "pp. 38-40 (3 p)", "here": false}, {"id": "upfiperiod_002734", "title": "Film Reviews - Blue Is The Warmest Color.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_002735", "title": "Film Reviews - The Last of the Unjust.", "pages": "pp. 42-44 (3 p)", "here": true}, {"id": "upfiperiod_002736", "title": "Film Reviews - Le Week-End.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002737", "title": "Home Video - Investigation of a Citizen Above Suspicion.", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_002738", "title": "Home Video - The Uninvited.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002734", "title": "Film Reviews - Blue Is The Warmest Color."}
-next: {"id": "upfiperiod_002736", "title": "Film Reviews - Le Week-End."}
-citations: {"chicago": "Stuart Liebman, “Film Reviews - The Last of the Unjust,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 42–44.", "mla": "Liebman, Stuart. “Film Reviews - The Last of the Unjust.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 42–44.", "apa": "Liebman, S. (2014, Spring). Film Reviews - The Last of the Unjust. <em>Cineaste</em>, <em>39</em>(2), 42–44."}
+nearby: [{"id": "upfiperiod_002732", "title": "Film Reviews. The Unknown Known.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_002733", "title": "Film Reviews. Inside Llewyn Davis.", "pages": "pp. 38-40 (3 p)", "here": false}, {"id": "upfiperiod_002734", "title": "Film Reviews. Blue Is The Warmest Color.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_002735", "title": "Film Reviews. The Last of the Unjust.", "pages": "pp. 42-44 (3 p)", "here": true}, {"id": "upfiperiod_002736", "title": "Film Reviews. Le Week-End.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002737", "title": "Home Video. Investigation of a Citizen Above Suspicion.", "pages": "pp. 47-49 (3 p)", "here": false}, {"id": "upfiperiod_002738", "title": "Home Video. The Uninvited.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002734", "title": "Film Reviews. Blue Is The Warmest Color."}
+next: {"id": "upfiperiod_002736", "title": "Film Reviews. Le Week-End."}
+citations: {"chicago": "Stuart Liebman, “Film Reviews. The Last of the Unjust,” <em>Cineaste</em> 39, no. 2 (Spring 2014): 42–44.", "mla": "Liebman, Stuart. “Film Reviews. The Last of the Unjust.” <em>Cineaste</em>, vol. 39, no. 2, Spring 2014, pp. 42–44.", "apa": "Liebman, S. (2014, Spring). Film Reviews. The Last of the Unjust. <em>Cineaste</em>, <em>39</em>(2), 42–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

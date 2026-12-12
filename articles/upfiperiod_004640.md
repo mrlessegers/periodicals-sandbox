@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Irresistible Force."
-title_html: "Video - <em>Irresistible Force</em>."
+title: "Video. Irresistible Force."
+title_html: "Video. <em>Irresistible Force</em>."
 permalink: "/articles/upfiperiod_004640.html"
 objectid: "upfiperiod_004640"
 article_identifier: "UPFI-TCC-PER-00089.069"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 69
 issue_total: 112
-nearby: [{"id": "upfiperiod_004637", "title": "Video - <em>Father Hood</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004638", "title": "Video - <em>Give Me a Break (US Title: Life With Mikey)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004639", "title": "Video - <em>Hostage for a Day</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004640", "title": "Video - <em>Irresistible Force</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004641", "title": "Video - <em>Linda</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004642", "title": "Private View - Chinese poetry in motion. ", "pages": "", "here": false}, {"id": "upfiperiod_004643", "title": "Video - <em>The Mummy Lives</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004639", "title": "Video - <em>Hostage for a Day</em>."}
-next: {"id": "upfiperiod_004641", "title": "Video - <em>Linda</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Irresistible Force</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Irresistible Force</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video - Irresistible Force. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
+nearby: [{"id": "upfiperiod_004637", "title": "Video. <em>Father Hood</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004638", "title": "Video. <em>Give Me a Break (US Title: Life With Mikey)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004639", "title": "Video. <em>Hostage for a Day</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004640", "title": "Video. <em>Irresistible Force</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004641", "title": "Video. <em>Linda</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004642", "title": "Private View. Chinese poetry in motion.", "pages": "", "here": false}, {"id": "upfiperiod_004643", "title": "Video. <em>The Mummy Lives</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004639", "title": "Video. <em>Hostage for a Day</em>."}
+next: {"id": "upfiperiod_004641", "title": "Video. <em>Linda</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Irresistible Force</em>,” <em>Sight and Sound</em> 4, no. 7 (July 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Irresistible Force</em>.” <em>Sight and Sound</em>, vol. 4, no. 7, July 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, July). Video. Irresistible Force. <em>Sight and Sound</em>, <em>4</em>(7), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

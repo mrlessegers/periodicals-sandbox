@@ -26,9 +26,9 @@ issue_year: "2009"
 link_external: ""
 position: 1
 issue_total: 29
-nearby: [{"id": "upfiperiod_011886", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011887", "title": "Dog bytes - The Andromeda strain.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011888", "title": "Dog bytes - Chungking express.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011889", "title": "Dog bytes - Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011886", "title": "The watchdog barks.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_011887", "title": "Dog bytes. The Andromeda strain.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011888", "title": "Dog bytes. Chungking express.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011889", "title": "Dog bytes. Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_011887", "title": "Dog bytes - The Andromeda strain."}
+next: {"id": "upfiperiod_011887", "title": "Dog bytes. The Andromeda strain."}
 citations: {"chicago": "Tim Lucas, “The watchdog barks,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 3.", "mla": "Lucas, Tim. “The watchdog barks.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, p. 3.", "apa": "Lucas, T. (2009, Feb-Mar). The watchdog barks. <em>Video Watchdog</em>, <em>1</em>(147), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

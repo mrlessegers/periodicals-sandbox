@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Tank Girl."
-title_html: "Reviews - Tank Girl."
+title: "Reviews. Tank Girl."
+title_html: "Reviews. Tank Girl."
 permalink: "/articles/upfiperiod_005456.html"
 objectid: "upfiperiod_005456"
 article_identifier: "UPFI-TCC-PER-00097.031"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 31
 issue_total: 96
-nearby: [{"id": "upfiperiod_005453", "title": "Reviews - Miami Rhapsody.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_005454", "title": "Reviews - A Simple Twist of Fate.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_005455", "title": "Reviews - Six Degrees of Separation.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_005456", "title": "Reviews - Tank Girl.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_005457", "title": "Reviews - Tommy Boy.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_005458", "title": "Reviews - Who's the Man?", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005459", "title": "Video - Love Story.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005455", "title": "Reviews - Six Degrees of Separation."}
-next: {"id": "upfiperiod_005457", "title": "Reviews - Tommy Boy."}
-citations: {"chicago": "Leslie Felperin, “Reviews - Tank Girl,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 54–55.", "mla": "Felperin, Leslie. “Reviews - Tank Girl.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, pp. 54–55.", "apa": "Felperin, L. (1995, July). Reviews - Tank Girl. <em>Sight and Sound</em>, <em>5</em>(7), 54–55."}
+nearby: [{"id": "upfiperiod_005453", "title": "Reviews. Miami Rhapsody.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_005454", "title": "Reviews. A Simple Twist of Fate.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_005455", "title": "Reviews. Six Degrees of Separation.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_005456", "title": "Reviews. Tank Girl.", "pages": "pp. 54-55 (2 p)", "here": true}, {"id": "upfiperiod_005457", "title": "Reviews. Tommy Boy.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_005458", "title": "Reviews. Who's the Man?", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_005459", "title": "Video. Love Story.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005455", "title": "Reviews. Six Degrees of Separation."}
+next: {"id": "upfiperiod_005457", "title": "Reviews. Tommy Boy."}
+citations: {"chicago": "Leslie Felperin, “Reviews. Tank Girl,” <em>Sight and Sound</em> 5, no. 7 (July 1995): 54–55.", "mla": "Felperin, Leslie. “Reviews. Tank Girl.” <em>Sight and Sound</em>, vol. 5, no. 7, July 1995, pp. 54–55.", "apa": "Felperin, L. (1995, July). Reviews. Tank Girl. <em>Sight and Sound</em>, <em>5</em>(7), 54–55."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

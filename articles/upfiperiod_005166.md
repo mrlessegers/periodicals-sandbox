@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Timecop."
-title_html: "Reviews - Timecop. "
+title: "Reviews. Timecop."
+title_html: "Reviews. Timecop."
 permalink: "/articles/upfiperiod_005166.html"
 objectid: "upfiperiod_005166"
 article_identifier: "UPFI-TCC-PER-00094.034"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 34
 issue_total: 93
-nearby: [{"id": "upfiperiod_005163", "title": "Reviews - Second Best. ", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005164", "title": "Reviews - Shallow Grave. ", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005165", "title": "Reviews - The Specialist. ", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews - Timecop. ", "pages": "pp. 59-60 (2 p)", "here": true}, {"id": "upfiperiod_005167", "title": "Reviews - Trial By Jury. ", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005168", "title": "Reviews - Vanya on 42nd Street. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005169", "title": "Reviews - Wes Craven's New Nightmare. ", "pages": "pp. 61-62 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005165", "title": "Reviews - The Specialist. "}
-next: {"id": "upfiperiod_005167", "title": "Reviews - Trial By Jury. "}
-citations: {"chicago": "Kim Newman, “Reviews - Timecop,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 59–60.", "mla": "Newman, Kim. “Reviews - Timecop.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 59–60.", "apa": "Newman, K. (1995, Jan). Reviews - Timecop. <em>Sight and Sound</em>, <em>5</em>(1), 59–60."}
+nearby: [{"id": "upfiperiod_005163", "title": "Reviews. Second Best.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_005164", "title": "Reviews. Shallow Grave.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005165", "title": "Reviews. The Specialist.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005166", "title": "Reviews. Timecop.", "pages": "pp. 59-60 (2 p)", "here": true}, {"id": "upfiperiod_005167", "title": "Reviews. Trial By Jury.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005168", "title": "Reviews. Vanya on 42nd Street.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005169", "title": "Reviews. Wes Craven's New Nightmare.", "pages": "pp. 61-62 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005165", "title": "Reviews. The Specialist."}
+next: {"id": "upfiperiod_005167", "title": "Reviews. Trial By Jury."}
+citations: {"chicago": "Kim Newman, “Reviews. Timecop,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 59–60.", "mla": "Newman, Kim. “Reviews. Timecop.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, pp. 59–60.", "apa": "Newman, K. (1995, Jan). Reviews. Timecop. <em>Sight and Sound</em>, <em>5</em>(1), 59–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Vice squad."
-title_html: "Opening shots - Vice squad."
+title: "Opening shots. Vice squad."
+title_html: "Opening shots. Vice squad."
 permalink: "/articles/upfiperiod_010291.html"
 objectid: "upfiperiod_010291"
 article_identifier: "UPFI-TCC-PER-00153.003"
@@ -26,10 +26,10 @@ issue_year: "2013"
 link_external: ""
 position: 3
 issue_total: 67
-nearby: [{"id": "upfiperiod_010289", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010290", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010291", "title": "Opening shots - Vice squad.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010292", "title": "Opening shots - Hot property - The color of the chameleon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010293", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010294", "title": "Opening shots - Family planning.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010290", "title": "Opening shots - Must-see movies."}
-next: {"id": "upfiperiod_010292", "title": "Opening shots - Hot property - The color of the chameleon."}
-citations: {"chicago": "“Opening shots - Vice squad,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 6.", "mla": "“Opening shots - Vice squad.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 6.", "apa": "(2013, Mar-Apr). Opening shots - Vice squad. <em>Film Comment</em>, <em>49</em>(2), 6."}
+nearby: [{"id": "upfiperiod_010289", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010290", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010291", "title": "Opening shots. Vice squad.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010292", "title": "Opening shots. Hot property - The color of the chameleon.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010293", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010294", "title": "Opening shots. Family planning.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010290", "title": "Opening shots. Must-see movies."}
+next: {"id": "upfiperiod_010292", "title": "Opening shots. Hot property - The color of the chameleon."}
+citations: {"chicago": "“Opening shots. Vice squad,” <em>Film Comment</em> 49, no. 2 (Mar-Apr 2013): 6.", "mla": "“Opening shots. Vice squad.” <em>Film Comment</em>, vol. 49, no. 2, Mar-Apr 2013, p. 6.", "apa": "(2013, Mar-Apr). Opening shots. Vice squad. <em>Film Comment</em>, <em>49</em>(2), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

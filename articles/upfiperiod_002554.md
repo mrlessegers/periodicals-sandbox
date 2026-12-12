@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Staff Recommendations - A Touch of Spice."
-title_html: "Staff Recommendations - A Touch of Spice."
+title: "Staff Recommendations. A Touch of Spice."
+title_html: "Staff Recommendations. A Touch of Spice."
 permalink: "/articles/upfiperiod_002554.html"
 objectid: "upfiperiod_002554"
 article_identifier: "UPFI-TCC-PER-00065.023"
@@ -26,10 +26,10 @@ issue_year: "2010"
 link_external: ""
 position: 23
 issue_total: 35
-nearby: [{"id": "upfiperiod_002551", "title": "Staff Recommendations - The Last Stage.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002552", "title": "Staff Recommendations - Dogora.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002553", "title": "Staff Recommendations - The T.A.M.I Show.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002554", "title": "Staff Recommendations - A Touch of Spice.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_002555", "title": "Book Reviews - Robert Bresson: A Passion for Film.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002556", "title": "Book Reviews - A Short History of Cahiers du Cinema.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_002557", "title": "Book Reviews - Dekalog 3: On Film Festivals / Film Festival Yearbook 1: The Festival Circuit / Film Festival Yearbook 2: Film Festivals and Imagined Communities.", "pages": "pp. 62-63 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002553", "title": "Staff Recommendations - The T.A.M.I Show."}
-next: {"id": "upfiperiod_002555", "title": "Book Reviews - Robert Bresson: A Passion for Film."}
-citations: {"chicago": "Dan Georgakas, “Staff Recommendations - A Touch of Spice,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 58.", "mla": "Georgakas, Dan. “Staff Recommendations - A Touch of Spice.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 58.", "apa": "Georgakas, D. (2010, Summer). Staff Recommendations - A Touch of Spice. <em>Cineaste</em>, <em>35</em>(3), 58."}
+nearby: [{"id": "upfiperiod_002551", "title": "Staff Recommendations. The Last Stage.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002552", "title": "Staff Recommendations. Dogora.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002553", "title": "Staff Recommendations. The T.A.M.I Show.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_002554", "title": "Staff Recommendations. A Touch of Spice.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_002555", "title": "Book Reviews. Robert Bresson: A Passion for Film.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002556", "title": "Book Reviews. A Short History of Cahiers du Cinema.", "pages": "pp. 60-62 (3 p)", "here": false}, {"id": "upfiperiod_002557", "title": "Book Reviews. Dekalog 3: On Film Festivals / Film Festival Yearbook 1: The Festival Circuit / Film Festival Yearbook 2: Film Festivals and Imagined Communities.", "pages": "pp. 62-63 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002553", "title": "Staff Recommendations. The T.A.M.I Show."}
+next: {"id": "upfiperiod_002555", "title": "Book Reviews. Robert Bresson: A Passion for Film."}
+citations: {"chicago": "Dan Georgakas, “Staff Recommendations. A Touch of Spice,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 58.", "mla": "Georgakas, Dan. “Staff Recommendations. A Touch of Spice.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 58.", "apa": "Georgakas, D. (2010, Summer). Staff Recommendations. A Touch of Spice. <em>Cineaste</em>, <em>35</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

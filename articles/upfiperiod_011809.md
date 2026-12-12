@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discs - The hound of the baskervilles."
-title_html: "Discs - The hound of the baskervilles."
+title: "Discs. The hound of the baskervilles."
+title_html: "Discs. The hound of the baskervilles."
 permalink: "/articles/upfiperiod_011809.html"
 objectid: "upfiperiod_011809"
 article_identifier: "UPFI-TCC-PER-00164.028"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 28
 issue_total: 43
-nearby: [{"id": "upfiperiod_011806", "title": "Discs - The demoniacs.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_011807", "title": "Discs - Fascination; the living dead girl; requiem for a vampire.", "pages": "pp. 48-51 (3 p)", "here": false}, {"id": "upfiperiod_011808", "title": "Discs - Gulliver's travels.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_011809", "title": "Discs - The hound of the baskervilles.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_011810", "title": "Discs - Lips of blood.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011811", "title": "Discs - Night tide.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011812", "title": "Discs - Piranha.", "pages": "pp. 56-58 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011808", "title": "Discs - Gulliver's travels."}
-next: {"id": "upfiperiod_011810", "title": "Discs - Lips of blood."}
-citations: {"chicago": "Darren Gross, “Discs - The hound of the baskervilles,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 52–53.", "mla": "Gross, Darren. “Discs - The hound of the baskervilles.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 52–53.", "apa": "Gross, D. (2000, Apr). Discs - The hound of the baskervilles. <em>Video Watchdog</em>, <em>1</em>(58), 52–53."}
+nearby: [{"id": "upfiperiod_011806", "title": "Discs. The demoniacs.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_011807", "title": "Discs. Fascination; the living dead girl; requiem for a vampire.", "pages": "pp. 48-51 (3 p)", "here": false}, {"id": "upfiperiod_011808", "title": "Discs. Gulliver's travels.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_011809", "title": "Discs. The hound of the baskervilles.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_011810", "title": "Discs. Lips of blood.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_011811", "title": "Discs. Night tide.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_011812", "title": "Discs. Piranha.", "pages": "pp. 56-58 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011808", "title": "Discs. Gulliver's travels."}
+next: {"id": "upfiperiod_011810", "title": "Discs. Lips of blood."}
+citations: {"chicago": "Darren Gross, “Discs. The hound of the baskervilles,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 52–53.", "mla": "Gross, Darren. “Discs. The hound of the baskervilles.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, pp. 52–53.", "apa": "Gross, D. (2000, Apr). Discs. The hound of the baskervilles. <em>Video Watchdog</em>, <em>1</em>(58), 52–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

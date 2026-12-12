@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Middleton's changeling."
-title_html: "Reviews - Middleton's changeling."
+title: "Reviews. Middleton's changeling."
+title_html: "Reviews. Middleton's changeling."
 permalink: "/articles/upfiperiod_007963.html"
 objectid: "upfiperiod_007963"
 article_identifier: "UPFI-TCC-PER-00119.029"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 29
 issue_total: 97
-nearby: [{"id": "upfiperiod_007960", "title": "Reviews - Kundun.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007961", "title": "Reviews - Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews - The man in the iron mask.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007963", "title": "Reviews - Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_007964", "title": "Reviews - Money talks.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007965", "title": "Reviews - Mortal kombat 2 annihilation.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007966", "title": "Reviews - Mother and son/ mat i syn/ mutter und sohn.", "pages": "pp. 46-47 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007962", "title": "Reviews - The man in the iron mask."}
-next: {"id": "upfiperiod_007964", "title": "Reviews - Money talks."}
-citations: {"chicago": "Tex Penthollow, “Reviews - Middleton's changeling,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 43–44.", "mla": "Penthollow, Tex. “Reviews - Middleton's changeling.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 43–44.", "apa": "Penthollow, T. (1998, Apr). Reviews - Middleton's changeling. <em>Sight and Sound</em>, <em>8</em>(4), 43–44."}
+nearby: [{"id": "upfiperiod_007960", "title": "Reviews. Kundun.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_007961", "title": "Reviews. Love etc.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_007962", "title": "Reviews. The man in the iron mask.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007963", "title": "Reviews. Middleton's changeling.", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_007964", "title": "Reviews. Money talks.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007965", "title": "Reviews. Mortal kombat 2 annihilation.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007966", "title": "Reviews. Mother and son/ mat i syn/ mutter und sohn.", "pages": "pp. 46-47 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007962", "title": "Reviews. The man in the iron mask."}
+next: {"id": "upfiperiod_007964", "title": "Reviews. Money talks."}
+citations: {"chicago": "Tex Penthollow, “Reviews. Middleton's changeling,” <em>Sight and Sound</em> 8, no. 4 (Apr 1998): 43–44.", "mla": "Penthollow, Tex. “Reviews. Middleton's changeling.” <em>Sight and Sound</em>, vol. 8, no. 4, Apr 1998, pp. 43–44.", "apa": "Penthollow, T. (1998, Apr). Reviews. Middleton's changeling. <em>Sight and Sound</em>, <em>8</em>(4), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

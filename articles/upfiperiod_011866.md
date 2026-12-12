@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Ramsey's rambles - Story of a love affair."
-title_html: "Ramsey's rambles - Story of a love affair."
+title: "Ramsey's rambles. Story of a love affair."
+title_html: "Ramsey's rambles. Story of a love affair."
 permalink: "/articles/upfiperiod_011866.html"
 objectid: "upfiperiod_011866"
 article_identifier: "UPFI-TCC-PER-00166.012"
@@ -26,10 +26,10 @@ issue_year: "2008"
 link_external: ""
 position: 12
 issue_total: 31
-nearby: [{"id": "upfiperiod_011863", "title": "Dog bytes - P2.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011864", "title": "Dog bytes - Phase IV.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011865", "title": "Dog bytes - Tobor the great.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011866", "title": "Ramsey's rambles - Story of a love affair.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_011867", "title": "Rodd dana: the actor with a 3-d name.", "pages": "pp. 16-37 (22 p)", "here": false}, {"id": "upfiperiod_011868", "title": "DVD spotlight - The Lawrence Jordan album.", "pages": "pp. 38-44 (7 p)", "here": false}, {"id": "upfiperiod_011869", "title": "DVDs - The booth.", "pages": "p. 47 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011865", "title": "Dog bytes - Tobor the great."}
+nearby: [{"id": "upfiperiod_011863", "title": "Dog bytes. P2.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_011864", "title": "Dog bytes. Phase IV.", "pages": "pp. 11-12 (2 p)", "here": false}, {"id": "upfiperiod_011865", "title": "Dog bytes. Tobor the great.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011866", "title": "Ramsey's rambles. Story of a love affair.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_011867", "title": "Rodd dana: the actor with a 3-d name.", "pages": "pp. 16-37 (22 p)", "here": false}, {"id": "upfiperiod_011868", "title": "DVD spotlight. The Lawrence Jordan album.", "pages": "pp. 38-44 (7 p)", "here": false}, {"id": "upfiperiod_011869", "title": "DVDs. The booth.", "pages": "p. 47 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011865", "title": "Dog bytes. Tobor the great."}
 next: {"id": "upfiperiod_011867", "title": "Rodd dana: the actor with a 3-d name."}
-citations: {"chicago": "Ramsey Campbell, “Ramsey's rambles - Story of a love affair,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 14–15.", "mla": "Campbell, Ramsey. “Ramsey's rambles - Story of a love affair.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 14–15.", "apa": "Campbell, R. (2008, Sept). Ramsey's rambles - Story of a love affair. <em>Video Watchdog</em>, <em>1</em>(143), 14–15."}
+citations: {"chicago": "Ramsey Campbell, “Ramsey's rambles. Story of a love affair,” <em>Video Watchdog</em> 1, no. 143 (Sept 2008): 14–15.", "mla": "Campbell, Ramsey. “Ramsey's rambles. Story of a love affair.” <em>Video Watchdog</em>, vol. 1, no. 143, Sept 2008, pp. 14–15.", "apa": "Campbell, R. (2008, Sept). Ramsey's rambles. Story of a love affair. <em>Video Watchdog</em>, <em>1</em>(143), 14–15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

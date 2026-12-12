@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Personal bests - Tony Rayns."
-title_html: "Personal bests - Tony Rayns."
+title: "Personal bests. Tony Rayns."
+title_html: "Personal bests. Tony Rayns."
 permalink: "/articles/upfiperiod_010909.html"
 objectid: "upfiperiod_010909"
 article_identifier: "UPFI-TCC-PER-00160.058"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 58
 issue_total: 132
-nearby: [{"id": "upfiperiod_010906", "title": "Personal bests - Geoffrey O'Brien.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010907", "title": "Personal bests - Matias Pineiro.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010908", "title": "Personal bests - Nick Pinkerton.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010909", "title": "Personal bests - Tony Rayns.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_010910", "title": "Personal bests - Jonathan Romney.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010911", "title": "Personal bests - Paul Schrader.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010912", "title": "Personal bests - Michael Sragow.", "pages": "p. 43 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010908", "title": "Personal bests - Nick Pinkerton."}
-next: {"id": "upfiperiod_010910", "title": "Personal bests - Jonathan Romney."}
-citations: {"chicago": "Tony Rayns, “Personal bests - Tony Rayns,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 42.", "mla": "Rayns, Tony. “Personal bests - Tony Rayns.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 42.", "apa": "Rayns, T. (2016, Jan-Feb). Personal bests - Tony Rayns. <em>Film Comment</em>, <em>52</em>(1), 42."}
+nearby: [{"id": "upfiperiod_010906", "title": "Personal bests. Geoffrey O'Brien.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010907", "title": "Personal bests. Matias Pineiro.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010908", "title": "Personal bests. Nick Pinkerton.", "pages": "p. 42 (1 p)", "here": false}, {"id": "upfiperiod_010909", "title": "Personal bests. Tony Rayns.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_010910", "title": "Personal bests. Jonathan Romney.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010911", "title": "Personal bests. Paul Schrader.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_010912", "title": "Personal bests. Michael Sragow.", "pages": "p. 43 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010908", "title": "Personal bests. Nick Pinkerton."}
+next: {"id": "upfiperiod_010910", "title": "Personal bests. Jonathan Romney."}
+citations: {"chicago": "Tony Rayns, “Personal bests. Tony Rayns,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 42.", "mla": "Rayns, Tony. “Personal bests. Tony Rayns.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 42.", "apa": "Rayns, T. (2016, Jan-Feb). Personal bests. Tony Rayns. <em>Film Comment</em>, <em>52</em>(1), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

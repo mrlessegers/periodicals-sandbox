@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Lucie Aubrac."
-title_html: "Reviews - Lucie Aubrac."
+title: "Reviews. Lucie Aubrac."
+title_html: "Reviews. Lucie Aubrac."
 permalink: "/articles/upfiperiod_007750.html"
 objectid: "upfiperiod_007750"
 article_identifier: "UPFI-TCC-PER-00117.066"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 66
 issue_total: 129
-nearby: [{"id": "upfiperiod_007747", "title": "Reviews - In & out.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007748", "title": "Reviews - I went down.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007749", "title": "Reviews - The jackal.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007750", "title": "Reviews - Lucie Aubrac.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_007751", "title": "Reviews - Resurrection man.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007752", "title": "Reviews - Sick the life & death of Bob Flanagan, supermasochist.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007753", "title": "Reviews - Spice world.", "pages": "p. 49 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007749", "title": "Reviews - The jackal."}
-next: {"id": "upfiperiod_007751", "title": "Reviews - Resurrection man."}
-citations: {"chicago": "Chris Darke, “Reviews - Lucie Aubrac,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 46–47.", "mla": "Darke, Chris. “Reviews - Lucie Aubrac.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, pp. 46–47.", "apa": "Darke, C. (1998, Feb). Reviews - Lucie Aubrac. <em>Sight and Sound</em>, <em>8</em>(2), 46–47."}
+nearby: [{"id": "upfiperiod_007747", "title": "Reviews. In & out.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_007748", "title": "Reviews. I went down.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007749", "title": "Reviews. The jackal.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007750", "title": "Reviews. Lucie Aubrac.", "pages": "pp. 46-47 (2 p)", "here": true}, {"id": "upfiperiod_007751", "title": "Reviews. Resurrection man.", "pages": "pp. 47-48 (2 p)", "here": false}, {"id": "upfiperiod_007752", "title": "Reviews. Sick the life & death of Bob Flanagan, supermasochist.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007753", "title": "Reviews. Spice world.", "pages": "p. 49 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007749", "title": "Reviews. The jackal."}
+next: {"id": "upfiperiod_007751", "title": "Reviews. Resurrection man."}
+citations: {"chicago": "Chris Darke, “Reviews. Lucie Aubrac,” <em>Sight and Sound</em> 8, no. 2 (Feb 1998): 46–47.", "mla": "Darke, Chris. “Reviews. Lucie Aubrac.” <em>Sight and Sound</em>, vol. 8, no. 2, Feb 1998, pp. 46–47.", "apa": "Darke, C. (1998, Feb). Reviews. Lucie Aubrac. <em>Sight and Sound</em>, <em>8</em>(2), 46–47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

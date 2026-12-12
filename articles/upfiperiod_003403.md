@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Extase."
-title_html: "Video - <em>Extase</em>."
+title: "Video. Extase."
+title_html: "Video. <em>Extase</em>."
 permalink: "/articles/upfiperiod_003403.html"
 objectid: "upfiperiod_003403"
 article_identifier: "UPFI-TCC-PER-00079.107"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 107
 issue_total: 151
-nearby: [{"id": "upfiperiod_003400", "title": "Video - <em>Eat a Bowl of Tea</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003401", "title": "Video - <em>Eight Men Out</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003402", "title": "Video - <em>Europa</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003403", "title": "Video - <em>Extase</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003404", "title": "Video - <em>Finian's Rainbow</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003405", "title": "Video - <em>The First of the Few</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003406", "title": "Video - <em>The First Power</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003402", "title": "Video - <em>Europa</em>."}
-next: {"id": "upfiperiod_003404", "title": "Video - <em>Finian's Rainbow</em>."}
-citations: {"chicago": "William Green, “Video - <em>Extase</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 68.", "mla": "Green, William. “Video - <em>Extase</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 68.", "apa": "Green, W. (1992, Oct). Video - Extase. <em>Sight and Sound</em>, <em>2</em>(6), 68."}
+nearby: [{"id": "upfiperiod_003400", "title": "Video. <em>Eat a Bowl of Tea</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003401", "title": "Video. <em>Eight Men Out</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003402", "title": "Video. <em>Europa</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003403", "title": "Video. <em>Extase</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003404", "title": "Video. <em>Finian's Rainbow</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003405", "title": "Video. <em>The First of the Few</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003406", "title": "Video. <em>The First Power</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003402", "title": "Video. <em>Europa</em>."}
+next: {"id": "upfiperiod_003404", "title": "Video. <em>Finian's Rainbow</em>."}
+citations: {"chicago": "William Green, “Video. <em>Extase</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 68.", "mla": "Green, William. “Video. <em>Extase</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, p. 68.", "apa": "Green, W. (1992, Oct). Video. Extase. <em>Sight and Sound</em>, <em>2</em>(6), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

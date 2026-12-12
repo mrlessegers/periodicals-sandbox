@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Hard men."
-title_html: "Video - Hard men."
+title: "Video. Hard men."
+title_html: "Video. Hard men."
 permalink: "/articles/upfiperiod_007450.html"
 objectid: "upfiperiod_007450"
 article_identifier: "UPFI-TCC-PER-00114.087"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 87
 issue_total: 134
-nearby: [{"id": "upfiperiod_007447", "title": "Video - The portraits of a lady.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007448", "title": "Video - Irma vep.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007449", "title": "Video - Carla's song.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007450", "title": "Video - Hard men.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007451", "title": "Video - Remember me?.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007452", "title": "Video - The saint.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007453", "title": "Video - Set it off.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007449", "title": "Video - Carla's song."}
-next: {"id": "upfiperiod_007451", "title": "Video - Remember me?."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Hard men,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Hard men.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video - Hard men. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
+nearby: [{"id": "upfiperiod_007447", "title": "Video. The portraits of a lady.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007448", "title": "Video. Irma vep.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_007449", "title": "Video. Carla's song.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007450", "title": "Video. Hard men.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007451", "title": "Video. Remember me?.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007452", "title": "Video. The saint.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007453", "title": "Video. Set it off.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007449", "title": "Video. Carla's song."}
+next: {"id": "upfiperiod_007451", "title": "Video. Remember me?."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Hard men,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Hard men.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Nov). Video. Hard men. <em>Sight and Sound</em>, <em>7</em>(11), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

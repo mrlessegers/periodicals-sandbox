@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - Vanity Fair."
-title_html: "Review - Vanity Fair. "
+title: "Review. Vanity Fair."
+title_html: "Review. Vanity Fair."
 permalink: "/articles/upfiperiod_009543.html"
 objectid: "upfiperiod_009543"
 article_identifier: "UPFI-TCC-PER-00142.033"
@@ -26,10 +26,10 @@ issue_year: "2004"
 link_external: ""
 position: 33
 issue_total: 48
-nearby: [{"id": "upfiperiod_009540", "title": "Festivals - Los Angeles Film Festival: left coast. ", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009541", "title": "Festivals - Los Angeles Film Festival: So You Want to be a Rock & Roll Star.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009542", "title": "Review - Anatomy of Hell.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009543", "title": "Review - Vanity Fair. ", "pages": "pp. 72-73 (2 p)", "here": true}, {"id": "upfiperiod_009544", "title": "Review - Bright Future. ", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009545", "title": "Off the Shelf - The Dictator as Movie Mogul.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009546", "title": "Off the Shelf - In Brief: Abel Ferrara: The Moral Vision.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009542", "title": "Review - Anatomy of Hell."}
-next: {"id": "upfiperiod_009544", "title": "Review - Bright Future. "}
-citations: {"chicago": "Michael Agger, “Review - Vanity Fair,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 72–73.", "mla": "Agger, Michael. “Review - Vanity Fair.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, pp. 72–73.", "apa": "Agger, M. (2004, Sept-Oct). Review - Vanity Fair. <em>Film Comment</em>, <em>40</em>(5), 72–73."}
+nearby: [{"id": "upfiperiod_009540", "title": "Festivals. Los Angeles Film Festival: left coast.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009541", "title": "Festivals. Los Angeles Film Festival: So You Want to be a Rock & Roll Star.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_009542", "title": "Review. Anatomy of Hell.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_009543", "title": "Review. Vanity Fair.", "pages": "pp. 72-73 (2 p)", "here": true}, {"id": "upfiperiod_009544", "title": "Review. Bright Future.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_009545", "title": "Off the Shelf. The Dictator as Movie Mogul.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009546", "title": "Off the Shelf. In Brief: Abel Ferrara: The Moral Vision.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009542", "title": "Review. Anatomy of Hell."}
+next: {"id": "upfiperiod_009544", "title": "Review. Bright Future."}
+citations: {"chicago": "Michael Agger, “Review. Vanity Fair,” <em>Film Comment</em> 40, no. 5 (Sept-Oct 2004): 72–73.", "mla": "Agger, Michael. “Review. Vanity Fair.” <em>Film Comment</em>, vol. 40, no. 5, Sept-Oct 2004, pp. 72–73.", "apa": "Agger, M. (2004, Sept-Oct). Review. Vanity Fair. <em>Film Comment</em>, <em>40</em>(5), 72–73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

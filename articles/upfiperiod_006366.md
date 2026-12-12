@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - A Feast at Midnight."
-title_html: "Video - <em>A Feast at Midnight</em>."
+title: "Video. A Feast at Midnight."
+title_html: "Video. <em>A Feast at Midnight</em>."
 permalink: "/articles/upfiperiod_006366.html"
 objectid: "upfiperiod_006366"
 article_identifier: "UPFI-TCC-PER-00104.137"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 137
 issue_total: 162
-nearby: [{"id": "upfiperiod_006363", "title": "Video - <em>Don Juan DeMarco</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006364", "title": "Video - <em>Drop Zone</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006365", "title": "Video - <em>Farinelli il castrato</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006366", "title": "Video - <em>A Feast at Midnight</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006367", "title": "Video - <em>Forever England</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006368", "title": "Video - <em>Frankenstein and the Monster from Hell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006369", "title": "Video - <em>Frankenstein Must Be Destroyed</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006365", "title": "Video - <em>Farinelli il castrato</em>."}
-next: {"id": "upfiperiod_006367", "title": "Video - <em>Forever England</em>."}
-citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video - <em>A Feast at Midnight</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video - <em>A Feast at Midnight</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 70.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video - A Feast at Midnight. <em>Sight and Sound</em>, <em>6</em>(5), 70."}
+nearby: [{"id": "upfiperiod_006363", "title": "Video. <em>Don Juan DeMarco</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006364", "title": "Video. <em>Drop Zone</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006365", "title": "Video. <em>Farinelli il castrato</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006366", "title": "Video. <em>A Feast at Midnight</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_006367", "title": "Video. <em>Forever England</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006368", "title": "Video. <em>Frankenstein and the Monster from Hell</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_006369", "title": "Video. <em>Frankenstein Must Be Destroyed</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006365", "title": "Video. <em>Farinelli il castrato</em>."}
+next: {"id": "upfiperiod_006367", "title": "Video. <em>Forever England</em>."}
+citations: {"chicago": "Mark Kermode and Geoffrey Macnab, “Video. <em>A Feast at Midnight</em>,” <em>Sight and Sound</em> 6, no. 5 (May 1996): 70.", "mla": "Kermode, Mark, and Geoffrey Macnab. “Video. <em>A Feast at Midnight</em>.” <em>Sight and Sound</em>, vol. 6, no. 5, May 1996, p. 70.", "apa": "Kermode, M. & Macnab, G. (1996, May). Video. A Feast at Midnight. <em>Sight and Sound</em>, <em>6</em>(5), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

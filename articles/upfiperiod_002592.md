@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s."
-title_html: "Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s."
+title: "Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s."
+title_html: "Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s."
 permalink: "/articles/upfiperiod_002592.html"
 objectid: "upfiperiod_002592"
 article_identifier: "UPFI-TCC-PER-00066.025"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 25
 issue_total: 34
-nearby: [{"id": "upfiperiod_002589", "title": "Staff Recommendations - Le Grand jeu.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002590", "title": "Staff Recommendations - Stars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002591", "title": "Staff Recommendations - Topsy-Turvy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002592", "title": "Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002593", "title": "Book Reviews - Left of Hollywood: Cinema, Modernism, and the Emergence of U.S. Radical Film Culture.", "pages": "pp. 63-65 (3 p)", "here": false}, {"id": "upfiperiod_002594", "title": "Book Reviews - They Live.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_002595", "title": "Book Reviews - Soul Searching: Black-Themed Cinema from the March on Washington to the Rise of Blaxploitation.", "pages": "pp. 66-68 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002591", "title": "Staff Recommendations - Topsy-Turvy."}
-next: {"id": "upfiperiod_002593", "title": "Book Reviews - Left of Hollywood: Cinema, Modernism, and the Emergence of U.S. Radical Film Culture."}
-citations: {"chicago": "Christoph Huber, “Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 62–63.", "mla": "Huber, Christoph. “Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, pp. 62–63.", "apa": "Huber, C. (2011, Summer). Book Reviews - Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s. <em>Cineaste</em>, <em>36</em>(3), 62–63."}
+nearby: [{"id": "upfiperiod_002589", "title": "Staff Recommendations. Le Grand jeu.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002590", "title": "Staff Recommendations. Stars.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002591", "title": "Staff Recommendations. Topsy-Turvy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_002592", "title": "Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002593", "title": "Book Reviews. Left of Hollywood: Cinema, Modernism, and the Emergence of U.S. Radical Film Culture.", "pages": "pp. 63-65 (3 p)", "here": false}, {"id": "upfiperiod_002594", "title": "Book Reviews. They Live.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_002595", "title": "Book Reviews. Soul Searching: Black-Themed Cinema from the March on Washington to the Rise of Blaxploitation.", "pages": "pp. 66-68 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002591", "title": "Staff Recommendations. Topsy-Turvy."}
+next: {"id": "upfiperiod_002593", "title": "Book Reviews. Left of Hollywood: Cinema, Modernism, and the Emergence of U.S. Radical Film Culture."}
+citations: {"chicago": "Christoph Huber, “Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 62–63.", "mla": "Huber, Christoph. “Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, pp. 62–63.", "apa": "Huber, C. (2011, Summer). Book Reviews. Scandanavian Blue: The Erotic Cinema of Sweden and Denmark in the 1960s and 1970s. <em>Cineaste</em>, <em>36</em>(3), 62–63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

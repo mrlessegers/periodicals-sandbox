@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Perspective on Stanley Kubrick."
-title_html: "Books - <em>Perspective on Stanley Kubrick</em>."
+title: "Books. Perspective on Stanley Kubrick."
+title_html: "Books. <em>Perspective on Stanley Kubrick</em>."
 permalink: "/articles/upfiperiod_006757.html"
 objectid: "upfiperiod_006757"
 article_identifier: "UPFI-TCC-PER-00108.031"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 31
 issue_total: 133
-nearby: [{"id": "upfiperiod_006754", "title": "Books - <em>The Life and Death of Colonel Blimp</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006755", "title": "Books - <em>In/Difference Spaces: Place and Memory in Visual Culture</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006756", "title": "Books - <em>Pasolini: Forms of Subjectivity</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006757", "title": "Books - <em>Perspective on Stanley Kubrick</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006758", "title": "Books - <em>Reel to Real: Race, Sex, and Class at the Movies</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006759", "title": "Books - <em>The Use of Arthurian Legend in Hollywood Flm: From Connecticut Yankees to Fisher Kings</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006760", "title": "Books - <em>After Theory</em>.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006756", "title": "Books - <em>Pasolini: Forms of Subjectivity</em>."}
-next: {"id": "upfiperiod_006758", "title": "Books - <em>Reel to Real: Race, Sex, and Class at the Movies</em>."}
-citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books - <em>Perspective on Stanley Kubrick</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 34.", "mla": "Christie, Ian, et al. “Books - <em>Perspective on Stanley Kubrick</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 34.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books - Perspective on Stanley Kubrick. <em>Sight and Sound</em>, <em>7</em>(5), 34."}
+nearby: [{"id": "upfiperiod_006754", "title": "Books. <em>The Life and Death of Colonel Blimp</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006755", "title": "Books. <em>In/Difference Spaces: Place and Memory in Visual Culture</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006756", "title": "Books. <em>Pasolini: Forms of Subjectivity</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006757", "title": "Books. <em>Perspective on Stanley Kubrick</em>.", "pages": "p. 34 (1 p)", "here": true}, {"id": "upfiperiod_006758", "title": "Books. <em>Reel to Real: Race, Sex, and Class at the Movies</em>.", "pages": "p. 34 (1 p)", "here": false}, {"id": "upfiperiod_006759", "title": "Books. <em>The Use of Arthurian Legend in Hollywood Flm: From Connecticut Yankees to Fisher Kings</em>.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_006760", "title": "Books. <em>After Theory</em>.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006756", "title": "Books. <em>Pasolini: Forms of Subjectivity</em>."}
+next: {"id": "upfiperiod_006758", "title": "Books. <em>Reel to Real: Race, Sex, and Class at the Movies</em>."}
+citations: {"chicago": "Ian Christie, Peter Matthews and Nick Roddick, “Books. <em>Perspective on Stanley Kubrick</em>,” <em>Sight and Sound</em> 7, no. 5 (May 1997): 34.", "mla": "Christie, Ian, et al. “Books. <em>Perspective on Stanley Kubrick</em>.” <em>Sight and Sound</em>, vol. 7, no. 5, May 1997, p. 34.", "apa": "Christie, I., Matthews, P., & Roddick, N. (1997, May). Books. Perspective on Stanley Kubrick. <em>Sight and Sound</em>, <em>7</em>(5), 34."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

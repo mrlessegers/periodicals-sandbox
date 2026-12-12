@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Everyone Says I Love You."
-title_html: "Reviews - <em>Everyone Says I Love You</em>."
+title: "Reviews. Everyone Says I Love You."
+title_html: "Reviews. <em>Everyone Says I Love You</em>."
 permalink: "/articles/upfiperiod_006647.html"
 objectid: "upfiperiod_006647"
 article_identifier: "UPFI-TCC-PER-00107.019"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 19
 issue_total: 97
-nearby: [{"id": "upfiperiod_006644", "title": "Reviews - <em>The Boy from Mercury</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006645", "title": "Reviews - <em>Dante's Peak</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_006646", "title": "Reviews - <em>Driftwood</em>.", "pages": "pp. 39 (1 p)", "here": false}, {"id": "upfiperiod_006647", "title": "Reviews - <em>Everyone Says I Love You</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_006648", "title": "Reviews - <em>Fever Pitch</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006649", "title": "Reviews - <em>The Funeral</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006650", "title": "Reviews - <em>Larger Than Life</em>.", "pages": "pp. 43-44 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_006646", "title": "Reviews - <em>Driftwood</em>."}
-next: {"id": "upfiperiod_006648", "title": "Reviews - <em>Fever Pitch</em>."}
-citations: {"chicago": "Jonathan Romney, “Reviews - <em>Everyone Says I Love You</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 40–41.", "mla": "Romney, Jonathan. “Reviews - <em>Everyone Says I Love You</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, pp. 40–41.", "apa": "Romney, J. (1997, Apr). Reviews - Everyone Says I Love You. <em>Sight and Sound</em>, <em>7</em>(4), 40–41."}
+nearby: [{"id": "upfiperiod_006644", "title": "Reviews. <em>The Boy from Mercury</em>.", "pages": "p. 37 (1 p)", "here": false}, {"id": "upfiperiod_006645", "title": "Reviews. <em>Dante's Peak</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_006646", "title": "Reviews. <em>Driftwood</em>.", "pages": "pp. 39 (1 p)", "here": false}, {"id": "upfiperiod_006647", "title": "Reviews. <em>Everyone Says I Love You</em>.", "pages": "pp. 40-41 (2 p)", "here": true}, {"id": "upfiperiod_006648", "title": "Reviews. <em>Fever Pitch</em>.", "pages": "pp. 41-42 (2 p)", "here": false}, {"id": "upfiperiod_006649", "title": "Reviews. <em>The Funeral</em>.", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_006650", "title": "Reviews. <em>Larger Than Life</em>.", "pages": "pp. 43-44 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_006646", "title": "Reviews. <em>Driftwood</em>."}
+next: {"id": "upfiperiod_006648", "title": "Reviews. <em>Fever Pitch</em>."}
+citations: {"chicago": "Jonathan Romney, “Reviews. <em>Everyone Says I Love You</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 40–41.", "mla": "Romney, Jonathan. “Reviews. <em>Everyone Says I Love You</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, pp. 40–41.", "apa": "Romney, J. (1997, Apr). Reviews. Everyone Says I Love You. <em>Sight and Sound</em>, <em>7</em>(4), 40–41."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

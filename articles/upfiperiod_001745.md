@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Iranian New Wave - Government Policies."
-title_html: "Iranian New Wave - Government Policies. "
+title: "Iranian New Wave. Government Policies."
+title_html: "Iranian New Wave. Government Policies."
 permalink: "/articles/upfiperiod_001745.html"
 objectid: "upfiperiod_001745"
 article_identifier: "UPFI-TCC-PER-00039.028"
@@ -26,10 +26,10 @@ issue_year: "1993-1994"
 link_external: ""
 position: 28
 issue_total: 28
-nearby: [{"id": "upfiperiod_001742", "title": "Iranian New Wave - The Poster as Individual Idiom.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_001743", "title": "Iranian New Wave - The Short Film: Staying Afloat.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_001744", "title": "Iranian New Wave - In the Eyes of a Foreign Addict. ", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_001745", "title": "Iranian New Wave - Government Policies. ", "pages": "pp. 64-65 (2 p)", "here": true}]
-prev: {"id": "upfiperiod_001744", "title": "Iranian New Wave - In the Eyes of a Foreign Addict. "}
+nearby: [{"id": "upfiperiod_001742", "title": "Iranian New Wave. The Poster as Individual Idiom.", "pages": "pp. 58-60 (3 p)", "here": false}, {"id": "upfiperiod_001743", "title": "Iranian New Wave. The Short Film: Staying Afloat.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_001744", "title": "Iranian New Wave. In the Eyes of a Foreign Addict.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_001745", "title": "Iranian New Wave. Government Policies.", "pages": "pp. 64-65 (2 p)", "here": true}]
+prev: {"id": "upfiperiod_001744", "title": "Iranian New Wave. In the Eyes of a Foreign Addict."}
 next: null
-citations: {"chicago": "Mohammad-Mehdi Dadgoo, “Iranian New Wave - Government Policies,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 64–65.", "mla": "Dadgoo, Mohammad-Mehdi. “Iranian New Wave - Government Policies.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 64–65.", "apa": "Dadgoo, M. M. (1993-1994, Winter). Iranian New Wave - Government Policies. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 64–65."}
+citations: {"chicago": "Mohammad-Mehdi Dadgoo, “Iranian New Wave. Government Policies,” <em>Cinemaya: The Asian Film Quarterly</em> 22, no. 1 (Winter 1993-1994): 64–65.", "mla": "Dadgoo, Mohammad-Mehdi. “Iranian New Wave. Government Policies.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 22, no. 1, Winter 1993-1994, pp. 64–65.", "apa": "Dadgoo, M. M. (1993-1994, Winter). Iranian New Wave. Government Policies. <em>Cinemaya: The Asian Film Quarterly</em>, <em>22</em>(1), 64–65."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

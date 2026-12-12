@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - Rewinding the panic."
-title_html: "Editorial - Rewinding the panic."
+title: "Editorial. Rewinding the panic."
+title_html: "Editorial. Rewinding the panic."
 permalink: "/articles/upfiperiod_003979.html"
 objectid: "upfiperiod_003979"
 article_identifier: "UPFI-TCC-PER-00084.001"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 1
 issue_total: 123
-nearby: [{"id": "upfiperiod_003979", "title": "Editorial - Rewinding the panic.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003980", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_003981", "title": "European TV - Licensing lore.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003982", "title": "Future Chic.", "pages": "pp. 6-10 (5 p)", "here": false}]
+nearby: [{"id": "upfiperiod_003979", "title": "Editorial. Rewinding the panic.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003980", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_003981", "title": "European TV - Licensing lore.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003982", "title": "Future Chic.", "pages": "pp. 6-10 (5 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_003980", "title": "The Business."}
-citations: {"chicago": "Philip Dodd, “Editorial - Rewinding the panic,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 3.", "mla": "Dodd, Philip. “Editorial - Rewinding the panic.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 3.", "apa": "Dodd, P. (1994, Jan). Editorial - Rewinding the panic. <em>Sight and Sound</em>, <em>4</em>(1), 3."}
+citations: {"chicago": "Philip Dodd, “Editorial. Rewinding the panic,” <em>Sight and Sound</em> 4, no. 1 (Jan 1994): 3.", "mla": "Dodd, Philip. “Editorial. Rewinding the panic.” <em>Sight and Sound</em>, vol. 4, no. 1, Jan 1994, p. 3.", "apa": "Dodd, P. (1994, Jan). Editorial. Rewinding the panic. <em>Sight and Sound</em>, <em>4</em>(1), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

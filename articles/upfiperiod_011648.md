@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - Attack of the 60 food centerfold / Bikini drive in."
-title_html: "Video tapevine - Attack of the 60 food centerfold / Bikini drive in. "
+title: "Video tapevine. Attack of the 60 food centerfold / Bikini drive in."
+title_html: "Video tapevine. Attack of the 60 food centerfold / Bikini drive in."
 permalink: "/articles/upfiperiod_011648.html"
 objectid: "upfiperiod_011648"
 article_identifier: "UPFI-TCC-PER-00161.011"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 11
 issue_total: 53
-nearby: [{"id": "upfiperiod_011645", "title": "Watchdog news - Classic clips.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_011646", "title": "Seven more footprints.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011647", "title": "Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011648", "title": "Video tapevine - Attack of the 60 food centerfold / Bikini drive in. ", "pages": "pp. 8-9 (2 p)", "here": true}, {"id": "upfiperiod_011649", "title": "Video tapevine - The black castle.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011650", "title": "Video tapevine - Black friday.", "pages": "pp. 10-11 (2 p0", "here": false}, {"id": "upfiperiod_011651", "title": "Video tapevine - Dr. Goldfoot and the bikini machine / Dr. Goldfoot and the girl bombs.", "pages": "pp. 11-13 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_011645", "title": "Watchdog news. Classic clips.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_011646", "title": "Seven more footprints.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011647", "title": "Retitlings.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_011648", "title": "Video tapevine. Attack of the 60 food centerfold / Bikini drive in.", "pages": "pp. 8-9 (2 p)", "here": true}, {"id": "upfiperiod_011649", "title": "Video tapevine. The black castle.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011650", "title": "Video tapevine. Black friday.", "pages": "pp. 10-11 (2 p0", "here": false}, {"id": "upfiperiod_011651", "title": "Video tapevine. Dr. Goldfoot and the bikini machine / Dr. Goldfoot and the girl bombs.", "pages": "pp. 11-13 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_011647", "title": "Retitlings."}
-next: {"id": "upfiperiod_011649", "title": "Video tapevine - The black castle."}
-citations: {"chicago": "John Charles, “Video tapevine - Attack of the 60 food centerfold / Bikini drive in,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 8–9.", "mla": "Charles, John. “Video tapevine - Attack of the 60 food centerfold / Bikini drive in.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 8–9.", "apa": "Charles, J. (1995, Sept-Dec). Video tapevine - Attack of the 60 food centerfold / Bikini drive in. <em>Video Watchdog</em>, <em>1</em>(30), 8–9."}
+next: {"id": "upfiperiod_011649", "title": "Video tapevine. The black castle."}
+citations: {"chicago": "John Charles, “Video tapevine. Attack of the 60 food centerfold / Bikini drive in,” <em>Video Watchdog</em> 1, no. 30 (Sept-Dec 1995): 8–9.", "mla": "Charles, John. “Video tapevine. Attack of the 60 food centerfold / Bikini drive in.” <em>Video Watchdog</em>, vol. 1, no. 30, Sept-Dec 1995, pp. 8–9.", "apa": "Charles, J. (1995, Sept-Dec). Video tapevine. Attack of the 60 food centerfold / Bikini drive in. <em>Video Watchdog</em>, <em>1</em>(30), 8–9."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

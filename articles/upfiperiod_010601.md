@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Kid-vid pick - Black jack (Cohen media group, $39.98)."
-title_html: "Home movies - Kid-vid pick - Black jack (Cohen media group, $39.98)."
+title: "Home movies. Kid-vid pick - Black jack (Cohen media group, $39.98)."
+title_html: "Home movies. Kid-vid pick - Black jack (Cohen media group, $39.98)."
 permalink: "/articles/upfiperiod_010601.html"
 objectid: "upfiperiod_010601"
 article_identifier: "UPFI-TCC-PER-00156.073"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 73
 issue_total: 84
-nearby: [{"id": "upfiperiod_010598", "title": "Home movies - Box set pick - Mr. Magoo: the theatrical collection (1949-1959) (Shout! factory, $34.93).", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010599", "title": "Home movies - Antiwar pick - The americanizaiton of Emily (Warner archive, $21.99)", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010600", "title": "Home movies - Classic pick - Men in war (Olive films, $29.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010601", "title": "Home movies - Kid-vid pick - Black jack (Cohen media group, $39.98).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_010602", "title": "Home movies - 3-D pick - Metallica: through the never (Blackened recordings, $39.99).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010603", "title": "Home movies - Foreign pick - The big melt (BFI, £19.99)", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010604", "title": "Home movies - Docudrama pick - The people vs Paul Crump (Facets, $29.95).", "pages": "p. 76 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010600", "title": "Home movies - Classic pick - Men in war (Olive films, $29.95)."}
-next: {"id": "upfiperiod_010602", "title": "Home movies - 3-D pick - Metallica: through the never (Blackened recordings, $39.99)."}
-citations: {"chicago": "Jordan Osterer, “Home movies - Kid-vid pick - Black jack (Cohen media group, $39.98),” <em>Film Comment</em> 50, no. 3 (May-June 2014): 75.", "mla": "Osterer, Jordan. “Home movies - Kid-vid pick - Black jack (Cohen media group, $39.98).” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 75.", "apa": "Osterer, J. (2014, May-June). Home movies - Kid-vid pick - Black jack (Cohen media group, $39.98). <em>Film Comment</em>, <em>50</em>(3), 75."}
+nearby: [{"id": "upfiperiod_010598", "title": "Home movies. Box set pick - Mr. Magoo: the theatrical collection (1949-1959) (Shout! factory, $34.93).", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010599", "title": "Home movies. Antiwar pick - The americanizaiton of Emily (Warner archive, $21.99)", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010600", "title": "Home movies. Classic pick - Men in war (Olive films, $29.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010601", "title": "Home movies. Kid-vid pick - Black jack (Cohen media group, $39.98).", "pages": "p. 75 (1 p)", "here": true}, {"id": "upfiperiod_010602", "title": "Home movies. 3-D pick - Metallica: through the never (Blackened recordings, $39.99).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010603", "title": "Home movies. Foreign pick - The big melt (BFI, £19.99)", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010604", "title": "Home movies. Docudrama pick - The people vs Paul Crump (Facets, $29.95).", "pages": "p. 76 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010600", "title": "Home movies. Classic pick - Men in war (Olive films, $29.95)."}
+next: {"id": "upfiperiod_010602", "title": "Home movies. 3-D pick - Metallica: through the never (Blackened recordings, $39.99)."}
+citations: {"chicago": "Jordan Osterer, “Home movies. Kid-vid pick - Black jack (Cohen media group, $39.98),” <em>Film Comment</em> 50, no. 3 (May-June 2014): 75.", "mla": "Osterer, Jordan. “Home movies. Kid-vid pick - Black jack (Cohen media group, $39.98).” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 75.", "apa": "Osterer, J. (2014, May-June). Home movies. Kid-vid pick - Black jack (Cohen media group, $39.98). <em>Film Comment</em>, <em>50</em>(3), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

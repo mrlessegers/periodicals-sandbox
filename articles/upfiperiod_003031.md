@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Far and Away."
-title_html: "Reviews - <em>Far and Away</em>."
+title: "Reviews. Far and Away."
+title_html: "Reviews. <em>Far and Away</em>."
 permalink: "/articles/upfiperiod_003031.html"
 objectid: "upfiperiod_003031"
 article_identifier: "UPFI-TCC-PER-00077.033"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 33
 issue_total: 151
-nearby: [{"id": "upfiperiod_003028", "title": "Reviews - <em>The Butcher's Wife</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003029", "title": "Reviews - <em>Dakota Road</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_003030", "title": "Reviews - <em>Daydream Believer</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003031", "title": "Reviews - <em>Far and Away</em>.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_003032", "title": "Reviews - <em>FernGully: The Last Rainforest</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003033", "title": "Reviews - <em>Fontan (The Fountain)</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003034", "title": "Reviews - <em>Freddie as F.R.O.7.</em>.", "pages": "pp. 55-56 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003030", "title": "Reviews - <em>Daydream Believer</em>."}
-next: {"id": "upfiperiod_003032", "title": "Reviews - <em>FernGully: The Last Rainforest</em>."}
-citations: {"chicago": "Philip Strick, “Reviews - <em>Far and Away</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 52–53.", "mla": "Strick, Philip. “Reviews - <em>Far and Away</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, pp. 52–53.", "apa": "Strick, P. (1992, Aug). Reviews - Far and Away. <em>Sight and Sound</em>, <em>2</em>(4), 52–53."}
+nearby: [{"id": "upfiperiod_003028", "title": "Reviews. <em>The Butcher's Wife</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003029", "title": "Reviews. <em>Dakota Road</em>.", "pages": "pp. 50-51 (2 p)", "here": false}, {"id": "upfiperiod_003030", "title": "Reviews. <em>Daydream Believer</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003031", "title": "Reviews. <em>Far and Away</em>.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_003032", "title": "Reviews. <em>FernGully: The Last Rainforest</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003033", "title": "Reviews. <em>Fontan (The Fountain)</em>.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_003034", "title": "Reviews. <em>Freddie as F.R.O.7.</em>.", "pages": "pp. 55-56 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003030", "title": "Reviews. <em>Daydream Believer</em>."}
+next: {"id": "upfiperiod_003032", "title": "Reviews. <em>FernGully: The Last Rainforest</em>."}
+citations: {"chicago": "Philip Strick, “Reviews. <em>Far and Away</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 52–53.", "mla": "Strick, Philip. “Reviews. <em>Far and Away</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, pp. 52–53.", "apa": "Strick, P. (1992, Aug). Reviews. Far and Away. <em>Sight and Sound</em>, <em>2</em>(4), 52–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

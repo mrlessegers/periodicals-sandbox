@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - The scarlet tunic."
-title_html: "Reviews - The scarlet tunic."
+title: "Reviews. The scarlet tunic."
+title_html: "Reviews. The scarlet tunic."
 permalink: "/articles/upfiperiod_008073.html"
 objectid: "upfiperiod_008073"
 article_identifier: "UPFI-TCC-PER-00120.041"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 41
 issue_total: 105
-nearby: [{"id": "upfiperiod_008070", "title": "Reviews - The object of my affection.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008071", "title": "Reviews - Ponette.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008072", "title": "Reviews - Savior.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008073", "title": "Reviews - The scarlet tunic.", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_008074", "title": "Reviews - Sling blade.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008075", "title": "Reviews - Soul food.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008076", "title": "Reviews - Stiff upper lips.", "pages": "pp. 54-55 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_008072", "title": "Reviews - Savior."}
-next: {"id": "upfiperiod_008074", "title": "Reviews - Sling blade."}
-citations: {"chicago": "Ed Lawrenson, “Reviews - The scarlet tunic,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 52.", "mla": "Lawrenson, Ed. “Reviews - The scarlet tunic.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 52.", "apa": "Lawrenson, E. (1998, July). Reviews - The scarlet tunic. <em>Sight and Sound</em>, <em>8</em>(7), 52."}
+nearby: [{"id": "upfiperiod_008070", "title": "Reviews. The object of my affection.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_008071", "title": "Reviews. Ponette.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_008072", "title": "Reviews. Savior.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_008073", "title": "Reviews. The scarlet tunic.", "pages": "p. 52 (1 p)", "here": true}, {"id": "upfiperiod_008074", "title": "Reviews. Sling blade.", "pages": "p. 53 (1 p)", "here": false}, {"id": "upfiperiod_008075", "title": "Reviews. Soul food.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_008076", "title": "Reviews. Stiff upper lips.", "pages": "pp. 54-55 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_008072", "title": "Reviews. Savior."}
+next: {"id": "upfiperiod_008074", "title": "Reviews. Sling blade."}
+citations: {"chicago": "Ed Lawrenson, “Reviews. The scarlet tunic,” <em>Sight and Sound</em> 8, no. 7 (July 1998): 52.", "mla": "Lawrenson, Ed. “Reviews. The scarlet tunic.” <em>Sight and Sound</em>, vol. 8, no. 7, July 1998, p. 52.", "apa": "Lawrenson, E. (1998, July). Reviews. The scarlet tunic. <em>Sight and Sound</em>, <em>8</em>(7), 52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

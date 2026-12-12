@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - New developments in film theory."
-title_html: "Books - New developments in film theory."
+title: "Books. New developments in film theory."
+title_html: "Books. New developments in film theory."
 permalink: "/articles/upfiperiod_008372.html"
 objectid: "upfiperiod_008372"
 article_identifier: "UPFI-TCC-PER-00123.028"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 28
 issue_total: 93
-nearby: [{"id": "upfiperiod_008369", "title": "Books - My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books - Julie Christie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008371", "title": "Books - Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008372", "title": "Books - New developments in film theory.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_008373", "title": "Books - Planet Hong Kong: popular cinema and the art of entertainment.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008374", "title": "Books - Wes Craven's last house on the left: the making of a classic.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008375", "title": "Books - Salo or the 120 days of Sodom.", "pages": "p. 31 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008371", "title": "Books - Missing reels: lost films of American and European cinema."}
-next: {"id": "upfiperiod_008373", "title": "Books - Planet Hong Kong: popular cinema and the art of entertainment."}
-citations: {"chicago": "Claire Monk, “Books - New developments in film theory,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 31.", "mla": "Monk, Claire. “Books - New developments in film theory.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 31.", "apa": "Monk, C. (2001, Feb). Books - New developments in film theory. <em>Sight and Sound</em>, <em>11</em>(2), 31."}
+nearby: [{"id": "upfiperiod_008369", "title": "Books. My first movie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008370", "title": "Books. Julie Christie.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008371", "title": "Books. Missing reels: lost films of American and European cinema.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_008372", "title": "Books. New developments in film theory.", "pages": "p. 31 (1 p)", "here": true}, {"id": "upfiperiod_008373", "title": "Books. Planet Hong Kong: popular cinema and the art of entertainment.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008374", "title": "Books. Wes Craven's last house on the left: the making of a classic.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_008375", "title": "Books. Salo or the 120 days of Sodom.", "pages": "p. 31 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008371", "title": "Books. Missing reels: lost films of American and European cinema."}
+next: {"id": "upfiperiod_008373", "title": "Books. Planet Hong Kong: popular cinema and the art of entertainment."}
+citations: {"chicago": "Claire Monk, “Books. New developments in film theory,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 31.", "mla": "Monk, Claire. “Books. New developments in film theory.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 31.", "apa": "Monk, C. (2001, Feb). Books. New developments in film theory. <em>Sight and Sound</em>, <em>11</em>(2), 31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

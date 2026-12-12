@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - Dracula's dirty Daughter."
-title_html: "Dog bytes - Dracula's dirty Daughter."
+title: "Dog bytes. Dracula's dirty Daughter."
+title_html: "Dog bytes. Dracula's dirty Daughter."
 permalink: "/articles/upfiperiod_011890.html"
 objectid: "upfiperiod_011890"
 article_identifier: "UPFI-TCC-PER-00167.005"
@@ -26,10 +26,10 @@ issue_year: "2009"
 link_external: ""
 position: 5
 issue_total: 29
-nearby: [{"id": "upfiperiod_011887", "title": "Dog bytes - The Andromeda strain.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011888", "title": "Dog bytes - Chungking express.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011889", "title": "Dog bytes - Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011890", "title": "Dog bytes - Dracula's dirty Daughter.", "pages": "pp. 7-8 (2 p)", "here": true}, {"id": "upfiperiod_011891", "title": "Dog bytes - The great train robbery.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011892", "title": "Dog bytes - Lemming.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011893", "title": "Dog bytes - My nights are more beautiful than your days.", "pages": "pp. 10-11 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_011889", "title": "Dog bytes - Crash test."}
-next: {"id": "upfiperiod_011891", "title": "Dog bytes - The great train robbery."}
-citations: {"chicago": "Bill Cooke, “Dog bytes - Dracula's dirty Daughter,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 7–8.", "mla": "Cooke, Bill. “Dog bytes - Dracula's dirty Daughter.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 7–8.", "apa": "Cooke, B. (2009, Feb-Mar). Dog bytes - Dracula's dirty Daughter. <em>Video Watchdog</em>, <em>1</em>(147), 7–8."}
+nearby: [{"id": "upfiperiod_011887", "title": "Dog bytes. The Andromeda strain.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_011888", "title": "Dog bytes. Chungking express.", "pages": "pp. 5-6 (2 p)", "here": false}, {"id": "upfiperiod_011889", "title": "Dog bytes. Crash test.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_011890", "title": "Dog bytes. Dracula's dirty Daughter.", "pages": "pp. 7-8 (2 p)", "here": true}, {"id": "upfiperiod_011891", "title": "Dog bytes. The great train robbery.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011892", "title": "Dog bytes. Lemming.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011893", "title": "Dog bytes. My nights are more beautiful than your days.", "pages": "pp. 10-11 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_011889", "title": "Dog bytes. Crash test."}
+next: {"id": "upfiperiod_011891", "title": "Dog bytes. The great train robbery."}
+citations: {"chicago": "Bill Cooke, “Dog bytes. Dracula's dirty Daughter,” <em>Video Watchdog</em> 1, no. 147 (Feb-Mar 2009): 7–8.", "mla": "Cooke, Bill. “Dog bytes. Dracula's dirty Daughter.” <em>Video Watchdog</em>, vol. 1, no. 147, Feb-Mar 2009, pp. 7–8.", "apa": "Cooke, B. (2009, Feb-Mar). Dog bytes. Dracula's dirty Daughter. <em>Video Watchdog</em>, <em>1</em>(147), 7–8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

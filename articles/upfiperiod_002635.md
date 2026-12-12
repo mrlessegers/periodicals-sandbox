@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "DVD Reviews - David Holzman's Diary."
-title_html: "DVD Reviews - David Holzman's Diary."
+title: "DVD Reviews. David Holzman's Diary."
+title_html: "DVD Reviews. David Holzman's Diary."
 permalink: "/articles/upfiperiod_002635.html"
 objectid: "upfiperiod_002635"
 article_identifier: "UPFI-TCC-PER-00067.033"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 33
 issue_total: 50
-nearby: [{"id": "upfiperiod_002632", "title": "DVD Reviews - Poetry.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002633", "title": "DVD Reviews - Cul-de-Sac.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002634", "title": "DVD Reviews - Strike.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_002635", "title": "DVD Reviews - David Holzman's Diary.", "pages": "pp. 64-66 (3 p)", "here": true}, {"id": "upfiperiod_002636", "title": "DVD Reviews - The O'Kalem Collection: 1910-1915.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002637", "title": "Staff Recommendations - The Cigarette Girl of Mosselprom.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002638", "title": "Staff Recommendations - Face to Face.", "pages": "pp. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002634", "title": "DVD Reviews - Strike."}
-next: {"id": "upfiperiod_002636", "title": "DVD Reviews - The O'Kalem Collection: 1910-1915."}
-citations: {"chicago": "Michael Atkinson, “DVD Reviews - David Holzman's Diary,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 64–66.", "mla": "Atkinson, Michael. “DVD Reviews - David Holzman's Diary.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 64–66.", "apa": "Atkinson, M. (2011, Winter). DVD Reviews - David Holzman's Diary. <em>Cineaste</em>, <em>37</em>(1), 64–66."}
+nearby: [{"id": "upfiperiod_002632", "title": "DVD Reviews. Poetry.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002633", "title": "DVD Reviews. Cul-de-Sac.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_002634", "title": "DVD Reviews. Strike.", "pages": "pp. 63-64 (2 p)", "here": false}, {"id": "upfiperiod_002635", "title": "DVD Reviews. David Holzman's Diary.", "pages": "pp. 64-66 (3 p)", "here": true}, {"id": "upfiperiod_002636", "title": "DVD Reviews. The O'Kalem Collection: 1910-1915.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002637", "title": "Staff Recommendations. The Cigarette Girl of Mosselprom.", "pages": "pp. 68 (1 p)", "here": false}, {"id": "upfiperiod_002638", "title": "Staff Recommendations. Face to Face.", "pages": "pp. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002634", "title": "DVD Reviews. Strike."}
+next: {"id": "upfiperiod_002636", "title": "DVD Reviews. The O'Kalem Collection: 1910-1915."}
+citations: {"chicago": "Michael Atkinson, “DVD Reviews. David Holzman's Diary,” <em>Cineaste</em> 37, no. 1 (Winter 2011): 64–66.", "mla": "Atkinson, Michael. “DVD Reviews. David Holzman's Diary.” <em>Cineaste</em>, vol. 37, no. 1, Winter 2011, pp. 64–66.", "apa": "Atkinson, M. (2011, Winter). DVD Reviews. David Holzman's Diary. <em>Cineaste</em>, <em>37</em>(1), 64–66."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

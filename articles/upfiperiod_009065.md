@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Francofonia."
-title_html: "Reviews - Francofonia."
+title: "Reviews. Francofonia."
+title_html: "Reviews. Francofonia."
 permalink: "/articles/upfiperiod_009065.html"
 objectid: "upfiperiod_009065"
 article_identifier: "UPFI-TCC-PER-00130.037"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 37
 issue_total: 89
-nearby: [{"id": "upfiperiod_009062", "title": "Reviews - The dreamed ones.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009063", "title": "Reviews - The edge of seventeen.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009064", "title": "Reviews - Ethel & Ernest.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009065", "title": "Reviews - Francofonia.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009066", "title": "Reviews - Gimme danger.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009067", "title": "Reviews - The girl on the train.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_009068", "title": "Reviews - Girls lost.", "pages": "p. 74 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009064", "title": "Reviews - Ethel & Ernest."}
-next: {"id": "upfiperiod_009066", "title": "Reviews - Gimme danger."}
-citations: {"chicago": "Trevor Johnston, “Reviews - Francofonia,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 72.", "mla": "Johnston, Trevor. “Reviews - Francofonia.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 72.", "apa": "Johnston, T. (2016, Dec). Reviews - Francofonia. <em>Sight and Sound</em>, <em>26</em>(12), 72."}
+nearby: [{"id": "upfiperiod_009062", "title": "Reviews. The dreamed ones.", "pages": "pp. 69-70 (2 p)", "here": false}, {"id": "upfiperiod_009063", "title": "Reviews. The edge of seventeen.", "pages": "pp. 70-71 (2 p)", "here": false}, {"id": "upfiperiod_009064", "title": "Reviews. Ethel & Ernest.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_009065", "title": "Reviews. Francofonia.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_009066", "title": "Reviews. Gimme danger.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_009067", "title": "Reviews. The girl on the train.", "pages": "pp. 73-74 (2 p)", "here": false}, {"id": "upfiperiod_009068", "title": "Reviews. Girls lost.", "pages": "p. 74 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009064", "title": "Reviews. Ethel & Ernest."}
+next: {"id": "upfiperiod_009066", "title": "Reviews. Gimme danger."}
+citations: {"chicago": "Trevor Johnston, “Reviews. Francofonia,” <em>Sight and Sound</em> 26, no. 12 (Dec 2016): 72.", "mla": "Johnston, Trevor. “Reviews. Francofonia.” <em>Sight and Sound</em>, vol. 26, no. 12, Dec 2016, p. 72.", "apa": "Johnston, T. (2016, Dec). Reviews. Francofonia. <em>Sight and Sound</em>, <em>26</em>(12), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

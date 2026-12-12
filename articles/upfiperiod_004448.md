@@ -26,9 +26,9 @@ issue_year: "1994"
 link_external: ""
 position: 2
 issue_total: 124
-nearby: [{"id": "upfiperiod_004447", "title": "BBC and the world.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004448", "title": "The business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004449", "title": "Hong Kong Notes - Chinese rule.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004450", "title": "Glowing in the Dark.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_004451", "title": "London - Necropolis of Fretful Ghosts.", "pages": "pp. 12-15 (4 p)", "here": false}]
+nearby: [{"id": "upfiperiod_004447", "title": "BBC and the world.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_004448", "title": "The business. ", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_004449", "title": "Hong Kong Notes. Chinese rule.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_004450", "title": "Glowing in the Dark.", "pages": "pp. 8-10 (3 p)", "here": false}, {"id": "upfiperiod_004451", "title": "London. Necropolis of Fretful Ghosts.", "pages": "pp. 12-15 (4 p)", "here": false}]
 prev: {"id": "upfiperiod_004447", "title": "BBC and the world."}
-next: {"id": "upfiperiod_004449", "title": "Hong Kong Notes - Chinese rule."}
+next: {"id": "upfiperiod_004449", "title": "Hong Kong Notes. Chinese rule."}
 citations: {"chicago": "“The business,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 4–5.", "mla": "“The business.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, pp. 4–5.", "apa": "(1994, June). The business. <em>Sight and Sound</em>, <em>4</em>(6), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

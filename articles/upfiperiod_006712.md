@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Showgirls."
-title_html: "Video - <em>Showgirls</em>."
+title: "Video. Showgirls."
+title_html: "Video. <em>Showgirls</em>."
 permalink: "/articles/upfiperiod_006712.html"
 objectid: "upfiperiod_006712"
 article_identifier: "UPFI-TCC-PER-00107.084"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 84
 issue_total: 97
-nearby: [{"id": "upfiperiod_006709", "title": "Video - <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006710", "title": "Video - <em>Nosferatu</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006711", "title": "Video - <em>Ring of Bright Water</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006712", "title": "Video - <em>Showgirls</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006713", "title": "Video - <em>The Wizard Of Oz</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006714", "title": "Video - <em>Yesterday, Today and Tomorrow/legi, oggi domani</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006715", "title": "Video - <em>Black Cobra</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006711", "title": "Video - <em>Ring of Bright Water</em>."}
-next: {"id": "upfiperiod_006713", "title": "Video - <em>The Wizard Of Oz</em>."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - <em>Showgirls</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - <em>Showgirls</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video - Showgirls. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
+nearby: [{"id": "upfiperiod_006709", "title": "Video. <em>The Most Desired Man/Der Bewegte Mann</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006710", "title": "Video. <em>Nosferatu</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006711", "title": "Video. <em>Ring of Bright Water</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006712", "title": "Video. <em>Showgirls</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_006713", "title": "Video. <em>The Wizard Of Oz</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006714", "title": "Video. <em>Yesterday, Today and Tomorrow/legi, oggi domani</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_006715", "title": "Video. <em>Black Cobra</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006711", "title": "Video. <em>Ring of Bright Water</em>."}
+next: {"id": "upfiperiod_006713", "title": "Video. <em>The Wizard Of Oz</em>."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. <em>Showgirls</em>,” <em>Sight and Sound</em> 7, no. 4 (Apr 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. <em>Showgirls</em>.” <em>Sight and Sound</em>, vol. 7, no. 4, Apr 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Apr). Video. Showgirls. <em>Sight and Sound</em>, <em>7</em>(4), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

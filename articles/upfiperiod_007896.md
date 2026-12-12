@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The trigger effect."
-title_html: "Video - The trigger effect."
+title: "Video. The trigger effect."
+title_html: "Video. The trigger effect."
 permalink: "/articles/upfiperiod_007896.html"
 objectid: "upfiperiod_007896"
 article_identifier: "UPFI-TCC-PER-00118.082"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 82
 issue_total: 119
-nearby: [{"id": "upfiperiod_007893", "title": "Video - Quicksilver highway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007894", "title": "Video - Shiloh.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007895", "title": "Video - The ticket.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007896", "title": "Video - The trigger effect.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007897", "title": "Private view - Hidden agendas.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007898", "title": "Video - Weapons of mass distraction.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007899", "title": "Video - Wounded.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007895", "title": "Video - The ticket."}
-next: {"id": "upfiperiod_007897", "title": "Private view - Hidden agendas."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The trigger effect,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The trigger effect.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - The trigger effect. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
+nearby: [{"id": "upfiperiod_007893", "title": "Video. Quicksilver highway.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007894", "title": "Video. Shiloh.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007895", "title": "Video. The ticket.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007896", "title": "Video. The trigger effect.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007897", "title": "Private view. Hidden agendas.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007898", "title": "Video. Weapons of mass distraction.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_007899", "title": "Video. Wounded.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007895", "title": "Video. The ticket."}
+next: {"id": "upfiperiod_007897", "title": "Private view. Hidden agendas."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The trigger effect,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The trigger effect.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. The trigger effect. <em>Sight and Sound</em>, <em>8</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

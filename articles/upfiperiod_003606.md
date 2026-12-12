@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Maniac Cop 3: Badge of Silence."
-title_html: "Video - <em>Maniac Cop 3: Badge of Silence</em>."
+title: "Video. Maniac Cop 3: Badge of Silence."
+title_html: "Video. <em>Maniac Cop 3: Badge of Silence</em>."
 permalink: "/articles/upfiperiod_003606.html"
 objectid: "upfiperiod_003606"
 article_identifier: "UPFI-TCC-PER-00081.063"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 63
 issue_total: 131
-nearby: [{"id": "upfiperiod_003603", "title": "Video - <em>The Finest Hour</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003604", "title": "Video - <em>In the Arms of a Killer</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003605", "title": "Video - <em>The Killer's Edge</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003606", "title": "Video - <em>Maniac Cop 3: Badge of Silence</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_003607", "title": "Video - <em>Mystery Date</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003608", "title": "Video - <em>Oh, What a Night</em>.", "pages": "pp. 59-60 (1 p)", "here": false}, {"id": "upfiperiod_003609", "title": "Video - <em>The Opposite Sex</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003605", "title": "Video - <em>The Killer's Edge</em>."}
-next: {"id": "upfiperiod_003607", "title": "Video - <em>Mystery Date</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>Maniac Cop 3: Badge of Silence</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 59.", "mla": "Kermode, Mark. “Video - <em>Maniac Cop 3: Badge of Silence</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 59.", "apa": "Kermode, M. (1993, Mar). Video - Maniac Cop 3: Badge of Silence. <em>Sight and Sound</em>, <em>3</em>(3), 59."}
+nearby: [{"id": "upfiperiod_003603", "title": "Video. <em>The Finest Hour</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003604", "title": "Video. <em>In the Arms of a Killer</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003605", "title": "Video. <em>The Killer's Edge</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003606", "title": "Video. <em>Maniac Cop 3: Badge of Silence</em>.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_003607", "title": "Video. <em>Mystery Date</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_003608", "title": "Video. <em>Oh, What a Night</em>.", "pages": "pp. 59-60 (1 p)", "here": false}, {"id": "upfiperiod_003609", "title": "Video. <em>The Opposite Sex</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003605", "title": "Video. <em>The Killer's Edge</em>."}
+next: {"id": "upfiperiod_003607", "title": "Video. <em>Mystery Date</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>Maniac Cop 3: Badge of Silence</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 59.", "mla": "Kermode, Mark. “Video. <em>Maniac Cop 3: Badge of Silence</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 59.", "apa": "Kermode, M. (1993, Mar). Video. Maniac Cop 3: Badge of Silence. <em>Sight and Sound</em>, <em>3</em>(3), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

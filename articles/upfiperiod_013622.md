@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Video Eye of Dr. Cyclops - Sometimes They Come Back...For More (TRIMARK)."
-title_html: "The Video Eye of Dr. Cyclops - <em>Sometimes They Come Back...For More</em> (TRIMARK)."
+title: "The Video Eye of Dr. Cyclops. Sometimes They Come Back...For More (TRIMARK)."
+title_html: "The Video Eye of Dr. Cyclops. <em>Sometimes They Come Back...For More</em> (TRIMARK)."
 permalink: "/articles/upfiperiod_013622.html"
 objectid: "upfiperiod_013622"
 article_identifier: "UPFI-TCC-PER-00266.006"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 6
 issue_total: 22
-nearby: [{"id": "upfiperiod_013619", "title": "\"Scream\" Goodbye?", "pages": "pp. 26-29, 67 (5 p)", "here": false}, {"id": "upfiperiod_013620", "title": "The Video Eye of Dr. Cyclops - <em>Open Your Eyes</em> (ARTISAN).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_013621", "title": "The Video Eye of Dr. Cyclops - <em>Children of the Corn 666: Isaac's Return</em> (DIMENSION).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013622", "title": "The Video Eye of Dr. Cyclops - <em>Sometimes They Come Back...For More</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": true}, {"id": "upfiperiod_013623", "title": "The Video Eye of Dr. Cyclops - <em>Night Caller from Outer Space</em> (IMAGE).", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_013624", "title": "The Video Eye of Dr. Cyclops - <em>Incubus</em>.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_013625", "title": "A Head of the Game", "pages": "pp. 32-35, 67 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_013621", "title": "The Video Eye of Dr. Cyclops - <em>Children of the Corn 666: Isaac's Return</em> (DIMENSION)."}
-next: {"id": "upfiperiod_013623", "title": "The Video Eye of Dr. Cyclops - <em>Night Caller from Outer Space</em> (IMAGE)."}
-citations: {"chicago": "“The Video Eye of Dr. Cyclops - <em>Sometimes They Come Back...For More</em> (TRIMARK),” <em>Fangoria</em> no. 189 (Jan 2000): 30–31.", "mla": "“The Video Eye of Dr. Cyclops - <em>Sometimes They Come Back...For More</em> (TRIMARK).” <em>Fangoria</em>, no. 189, Jan 2000, pp. 30–31.", "apa": "(2000, Jan). The Video Eye of Dr. Cyclops - Sometimes They Come Back...For More (TRIMARK). <em>Fangoria</em>(189), 30–31."}
+nearby: [{"id": "upfiperiod_013619", "title": "\"Scream\" Goodbye?", "pages": "pp. 26-29, 67 (5 p)", "here": false}, {"id": "upfiperiod_013620", "title": "The Video Eye of Dr. Cyclops. <em>Open Your Eyes</em> (ARTISAN).", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_013621", "title": "The Video Eye of Dr. Cyclops. <em>Children of the Corn 666: Isaac's Return</em> (DIMENSION).", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_013622", "title": "The Video Eye of Dr. Cyclops. <em>Sometimes They Come Back...For More</em> (TRIMARK).", "pages": "pp. 30-31 (2 p)", "here": true}, {"id": "upfiperiod_013623", "title": "The Video Eye of Dr. Cyclops. <em>Night Caller from Outer Space</em> (IMAGE).", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_013624", "title": "The Video Eye of Dr. Cyclops. <em>Incubus</em>.", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_013625", "title": "A Head of the Game", "pages": "pp. 32-35, 67 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_013621", "title": "The Video Eye of Dr. Cyclops. <em>Children of the Corn 666: Isaac's Return</em> (DIMENSION)."}
+next: {"id": "upfiperiod_013623", "title": "The Video Eye of Dr. Cyclops. <em>Night Caller from Outer Space</em> (IMAGE)."}
+citations: {"chicago": "“The Video Eye of Dr. Cyclops. <em>Sometimes They Come Back...For More</em> (TRIMARK),” <em>Fangoria</em> no. 189 (Jan 2000): 30–31.", "mla": "“The Video Eye of Dr. Cyclops. <em>Sometimes They Come Back...For More</em> (TRIMARK).” <em>Fangoria</em>, no. 189, Jan 2000, pp. 30–31.", "apa": "(2000, Jan). The Video Eye of Dr. Cyclops. Sometimes They Come Back...For More (TRIMARK). <em>Fangoria</em>(189), 30–31."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

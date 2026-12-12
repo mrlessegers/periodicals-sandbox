@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Review - Safe Passage."
-title_html: "Review - Safe Passage."
+title: "Review. Safe Passage."
+title_html: "Review. Safe Passage."
 permalink: "/articles/upfiperiod_005705.html"
 objectid: "upfiperiod_005705"
 article_identifier: "UPFI-TCC-PER-00099.035"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 35
 issue_total: 109
-nearby: [{"id": "upfiperiod_005702", "title": "Review - Mighty Morphin Power Rangers: The Movie.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005703", "title": "Review - The Quick and the Dead.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005704", "title": "Review - Red Firecracker, Green Firecracker (Paoda Shuang Deng).", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005705", "title": "Review - Safe Passage.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005706", "title": "Review - The Usual Suspects.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005707", "title": "Review - Waterworld.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_005708", "title": "Review - While You Were Sleeping.", "pages": "pp. 63-64 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_005704", "title": "Review - Red Firecracker, Green Firecracker (Paoda Shuang Deng)."}
-next: {"id": "upfiperiod_005706", "title": "Review - The Usual Suspects."}
-citations: {"chicago": "Geoffrey Macnab, “Review - Safe Passage,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 60.", "mla": "Macnab, Geoffrey. “Review - Safe Passage.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 60.", "apa": "Macnab, G. (1995, Sept). Review - Safe Passage. <em>Sight and Sound</em>, <em>5</em>(9), 60."}
+nearby: [{"id": "upfiperiod_005702", "title": "Review. Mighty Morphin Power Rangers: The Movie.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_005703", "title": "Review. The Quick and the Dead.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_005704", "title": "Review. Red Firecracker, Green Firecracker (Paoda Shuang Deng).", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_005705", "title": "Review. Safe Passage.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_005706", "title": "Review. The Usual Suspects.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005707", "title": "Review. Waterworld.", "pages": "pp. 62-63 (2 p)", "here": false}, {"id": "upfiperiod_005708", "title": "Review. While You Were Sleeping.", "pages": "pp. 63-64 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_005704", "title": "Review. Red Firecracker, Green Firecracker (Paoda Shuang Deng)."}
+next: {"id": "upfiperiod_005706", "title": "Review. The Usual Suspects."}
+citations: {"chicago": "Geoffrey Macnab, “Review. Safe Passage,” <em>Sight and Sound</em> 5, no. 9 (Sept 1995): 60.", "mla": "Macnab, Geoffrey. “Review. Safe Passage.” <em>Sight and Sound</em>, vol. 5, no. 9, Sept 1995, p. 60.", "apa": "Macnab, G. (1995, Sept). Review. Safe Passage. <em>Sight and Sound</em>, <em>5</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

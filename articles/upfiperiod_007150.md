@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Profile for murder."
-title_html: "Video - Profile for murder."
+title: "Video. Profile for murder."
+title_html: "Video. Profile for murder."
 permalink: "/articles/upfiperiod_007150.html"
 objectid: "upfiperiod_007150"
 article_identifier: "UPFI-TCC-PER-00111.098"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 98
 issue_total: 125
-nearby: [{"id": "upfiperiod_007147", "title": "Video - Illegal in blue.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007148", "title": "Video - The last days of Frankie the fly.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007149", "title": "Video - Mr. Wrong.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007150", "title": "Video - Profile for murder.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007151", "title": "Video - Steal big, steal little.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007152", "title": "Video - Vampire journals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007153", "title": "Video - The arrival.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007149", "title": "Video - Mr. Wrong."}
-next: {"id": "upfiperiod_007151", "title": "Video - Steal big, steal little."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Profile for murder,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Profile for murder.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video - Profile for murder. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
+nearby: [{"id": "upfiperiod_007147", "title": "Video. Illegal in blue.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007148", "title": "Video. The last days of Frankie the fly.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007149", "title": "Video. Mr. Wrong.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007150", "title": "Video. Profile for murder.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007151", "title": "Video. Steal big, steal little.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007152", "title": "Video. Vampire journals.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007153", "title": "Video. The arrival.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007149", "title": "Video. Mr. Wrong."}
+next: {"id": "upfiperiod_007151", "title": "Video. Steal big, steal little."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Profile for murder,” <em>Sight and Sound</em> 7, no. 8 (Aug 1997): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Profile for murder.” <em>Sight and Sound</em>, vol. 7, no. 8, Aug 1997, p. 60.", "apa": "Tunney, T. & Macnab, G. (1997, Aug). Video. Profile for murder. <em>Sight and Sound</em>, <em>7</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

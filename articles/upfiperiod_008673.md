@@ -26,9 +26,9 @@ issue_year: "2009"
 link_external: ""
 position: 33
 issue_total: 94
-nearby: [{"id": "upfiperiod_008670", "title": "Kids with guns.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_008671", "title": "It's a small country.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_008672", "title": "The vampire next door.", "pages": "pp. 40-42 & 44 (4 p)", "here": false}, {"id": "upfiperiod_008673", "title": "A stake through the heart.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_008674", "title": "Reviews - Lessons in life - An education.", "pages": "pp. 48-49 & 57 (3 p)", "here": false}, {"id": "upfiperiod_008675", "title": "Reviews - Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews - Army of crime.", "pages": "p. 50 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_008670", "title": "Kids with guns.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_008671", "title": "It's a small country.", "pages": "p. 38 (1 p)", "here": false}, {"id": "upfiperiod_008672", "title": "The vampire next door.", "pages": "pp. 40-42 & 44 (4 p)", "here": false}, {"id": "upfiperiod_008673", "title": "A stake through the heart.", "pages": "p. 43 (1 p)", "here": true}, {"id": "upfiperiod_008674", "title": "Reviews. Lessons in life - An education.", "pages": "pp. 48-49 & 57 (3 p)", "here": false}, {"id": "upfiperiod_008675", "title": "Reviews. Life vs education.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_008676", "title": "Reviews. Army of crime.", "pages": "p. 50 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_008672", "title": "The vampire next door."}
-next: {"id": "upfiperiod_008674", "title": "Reviews - Lessons in life - An education."}
+next: {"id": "upfiperiod_008674", "title": "Reviews. Lessons in life - An education."}
 citations: {"chicago": "James Bell, “A stake through the heart,” <em>Sight and Sound</em> 19, no. 11 (Nov 2009): 43.", "mla": "Bell, James. “A stake through the heart.” <em>Sight and Sound</em>, vol. 19, no. 11, Nov 2009, p. 43.", "apa": "Bell, J. (2009, Nov). A stake through the heart. <em>Sight and Sound</em>, <em>19</em>(11), 43."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

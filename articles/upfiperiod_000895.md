@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Obituaries - Viveca Lindfors."
-title_html: "Obituaries - Viveca Lindfors."
+title: "Obituaries. Viveca Lindfors."
+title_html: "Obituaries. Viveca Lindfors."
 permalink: "/articles/upfiperiod_000895.html"
 objectid: "upfiperiod_000895"
 article_identifier: "UPFI-TCC-PER-00021.007"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 7
 issue_total: 46
-nearby: [{"id": "upfiperiod_000892", "title": "Hollywood Gothic - Kevin McCarthy interacts with Sci-Fi CD-Rom.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000893", "title": "Obituaries - Derek Meddings.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000894", "title": "Obituaries - Michael Ende.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000895", "title": "Obituaries - Viveca Lindfors.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_000896", "title": "<em>X-Files: The Movie.</em>", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000897", "title": "<em>Gulliver's Travels</em>.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_000898", "title": "<em>Independence Day</em>.", "pages": "pp. 8-9 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_000894", "title": "Obituaries - Michael Ende."}
+nearby: [{"id": "upfiperiod_000892", "title": "Hollywood Gothic. Kevin McCarthy interacts with Sci-Fi CD-Rom.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000893", "title": "Obituaries. Derek Meddings.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000894", "title": "Obituaries. Michael Ende.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000895", "title": "Obituaries. Viveca Lindfors.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_000896", "title": "<em>X-Files: The Movie.</em>", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000897", "title": "<em>Gulliver's Travels</em>.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_000898", "title": "<em>Independence Day</em>.", "pages": "pp. 8-9 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_000894", "title": "Obituaries. Michael Ende."}
 next: {"id": "upfiperiod_000896", "title": "<em>X-Files: The Movie.</em>"}
-citations: {"chicago": "Alan Jones and Jay Stevenson, “Obituaries - Viveca Lindfors,” <em>Cinefantastique</em> 27, no. 6 (Feb 1996): 6.", "mla": "Jones, Alan, and Jay Stevenson. “Obituaries - Viveca Lindfors.” <em>Cinefantastique</em>, vol. 27, no. 6, Feb 1996, p. 6.", "apa": "Jones, A. & Stevenson, J. (1996, Feb). Obituaries - Viveca Lindfors. <em>Cinefantastique</em>, <em>27</em>(6), 6."}
+citations: {"chicago": "Alan Jones and Jay Stevenson, “Obituaries. Viveca Lindfors,” <em>Cinefantastique</em> 27, no. 6 (Feb 1996): 6.", "mla": "Jones, Alan, and Jay Stevenson. “Obituaries. Viveca Lindfors.” <em>Cinefantastique</em>, vol. 27, no. 6, Feb 1996, p. 6.", "apa": "Jones, A. & Stevenson, J. (1996, Feb). Obituaries. Viveca Lindfors. <em>Cinefantastique</em>, <em>27</em>(6), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

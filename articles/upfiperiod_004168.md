@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Blood of a Poet (Le Sang d'un poete)."
-title_html: "Video - <em>The Blood of a Poet (Le Sang d'un poete)</em>."
+title: "Video. The Blood of a Poet (Le Sang d'un poete)."
+title_html: "Video. <em>The Blood of a Poet (Le Sang d'un poete)</em>."
 permalink: "/articles/upfiperiod_004168.html"
 objectid: "upfiperiod_004168"
 article_identifier: "UPFI-TCC-PER-00085.066"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 66
 issue_total: 104
-nearby: [{"id": "upfiperiod_004165", "title": "Video - <em>With Hostile Intent</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004166", "title": "Video - <em>Being at Home with Claude</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004167", "title": "Video - <em>A Blode in Love (Lasky Jedne Plavolasky)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004168", "title": "Video - <em>The Blood of a Poet (Le Sang d'un poete)</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_004169", "title": "Video - <em>The Cabinet of Dr. Caligari (Das Kabinette des Dr. Caligari)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004170", "title": "Video - <em>Class Act</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004171", "title": "Video - <em>Daisies (Sedmikasky)</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004167", "title": "Video - <em>A Blode in Love (Lasky Jedne Plavolasky)</em>."}
-next: {"id": "upfiperiod_004169", "title": "Video - <em>The Cabinet of Dr. Caligari (Das Kabinette des Dr. Caligari)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>The Blood of a Poet (Le Sang d'un poete)</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>The Blood of a Poet (Le Sang d'un poete)</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 69.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video - The Blood of a Poet (Le Sang d'un poete). <em>Sight and Sound</em>, <em>4</em>(2), 69."}
+nearby: [{"id": "upfiperiod_004165", "title": "Video. <em>With Hostile Intent</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004166", "title": "Video. <em>Being at Home with Claude</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004167", "title": "Video. <em>A Blode in Love (Lasky Jedne Plavolasky)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004168", "title": "Video. <em>The Blood of a Poet (Le Sang d'un poete)</em>.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_004169", "title": "Video. <em>The Cabinet of Dr. Caligari (Das Kabinette des Dr. Caligari)</em>.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_004170", "title": "Video. <em>Class Act</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004171", "title": "Video. <em>Daisies (Sedmikasky)</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004167", "title": "Video. <em>A Blode in Love (Lasky Jedne Plavolasky)</em>."}
+next: {"id": "upfiperiod_004169", "title": "Video. <em>The Cabinet of Dr. Caligari (Das Kabinette des Dr. Caligari)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>The Blood of a Poet (Le Sang d'un poete)</em>,” <em>Sight and Sound</em> 4, no. 2 (Feb 1994): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>The Blood of a Poet (Le Sang d'un poete)</em>.” <em>Sight and Sound</em>, vol. 4, no. 2, Feb 1994, p. 69.", "apa": "Kermode, M. & Dean, P. (1994, Feb). Video. The Blood of a Poet (Le Sang d'un poete). <em>Sight and Sound</em>, <em>4</em>(2), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

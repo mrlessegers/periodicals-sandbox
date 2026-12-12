@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Men, women: user's manual/ hommes femmes: mode d'emploi."
-title_html: "Video - Men, women: user's manual/ hommes femmes: mode d'emploi."
+title: "Video. Men, women: user's manual/ hommes femmes: mode d'emploi."
+title_html: "Video. Men, women: user's manual/ hommes femmes: mode d'emploi."
 permalink: "/articles/upfiperiod_007670.html"
 objectid: "upfiperiod_007670"
 article_identifier: "UPFI-TCC-PER-00116.083"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 83
 issue_total: 96
-nearby: [{"id": "upfiperiod_007667", "title": "Video - Jerry Maguire.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007668", "title": "Video - Licence to kill.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007669", "title": "Video - The living daylights.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007670", "title": "Video - Men, women: user's manual/ hommes femmes: mode d'emploi.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007671", "title": "Video - Miracle on 34th street.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007672", "title": "Video - Mr. Lucky.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007673", "title": "Video - My fair lady.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007669", "title": "Video - The living daylights."}
-next: {"id": "upfiperiod_007671", "title": "Video - Miracle on 34th street."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Men, women: user's manual/ hommes femmes: mode d'emploi,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Men, women: user's manual/ hommes femmes: mode d'emploi.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - Men, women: user's manual/ hommes femmes: mode d'emploi. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
+nearby: [{"id": "upfiperiod_007667", "title": "Video. Jerry Maguire.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007668", "title": "Video. Licence to kill.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007669", "title": "Video. The living daylights.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007670", "title": "Video. Men, women: user's manual/ hommes femmes: mode d'emploi.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007671", "title": "Video. Miracle on 34th street.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007672", "title": "Video. Mr. Lucky.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007673", "title": "Video. My fair lady.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007669", "title": "Video. The living daylights."}
+next: {"id": "upfiperiod_007671", "title": "Video. Miracle on 34th street."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Men, women: user's manual/ hommes femmes: mode d'emploi,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Men, women: user's manual/ hommes femmes: mode d'emploi.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. Men, women: user's manual/ hommes femmes: mode d'emploi. <em>Sight and Sound</em>, <em>8</em>(1), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Mapantsula."
-title_html: "Video - <em>Mapantsula</em>."
+title: "Video. Mapantsula."
+title_html: "Video. <em>Mapantsula</em>."
 permalink: "/articles/upfiperiod_003106.html"
 objectid: "upfiperiod_003106"
 article_identifier: "UPFI-TCC-PER-00077.108"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 108
 issue_total: 151
-nearby: [{"id": "upfiperiod_003103", "title": "Video - <em>Julia has Two Lovers</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003104", "title": "Video - <em>Life Is a Long Quiet River (La Vie est un long fleuve tranquille)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003105", "title": "Video - <em>Madhouse</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003106", "title": "Video - <em>Mapantsula</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003107", "title": "Video - <em>Meet the Applegates</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003108", "title": "Video - <em>Melancholia</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003109", "title": "Video - <em>The Misfits</em>.", "pages": "p. 68 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003105", "title": "Video - <em>Madhouse</em>."}
-next: {"id": "upfiperiod_003107", "title": "Video - <em>Meet the Applegates</em>."}
-citations: {"chicago": "William Green, “Video - <em>Mapantsula</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 68.", "mla": "Green, William. “Video - <em>Mapantsula</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 68.", "apa": "Green, W. (1992, Aug). Video - Mapantsula. <em>Sight and Sound</em>, <em>2</em>(4), 68."}
+nearby: [{"id": "upfiperiod_003103", "title": "Video. <em>Julia has Two Lovers</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003104", "title": "Video. <em>Life Is a Long Quiet River (La Vie est un long fleuve tranquille)</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003105", "title": "Video. <em>Madhouse</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003106", "title": "Video. <em>Mapantsula</em>.", "pages": "p. 68 (1 p)", "here": true}, {"id": "upfiperiod_003107", "title": "Video. <em>Meet the Applegates</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003108", "title": "Video. <em>Melancholia</em>.", "pages": "p. 68 (1 p)", "here": false}, {"id": "upfiperiod_003109", "title": "Video. <em>The Misfits</em>.", "pages": "p. 68 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003105", "title": "Video. <em>Madhouse</em>."}
+next: {"id": "upfiperiod_003107", "title": "Video. <em>Meet the Applegates</em>."}
+citations: {"chicago": "William Green, “Video. <em>Mapantsula</em>,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 68.", "mla": "Green, William. “Video. <em>Mapantsula</em>.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 68.", "apa": "Green, W. (1992, Aug). Video. Mapantsula. <em>Sight and Sound</em>, <em>2</em>(4), 68."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

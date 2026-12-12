@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Le Parfum d'Yvonne."
-title_html: "Video - Le Parfum d'Yvonne."
+title: "Video. Le Parfum d'Yvonne."
+title_html: "Video. Le Parfum d'Yvonne."
 permalink: "/articles/upfiperiod_005300.html"
 objectid: "upfiperiod_005300"
 article_identifier: "UPFI-TCC-PER-00095.074"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 74
 issue_total: 89
-nearby: [{"id": "upfiperiod_005297", "title": "Video - Making Up (Ahgeschminkt).", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005298", "title": "Video - Malice.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005299", "title": "Video - Miracle in Milan (Miracolo a Milano).", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005300", "title": "Video - Le Parfum d'Yvonne.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005301", "title": "Endnotes.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005302", "title": "Video - Posse.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005303", "title": "Video - Prelude to a Kiss.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005299", "title": "Video - Miracle in Milan (Miracolo a Milano)."}
+nearby: [{"id": "upfiperiod_005297", "title": "Video. Making Up (Ahgeschminkt).", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005298", "title": "Video. Malice.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005299", "title": "Video. Miracle in Milan (Miracolo a Milano).", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005300", "title": "Video. Le Parfum d'Yvonne.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005301", "title": "Endnotes.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005302", "title": "Video. Posse.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005303", "title": "Video. Prelude to a Kiss.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005299", "title": "Video. Miracle in Milan (Miracolo a Milano)."}
 next: {"id": "upfiperiod_005301", "title": "Endnotes."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Le Parfum d'Yvonne,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video - Le Parfum d'Yvonne.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 61.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video - Le Parfum d'Yvonne. <em>Sight and Sound</em>, <em>5</em>(2), 61."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Le Parfum d'Yvonne,” <em>Sight and Sound</em> 5, no. 2 (Feb 1995): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video. Le Parfum d'Yvonne.” <em>Sight and Sound</em>, vol. 5, no. 2, Feb 1995, p. 61.", "apa": "Kermode, M. & Dean, P. (1995, Feb). Video. Le Parfum d'Yvonne. <em>Sight and Sound</em>, <em>5</em>(2), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

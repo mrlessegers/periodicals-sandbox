@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Feet First."
-title_html: "Video - <em>Feet First</em>."
+title: "Video. Feet First."
+title_html: "Video. <em>Feet First</em>."
 permalink: "/articles/upfiperiod_004534.html"
 objectid: "upfiperiod_004534"
 article_identifier: "UPFI-TCC-PER-00088.088"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 88
 issue_total: 124
-nearby: [{"id": "upfiperiod_004531", "title": "Video - <em>Confession</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004532", "title": "Video - <em>Desperate Remedies</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004533", "title": "Video - <em>Dust Devil</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004534", "title": "Video - <em>Feet First</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004535", "title": "Video - <em>Frauds</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004536", "title": "Video - <em>Game of Death</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004537", "title": "Video - <em>Gentleman's Agreement</em>.", "pages": "p. 70 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004533", "title": "Video - <em>Dust Devil</em>."}
-next: {"id": "upfiperiod_004535", "title": "Video - <em>Frauds</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>Feet First</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video - <em>Feet First</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video - Feet First. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
+nearby: [{"id": "upfiperiod_004531", "title": "Video. <em>Confession</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004532", "title": "Video. <em>Desperate Remedies</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004533", "title": "Video. <em>Dust Devil</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004534", "title": "Video. <em>Feet First</em>.", "pages": "p. 70 (1 p)", "here": true}, {"id": "upfiperiod_004535", "title": "Video. <em>Frauds</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004536", "title": "Video. <em>Game of Death</em>.", "pages": "p. 70 (1 p)", "here": false}, {"id": "upfiperiod_004537", "title": "Video. <em>Gentleman's Agreement</em>.", "pages": "p. 70 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004533", "title": "Video. <em>Dust Devil</em>."}
+next: {"id": "upfiperiod_004535", "title": "Video. <em>Frauds</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>Feet First</em>,” <em>Sight and Sound</em> 4, no. 6 (June 1994): 70.", "mla": "Dean, Peter. “Video. <em>Feet First</em>.” <em>Sight and Sound</em>, vol. 4, no. 6, June 1994, p. 70.", "apa": "Dean, P. (1994, June). Video. Feet First. <em>Sight and Sound</em>, <em>4</em>(6), 70."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

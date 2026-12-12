@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - The Descendants."
-title_html: "Film Reviews - The Descendants."
+title: "Film Reviews. The Descendants."
+title_html: "Film Reviews. The Descendants."
 permalink: "/articles/upfiperiod_002666.html"
 objectid: "upfiperiod_002666"
 article_identifier: "UPFI-TCC-PER-00068.013"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 13
 issue_total: 34
-nearby: [{"id": "upfiperiod_002663", "title": "Film Reviews - Once Upon a Time in Anatolia.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002664", "title": "Film Reviews - Corpo Celeste.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_002665", "title": "Film Reviews -  The Turin Horse.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_002666", "title": "Film Reviews - The Descendants.", "pages": "pp. 50-51(2 p)", "here": true}, {"id": "upfiperiod_002667", "title": "Film Reviews -  The Iron Lady.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002668", "title": "DVD Reviews - Le beau Serge / Les cousins.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002669", "title": "DVD Reviews - Identification of a Woman.", "pages": "pp. 56-58 (3 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002663", "title": "Film Reviews. Once Upon a Time in Anatolia.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002664", "title": "Film Reviews. Corpo Celeste.", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_002665", "title": "Film Reviews -  The Turin Horse.", "pages": "pp. 48-50 (3 p)", "here": false}, {"id": "upfiperiod_002666", "title": "Film Reviews. The Descendants.", "pages": "pp. 50-51(2 p)", "here": true}, {"id": "upfiperiod_002667", "title": "Film Reviews -  The Iron Lady.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_002668", "title": "DVD Reviews. Le beau Serge / Les cousins.", "pages": "pp. 54-56 (3 p)", "here": false}, {"id": "upfiperiod_002669", "title": "DVD Reviews. Identification of a Woman.", "pages": "pp. 56-58 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_002665", "title": "Film Reviews -  The Turin Horse."}
 next: {"id": "upfiperiod_002667", "title": "Film Reviews -  The Iron Lady."}
-citations: {"chicago": "Rahul Hamid, “Film Reviews - The Descendants,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 50–51.", "mla": "Hamid, Rahul. “Film Reviews - The Descendants.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, pp. 50–51.", "apa": "Hamid, R. (2012, Spring). Film Reviews - The Descendants. <em>Cineaste</em>, <em>37</em>(2), 50–51."}
+citations: {"chicago": "Rahul Hamid, “Film Reviews. The Descendants,” <em>Cineaste</em> 37, no. 2 (Spring 2012): 50–51.", "mla": "Hamid, Rahul. “Film Reviews. The Descendants.” <em>Cineaste</em>, vol. 37, no. 2, Spring 2012, pp. 50–51.", "apa": "Hamid, R. (2012, Spring). Film Reviews. The Descendants. <em>Cineaste</em>, <em>37</em>(2), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

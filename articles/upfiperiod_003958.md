@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - These Three."
-title_html: "Video - <em>These Three</em>."
+title: "Video. These Three."
+title_html: "Video. <em>These Three</em>."
 permalink: "/articles/upfiperiod_003958.html"
 objectid: "upfiperiod_003958"
 article_identifier: "UPFI-TCC-PER-00083.124"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 124
 issue_total: 143
-nearby: [{"id": "upfiperiod_003955", "title": "Video - <em>Stay Tuned</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003956", "title": "Video - <em>Stepping Razor - Red X</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003957", "title": "Video - <em>Tetsuo II: Bodyhammer</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003958", "title": "Video - <em>These Three</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003959", "title": "Video - <em>The Three Musketeers</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003960", "title": "Video - <em>Thunderheart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003961", "title": "Video - <em>Tommy</em>.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003957", "title": "Video - <em>Tetsuo II: Bodyhammer</em>."}
-next: {"id": "upfiperiod_003959", "title": "Video - <em>The Three Musketeers</em>."}
-citations: {"chicago": "Peter Dean, “Video - <em>These Three</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 62.", "mla": "Dean, Peter. “Video - <em>These Three</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 62.", "apa": "Dean, P. (1993, Dec). Video - These Three. <em>Sight and Sound</em>, <em>3</em>(12), 62."}
+nearby: [{"id": "upfiperiod_003955", "title": "Video. <em>Stay Tuned</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003956", "title": "Video. <em>Stepping Razor - Red X</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003957", "title": "Video. <em>Tetsuo II: Bodyhammer</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003958", "title": "Video. <em>These Three</em>.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_003959", "title": "Video. <em>The Three Musketeers</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003960", "title": "Video. <em>Thunderheart</em>.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_003961", "title": "Video. <em>Tommy</em>.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003957", "title": "Video. <em>Tetsuo II: Bodyhammer</em>."}
+next: {"id": "upfiperiod_003959", "title": "Video. <em>The Three Musketeers</em>."}
+citations: {"chicago": "Peter Dean, “Video. <em>These Three</em>,” <em>Sight and Sound</em> 3, no. 12 (Dec 1993): 62.", "mla": "Dean, Peter. “Video. <em>These Three</em>.” <em>Sight and Sound</em>, vol. 3, no. 12, Dec 1993, p. 62.", "apa": "Dean, P. (1993, Dec). Video. These Three. <em>Sight and Sound</em>, <em>3</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

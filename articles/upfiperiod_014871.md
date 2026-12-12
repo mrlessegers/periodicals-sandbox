@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Discflix - Der blaue engel/the blue angel."
-title_html: "Discflix - Der blaue engel/the blue angel."
+title: "Discflix. Der blaue engel/the blue angel."
+title_html: "Discflix. Der blaue engel/the blue angel."
 permalink: "/articles/upfiperiod_014871.html"
 objectid: "upfiperiod_014871"
 article_identifier: "UPFI-TCC-PER-00187.010"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 10
 issue_total: 17
-nearby: [{"id": "upfiperiod_014868", "title": "Videoscan - The dummy talks.", "pages": "pp. 32 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014869", "title": "Discflix - The absent-minded professor.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014870", "title": "Discflix - The phantom of crestwood.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014871", "title": "Discflix - Der blaue engel/the blue angel.", "pages": "p. 25 (1 p)", "here": true}, {"id": "upfiperiod_014872", "title": "Prolific pragmatist the musical career of Paul Dunlap.", "pages": "pp. 36-41, 96-97 (8 p)", "here": false}, {"id": "upfiperiod_014873", "title": "The gal who knew the boys: an interview with Anita Garvin.", "pages": "pp. 42-49 (8 p)", "here": false}, {"id": "upfiperiod_014874", "title": "Behind badge 714 the story of Jack Webb and Dragnet.", "pages": "pp. 50-61, 98 (13 p)", "here": false}]
-prev: {"id": "upfiperiod_014870", "title": "Discflix - The phantom of crestwood."}
+nearby: [{"id": "upfiperiod_014868", "title": "Videoscan. The dummy talks.", "pages": "pp. 32 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014869", "title": "Discflix. The absent-minded professor.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014870", "title": "Discflix. The phantom of crestwood.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014871", "title": "Discflix. Der blaue engel/the blue angel.", "pages": "p. 25 (1 p)", "here": true}, {"id": "upfiperiod_014872", "title": "Prolific pragmatist the musical career of Paul Dunlap.", "pages": "pp. 36-41, 96-97 (8 p)", "here": false}, {"id": "upfiperiod_014873", "title": "The gal who knew the boys: an interview with Anita Garvin.", "pages": "pp. 42-49 (8 p)", "here": false}, {"id": "upfiperiod_014874", "title": "Behind badge 714 the story of Jack Webb and Dragnet.", "pages": "pp. 50-61, 98 (13 p)", "here": false}]
+prev: {"id": "upfiperiod_014870", "title": "Discflix. The phantom of crestwood."}
 next: {"id": "upfiperiod_014872", "title": "Prolific pragmatist the musical career of Paul Dunlap."}
-citations: {"chicago": "Wesley G. Holt, “Discflix - Der blaue engel/the blue angel,” <em>Filmfax</em> no. 40 (Aug-Sept 1993): 25.", "mla": "Holt, Wesley G.. “Discflix - Der blaue engel/the blue angel.” <em>Filmfax</em>, no. 40, Aug-Sept 1993, p. 25.", "apa": "Holt, W. G. (1993, Aug-Sept). Discflix - Der blaue engel/the blue angel. <em>Filmfax</em>(40), 25."}
+citations: {"chicago": "Wesley G. Holt, “Discflix. Der blaue engel/the blue angel,” <em>Filmfax</em> no. 40 (Aug-Sept 1993): 25.", "mla": "Holt, Wesley G.. “Discflix. Der blaue engel/the blue angel.” <em>Filmfax</em>, no. 40, Aug-Sept 1993, p. 25.", "apa": "Holt, W. G. (1993, Aug-Sept). Discflix. Der blaue engel/the blue angel. <em>Filmfax</em>(40), 25."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

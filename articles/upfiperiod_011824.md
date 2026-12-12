@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Biblio watchdog - Peter Lorre."
-title_html: "Biblio watchdog - Peter Lorre."
+title: "Biblio watchdog. Peter Lorre."
+title_html: "Biblio watchdog. Peter Lorre."
 permalink: "/articles/upfiperiod_011824.html"
 objectid: "upfiperiod_011824"
 article_identifier: "UPFI-TCC-PER-00164.043"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 43
 issue_total: 43
-nearby: [{"id": "upfiperiod_011821", "title": "Discs - Yojimbo; sanjuro.", "pages": "pp. 69-71 (3 p)", "here": false}, {"id": "upfiperiod_011822", "title": "Audio watchdog - The best and the rest of 1999.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011823", "title": "Biblio watchdog - Claude Rains: a comprehensive illustrated reference to his work in film, stage, radio, television and recordings.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011824", "title": "Biblio watchdog - Peter Lorre.", "pages": "p. 75 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_011823", "title": "Biblio watchdog - Claude Rains: a comprehensive illustrated reference to his work in film, stage, radio, television and recordings."}
+nearby: [{"id": "upfiperiod_011821", "title": "Discs. Yojimbo; sanjuro.", "pages": "pp. 69-71 (3 p)", "here": false}, {"id": "upfiperiod_011822", "title": "Audio watchdog. The best and the rest of 1999.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_011823", "title": "Biblio watchdog. Claude Rains: a comprehensive illustrated reference to his work in film, stage, radio, television and recordings.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011824", "title": "Biblio watchdog. Peter Lorre.", "pages": "p. 75 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_011823", "title": "Biblio watchdog. Claude Rains: a comprehensive illustrated reference to his work in film, stage, radio, television and recordings."}
 next: null
-citations: {"chicago": "Ken Hanke, “Biblio watchdog - Peter Lorre,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 75.", "mla": "Hanke, Ken. “Biblio watchdog - Peter Lorre.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, p. 75.", "apa": "Hanke, K. (2000, Apr). Biblio watchdog - Peter Lorre. <em>Video Watchdog</em>, <em>1</em>(58), 75."}
+citations: {"chicago": "Ken Hanke, “Biblio watchdog. Peter Lorre,” <em>Video Watchdog</em> 1, no. 58 (Apr 2000): 75.", "mla": "Hanke, Ken. “Biblio watchdog. Peter Lorre.” <em>Video Watchdog</em>, vol. 1, no. 58, Apr 2000, p. 75.", "apa": "Hanke, K. (2000, Apr). Biblio watchdog. Peter Lorre. <em>Video Watchdog</em>, <em>1</em>(58), 75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

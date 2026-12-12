@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Jit."
-title_html: "Reviews - <em>Jit</em>."
+title: "Reviews. Jit."
+title_html: "Reviews. <em>Jit</em>."
 permalink: "/articles/upfiperiod_003569.html"
 objectid: "upfiperiod_003569"
 article_identifier: "UPFI-TCC-PER-00081.026"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 26
 issue_total: 131
-nearby: [{"id": "upfiperiod_003566", "title": "Reviews - <em>Candyman</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_003567", "title": "Reviews - <em>Consenting Adults</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003568", "title": "Reviews - <em>Honeymoon in Vegas</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003569", "title": "Reviews - <em>Jit</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_003570", "title": "Reviews - <em>The Last Days of Chez Nous</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003571", "title": "Reviews - <em>Leon The Pig Farmer</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003572", "title": "Reviews - <em>Lorenzo's Oil</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003568", "title": "Reviews - <em>Honeymoon in Vegas</em>."}
-next: {"id": "upfiperiod_003570", "title": "Reviews - <em>The Last Days of Chez Nous</em>."}
-citations: {"chicago": "Mark Sinker, “Reviews - <em>Jit</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 42.", "mla": "Sinker, Mark. “Reviews - <em>Jit</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 42.", "apa": "Sinker, M. (1993, Mar). Reviews - Jit. <em>Sight and Sound</em>, <em>3</em>(3), 42."}
+nearby: [{"id": "upfiperiod_003566", "title": "Reviews. <em>Candyman</em>.", "pages": "pp. 38-39 (2 p)", "here": false}, {"id": "upfiperiod_003567", "title": "Reviews. <em>Consenting Adults</em>.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_003568", "title": "Reviews. <em>Honeymoon in Vegas</em>.", "pages": "p. 41 (1 p)", "here": false}, {"id": "upfiperiod_003569", "title": "Reviews. <em>Jit</em>.", "pages": "p. 42 (1 p)", "here": true}, {"id": "upfiperiod_003570", "title": "Reviews. <em>The Last Days of Chez Nous</em>.", "pages": "p. 43 (1 p)", "here": false}, {"id": "upfiperiod_003571", "title": "Reviews. <em>Leon The Pig Farmer</em>.", "pages": "p. 44 (1 p)", "here": false}, {"id": "upfiperiod_003572", "title": "Reviews. <em>Lorenzo's Oil</em>.", "pages": "pp. 45-46 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003568", "title": "Reviews. <em>Honeymoon in Vegas</em>."}
+next: {"id": "upfiperiod_003570", "title": "Reviews. <em>The Last Days of Chez Nous</em>."}
+citations: {"chicago": "Mark Sinker, “Reviews. <em>Jit</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 42.", "mla": "Sinker, Mark. “Reviews. <em>Jit</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, p. 42.", "apa": "Sinker, M. (1993, Mar). Reviews. Jit. <em>Sight and Sound</em>, <em>3</em>(3), 42."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

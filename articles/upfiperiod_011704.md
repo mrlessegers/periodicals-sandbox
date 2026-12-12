@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video tapevine - The 800 heroes."
-title_html: "Video tapevine - The 800 heroes."
+title: "Video tapevine. The 800 heroes."
+title_html: "Video tapevine. The 800 heroes."
 permalink: "/articles/upfiperiod_011704.html"
 objectid: "upfiperiod_011704"
 article_identifier: "UPFI-TCC-PER-00162.014"
@@ -26,10 +26,10 @@ issue_year: "1996"
 link_external: ""
 position: 14
 issue_total: 51
-nearby: [{"id": "upfiperiod_011701", "title": "Video tapevine - Cabeza de vaca.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_011702", "title": "Video tapevine - Caged heat 3000.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011703", "title": "Video tapevine - A Chinese odyssey part one - Pandora's box / A Chinese odyssey part two - Cinderella.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_011704", "title": "Video tapevine - The 800 heroes.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_011705", "title": "Video tapevine - F for fake.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011706", "title": "Video tapevine - Gamera, the guardian of the universe.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011707", "title": "Video tapevine - The girl with the hungry eyes.", "pages": "p. 17 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011703", "title": "Video tapevine - A Chinese odyssey part one - Pandora's box / A Chinese odyssey part two - Cinderella."}
-next: {"id": "upfiperiod_011705", "title": "Video tapevine - F for fake."}
-citations: {"chicago": "John Charles, “Video tapevine - The 800 heroes,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 14–15.", "mla": "Charles, John. “Video tapevine - The 800 heroes.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 14–15.", "apa": "Charles, J. (1996, Mar-Apr). Video tapevine - The 800 heroes. <em>Video Watchdog</em>, <em>1</em>(32), 14–15."}
+nearby: [{"id": "upfiperiod_011701", "title": "Video tapevine. Cabeza de vaca.", "pages": "p. 12 (1 p)", "here": false}, {"id": "upfiperiod_011702", "title": "Video tapevine. Caged heat 3000.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011703", "title": "Video tapevine. A Chinese odyssey part one - Pandora's box / A Chinese odyssey part two - Cinderella.", "pages": "pp. 13-14 (2 p)", "here": false}, {"id": "upfiperiod_011704", "title": "Video tapevine. The 800 heroes.", "pages": "pp. 14-15 (2 p)", "here": true}, {"id": "upfiperiod_011705", "title": "Video tapevine. F for fake.", "pages": "pp. 15-16 (2 p)", "here": false}, {"id": "upfiperiod_011706", "title": "Video tapevine. Gamera, the guardian of the universe.", "pages": "pp. 16-17 (2 p)", "here": false}, {"id": "upfiperiod_011707", "title": "Video tapevine. The girl with the hungry eyes.", "pages": "p. 17 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011703", "title": "Video tapevine. A Chinese odyssey part one - Pandora's box / A Chinese odyssey part two - Cinderella."}
+next: {"id": "upfiperiod_011705", "title": "Video tapevine. F for fake."}
+citations: {"chicago": "John Charles, “Video tapevine. The 800 heroes,” <em>Video Watchdog</em> 1, no. 32 (Mar-Apr 1996): 14–15.", "mla": "Charles, John. “Video tapevine. The 800 heroes.” <em>Video Watchdog</em>, vol. 1, no. 32, Mar-Apr 1996, pp. 14–15.", "apa": "Charles, J. (1996, Mar-Apr). Video tapevine. The 800 heroes. <em>Video Watchdog</em>, <em>1</em>(32), 14–15."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

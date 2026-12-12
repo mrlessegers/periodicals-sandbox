@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Opening shots - Short ends."
-title_html: "Opening shots - Short ends."
+title: "Opening shots. Short ends."
+title_html: "Opening shots. Short ends."
 permalink: "/articles/upfiperiod_010618.html"
 objectid: "upfiperiod_010618"
 article_identifier: "UPFI-TCC-PER-00157.005"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 5
 issue_total: 67
-nearby: [{"id": "upfiperiod_010615", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010616", "title": "Opening shots - Family viewing.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010617", "title": "Opening shots - Hot property - Out of hand.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010618", "title": "Opening shots - Short ends.", "pages": "pp. 6-10 (5 p)", "here": true}, {"id": "upfiperiod_010619", "title": "Opening shots - Bad seed?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010620", "title": "Opening shots - Cop shoot cop.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010621", "title": "Opening shots - Alex Cox's 10,000 ways to die - Hat trick.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010617", "title": "Opening shots - Hot property - Out of hand."}
-next: {"id": "upfiperiod_010619", "title": "Opening shots - Bad seed?"}
-citations: {"chicago": "“Opening shots - Short ends,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 6–10.", "mla": "“Opening shots - Short ends.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, pp. 6–10.", "apa": "(2014, July-Aug). Opening shots - Short ends. <em>Film Comment</em>, <em>50</em>(4), 6–10."}
+nearby: [{"id": "upfiperiod_010615", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010616", "title": "Opening shots. Family viewing.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010617", "title": "Opening shots. Hot property - Out of hand.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010618", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": true}, {"id": "upfiperiod_010619", "title": "Opening shots. Bad seed?", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010620", "title": "Opening shots. Cop shoot cop.", "pages": "p. 8 (1 p)", "here": false}, {"id": "upfiperiod_010621", "title": "Opening shots. Alex Cox's 10,000 ways to die - Hat trick.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010617", "title": "Opening shots. Hot property - Out of hand."}
+next: {"id": "upfiperiod_010619", "title": "Opening shots. Bad seed?"}
+citations: {"chicago": "“Opening shots. Short ends,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 6–10.", "mla": "“Opening shots. Short ends.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, pp. 6–10.", "apa": "(2014, July-Aug). Opening shots. Short ends. <em>Film Comment</em>, <em>50</em>(4), 6–10."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

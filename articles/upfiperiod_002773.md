@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Taxi."
-title_html: "Film Reviews - Taxi."
+title: "Film Reviews. Taxi."
+title_html: "Film Reviews. Taxi."
 permalink: "/articles/upfiperiod_002773.html"
 objectid: "upfiperiod_002773"
 article_identifier: "UPFI-TCC-PER-00071.013"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 13
 issue_total: 38
-nearby: [{"id": "upfiperiod_002770", "title": "Action Verite Comes to Cartel Land: An Interview with Matthew Heineman.", "pages": "pp. 40-43 (4 p)", "here": false}, {"id": "upfiperiod_002771", "title": "Film Reviews - The New Girlfriend.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002772", "title": "Film Reviews - Phoenix.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002773", "title": "Film Reviews - Taxi.", "pages": "pp. 48-50 (3 p)", "here": true}, {"id": "upfiperiod_002774", "title": "Film Reviews - Merchants of Doubts.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002775", "title": "Film Reviews - Court.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002776", "title": "Home Video - Odd Man Out.", "pages": "pp. 56-58 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_002772", "title": "Film Reviews - Phoenix."}
-next: {"id": "upfiperiod_002774", "title": "Film Reviews - Merchants of Doubts."}
-citations: {"chicago": "Jordan Cronk, “Film Reviews - Taxi,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 48–50.", "mla": "Cronk, Jordan. “Film Reviews - Taxi.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 48–50.", "apa": "Cronk, J. (2015, Fall). Film Reviews - Taxi. <em>Cineaste</em>, <em>40</em>(4), 48–50."}
+nearby: [{"id": "upfiperiod_002770", "title": "Action Verite Comes to Cartel Land: An Interview with Matthew Heineman.", "pages": "pp. 40-43 (4 p)", "here": false}, {"id": "upfiperiod_002771", "title": "Film Reviews. The New Girlfriend.", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_002772", "title": "Film Reviews. Phoenix.", "pages": "pp. 46-48 (3 p)", "here": false}, {"id": "upfiperiod_002773", "title": "Film Reviews. Taxi.", "pages": "pp. 48-50 (3 p)", "here": true}, {"id": "upfiperiod_002774", "title": "Film Reviews. Merchants of Doubts.", "pages": "pp. 50-52 (3 p)", "here": false}, {"id": "upfiperiod_002775", "title": "Film Reviews. Court.", "pages": "pp. 52-54 (3 p)", "here": false}, {"id": "upfiperiod_002776", "title": "Home Video. Odd Man Out.", "pages": "pp. 56-58 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_002772", "title": "Film Reviews. Phoenix."}
+next: {"id": "upfiperiod_002774", "title": "Film Reviews. Merchants of Doubts."}
+citations: {"chicago": "Jordan Cronk, “Film Reviews. Taxi,” <em>Cineaste</em> 40, no. 4 (Fall 2015): 48–50.", "mla": "Cronk, Jordan. “Film Reviews. Taxi.” <em>Cineaste</em>, vol. 40, no. 4, Fall 2015, pp. 48–50.", "apa": "Cronk, J. (2015, Fall). Film Reviews. Taxi. <em>Cineaste</em>, <em>40</em>(4), 48–50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

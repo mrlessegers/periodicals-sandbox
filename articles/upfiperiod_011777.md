@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdisc/DVD - This island earth."
-title_html: "Laserdisc/DVD - This island earth."
+title: "Laserdisc/DVD. This island earth."
+title_html: "Laserdisc/DVD. This island earth."
 permalink: "/articles/upfiperiod_011777.html"
 objectid: "upfiperiod_011777"
 article_identifier: "UPFI-TCC-PER-00163.036"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 36
 issue_total: 40
-nearby: [{"id": "upfiperiod_011774", "title": "Laserdisc/DVD - Samurai banners.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_011775", "title": "Laserdisc/DVD - Sleepy eyes of death: sword of seduction.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011776", "title": "Laserdisc/DVD - Spirits of the dead.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011777", "title": "Laserdisc/DVD - This island earth.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_011778", "title": "Laserdisc/DVD - Zombie.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011779", "title": "Audio watchdog - Summertime cues.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011780", "title": "Audio watchdog - Holy soundtracks, Batman!", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_011776", "title": "Laserdisc/DVD - Spirits of the dead."}
-next: {"id": "upfiperiod_011778", "title": "Laserdisc/DVD - Zombie."}
-citations: {"chicago": "Tim Lucas, “Laserdisc/DVD - This island earth,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 73.", "mla": "Lucas, Tim. “Laserdisc/DVD - This island earth.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 73.", "apa": "Lucas, T. (1998, July-Aug). Laserdisc/DVD - This island earth. <em>Video Watchdog</em>, <em>1</em>(46), 73."}
+nearby: [{"id": "upfiperiod_011774", "title": "Laserdisc/DVD. Samurai banners.", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_011775", "title": "Laserdisc/DVD. Sleepy eyes of death: sword of seduction.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011776", "title": "Laserdisc/DVD. Spirits of the dead.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_011777", "title": "Laserdisc/DVD. This island earth.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_011778", "title": "Laserdisc/DVD. Zombie.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_011779", "title": "Audio watchdog. Summertime cues.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_011780", "title": "Audio watchdog. Holy soundtracks, Batman!", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_011776", "title": "Laserdisc/DVD. Spirits of the dead."}
+next: {"id": "upfiperiod_011778", "title": "Laserdisc/DVD. Zombie."}
+citations: {"chicago": "Tim Lucas, “Laserdisc/DVD. This island earth,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 73.", "mla": "Lucas, Tim. “Laserdisc/DVD. This island earth.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, p. 73.", "apa": "Lucas, T. (1998, July-Aug). Laserdisc/DVD. This island earth. <em>Video Watchdog</em>, <em>1</em>(46), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

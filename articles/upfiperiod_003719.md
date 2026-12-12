@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Sniper."
-title_html: "Reviews - <em>Sniper</em>."
+title: "Reviews. Sniper."
+title_html: "Reviews. <em>Sniper</em>."
 permalink: "/articles/upfiperiod_003719.html"
 objectid: "upfiperiod_003719"
 article_identifier: "UPFI-TCC-PER-00082.044"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 44
 issue_total: 158
-nearby: [{"id": "upfiperiod_003716", "title": "Reviews - <em>Romper Stomper</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003717", "title": "Reviews - <em>Shadows and Fog</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003718", "title": "Reviews - <em>The Silent Touch</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_003719", "title": "Reviews - <em>Sniper</em>.", "pages": "pp. 58-59 (2 p)", "here": true}, {"id": "upfiperiod_003720", "title": "Reviews - <em>El Sol de Membrillo (The Quince Tree Sun)</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003721", "title": "Reviews - <em>Trespass</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003722", "title": "Reviews - <em>Used People</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003718", "title": "Reviews - <em>The Silent Touch</em>."}
-next: {"id": "upfiperiod_003720", "title": "Reviews - <em>El Sol de Membrillo (The Quince Tree Sun)</em>."}
-citations: {"chicago": "Paul Tarrago, “Reviews - <em>Sniper</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 58–59.", "mla": "Tarrago, Paul. “Reviews - <em>Sniper</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 58–59.", "apa": "Tarrago, P. (1993, Apr). Reviews - Sniper. <em>Sight and Sound</em>, <em>3</em>(4), 58–59."}
+nearby: [{"id": "upfiperiod_003716", "title": "Reviews. <em>Romper Stomper</em>.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_003717", "title": "Reviews. <em>Shadows and Fog</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_003718", "title": "Reviews. <em>The Silent Touch</em>.", "pages": "pp. 57-58 (2 p)", "here": false}, {"id": "upfiperiod_003719", "title": "Reviews. <em>Sniper</em>.", "pages": "pp. 58-59 (2 p)", "here": true}, {"id": "upfiperiod_003720", "title": "Reviews. <em>El Sol de Membrillo (The Quince Tree Sun)</em>.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_003721", "title": "Reviews. <em>Trespass</em>.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_003722", "title": "Reviews. <em>Used People</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003718", "title": "Reviews. <em>The Silent Touch</em>."}
+next: {"id": "upfiperiod_003720", "title": "Reviews. <em>El Sol de Membrillo (The Quince Tree Sun)</em>."}
+citations: {"chicago": "Paul Tarrago, “Reviews. <em>Sniper</em>,” <em>Sight and Sound</em> 3, no. 4 (Apr 1993): 58–59.", "mla": "Tarrago, Paul. “Reviews. <em>Sniper</em>.” <em>Sight and Sound</em>, vol. 3, no. 4, Apr 1993, pp. 58–59.", "apa": "Tarrago, P. (1993, Apr). Reviews. Sniper. <em>Sight and Sound</em>, <em>3</em>(4), 58–59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

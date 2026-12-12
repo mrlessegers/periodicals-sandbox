@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Personal bests - Robert Horton."
-title_html: "Personal bests - Robert Horton."
+title: "Personal bests. Robert Horton."
+title_html: "Personal bests. Robert Horton."
 permalink: "/articles/upfiperiod_010897.html"
 objectid: "upfiperiod_010897"
 article_identifier: "UPFI-TCC-PER-00160.046"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 46
 issue_total: 132
-nearby: [{"id": "upfiperiod_010894", "title": "Personal bests - Molly Haskell.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010895", "title": "Personal bests - Shigehiko Hasumi.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010896", "title": "Personal bests - J. Hoberman.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010897", "title": "Personal bests - Robert Horton.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_010898", "title": "Personal bests - Alexander Horwath.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010899", "title": "Personal bests - Eric Hynes.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010900", "title": "Personal bests - Dennis Lim.", "pages": "p. 40 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010896", "title": "Personal bests - J. Hoberman."}
-next: {"id": "upfiperiod_010898", "title": "Personal bests - Alexander Horwath."}
-citations: {"chicago": "Robert Horton, “Personal bests - Robert Horton,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 39.", "mla": "Horton, Robert. “Personal bests - Robert Horton.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 39.", "apa": "Horton, R. (2016, Jan-Feb). Personal bests - Robert Horton. <em>Film Comment</em>, <em>52</em>(1), 39."}
+nearby: [{"id": "upfiperiod_010894", "title": "Personal bests. Molly Haskell.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010895", "title": "Personal bests. Shigehiko Hasumi.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010896", "title": "Personal bests. J. Hoberman.", "pages": "p. 39 (1 p)", "here": false}, {"id": "upfiperiod_010897", "title": "Personal bests. Robert Horton.", "pages": "p. 39 (1 p)", "here": true}, {"id": "upfiperiod_010898", "title": "Personal bests. Alexander Horwath.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010899", "title": "Personal bests. Eric Hynes.", "pages": "p. 40 (1 p)", "here": false}, {"id": "upfiperiod_010900", "title": "Personal bests. Dennis Lim.", "pages": "p. 40 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010896", "title": "Personal bests. J. Hoberman."}
+next: {"id": "upfiperiod_010898", "title": "Personal bests. Alexander Horwath."}
+citations: {"chicago": "Robert Horton, “Personal bests. Robert Horton,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 39.", "mla": "Horton, Robert. “Personal bests. Robert Horton.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 39.", "apa": "Horton, R. (2016, Jan-Feb). Personal bests. Robert Horton. <em>Film Comment</em>, <em>52</em>(1), 39."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

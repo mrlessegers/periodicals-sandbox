@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Film Reviews - Zodiac."
-title_html: "Film Reviews - Zodiac."
+title: "Film Reviews. Zodiac."
+title_html: "Film Reviews. Zodiac."
 permalink: "/articles/upfiperiod_002505.html"
 objectid: "upfiperiod_002505"
 article_identifier: "UPFI-TCC-PER-00064.031"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 31
 issue_total: 56
-nearby: [{"id": "upfiperiod_002502", "title": "Film Reviews - Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002503", "title": "Film Reviews - The Good Shepherd / Breach.", "pages": "pp. 68-70 (4 p)", "here": false}, {"id": "upfiperiod_002504", "title": "Film Reviews - Into Great Silence.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_002505", "title": "Film Reviews - Zodiac.", "pages": "pp. 73-75 (3 p)", "here": true}, {"id": "upfiperiod_002506", "title": "DVD Reviews - Reds.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002507", "title": "DVD Reviews - Seduced and Abandonded.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002508", "title": "DVD Reviews - Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_002504", "title": "Film Reviews - Into Great Silence."}
-next: {"id": "upfiperiod_002506", "title": "DVD Reviews - Reds."}
-citations: {"chicago": "Robert Koehler, “Film Reviews - Zodiac,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 73–75.", "mla": "Koehler, Robert. “Film Reviews - Zodiac.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 73–75.", "apa": "Koehler, R. (2007, Summer). Film Reviews - Zodiac. <em>Cineaste</em>, <em>32</em>(3), 73–75."}
+nearby: [{"id": "upfiperiod_002502", "title": "Film Reviews. Amazing Grace.", "pages": "pp. 66-68 (3 p)", "here": false}, {"id": "upfiperiod_002503", "title": "Film Reviews. The Good Shepherd / Breach.", "pages": "pp. 68-70 (4 p)", "here": false}, {"id": "upfiperiod_002504", "title": "Film Reviews. Into Great Silence.", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_002505", "title": "Film Reviews. Zodiac.", "pages": "pp. 73-75 (3 p)", "here": true}, {"id": "upfiperiod_002506", "title": "DVD Reviews. Reds.", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002507", "title": "DVD Reviews. Seduced and Abandonded.", "pages": "pp. 77-78 (2 p)", "here": false}, {"id": "upfiperiod_002508", "title": "DVD Reviews. Blind Husbands.", "pages": "pp. 79-80 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_002504", "title": "Film Reviews. Into Great Silence."}
+next: {"id": "upfiperiod_002506", "title": "DVD Reviews. Reds."}
+citations: {"chicago": "Robert Koehler, “Film Reviews. Zodiac,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 73–75.", "mla": "Koehler, Robert. “Film Reviews. Zodiac.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 73–75.", "apa": "Koehler, R. (2007, Summer). Film Reviews. Zodiac. <em>Cineaste</em>, <em>32</em>(3), 73–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Balkan Films of Note - 12:08, East Bucharest."
-title_html: "Balkan Films of Note - 12:08, East Bucharest."
+title: "Balkan Films of Note. 12:08, East Bucharest."
+title_html: "Balkan Films of Note. 12:08, East Bucharest."
 permalink: "/articles/upfiperiod_002498.html"
 objectid: "upfiperiod_002498"
 article_identifier: "UPFI-TCC-PER-00064.024"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 24
 issue_total: 56
-nearby: [{"id": "upfiperiod_002495", "title": "Balkan Films of Note - The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note - A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note - Grbavica.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note - 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note - Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note - Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_002497", "title": "Balkan Films of Note - Grbavica."}
-next: {"id": "upfiperiod_002499", "title": "Balkan Films of Note - Border Post."}
-citations: {"chicago": "Dominique Nasta, “Balkan Films of Note - 12:08, East Bucharest,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 62–63.", "mla": "Nasta, Dominique. “Balkan Films of Note - 12:08, East Bucharest.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 62–63.", "apa": "Nasta, D. (2007, Summer). Balkan Films of Note - 12:08, East Bucharest. <em>Cineaste</em>, <em>32</em>(3), 62–63."}
+nearby: [{"id": "upfiperiod_002495", "title": "Balkan Films of Note. The Shutka Book of Records.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_002496", "title": "Balkan Films of Note. A Midwinter Night's Dream.", "pages": "pp. 60-61 (2 p)", "here": false}, {"id": "upfiperiod_002497", "title": "Balkan Films of Note. Grbavica.", "pages": "pp. 61-62 (2 p)", "here": false}, {"id": "upfiperiod_002498", "title": "Balkan Films of Note. 12:08, East Bucharest.", "pages": "pp. 62-63 (2 p)", "here": true}, {"id": "upfiperiod_002499", "title": "Balkan Films of Note. Border Post.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_002500", "title": "Balkan Films of Note. Das Fraulen.", "pages": "p. 64 (1 p)", "here": false}, {"id": "upfiperiod_002501", "title": "Balkan Cinema Resources.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_002497", "title": "Balkan Films of Note. Grbavica."}
+next: {"id": "upfiperiod_002499", "title": "Balkan Films of Note. Border Post."}
+citations: {"chicago": "Dominique Nasta, “Balkan Films of Note. 12:08, East Bucharest,” <em>Cineaste</em> 32, no. 3 (Summer 2007): 62–63.", "mla": "Nasta, Dominique. “Balkan Films of Note. 12:08, East Bucharest.” <em>Cineaste</em>, vol. 32, no. 3, Summer 2007, pp. 62–63.", "apa": "Nasta, D. (2007, Summer). Balkan Films of Note. 12:08, East Bucharest. <em>Cineaste</em>, <em>32</em>(3), 62–63."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

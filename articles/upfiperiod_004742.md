@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Beach Babes from Beyond."
-title_html: "Video - <em>Beach Babes from Beyond</em>."
+title: "Video. Beach Babes from Beyond."
+title_html: "Video. <em>Beach Babes from Beyond</em>."
 permalink: "/articles/upfiperiod_004742.html"
 objectid: "upfiperiod_004742"
 article_identifier: "UPFI-TCC-PER-00090.058"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 58
 issue_total: 112
-nearby: [{"id": "upfiperiod_004739", "title": "Video - <em>Prince of Shadows (Beltenebros)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004740", "title": "Video - <em>Undercover Blues</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004741", "title": "Video - <em>America Yakuza</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004742", "title": "Video - <em>Beach Babes from Beyond</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004743", "title": "Video - <em>Class of 1999 II: The Substitute</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004744", "title": "Video - <em>The Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004745", "title": "Video - <em>The Custodians</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004741", "title": "Video - <em>America Yakuza</em>."}
-next: {"id": "upfiperiod_004743", "title": "Video - <em>Class of 1999 II: The Substitute</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Beach Babes from Beyond</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Beach Babes from Beyond</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video - Beach Babes from Beyond. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
+nearby: [{"id": "upfiperiod_004739", "title": "Video. <em>Prince of Shadows (Beltenebros)</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004740", "title": "Video. <em>Undercover Blues</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004741", "title": "Video. <em>America Yakuza</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004742", "title": "Video. <em>Beach Babes from Beyond</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004743", "title": "Video. <em>Class of 1999 II: The Substitute</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004744", "title": "Video. <em>The Club</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004745", "title": "Video. <em>The Custodians</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004741", "title": "Video. <em>America Yakuza</em>."}
+next: {"id": "upfiperiod_004743", "title": "Video. <em>Class of 1999 II: The Substitute</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Beach Babes from Beyond</em>,” <em>Sight and Sound</em> 4, no. 8 (Aug 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Beach Babes from Beyond</em>.” <em>Sight and Sound</em>, vol. 4, no. 8, Aug 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Aug). Video. Beach Babes from Beyond. <em>Sight and Sound</em>, <em>4</em>(8), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

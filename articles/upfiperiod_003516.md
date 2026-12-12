@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The Heart of the Lie."
-title_html: "Video - <em>The Heart of the Lie</em>."
+title: "Video. The Heart of the Lie."
+title_html: "Video. <em>The Heart of the Lie</em>."
 permalink: "/articles/upfiperiod_003516.html"
 objectid: "upfiperiod_003516"
 article_identifier: "UPFI-TCC-PER-00080.068"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 68
 issue_total: 94
-nearby: [{"id": "upfiperiod_003513", "title": "Video - <em>Duplicates</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003514", "title": "Video - <em>Father and Son</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003515", "title": "Video - <em>The Fear Inside</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003516", "title": "Video - <em>The Heart of the Lie</em>.", "pages": "p. 61 (2 p)", "here": true}, {"id": "upfiperiod_003517", "title": "Video - <em>Honour Thy Mother</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003518", "title": "Video - <em>Innocent Young Female</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003519", "title": "Video - <em>Invasion of Privacy</em>.", "pages": "p. 61 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_003515", "title": "Video - <em>The Fear Inside</em>."}
-next: {"id": "upfiperiod_003517", "title": "Video - <em>Honour Thy Mother</em>."}
-citations: {"chicago": "Mark Kermode, “Video - <em>The Heart of the Lie</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 61.", "mla": "Kermode, Mark. “Video - <em>The Heart of the Lie</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 61.", "apa": "Kermode, M. (1993, Feb). Video - The Heart of the Lie. <em>Sight and Sound</em>, <em>3</em>(2), 61."}
+nearby: [{"id": "upfiperiod_003513", "title": "Video. <em>Duplicates</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003514", "title": "Video. <em>Father and Son</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003515", "title": "Video. <em>The Fear Inside</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003516", "title": "Video. <em>The Heart of the Lie</em>.", "pages": "p. 61 (2 p)", "here": true}, {"id": "upfiperiod_003517", "title": "Video. <em>Honour Thy Mother</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003518", "title": "Video. <em>Innocent Young Female</em>.", "pages": "p. 61 (2 p)", "here": false}, {"id": "upfiperiod_003519", "title": "Video. <em>Invasion of Privacy</em>.", "pages": "p. 61 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_003515", "title": "Video. <em>The Fear Inside</em>."}
+next: {"id": "upfiperiod_003517", "title": "Video. <em>Honour Thy Mother</em>."}
+citations: {"chicago": "Mark Kermode, “Video. <em>The Heart of the Lie</em>,” <em>Sight and Sound</em> 3, no. 2 (Feb 1993): 61.", "mla": "Kermode, Mark. “Video. <em>The Heart of the Lie</em>.” <em>Sight and Sound</em>, vol. 3, no. 2, Feb 1993, p. 61.", "apa": "Kermode, M. (1993, Feb). Video. The Heart of the Lie. <em>Sight and Sound</em>, <em>3</em>(2), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - One from the heart."
-title_html: "Reviews - One from the heart."
+title: "Reviews. One from the heart."
+title_html: "Reviews. One from the heart."
 permalink: "/articles/upfiperiod_008624.html"
 objectid: "upfiperiod_008624"
 article_identifier: "UPFI-TCC-PER-00125.076"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 76
 issue_total: 91
-nearby: [{"id": "upfiperiod_008621", "title": "Reviews - Johnny Guitar.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008622", "title": "Reviews - Mahler.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008623", "title": "Reviews - Nobody knows.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008624", "title": "Reviews - One from the heart.", "pages": "pp. 85-86 (2 p)", "here": true}, {"id": "upfiperiod_008625", "title": "Reviews - The ascent of man.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008626", "title": "Reviews - Day of the triffids.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008627", "title": "Reviews - Hitler in colour.", "pages": "p. 85 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008623", "title": "Reviews - Nobody knows."}
-next: {"id": "upfiperiod_008625", "title": "Reviews - The ascent of man."}
-citations: {"chicago": "Matthew Leyland, “Reviews - One from the heart,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 85–86.", "mla": "Leyland, Matthew. “Reviews - One from the heart.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 85–86.", "apa": "Leyland, M. (2005, June). Reviews - One from the heart. <em>Sight and Sound</em>, <em>15</em>(6), 85–86."}
+nearby: [{"id": "upfiperiod_008621", "title": "Reviews. Johnny Guitar.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008622", "title": "Reviews. Mahler.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008623", "title": "Reviews. Nobody knows.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008624", "title": "Reviews. One from the heart.", "pages": "pp. 85-86 (2 p)", "here": true}, {"id": "upfiperiod_008625", "title": "Reviews. The ascent of man.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008626", "title": "Reviews. Day of the triffids.", "pages": "p. 85 (1 p)", "here": false}, {"id": "upfiperiod_008627", "title": "Reviews. Hitler in colour.", "pages": "p. 85 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008623", "title": "Reviews. Nobody knows."}
+next: {"id": "upfiperiod_008625", "title": "Reviews. The ascent of man."}
+citations: {"chicago": "Matthew Leyland, “Reviews. One from the heart,” <em>Sight and Sound</em> 15, no. 6 (June 2005): 85–86.", "mla": "Leyland, Matthew. “Reviews. One from the heart.” <em>Sight and Sound</em>, vol. 15, no. 6, June 2005, pp. 85–86.", "apa": "Leyland, M. (2005, June). Reviews. One from the heart. <em>Sight and Sound</em>, <em>15</em>(6), 85–86."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

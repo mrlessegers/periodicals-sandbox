@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Wall of Silence."
-title_html: "Reviews - <em>Wall of Silence</em>."
+title: "Reviews. Wall of Silence."
+title_html: "Reviews. <em>Wall of Silence</em>."
 permalink: "/articles/upfiperiod_004245.html"
 objectid: "upfiperiod_004245"
 article_identifier: "UPFI-TCC-PER-00086.038"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 38
 issue_total: 116
-nearby: [{"id": "upfiperiod_004242", "title": "Reviews - <em>Bambino Mio</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004243", "title": "Reviews - <em>The Bullion Boys</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004244", "title": "Reviews - <em>The Railway Station Man</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004245", "title": "Reviews - <em>Wall of Silence</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_004246", "title": "Video - <em>The Fugitive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004247", "title": "Video - <em>In the Line of Fire</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004248", "title": "Video - <em>La Jetee (The Pier)</em>.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004244", "title": "Reviews - <em>The Railway Station Man</em>."}
-next: {"id": "upfiperiod_004246", "title": "Video - <em>The Fugitive</em>."}
-citations: {"chicago": "Emily Caston, “Reviews - <em>Wall of Silence</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 57.", "mla": "Caston, Emily. “Reviews - <em>Wall of Silence</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 57.", "apa": "Caston, E. (1994, Mar). Reviews - Wall of Silence. <em>Sight and Sound</em>, <em>4</em>(3), 57."}
+nearby: [{"id": "upfiperiod_004242", "title": "Reviews. <em>Bambino Mio</em>.", "pages": "p. 55 (1 p)", "here": false}, {"id": "upfiperiod_004243", "title": "Reviews. <em>The Bullion Boys</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_004244", "title": "Reviews. <em>The Railway Station Man</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004245", "title": "Reviews. <em>Wall of Silence</em>.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_004246", "title": "Video. <em>The Fugitive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004247", "title": "Video. <em>In the Line of Fire</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004248", "title": "Video. <em>La Jetee (The Pier)</em>.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004244", "title": "Reviews. <em>The Railway Station Man</em>."}
+next: {"id": "upfiperiod_004246", "title": "Video. <em>The Fugitive</em>."}
+citations: {"chicago": "Emily Caston, “Reviews. <em>Wall of Silence</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 57.", "mla": "Caston, Emily. “Reviews. <em>Wall of Silence</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 57.", "apa": "Caston, E. (1994, Mar). Reviews. Wall of Silence. <em>Sight and Sound</em>, <em>4</em>(3), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

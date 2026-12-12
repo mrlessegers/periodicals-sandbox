@@ -26,8 +26,8 @@ issue_year: "2016"
 link_external: ""
 position: 95
 issue_total: 95
-nearby: [{"id": "upfiperiod_009024", "title": "Book reviews - All in the deails: Jean-Marie Straub and Danielle Huillet; Writings.", "pages": "pp. 104-105 (2 p)", "here": false}, {"id": "upfiperiod_009025", "title": "Book reviews - How films were made and shown.", "pages": "p. 105 (1 p)", "here": false}, {"id": "upfiperiod_009026", "title": "Book reviews - The Chaplin machine.", "pages": "p. 106 (1 p)", "here": false}, {"id": "upfiperiod_009027", "title": "The thing.", "pages": "p. 112 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_009026", "title": "Book reviews - The Chaplin machine."}
+nearby: [{"id": "upfiperiod_009024", "title": "Book reviews. All in the deails: Jean-Marie Straub and Danielle Huillet; Writings.", "pages": "pp. 104-105 (2 p)", "here": false}, {"id": "upfiperiod_009025", "title": "Book reviews. How films were made and shown.", "pages": "p. 105 (1 p)", "here": false}, {"id": "upfiperiod_009026", "title": "Book reviews. The Chaplin machine.", "pages": "p. 106 (1 p)", "here": false}, {"id": "upfiperiod_009027", "title": "The thing.", "pages": "p. 112 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_009026", "title": "Book reviews. The Chaplin machine."}
 next: null
 citations: {"chicago": "Anne Billson, “The thing,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 112.", "mla": "Billson, Anne. “The thing.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 112.", "apa": "Billson, A. (2016, Aug). The thing. <em>Sight and Sound</em>, <em>26</em>(8), 112."}
 location: "Teddy Co Periodical Collection Section"

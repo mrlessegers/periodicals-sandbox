@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Boiling Point."
-title_html: "Video - <em>Boiling Point</em>."
+title: "Video. Boiling Point."
+title_html: "Video. <em>Boiling Point</em>."
 permalink: "/articles/upfiperiod_004257.html"
 objectid: "upfiperiod_004257"
 article_identifier: "UPFI-TCC-PER-00086.050"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 50
 issue_total: 116
-nearby: [{"id": "upfiperiod_004254", "title": "Video - <em>Slaughter of the Innocents</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004255", "title": "Video - <em>Le Samourai</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004256", "title": "Video - <em>Blood In, Blood Out</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004257", "title": "Video - <em>Boiling Point</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004258", "title": "Video - <em>Close to Eden</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004259", "title": "Video - <em>Hard-Boiled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004260", "title": "Video - <em>Innocent Blood</em>.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004256", "title": "Video - <em>Blood In, Blood Out</em>."}
-next: {"id": "upfiperiod_004258", "title": "Video - <em>Close to Eden</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Boiling Point</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Boiling Point</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - Boiling Point. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
+nearby: [{"id": "upfiperiod_004254", "title": "Video. <em>Slaughter of the Innocents</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004255", "title": "Video. <em>Le Samourai</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_004256", "title": "Video. <em>Blood In, Blood Out</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004257", "title": "Video. <em>Boiling Point</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_004258", "title": "Video. <em>Close to Eden</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004259", "title": "Video. <em>Hard-Boiled</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_004260", "title": "Video. <em>Innocent Blood</em>.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004256", "title": "Video. <em>Blood In, Blood Out</em>."}
+next: {"id": "upfiperiod_004258", "title": "Video. <em>Close to Eden</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Boiling Point</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 60.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Boiling Point</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 60.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. Boiling Point. <em>Sight and Sound</em>, <em>4</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

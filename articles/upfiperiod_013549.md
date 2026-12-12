@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - The Tooth Fairy."
-title_html: "Nightmare Library - <em>The Tooth Fairy</em>."
+title: "Nightmare Library. The Tooth Fairy."
+title_html: "Nightmare Library. <em>The Tooth Fairy</em>."
 permalink: "/articles/upfiperiod_013549.html"
 objectid: "upfiperiod_013549"
 article_identifier: "UPFI-TCC-PER-00262.018"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 18
 issue_total: 22
-nearby: [{"id": "upfiperiod_013546", "title": "The Video Eye of Dr. Cyclops - <em>The Creeps</em> (FULL MOON).", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_013547", "title": "The Video Eye of Dr. Cyclops - <em>Bram Stoker's The Mummy</em> (A-PIX).", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_013548", "title": "Nightmare Library - <em>Fear Nothing</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013549", "title": "Nightmare Library - <em>The Tooth Fairy</em>.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_013550", "title": "Nightmare Library - <em>Iron Shadows</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013551", "title": "Nightmare Library - <em>Monsters in the Closet: Homosexuality and the Horror Film</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013552", "title": "Nightmare Library - <em>Black Oak 1: Genesis</em>.", "pages": "p. 73 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_013548", "title": "Nightmare Library - <em>Fear Nothing</em>."}
-next: {"id": "upfiperiod_013550", "title": "Nightmare Library - <em>Iron Shadows</em>."}
-citations: {"chicago": "Sylvia Gimenez, “Nightmare Library - <em>The Tooth Fairy</em>,” <em>Fangoria</em> no. 172 (May 1998): 72.", "mla": "Gimenez, Sylvia. “Nightmare Library - <em>The Tooth Fairy</em>.” <em>Fangoria</em>, no. 172, May 1998, p. 72.", "apa": "Gimenez, S. (1998, May). Nightmare Library - The Tooth Fairy. <em>Fangoria</em>(172), 72."}
+nearby: [{"id": "upfiperiod_013546", "title": "The Video Eye of Dr. Cyclops. <em>The Creeps</em> (FULL MOON).", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_013547", "title": "The Video Eye of Dr. Cyclops. <em>Bram Stoker's The Mummy</em> (A-PIX).", "pages": "p. 71 (1 p)", "here": false}, {"id": "upfiperiod_013548", "title": "Nightmare Library. <em>Fear Nothing</em>.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_013549", "title": "Nightmare Library. <em>The Tooth Fairy</em>.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_013550", "title": "Nightmare Library. <em>Iron Shadows</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_013551", "title": "Nightmare Library. <em>Monsters in the Closet: Homosexuality and the Horror Film</em>.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_013552", "title": "Nightmare Library. <em>Black Oak 1: Genesis</em>.", "pages": "p. 73 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_013548", "title": "Nightmare Library. <em>Fear Nothing</em>."}
+next: {"id": "upfiperiod_013550", "title": "Nightmare Library. <em>Iron Shadows</em>."}
+citations: {"chicago": "Sylvia Gimenez, “Nightmare Library. <em>The Tooth Fairy</em>,” <em>Fangoria</em> no. 172 (May 1998): 72.", "mla": "Gimenez, Sylvia. “Nightmare Library. <em>The Tooth Fairy</em>.” <em>Fangoria</em>, no. 172, May 1998, p. 72.", "apa": "Gimenez, S. (1998, May). Nightmare Library. The Tooth Fairy. <em>Fangoria</em>(172), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

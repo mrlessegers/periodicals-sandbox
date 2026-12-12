@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Show business."
-title_html: "Video - Show business."
+title: "Video. Show business."
+title_html: "Video. Show business."
 permalink: "/articles/upfiperiod_007925.html"
 objectid: "upfiperiod_007925"
 article_identifier: "UPFI-TCC-PER-00118.111"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 111
 issue_total: 119
-nearby: [{"id": "upfiperiod_007922", "title": "Video - Set it off.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007923", "title": "Video - Shall we dance.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007924", "title": "Video - Shine.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007925", "title": "Video - Show business.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007926", "title": "Video - Stage door.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007927", "title": "Video - Step lively.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007928", "title": "Video - Swing time.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007924", "title": "Video - Shine."}
-next: {"id": "upfiperiod_007926", "title": "Video - Stage door."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Show business,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Show business.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video - Show business. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
+nearby: [{"id": "upfiperiod_007922", "title": "Video. Set it off.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007923", "title": "Video. Shall we dance.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007924", "title": "Video. Shine.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007925", "title": "Video. Show business.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007926", "title": "Video. Stage door.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007927", "title": "Video. Step lively.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007928", "title": "Video. Swing time.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007924", "title": "Video. Shine."}
+next: {"id": "upfiperiod_007926", "title": "Video. Stage door."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Show business,” <em>Sight and Sound</em> 8, no. 3 (Mar 1998): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Show business.” <em>Sight and Sound</em>, vol. 8, no. 3, Mar 1998, p. 62.", "apa": "Tunney, T. & Macnab, G. (1998, Mar). Video. Show business. <em>Sight and Sound</em>, <em>8</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

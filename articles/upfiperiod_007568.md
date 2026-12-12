@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Fly away home."
-title_html: "Video - Fly away home."
+title: "Video. Fly away home."
+title_html: "Video. Fly away home."
 permalink: "/articles/upfiperiod_007568.html"
 objectid: "upfiperiod_007568"
 article_identifier: "UPFI-TCC-PER-00115.070"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 70
 issue_total: 88
-nearby: [{"id": "upfiperiod_007565", "title": "Video - Cherry, Harry and Raquel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007566", "title": "Video - Evita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007567", "title": "Video - Feeling Minnesota.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007568", "title": "Video - Fly away home.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007569", "title": "Video - Hamlet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007570", "title": "Video - Hexed/all shook up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007571", "title": "Video - If these walls could talk.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007567", "title": "Video - Feeling Minnesota."}
-next: {"id": "upfiperiod_007569", "title": "Video - Hamlet."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Fly away home,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Fly away home.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - Fly away home. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
+nearby: [{"id": "upfiperiod_007565", "title": "Video. Cherry, Harry and Raquel.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007566", "title": "Video. Evita.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007567", "title": "Video. Feeling Minnesota.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007568", "title": "Video. Fly away home.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007569", "title": "Video. Hamlet.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007570", "title": "Video. Hexed/all shook up.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007571", "title": "Video. If these walls could talk.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007567", "title": "Video. Feeling Minnesota."}
+next: {"id": "upfiperiod_007569", "title": "Video. Hamlet."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Fly away home,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Fly away home.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. Fly away home. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

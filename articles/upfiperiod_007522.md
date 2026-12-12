@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Marius et Jeannette."
-title_html: "Reviews - Marius et Jeannette."
+title: "Reviews. Marius et Jeannette."
+title_html: "Reviews. Marius et Jeannette."
 permalink: "/articles/upfiperiod_007522.html"
 objectid: "upfiperiod_007522"
 article_identifier: "UPFI-TCC-PER-00115.024"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 24
 issue_total: 88
-nearby: [{"id": "upfiperiod_007519", "title": "Reviews - The grass harp.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007520", "title": "Reviews - Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007521", "title": "Reviews - Latin boys go to hell.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007522", "title": "Reviews - Marius et Jeannette.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_007523", "title": "Reviews - Maximum risk.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007524", "title": "Reviews - The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews - One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_007521", "title": "Reviews - Latin boys go to hell."}
-next: {"id": "upfiperiod_007523", "title": "Reviews - Maximum risk."}
-citations: {"chicago": "Michael Temple, “Reviews - Marius et Jeannette,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 46.", "mla": "Temple, Michael. “Reviews - Marius et Jeannette.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 46.", "apa": "Temple, M. (1997, Dec). Reviews - Marius et Jeannette. <em>Sight and Sound</em>, <em>7</em>(12), 46."}
+nearby: [{"id": "upfiperiod_007519", "title": "Reviews. The grass harp.", "pages": "pp. 43-44 (2 p)", "here": false}, {"id": "upfiperiod_007520", "title": "Reviews. Kiss me, Guido.", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_007521", "title": "Reviews. Latin boys go to hell.", "pages": "pp. 45-46 (2 p)", "here": false}, {"id": "upfiperiod_007522", "title": "Reviews. Marius et Jeannette.", "pages": "p. 46 (1 p)", "here": true}, {"id": "upfiperiod_007523", "title": "Reviews. Maximum risk.", "pages": "p. 47 (1 p)", "here": false}, {"id": "upfiperiod_007524", "title": "Reviews. The myth of fingerprints.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_007525", "title": "Reviews. One night stand.", "pages": "pp. 49-50 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_007521", "title": "Reviews. Latin boys go to hell."}
+next: {"id": "upfiperiod_007523", "title": "Reviews. Maximum risk."}
+citations: {"chicago": "Michael Temple, “Reviews. Marius et Jeannette,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 46.", "mla": "Temple, Michael. “Reviews. Marius et Jeannette.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 46.", "apa": "Temple, M. (1997, Dec). Reviews. Marius et Jeannette. <em>Sight and Sound</em>, <em>7</em>(12), 46."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

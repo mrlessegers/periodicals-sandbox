@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Keys to Tulsa."
-title_html: "Video - Keys to Tulsa."
+title: "Video. Keys to Tulsa."
+title_html: "Video. Keys to Tulsa."
 permalink: "/articles/upfiperiod_007643.html"
 objectid: "upfiperiod_007643"
 article_identifier: "UPFI-TCC-PER-00116.056"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 56
 issue_total: 96
-nearby: [{"id": "upfiperiod_007640", "title": "Video - Fierce creatures.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007641", "title": "Video - Ghosts from the past.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007642", "title": "Video - Gridlock'd.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007643", "title": "Video - Keys to Tulsa.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007644", "title": "Video - Love and other catastrophes.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007645", "title": "Video - Private parts.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007646", "title": "Video - The relic.", "pages": "p. 60 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007642", "title": "Video - Gridlock'd."}
-next: {"id": "upfiperiod_007644", "title": "Video - Love and other catastrophes."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Keys to Tulsa,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Keys to Tulsa.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video - Keys to Tulsa. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
+nearby: [{"id": "upfiperiod_007640", "title": "Video. Fierce creatures.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007641", "title": "Video. Ghosts from the past.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007642", "title": "Video. Gridlock'd.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007643", "title": "Video. Keys to Tulsa.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_007644", "title": "Video. Love and other catastrophes.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007645", "title": "Video. Private parts.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_007646", "title": "Video. The relic.", "pages": "p. 60 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007642", "title": "Video. Gridlock'd."}
+next: {"id": "upfiperiod_007644", "title": "Video. Love and other catastrophes."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Keys to Tulsa,” <em>Sight and Sound</em> 8, no. 1 (Jan 1998): 60.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Keys to Tulsa.” <em>Sight and Sound</em>, vol. 8, no. 1, Jan 1998, p. 60.", "apa": "Tunney, T. & Macnab, G. (1998, Jan). Video. Keys to Tulsa. <em>Sight and Sound</em>, <em>8</em>(1), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

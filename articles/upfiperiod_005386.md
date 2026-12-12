@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Ace Ventura Pet Detective."
-title_html: "Video - Ace Ventura Pet Detective."
+title: "Video. Ace Ventura Pet Detective."
+title_html: "Video. Ace Ventura Pet Detective."
 permalink: "/articles/upfiperiod_005386.html"
 objectid: "upfiperiod_005386"
 article_identifier: "UPFI-TCC-PER-00096.070"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 70
 issue_total: 108
-nearby: [{"id": "upfiperiod_005383", "title": "Video - Double Cross.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005384", "title": "Video - The Paperboy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005385", "title": "Video - The Revenge of Pumpkinhead II: Blood Wings.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005386", "title": "Video - Ace Ventura Pet Detective.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005387", "title": "Video - The Age of Innocence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005388", "title": "Video - Attack of the 50. Ft. Woman.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005389", "title": "Video - Benny and Joon.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005385", "title": "Video - The Revenge of Pumpkinhead II: Blood Wings."}
-next: {"id": "upfiperiod_005387", "title": "Video - The Age of Innocence."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Ace Ventura Pet Detective,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video - Ace Ventura Pet Detective.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video - Ace Ventura Pet Detective. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
+nearby: [{"id": "upfiperiod_005383", "title": "Video. Double Cross.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005384", "title": "Video. The Paperboy.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005385", "title": "Video. The Revenge of Pumpkinhead II: Blood Wings.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005386", "title": "Video. Ace Ventura Pet Detective.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_005387", "title": "Video. The Age of Innocence.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005388", "title": "Video. Attack of the 50. Ft. Woman.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_005389", "title": "Video. Benny and Joon.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005385", "title": "Video. The Revenge of Pumpkinhead II: Blood Wings."}
+next: {"id": "upfiperiod_005387", "title": "Video. The Age of Innocence."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Ace Ventura Pet Detective,” <em>Sight and Sound</em> 5, no. 3 (Mar 1995): 62.", "mla": "Kermode, Mark, and Peter Dean. “Video. Ace Ventura Pet Detective.” <em>Sight and Sound</em>, vol. 5, no. 3, Mar 1995, p. 62.", "apa": "Kermode, M. & Dean, P. (1995, Mar). Video. Ace Ventura Pet Detective. <em>Sight and Sound</em>, <em>5</em>(3), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Taking the Heat."
-title_html: "Video - <em>Taking the Heat</em>."
+title: "Video. Taking the Heat."
+title_html: "Video. <em>Taking the Heat</em>."
 permalink: "/articles/upfiperiod_005088.html"
 objectid: "upfiperiod_005088"
 article_identifier: "UPFI-TCC-PER-00093.066"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 66
 issue_total: 109
-nearby: [{"id": "upfiperiod_005085", "title": "Video - <em>Revenge of the Nerds IV: Nerds in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005086", "title": "Private View - Chance encounters. ", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005087", "title": "Video - <em>The Substitute Wife</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005088", "title": "Video - <em>Taking the Heat</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005089", "title": "Video - <em>To Dance With White Dog</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005090", "title": "Video - <em>Vault of Horror I</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005091", "title": "Video - <em>The Wrong Man</em>.", "pages": "p. 61 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005087", "title": "Video - <em>The Substitute Wife</em>."}
-next: {"id": "upfiperiod_005089", "title": "Video - <em>To Dance With White Dog</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Taking the Heat</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Taking the Heat</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Taking the Heat. <em>Sight and Sound</em>, <em>4</em>(12), 61."}
+nearby: [{"id": "upfiperiod_005085", "title": "Video. <em>Revenge of the Nerds IV: Nerds in Love</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_005086", "title": "Private View. Chance encounters.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005087", "title": "Video. <em>The Substitute Wife</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005088", "title": "Video. <em>Taking the Heat</em>.", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_005089", "title": "Video. <em>To Dance With White Dog</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005090", "title": "Video. <em>Vault of Horror I</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_005091", "title": "Video. <em>The Wrong Man</em>.", "pages": "p. 61 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005087", "title": "Video. <em>The Substitute Wife</em>."}
+next: {"id": "upfiperiod_005089", "title": "Video. <em>To Dance With White Dog</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Taking the Heat</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994): 61.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Taking the Heat</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994, p. 61.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Taking the Heat. <em>Sight and Sound</em>, <em>4</em>(12), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

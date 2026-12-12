@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Silkwood."
-title_html: "Video - Silkwood."
+title: "Video. Silkwood."
+title_html: "Video. Silkwood."
 permalink: "/articles/upfiperiod_008327.html"
 objectid: "upfiperiod_008327"
 article_identifier: "UPFI-TCC-PER-00122.083"
@@ -26,10 +26,10 @@ issue_year: "2000"
 link_external: ""
 position: 83
 issue_total: 99
-nearby: [{"id": "upfiperiod_008324", "title": "Video - Rebecca.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008325", "title": "Video - Ride with the devil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008326", "title": "Video - Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008327", "title": "Video - Silkwood.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008328", "title": "Video - Spellbound.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008329", "title": "Video - The straight story.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008330", "title": "Video - With or without you.", "pages": "p. 63 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008326", "title": "Video - Run lola run/lola rennt."}
-next: {"id": "upfiperiod_008328", "title": "Video - Spellbound."}
-citations: {"chicago": "Geoffrey Macnab, “Video - Silkwood,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video - Silkwood.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video - Silkwood. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
+nearby: [{"id": "upfiperiod_008324", "title": "Video. Rebecca.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008325", "title": "Video. Ride with the devil.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008326", "title": "Video. Run lola run/lola rennt.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_008327", "title": "Video. Silkwood.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_008328", "title": "Video. Spellbound.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008329", "title": "Video. The straight story.", "pages": "p. 63 (1 p)", "here": false}, {"id": "upfiperiod_008330", "title": "Video. With or without you.", "pages": "p. 63 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008326", "title": "Video. Run lola run/lola rennt."}
+next: {"id": "upfiperiod_008328", "title": "Video. Spellbound."}
+citations: {"chicago": "Geoffrey Macnab, “Video. Silkwood,” <em>Sight and Sound</em> 10, no. 12 (Dec 2000): 62.", "mla": "Macnab, Geoffrey. “Video. Silkwood.” <em>Sight and Sound</em>, vol. 10, no. 12, Dec 2000, p. 62.", "apa": "Macnab, G. (2000, Dec). Video. Silkwood. <em>Sight and Sound</em>, <em>10</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

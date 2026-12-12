@@ -26,8 +26,8 @@ issue_year: "1995"
 link_external: ""
 position: 2
 issue_total: 94
-nearby: [{"id": "upfiperiod_005781", "title": "Editorial - England calling.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005782", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005783", "title": "Madrid Notes - Knowing your onions.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005784", "title": "Unhinged Invention.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005785", "title": "Andy Medhurst on Eight British Comics in the Cinema - George Fomby.", "pages": "p. 8 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005781", "title": "Editorial - England calling."}
+nearby: [{"id": "upfiperiod_005781", "title": "Editorial. England calling.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_005782", "title": "The Business.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_005783", "title": "Madrid Notes - Knowing your onions.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_005784", "title": "Unhinged Invention.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_005785", "title": "Andy Medhurst on Eight British Comics in the Cinema - George Fomby.", "pages": "p. 8 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005781", "title": "Editorial. England calling."}
 next: {"id": "upfiperiod_005783", "title": "Madrid Notes - Knowing your onions."}
 citations: {"chicago": "“The Business,” <em>Sight and Sound</em> 5, no. 10 (Oct 1995): 4–5.", "mla": "“The Business.” <em>Sight and Sound</em>, vol. 5, no. 10, Oct 1995, pp. 4–5.", "apa": "(1995, Oct). The Business. <em>Sight and Sound</em>, <em>5</em>(10), 4–5."}
 location: "Teddy Co Periodical Collection Section"

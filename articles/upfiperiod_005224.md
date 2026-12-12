@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Mad Monkey Kung Fu."
-title_html: "Video - Mad Monkey Kung Fu."
+title: "Video. Mad Monkey Kung Fu."
+title_html: "Video. Mad Monkey Kung Fu."
 permalink: "/articles/upfiperiod_005224.html"
 objectid: "upfiperiod_005224"
 article_identifier: "UPFI-TCC-PER-00094.092"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 92
 issue_total: 93
-nearby: [{"id": "upfiperiod_005221", "title": "Video - U.F.O.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005222", "title": "Video - Wayne's World 2.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005223", "title": "Video - Dangerous Touch.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005224", "title": "Video - Mad Monkey Kung Fu.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005225", "title": "Video - Moon Warriors.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005223", "title": "Video - Dangerous Touch."}
-next: {"id": "upfiperiod_005225", "title": "Video - Moon Warriors."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - Mad Monkey Kung Fu,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video - Mad Monkey Kung Fu.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video - Mad Monkey Kung Fu. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
+nearby: [{"id": "upfiperiod_005221", "title": "Video. U.F.O.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005222", "title": "Video. Wayne's World 2.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005223", "title": "Video. Dangerous Touch.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_005224", "title": "Video. Mad Monkey Kung Fu.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_005225", "title": "Video. Moon Warriors.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005223", "title": "Video. Dangerous Touch."}
+next: {"id": "upfiperiod_005225", "title": "Video. Moon Warriors."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. Mad Monkey Kung Fu,” <em>Sight and Sound</em> 5, no. 1 (Jan 1995): 69.", "mla": "Kermode, Mark, and Peter Dean. “Video. Mad Monkey Kung Fu.” <em>Sight and Sound</em>, vol. 5, no. 1, Jan 1995, p. 69.", "apa": "Kermode, M. & Dean, P. (1995, Jan). Video. Mad Monkey Kung Fu. <em>Sight and Sound</em>, <em>5</em>(1), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

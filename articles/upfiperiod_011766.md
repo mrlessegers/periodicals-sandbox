@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Laserdisc/DVD - Flubber."
-title_html: "Laserdisc/DVD - Flubber."
+title: "Laserdisc/DVD. Flubber."
+title_html: "Laserdisc/DVD. Flubber."
 permalink: "/articles/upfiperiod_011766.html"
 objectid: "upfiperiod_011766"
 article_identifier: "UPFI-TCC-PER-00163.025"
@@ -26,10 +26,10 @@ issue_year: "1998"
 link_external: ""
 position: 25
 issue_total: 40
-nearby: [{"id": "upfiperiod_011763", "title": "Laserdisc/DVD - Darkman.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_011764", "title": "Laserdisc/DVD - The devil's advocate.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011765", "title": "Laserdisc/DVD - Executioners; Wing chun.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_011766", "title": "Laserdisc/DVD - Flubber.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_011767", "title": "Laserdisc/DVD - Full alert.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_011768", "title": "Laserdisc/DVD - Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror.", "pages": "pp. 60-63 (4 p)", "here": false}, {"id": "upfiperiod_011769", "title": "Laserdisc/DVD - Irma vep.", "pages": "pp. 63-65 (3 p)", "here": false}]
-prev: {"id": "upfiperiod_011765", "title": "Laserdisc/DVD - Executioners; Wing chun."}
-next: {"id": "upfiperiod_011767", "title": "Laserdisc/DVD - Full alert."}
-citations: {"chicago": "Tim Lucas, “Laserdisc/DVD - Flubber,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 58–60.", "mla": "Lucas, Tim. “Laserdisc/DVD - Flubber.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 58–60.", "apa": "Lucas, T. (1998, July-Aug). Laserdisc/DVD - Flubber. <em>Video Watchdog</em>, <em>1</em>(46), 58–60."}
+nearby: [{"id": "upfiperiod_011763", "title": "Laserdisc/DVD. Darkman.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_011764", "title": "Laserdisc/DVD. The devil's advocate.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_011765", "title": "Laserdisc/DVD. Executioners; Wing chun.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_011766", "title": "Laserdisc/DVD. Flubber.", "pages": "pp. 58-60 (3 p)", "here": true}, {"id": "upfiperiod_011767", "title": "Laserdisc/DVD. Full alert.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_011768", "title": "Laserdisc/DVD. Hercules: the legendary journeys - Hercules and the Amazon women and Hercules and the lost kingdong; Hercules: the legendary journeys - the Xena trilogy; Hecules and Xena: the animated movie- the battle for mount Olympus; Young Hercules; Kull the conqueror.", "pages": "pp. 60-63 (4 p)", "here": false}, {"id": "upfiperiod_011769", "title": "Laserdisc/DVD. Irma vep.", "pages": "pp. 63-65 (3 p)", "here": false}]
+prev: {"id": "upfiperiod_011765", "title": "Laserdisc/DVD. Executioners; Wing chun."}
+next: {"id": "upfiperiod_011767", "title": "Laserdisc/DVD. Full alert."}
+citations: {"chicago": "Tim Lucas, “Laserdisc/DVD. Flubber,” <em>Video Watchdog</em> 1, no. 46 (July-Aug 1998): 58–60.", "mla": "Lucas, Tim. “Laserdisc/DVD. Flubber.” <em>Video Watchdog</em>, vol. 1, no. 46, July-Aug 1998, pp. 58–60.", "apa": "Lucas, T. (1998, July-Aug). Laserdisc/DVD. Flubber. <em>Video Watchdog</em>, <em>1</em>(46), 58–60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

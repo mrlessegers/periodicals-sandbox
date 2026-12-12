@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Gas Food Lodging."
-title_html: "Reviews - <em>Gas Food Lodging</em>."
+title: "Reviews. Gas Food Lodging."
+title_html: "Reviews. <em>Gas Food Lodging</em>."
 permalink: "/articles/upfiperiod_003331.html"
 objectid: "upfiperiod_003331"
 article_identifier: "UPFI-TCC-PER-00079.035"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 35
 issue_total: 151
-nearby: [{"id": "upfiperiod_003328", "title": "Reviews - <em>Carry On Columbus</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_003329", "title": "Reviews - <em>Christopher Columbus: The Discovery</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_003330", "title": "Reviews - <em>City of Joy</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003331", "title": "Reviews - <em>Gas Food Lodging</em>.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_003332", "title": "Reviews - <em>The Hours and Times</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003333", "title": "Reviews - <em>Juice</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_003334", "title": "Reviews - <em>Knight Moves</em>.", "pages": "p. 53 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003330", "title": "Reviews - <em>City of Joy</em>."}
-next: {"id": "upfiperiod_003332", "title": "Reviews - <em>The Hours and Times</em>."}
-citations: {"chicago": "Ben Thompson, “Reviews - <em>Gas Food Lodging</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 50–51.", "mla": "Thompson, Ben. “Reviews - <em>Gas Food Lodging</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, pp. 50–51.", "apa": "Thompson, B. (1992, Oct). Reviews - Gas Food Lodging. <em>Sight and Sound</em>, <em>2</em>(6), 50–51."}
+nearby: [{"id": "upfiperiod_003328", "title": "Reviews. <em>Carry On Columbus</em>.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_003329", "title": "Reviews. <em>Christopher Columbus: The Discovery</em>.", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_003330", "title": "Reviews. <em>City of Joy</em>.", "pages": "pp. 49-50 (2 p)", "here": false}, {"id": "upfiperiod_003331", "title": "Reviews. <em>Gas Food Lodging</em>.", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_003332", "title": "Reviews. <em>The Hours and Times</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003333", "title": "Reviews. <em>Juice</em>.", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_003334", "title": "Reviews. <em>Knight Moves</em>.", "pages": "p. 53 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003330", "title": "Reviews. <em>City of Joy</em>."}
+next: {"id": "upfiperiod_003332", "title": "Reviews. <em>The Hours and Times</em>."}
+citations: {"chicago": "Ben Thompson, “Reviews. <em>Gas Food Lodging</em>,” <em>Sight and Sound</em> 2, no. 6 (Oct 1992): 50–51.", "mla": "Thompson, Ben. “Reviews. <em>Gas Food Lodging</em>.” <em>Sight and Sound</em>, vol. 2, no. 6, Oct 1992, pp. 50–51.", "apa": "Thompson, B. (1992, Oct). Reviews. Gas Food Lodging. <em>Sight and Sound</em>, <em>2</em>(6), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

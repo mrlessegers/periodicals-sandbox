@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Editorial - A single possibility."
-title_html: "Editorial - A single possibility. "
+title: "Editorial. A single possibility."
+title_html: "Editorial. A single possibility."
 permalink: "/articles/upfiperiod_002999.html"
 objectid: "upfiperiod_002999"
 article_identifier: "UPFI-TCC-PER-00077.001"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 1
 issue_total: 151
-nearby: [{"id": "upfiperiod_002999", "title": "Editorial - A single possibility. ", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003000", "title": "Television - Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals - Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003002", "title": "Festivals - Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_002999", "title": "Editorial. A single possibility.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_003000", "title": "Television. Resolute beginners.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_003001", "title": "Festivals. Into the centre [Martinique].", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_003002", "title": "Festivals. Into the centre [Istanbul].", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_003000", "title": "Television - Resolute beginners."}
-citations: {"chicago": "Philip Dodd, “Editorial - A single possibility,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 3.", "mla": "Dodd, Philip. “Editorial - A single possibility.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 3.", "apa": "Dodd, P. (1992, Aug). Editorial - A single possibility. <em>Sight and Sound</em>, <em>2</em>(4), 3."}
+next: {"id": "upfiperiod_003000", "title": "Television. Resolute beginners."}
+citations: {"chicago": "Philip Dodd, “Editorial. A single possibility,” <em>Sight and Sound</em> 2, no. 4 (Aug 1992): 3.", "mla": "Dodd, Philip. “Editorial. A single possibility.” <em>Sight and Sound</em>, vol. 2, no. 4, Aug 1992, p. 3.", "apa": "Dodd, P. (1992, Aug). Editorial. A single possibility. <em>Sight and Sound</em>, <em>2</em>(4), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

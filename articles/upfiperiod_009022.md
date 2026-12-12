@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - That cold day in the park."
-title_html: "Reviews - That cold day in the park."
+title: "Reviews. That cold day in the park."
+title_html: "Reviews. That cold day in the park."
 permalink: "/articles/upfiperiod_009022.html"
 objectid: "upfiperiod_009022"
 article_identifier: "UPFI-TCC-PER-00129.090"
@@ -26,10 +26,10 @@ issue_year: "2016"
 link_external: ""
 position: 90
 issue_total: 95
-nearby: [{"id": "upfiperiod_009019", "title": "Reviews - Richard III.", "pages": "pp. 101-102 (2 p)", "here": false}, {"id": "upfiperiod_009020", "title": "Reviews - Rich Kids.", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_009021", "title": "Reviews - Stuff and Dough.", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_009022", "title": "Reviews - That cold day in the park.", "pages": "p. 102 (1 p)", "here": true}, {"id": "upfiperiod_009023", "title": "Reviews - Lost and found: Dingo.", "pages": "p. 103 (1 p)", "here": false}, {"id": "upfiperiod_009024", "title": "Book reviews - All in the deails: Jean-Marie Straub and Danielle Huillet; Writings.", "pages": "pp. 104-105 (2 p)", "here": false}, {"id": "upfiperiod_009025", "title": "Book reviews - How films were made and shown.", "pages": "p. 105 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009021", "title": "Reviews - Stuff and Dough."}
-next: {"id": "upfiperiod_009023", "title": "Reviews - Lost and found: Dingo."}
-citations: {"chicago": "Philip Kemp, “Reviews - That cold day in the park,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 102.", "mla": "Kemp, Philip. “Reviews - That cold day in the park.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 102.", "apa": "Kemp, P. (2016, Aug). Reviews - That cold day in the park. <em>Sight and Sound</em>, <em>26</em>(8), 102."}
+nearby: [{"id": "upfiperiod_009019", "title": "Reviews. Richard III.", "pages": "pp. 101-102 (2 p)", "here": false}, {"id": "upfiperiod_009020", "title": "Reviews. Rich Kids.", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_009021", "title": "Reviews. Stuff and Dough.", "pages": "p. 102 (1 p)", "here": false}, {"id": "upfiperiod_009022", "title": "Reviews. That cold day in the park.", "pages": "p. 102 (1 p)", "here": true}, {"id": "upfiperiod_009023", "title": "Reviews. Lost and found: Dingo.", "pages": "p. 103 (1 p)", "here": false}, {"id": "upfiperiod_009024", "title": "Book reviews. All in the deails: Jean-Marie Straub and Danielle Huillet; Writings.", "pages": "pp. 104-105 (2 p)", "here": false}, {"id": "upfiperiod_009025", "title": "Book reviews. How films were made and shown.", "pages": "p. 105 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009021", "title": "Reviews. Stuff and Dough."}
+next: {"id": "upfiperiod_009023", "title": "Reviews. Lost and found: Dingo."}
+citations: {"chicago": "Philip Kemp, “Reviews. That cold day in the park,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 102.", "mla": "Kemp, Philip. “Reviews. That cold day in the park.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 102.", "apa": "Kemp, P. (2016, Aug). Reviews. That cold day in the park. <em>Sight and Sound</em>, <em>26</em>(8), 102."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

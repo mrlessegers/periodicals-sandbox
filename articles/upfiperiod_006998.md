@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews  - Unhook the stars/ decroches les etoiles."
-title_html: "Reviews  - Unhook the stars/ decroches les etoiles."
+title: "Reviews . Unhook the stars/ decroches les etoiles."
+title_html: "Reviews . Unhook the stars/ decroches les etoiles."
 permalink: "/articles/upfiperiod_006998.html"
 objectid: "upfiperiod_006998"
 article_identifier: "UPFI-TCC-PER-00110.037"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 37
 issue_total: 90
-nearby: [{"id": "upfiperiod_006995", "title": "Reviews  - Skin & bone.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006996", "title": "Reviews  - Swingers.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006997", "title": "Reviews  - Unforgettable.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006998", "title": "Reviews  - Unhook the stars/ decroches les etoiles.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006999", "title": "Video - I shot Andy Warhol.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007000", "title": "Video - Taxi driver.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007001", "title": "Video - Ed's next move.", "pages": "p. 58 (1p )", "here": false}]
-prev: {"id": "upfiperiod_006997", "title": "Reviews  - Unforgettable."}
-next: {"id": "upfiperiod_006999", "title": "Video - I shot Andy Warhol."}
-citations: {"chicago": "Xan Brooks, “Reviews  - Unhook the stars/ decroches les etoiles,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 57.", "mla": "Brooks, Xan. “Reviews  - Unhook the stars/ decroches les etoiles.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 57.", "apa": "Brooks, X. (1997, July). Reviews  - Unhook the stars/ decroches les etoiles. <em>Sight and Sound</em>, <em>7</em>(7), 57."}
+nearby: [{"id": "upfiperiod_006995", "title": "Reviews . Skin & bone.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_006996", "title": "Reviews . Swingers.", "pages": "pp. 55-56 (2 p)", "here": false}, {"id": "upfiperiod_006997", "title": "Reviews . Unforgettable.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_006998", "title": "Reviews . Unhook the stars/ decroches les etoiles.", "pages": "p. 57 (1 p)", "here": true}, {"id": "upfiperiod_006999", "title": "Video. I shot Andy Warhol.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007000", "title": "Video. Taxi driver.", "pages": "p. 58 (1p )", "here": false}, {"id": "upfiperiod_007001", "title": "Video. Ed's next move.", "pages": "p. 58 (1p )", "here": false}]
+prev: {"id": "upfiperiod_006997", "title": "Reviews . Unforgettable."}
+next: {"id": "upfiperiod_006999", "title": "Video. I shot Andy Warhol."}
+citations: {"chicago": "Xan Brooks, “Reviews . Unhook the stars/ decroches les etoiles,” <em>Sight and Sound</em> 7, no. 7 (July 1997): 57.", "mla": "Brooks, Xan. “Reviews . Unhook the stars/ decroches les etoiles.” <em>Sight and Sound</em>, vol. 7, no. 7, July 1997, p. 57.", "apa": "Brooks, X. (1997, July). Reviews . Unhook the stars/ decroches les etoiles. <em>Sight and Sound</em>, <em>7</em>(7), 57."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

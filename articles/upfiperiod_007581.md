@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Too late the hero."
-title_html: "Video - Too late the hero."
+title: "Video. Too late the hero."
+title_html: "Video. Too late the hero."
 permalink: "/articles/upfiperiod_007581.html"
 objectid: "upfiperiod_007581"
 article_identifier: "UPFI-TCC-PER-00115.083"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 83
 issue_total: 88
-nearby: [{"id": "upfiperiod_007578", "title": "Video - The quiet American.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007579", "title": "Video - Ransom.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007580", "title": "Video - Striptease.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007581", "title": "Video - Too late the hero.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007582", "title": "Video - White Christmas.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007583", "title": "Video - The wizard of Oz.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007584", "title": "Video - Casper a spirited beginning.", "pages": "p. 62 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007580", "title": "Video - Striptease."}
-next: {"id": "upfiperiod_007582", "title": "Video - White Christmas."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - Too late the hero,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - Too late the hero.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video - Too late the hero. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
+nearby: [{"id": "upfiperiod_007578", "title": "Video. The quiet American.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007579", "title": "Video. Ransom.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007580", "title": "Video. Striptease.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007581", "title": "Video. Too late the hero.", "pages": "p. 62 (1 p)", "here": true}, {"id": "upfiperiod_007582", "title": "Video. White Christmas.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007583", "title": "Video. The wizard of Oz.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_007584", "title": "Video. Casper a spirited beginning.", "pages": "p. 62 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007580", "title": "Video. Striptease."}
+next: {"id": "upfiperiod_007582", "title": "Video. White Christmas."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. Too late the hero,” <em>Sight and Sound</em> 7, no. 12 (Dec 1997): 62.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. Too late the hero.” <em>Sight and Sound</em>, vol. 7, no. 12, Dec 1997, p. 62.", "apa": "Tunney, T. & Macnab, G. (1997, Dec). Video. Too late the hero. <em>Sight and Sound</em>, <em>7</em>(12), 62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

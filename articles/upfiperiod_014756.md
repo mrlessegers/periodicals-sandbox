@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Cinema sourcebook - Dracula: universal filmscripts series, classic horror films - volume 13."
-title_html: "Cinema sourcebook - Dracula: universal filmscripts series, classic horror films - volume 13."
+title: "Cinema sourcebook. Dracula: universal filmscripts series, classic horror films - volume 13."
+title_html: "Cinema sourcebook. Dracula: universal filmscripts series, classic horror films - volume 13."
 permalink: "/articles/upfiperiod_014756.html"
 objectid: "upfiperiod_014756"
 article_identifier: "UPFI-TCC-PER-00180.002"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 2
 issue_total: 18
-nearby: [{"id": "upfiperiod_014755", "title": "Editor's note.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_014756", "title": "Cinema sourcebook - Dracula: universal filmscripts series, classic horror films - volume 13.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014757", "title": "Cinema sourcebook - Step right up! I'm gonna scare the pants off America.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014758", "title": "Cinema sourcebook - The celluloid closet homosexuality in the movies.", "pages": "pp. 14 & 44 (2 p)", "here": false}, {"id": "upfiperiod_014759", "title": "Videoscan - The munsters.", "pages": "p. 18 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_014755", "title": "Editor's note.", "pages": "p. 9 (1 p)", "here": false}, {"id": "upfiperiod_014756", "title": "Cinema sourcebook. Dracula: universal filmscripts series, classic horror films - volume 13.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_014757", "title": "Cinema sourcebook. Step right up! I'm gonna scare the pants off America.", "pages": "pp. 12 & 14 (2 p)", "here": false}, {"id": "upfiperiod_014758", "title": "Cinema sourcebook. The celluloid closet homosexuality in the movies.", "pages": "pp. 14 & 44 (2 p)", "here": false}, {"id": "upfiperiod_014759", "title": "Videoscan. The munsters.", "pages": "p. 18 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_014755", "title": "Editor's note."}
-next: {"id": "upfiperiod_014757", "title": "Cinema sourcebook - Step right up! I'm gonna scare the pants off America."}
-citations: {"chicago": "David J. Hogan, “Cinema sourcebook - Dracula: universal filmscripts series, classic horror films - volume 13,” <em>Filmfax</em> no. 33 (June-July 1992): 12.", "mla": "Hogan, David J.. “Cinema sourcebook - Dracula: universal filmscripts series, classic horror films - volume 13.” <em>Filmfax</em>, no. 33, June-July 1992, p. 12.", "apa": "Hogan, D. J. (1992, June-July). Cinema sourcebook - Dracula: universal filmscripts series, classic horror films - volume 13. <em>Filmfax</em>(33), 12."}
+next: {"id": "upfiperiod_014757", "title": "Cinema sourcebook. Step right up! I'm gonna scare the pants off America."}
+citations: {"chicago": "David J. Hogan, “Cinema sourcebook. Dracula: universal filmscripts series, classic horror films - volume 13,” <em>Filmfax</em> no. 33 (June-July 1992): 12.", "mla": "Hogan, David J.. “Cinema sourcebook. Dracula: universal filmscripts series, classic horror films - volume 13.” <em>Filmfax</em>, no. 33, June-July 1992, p. 12.", "apa": "Hogan, D. J. (1992, June-July). Cinema sourcebook. Dracula: universal filmscripts series, classic horror films - volume 13. <em>Filmfax</em>(33), 12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - Henri-Georges Clouzot's Inferno."
-title_html: "Short Takes - Henri-Georges Clouzot's Inferno."
+title: "Short Takes. Henri-Georges Clouzot's Inferno."
+title_html: "Short Takes. Henri-Georges Clouzot's Inferno."
 permalink: "/articles/upfiperiod_002600.html"
 objectid: "upfiperiod_002600"
 article_identifier: "UPFI-TCC-PER-00066.033"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 33
 issue_total: 34
-nearby: [{"id": "upfiperiod_002597", "title": "Short Takes - The Best Government Money Can Buy?", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002598", "title": "Short Takes - Disco and Atomic War.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002599", "title": "Short Takes - The Desert of Forbidden Art.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002600", "title": "Short Takes - Henri-Georges Clouzot's Inferno.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002601", "title": "Short Takes - Genius Within: The Inner Life of Glenn Gould.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002599", "title": "Short Takes - The Desert of Forbidden Art."}
-next: {"id": "upfiperiod_002601", "title": "Short Takes - Genius Within: The Inner Life of Glenn Gould."}
-citations: {"chicago": "George Carstocea, “Short Takes - Henri-Georges Clouzot's Inferno,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 72.", "mla": "Carstocea, George. “Short Takes - Henri-Georges Clouzot's Inferno.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 72.", "apa": "Carstocea, G. (2011, Summer). Short Takes - Henri-Georges Clouzot's Inferno. <em>Cineaste</em>, <em>36</em>(3), 72."}
+nearby: [{"id": "upfiperiod_002597", "title": "Short Takes. The Best Government Money Can Buy?", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002598", "title": "Short Takes. Disco and Atomic War.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002599", "title": "Short Takes. The Desert of Forbidden Art.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002600", "title": "Short Takes. Henri-Georges Clouzot's Inferno.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002601", "title": "Short Takes. Genius Within: The Inner Life of Glenn Gould.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002599", "title": "Short Takes. The Desert of Forbidden Art."}
+next: {"id": "upfiperiod_002601", "title": "Short Takes. Genius Within: The Inner Life of Glenn Gould."}
+citations: {"chicago": "George Carstocea, “Short Takes. Henri-Georges Clouzot's Inferno,” <em>Cineaste</em> 36, no. 3 (Summer 2011): 72.", "mla": "Carstocea, George. “Short Takes. Henri-Georges Clouzot's Inferno.” <em>Cineaste</em>, vol. 36, no. 3, Summer 2011, p. 72.", "apa": "Carstocea, G. (2011, Summer). Short Takes. Henri-Georges Clouzot's Inferno. <em>Cineaste</em>, <em>36</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

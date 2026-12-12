@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies - Film maudit pick - Jupiter ascending (Warners, $28.98)."
-title_html: "Home movies - Film maudit pick - Jupiter ascending (Warners, $28.98)."
+title: "Home movies. Film maudit pick - Jupiter ascending (Warners, $28.98)."
+title_html: "Home movies. Film maudit pick - Jupiter ascending (Warners, $28.98)."
 permalink: "/articles/upfiperiod_010841.html"
 objectid: "upfiperiod_010841"
 article_identifier: "UPFI-TCC-PER-00159.092"
@@ -26,10 +26,10 @@ issue_year: "2015"
 link_external: ""
 position: 92
 issue_total: 101
-nearby: [{"id": "upfiperiod_010838", "title": "Home movies - Animation pick - 101 Dalmations (Disney, $36.99).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010839", "title": "Home movies - Straight to DVD pick - Captive (First run, $24.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010840", "title": "Home movies - Killers (Well Go USA, $29.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010841", "title": "Home movies - Film maudit pick - Jupiter ascending (Warners, $28.98).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010842", "title": "Home movies - Tradition of quality pick - A man for all seasons (Twilight time, $29.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010843", "title": "Home movies - Eastern European pick - Traps (Second run, £11.27).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010844", "title": "Home movies - Silent pick - Battleship Potemkin & October (Edition filmmuseum, 29.95 euros).", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010840", "title": "Home movies - Killers (Well Go USA, $29.98)."}
-next: {"id": "upfiperiod_010842", "title": "Home movies - Tradition of quality pick - A man for all seasons (Twilight time, $29.95)."}
-citations: {"chicago": "Nathan Lee, “Home movies - Film maudit pick - Jupiter ascending (Warners, $28.98),” <em>Film Comment</em> 51, no. 5 (May-June 2015): 76.", "mla": "Lee, Nathan. “Home movies - Film maudit pick - Jupiter ascending (Warners, $28.98).” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, p. 76.", "apa": "Lee, N. (2015, May-June). Home movies - Film maudit pick - Jupiter ascending (Warners, $28.98). <em>Film Comment</em>, <em>51</em>(5), 76."}
+nearby: [{"id": "upfiperiod_010838", "title": "Home movies. Animation pick - 101 Dalmations (Disney, $36.99).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010839", "title": "Home movies. Straight to DVD pick - Captive (First run, $24.95).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_010840", "title": "Home movies. Killers (Well Go USA, $29.98).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010841", "title": "Home movies. Film maudit pick - Jupiter ascending (Warners, $28.98).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010842", "title": "Home movies. Tradition of quality pick - A man for all seasons (Twilight time, $29.95).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010843", "title": "Home movies. Eastern European pick - Traps (Second run, £11.27).", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010844", "title": "Home movies. Silent pick - Battleship Potemkin & October (Edition filmmuseum, 29.95 euros).", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010840", "title": "Home movies. Killers (Well Go USA, $29.98)."}
+next: {"id": "upfiperiod_010842", "title": "Home movies. Tradition of quality pick - A man for all seasons (Twilight time, $29.95)."}
+citations: {"chicago": "Nathan Lee, “Home movies. Film maudit pick - Jupiter ascending (Warners, $28.98),” <em>Film Comment</em> 51, no. 5 (May-June 2015): 76.", "mla": "Lee, Nathan. “Home movies. Film maudit pick - Jupiter ascending (Warners, $28.98).” <em>Film Comment</em>, vol. 51, no. 5, May-June 2015, p. 76.", "apa": "Lee, N. (2015, May-June). Home movies. Film maudit pick - Jupiter ascending (Warners, $28.98). <em>Film Comment</em>, <em>51</em>(5), 76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

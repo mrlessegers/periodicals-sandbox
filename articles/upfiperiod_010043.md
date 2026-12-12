@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short takes - Oslo, August 31st."
-title_html: "Short takes - Oslo, August 31st."
+title: "Short takes. Oslo, August 31st."
+title_html: "Short takes. Oslo, August 31st."
 permalink: "/articles/upfiperiod_010043.html"
 objectid: "upfiperiod_010043"
 article_identifier: "UPFI-TCC-PER-00150.043"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 43
 issue_total: 69
-nearby: [{"id": "upfiperiod_010040", "title": "Short takes - Hysteria.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010041", "title": "Short takes - I wish.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010042", "title": "Short takes - Marina Abramovic: the artist is present.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010043", "title": "Short takes - Oslo, August 31st.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010044", "title": "Top 10.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010045", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010046", "title": "On demand only.", "pages": "p. 75 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_010042", "title": "Short takes - Marina Abramovic: the artist is present."}
+nearby: [{"id": "upfiperiod_010040", "title": "Short takes. Hysteria.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_010041", "title": "Short takes. I wish.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010042", "title": "Short takes. Marina Abramovic: the artist is present.", "pages": "p. 73 (1 p)", "here": false}, {"id": "upfiperiod_010043", "title": "Short takes. Oslo, August 31st.", "pages": "p. 73 (1 p)", "here": true}, {"id": "upfiperiod_010044", "title": "Top 10.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010045", "title": "Recommended.", "pages": "p. 74 (1 p)", "here": false}, {"id": "upfiperiod_010046", "title": "On demand only.", "pages": "p. 75 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_010042", "title": "Short takes. Marina Abramovic: the artist is present."}
 next: {"id": "upfiperiod_010044", "title": "Top 10."}
-citations: {"chicago": "Nicolas Rapold, “Short takes - Oslo, August 31st,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 73.", "mla": "Rapold, Nicolas. “Short takes - Oslo, August 31st.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 73.", "apa": "Rapold, N. (2012, May-June). Short takes - Oslo, August 31st. <em>Film Comment</em>, <em>47</em>(3), 73."}
+citations: {"chicago": "Nicolas Rapold, “Short takes. Oslo, August 31st,” <em>Film Comment</em> 47, no. 3 (May-June 2012): 73.", "mla": "Rapold, Nicolas. “Short takes. Oslo, August 31st.” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 73.", "apa": "Rapold, N. (2012, May-June). Short takes. Oslo, August 31st. <em>Film Comment</em>, <em>47</em>(3), 73."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

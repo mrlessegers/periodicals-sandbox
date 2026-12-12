@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Rob Roy."
-title_html: "Books - Rob Roy."
+title: "Books. Rob Roy."
+title_html: "Books. Rob Roy."
 permalink: "/articles/upfiperiod_005573.html"
 objectid: "upfiperiod_005573"
 article_identifier: "UPFI-TCC-PER-00098.051"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 51
 issue_total: 147
-nearby: [{"id": "upfiperiod_005570", "title": "Books - Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books - Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005572", "title": "Books - Naked and Other Screenplays.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005573", "title": "Books - Rob Roy.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005574", "title": "Books - Screen Writings: Scripts and Texts by Independent Filmmakers.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005575", "title": "Books - Tank Girl the Movie.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005576", "title": "Books - Bad Movies We Love.", "pages": "p. 35 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005572", "title": "Books - Naked and Other Screenplays."}
-next: {"id": "upfiperiod_005574", "title": "Books - Screen Writings: Scripts and Texts by Independent Filmmakers."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - Rob Roy,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books - Rob Roy.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books - Rob Roy. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
+nearby: [{"id": "upfiperiod_005570", "title": "Books. Don Juan De Marco.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005571", "title": "Books. Muriel's Wedding.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005572", "title": "Books. Naked and Other Screenplays.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005573", "title": "Books. Rob Roy.", "pages": "p. 35 (1 p)", "here": true}, {"id": "upfiperiod_005574", "title": "Books. Screen Writings: Scripts and Texts by Independent Filmmakers.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005575", "title": "Books. Tank Girl the Movie.", "pages": "p. 35 (1 p)", "here": false}, {"id": "upfiperiod_005576", "title": "Books. Bad Movies We Love.", "pages": "p. 35 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005572", "title": "Books. Naked and Other Screenplays."}
+next: {"id": "upfiperiod_005574", "title": "Books. Screen Writings: Scripts and Texts by Independent Filmmakers."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. Rob Roy,” <em>Sight and Sound</em> 5, no. 8 (Aug 1995): 35.", "mla": "Christie, Ian, et al. “Books. Rob Roy.” <em>Sight and Sound</em>, vol. 5, no. 8, Aug 1995, p. 35.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Aug). Books. Rob Roy. <em>Sight and Sound</em>, <em>5</em>(8), 35."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

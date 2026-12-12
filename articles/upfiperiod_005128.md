@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Mississippi Blues."
-title_html: "Video - <em>Mississippi Blues</em>."
+title: "Video. Mississippi Blues."
+title_html: "Video. <em>Mississippi Blues</em>."
 permalink: "/articles/upfiperiod_005128.html"
 objectid: "upfiperiod_005128"
 article_identifier: "UPFI-TCC-PER-00093.106"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 106
 issue_total: 109
-nearby: [{"id": "upfiperiod_005125", "title": "Video - <em>The Dark Side of Love (Fotografando Patrizia)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005126", "title": "Video - <em>Drunken Master (Tsui Chuan)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005127", "title": "Video - <em>Five Venoms</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005128", "title": "Video - <em>Mississippi Blues</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005129", "title": "Video - <em>Snake in the Eagle's Shadow</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005130", "title": "Video - <em>La terra trema</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005131", "title": "Video - <em>Vroom</em>.", "pages": "", "here": false}]
-prev: {"id": "upfiperiod_005127", "title": "Video - <em>Five Venoms</em>."}
-next: {"id": "upfiperiod_005129", "title": "Video - <em>Snake in the Eagle's Shadow</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Mississippi Blues</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Mississippi Blues</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Mississippi Blues. <em>Sight and Sound</em>, <em>4</em>(12)."}
+nearby: [{"id": "upfiperiod_005125", "title": "Video. <em>The Dark Side of Love (Fotografando Patrizia)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005126", "title": "Video. <em>Drunken Master (Tsui Chuan)</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005127", "title": "Video. <em>Five Venoms</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005128", "title": "Video. <em>Mississippi Blues</em>.", "pages": "", "here": true}, {"id": "upfiperiod_005129", "title": "Video. <em>Snake in the Eagle's Shadow</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005130", "title": "Video. <em>La terra trema</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005131", "title": "Video. <em>Vroom</em>.", "pages": "", "here": false}]
+prev: {"id": "upfiperiod_005127", "title": "Video. <em>Five Venoms</em>."}
+next: {"id": "upfiperiod_005129", "title": "Video. <em>Snake in the Eagle's Shadow</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Mississippi Blues</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Mississippi Blues</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Mississippi Blues. <em>Sight and Sound</em>, <em>4</em>(12)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

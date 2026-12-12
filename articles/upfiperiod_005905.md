@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Books - Pier Paolo Pasolini: Contemporary Perspectives."
-title_html: "Books - <em>Pier Paolo Pasolini: Contemporary Perspectives</em>."
+title: "Books. Pier Paolo Pasolini: Contemporary Perspectives."
+title_html: "Books. <em>Pier Paolo Pasolini: Contemporary Perspectives</em>."
 permalink: "/articles/upfiperiod_005905.html"
 objectid: "upfiperiod_005905"
 article_identifier: "UPFI-TCC-PER-00101.030"
@@ -26,10 +26,10 @@ issue_year: "1995"
 link_external: ""
 position: 30
 issue_total: 157
-nearby: [{"id": "upfiperiod_005902", "title": "Books - <em>The Ghost and mrs. Muir</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005903", "title": "Books - <em>The Nickel Ws for the Movies: Film in the Novel from Pirandello to Puig</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005904", "title": "Books - <em>Odd Man Out</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005905", "title": "Books - <em>Pier Paolo Pasolini: Contemporary Perspectives</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005906", "title": "Books - <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005907", "title": "Books - <em>Poetics of Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005908", "title": "Books - <em>Preston Sturges's Vision of America: Critical Analyses of Fourteen Films</em>.", "pages": "p. 37 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_005904", "title": "Books - <em>Odd Man Out</em>."}
-next: {"id": "upfiperiod_005906", "title": "Books - <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>."}
-citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books - <em>Pier Paolo Pasolini: Contemporary Perspectives</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books - <em>Pier Paolo Pasolini: Contemporary Perspectives</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books - Pier Paolo Pasolini: Contemporary Perspectives. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
+nearby: [{"id": "upfiperiod_005902", "title": "Books. <em>The Ghost and mrs. Muir</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005903", "title": "Books. <em>The Nickel Ws for the Movies: Film in the Novel from Pirandello to Puig</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005904", "title": "Books. <em>Odd Man Out</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005905", "title": "Books. <em>Pier Paolo Pasolini: Contemporary Perspectives</em>.", "pages": "p. 36 (1 p)", "here": true}, {"id": "upfiperiod_005906", "title": "Books. <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005907", "title": "Books. <em>Poetics of Cinema</em>.", "pages": "p. 36 (1 p)", "here": false}, {"id": "upfiperiod_005908", "title": "Books. <em>Preston Sturges's Vision of America: Critical Analyses of Fourteen Films</em>.", "pages": "p. 37 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_005904", "title": "Books. <em>Odd Man Out</em>."}
+next: {"id": "upfiperiod_005906", "title": "Books. <em>Pirates and Seafaring Swashbucklers on the Hollywood Screen</em>."}
+citations: {"chicago": "Ian Christie, Leslie Felperin and Nick Roddick, “Books. <em>Pier Paolo Pasolini: Contemporary Perspectives</em>,” <em>Sight and Sound</em> 5, no. 11 (Nov 1995): 36.", "mla": "Christie, Ian, et al. “Books. <em>Pier Paolo Pasolini: Contemporary Perspectives</em>.” <em>Sight and Sound</em>, vol. 5, no. 11, Nov 1995, p. 36.", "apa": "Christie, I., Felperin, L., & Roddick, N. (1995, Nov). Books. Pier Paolo Pasolini: Contemporary Perspectives. <em>Sight and Sound</em>, <em>5</em>(11), 36."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

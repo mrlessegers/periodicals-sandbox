@@ -26,9 +26,9 @@ issue_year: "2009"
 link_external: ""
 position: 1
 issue_total: 71
-nearby: [{"id": "upfiperiod_009862", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009863", "title": "Opening shots - Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009864", "title": "Opening shots - Comme ci, comme ca.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009865", "title": "Opening shots - Kids these days.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009862", "title": "Editor's letter. ", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_009863", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009864", "title": "Opening shots. Comme ci, comme ca.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_009865", "title": "Opening shots. Kids these days.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
-next: {"id": "upfiperiod_009863", "title": "Opening shots - Must-see movies."}
+next: {"id": "upfiperiod_009863", "title": "Opening shots. Must-see movies."}
 citations: {"chicago": "Gavin Smith, “Editor's letter,” <em>Film Comment</em> 45, no. 6 (Nov-Dec 2009): 4.", "mla": "Smith, Gavin. “Editor's letter.” <em>Film Comment</em>, vol. 45, no. 6, Nov-Dec 2009, p. 4.", "apa": "Smith, G. (2009, Nov-Dec). Editor's letter. <em>Film Comment</em>, <em>45</em>(6), 4."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."

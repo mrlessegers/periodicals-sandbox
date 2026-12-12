@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - Vroom."
-title_html: "Video - <em>Vroom</em>."
+title: "Video. Vroom."
+title_html: "Video. <em>Vroom</em>."
 permalink: "/articles/upfiperiod_005131.html"
 objectid: "upfiperiod_005131"
 article_identifier: "UPFI-TCC-PER-00093.109"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 109
 issue_total: 109
-nearby: [{"id": "upfiperiod_005128", "title": "Video - <em>Mississippi Blues</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005129", "title": "Video - <em>Snake in the Eagle's Shadow</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005130", "title": "Video - <em>La terra trema</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005131", "title": "Video - <em>Vroom</em>.", "pages": "", "here": true}]
-prev: {"id": "upfiperiod_005130", "title": "Video - <em>La terra trema</em>."}
+nearby: [{"id": "upfiperiod_005128", "title": "Video. <em>Mississippi Blues</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005129", "title": "Video. <em>Snake in the Eagle's Shadow</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005130", "title": "Video. <em>La terra trema</em>.", "pages": "", "here": false}, {"id": "upfiperiod_005131", "title": "Video. <em>Vroom</em>.", "pages": "", "here": true}]
+prev: {"id": "upfiperiod_005130", "title": "Video. <em>La terra trema</em>."}
 next: null
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>Vroom</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>Vroom</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video - Vroom. <em>Sight and Sound</em>, <em>4</em>(12)."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>Vroom</em>,” <em>Sight and Sound</em> 4, no. 12 (Dec 1994).", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>Vroom</em>.” <em>Sight and Sound</em>, vol. 4, no. 12, Dec 1994.", "apa": "Kermode, M. & Dean, P. (1994, Dec). Video. Vroom. <em>Sight and Sound</em>, <em>4</em>(12)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

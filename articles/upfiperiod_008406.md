@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "HomeMovies - Class of nuke 'em high."
-title_html: "HomeMovies - Class of nuke 'em high."
+title: "HomeMovies. Class of nuke 'em high."
+title_html: "HomeMovies. Class of nuke 'em high."
 permalink: "/articles/upfiperiod_008406.html"
 objectid: "upfiperiod_008406"
 article_identifier: "UPFI-TCC-PER-00123.062"
@@ -26,10 +26,10 @@ issue_year: "2001"
 link_external: ""
 position: 62
 issue_total: 93
-nearby: [{"id": "upfiperiod_008403", "title": "HomeMovies - Annie hall.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008404", "title": "HomeMovies - Any given Sunday.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008405", "title": "HomeMovies - Asterix & obelix take on Caesar.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008406", "title": "HomeMovies - Class of nuke 'em high.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_008407", "title": "HomeMovies - Cliffhanger.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008408", "title": "HomeMovies - The craft.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008409", "title": "HomeMovies - Expresso bongo.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_008405", "title": "HomeMovies - Asterix & obelix take on Caesar."}
-next: {"id": "upfiperiod_008407", "title": "HomeMovies - Cliffhanger."}
-citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies - Class of nuke 'em high,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 59.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies - Class of nuke 'em high.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 59.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies - Class of nuke 'em high. <em>Sight and Sound</em>, <em>11</em>(2), 59."}
+nearby: [{"id": "upfiperiod_008403", "title": "HomeMovies. Annie hall.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008404", "title": "HomeMovies. Any given Sunday.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008405", "title": "HomeMovies. Asterix & obelix take on Caesar.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_008406", "title": "HomeMovies. Class of nuke 'em high.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_008407", "title": "HomeMovies. Cliffhanger.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008408", "title": "HomeMovies. The craft.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_008409", "title": "HomeMovies. Expresso bongo.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_008405", "title": "HomeMovies. Asterix & obelix take on Caesar."}
+next: {"id": "upfiperiod_008407", "title": "HomeMovies. Cliffhanger."}
+citations: {"chicago": "Danny Leigh and Geoffrey Macnab, “HomeMovies. Class of nuke 'em high,” <em>Sight and Sound</em> 11, no. 2 (Feb 2001): 59.", "mla": "Leigh, Danny, and Geoffrey Macnab. “HomeMovies. Class of nuke 'em high.” <em>Sight and Sound</em>, vol. 11, no. 2, Feb 2001, p. 59.", "apa": "Leigh, D. & Macnab, G. (2001, Feb). HomeMovies. Class of nuke 'em high. <em>Sight and Sound</em>, <em>11</em>(2), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

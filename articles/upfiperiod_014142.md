@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "The Bookshelf - Reel Politics."
-title_html: "The Bookshelf - <em>Reel Politics</em>."
+title: "The Bookshelf. Reel Politics."
+title_html: "The Bookshelf. <em>Reel Politics</em>."
 permalink: "/articles/upfiperiod_014142.html"
 objectid: "upfiperiod_014142"
 article_identifier: "UPFI-TCC-PER-00298.023"
@@ -26,10 +26,10 @@ issue_year: "1988"
 link_external: ""
 position: 23
 issue_total: 48
-nearby: [{"id": "upfiperiod_014139", "title": "The Bookshelf - <em>Brazilian Cinema</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014140", "title": "The Bookshelf - <em>The French through Their Films</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014141", "title": "The Bookshelf - <em>Camera Politica</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014142", "title": "The Bookshelf - <em>Reel Politics</em>.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_014143", "title": "The Bookshelf - <em>American History/American Film</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014144", "title": "The Bookshelf - <em>Howard Hawks: A Jungian Study</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014145", "title": "The Bookshelf - <em>Encyclopedia of Musical Films</em>.", "pages": "p. 30 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014141", "title": "The Bookshelf - <em>Camera Politica</em>."}
-next: {"id": "upfiperiod_014143", "title": "The Bookshelf - <em>American History/American Film</em>."}
-citations: {"chicago": "George L. George, “The Bookshelf - <em>Reel Politics</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 30.", "mla": "George, George L.. “The Bookshelf - <em>Reel Politics</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 30.", "apa": "George, G. L. (1988, Oct). The Bookshelf - Reel Politics. <em>American Cinematographer</em>, <em>69</em>(10), 30."}
+nearby: [{"id": "upfiperiod_014139", "title": "The Bookshelf. <em>Brazilian Cinema</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014140", "title": "The Bookshelf. <em>The French through Their Films</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014141", "title": "The Bookshelf. <em>Camera Politica</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014142", "title": "The Bookshelf. <em>Reel Politics</em>.", "pages": "p. 30 (1 p)", "here": true}, {"id": "upfiperiod_014143", "title": "The Bookshelf. <em>American History/American Film</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014144", "title": "The Bookshelf. <em>Howard Hawks: A Jungian Study</em>.", "pages": "p. 30 (1 p)", "here": false}, {"id": "upfiperiod_014145", "title": "The Bookshelf. <em>Encyclopedia of Musical Films</em>.", "pages": "p. 30 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014141", "title": "The Bookshelf. <em>Camera Politica</em>."}
+next: {"id": "upfiperiod_014143", "title": "The Bookshelf. <em>American History/American Film</em>."}
+citations: {"chicago": "George L. George, “The Bookshelf. <em>Reel Politics</em>,” <em>American Cinematographer</em> 69, no. 10 (Oct 1988): 30.", "mla": "George, George L.. “The Bookshelf. <em>Reel Politics</em>.” <em>American Cinematographer</em>, vol. 69, no. 10, Oct 1988, p. 30.", "apa": "George, G. L. (1988, Oct). The Bookshelf. Reel Politics. <em>American Cinematographer</em>, <em>69</em>(10), 30."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

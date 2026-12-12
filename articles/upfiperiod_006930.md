@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - The birdcage."
-title_html: "Video - The birdcage."
+title: "Video. The birdcage."
+title_html: "Video. The birdcage."
 permalink: "/articles/upfiperiod_006930.html"
 objectid: "upfiperiod_006930"
 article_identifier: "UPFI-TCC-PER-00109.070"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 70
 issue_total: 100
-nearby: [{"id": "upfiperiod_006927", "title": "Video - Before and after.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006928", "title": "Private view - The shock of revelation.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006929", "title": "Video - Le bonheur est dans le pre.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006930", "title": "Video - The birdcage.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_006931", "title": "Video - Blue in the face.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006932", "title": "Video - Broken arrow.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006933", "title": "Video - City hall.", "pages": "p. 69 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_006929", "title": "Video - Le bonheur est dans le pre."}
-next: {"id": "upfiperiod_006931", "title": "Video - Blue in the face."}
-citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video - The birdcage,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video - The birdcage.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video - The birdcage. <em>Sight and Sound</em>, <em>7</em>(6), 69."}
+nearby: [{"id": "upfiperiod_006927", "title": "Video. Before and after.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006928", "title": "Private view. The shock of revelation.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006929", "title": "Video. Le bonheur est dans le pre.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006930", "title": "Video. The birdcage.", "pages": "p. 69 (1 p)", "here": true}, {"id": "upfiperiod_006931", "title": "Video. Blue in the face.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006932", "title": "Video. Broken arrow.", "pages": "p. 69 (1 p)", "here": false}, {"id": "upfiperiod_006933", "title": "Video. City hall.", "pages": "p. 69 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_006929", "title": "Video. Le bonheur est dans le pre."}
+next: {"id": "upfiperiod_006931", "title": "Video. Blue in the face."}
+citations: {"chicago": "Tom Tunney and Geoffrey Macnab, “Video. The birdcage,” <em>Sight and Sound</em> 7, no. 6 (June 1997): 69.", "mla": "Tunney, Tom, and Geoffrey Macnab. “Video. The birdcage.” <em>Sight and Sound</em>, vol. 7, no. 6, June 1997, p. 69.", "apa": "Tunney, T. & Macnab, G. (1997, June). Video. The birdcage. <em>Sight and Sound</em>, <em>7</em>(6), 69."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

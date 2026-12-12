@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Videoscan - The violent years."
-title_html: "Videoscan - The violent years."
+title: "Videoscan. The violent years."
+title_html: "Videoscan. The violent years."
 permalink: "/articles/upfiperiod_014867.html"
 objectid: "upfiperiod_014867"
 article_identifier: "UPFI-TCC-PER-00187.006"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 6
 issue_total: 17
-nearby: [{"id": "upfiperiod_014864", "title": "Cinema sourcebook - Abbott and Costellos in Hollywood.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_014865", "title": "Cinema sourcebook - Forties film tak: oral histories of Hollywood, with 120 lobby posters.", "pages": "pp. 14 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014866", "title": "Videoscan - The mad monster.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014867", "title": "Videoscan - The violent years.", "pages": "pp. 18, 20, 32 (3 p)", "here": true}, {"id": "upfiperiod_014868", "title": "Videoscan - The dummy talks.", "pages": "pp. 32 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014869", "title": "Discflix - The absent-minded professor.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014870", "title": "Discflix - The phantom of crestwood.", "pages": "p. 24 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_014866", "title": "Videoscan - The mad monster."}
-next: {"id": "upfiperiod_014868", "title": "Videoscan - The dummy talks."}
-citations: {"chicago": "David J. Hogan, “Videoscan - The violent years,” <em>Filmfax</em> no. 40 (Aug-Sept 1993): 18, 20, 32.", "mla": "Hogan, David J.. “Videoscan - The violent years.” <em>Filmfax</em>, no. 40, Aug-Sept 1993, p. 18, 20, 32.", "apa": "Hogan, D. J. (1993, Aug-Sept). Videoscan - The violent years. <em>Filmfax</em>(40), 18, 20, 32."}
+nearby: [{"id": "upfiperiod_014864", "title": "Cinema sourcebook. Abbott and Costellos in Hollywood.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_014865", "title": "Cinema sourcebook. Forties film tak: oral histories of Hollywood, with 120 lobby posters.", "pages": "pp. 14 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014866", "title": "Videoscan. The mad monster.", "pages": "p. 18 (1 p)", "here": false}, {"id": "upfiperiod_014867", "title": "Videoscan. The violent years.", "pages": "pp. 18, 20, 32 (3 p)", "here": true}, {"id": "upfiperiod_014868", "title": "Videoscan. The dummy talks.", "pages": "pp. 32 & 34 (2 p)", "here": false}, {"id": "upfiperiod_014869", "title": "Discflix. The absent-minded professor.", "pages": "p. 24 (1 p)", "here": false}, {"id": "upfiperiod_014870", "title": "Discflix. The phantom of crestwood.", "pages": "p. 24 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_014866", "title": "Videoscan. The mad monster."}
+next: {"id": "upfiperiod_014868", "title": "Videoscan. The dummy talks."}
+citations: {"chicago": "David J. Hogan, “Videoscan. The violent years,” <em>Filmfax</em> no. 40 (Aug-Sept 1993): 18, 20, 32.", "mla": "Hogan, David J.. “Videoscan. The violent years.” <em>Filmfax</em>, no. 40, Aug-Sept 1993, p. 18, 20, 32.", "apa": "Hogan, D. J. (1993, Aug-Sept). Videoscan. The violent years. <em>Filmfax</em>(40), 18, 20, 32."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

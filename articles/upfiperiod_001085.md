@@ -26,7 +26,7 @@ issue_year: "1998"
 link_external: ""
 position: 1
 issue_total: 36
-nearby: [{"id": "upfiperiod_001085", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001086", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001087", "title": "Hollywood Gothic - The Male of the Species.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001088", "title": "Fantasia 2000.", "pages": "p. 5 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_001085", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_001086", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_001087", "title": "Hollywood Gothic. The Male of the Species.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001088", "title": "Fantasia 2000.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_001086", "title": "Release Schedule."}
 citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 29, no. 9 (Jan 1998): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 29, no. 9, Jan 1998, p. 3.", "apa": "Clarke, F. S. (1998, Jan). Editorial. <em>Cinefantastique</em>, <em>29</em>(9), 3."}

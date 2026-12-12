@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Nightmare Library - Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento."
-title_html: "Nightmare Library - <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>."
+title: "Nightmare Library. Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento."
+title_html: "Nightmare Library. <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>."
 permalink: "/articles/upfiperiod_013378.html"
 objectid: "upfiperiod_013378"
 article_identifier: "UPFI-TCC-PER-00254.019"
@@ -26,10 +26,10 @@ issue_year: "1992"
 link_external: ""
 position: 19
 issue_total: 19
-nearby: [{"id": "upfiperiod_013375", "title": "Nightmare Library - <em>Deathgrip</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_013376", "title": "Nightmare Library - <em>Hideaway</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_013377", "title": "Nightmare Library - <em>The Films of Freddie Francis</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_013378", "title": "Nightmare Library - <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>.", "pages": "p. 59 (1 p)", "here": true}]
-prev: {"id": "upfiperiod_013377", "title": "Nightmare Library - <em>The Films of Freddie Francis</em>."}
+nearby: [{"id": "upfiperiod_013375", "title": "Nightmare Library. <em>Deathgrip</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_013376", "title": "Nightmare Library. <em>Hideaway</em>.", "pages": "pp. 58-59 (2 p)", "here": false}, {"id": "upfiperiod_013377", "title": "Nightmare Library. <em>The Films of Freddie Francis</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_013378", "title": "Nightmare Library. <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>.", "pages": "p. 59 (1 p)", "here": true}]
+prev: {"id": "upfiperiod_013377", "title": "Nightmare Library. <em>The Films of Freddie Francis</em>."}
 next: null
-citations: {"chicago": "Tim Ferrante, “Nightmare Library - <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>,” <em>Fangoria</em> no. 114 (July 1992): 59.", "mla": "Ferrante, Tim. “Nightmare Library - <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>.” <em>Fangoria</em>, no. 114, July 1992, p. 59.", "apa": "Ferrante, T. (1992, July). Nightmare Library - Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento. <em>Fangoria</em>(114), 59."}
+citations: {"chicago": "Tim Ferrante, “Nightmare Library. <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>,” <em>Fangoria</em> no. 114 (July 1992): 59.", "mla": "Ferrante, Tim. “Nightmare Library. <em>Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento</em>.” <em>Fangoria</em>, no. 114, July 1992, p. 59.", "apa": "Ferrante, T. (1992, July). Nightmare Library. Broken Mirrors/Broken Minds: The Dark Dreams of Dario Argento. <em>Fangoria</em>(114), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

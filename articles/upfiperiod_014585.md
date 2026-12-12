@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Software reviews - Harry Connick, Jr. and his orchestra: swinging out live.."
-title_html: "Software reviews - Harry Connick, Jr. and his orchestra: swinging out live.."
+title: "Software reviews. Harry Connick, Jr. and his orchestra: swinging out live.."
+title_html: "Software reviews. Harry Connick, Jr. and his orchestra: swinging out live.."
 permalink: "/articles/upfiperiod_014585.html"
 objectid: "upfiperiod_014585"
 article_identifier: "UPFI-TCC-PER-00174.048"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 48
 issue_total: 51
-nearby: [{"id": "upfiperiod_014582", "title": "Software reviews - Impromptu.", "pages": "p. 174 (1 p)", "here": false}, {"id": "upfiperiod_014583", "title": "Software reviews - Body of evidence.", "pages": "pp. 174 & 176 (2 p)", "here": false}, {"id": "upfiperiod_014584", "title": "Software reviews - Husbands and wives.", "pages": "pp. 176 & 178 (2 p)", "here": false}, {"id": "upfiperiod_014585", "title": "Software reviews - Harry Connick, Jr. and his orchestra: swinging out live..", "pages": "p. 178 (1 p)", "here": true}, {"id": "upfiperiod_014586", "title": "Software reviews - Ute Lemper: Illusion - the songs of Marlene Dietrich and Edith Piaf/documentary: in search of cabaret.", "pages": "p. 178 (1 p)", "here": false}, {"id": "upfiperiod_014587", "title": "Collector's corner.", "pages": "pp. 179-182 (4 p)", "here": false}, {"id": "upfiperiod_014588", "title": "Star wars trilogy collector's edition.", "pages": "pp. 182-186 (5 p)", "here": false}]
-prev: {"id": "upfiperiod_014584", "title": "Software reviews - Husbands and wives."}
-next: {"id": "upfiperiod_014586", "title": "Software reviews - Ute Lemper: Illusion - the songs of Marlene Dietrich and Edith Piaf/documentary: in search of cabaret."}
-citations: {"chicago": "Rad Bennet, “Software reviews - Harry Connick, Jr. and his orchestra: swinging out live,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 178.", "mla": "Bennet, Rad. “Software reviews - Harry Connick, Jr. and his orchestra: swinging out live.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, p. 178.", "apa": "Bennet, R. (1993, Fall). Software reviews - Harry Connick, Jr. and his orchestra: swinging out live. <em>The Perfect Vision</em>, <em>5</em>(19), 178."}
+nearby: [{"id": "upfiperiod_014582", "title": "Software reviews. Impromptu.", "pages": "p. 174 (1 p)", "here": false}, {"id": "upfiperiod_014583", "title": "Software reviews. Body of evidence.", "pages": "pp. 174 & 176 (2 p)", "here": false}, {"id": "upfiperiod_014584", "title": "Software reviews. Husbands and wives.", "pages": "pp. 176 & 178 (2 p)", "here": false}, {"id": "upfiperiod_014585", "title": "Software reviews. Harry Connick, Jr. and his orchestra: swinging out live..", "pages": "p. 178 (1 p)", "here": true}, {"id": "upfiperiod_014586", "title": "Software reviews. Ute Lemper: Illusion - the songs of Marlene Dietrich and Edith Piaf/documentary: in search of cabaret.", "pages": "p. 178 (1 p)", "here": false}, {"id": "upfiperiod_014587", "title": "Collector's corner.", "pages": "pp. 179-182 (4 p)", "here": false}, {"id": "upfiperiod_014588", "title": "Star wars trilogy collector's edition.", "pages": "pp. 182-186 (5 p)", "here": false}]
+prev: {"id": "upfiperiod_014584", "title": "Software reviews. Husbands and wives."}
+next: {"id": "upfiperiod_014586", "title": "Software reviews. Ute Lemper: Illusion - the songs of Marlene Dietrich and Edith Piaf/documentary: in search of cabaret."}
+citations: {"chicago": "Rad Bennet, “Software reviews. Harry Connick, Jr. and his orchestra: swinging out live,” <em>The Perfect Vision</em> 5, no. 19 (Fall 1993): 178.", "mla": "Bennet, Rad. “Software reviews. Harry Connick, Jr. and his orchestra: swinging out live.” <em>The Perfect Vision</em>, vol. 5, no. 19, Fall 1993, p. 178.", "apa": "Bennet, R. (1993, Fall). Software reviews. Harry Connick, Jr. and his orchestra: swinging out live. <em>The Perfect Vision</em>, <em>5</em>(19), 178."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

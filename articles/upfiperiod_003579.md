@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Triple Bogey on a Par Five Hole."
-title_html: "Reviews - <em>Triple Bogey on a Par Five Hole</em>."
+title: "Reviews. Triple Bogey on a Par Five Hole."
+title_html: "Reviews. <em>Triple Bogey on a Par Five Hole</em>."
 permalink: "/articles/upfiperiod_003579.html"
 objectid: "upfiperiod_003579"
 article_identifier: "UPFI-TCC-PER-00081.036"
@@ -26,10 +26,10 @@ issue_year: "1993"
 link_external: ""
 position: 36
 issue_total: 131
-nearby: [{"id": "upfiperiod_003576", "title": "Reviews - <em>Stay Tuned</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003577", "title": "Reviews - <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003578", "title": "Reviews - <em>Toys</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003579", "title": "Reviews - <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_003580", "title": "Reviews - <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003581", "title": "Reviews - <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003582", "title": "Reviews - <em>Clothes In The Wardrobe</em>.", "pages": "p. 55 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_003578", "title": "Reviews - <em>Toys</em>."}
-next: {"id": "upfiperiod_003580", "title": "Reviews - <em>Under Siege</em>."}
-citations: {"chicago": "Michael O'Pray, “Reviews - <em>Triple Bogey on a Par Five Hole</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 52–53.", "mla": "O'Pray, Michael. “Reviews - <em>Triple Bogey on a Par Five Hole</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 52–53.", "apa": "O'Pray, M. (1993, Mar). Reviews - Triple Bogey on a Par Five Hole. <em>Sight and Sound</em>, <em>3</em>(3), 52–53."}
+nearby: [{"id": "upfiperiod_003576", "title": "Reviews. <em>Stay Tuned</em>.", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_003577", "title": "Reviews. <em>Tale of a Vampire</em>.", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_003578", "title": "Reviews. <em>Toys</em>.", "pages": "pp. 51-52 (2 p)", "here": false}, {"id": "upfiperiod_003579", "title": "Reviews. <em>Triple Bogey on a Par Five Hole</em>.", "pages": "pp. 52-53 (2 p)", "here": true}, {"id": "upfiperiod_003580", "title": "Reviews. <em>Under Siege</em>.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_003581", "title": "Reviews. <em>Nox w Wodzie (Knife in the Water)</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_003582", "title": "Reviews. <em>Clothes In The Wardrobe</em>.", "pages": "p. 55 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_003578", "title": "Reviews. <em>Toys</em>."}
+next: {"id": "upfiperiod_003580", "title": "Reviews. <em>Under Siege</em>."}
+citations: {"chicago": "Michael O'Pray, “Reviews. <em>Triple Bogey on a Par Five Hole</em>,” <em>Sight and Sound</em> 3, no. 3 (Mar 1993): 52–53.", "mla": "O'Pray, Michael. “Reviews. <em>Triple Bogey on a Par Five Hole</em>.” <em>Sight and Sound</em>, vol. 3, no. 3, Mar 1993, pp. 52–53.", "apa": "O'Pray, M. (1993, Mar). Reviews. Triple Bogey on a Par Five Hole. <em>Sight and Sound</em>, <em>3</em>(3), 52–53."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

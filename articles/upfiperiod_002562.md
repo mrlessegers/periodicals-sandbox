@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Short Takes - American Faust: From Condi to Neo-Condi."
-title_html: "Short Takes - American Faust: From Condi to Neo-Condi."
+title: "Short Takes. American Faust: From Condi to Neo-Condi."
+title_html: "Short Takes. American Faust: From Condi to Neo-Condi."
 permalink: "/articles/upfiperiod_002562.html"
 objectid: "upfiperiod_002562"
 article_identifier: "UPFI-TCC-PER-00065.031"
@@ -26,10 +26,10 @@ issue_year: "2010"
 link_external: ""
 position: 31
 issue_total: 35
-nearby: [{"id": "upfiperiod_002559", "title": "Book Reviews - The New Yorker Theater and Other Scenes from a Life at the Movies.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_002560", "title": "Book Reviews - The Films of Gianni Amelio: The Search for a Cinema of Social Conscience, True\nto His Roots.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002561", "title": "Book Reviews - Hard Hats, Rednecks and Macho Men: Class in 1970s American Cinema.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_002562", "title": "Short Takes - American Faust: From Condi to Neo-Condi.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002563", "title": "Short Takes - Garbage Dreams.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002564", "title": "Short Takes - Beetle Queen Conquers Tokyo.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002565", "title": "Short Takes - Mustapha Kemal Ataturk: The Birth of Republic.", "pages": "p. 72 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_002561", "title": "Book Reviews - Hard Hats, Rednecks and Macho Men: Class in 1970s American Cinema."}
-next: {"id": "upfiperiod_002563", "title": "Short Takes - Garbage Dreams."}
-citations: {"chicago": "Michelle Robinson, “Short Takes - American Faust: From Condi to Neo-Condi,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 72.", "mla": "Robinson, Michelle. “Short Takes - American Faust: From Condi to Neo-Condi.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 72.", "apa": "Robinson, M. (2010, Summer). Short Takes - American Faust: From Condi to Neo-Condi. <em>Cineaste</em>, <em>35</em>(3), 72."}
+nearby: [{"id": "upfiperiod_002559", "title": "Book Reviews. The New Yorker Theater and Other Scenes from a Life at the Movies.", "pages": "pp. 65-66 (2 p)", "here": false}, {"id": "upfiperiod_002560", "title": "Book Reviews. The Films of Gianni Amelio: The Search for a Cinema of Social Conscience, True\nto His Roots.", "pages": "pp. 66-67 (2 p)", "here": false}, {"id": "upfiperiod_002561", "title": "Book Reviews. Hard Hats, Rednecks and Macho Men: Class in 1970s American Cinema.", "pages": "pp. 67-68 (2 p)", "here": false}, {"id": "upfiperiod_002562", "title": "Short Takes. American Faust: From Condi to Neo-Condi.", "pages": "p. 72 (1 p)", "here": true}, {"id": "upfiperiod_002563", "title": "Short Takes. Garbage Dreams.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002564", "title": "Short Takes. Beetle Queen Conquers Tokyo.", "pages": "p. 72 (1 p)", "here": false}, {"id": "upfiperiod_002565", "title": "Short Takes. Mustapha Kemal Ataturk: The Birth of Republic.", "pages": "p. 72 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_002561", "title": "Book Reviews. Hard Hats, Rednecks and Macho Men: Class in 1970s American Cinema."}
+next: {"id": "upfiperiod_002563", "title": "Short Takes. Garbage Dreams."}
+citations: {"chicago": "Michelle Robinson, “Short Takes. American Faust: From Condi to Neo-Condi,” <em>Cineaste</em> 35, no. 3 (Summer 2010): 72.", "mla": "Robinson, Michelle. “Short Takes. American Faust: From Condi to Neo-Condi.” <em>Cineaste</em>, vol. 35, no. 3, Summer 2010, p. 72.", "apa": "Robinson, M. (2010, Summer). Short Takes. American Faust: From Condi to Neo-Condi. <em>Cineaste</em>, <em>35</em>(3), 72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Reviews - Up on the roof."
-title_html: "Reviews - Up on the roof."
+title: "Reviews. Up on the roof."
+title_html: "Reviews. Up on the roof."
 permalink: "/articles/upfiperiod_007436.html"
 objectid: "upfiperiod_007436"
 article_identifier: "UPFI-TCC-PER-00114.073"
@@ -26,10 +26,10 @@ issue_year: "1997"
 link_external: ""
 position: 73
 issue_total: 134
-nearby: [{"id": "upfiperiod_007433", "title": "Reviews - Smilla's feeling for snow/Fraulein smillas gespur fur schnee.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007434", "title": "Reviews - Snow white a tale of terror.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007435", "title": "Reviews - The swan pricess the secret of the castle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007436", "title": "Reviews - Up on the roof.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_007437", "title": "Reviews - Welcome to Sarajevo.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_007438", "title": "Reviews - Will it snow for Christmas?/ Y'aura t'il de la neige a Noel.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007439", "title": "Video - The addiction.", "pages": "p. 58 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_007435", "title": "Reviews - The swan pricess the secret of the castle."}
-next: {"id": "upfiperiod_007437", "title": "Reviews - Welcome to Sarajevo."}
-citations: {"chicago": "Mark Sinker, “Reviews - Up on the roof,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 55–56.", "mla": "Sinker, Mark. “Reviews - Up on the roof.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 55–56.", "apa": "Sinker, M. (1997, Nov). Reviews - Up on the roof. <em>Sight and Sound</em>, <em>7</em>(11), 55–56."}
+nearby: [{"id": "upfiperiod_007433", "title": "Reviews. Smilla's feeling for snow/Fraulein smillas gespur fur schnee.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_007434", "title": "Reviews. Snow white a tale of terror.", "pages": "pp. 53-54 (2 p)", "here": false}, {"id": "upfiperiod_007435", "title": "Reviews. The swan pricess the secret of the castle.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_007436", "title": "Reviews. Up on the roof.", "pages": "pp. 55-56 (2 p)", "here": true}, {"id": "upfiperiod_007437", "title": "Reviews. Welcome to Sarajevo.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_007438", "title": "Reviews. Will it snow for Christmas?/ Y'aura t'il de la neige a Noel.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_007439", "title": "Video. The addiction.", "pages": "p. 58 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_007435", "title": "Reviews. The swan pricess the secret of the castle."}
+next: {"id": "upfiperiod_007437", "title": "Reviews. Welcome to Sarajevo."}
+citations: {"chicago": "Mark Sinker, “Reviews. Up on the roof,” <em>Sight and Sound</em> 7, no. 11 (Nov 1997): 55–56.", "mla": "Sinker, Mark. “Reviews. Up on the roof.” <em>Sight and Sound</em>, vol. 7, no. 11, Nov 1997, pp. 55–56.", "apa": "Sinker, M. (1997, Nov). Reviews. Up on the roof. <em>Sight and Sound</em>, <em>7</em>(11), 55–56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

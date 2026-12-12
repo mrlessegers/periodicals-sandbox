@@ -26,8 +26,8 @@ issue_year: "1997"
 link_external: ""
 position: 8
 issue_total: 41
-nearby: [{"id": "upfiperiod_000990", "title": "<em>Starship Troopers</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000991", "title": "<em>Obituaries - Jordan Cronenweth</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000992", "title": "<em>Obituaries - Jack Nance</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000993", "title": "<em>The Hunger</em>.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_000994", "title": "<em>Anaconda</em>.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_000995", "title": "<em>Men in Black</em>.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_000996", "title": "<em>Dark Planet</em>.", "pages": "pp. 12-13 (2 p)", "here": false}]
-prev: {"id": "upfiperiod_000992", "title": "<em>Obituaries - Jack Nance</em>."}
+nearby: [{"id": "upfiperiod_000990", "title": "<em>Starship Troopers</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000991", "title": "<em>Obituaries. Jordan Cronenweth</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000992", "title": "<em>Obituaries. Jack Nance</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_000993", "title": "<em>The Hunger</em>.", "pages": "p. 7 (1 p)", "here": true}, {"id": "upfiperiod_000994", "title": "<em>Anaconda</em>.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_000995", "title": "<em>Men in Black</em>.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_000996", "title": "<em>Dark Planet</em>.", "pages": "pp. 12-13 (2 p)", "here": false}]
+prev: {"id": "upfiperiod_000992", "title": "<em>Obituaries. Jack Nance</em>."}
 next: {"id": "upfiperiod_000994", "title": "<em>Anaconda</em>."}
 citations: {"chicago": "Alan Jones, “<em>The Hunger</em>,” <em>Cinefantastique</em> 28, no. 10 (Apr 1997): 7.", "mla": "Jones, Alan. “<em>The Hunger</em>.” <em>Cinefantastique</em>, vol. 28, no. 10, Apr 1997, p. 7.", "apa": "Jones, A. (1997, Apr). The Hunger. <em>Cinefantastique</em>, <em>28</em>(10), 7."}
 location: "Teddy Co Periodical Collection Section"

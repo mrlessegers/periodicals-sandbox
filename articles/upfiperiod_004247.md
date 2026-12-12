@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Video - In the Line of Fire."
-title_html: "Video - <em>In the Line of Fire</em>."
+title: "Video. In the Line of Fire."
+title_html: "Video. <em>In the Line of Fire</em>."
 permalink: "/articles/upfiperiod_004247.html"
 objectid: "upfiperiod_004247"
 article_identifier: "UPFI-TCC-PER-00086.040"
@@ -26,10 +26,10 @@ issue_year: "1994"
 link_external: ""
 position: 40
 issue_total: 116
-nearby: [{"id": "upfiperiod_004244", "title": "Reviews - <em>The Railway Station Man</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004245", "title": "Reviews - <em>Wall of Silence</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004246", "title": "Video - <em>The Fugitive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004247", "title": "Video - <em>In the Line of Fire</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004248", "title": "Video - <em>La Jetee (The Pier)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004249", "title": "Video - <em>Sans soleil (Sunless)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004250", "title": "Video - <em>In the Soup</em>.", "pages": "p. 59 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_004246", "title": "Video - <em>The Fugitive</em>."}
-next: {"id": "upfiperiod_004248", "title": "Video - <em>La Jetee (The Pier)</em>."}
-citations: {"chicago": "Mark Kermode and Peter Dean, “Video - <em>In the Line of Fire</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video - <em>In the Line of Fire</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video - In the Line of Fire. <em>Sight and Sound</em>, <em>4</em>(3), 58."}
+nearby: [{"id": "upfiperiod_004244", "title": "Reviews. <em>The Railway Station Man</em>.", "pages": "pp. 56-57 (2 p)", "here": false}, {"id": "upfiperiod_004245", "title": "Reviews. <em>Wall of Silence</em>.", "pages": "p. 57 (1 p)", "here": false}, {"id": "upfiperiod_004246", "title": "Video. <em>The Fugitive</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004247", "title": "Video. <em>In the Line of Fire</em>.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_004248", "title": "Video. <em>La Jetee (The Pier)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004249", "title": "Video. <em>Sans soleil (Sunless)</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_004250", "title": "Video. <em>In the Soup</em>.", "pages": "p. 59 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_004246", "title": "Video. <em>The Fugitive</em>."}
+next: {"id": "upfiperiod_004248", "title": "Video. <em>La Jetee (The Pier)</em>."}
+citations: {"chicago": "Mark Kermode and Peter Dean, “Video. <em>In the Line of Fire</em>,” <em>Sight and Sound</em> 4, no. 3 (Mar 1994): 58.", "mla": "Kermode, Mark, and Peter Dean. “Video. <em>In the Line of Fire</em>.” <em>Sight and Sound</em>, vol. 4, no. 3, Mar 1994, p. 58.", "apa": "Kermode, M. & Dean, P. (1994, Mar). Video. In the Line of Fire. <em>Sight and Sound</em>, <em>4</em>(3), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

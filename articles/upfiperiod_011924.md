@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Dog bytes - A town called panic."
-title_html: "Dog bytes - A town called panic."
+title: "Dog bytes. A town called panic."
+title_html: "Dog bytes. A town called panic."
 permalink: "/articles/upfiperiod_011924.html"
 objectid: "upfiperiod_011924"
 article_identifier: "UPFI-TCC-PER-00168.010"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 10
 issue_total: 31
-nearby: [{"id": "upfiperiod_011921", "title": "Dog bytes - Scandalous Gilda.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011922", "title": "Dog bytes - Shame, shame, everybody knows your name.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011923", "title": "Dog bytes - Terminal island.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011924", "title": "Dog bytes - A town called panic.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_011925", "title": "Ramsey's Rambles - Valhalla rising.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}, {"id": "upfiperiod_011927", "title": "The mimsy farmer experience.", "pages": "pp. 20-43 (24 p)", "here": false}]
-prev: {"id": "upfiperiod_011923", "title": "Dog bytes - Terminal island."}
-next: {"id": "upfiperiod_011925", "title": "Ramsey's Rambles - Valhalla rising."}
-citations: {"chicago": "Michael Barrett, “Dog bytes - A town called panic,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 11.", "mla": "Barrett, Michael. “Dog bytes - A town called panic.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, p. 11.", "apa": "Barrett, M. (2011, Mar-Apr). Dog bytes - A town called panic. <em>Video Watchdog</em>, <em>1</em>(161), 11."}
+nearby: [{"id": "upfiperiod_011921", "title": "Dog bytes. Scandalous Gilda.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_011922", "title": "Dog bytes. Shame, shame, everybody knows your name.", "pages": "pp. 9-10 (2 p)", "here": false}, {"id": "upfiperiod_011923", "title": "Dog bytes. Terminal island.", "pages": "pp. 10-11 (2 p)", "here": false}, {"id": "upfiperiod_011924", "title": "Dog bytes. A town called panic.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_011925", "title": "Ramsey's Rambles. Valhalla rising.", "pages": "pp. 12-13 (2 p)", "here": false}, {"id": "upfiperiod_011926", "title": "Jean Rollin: the man who befriended death.", "pages": "pp. 14-19 (6 p)", "here": false}, {"id": "upfiperiod_011927", "title": "The mimsy farmer experience.", "pages": "pp. 20-43 (24 p)", "here": false}]
+prev: {"id": "upfiperiod_011923", "title": "Dog bytes. Terminal island."}
+next: {"id": "upfiperiod_011925", "title": "Ramsey's Rambles. Valhalla rising."}
+citations: {"chicago": "Michael Barrett, “Dog bytes. A town called panic,” <em>Video Watchdog</em> 1, no. 161 (Mar-Apr 2011): 11.", "mla": "Barrett, Michael. “Dog bytes. A town called panic.” <em>Video Watchdog</em>, vol. 1, no. 161, Mar-Apr 2011, p. 11.", "apa": "Barrett, M. (2011, Mar-Apr). Dog bytes. A town called panic. <em>Video Watchdog</em>, <em>1</em>(161), 11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
