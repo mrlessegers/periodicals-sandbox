@@ -25,10 +25,11 @@ sitemap: false
   header .back { margin-left: auto; color: #cfc6b8; font-size: 13px; text-decoration: none; }
   .filmstrip { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, #3a332c 10px 18px); }
   .catbar { padding: 0 max(18px, calc((100vw - 1100px) / 2)); background: var(--paper2); border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-  .catbar a.tab { padding: 12px 14px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
+  .catbar a.tab { padding: 12px 11px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
   .catbar a.tab:hover { color: var(--crimson); } .catbar a.tab.on { border-bottom-color: var(--crimson); color: var(--crimson); }
-  .catbar .key { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
-  .catbar .key input { width: 190px; padding: 5px 8px; } .catbar .key .who { color: #2f6b4f; font-weight: 600; }
+  .catbar .key { margin-left: auto; white-space: nowrap; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
+  .catbar .key input { width: 190px; padding: 5px 8px; } .catbar .key .adm { background: #e7dfd0; color: #4a443d; border-radius: 9px; padding: 0 7px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+  .catbar .key .who { color: #2f6b4f; font-weight: 600; }
   .count { background: var(--crimson); color: #fff; border-radius: 9px; font-size: 11px; padding: 1px 6px; margin-left: 3px; }
   main { max-width: 1136px; margin: 0 auto; padding: 16px 18px 60px; }
   input, select, textarea { font: inherit; padding: 6px 8px; border: 1px solid #d6ccbc; border-radius: 2px; background: #fff; }
@@ -59,6 +60,8 @@ sitemap: false
   .hint { color: var(--muted); font-size: 12px; margin-top: 3px; }
   @media (max-width: 800px) { .det { grid-template-columns: 1fr; } .hide-sm { display: none; } .kv { grid-template-columns: 110px 1fr; } }
 </style>
+<script src="{{ '/assets/js/staff-session.js' | relative_url }}" data-base="{{ '/' | relative_url }}"></script>
+<script>UPFI_STAFF.require();</script>
 </head>
 <body>
 <header><b><a class="home" href="{{ '/' | relative_url }}">UPFI Film Periodical Index</a></b><span>Access requests</span><a class="back" href="{{ '/' | relative_url }}">← Back to the index</a></header>
@@ -71,6 +74,7 @@ sitemap: false
   <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=cover">Issue covers</a>
   <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=edit">Edit a record</a>
   <a class="tab on" href="{{ '/requests.html' | relative_url }}">Access requests<span class="count" id="newCount" hidden></span></a>
+  <a class="tab" href="{{ '/staff.html' | relative_url }}" data-admin-only hidden>Staff</a>
   <div class="key" id="keybox"></div>
 </nav>
 <main>
@@ -84,12 +88,11 @@ sitemap: false
   var REQ = [], STATUSES = ['New', 'Approved', 'Scheduled', 'Done', 'Declined'], FILTER = 'Open', SEL = location.hash.slice(1) || null;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function key() { return localStorage.getItem('upfiCataloguerKey') || ''; }
   function call(fn, payload) {
     if (!API) return Promise.reject(new Error('This page is not connected to the Google Sheet yet: set cataloguer-api in _config.yml.'));
-    return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: fn, key: key(), payload: payload || {} }) })
+    return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: fn, session: UPFI_STAFF.token(), payload: payload || {} }) })
       .then(function (r) { return r.json(); })
-      .then(function (j) { if (!j.ok) throw new Error(j.error || 'The Sheet refused the request.'); return j.result; });
+      .then(function (j) { if (!j.ok) { if (j.signIn) UPFI_STAFF.expired(); throw new Error(j.error || 'The Sheet refused the request.'); } return j.result; });
   }
   function day(iso) {
     if (!/^\d{4}-\d{2}-\d{2}/.test(iso || '')) return iso || '';
@@ -97,24 +100,19 @@ sitemap: false
   }
   function received(s) { var m = /^(\d{4}-\d{2}-\d{2}) (\d{2}):(\d{2})/.exec(s || ''); if (!m) return esc(s); var h = +m[2]; return esc(new Date(m[1] + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }) + ', ' + ((h % 12) || 12) + ':' + m[3] + (h < 12 ? ' AM' : ' PM')); }
 
-  function drawKey(name) {
-    var box = $('keybox');
-    if (key()) {
-      box.innerHTML = 'Cataloguer: <span class="who">' + esc(name || 'checking…') + '</span><button type="button" class="b2" id="kOut">Sign out</button>';
-      $('kOut').onclick = function () { localStorage.removeItem('upfiCataloguerKey'); drawKey(); load(); };
-    } else {
-      box.innerHTML = '<label for="kIn">Cataloguer key</label><input type="password" id="kIn" placeholder="Paste your key" autocomplete="off"><button type="button" class="b2" id="kUse">Use key</button>';
-      function use() { var v = $('kIn').value.trim(); if (!v) return; localStorage.setItem('upfiCataloguerKey', v); load(); }
-      $('kUse').onclick = use; $('kIn').onkeydown = function (e) { if (e.key === 'Enter') use(); };
-    }
+  function drawKey() {
+    var me = UPFI_STAFF.get(), box = $('keybox');
+    if (!me) { box.innerHTML = ''; return; }
+    box.innerHTML = '<span class="who" title="Signed in">' + esc(me.name) + '</span>' + (me.role === 'admin' ? ' <span class="adm">admin</span>' : '') +
+      '<a class="b2" style="text-decoration:none;color:inherit" href="' + UPFI_STAFF.signOutUrl + '">Sign out</a>';
   }
 
   function load() {
     drawKey();
-    if (!key()) { $('filters').innerHTML = ''; $('detail').innerHTML = ''; $('list').innerHTML = '<p class="empty">Paste your cataloguer key above to see reading-room access requests.</p>'; return; }
+    if (!UPFI_STAFF.get()) return;
     $('list').innerHTML = '<p class="empty">Loading requests…</p>';
     call('listAccessRequests').then(function (r) {
-      REQ = r.requests; STATUSES = r.statuses || STATUSES; drawKey(r.you); draw();
+      REQ = r.requests; STATUSES = r.statuses || STATUSES; drawKey(); draw();
     }).catch(function (e) { $('filters').innerHTML = ''; $('list').innerHTML = '<p class="empty msg err">' + esc(e.message) + '</p>'; });
   }
 

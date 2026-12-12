@@ -37,11 +37,12 @@ HEAD_EXTRA = """<meta name="viewport" content="width=device-width, initial-scale
   header .back:hover { color: #fff; }
   .filmstrip { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, #3a332c 10px 18px); }
   .catbar { padding: 0 max(18px, calc((100vw - 1100px) / 2)); background: var(--paper2); border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-  .catbar a.tab { padding: 12px 14px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
+  .catbar a.tab { padding: 12px 11px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
   .catbar a.tab:hover { color: var(--crimson); }
   .catbar a.tab.on { border-bottom-color: var(--crimson); color: var(--crimson); }
-  .catbar .key { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
+  .catbar .key { margin-left: auto; white-space: nowrap; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
   .catbar .key input { width: 190px; padding: 5px 8px; }
+  .catbar .key .adm { background: #e7dfd0; color: #4a443d; border-radius: 9px; padding: 0 7px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
   .catbar .key .who { color: #2f6b4f; font-weight: 600; }
   .catbar .key .bad { color: var(--crimson); font-weight: 600; }
   .catbar .key button { font: inherit; font-size: 12px; padding: 5px 10px; border: 1px solid #cfc5b5; background: #fff; cursor: pointer; border-radius: 2px; }
@@ -52,18 +53,23 @@ HEAD_EXTRA = """<meta name="viewport" content="width=device-width, initial-scale
 </style>
 """
 
-SHIM = """<script>
+SHIM = """<script src="{{ '/assets/js/staff-session.js' | relative_url }}" data-base="{{ '/' | relative_url }}"></script>
+<script>
+/* Staff only: without a sign-in, go to the sign-in page (it comes back here afterwards). */
+UPFI_STAFF.require();
+</script>
+<script>
 /* Website shim: google.script.run → Code.gs web app (see apps-script/README.md). */
 var UPFI_API = '{{ site.cataloguer-api }}';
 var UPFI_HOME = '{{ "/" | relative_url }}';
 (function () {
   function call(fn, arg, ok, fail) {
     if (!UPFI_API) { fail(new Error('The Catalogue page is not connected to the Google Sheet yet: set cataloguer-api in _config.yml.')); return; }
-    var body = { fn: fn, key: localStorage.getItem('upfiCataloguerKey') || '' };
+    var body = { fn: fn, session: UPFI_STAFF.token() };
     if (fn === 'getFormData') body.mode = arg; else body.payload = arg;
     fetch(UPFI_API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
       .then(function (r) { return r.json(); })
-      .then(function (j) { if (j.ok) ok(j.result); else fail(new Error(j.error || 'The Sheet refused the request.')); })
+      .then(function (j) { if (j.ok) ok(j.result); else if (j.signIn) UPFI_STAFF.expired(); else fail(new Error(j.error || 'The Sheet refused the request.')); })
       .catch(function (e) { fail(new Error('Could not reach the Google Sheet (' + e.message + '). Check your connection and try again.')); });
   }
   function runner() {
@@ -91,7 +97,8 @@ NAV = """<div class="filmstrip"></div>
   <a class="tab" data-mode="bulk" href="?mode=bulk">Add batch articles</a>
   <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <a class="tab" data-mode="edit" href="?mode=edit">Edit a record</a>
-  <a class="tab" href="{{ '/requests.html' | relative_url }}">Access requests</a>
+  <a class="tab" href="{{ '/requests.html' | relative_url }}" data-requests-only hidden>Access requests</a>
+  <a class="tab" href="{{ '/staff.html' | relative_url }}" data-admin-only hidden>Staff</a>
   <div class="key" id="keybox"></div>
 </nav>
 """
@@ -100,27 +107,17 @@ KEY_UI = """<script>
 (function () {
   document.querySelectorAll('.catbar a.tab').forEach(function (a) { a.classList.toggle('on', a.dataset.mode === (EDIT ? 'edit' : MODE)); });
   var box = document.getElementById('keybox');
-  function draw(state, name) {
-    var key = localStorage.getItem('upfiCataloguerKey');
-    if (key && state !== 'edit') {
-      box.innerHTML = state === 'bad'
-        ? '<span class="bad">Key not accepted</span><button type="button" id="kChange">Change key</button>'
-        : 'Cataloguer: <span class="who">' + (name ? name.replace(/[<>&]/g, '') : 'checking…') + '</span><button type="button" id="kChange">Sign out</button>';
-      document.getElementById('kChange').onclick = function () { localStorage.removeItem('upfiCataloguerKey'); draw('edit'); };
-    } else {
-      box.innerHTML = '<label for="kInput">Cataloguer key</label><input type="password" id="kInput" placeholder="Paste your key" autocomplete="off"><button type="button" id="kSave">Use key</button>';
-      function use() { var v = document.getElementById('kInput').value.trim(); if (!v) return; localStorage.setItem('upfiCataloguerKey', v); check(); }
-      document.getElementById('kSave').onclick = use;
-      document.getElementById('kInput').onkeydown = function (e) { if (e.key === 'Enter') use(); };
-    }
+  function draw(s) {
+    if (!s) return;
+    box.innerHTML = '<span class="who" title="Signed in">' + String(s.name).replace(/[<>&]/g, '') + '</span>' +
+      (s.role === 'admin' ? ' <span class="adm">admin</span>' : '') +
+      '<button type="button" id="kOut">Sign out</button>';
+    document.getElementById('kOut').onclick = function () { location.href = UPFI_STAFF.signOutUrl; };
   }
-  function check() {
-    if (!localStorage.getItem('upfiCataloguerKey')) { draw('edit'); return; }
-    draw('ok');
-    google.script.run.withSuccessHandler(function (r) { draw('ok', r.name); })
-      .withFailureHandler(function (e) { draw(/not valid|Enter your/.test(e.message) ? 'bad' : 'ok', '(offline)'); }).whoami();
-  }
-  check();
+  draw(UPFI_STAFF.get());
+  /* Ask the Sheet who this is now, in case an admin changed the role or name since sign-in. */
+  google.script.run.withSuccessHandler(function (r) { UPFI_STAFF.update(r); draw(UPFI_STAFF.get()); })
+    .withFailureHandler(function () {}).whoami();
 })();
 </script>
 """
@@ -134,7 +131,7 @@ out = out.replace(
     '<header><b id="formTitle"><a class="home" href="{{ "/" | relative_url }}">UPFI Film Periodical Index</a></b><span id="formKind"></span>'
     '<a class="back" href="{{ "/" | relative_url }}">← Back to the index</a></header>\n' + NAV)
 out = out.replace(">Close</button>", ">Back to the index</button>")
-out = out.replace('placeholder="e.g. A. Mendizabal"', 'placeholder="Leave blank to use the name on your cataloguer key"')
+out = out.replace('placeholder="e.g. A. Mendizabal"', 'placeholder="Leave blank to use your signed-in name"')
 out = out.replace("var MODE = '<?= mode ?>';",
                   "var MODE = new URLSearchParams(location.search).get('mode');\n"
                   "if (['magazine', 'issue', 'article', 'bulk', 'cover', 'edit'].indexOf(MODE) < 0) MODE = 'article';\n"
