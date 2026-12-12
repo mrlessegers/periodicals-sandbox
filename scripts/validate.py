@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import checking  # noqa: E402
+from title_case import is_title_case  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
@@ -136,6 +137,8 @@ def main():
         plain_title = re.sub(r"<[^>]+>", "", a["title"]).strip()
         if plain_title and not re.search(r"[.?!]$", plain_title):
             warnings["Title without final punctuation"].append(f"{ref}: {plain_title}")
+        if is_title_case(a["title"]):
+            warnings["Title in Title Case (FIAF: sentence case; suggestions in drafts/title-case-review.csv)"].append(f"{ref}: {plain_title}")
         # UPFI local rule on section names in titles (see README, "UPFI local rules")
         if "S" in n1 and FILM_ONLY_RE.match(a["title"].strip()):
             warnings["Short review titled with the film only (UPFI: 'Section name. Film title')"].append(f"{ref}: {plain_title}")

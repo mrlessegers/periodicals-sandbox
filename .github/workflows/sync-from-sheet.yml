@@ -28,16 +28,18 @@ jobs:
       - name: Check against FIAF and UPFI rules (errors stop the sync)
         run: python3 scripts/validate.py --summary "$GITHUB_STEP_SUMMARY"
       - name: Install the image library
-        run: pip install --quiet Pillow
+        run: pip install --quiet Pillow english-words
       - name: Make small web copies of any new cover or article page scans
         run: python3 scripts/make_web_images.py --pages
+      - name: List titles still in Title Case, with sentence-case suggestions
+        run: python3 scripts/title_case.py
       - name: Rebuild the site data
         run: python3 scripts/build_site_data.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sheets objects/web _data/upfifilmperiodical-index.csv _data/index-stats.json magazines issues articles indexes assets/data/magazines assets/data/browse.json
+          git add sheets objects/web drafts/title-case-review.csv _data/upfifilmperiodical-index.csv _data/index-stats.json magazines issues articles indexes assets/data/magazines assets/data/browse.json
           if git diff --cached --quiet; then
             echo "No changes in the Sheet since the last sync."
           else
