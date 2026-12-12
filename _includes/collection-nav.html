@@ -15,7 +15,7 @@
                 {%- assign navItems = site.data.config-nav | where_exp: 'item', 'item.display_name' | where_exp: 'item', 'item.dropdown_parent == nil' -%} 
                 {% for nav in navItems %}
                 {% if nav.stub %}
-                <li class="nav-item">
+                <li class="nav-item"{% if nav.stub == '/catalogue.html' %} data-staff-only hidden{% endif %}>
                     <a class="nav-link{% if page.url == nav.stub %} active{% endif %}" href="{{ nav.stub | relative_url }}">{{ nav.display_name }}</a>
                 </li>
                 {%- else -%}
@@ -41,3 +41,4 @@
 </nav>
 <div class="filmstrip" aria-hidden="true"></div>
 <script src="{{ '/assets/js/request-list.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/staff-session.js' | relative_url }}" data-base="{{ '/' | relative_url }}"></script>

@@ -12,7 +12,7 @@
           {%- assign navItems = site.data.config-nav | where_exp: 'item', 'item.dropdown_parent == nil' -%}
           {% for nav in navItems %}
           {%- if nav.stub -%}
-          <li><a href="{{ nav.stub | relative_url }}">{{ nav.display_name }}</a></li>
+          <li{% if nav.stub == '/catalogue.html' %} data-staff-only hidden{% endif %}><a href="{{ nav.stub | relative_url }}">{{ nav.display_name }}</a></li>
           {%- else -%}
           {% assign kids = site.data.config-nav | where_exp: 'item', 'item.dropdown_parent == nav.display_name' %}
           {% for c in kids %}<li><a href="{{ c.stub | relative_url }}">{{ c.display_name }}</a></li>{% endfor %}
@@ -30,7 +30,8 @@
   <div class="footer-base">
     <div class="container d-flex flex-wrap justify-content-between gap-2 py-3">
       <span>Last updated {{ site.time | date: '%B %Y' }}</span>
-      <span>Built with <a href="https://collectionbuilder.github.io/">CollectionBuilder</a></span>
+      <span>Built with <a href="https://collectionbuilder.github.io/">CollectionBuilder</a>
+        · <a href="{{ '/sign-in.html' | relative_url }}" data-staff-out>Staff sign in</a><span data-staff-only hidden>Signed in as <span data-staff-name></span> · <a href="{{ '/sign-in.html?out=1' | relative_url }}">Sign out</a></span></span>
     </div>
   </div>
 </footer>

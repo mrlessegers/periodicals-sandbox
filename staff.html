@@ -1,0 +1,149 @@
+---
+title: Staff accounts
+permalink: /staff.html
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Staff accounts | {{ site.title }}</title>
+<style>
+  @font-face { font-family: "Playfair Display"; font-weight: 700; font-display: swap; src: url("{{ '/assets/fonts/playfair-display-latin-700-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-400-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-600-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-700-normal.woff2' | relative_url }}") format("woff2"); }
+  :root { --ink:#141210; --paper:#faf7f1; --paper2:#f1ebe0; --rule:#e2d9ca; --crimson:#8e1b1b; --amber:#d9a21b; --muted:#6d655c; --blue:#2c5d7c; --green:#2f6b3a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
+  header { background: var(--ink); color: #fff; padding: 14px max(18px, calc((100vw - 1100px) / 2)); display: flex; align-items: baseline; gap: 12px; }
+  header b { font-family: "Playfair Display", Georgia, serif; font-size: 22px; } header a.home { color: #fff; text-decoration: none; }
+  header span { color: var(--amber); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+  header .back { margin-left: auto; color: #cfc6b8; font-size: 13px; text-decoration: none; }
+  .filmstrip { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, #3a332c 10px 18px); }
+  .catbar { padding: 0 max(18px, calc((100vw - 1100px) / 2)); background: var(--paper2); border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+  .catbar a.tab { padding: 12px 14px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 13.5px; border-bottom: 3px solid transparent; }
+  .catbar a.tab:hover { color: var(--crimson); } .catbar a.tab.on { border-bottom-color: var(--crimson); color: var(--crimson); }
+  .catbar .key { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 6px 0; }
+  .catbar .key input { width: 190px; padding: 5px 8px; } .catbar .key .who { color: #2f6b4f; font-weight: 600; }
+  .count { background: var(--crimson); color: #fff; border-radius: 9px; font-size: 11px; padding: 1px 6px; margin-left: 3px; }
+  main { max-width: 1136px; margin: 0 auto; padding: 16px 18px 60px; }
+  input, select, textarea { font: inherit; padding: 6px 8px; border: 1px solid #d6ccbc; border-radius: 2px; background: #fff; }
+  textarea { width: 100%; min-height: 70px; resize: vertical; }
+  button { font: inherit; cursor: pointer; border-radius: 2px; }
+  .b2 { border: 1px solid #cfc4b2; background: #fff; padding: 6px 12px; font-weight: 600; font-size: 13px; }
+  .b2.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .b1 { background: var(--crimson); color: #fff; border: 0; padding: 8px 14px; font-weight: 700; }
+  .b1:disabled, .b2:disabled { opacity: .55; cursor: default; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--rule); }
+  th { background: var(--paper2); text-align: left; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; padding: 8px 10px; color: #4a443d; }
+  td { padding: 9px 10px; border-top: 1px solid var(--rule); vertical-align: top; }
+  td small { color: var(--muted); display: block; }
+  .f { margin-bottom: 12px; } .f label { display: block; font-weight: 700; margin-bottom: 3px; } .f select, .f input { width: 100%; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .msg { min-height: 1.2em; font-weight: 600; margin: 8px 0 0; } .msg.err { color: var(--crimson); } .msg.ok { color: #2f6b4f; }
+  .empty { color: var(--muted); padding: 24px 0; text-align: center; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 3px; }
+
+  h2 { font-family: "Playfair Display", Georgia, serif; font-size: 20px; margin: 26px 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 12px; max-width: 760px; }
+  .add { display: grid; grid-template-columns: 1.4fr 1fr 140px auto; gap: 8px; align-items: end; background: #fff; border: 1px solid var(--rule); padding: 12px; }
+  .add label { display: block; font-weight: 700; font-size: 12.5px; margin-bottom: 3px; } .add input, .add select { width: 100%; }
+  td select { padding: 4px 6px; } td .b2 { padding: 4px 10px; font-size: 12px; }
+  .you { color: var(--muted); font-size: 12px; }
+  @media (max-width: 800px) { .add { grid-template-columns: 1fr; } }
+</style>
+<script src="{{ '/assets/js/staff-session.js' | relative_url }}" data-base="{{ '/' | relative_url }}"></script>
+<script>UPFI_STAFF.require();</script>
+</head>
+<body>
+<header><b><a class="home" href="{{ '/' | relative_url }}">UPFI Film Periodical Index</a></b><span>Staff accounts</span><a class="back" href="{{ '/' | relative_url }}">← Back to the index</a></header>
+<div class="filmstrip"></div>
+<nav class="catbar">
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=magazine">New magazine</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=issue">New issue</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=article">New article</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=bulk">Add batch articles</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=cover">Issue covers</a>
+  <a class="tab" href="{{ '/catalogue.html' | relative_url }}?mode=edit">Edit a record</a>
+  <a class="tab" href="{{ '/requests.html' | relative_url }}" data-requests-only hidden>Access requests</a>
+  <a class="tab on" href="{{ '/staff.html' | relative_url }}">Staff</a>
+  <div class="key" id="keybox"></div>
+</nav>
+<main>
+  <div id="page"><p class="empty">Loading staff accounts…</p></div>
+</main>
+<script>
+(function () {
+  var API = '{{ site.cataloguer-api }}';
+  var DATA = null;
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function call(fn, payload) {
+    if (!API) return Promise.reject(new Error('This page is not connected to the Google Sheet yet: set cataloguer-api in _config.yml.'));
+    return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: fn, session: UPFI_STAFF.token(), payload: payload || {} }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (!j.ok) { if (j.signIn) UPFI_STAFF.expired(); throw new Error(j.error || 'The Sheet refused the request.'); } return j.result; });
+  }
+  var me = UPFI_STAFF.get();
+  if (!me) return;
+  $('keybox').innerHTML = 'Signed in: <span class="who">' + esc(me.name) + '</span>' + (me.role === 'admin' ? ' (admin)' : '') +
+    '<a class="b2" style="text-decoration:none;color:inherit" href="' + UPFI_STAFF.signOutUrl + '">Sign out</a>';
+
+  function msg(text, ok) { var m = $('msg'); m.className = 'msg ' + (ok ? 'ok' : 'err'); m.textContent = text || ''; }
+  function save(fn, payload, okText) {
+    msg('Saving…', true);
+    return call(fn, payload).then(function (r) { DATA = r; draw(); msg(okText, true); }).catch(function (e) { msg(e.message); });
+  }
+
+  function draw() {
+    var roleOpts = function (cur) { return DATA.roles.map(function (r) { return '<option' + (r === cur ? ' selected' : '') + '>' + r + '</option>'; }).join(''); };
+    $('page').innerHTML =
+      '<h2 style="margin-top:6px">Staff accounts</h2>' +
+      '<p class="lead">People on this list sign in with their Google account (UPFI or personal Gmail). <b>Indexers</b> use the cataloguing forms. ' +
+      '<b>Admins</b> can also open access requests and manage this list. The name is what goes into each record\'s indexing history. ' +
+      'Changes take effect on the person\'s next save; removing someone signs them out.</p>' +
+      (DATA.signInReady ? '' : '<p class="msg err">Google sign-in is not set up yet: in the Sheet, run UPFI Index &gt; Set up staff sign-in (Google)…</p>') +
+      '<table><thead><tr><th>Name</th><th>Google account</th><th>Role</th><th class="hide-sm">Added</th><th></th></tr></thead><tbody>' +
+      (DATA.staff.length ? DATA.staff.map(function (s, i) {
+        return '<tr><td>' + esc(s.name) + (s.email === me.email ? ' <span class="you">(you)</span>' : '') + '</td><td>' + esc(s.email) + '</td>' +
+          '<td><select data-i="' + i + '" class="role">' + roleOpts(s.role) + '</select></td><td class="hide-sm">' + esc(s.added) + '</td>' +
+          '<td><button type="button" class="b2 rm" data-i="' + i + '">Remove</button></td></tr>';
+      }).join('') : '<tr><td colspan="5" class="empty">No staff accounts yet.</td></tr>') +
+      '</tbody></table>' +
+      '<h2>Add a person</h2>' +
+      '<div class="add"><div><label for="nEmail">Google account email</label><input type="email" id="nEmail" placeholder="name@up.edu.ph"></div>' +
+      '<div><label for="nName">Name in indexing history</label><input type="text" id="nName" placeholder="e.g. A. Mendizabal"></div>' +
+      '<div><label for="nRole">Role</label><select id="nRole">' + roleOpts('indexer') + '</select></div>' +
+      '<div><button type="button" class="b1" id="nAdd">Add</button></div></div>' +
+      '<p class="msg" id="msg"></p>' +
+      '<h2>Older cataloguer keys</h2>' +
+      '<p class="lead">' + (DATA.keys.length ? DATA.keys.length + ' key' + (DATA.keys.length === 1 ? '' : 's') + ' made in the Sheet: ' + DATA.keys.map(function (k) { return esc(k.name); }).join(', ') + '. ' : 'No keys have been made. ') +
+      'Keys sign people in as indexers. Once everyone has a staff account, turn keys off.</p>' +
+      '<label><input type="checkbox" id="keysOn"' + (DATA.keysAllowed ? ' checked' : '') + '> Accept cataloguer keys on the website</label>';
+
+    $('page').querySelectorAll('select.role').forEach(function (el) {
+      el.onchange = function () { var s = DATA.staff[+el.dataset.i]; save('saveStaff', { email: s.email, name: s.name, role: el.value }, s.name + ' is now ' + (el.value === 'admin' ? 'an admin.' : 'an indexer.')); };
+    });
+    $('page').querySelectorAll('button.rm').forEach(function (b) {
+      b.onclick = function () {
+        var s = DATA.staff[+b.dataset.i];
+        if (b.dataset.sure) save('removeStaff', { email: s.email }, 'Removed ' + s.name + '.');
+        else { b.dataset.sure = '1'; b.textContent = 'Click again to remove'; }
+      };
+    });
+    $('nAdd').onclick = function () {
+      save('saveStaff', { email: $('nEmail').value, name: $('nName').value, role: $('nRole').value }, 'Added. They can sign in now.');
+    };
+    $('keysOn').onchange = function () { save('setKeysAllowed', { allowed: $('keysOn').checked }, $('keysOn').checked ? 'Cataloguer keys are accepted.' : 'Cataloguer keys are turned off.'); };
+  }
+
+  call('listStaff').then(function (r) { DATA = r; draw(); })
+    .catch(function (e) { $('page').innerHTML = '<p class="empty msg err">' + esc(e.message) + '</p>'; });
+})();
+</script>
+</body>
+</html>

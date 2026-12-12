@@ -1,0 +1,140 @@
+---
+title: Staff sign in
+permalink: /sign-in.html
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Staff sign in | {{ site.title }}</title>
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+<style>
+  @font-face { font-family: "Playfair Display"; font-weight: 700; font-display: swap; src: url("{{ '/assets/fonts/playfair-display-latin-700-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-400-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-600-normal.woff2' | relative_url }}") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("{{ '/assets/fonts/inter-latin-700-normal.woff2' | relative_url }}") format("woff2"); }
+  :root { --ink:#141210; --paper:#faf7f1; --paper2:#f1ebe0; --rule:#e2d9ca; --crimson:#8e1b1b; --amber:#d9a21b; --muted:#6d655c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
+  header { background: var(--ink); color: #fff; padding: 14px max(18px, calc((100vw - 1100px) / 2)); display: flex; align-items: baseline; gap: 12px; }
+  header b { font-family: "Playfair Display", Georgia, serif; font-size: 22px; } header a.home { color: #fff; text-decoration: none; }
+  header span { color: var(--amber); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+  header .back { margin-left: auto; color: #cfc6b8; font-size: 13px; text-decoration: none; }
+  .filmstrip { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, #3a332c 10px 18px); }
+  main { max-width: 460px; margin: 48px auto 80px; padding: 0 18px; }
+  .card { background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--crimson); padding: 26px 28px 24px; }
+  h1 { font-family: "Playfair Display", Georgia, serif; font-size: 26px; margin: 0 0 6px; }
+  p { margin: 0 0 14px; } .muted { color: var(--muted); font-size: 13px; }
+  #gbtn { min-height: 44px; margin: 18px 0 8px; }
+  .msg { min-height: 1.2em; font-weight: 600; margin: 10px 0 0; } .msg.err { color: var(--crimson); } .msg.ok { color: #2f6b4f; }
+  .b1 { display: inline-block; background: var(--crimson); color: #fff; border: 0; padding: 9px 16px; font: inherit; font-weight: 700; border-radius: 2px; text-decoration: none; cursor: pointer; }
+  .b2 { display: inline-block; border: 1px solid #cfc4b2; background: #fff; color: var(--ink); padding: 8px 14px; font: inherit; font-weight: 600; font-size: 13px; border-radius: 2px; text-decoration: none; cursor: pointer; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  details { margin-top: 22px; border-top: 1px solid var(--rule); padding-top: 12px; font-size: 13px; }
+  summary { cursor: pointer; color: var(--muted); }
+  details input { font: inherit; padding: 7px 9px; border: 1px solid #d6ccbc; border-radius: 2px; flex: 1; min-width: 180px; }
+  .role { display: inline-block; background: var(--paper2); border-radius: 10px; padding: 1px 9px; font-size: 12px; font-weight: 700; margin-left: 4px; }
+</style>
+</head>
+<body>
+<header><b><a class="home" href="{{ '/' | relative_url }}">UPFI Film Periodical Index</a></b><span>Staff</span><a class="back" href="{{ '/' | relative_url }}">← Back to the index</a></header>
+<div class="filmstrip"></div>
+<main><div class="card" id="card"><h1>Staff sign in</h1><p class="muted">Loading…</p></div></main>
+<script src="{{ '/assets/js/staff-session.js' | relative_url }}" data-base="{{ '/' | relative_url }}"></script>
+<script>
+(function () {
+  var API = '{{ site.cataloguer-api }}';
+  var HOME = '{{ "/" | relative_url }}';
+  var CATALOGUE = '{{ "/catalogue.html" | relative_url }}';
+  var q = new URLSearchParams(location.search);
+  /* Only go back to a page on this site after signing in. */
+  var NEXT = q.get('next') || '';
+  if (!/^\/(?!\/)/.test(NEXT) || /^\/sign-in\.html/.test(NEXT.replace(HOME, '/'))) NEXT = CATALOGUE;
+  var card = document.getElementById('card');
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function call(fn, extra) {
+    if (!API) return Promise.reject(new Error('This site is not connected to the Google Sheet yet: set cataloguer-api in _config.yml.'));
+    var body = Object.assign({ fn: fn }, extra || {});
+    return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (!j.ok) throw new Error(j.error || 'The Sheet refused the request.'); return j.result; });
+  }
+  function msg(text, ok) { var m = document.getElementById('msg'); if (m) { m.className = 'msg ' + (ok ? 'ok' : 'err'); m.textContent = text || ''; } }
+  function done(me) {
+    UPFI_STAFF.set(me);
+    location.replace(NEXT);
+  }
+
+  function signedIn(s) {
+    card.innerHTML = '<h1>Signed in</h1><p>You are signed in as <b>' + esc(s.name) + '</b><span class="role">' + esc(s.role) + '</span>' +
+      (s.email ? '<br><span class="muted">' + esc(s.email) + '</span>' : '') + '</p>' +
+      '<div class="row"><a class="b1" href="' + esc(NEXT) + '">Continue to the Catalogue</a><a class="b2" href="?out=1">Sign out</a></div>';
+  }
+
+  function signedOut() {
+    var s = UPFI_STAFF.get();
+    UPFI_STAFF.clear();
+    card.innerHTML = '<h1>Signed out</h1><p>You are signed out of the Catalogue on this browser.</p><div class="row"><a class="b1" href="?">Sign in again</a><a class="b2" href="' + HOME + '">Back to the index</a></div>';
+    if (s) call('signOut', { session: s.session }).catch(function () {});
+  }
+
+  function form(cfg) {
+    card.innerHTML = '<h1>Staff sign in</h1>' +
+      '<p class="muted">The Catalogue is for UPFI indexers and staff. Sign in with the Google account an admin added to the staff list.</p>' +
+      '<div id="gbtn"></div><p class="msg" id="msg"></p>' +
+      (cfg.keys ? '<details id="keyBox"><summary>Use a cataloguer key instead</summary><p class="muted" style="margin-top:8px">Older keys still work until an admin turns them off.</p>' +
+        '<div class="row"><input type="password" id="kIn" placeholder="Paste your key" autocomplete="off"><button type="button" class="b2" id="kUse">Sign in</button></div></details>' : '');
+    if (cfg.keys) {
+      var use = function () {
+        var v = document.getElementById('kIn').value.trim(); if (!v) return;
+        msg('Checking…', true);
+        call('signIn', { payload: { key: v } }).then(done).catch(function (e) { msg(e.message); });
+      };
+      document.getElementById('kUse').onclick = use;
+      document.getElementById('kIn').onkeydown = function (e) { if (e.key === 'Enter') use(); };
+    }
+    if (!cfg.clientId) {
+      document.getElementById('gbtn').innerHTML = '<p class="muted"><b>Google sign-in is not set up yet.</b> An admin can turn it on in the Sheet: UPFI Index &gt; Set up staff sign-in (Google)…</p>';
+      if (cfg.keys) document.getElementById('keyBox').open = true;
+      return;
+    }
+    var s = document.createElement('script');
+    s.src = 'https://accounts.google.com/gsi/client'; s.async = true;
+    s.onerror = function () { msg('Could not load Google sign-in. Check your connection, or turn off any blocker for accounts.google.com.'); };
+    s.onload = function () {
+      google.accounts.id.initialize({
+        client_id: cfg.clientId,
+        callback: function (resp) {
+          msg('Checking your account…', true);
+          call('signIn', { payload: { credential: resp.credential } }).then(done).catch(function (e) { msg(e.message); });
+        },
+        ux_mode: 'popup',
+        context: 'signin'
+      });
+      google.accounts.id.renderButton(document.getElementById('gbtn'), { theme: 'outline', size: 'large', text: 'signin_with', shape: 'rectangular', width: 300 });
+    };
+    document.head.appendChild(s);
+  }
+
+  if (q.get('out')) { signedOut(); return; }
+  var s = UPFI_STAFF.get();
+  if (s) { signedIn(s); return; }
+  /* A browser that still holds an older pasted key signs in with it once, without asking. */
+  var oldKey = localStorage.getItem('upfiCataloguerKey');
+  call('getSignInConfig').then(function (cfg) {
+    form(cfg);
+    if (oldKey && cfg.keys) {
+      msg('Signing you in with your saved cataloguer key…', true);
+      call('signIn', { payload: { key: oldKey } }).then(done).catch(function (e) { localStorage.removeItem('upfiCataloguerKey'); msg(e.message); });
+    }
+  }).catch(function (e) {
+    card.innerHTML = '<h1>Staff sign in</h1><p class="msg err">' + esc(e.message) + '</p>';
+  });
+})();
+</script>
+</body>
+</html>

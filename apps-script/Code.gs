@@ -7,7 +7,8 @@
  *   New article…   adds a row to Articles, under a chosen issue, with searchable heading pickers
  *   Import FIAF authority lists  merges the FIAF subject and corporate-name lists into the authority tabs
  *   Import draft articles / Add ticked drafts  article lists found in Crossref, BOMB's site and Internet Archive scans, checked in a Draft articles tab
- *   Add a cataloguer key… / Cataloguer keys…  give indexers access to the forms on the website
+ *   Set up staff sign-in… / Staff accounts…  Google sign-in for the website's Catalogue page, with admin and indexer roles
+ *   Add a cataloguer key… / Cataloguer keys…  older pasted keys, still accepted until an admin turns them off
  *   Set up checking…  adds the Checked by / Date checked columns to Articles, with a dropdown of indexers
  *   Set up access requests / Access request staff…  reading-room requests from the website (private sheet + emails)
  *   My name for Sheet edits…  the name written in the indexing history when you type in the Sheet itself
@@ -18,7 +19,8 @@
  * fills Date checked and adds "(Checked; name)"; any other change adds "(Edited in the Sheet; name)".
  *
  * Deployed as a web app, the same functions also serve the Catalogue page on the website
- * (doGet/doPost below). Saving from the website needs a cataloguer key.
+ * (doGet/doPost below). Saving from the website needs a staff sign-in (Google account on the staff list)
+ * or, until an admin turns them off, a cataloguer key.
  *
  * Everything runs inside the spreadsheet (no server). Install: see apps-script/README.md.
  */
@@ -32,7 +34,7 @@ var AUTHORITY_TABS = ['persons', 'corporate', 'films', 'tv', 'subjects'];
 var FIAF_BASE = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/data/fiaf/';
 var OBJECT_PREFIX = 'upfiperiod_';
 var ISSUE_PREFIX = 'UPFI-TCC-PER-';
-/* Names offered in the Checked by and Indexer fields. Names on cataloguer keys are added to this list.
+/* Names offered in the Checked by and Indexer fields. Names of staff accounts and cataloguer keys are added to this list.
  * Keep in step with data/indexers.csv in the repo (validate.py warns about names not on it). */
 var INDEXERS = ['A. Mendizabal', 'A. Aquino', 'K.C. Rodrin'];
 var CHECK_COLS = ['checked_by', 'date_checked'];
@@ -57,8 +59,10 @@ function onOpen() {
     .addItem('Import draft articles (Crossref, web)', 'importDraftArticles')
     .addItem('Add ticked drafts to Articles…', 'addTickedDrafts')
     .addSeparator()
+    .addItem('Set up staff sign-in (Google)…', 'setupStaffSignIn')
+    .addItem('Staff accounts (add, change, remove)…', 'manageStaffAccounts')
     .addItem('Add a cataloguer key…', 'addCataloguerKey')
-    .addItem('Cataloguer keys (list or revoke)…', 'manageCataloguerKeys')
+    .addItem('Cataloguer keys (list, revoke, turn off)…', 'manageCataloguerKeys')
     .addSeparator()
     .addItem('Set up checking (columns, dropdown, past checks)', 'setupChecking')
     .addItem('My name for Sheet edits…', 'setMyIndexerName')
@@ -494,18 +498,27 @@ function api_(p) {
       out = getRecord(p.payload || {});
     } else if (p.fn === 'getIssueArticles') {
       out = getIssueArticles(p.payload || {});
+    } else if (p.fn === 'getSignInConfig') {
+      out = getSignInConfig_();
+    } else if (p.fn === 'signIn') {
+      out = signIn_(p.payload || {});
+    } else if (p.fn === 'signOut') {
+      out = signOut_(p.session);
     } else if (p.fn === 'lookupLoc' || p.fn === 'lookupFilms' || p.fn === 'lookupLcsh') {
-      checkKey_(p.key);
+      auth_(p);
       out = ({ lookupLoc: lookupLoc, lookupFilms: lookupFilms, lookupLcsh: lookupLcsh })[p.fn](p.payload || {});
     } else if (p.fn === 'submitAccessRequest') {
       out = submitAccessRequest(p.payload || {});
     } else if (p.fn === 'listAccessRequests' || p.fn === 'updateAccessRequest') {
-      var staff = checkRequestStaff_(checkKey_(p.key));
+      var staff = checkRequestStaff_(auth_(p));
       out = (p.fn === 'listAccessRequests' ? listAccessRequests : updateAccessRequest)(p.payload || {}, staff);
     } else if (p.fn === 'whoami') {
-      out = { name: checkKey_(p.key) };
+      out = auth_(p);
+    } else if (p.fn === 'listStaff' || p.fn === 'saveStaff' || p.fn === 'removeStaff' || p.fn === 'setKeysAllowed') {
+      var admin = checkAdmin_(auth_(p));
+      out = ({ listStaff: listStaff_, saveStaff: saveStaff_, removeStaff: removeStaff_, setKeysAllowed: setKeysAllowed_ })[p.fn](p.payload || {}, admin);
     } else if (saves[p.fn]) {
-      var who = checkKey_(p.key);
+      var who = auth_(p).name;
       var payload = p.payload || {};
       if (!String(payload.indexer || '').trim()) payload.indexer = who;
       out = saves[p.fn](payload);
@@ -515,6 +528,7 @@ function api_(p) {
     out = { ok: true, result: out };
   } catch (err) {
     out = { ok: false, error: err && err.message ? err.message : String(err) };
+    if (err && err.signIn) out.signIn = true; // the website sends the person back to the sign-in page
   }
   return ContentService.createTextOutput(JSON.stringify(out)).setMimeType(ContentService.MimeType.JSON);
 }
@@ -537,6 +551,205 @@ function checkKey_(key) {
   if (!entry) throw new Error('That cataloguer key is not valid. Ask the index administrator for a new one.');
   return entry.name;
 }
+function keysOff_() { return PropertiesService.getScriptProperties().getProperty('keysOff') === '1'; }
+
+/* ---------------- staff sign-in (Google accounts, admin and indexer roles) ----------------
+ * The website shows Google's "Sign in with Google" button. Google gives the browser a signed ID token,
+ * which this script checks with Google (tokeninfo) before trusting the email in it. If that email is on
+ * the staff list, the script makes its own session token, valid for SESSION_DAYS, and the website sends it
+ * with every call. Only a hash of each session token is stored (script properties, "sess_<hash>").
+ * The staff list (email, name, role) is kept in the script's properties, not in the Sheet, because the
+ * Sheet is shared for viewing. Removing someone, or changing their role, takes effect on their next call.
+ *   admin    everything an indexer can do, plus access requests and managing staff accounts
+ *   indexer  the cataloguing forms (new and edited records, covers, batch articles, lookups)
+ */
+var SESSION_DAYS = 14;
+var STAFF_ROLES = ['admin', 'indexer'];
+
+function staffStore_() { return JSON.parse(PropertiesService.getScriptProperties().getProperty('staff') || '{}'); }
+function saveStaffStore_(store) { PropertiesService.getScriptProperties().setProperty('staff', JSON.stringify(store)); }
+function normEmail_(e) { return String(e || '').trim().toLowerCase(); }
+function signInError_(msg) { var e = new Error(msg); e.signIn = true; return e; }
+
+function getSignInConfig_() {
+  return { clientId: PropertiesService.getScriptProperties().getProperty('googleClientId') || '', keys: !keysOff_() };
+}
+
+function verifyGoogleToken_(idToken) {
+  var clientId = PropertiesService.getScriptProperties().getProperty('googleClientId');
+  if (!clientId) throw new Error('Google sign-in is not set up yet. In the Sheet: UPFI Index > Set up staff sign-in (Google)…');
+  var res = UrlFetchApp.fetch('https://oauth2.googleapis.com/tokeninfo?id_token=' + encodeURIComponent(String(idToken || '')), { muteHttpExceptions: true });
+  var t = {};
+  try { t = JSON.parse(res.getContentText()); } catch (e) { t = {}; }
+  if (res.getResponseCode() !== 200 || !t.email) throw new Error('Google could not confirm this sign-in. Please try again.');
+  if (t.aud !== clientId) throw new Error('This sign-in was made for a different website. Please try again from the Catalogue page.');
+  if (t.iss !== 'accounts.google.com' && t.iss !== 'https://accounts.google.com') throw new Error('This sign-in did not come from Google.');
+  if (String(t.email_verified) !== 'true') throw new Error('Google has not verified the email address on this account.');
+  if (Number(t.exp) * 1000 < Date.now()) throw new Error('This sign-in has expired. Please sign in again.');
+  return normEmail_(t.email);
+}
+
+/* who = { kind: 'google', id: email } or { kind: 'key', id: hash of the key }. Throws if no longer allowed. */
+function sessionUser_(who) {
+  if (who.kind === 'google') {
+    var s = staffStore_()[who.id];
+    if (!s) throw signInError_(who.id + ' is not on the staff list any more. Ask an admin to add you.');
+    return { name: s.name, role: s.role, email: who.id, kind: 'google', requests: canOpenRequests_(s.name, s.role, 'google') };
+  }
+  if (keysOff_()) throw signInError_('Cataloguer keys are no longer accepted. Sign in with your Google account.');
+  var k = keyStore_()[who.id];
+  if (!k) throw signInError_('That cataloguer key has been revoked. Sign in with your Google account, or ask an admin for help.');
+  return { name: k.name, role: 'indexer', email: '', kind: 'key', requests: canOpenRequests_(k.name, 'indexer', 'key') };
+}
+
+function signIn_(p) {
+  var who;
+  if (p.credential) {
+    var email = verifyGoogleToken_(p.credential);
+    if (!staffStore_()[email]) throw new Error(email + ' is not on the staff list. Ask an admin to add this address under Staff accounts.');
+    who = { kind: 'google', id: email };
+  } else if (p.key) {
+    if (keysOff_()) throw new Error('Cataloguer keys are no longer accepted. Sign in with your Google account.');
+    checkKey_(p.key);
+    who = { kind: 'key', id: hash_(String(p.key).trim()) };
+  } else {
+    throw new Error('Sign in with your Google account to continue.');
+  }
+  var me = sessionUser_(who);
+  var token = Utilities.getUuid().replace(/-/g, '') + Utilities.getUuid().replace(/-/g, '');
+  var exp = Date.now() + SESSION_DAYS * 864e5;
+  pruneSessions_();
+  PropertiesService.getScriptProperties().setProperty('sess_' + hash_(token), JSON.stringify({ kind: who.kind, id: who.id, exp: exp }));
+  me.session = token;
+  me.expires = exp;
+  return me;
+}
+
+function signOut_(token) {
+  if (token) PropertiesService.getScriptProperties().deleteProperty('sess_' + hash_(String(token)));
+  return { signedOut: true };
+}
+
+function pruneSessions_() {
+  var props = PropertiesService.getScriptProperties(), all = props.getProperties(), now = Date.now();
+  Object.keys(all).forEach(function (k) {
+    if (k.indexOf('sess_') !== 0) return;
+    var s = {};
+    try { s = JSON.parse(all[k]); } catch (e) { s = {}; }
+    if (!(s.exp > now)) props.deleteProperty(k);
+  });
+}
+
+/* The signed-in person for a website call: { name, role, email, kind, requests }.
+ * Accepts a session token (p.session) or, for pages opened before the switch, a cataloguer key (p.key). */
+function auth_(p) {
+  if (p.session) {
+    var props = PropertiesService.getScriptProperties(), k = 'sess_' + hash_(String(p.session));
+    var raw = props.getProperty(k), s = raw ? JSON.parse(raw) : null;
+    if (!s || !(s.exp > Date.now())) { if (s) props.deleteProperty(k); throw signInError_('Your sign-in has expired. Please sign in again.'); }
+    try { return sessionUser_(s); } catch (e) { props.deleteProperty(k); throw e; }
+  }
+  if (p.key) {
+    if (keysOff_()) throw signInError_('Cataloguer keys are no longer accepted. Sign in with your Google account.');
+    var name = checkKey_(p.key);
+    return { name: name, role: 'indexer', email: '', kind: 'key', requests: canOpenRequests_(name, 'indexer', 'key') };
+  }
+  throw signInError_('Sign in to save records.');
+}
+
+function checkAdmin_(me) {
+  if (me.role !== 'admin') throw new Error('Only admins can manage staff accounts.');
+  return me;
+}
+
+function listStaff_() {
+  var store = staffStore_();
+  var staff = Object.keys(store).sort().map(function (e) { return { email: e, name: store[e].name, role: store[e].role, added: store[e].added || '' }; });
+  var keys = keyStore_();
+  return { staff: staff, roles: STAFF_ROLES, keys: Object.keys(keys).map(function (h) { return { name: keys[h].name, created: keys[h].created }; }), keysAllowed: !keysOff_(), signInReady: !!getSignInConfig_().clientId };
+}
+
+function saveStaff_(p, me) {
+  var email = normEmail_(p.email), name = String(p.name || '').trim(), role = String(p.role || '').trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error('Enter the Google account\'s email address.');
+  if (!name) throw new Error('Enter the name as it should appear in the indexing history (e.g. A. Mendizabal).');
+  if (STAFF_ROLES.indexOf(role) < 0) throw new Error('Choose a role: admin or indexer.');
+  var store = staffStore_();
+  if (store[email] && store[email].role === 'admin' && role !== 'admin' && adminCount_(store) <= 1) throw new Error('This is the only admin account. Make someone else an admin first.');
+  store[email] = { name: name, role: role, added: (store[email] && store[email].added) || today_() };
+  saveStaffStore_(store);
+  return listStaff_();
+}
+
+function removeStaff_(p, me) {
+  var email = normEmail_(p.email), store = staffStore_();
+  if (!store[email]) throw new Error(email + ' is not on the staff list.');
+  if (store[email].role === 'admin' && adminCount_(store) <= 1) throw new Error('This is the only admin account. Make someone else an admin first.');
+  delete store[email];
+  saveStaffStore_(store);
+  return listStaff_();
+}
+
+function setKeysAllowed_(p) {
+  var props = PropertiesService.getScriptProperties();
+  if (p.allowed) props.deleteProperty('keysOff'); else props.setProperty('keysOff', '1');
+  return listStaff_();
+}
+
+function adminCount_(store) { return Object.keys(store).filter(function (e) { return store[e].role === 'admin'; }).length; }
+
+/* Sheet menu: the Google sign-in ID (from Google Cloud) and the first admin. */
+function setupStaffSignIn() {
+  var ui = SpreadsheetApp.getUi(), props = PropertiesService.getScriptProperties();
+  var cur = props.getProperty('googleClientId') || '';
+  var r = ui.prompt('Set up staff sign-in (Google)',
+    'Paste the OAuth Client ID from Google Cloud (it ends in .apps.googleusercontent.com). See apps-script/README.md, "Staff sign-in".' +
+    (cur ? '\n\nNow: ' + cur + '\nLeave blank to keep it.' : ''), ui.ButtonSet.OK_CANCEL);
+  if (r.getSelectedButton() !== ui.Button.OK) return;
+  var id = r.getResponseText().trim();
+  if (id) {
+    if (!/\.apps\.googleusercontent\.com$/.test(id)) { ui.alert('That does not look like a Client ID. It should end in .apps.googleusercontent.com.'); return; }
+    props.setProperty('googleClientId', id);
+  } else if (!cur) return;
+  if (!adminCount_(staffStore_())) {
+    ui.alert('Now add the first admin: you.');
+    if (!addStaffFromMenu_('admin')) return;
+  }
+  UrlFetchApp.fetch('https://oauth2.googleapis.com/tokeninfo', { muteHttpExceptions: true }); // asks for the "connect to an external service" permission now
+  ui.alert('Staff sign-in is set up',
+    'Staff now sign in on the website\'s Catalogue page with their Google account. Add more people under UPFI Index > Staff accounts…, ' +
+    'or from the Staff tab on the Catalogue page when you are signed in as an admin.\n\n' +
+    'If this is a new version of the script, publish it: Deploy > Manage deployments > Edit > Version: New version > Deploy.', ui.ButtonSet.OK);
+}
+
+function addStaffFromMenu_(role) {
+  var ui = SpreadsheetApp.getUi();
+  var a = ui.prompt('Staff account', 'Google account email (UPFI or personal Gmail):', ui.ButtonSet.OK_CANCEL);
+  if (a.getSelectedButton() !== ui.Button.OK || !a.getResponseText().trim()) return false;
+  var b = ui.prompt('Staff account', 'Name as it should appear in the indexing history (e.g. A. Mendizabal):', ui.ButtonSet.OK_CANCEL);
+  if (b.getSelectedButton() !== ui.Button.OK || !b.getResponseText().trim()) return false;
+  if (!role) {
+    var c = ui.prompt('Staff account', 'Role: type admin or indexer.', ui.ButtonSet.OK_CANCEL);
+    if (c.getSelectedButton() !== ui.Button.OK) return false;
+    role = c.getResponseText().trim().toLowerCase();
+  }
+  try { saveStaff_({ email: a.getResponseText(), name: b.getResponseText(), role: role }, null); }
+  catch (e) { ui.alert(e.message); return false; }
+  return true;
+}
+
+function manageStaffAccounts() {
+  var ui = SpreadsheetApp.getUi(), list = listStaff_().staff;
+  var text = list.length ? list.map(function (s, i) { return (i + 1) + '. ' + s.name + ', ' + s.email + ' (' + s.role + ')'; }).join('\n') : 'No staff accounts yet.';
+  var r = ui.prompt('Staff accounts', text + '\n\nType ADD to add or change an account (same email = change), or a number to remove that account. Leave blank to close.', ui.ButtonSet.OK_CANCEL);
+  if (r.getSelectedButton() !== ui.Button.OK) return;
+  var t = r.getResponseText().trim();
+  if (/^add$/i.test(t)) { if (addStaffFromMenu_()) ui.alert('Saved.'); return; }
+  var n = parseInt(t, 10);
+  if (!n || n < 1 || n > list.length) return;
+  try { removeStaff_({ email: list[n - 1].email }, null); ui.alert('Removed ' + list[n - 1].name + '.'); }
+  catch (e) { ui.alert(e.message); }
+}
 
 function addCataloguerKey() {
   var ui = SpreadsheetApp.getUi();
@@ -557,9 +770,14 @@ function manageCataloguerKeys() {
   var store = keyStore_(), hashes = Object.keys(store);
   if (!hashes.length) { ui.alert('No cataloguer keys yet. Use UPFI Index > Add a cataloguer key…'); return; }
   var list = hashes.map(function (h, i) { return (i + 1) + '. ' + store[h].name + ' (made ' + store[h].created + ')'; }).join('\n');
-  var r = ui.prompt('Cataloguer keys', list + '\n\nTo revoke a key, type its number. Leave blank to close.', ui.ButtonSet.OK_CANCEL);
+  var off = keysOff_();
+  var r = ui.prompt('Cataloguer keys', list + '\n\nKeys are ' + (off ? 'TURNED OFF: only Google sign-in works on the website.' : 'accepted on the website.') +
+    '\n\nTo revoke a key, type its number. Type ' + (off ? 'ON to accept keys again' : 'OFF to stop accepting all keys (staff then sign in with Google)') +
+    '. Leave blank to close.', ui.ButtonSet.OK_CANCEL);
   if (r.getSelectedButton() !== ui.Button.OK) return;
-  var n = parseInt(r.getResponseText(), 10);
+  var t = r.getResponseText().trim().toUpperCase();
+  if (t === 'OFF' || t === 'ON') { setKeysAllowed_({ allowed: t === 'ON' }); ui.alert(t === 'ON' ? 'Cataloguer keys are accepted again.' : 'Cataloguer keys are turned off. Staff sign in with Google.'); return; }
+  var n = parseInt(t, 10);
   if (!n || n < 1 || n > hashes.length) return;
   var who = store[hashes[n - 1]].name;
   delete store[hashes[n - 1]];
@@ -701,8 +919,9 @@ function changes_(row, upd) {
 function indexerNames_() {
   var names = INDEXERS.slice();
   try {
-    var store = keyStore_();
+    var store = keyStore_(), staff = staffStore_();
     Object.keys(store).forEach(function (h) { if (names.indexOf(store[h].name) < 0) names.push(store[h].name); });
+    Object.keys(staff).forEach(function (e) { if (names.indexOf(staff[e].name) < 0) names.push(staff[e].name); });
   } catch (e) { /* key store unreadable in a simple trigger: use the fixed list */ }
   return names;
 }
@@ -1100,19 +1319,25 @@ function manageRequestStaff() {
   var ui = SpreadsheetApp.getUi(), props = PropertiesService.getScriptProperties();
   var cur = JSON.parse(props.getProperty('requestStaff') || '[]');
   var r = ui.prompt('Access request staff',
-    'Names (as on their cataloguer keys) who may open Access requests on the website, separated by commas.\n' +
-    'Leave blank to let every cataloguer key open them.\n\nNow: ' + (cur.length ? cur.join(', ') : 'every cataloguer key'),
+    'Names (as on their staff accounts or cataloguer keys) who may open Access requests on the website, separated by commas. ' +
+    'Admins can always open them.\nLeave blank to let admins and every cataloguer key open them.\n\nNow: ' + (cur.length ? cur.join(', ') : 'admins and every cataloguer key'),
     ui.ButtonSet.OK_CANCEL);
   if (r.getSelectedButton() !== ui.Button.OK) return;
   var names = r.getResponseText().split(',').map(function (s) { return s.trim(); }).filter(String);
   props.setProperty('requestStaff', JSON.stringify(names));
-  ui.alert(names.length ? 'Only these keys can open access requests: ' + names.join(', ') : 'Every cataloguer key can open access requests.');
+  ui.alert(names.length ? 'Admins and these people can open access requests: ' + names.join(', ') : 'Admins and every cataloguer key can open access requests.');
 }
 
-function checkRequestStaff_(who) {
+/* Admins can always open access requests. Others need their name on the Access request staff list
+ * (for cataloguer keys, a blank list still lets every key in, as before). Returns the person's name. */
+function checkRequestStaff_(me) {
+  if (!me.requests) throw new Error('Your account cannot open access requests. Ask an admin to make you an admin, or to add your name under UPFI Index > Access request staff.');
+  return me.name;
+}
+function canOpenRequests_(name, role, kind) {
+  if (role === 'admin') return true;
   var staff = JSON.parse(PropertiesService.getScriptProperties().getProperty('requestStaff') || '[]');
-  if (staff.length && staff.indexOf(who) < 0) throw new Error('Your cataloguer key cannot open access requests. Ask the index administrator to add you under UPFI Index > Access request staff.');
-  return who;
+  return staff.indexOf(name) > -1 || (kind === 'key' && !staff.length);
 }
 
 function reqClean_(v, max) { return String(v == null ? '' : v).replace(/\s+$/g, '').replace(/^\s+/g, '').slice(0, max || 300); }

@@ -16,7 +16,7 @@ Records follow the indexing standards of the International Federation of Film Ar
 - **Search**: plain words or fielded queries such as `author:"Lumbera"`, `film:Himala`, `subject:censorship`, `year:1985`, with `OR` and `-` (NOT).
 - **Indexes**: A–Z lists of subjects, LC subjects, film personalities, organisations and film titles, with *see* and *see also* references.
 - **Request access**: readers add issues or articles to a request list and send it as one reading-room request. Staff manage requests on the Requests page.
-- **Catalogue**: forms for cataloguers to add or edit magazines, issues and articles, in batches if needed, and to upload covers. Saving needs a cataloguer key.
+- **Catalogue**: forms for cataloguers to add or edit magazines, issues and articles, in batches if needed, and to upload covers. Shown only to staff who sign in with their Google account (admins also manage staff accounts and access requests); see [apps-script/README.md](apps-script/README.md#staff-sign-in).
 
 ## How it works
 
