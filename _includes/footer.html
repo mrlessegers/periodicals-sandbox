@@ -29,7 +29,7 @@
   </div>
   <div class="footer-base">
     <div class="container d-flex flex-wrap justify-content-between gap-2 py-3">
-      <span>Last updated {{ site.time | date: '%B %Y' }}</span>
+      <span>Last updated {{ site.time | date: '%B %Y' }} · <a href="{{ '/about.html#privacy' | relative_url }}">Privacy</a></span>
       <span>Built with <a href="https://collectionbuilder.github.io/">CollectionBuilder</a>
         · <a href="{{ '/sign-in.html' | relative_url }}" data-staff-out>Staff sign in</a><span data-staff-only hidden>Signed in as <span data-staff-name></span> · <a href="{{ '/sign-in.html?out=1' | relative_url }}">Sign out</a></span></span>
     </div>

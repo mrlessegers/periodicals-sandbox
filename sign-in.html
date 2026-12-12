@@ -86,6 +86,7 @@ sitemap: false
     card.innerHTML = '<h1>Staff sign in</h1>' +
       '<p class="muted">The Catalogue is for UPFI indexers and staff. Sign in with the Google account an admin added to the staff list.</p>' +
       '<div id="gbtn"></div><p class="msg" id="msg"></p>' +
+      '<p class="muted">Only your name and email are used, to check the staff list. <a href="' + HOME + 'about.html#privacy">Privacy</a></p>' +
       (cfg.keys ? '<details id="keyBox"><summary>Use a cataloguer key instead</summary><p class="muted" style="margin-top:8px">Older keys still work until an admin turns them off.</p>' +
         '<div class="row"><input type="password" id="kIn" placeholder="Paste your key" autocomplete="off"><button type="button" class="b2" id="kUse">Sign in</button></div></details>' : '');
     if (cfg.keys) {
