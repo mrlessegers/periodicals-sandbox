@@ -15,7 +15,7 @@ page_range: "121–124"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00033%20Articles/CFQ.31.12.32.1(June2000).122.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00033%20Articles/CFQ.31.12.32.1%28June2000%29.122.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00033"

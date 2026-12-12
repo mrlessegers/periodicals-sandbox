@@ -15,7 +15,7 @@ page_range: "42–43, 59"
 abstract: "\"Tempted to buy the 'movie of the decade?' A second opinion for undecided Batfans.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.(Jan%201990).042.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.%28Jan%201990%29.042.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00005"

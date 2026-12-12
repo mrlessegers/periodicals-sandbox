@@ -15,7 +15,7 @@ page_range: "29–34"
 abstract: "\"'I have no secrets. Violence is a means of communication, a way of expressing myself. I am attacted to violence becuse it is a phenomenon of our times, a new form of protest and a refusal of all the established values. My films are primal screams which kindred souls can recognize and respond to.' So speaks Dario Argento, the foremost Italian director working in the horror genre today.\" (Jones, 1988)"
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).029.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.029.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

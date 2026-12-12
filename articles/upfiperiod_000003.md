@@ -15,7 +15,7 @@ page_range: "11–12"
 abstract: "\"While FIRST SHOT has been enthusiatically received by most fans of Hong Kong crime movies - even garnering four stars (****) in ASIAN TRASH CINEMA: THE BOOK the most interesting aspect of this gritty, effective film has been ignored: it's a remade of THE UNTOUCHABLES.\""
 language: "eng"
 headings: {"films": [{"title": "FIRST SHOT", "country": "Hong Kong", "year": "1993", "director": "David Lam", "heading": "FIRST SHOT (HK, David Lam, 1993)"}, {"title": "A BETTER TOMORROW", "country": "Hong Kong", "year": "1986", "director": "John Woo", "heading": "A BETTER TOMORROW (HK, John Woo, 1986)"}], "people": ["LAM, DAVID", "LUNG, TI", "DEPALMA, BRIAN"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "FAR EASTERN COUNTRIES"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0011-0012.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0011-0012.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

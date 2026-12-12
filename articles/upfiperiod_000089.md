@@ -15,7 +15,7 @@ page_range: "14"
 abstract: "\"Genre product has long been targeted by independents as the ticket to box office story, and with a new science fiction exntry titled <em>World Gone Wild</em>, Apollo Pictures hopes to duplicate the success of their summer teen hit <em>Can't Buy Me Love</em>.\" (Weathersbee, 1988)"
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).014.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.014.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

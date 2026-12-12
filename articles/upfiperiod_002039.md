@@ -15,7 +15,7 @@ page_range: "62"
 abstract: "A news article about Kirk Wong's Big Hit.  [Supplied by A. Mendizabal, 2025-08-19]"
 language: "eng"
 headings: {"films": [{"title": "CRIME STORY", "country": "Hong Kong", "year": "1993", "director": "Kirk Wong", "heading": "CRIME STORY (HK, Kirk Wong, 1993)"}, {"title": "HEALTH WARNING", "country": "Hong Kong", "year": "1983", "director": "Kirk Wong", "heading": "HEALTH WARNING (HK, Kirk Wong, 1983)"}, {"title": "GUNMEN", "country": "Hong Kong", "year": "1988", "director": "Kirk Wong", "heading": "GUNMEN (HK, Kirk Wong, 1988)"}, {"title": "BIG HIT", "country": "Hong Kong", "year": "1998", "director": "Kirk Wong", "heading": "BIG HIT (HK, Kirk Wong, 1998)"}], "people": ["WONG, KIRK", "RAMSEY, BEN", "WOO, JOHN", "CHANG, TERRENCE", "ZIDE, WARREN", "SNIPES, WESLEY", "GARCIA, ROGER"], "organisations": ["TRISTAR PICTURES"], "tv": [], "subjects": ["ASIAN COUNTRIES", "HONG KONG", "INTERNATIONAL COOPERATION", "COPRODUCTION", "TRANSNATIONAL CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0062.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0062.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00048"

@@ -15,7 +15,7 @@ page_range: "16–18"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["SCIENCE-FICTION FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/CFQ%2025.2%20WM/Cinefantastique%20Vol%2025%20No%202%20(April%201994)_Page_16.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/CFQ%2025.2%20WM/Cinefantastique%20Vol%2025%20No%202%20%28April%201994%29_Page_16.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00017"

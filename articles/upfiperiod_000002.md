@@ -15,7 +15,7 @@ page_range: "3"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0003.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0003.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

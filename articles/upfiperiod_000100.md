@@ -15,7 +15,7 @@ page_range: "21, 124"
 abstract: "\"Effects-laden, off-the-wall supernatural comedy could make a name for director Tim Burton.\" (Clarke, 1988)"
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).021.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.021.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

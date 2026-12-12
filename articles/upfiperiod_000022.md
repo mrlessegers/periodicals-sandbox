@@ -15,7 +15,7 @@ page_range: "1"
 abstract: "\"It's a kind of ironic after four motion pictures, all the hoopla, and all the heightened expectations, to see the STAR TREK features wind up being nothing more than episodes of the old TV series, lavishly overproduced. STAR TREK IV: THE VOYAGE HOME got treated will all the reverence of the \"second coming\" just for reviving the situation comedy routines and dramaturgy that fueled the weekly series. But the STAR TREK films really haven't gotten any better - audiences are just expecting less.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.001.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.001.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00002"

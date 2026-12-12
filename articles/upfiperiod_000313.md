@@ -15,7 +15,7 @@ page_range: "48–49"
 abstract: "\"MOONTRAP was filmed over a three-month period in 1988 on a budget of $3.6 million, using two warehouses set up in Troy, Michigan and the talents of some 200 film professionals, mostly from the Detroit area.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.(Mar%201990).048.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.%28Mar%201990%29.048.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00006"

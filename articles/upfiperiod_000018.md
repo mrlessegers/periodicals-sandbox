@@ -15,7 +15,7 @@ page_range: "37"
 abstract: "\"Not since Ed Wood Jr. donned Angora in order to make the world a better, more accepting place for guys in drag has there been a cinema master who has been as willing to beng genders for the tiltilation and entertainment of his audience that Tsui Hark, the King of Hong Kong cinema.\""
 language: "eng"
 headings: {"films": [{"title": "A CHINESE GHOST STORY", "country": "Hong Kong", "year": "1987", "director": "prod. Tsui Hark", "heading": "A CHINESE GHOST STORY (HK, prod. Tsui Hark, 1987)"}, {"title": "A CHINESE GHOST STORY III", "country": "Hong Kong", "year": "1991", "director": "prod. Tsui Hark", "heading": "A CHINESE GHOST STORY III (HK, prod. Tsui Hark, 1991)"}, {"title": "PEKING OPERA BLUES", "country": "Hong Kong", "year": "1986", "director": "Tsui Hark", "heading": "PEKING OPERA BLUES (HK, Tsui Hark, 1986)"}, {"title": "SWORDSMAN II", "country": "Hong Kong", "year": "1992", "director": "prod. Tsui Hark", "heading": "SWORDSMAN II (HK, prod. Tsui Hark, 1992)"}], "people": ["HARK, TSUI", "LIN, BRIGETTE", "LI, JET"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "ASIANS IN FILMS", "SEXUALITY AND THE CINEMA", "TRANSVESTISM IN FILMS", "TRANSGENDERISM IN FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0037.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0037.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

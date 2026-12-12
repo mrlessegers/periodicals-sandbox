@@ -15,7 +15,7 @@ page_range: "1"
 abstract: ""
 language: "eng"
 headings: {"films": [{"title": "LEAF ON A PILLOW", "country": "Indonesia", "year": "1998", "director": "Garin Nugroho", "heading": "LEAF ON A PILLOW (IO, Garin Nugroho, 1998)"}, {"title": "WHISPERING SANDS", "country": "Indonesia", "year": "2001", "director": "Nan Triveni Achnas", "heading": "WHISPERING SANDS (IO, Nan Triveni Achnas, 2001)"}], "people": ["NUGROHO, GARIN", "ACHNAS, NAN TRIVENI", "RAHARDJO, SLAMET", "HAKIM, CHRISTINE", "DHIEN, TJOET NHA (G Generic)", "YOMOTA, INUHIKO (W Writer)", "ZHUANGZHUANG, TIAN", "DJAROT, EROS"], "organisations": ["NETWORK FOR THE PROMOTION OF ASIAN CINEMA"], "tv": [], "subjects": ["SOUTH EAST ASIAN COUNTRIES", "SOCIALIST REPUBLIC OF VIETNAM"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0002.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0002.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

@@ -15,7 +15,7 @@ page_range: "15–16"
 abstract: "An interview with Wong Kar-wai by Richard James Havis. It mainly talks about the setting of the film in Buenos Aires, the literary inspiration being Manuel Puig's Buenos Aires Affair, the length of the film being \"350,000 feet of negative and the film is 90 minutes.\" [Supplied by A. Mendizabal, 2025-08-18]"
 language: "eng"
 headings: {"films": [{"title": "HAPPY TOGETHER", "country": "Hong Kong", "year": "1997", "director": "Wong Kar Wai", "heading": "HAPPY TOGETHER (HK, Wong Kar Wai, 1997)"}, {"title": "PARIS, TEXAS", "country": "German Federal Republic", "year": "1984", "director": "Wim Wenders", "heading": "PARIS, TEXAS (GW, Wim Wenders, 1984)"}, {"title": "DAYS OF BEING WILD", "country": "Hong Kong", "year": "1990", "director": "Wong Kar Wai", "heading": "DAYS OF BEING WILD (HK, Wong Kar Wai, 1990)"}, {"title": "FINAL VICTORY", "country": "Hong Kong", "year": "1987", "director": "Patrick Tam", "heading": "FINAL VICTORY (HK, Patrick Tam, 1987)"}], "people": ["WONG, KAR-WAI", "WENDERS, WIM", "TAM, PATRICK", "ANTONIONI, MICHELANGELO", "PUIG, MANUEL (W Writer)"], "organisations": [], "tv": [], "subjects": ["ASIAN COUNTRIES", "TRANSNATIONAL CHINESE CINEMA", "LATIN AMERICAN COUNTRIES IN FILMS", "LOCATION SHOOTING", "PLACE IN FILMS", "ANALOGUE CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0015-0016.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0015-0016.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00048"

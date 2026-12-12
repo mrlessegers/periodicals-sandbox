@@ -15,7 +15,7 @@ page_range: "29–30"
 abstract: "This is a film review by Bulent Peker of the 2003 Turkish film Encounter by Omer Kavur."
 language: "eng"
 headings: {"films": [{"title": "ENCOUNTER", "country": "Turkey", "year": "2003", "director": "Omer Kavur", "heading": "ENCOUNTER (TU, Omer Kavur, 2003)"}, {"title": "HOUSE OF ANGELS", "country": "Turkey", "year": "2000", "director": "Omer Kavur", "heading": "HOUSE OF ANGELS (TU, Omer Kavur, 2000)"}], "people": ["KAVUR, OMER", "KOCAK, MACIT", "UTKU, ALI", "KOCAK, MEVLU", "POLAT, UGUR", "MANSUR, LALE", "TEKINDOR, CETIN", "HACTOGLU, ISMAIL", "ARMAN, AYTAC", "YPEKKAYA, ANI", "MADENCI, BERRIN"], "organisations": ["ALFA FILM", "OBJEKTIVE FILM STUDIO"], "tv": [], "subjects": ["CRIME IN FILMS", "DELINQUENTS IN FILMS", "POLICE IN FILMS", "TURKEY", "NIHILISM IN FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0029-0030.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0029-0030.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

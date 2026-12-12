@@ -15,7 +15,7 @@ page_range: "25–27"
 abstract: "This is a film review by Nazir Keshwani of the 2003 Singaporean film 15 by Royston Tan."
 language: "eng"
 headings: {"films": [{"title": "15", "country": "Singapore", "year": "2003", "director": "Royston Tan", "heading": "15 (SI, Royston Tan, 2003)"}, {"title": "MEE POK MAN", "country": "Singapore", "year": "1995", "director": "Eric Khoo", "heading": "MEE POK MAN (SI, Eric Khoo, 1995)"}, {"title": "12 STOREYS", "country": "Singapore", "year": "1997", "director": "Eric Khoo", "heading": "12 STOREYS (SI, Eric Khoo, 1997)"}], "people": ["TAN, ROYSTON", "KHOO, ERIC", "LEONG, LIM CHING", "STEVENS, JEFF", "FERNANDEZ, NIGEL", "LIM, DARLENE", "ISMON, AZHAR", "TAN, SHAUN", "CHEN, MELVIN", "SOH, VYNN", "CHUN, ERICK", "LEE, MELVIN"], "organisations": ["SINGAPORE INTERNATIONAL FILM FESTIVAL", "ZHAO WEI PRODUCTION HOUSE", "SINGAPORE FILM COMMISSION", "INFINITE FRAMEWORKS", "YELLOWBOX STUDIOS", "CAMERAQUIP"], "tv": [], "subjects": ["CITY LIFE IN FILMS", "AIDS IN FILMS", "SEMI-DOCUMENTARIES", "HOMOSEXUALITY AND THE CINEMA", "SOUTH EAST ASIAN COUNTRIES"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0025-0027.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0025-0027.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

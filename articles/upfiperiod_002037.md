@@ -15,7 +15,7 @@ page_range: "61"
 abstract: "A newsreel on upcoming film festivals such as San Francisco International Film Festival, Tampere XXVIII International Short Film Festival, International Wildlife Film Festival and upcoming book titled 'Starlight, Starbright:\nThe Early Tamil Cinema' by Randor Guy published by Arnra Publishers, Chennai (Madras), 1997 Softcover, 309 pp, b/w illus. [Supplied by A. Mendizabal, 2025-08-19]"
 language: "eng"
 headings: {"films": [], "people": ["GUY, RANDOR (F FILM)", "RAMACHANDRAN, M. G."], "organisations": [], "tv": [], "subjects": ["ASIAN COUNTRIES", "FESTIVALS/SAN FRANCISCO INTERNATIONAL FILM FESTIVAL. 1998", "FESTIVALS/TAMPERE INTERNATIONAL SHORT FILM FESTIVAL. 1998", "FESTIVALS/INTERNATIONAL WILDLIFE FILM FESTIVAL. 1998", "FILM STUDIES AND RESEARCH"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0061.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0061.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00048"

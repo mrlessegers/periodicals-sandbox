@@ -15,7 +15,7 @@ page_range: "23–25"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ARTHOUSE FILMS", "INDEPENDENT FILMS", "FESTIVALS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_23.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_23.webp"
 magazine: "Cinema Scope"
 magazine_slug: "cinema-scope"
 issue_id: "UPFI-TCC-PER-00059"

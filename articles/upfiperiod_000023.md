@@ -15,7 +15,7 @@ page_range: "4–5"
 abstract: "\"GOTHIC returns Ken Russel to the brand of art-house exploitation he has sigularly made his own. Produced by Virgin Vision for under $3 million, GOTHIC, written by Stephen Volk, stars Gabriel Byrne, Julian Sands, Timothy Spall, Myriam Cyrand Vanessa Redgrave's daughter, Natasha Richardson. The film went before the cameras on May 19th for an eight-week shoot, including locations in London's Lake District which were eventually scrapped because of adverse weather conditons. Atlantic Releasing passed on opening the film in March after it had its World Premier at the 1986 London Film Festival, and was threatened wit legal action by the producers.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.002.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00002%20Articles/UPFI-PER-2025-00002.002.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00002"

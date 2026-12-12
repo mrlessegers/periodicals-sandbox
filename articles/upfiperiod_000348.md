@@ -15,7 +15,7 @@ page_range: "11"
 abstract: "\"Aussie director Russel Mulcahy designed action to boost the sequel's fantasy quotient.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00007%20Articles/CFQ.21.5.(Apr1991).011.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00007%20Articles/CFQ.21.5.%28Apr1991%29.011.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00007"

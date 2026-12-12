@@ -15,7 +15,7 @@ page_range: "11"
 abstract: "\"<em>Frankenhooker</em>, part of the director Frank Henenlotter's two picture deal with SGE (see above), was the first to go before the cameras.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.(Mar%201990).011.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.%28Mar%201990%29.011.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00006"

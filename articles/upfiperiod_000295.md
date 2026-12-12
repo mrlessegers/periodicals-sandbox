@@ -15,7 +15,7 @@ page_range: "16–17, 19–20, 22, 23"
 abstract: "\"Filming Margaret Atwood's bestseller showcases science fiction as a class act.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.(Mar%201990).016.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.%28Mar%201990%29.016.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00006"

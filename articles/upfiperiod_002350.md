@@ -15,7 +15,7 @@ page_range: "48–49"
 abstract: "\"Midway into Cemetery of Splendour, Jenjira Pongpas visits the Shrine of the Two Goddesses with her American husband to make offerings: she gives the goddesses a cheetah figurine for blessings on her bad leg, a gibbon for her strong limbs, and a tiger for the strength of her new son, Itt, one of the soldiers infected by the plague of eternal somnolence whom Jenjira helps take care of.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ARTHOUSE FILMS", "INDEPENDENT FILMS", "FESTIVALS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_48.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_48.webp"
 magazine: "Cinema Scope"
 magazine_slug: "cinema-scope"
 issue_id: "UPFI-TCC-PER-00059"

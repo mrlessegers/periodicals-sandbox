@@ -15,7 +15,7 @@ page_range: "12"
 abstract: "\"An analysis of the 50 Top Grosing Films, as reported weekly by <em>Variety</em>, reveals that in the first three quarters of 1989 (39 weeks through 9/27), revenue from horror, fantasy, and science fiction films rose 38.9% from last year's total.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.(Jan%201990).012.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.%28Jan%201990%29.012.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00005"

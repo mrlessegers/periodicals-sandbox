@@ -15,7 +15,7 @@ page_range: "6–9"
 abstract: "\"Can TV's quality fantasy series attract a male audience without spoiling the romance?\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.(Jan%201990).006.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00005%20Articles/CFQ.20.3.%28Jan%201990%29.006.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00005"

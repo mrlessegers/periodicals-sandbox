@@ -15,7 +15,7 @@ page_range: "22"
 abstract: "Director Richard Donner's parody of the Dickens classic has Dream Quest effects."
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.(Jan%201989).022.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00004%20Articles/CFQ.19.1-2.%28Jan%201989%29.022.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00004"

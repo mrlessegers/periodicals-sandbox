@@ -15,7 +15,7 @@ page_range: "60"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ASIAN COUNTRIES", "FESTIVALS/LOCARNO FILM FESTIVAL. 1997", "FESTIVALS/MONTREAL WORLD FILM FESTIVAL. 1997", "FESTIVALS/SAN SEBASTIAN INTERNATIONAL FILM FESTIVAL. 1997", "FESTIVALS/TORONTO INTERNATIONAL FILM FESTIVAL. 1997", "FESTIVALS/VENICE INTERNATIONAL FILM FESTIVAL. 1997", "FESTIVALS/VANCOUVER INTERNATIONAL FILM FESTIVAL. 1997", "FESTIVALS/YAMAGATA INTERNATIONAL DOCUMENTARY FILM FESTIVAL. 1997"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0060.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0060.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00048"

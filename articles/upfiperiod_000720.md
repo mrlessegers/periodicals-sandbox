@@ -15,7 +15,7 @@ page_range: "95–99"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["SUPERHEROES IN FILMS", "COMIC STRIP CHARACTERS IN FILMS", "HOLLYWOOD"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)/Cinefantastique%20Vol%2024%20(6)-Vol%2024%20(1)_p095.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Vol%2024%20%286%29-Vol%2024%20%281%29/Cinefantastique%20Vol%2024%20%286%29-Vol%2024%20%281%29_p095.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00016"

@@ -15,7 +15,7 @@ page_range: "4–9"
 abstract: "\"We are currently witnessing an unprecedented wave of international\nsymposia devoted to the attempt to\nsave traditional cinema viewing\nsystems from total industrialisation.\""
 language: "eng"
 headings: {"films": [{"title": "FIRST BLOOD", "country": "United States of America", "year": "1982", "director": "Ted Kotcheff", "heading": "FIRST BLOOD (US, Ted Kotcheff, 1982)"}], "people": ["KOTCHEFF, TED", "ARDREY, ROBERT"], "organisations": ["LOCARNO FILM FESTIVAL", "EUROPEAN INSTITUTE OF CINEMA"], "tv": [], "subjects": ["ASIAN COUNTRIES", "AUDIENCE RECEPTION", "AUDIENCES", "SPECTATORSHIP", "HOME EXHIBITION", "FESTIVALS/LOCARNO"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0004-0009.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol%2038%20with%20Watermark/Cinemaya%20Vol38_0004-0009.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00048"

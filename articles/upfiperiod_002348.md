@@ -15,7 +15,7 @@ page_range: "44–45"
 abstract: "\"The sounds of silence reverberate loudest in The Assassin, Taiwanese master Hou Hsiao-hsien’s first feature in eight years. The film’s opening image, of a donkey quietly grazing in a field, immediately suggests an acute awareness of natural ambience. This impression manifests itself as the most frequently felt resonance in a work largely built around aesthetic absences and abstractions. A simmering, sumptuous ninth-century-set wuxia inspired by a popular work of Tang Dynasty chuanqi literature, The Assassin finds Hou returning to the historical drama after a prolonged, post-millennial period of more contemporary cultural and romantic concerns, as well as to matters concerning China’s distant past following the fin-de-siècle fever dream of The Assassin’s most direct stylistic and thematic corollary, Flowers of Shanghai (1998).\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ARTHOUSE FILMS", "INDEPENDENT FILMS", "FESTIVALS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_44.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_44.webp"
 magazine: "Cinema Scope"
 magazine_slug: "cinema-scope"
 issue_id: "UPFI-TCC-PER-00059"

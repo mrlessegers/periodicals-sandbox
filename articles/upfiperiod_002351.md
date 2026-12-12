@@ -15,7 +15,7 @@ page_range: "50–51"
 abstract: "\"Almost 90 per cent of Canada is uninhabitable. Of those who live in the rest, the overwhelming majority live within 500 miles of the US border. So maybe it’s not so surprising that the nation’s filmmakers—themselves largely clustered in the same few square miles of Toronto, Vancouver and Montreal—regard the hinterlands with so much fear and mistrust. Sure, those placid lakes, verdant forests, and dramatic mountain ranges may look pretty in the commercials made to lure wealthy Asian tourists. But stories about forays into the bush tend to turn out about as well as a camping trip in a Margaret Atwood novel—in other words, with a bedraggled, half-feral traveller trying to fend off a gang of marmosets while armed only with a tree branch.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": ["ARTHOUSE FILMS", "INDEPENDENT FILMS", "FESTIVALS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_50.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20Scope%2063%20with%20Watermark/Cinema%20Scope%2063_Page_50.webp"
 magazine: "Cinema Scope"
 magazine_slug: "cinema-scope"
 issue_id: "UPFI-TCC-PER-00059"

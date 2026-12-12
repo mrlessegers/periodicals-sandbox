@@ -15,7 +15,7 @@ page_range: "52–53"
 abstract: "\"Jay Woelfel, the 26 year-old Columbus, Ohio director of BEYOND DREAM'S DOOR pattered his first feature after a 20 minute short film of the same title, developed from an ealier five minute video called AT THE DOOR OF DARKNESS.\""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.(Mar%201990).052.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00006%20Articles/CFQ.20.4.%28Mar%201990%29.052.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00006"

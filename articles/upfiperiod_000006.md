@@ -15,7 +15,7 @@ page_range: "13–15"
 abstract: "\"Toei Motion Picture Company is known for dabbling in many genres: Superhero, Horror, Martial Arts and Yakuza films. But the one thing that Toei is NOT known for in the west, is pure and unadulterated Exploitation.\""
 language: "eng"
 headings: {"films": [{"title": "VIOLENT CLASSROOM", "country": "Japan", "year": "1976", "director": "Akihisa Okamoto", "heading": "VIOLENT CLASSROOM (JA, Akihisa Okamoto, 1976)"}], "people": ["OKAMOTO, AKIHISA", "MATSUDA, YUSAKO"], "organisations": ["TOEI MOTION PICTURE COMPANY"], "tv": [], "subjects": ["JAPAN", "BOXING IN FILMS", "EXPLOITATION FILMS", "GANGS IN FILMS", "PORNOGRAPHY IN FILMS", "MARTIAL ARTS FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0012-0013.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0012-0013.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

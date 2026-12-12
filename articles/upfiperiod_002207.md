@@ -15,7 +15,7 @@ page_range: "66"
 abstract: "\"Havey Keitel is slated to play the title role in Malaysian director U-Wei Haji bin Saari's adaptation of Joseph Conrad's novel Alamayer's Folly. The film is called Kelemahan Alamayer. Keitel has signed a memo with Le Brocquy Fraser Productions, who will produce the film when the funding is finalised. The cast includes Christine Hakim, Kahlid Salley, Al Manik and Desmond Crowe, with Alain Choquar from France as cinematographer. The film has a budget of US$2.5 million and will be shot in Borneo. It is scheduled for production in early 2004.\""
 language: "eng"
 headings: {"films": [{"title": "ALMAYER'S FOLLY", "country": "Malaysia", "year": "2012", "director": "U-Wei Haji Bin Saari", "heading": "ALMAYER'S FOLLY (MY, U-Wei Haji Bin Saari, 2012)"}], "people": ["KEITEL, HARVEY", "CONDRAD, JOSEPH (W Writer)", "HAJI BIN SAARI, U-WEI"], "organisations": ["LE BROCQUY FRASER PRODUCTIONS"], "tv": [], "subjects": ["MALAYSIA", "LITERATURE AND THE CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0066-0067.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

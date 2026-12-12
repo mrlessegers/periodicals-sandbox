@@ -15,7 +15,7 @@ page_range: "27–28"
 abstract: "This is a film review by Robert Crusz of the 2003 Sri Lankan film August Sun by Prasanna Vithanage."
 language: "eng"
 headings: {"films": [{"title": "AUGUST SUN", "country": "Sri Lanka (Ceylon)", "year": "2003", "director": "Prasanna Vithanage", "heading": "AUGUST SUN (CE, Prasanna Vithanage, 2003)"}, {"title": "DEATH ON A FULL MOON DAY", "country": "Sri Lanka (Ceylon)", "year": "1997", "director": "Prasanna Vithanage", "heading": "DEATH ON A FULL MOON DAY (CE, Prasanna Vithanage, 1997)"}], "people": ["VITHANAGE, PRASANNA", "KULESHOV, LEV", "MAHINDAPALA, M D", "PRASAD, A SREEKAR", "ALMEIDA, PETER", "HARASGAMA, NIMMI", "JAYASINGHE, NAMAL", "RAHFIULLA, MOHAMED", "EDIRISINGHE, SOMA"], "organisations": ["LIBERATION TIGERS OF TAMIL EALAM (G Generic)", "EAP FILMS"], "tv": [], "subjects": ["REFUGEES IN FILMS", "PROSTITUTES IN FILMS", "REVOLUTION IN FILMS", "NON-PROFESSIONAL ACTORS", "TAMIL CINEMA"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0027-0028.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0027-0028.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"

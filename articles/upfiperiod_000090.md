@@ -15,7 +15,7 @@ page_range: "14"
 abstract: "\"<em>\"Fear Not\"</em> the first segment of Jim Henson's <em>The Storryteller</em>, a series of fairy tale specials featuring Henson's unique brand of animatronic puppetry, was telecast by NBC last October.\" (Jones, 1988)."
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.(March1988).014.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-PER-2025-00003%20Articles/CFQ.18.2-3.%28March1988%29.014.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00003"

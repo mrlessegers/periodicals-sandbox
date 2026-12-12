@@ -15,7 +15,7 @@ page_range: "18–19"
 abstract: "\"This lightweight action-comedy is from a HK director I know nothing about, one \"Benny C.Y. Wong.\" I'd date the film about 1987-90 judging by its surplus of brazen Wooisms.\""
 language: "eng"
 headings: {"films": [{"title": "THAT'S MONEY", "country": "Hong Kong", "director": "Benny C.Y. Wong, 1987-1990", "heading": "THAT'S MONEY (HK, Benny C.Y. Wong, 1987-1990)"}], "people": ["WONG, BENNY C.Y.", "HUNG, HUI YING"], "organisations": [], "tv": [], "subjects": ["HONG KONG", "TRANSNATIONAL CHINESE CINEMA", "ACTION FILMS", "CRIME IN FILMS", "MARTIAL ARTS FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0018-0019.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Trash%20Cinema%20with%20Watermark/AsianTrashCinema_Vol1_0018-0019.webp"
 magazine: "Asian Trash Cinema"
 magazine_slug: "asian-trash-cinema"
 issue_id: "UPFI-TCC-PER-00001"

@@ -15,7 +15,7 @@ page_range: "85–90, 92, 95, 97–98, 100, 103–106, 108, 112–113"
 abstract: ""
 language: "eng"
 headings: {"films": [], "people": [], "organisations": [], "tv": [], "subjects": []}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinefantastique%20Covers/UPFI-TCC-PER-00024%20Articles/CFQ.29.6-7.(Nov1997).085.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinefantastique%20Covers/UPFI-TCC-PER-00024%20Articles/CFQ.29.6-7.%28Nov1997%29.085.webp"
 magazine: "Cinefantastique"
 magazine_slug: "cinefantastique"
 issue_id: "UPFI-TCC-PER-00024"

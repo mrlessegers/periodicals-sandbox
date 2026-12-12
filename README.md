@@ -51,9 +51,9 @@ Generated files (`_data/upfifilmperiodical-index.csv`, `magazines/`, `issues/`, 
 
 Year, periodical, publisher, volume, number and month are entered once on the issue and copied onto each of its articles when the site is built. FIAF subject and corporate-name lists are in `data/fiaf/`, and the list of indexers is in `data/indexers.csv`.
 
-## Cover images
+## Images
 
-Covers are served from small WebP copies in `objects/web/`. Each is about 50 KB, so 787 covers take about 41 MB instead of 328 MB. `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new covers automatically. Full-resolution master scans are kept outside GitHub. More detail is in [SANDBOX.md](SANDBOX.md).
+Covers and article page scans are served from small WebP copies in `objects/web/`: covers about 50 KB each (787 covers, about 41 MB instead of 328 MB), page scans about 160 KB each (1,245 scans, about 195 MB). `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new scans automatically. Full-resolution master scans are kept outside GitHub. More detail is in [SANDBOX.md](SANDBOX.md).
 
 ## Scripts
 
@@ -62,7 +62,7 @@ Covers are served from small WebP copies in `objects/web/`. Each is about 50 KB,
 | `scripts/pull_sheet.py` | Downloads the Sheet's tabs into `sheets/` |
 | `scripts/validate.py` | Checks the tabs against FIAF and UPFI rules. Errors block publishing; warnings are a to-do list |
 | `scripts/build_site_data.py` | Builds the site data and all generated pages (calls `build_pages`, `build_articles`, `build_browse`, `build_heading_index`) |
-| `scripts/make_web_images.py` | Makes web-size WebP copies of covers (`--pages` for article page scans too) |
+| `scripts/make_web_images.py` | Makes web-size WebP copies of covers, and with `--pages` of article page scans |
 | `scripts/build_catalogue_page.py` | Builds `catalogue.html` from `apps-script/Form.html` |
 | `scripts/checking.py` | Works out which articles and issues have been checked |
 | `scripts/fetch_crossref_drafts.py`, `scripts/fetch_web_drafts.py` | Draft article lists for uncatalogued issues from Crossref and publishers' sites |

@@ -15,7 +15,7 @@ page_range: "24–25"
 abstract: "This is a film review by Mark Schilling of the 2003 Japanese film Shara by Naomi Kawase."
 language: "eng"
 headings: {"films": [{"title": "SHARA", "country": "Japan", "year": "2003", "director": "Naomi Kawase", "heading": "SHARA (JA, Naomi Kawase, 2003)"}, {"title": "SUKAZU", "country": "Japan", "year": "1997", "director": "Naomi Kawase", "heading": "SUKAZU (JA, Naomi Kawase, 1997)"}], "people": ["KAWASE, NAOMI", "FUKUNAGA, KAHEI", "HYODO, YUKA", "KATSUHISA, NAMASE", "YAMAZAKI, YUTAKA", "KITANO, TAKESHI", "ALLEN, WOODY", "OZU, YASUJIRO", "TOMOO, SANJO", "HIGUCHI, KANAKO"], "organisations": ["CANNES FILM FESTIVAL", "REALPRODUCTS"], "tv": [], "subjects": ["JAPANESE PEOPLE IN FILMS", "POPULAR MUSIC AND THE CINEMA", "NATURE FILMS", "YOUNG PEOPLE AND THE CINEMA", "LOVE IN FILMS"]}
-image: "https://raw.githubusercontent.com/upfifilmarchives/periodicals/main/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0024-0025.jpg?raw=true"
+image: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0024-0025.webp"
 magazine: "Cinemaya: The Asian Film Quarterly"
 magazine_slug: "cinemaya-the-asian-film-quarterly"
 issue_id: "UPFI-TCC-PER-00053"
