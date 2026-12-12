@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Readings. In brief - Words into Images: Screenwriters on the Studio System."
-title_html: "Readings. In brief - Words into Images: Screenwriters on the Studio System."
+title: "Readings. In brief. Words into Images: Screenwriters on the Studio System."
+title_html: "Readings. In brief. Words into Images: Screenwriters on the Studio System."
 permalink: "/articles/upfiperiod_009798.html"
 objectid: "upfiperiod_009798"
 article_identifier: "UPFI-TCC-PER-00146.062"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 62
 issue_total: 65
-nearby: [{"id": "upfiperiod_009795", "title": "Remasters & Special Editions. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009796", "title": "Prime-Time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009797", "title": "Readings. Going for Baroque: British Cinema's erstwhile master of outrage reappraised --- or not.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009798", "title": "Readings. In brief - Words into Images: Screenwriters on the Studio System.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009799", "title": "Readings. In brief - Discovering Orson Welles.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009800", "title": "Readings. In brief - The Cinematic.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009801", "title": "Closing shots. Film Society of Lincoln Center Special Events.", "pages": "p. 80 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009795", "title": "Remasters & Special Editions. ", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009796", "title": "Prime-Time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009797", "title": "Readings. Going for Baroque: British Cinema's erstwhile master of outrage reappraised --- or not.", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009798", "title": "Readings. In brief. Words into Images: Screenwriters on the Studio System.", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009799", "title": "Readings. In brief. Discovering Orson Welles.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009800", "title": "Readings. In brief. The Cinematic.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009801", "title": "Closing shots. Film Society of Lincoln Center Special Events.", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009797", "title": "Readings. Going for Baroque: British Cinema's erstwhile master of outrage reappraised --- or not."}
-next: {"id": "upfiperiod_009799", "title": "Readings. In brief - Discovering Orson Welles."}
-citations: {"chicago": "José Teodoro, “Readings. In brief - Words into Images: Screenwriters on the Studio System,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 79.", "mla": "Teodoro, José. “Readings. In brief - Words into Images: Screenwriters on the Studio System.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 79.", "apa": "Teodoro, J. (2007, July-Aug). Readings. In brief - Words into Images: Screenwriters on the Studio System. <em>Film Comment</em>, <em>43</em>(4), 79."}
+next: {"id": "upfiperiod_009799", "title": "Readings. In brief. Discovering Orson Welles."}
+citations: {"chicago": "José Teodoro, “Readings. In brief. Words into Images: Screenwriters on the Studio System,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 79.", "mla": "Teodoro, José. “Readings. In brief. Words into Images: Screenwriters on the Studio System.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, p. 79.", "apa": "Teodoro, J. (2007, July-Aug). Readings. In brief. Words into Images: Screenwriters on the Studio System. <em>Film Comment</em>, <em>43</em>(4), 79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

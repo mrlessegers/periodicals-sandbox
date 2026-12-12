@@ -26,7 +26,7 @@ issue_year: "2013"
 link_external: ""
 position: 2
 issue_total: 146
-nearby: [{"id": "upfiperiod_010142", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010143", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010144", "title": "Opening shots. Setting scores.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010145", "title": "Opening shots. Short ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010146", "title": "Opening shots. Hot property - Station to station.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010142", "title": "Editorial.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010143", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010144", "title": "Opening shots. Setting scores.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010145", "title": "Opening shots. Short ends.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010146", "title": "Opening shots. Hot property. Station to station.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010142", "title": "Editorial."}
 next: {"id": "upfiperiod_010144", "title": "Opening shots. Setting scores."}
 citations: {"chicago": "“Opening shots. Must-see movies,” <em>Film Comment</em> 49, no. 1 (Jan-Feb 2013): 6.", "mla": "“Opening shots. Must-see movies.” <em>Film Comment</em>, vol. 49, no. 1, Jan-Feb 2013, p. 6.", "apa": "(2013, Jan-Feb). Opening shots. Must-see movies. <em>Film Comment</em>, <em>49</em>(1), 6."}

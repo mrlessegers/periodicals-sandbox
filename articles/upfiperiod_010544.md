@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Restoration row. featured restoration - The color of pomegranates."
-title_html: "Restoration row. featured restoration - The color of pomegranates."
+title: "Restoration row. featured restoration. The color of pomegranates."
+title_html: "Restoration row. featured restoration. The color of pomegranates."
 permalink: "/articles/upfiperiod_010544.html"
 objectid: "upfiperiod_010544"
 article_identifier: "UPFI-TCC-PER-00156.016"
@@ -26,10 +26,10 @@ issue_year: "2014"
 link_external: ""
 position: 16
 issue_total: 84
-nearby: [{"id": "upfiperiod_010541", "title": "Opening shots. The last 10 films I've seen: Richard Ayoade.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010542", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010543", "title": "Opening shots. Running on empty?", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010544", "title": "Restoration row. featured restoration - The color of pomegranates.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010545", "title": "Restoration row. featured partnership - EYE Filmmuseu  and the national film preservation foundation.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010546", "title": "Restoration row. new and forthcoming restorations.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010547", "title": "Industry - The great flood: why are there so many films being released and what can be done about it? ", "pages": "pp. 12-13 (2 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010541", "title": "Opening shots. The last 10 films I've seen: Richard Ayoade.", "pages": "p. 10 (1 p)", "here": false}, {"id": "upfiperiod_010542", "title": "Opening shots. Film comment's trivial top 20.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010543", "title": "Opening shots. Running on empty?", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010544", "title": "Restoration row. featured restoration. The color of pomegranates.", "pages": "p. 11 (1 p)", "here": true}, {"id": "upfiperiod_010545", "title": "Restoration row. featured partnership - EYE Filmmuseu  and the national film preservation foundation.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010546", "title": "Restoration row. new and forthcoming restorations.", "pages": "p. 11 (1 p)", "here": false}, {"id": "upfiperiod_010547", "title": "Industry - The great flood: why are there so many films being released and what can be done about it? ", "pages": "pp. 12-13 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_010543", "title": "Opening shots. Running on empty?"}
 next: {"id": "upfiperiod_010545", "title": "Restoration row. featured partnership - EYE Filmmuseu  and the national film preservation foundation."}
-citations: {"chicago": "“Restoration row. featured restoration - The color of pomegranates,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 11.", "mla": "“Restoration row. featured restoration - The color of pomegranates.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 11.", "apa": "(2014, May-June). Restoration row. featured restoration - The color of pomegranates. <em>Film Comment</em>, <em>50</em>(3), 11."}
+citations: {"chicago": "“Restoration row. featured restoration. The color of pomegranates,” <em>Film Comment</em> 50, no. 3 (May-June 2014): 11.", "mla": "“Restoration row. featured restoration. The color of pomegranates.” <em>Film Comment</em>, vol. 50, no. 3, May-June 2014, p. 11.", "apa": "(2014, May-June). Restoration row. featured restoration. The color of pomegranates. <em>Film Comment</em>, <em>50</em>(3), 11."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

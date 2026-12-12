@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies. New DVD Releases - Editor's Pick: Avant-garde roundup."
-title_html: "Homemovies. New DVD Releases - Editor's Pick: Avant-garde roundup."
+title: "Homemovies. New DVD Releases. Editor's Pick: Avant-garde roundup."
+title_html: "Homemovies. New DVD Releases. Editor's Pick: Avant-garde roundup."
 permalink: "/articles/upfiperiod_009674.html"
 objectid: "upfiperiod_009674"
 article_identifier: "UPFI-TCC-PER-00144.061"
@@ -26,10 +26,10 @@ issue_year: "2005"
 link_external: ""
 position: 61
 issue_total: 69
-nearby: [{"id": "upfiperiod_009671", "title": "Readings. In Brief - Best in Show: The Films of Christopher Guest and Company.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009672", "title": "Top 10 Movie Titles. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009673", "title": "Recommended.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009674", "title": "Homemovies. New DVD Releases - Editor's Pick: Avant-garde roundup.", "pages": "p. 78 (1 p)", "here": true}, {"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases - Recommended: La Ciénaga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases - Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases - Asian Cinema Pick: 6ixtynin9.", "pages": "p. 79 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009671", "title": "Readings. In Brief. Best in Show: The Films of Christopher Guest and Company.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009672", "title": "Top 10 Movie Titles. ", "pages": "p. 78 (1 p)", "here": false}, {"id": "upfiperiod_009673", "title": "Recommended.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009674", "title": "Homemovies. New DVD Releases. Editor's Pick: Avant-garde roundup.", "pages": "p. 78 (1 p)", "here": true}, {"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases. Recommended: La Ciénaga.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_009676", "title": "Homemovies. New DVD Releases. Retro Pick: Salt and Pepper, One More Time, & Anna Lucasta. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009677", "title": "Homemovies. New DVD Releases. Asian Cinema Pick: 6ixtynin9.", "pages": "p. 79 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009673", "title": "Recommended."}
-next: {"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases - Recommended: La Ciénaga."}
-citations: {"chicago": "Gavin Smith, “Homemovies. New DVD Releases - Editor's Pick: Avant-garde roundup,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 78.", "mla": "Smith, Gavin. “Homemovies. New DVD Releases - Editor's Pick: Avant-garde roundup.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 78.", "apa": "Smith, G. (2005, Jan-Feb). Homemovies. New DVD Releases - Editor's Pick: Avant-garde roundup. <em>Film Comment</em>, <em>41</em>(1), 78."}
+next: {"id": "upfiperiod_009675", "title": "Homemovies. New DVD Releases. Recommended: La Ciénaga."}
+citations: {"chicago": "Gavin Smith, “Homemovies. New DVD Releases. Editor's Pick: Avant-garde roundup,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 78.", "mla": "Smith, Gavin. “Homemovies. New DVD Releases. Editor's Pick: Avant-garde roundup.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 78.", "apa": "Smith, G. (2005, Jan-Feb). Homemovies. New DVD Releases. Editor's Pick: Avant-garde roundup. <em>Film Comment</em>, <em>41</em>(1), 78."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

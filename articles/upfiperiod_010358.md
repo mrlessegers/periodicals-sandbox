@@ -26,7 +26,7 @@ issue_year: "2014"
 link_external: ""
 position: 2
 issue_total: 99
-nearby: [{"id": "upfiperiod_010357", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010358", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010359", "title": "Opening shots. The devil, definitely.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010360", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010361", "title": "Opening shots. Hot property - Practice makes perfect.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010357", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_010358", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_010359", "title": "Opening shots. The devil, definitely.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010360", "title": "Opening shots. Short ends.", "pages": "pp. 6-10 (5 p)", "here": false}, {"id": "upfiperiod_010361", "title": "Opening shots. Hot property. Practice makes perfect.", "pages": "p. 6 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010357", "title": "Editor's letter."}
 next: {"id": "upfiperiod_010359", "title": "Opening shots. The devil, definitely."}
 citations: {"chicago": "“Opening shots. Must-see movies,” <em>Film Comment</em> 50, no. 1 (Jan-Feb 2014): 6.", "mla": "“Opening shots. Must-see movies.” <em>Film Comment</em>, vol. 50, no. 1, Jan-Feb 2014, p. 6.", "apa": "(2014, Jan-Feb). Opening shots. Must-see movies. <em>Film Comment</em>, <em>50</em>(1), 6."}

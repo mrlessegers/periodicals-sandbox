@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies. Animation pick - UPA the jolly florics collection (TCM vault collection/Sony, $39.99)."
-title_html: "Home movies. Animation pick - UPA the jolly florics collection (TCM vault collection/Sony, $39.99)."
+title: "Home movies. Animation pick. UPA the jolly florics collection (TCM vault collection/Sony, $39.99)."
+title_html: "Home movies. Animation pick. UPA the jolly florics collection (TCM vault collection/Sony, $39.99)."
 permalink: "/articles/upfiperiod_010059.html"
 objectid: "upfiperiod_010059"
 article_identifier: "UPFI-TCC-PER-00150.059"
@@ -26,10 +26,10 @@ issue_year: "2012"
 link_external: ""
 position: 59
 issue_total: 69
-nearby: [{"id": "upfiperiod_010056", "title": "Of interest.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010057", "title": "Reissues & special editions.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010058", "title": "Prime time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010059", "title": "Home movies. Animation pick - UPA the jolly florics collection (TCM vault collection/Sony, $39.99).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010060", "title": "Home movies. Diva pick - Domain (Strand, $24.99).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010061", "title": "Home movies. Slice of life pick - Cinema verite (HBO, $19.97).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010062", "title": "Home movies. Exploitation pick - Walking tall (Shout! Factory, $24.97).", "pages": "p. 77 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010056", "title": "Of interest.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010057", "title": "Reissues & special editions.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010058", "title": "Prime time.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_010059", "title": "Home movies. Animation pick. UPA the jolly florics collection (TCM vault collection/Sony, $39.99).", "pages": "p. 76 (1 p)", "here": true}, {"id": "upfiperiod_010060", "title": "Home movies. Diva pick - Domain (Strand, $24.99).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010061", "title": "Home movies. Slice of life pick - Cinema verite (HBO, $19.97).", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_010062", "title": "Home movies. Exploitation pick - Walking tall (Shout! Factory, $24.97).", "pages": "p. 77 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_010058", "title": "Prime time."}
 next: {"id": "upfiperiod_010060", "title": "Home movies. Diva pick - Domain (Strand, $24.99)."}
-citations: {"chicago": "Dave Filipi, “Home movies. Animation pick - UPA the jolly florics collection (TCM vault collection/Sony, $39.99),” <em>Film Comment</em> 47, no. 3 (May-June 2012): 76.", "mla": "Filipi, Dave. “Home movies. Animation pick - UPA the jolly florics collection (TCM vault collection/Sony, $39.99).” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 76.", "apa": "Filipi, D. (2012, May-June). Home movies. Animation pick - UPA the jolly florics collection (TCM vault collection/Sony, $39.99). <em>Film Comment</em>, <em>47</em>(3), 76."}
+citations: {"chicago": "Dave Filipi, “Home movies. Animation pick. UPA the jolly florics collection (TCM vault collection/Sony, $39.99),” <em>Film Comment</em> 47, no. 3 (May-June 2012): 76.", "mla": "Filipi, Dave. “Home movies. Animation pick. UPA the jolly florics collection (TCM vault collection/Sony, $39.99).” <em>Film Comment</em>, vol. 47, no. 3, May-June 2012, p. 76.", "apa": "Filipi, D. (2012, May-June). Home movies. Animation pick. UPA the jolly florics collection (TCM vault collection/Sony, $39.99). <em>Film Comment</em>, <em>47</em>(3), 76."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

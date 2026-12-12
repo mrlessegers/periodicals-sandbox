@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Homemovies. New DVD Releases - Cult Pick: Alice, Sweet Alice."
-title_html: "Homemovies. New DVD Releases - Cult Pick: Alice, Sweet Alice. "
+title: "Homemovies. New DVD Releases. Cult Pick: Alice, Sweet Alice."
+title_html: "Homemovies. New DVD Releases. Cult Pick: Alice, Sweet Alice. "
 permalink: "/articles/upfiperiod_009791.html"
 objectid: "upfiperiod_009791"
 article_identifier: "UPFI-TCC-PER-00146.055"
@@ -26,10 +26,10 @@ issue_year: "2007"
 link_external: ""
 position: 55
 issue_total: 65
-nearby: [{"id": "upfiperiod_009788", "title": "Of Interest. ", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_009789", "title": "Homemovies. New DVD Releases - Underrated Pick: Vacancy.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009790", "title": "Homemovies. New DVD Releases - Omnibus Pick: European Short Films.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009791", "title": "Homemovies. New DVD Releases - Cult Pick: Alice, Sweet Alice. ", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_009792", "title": "Homemovies. New DVD Releases - Recommended: The Freethinker.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009793", "title": "Homemovies. New DVD Releases - Psychotronic Pick: Meatball Machine.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009794", "title": "Homemovies. New DVD Releases - Nostalgia Pick: Starter For 10.", "pages": "p. 77 (1 p)", "here": false}]
-prev: {"id": "upfiperiod_009790", "title": "Homemovies. New DVD Releases - Omnibus Pick: European Short Films."}
-next: {"id": "upfiperiod_009792", "title": "Homemovies. New DVD Releases - Recommended: The Freethinker."}
-citations: {"chicago": "Maitland McDonagh, “Homemovies. New DVD Releases - Cult Pick: Alice, Sweet Alice,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 76–77.", "mla": "McDonagh, Maitland. “Homemovies. New DVD Releases - Cult Pick: Alice, Sweet Alice.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 76–77.", "apa": "McDonagh, M. (2007, July-Aug). Homemovies. New DVD Releases - Cult Pick: Alice, Sweet Alice. <em>Film Comment</em>, <em>43</em>(4), 76–77."}
+nearby: [{"id": "upfiperiod_009788", "title": "Of Interest. ", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_009789", "title": "Homemovies. New DVD Releases. Underrated Pick: Vacancy.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009790", "title": "Homemovies. New DVD Releases. Omnibus Pick: European Short Films.", "pages": "p. 76 (1 p)", "here": false}, {"id": "upfiperiod_009791", "title": "Homemovies. New DVD Releases. Cult Pick: Alice, Sweet Alice. ", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_009792", "title": "Homemovies. New DVD Releases. Recommended: The Freethinker.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009793", "title": "Homemovies. New DVD Releases. Psychotronic Pick: Meatball Machine.", "pages": "p. 77 (1 p)", "here": false}, {"id": "upfiperiod_009794", "title": "Homemovies. New DVD Releases. Nostalgia Pick: Starter For 10.", "pages": "p. 77 (1 p)", "here": false}]
+prev: {"id": "upfiperiod_009790", "title": "Homemovies. New DVD Releases. Omnibus Pick: European Short Films."}
+next: {"id": "upfiperiod_009792", "title": "Homemovies. New DVD Releases. Recommended: The Freethinker."}
+citations: {"chicago": "Maitland McDonagh, “Homemovies. New DVD Releases. Cult Pick: Alice, Sweet Alice,” <em>Film Comment</em> 43, no. 4 (July-Aug 2007): 76–77.", "mla": "McDonagh, Maitland. “Homemovies. New DVD Releases. Cult Pick: Alice, Sweet Alice.” <em>Film Comment</em>, vol. 43, no. 4, July-Aug 2007, pp. 76–77.", "apa": "McDonagh, M. (2007, July-Aug). Homemovies. New DVD Releases. Cult Pick: Alice, Sweet Alice. <em>Film Comment</em>, <em>43</em>(4), 76–77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

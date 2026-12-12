@@ -1,7 +1,7 @@
 ---
 layout: "article"
-title: "Home movies. Box set pick - Ken Loach at the BBC (BBC, £37.49)."
-title_html: "Home movies. Box set pick - Ken Loach at the BBC (BBC, £37.49)."
+title: "Home movies. Box set pick. Ken Loach at the BBC (BBC, £37.49)."
+title_html: "Home movies. Box set pick. Ken Loach at the BBC (BBC, £37.49)."
 permalink: "/articles/upfiperiod_009981.html"
 objectid: "upfiperiod_009981"
 article_identifier: "UPFI-TCC-PER-00149.048"
@@ -26,10 +26,10 @@ issue_year: "2011"
 link_external: ""
 position: 48
 issue_total: 66
-nearby: [{"id": "upfiperiod_009978", "title": "Top 10 blu-ray.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009979", "title": "Cult corner.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009980", "title": "Hot docs. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009981", "title": "Home movies. Box set pick - Ken Loach at the BBC (BBC, £37.49).", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_009982", "title": "Home movies. Seventies pick - The nickel ride (Shout! Factory, $19.93).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009983", "title": "Home movies. Blu-ray pick - Pulp fiction & Jackie Brown (Lionsgate/Miramax, $19.99).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009984", "title": "Straight to DVD.", "pages": "p. 76 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009978", "title": "Top 10 blu-ray.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009979", "title": "Cult corner.", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009980", "title": "Hot docs. ", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009981", "title": "Home movies. Box set pick. Ken Loach at the BBC (BBC, £37.49).", "pages": "pp. 74-75 (2 p)", "here": true}, {"id": "upfiperiod_009982", "title": "Home movies. Seventies pick - The nickel ride (Shout! Factory, $19.93).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009983", "title": "Home movies. Blu-ray pick - Pulp fiction & Jackie Brown (Lionsgate/Miramax, $19.99).", "pages": "p. 75 (1 p)", "here": false}, {"id": "upfiperiod_009984", "title": "Straight to DVD.", "pages": "p. 76 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009980", "title": "Hot docs. "}
 next: {"id": "upfiperiod_009982", "title": "Home movies. Seventies pick - The nickel ride (Shout! Factory, $19.93)."}
-citations: {"chicago": "Graham Fuller, “Home movies. Box set pick - Ken Loach at the BBC (BBC, £37.49),” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 74–75.", "mla": "Fuller, Graham. “Home movies. Box set pick - Ken Loach at the BBC (BBC, £37.49).” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, pp. 74–75.", "apa": "Fuller, G. (2011, Nov-Dec). Home movies. Box set pick - Ken Loach at the BBC (BBC, £37.49). <em>Film Comment</em>, <em>47</em>(6), 74–75."}
+citations: {"chicago": "Graham Fuller, “Home movies. Box set pick. Ken Loach at the BBC (BBC, £37.49),” <em>Film Comment</em> 47, no. 6 (Nov-Dec 2011): 74–75.", "mla": "Fuller, Graham. “Home movies. Box set pick. Ken Loach at the BBC (BBC, £37.49).” <em>Film Comment</em>, vol. 47, no. 6, Nov-Dec 2011, pp. 74–75.", "apa": "Fuller, G. (2011, Nov-Dec). Home movies. Box set pick. Ken Loach at the BBC (BBC, £37.49). <em>Film Comment</em>, <em>47</em>(6), 74–75."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

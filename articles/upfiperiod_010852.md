@@ -26,7 +26,7 @@ issue_year: "2016"
 link_external: ""
 position: 1
 issue_total: 132
-nearby: [{"id": "upfiperiod_010852", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010853", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010854", "title": "Opening shots. The book of life.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010855", "title": "Opening shots. Hot property - Brain fever.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010852", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010853", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010854", "title": "Opening shots. The book of life.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010855", "title": "Opening shots. Hot property. Brain fever.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_010853", "title": "Opening shots. Must-see movies."}
 citations: {"chicago": "Gavin Smith, “Editor's letter,” <em>Film Comment</em> 52, no. 1 (Jan-Feb 2016): 4.", "mla": "Smith, Gavin. “Editor's letter.” <em>Film Comment</em>, vol. 52, no. 1, Jan-Feb 2016, p. 4.", "apa": "Smith, G. (2016, Jan-Feb). Editor's letter. <em>Film Comment</em>, <em>52</em>(1), 4."}

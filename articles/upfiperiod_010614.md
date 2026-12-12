@@ -26,7 +26,7 @@ issue_year: "2014"
 link_external: ""
 position: 1
 issue_total: 67
-nearby: [{"id": "upfiperiod_010614", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010615", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010616", "title": "Opening shots. Family viewing.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010617", "title": "Opening shots. Hot property - Out of hand.", "pages": "p. 6 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_010614", "title": "Editor's letter.", "pages": "p. 4 (1 p)", "here": true}, {"id": "upfiperiod_010615", "title": "Opening shots. Must-see movies.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010616", "title": "Opening shots. Family viewing.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_010617", "title": "Opening shots. Hot property. Out of hand.", "pages": "p. 6 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_010615", "title": "Opening shots. Must-see movies."}
 citations: {"chicago": "Gavin Smith, “Editor's letter,” <em>Film Comment</em> 50, no. 4 (July-Aug 2014): 4.", "mla": "Smith, Gavin. “Editor's letter.” <em>Film Comment</em>, vol. 50, no. 4, July-Aug 2014, p. 4.", "apa": "Smith, G. (2014, July-Aug). Editor's letter. <em>Film Comment</em>, <em>50</em>(4), 4."}

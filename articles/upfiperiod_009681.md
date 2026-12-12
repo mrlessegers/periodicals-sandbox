@@ -26,7 +26,7 @@ issue_year: "2005"
 link_external: ""
 position: 68
 issue_total: 69
-nearby: [{"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases - SIlent Cinema Pick: Michael.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009679", "title": "Remasters & Special Editions. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009680", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009681", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009682", "title": "Closing shots. Film Society special events.", "pages": "p. 80 (1 p)", "here": false}]
+nearby: [{"id": "upfiperiod_009678", "title": "Homemovies. New DVD Releases. SIlent Cinema Pick: Michael.", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009679", "title": "Remasters & Special Editions. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009680", "title": "Hot Docs. ", "pages": "p. 79 (1 p)", "here": false}, {"id": "upfiperiod_009681", "title": "Primetime. ", "pages": "p. 79 (1 p)", "here": true}, {"id": "upfiperiod_009682", "title": "Closing shots. Film Society special events.", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009680", "title": "Hot Docs. "}
 next: {"id": "upfiperiod_009682", "title": "Closing shots. Film Society special events."}
 citations: {"chicago": "“Primetime,” <em>Film Comment</em> 41, no. 1 (Jan-Feb 2005): 79.", "mla": "“Primetime.” <em>Film Comment</em>, vol. 41, no. 1, Jan-Feb 2005, p. 79.", "apa": "(2005, Jan-Feb). Primetime. <em>Film Comment</em>, <em>41</em>(1), 79."}
