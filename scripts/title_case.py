@@ -8,7 +8,7 @@ a colon starts with lower case; UPFI writes "Section. Title" with both parts cap
   It cannot tell every proper noun or un-italicised film title from an ordinary word, so
   suggestions are never applied automatically.
 
-Usage:  python3 scripts/title_case.py   ->  drafts/title-case-review.csv
+Usage:  python3 scripts/title_case.py   ->  drafts/title-case-review.csv, assets/data/title-case.json
 (needs `pip install english-words` for the word list)
 """
 import collections
@@ -84,6 +84,14 @@ def make_suggester(articles, authorities_dir):
             return False
         return lw in lower_words or seen_lower[lw] >= 3
 
+    suggest_words = {}
+    for a in articles:
+        t = re.sub(r"<[^>]+>", " ", (a["title"] or "") + " " + (a.get("abstract") or ""))
+        for w in WORD.findall(t):
+            c = w[0].upper() + w[1:].lower()
+            if common(c):
+                suggest_words[w.lower()] = 1
+
     def suggest(title):
         out, start = [], True
         for part in EM.split(title):
@@ -106,6 +114,7 @@ def make_suggester(articles, authorities_dir):
                 res.append(WORD.sub(fix, piece))
             out.append(" ".join(res))
         return "".join(out)
+    suggest.common_words = sorted(suggest_words)
     return suggest
 
 
@@ -127,6 +136,13 @@ def main():
         w.writerow(["magazine", "issue_id", "article_identifier", "current_title", "suggested_title"])
         w.writerows(rows)
     print(f"wrote {len(rows)} titles to {out.relative_to(ROOT)}")
+    # word list for the Catalogue form's title hint: capitalised words in titles that are
+    # ordinary words (so the hint may lower-case them). Anything else is left as typed.
+    import json
+    js = ROOT / "assets" / "data" / "title-case.json"
+    js.write_text(json.dumps({"common": suggest.common_words, "small": sorted(SMALL)},
+                             separators=(",", ":")), encoding="utf-8")
+    print(f"wrote {len(suggest.common_words)} words to {js.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
