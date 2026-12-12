@@ -55,8 +55,10 @@ main > .container, main > .container-fluid { padding-top: .5rem; }
 
 /* ---------- masthead + nav ---------- */
 .masthead { background: $ink; color: #fff; }
-.masthead-mark { color: $amber; display: inline-flex; transition: transform .6s; }
-.masthead-mark:hover { color: $amber; transform: rotate(60deg); }
+.masthead-mark { display: inline-flex; flex-shrink: 0; transition: transform .4s, filter .4s; }
+.masthead-mark:hover { transform: translateY(-2px); filter: drop-shadow(0 0 8px rgba($amber, .55)); }
+.masthead-logo-mark { height: 64px; width: auto; display: block; }
+@media (max-width: 575.98px) { .masthead-logo-mark { height: 48px; } }
 .masthead-org { text-transform: uppercase; letter-spacing: .18em; font-size: .7rem; color: rgba(#fff, .6); font-weight: 600; }
 .masthead-title { font-family: $serif; font-weight: 900; font-size: clamp(1.35rem, 2.6vw, 2.1rem); color: #fff; line-height: 1.15; }
 .masthead-title:hover { color: $amber; }

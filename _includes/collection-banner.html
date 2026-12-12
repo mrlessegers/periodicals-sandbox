@@ -1,10 +1,10 @@
-{%- comment -%} Masthead on every page: film-reel mark, title and tagline. Styles in _sass/_custom.scss (.masthead). {%- endcomment -%}
+{%- comment -%} Masthead on every page: UPFI phoenix logo, title and tagline. Styles in _sass/_custom.scss (.masthead). {%- endcomment -%}
 {%- assign is_sandbox = site.title contains '(SANDBOX)' -%}
 {%- assign short_title = site.title | remove: ' (SANDBOX)' -%}
 <header class="masthead">
   <div class="container d-flex align-items-center gap-3 py-3">
     <a class="masthead-mark" href="{{ '/' | relative_url }}" aria-hidden="true" tabindex="-1">
-      <svg viewBox="0 0 64 64" width="52" height="52" focusable="false"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="currentColor"/><circle cx="32" cy="15" r="7" fill="currentColor"/><circle cx="32" cy="49" r="7" fill="currentColor"/><circle cx="17.3" cy="23.5" r="7" fill="currentColor"/><circle cx="46.7" cy="23.5" r="7" fill="currentColor"/><circle cx="17.3" cy="40.5" r="7" fill="currentColor"/><circle cx="46.7" cy="40.5" r="7" fill="currentColor"/></svg>
+      <img class="masthead-logo-mark" src="{{ '/assets/img/upfi-logo.png' | relative_url }}" width="35" height="64" alt="">
     </a>
     <div class="flex-grow-1">
       <div class="masthead-org">{{ site.organization-name }}</div>
