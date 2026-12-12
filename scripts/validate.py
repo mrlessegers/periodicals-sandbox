@@ -24,6 +24,8 @@ MONTH = r"(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec|Spring|Summer|Autu
 MONTH_RE = re.compile(rf"^{MONTH}(-{MONTH})*$")
 PAGES_RE = re.compile(r"^(p\. \d+|pp\. \d+-\d+(, ?\d+(-\d+)?)*|pp\. \d+(, ?\d+(-\d+)?)+|insert .+|Web \[n\.p\.\])( \(\d+ p\))?$")
 AUTHOR_RE = re.compile(r"^[^,]+, [^,]+$")
+SECTION_DASH_RE = re.compile(r"^([^-:]{2,40}?) - (?=\S)")  # "Opening shots - Must-see movies."
+FILM_ONLY_RE = re.compile(r"^<em>[^<]+</em>\.?$")  # title is just an italicised film title
 FILM_RE = re.compile(r"^(?P<title>.+) \((?P<countries>[A-Z]{1,3}(/[A-Z]{1,3})*), (?P<rest>.*)\)$")
 REVIEW_NATURES = {"R", "S"}
 HEADING_FIELDS = ["biographical_heading", "corporate_name_heading", "film_description_heading",
@@ -81,6 +83,15 @@ def main():
         if not re.match(r"^\d{4}(-\d{4})?$", i["date"]):
             warnings["Year missing or not four digits"].append(f'{ref}: {i["date"] or "(blank)"}')
 
+    # sections a magazine uses 3+ times as "Section - Title" (UPFI writes "Section. Title")
+    issue_mag = {i["identifier"]: i["periodical_name"] for i in issues}
+    dash_count = collections.Counter()
+    for a in articles:
+        t = re.sub(r"<[^>]+>", "", a["title"]).strip()
+        m = SECTION_DASH_RE.match(t)
+        if m and not FILM_ONLY_RE.match(a["title"].split(" - ", 1)[0].strip()):
+            dash_count[(issue_mag.get(a["issue_id"]), m.group(1).strip().lower())] += 1
+    dash_sections = {k for k, n in dash_count.items() if n >= 3}
     for a in articles:
         ref = a["article_identifier"] or a["objectid"]
         if a["issue_id"] not in issue_ids:
@@ -125,6 +136,13 @@ def main():
         plain_title = re.sub(r"<[^>]+>", "", a["title"]).strip()
         if plain_title and not re.search(r"[.?!]$", plain_title):
             warnings["Title without final punctuation"].append(f"{ref}: {plain_title}")
+        # UPFI local rule on section names in titles (see README, "UPFI local rules")
+        if "S" in n1 and FILM_ONLY_RE.match(a["title"].strip()):
+            warnings["Short review titled with the film only (UPFI: 'Section name. Film title')"].append(f"{ref}: {plain_title}")
+        m = SECTION_DASH_RE.match(plain_title)
+        raw_prefix = a["title"].split(" - ", 1)[0].strip()
+        if m and not FILM_ONLY_RE.match(raw_prefix) and (issue_mag.get(a["issue_id"]), m.group(1).strip().lower()) in dash_sections:
+            warnings["Section name joined with ' - ' (UPFI: 'Section name. Article title')"].append(f"{ref}: {plain_title}")
 
     by_issue = collections.defaultdict(list)
     for a in articles:
