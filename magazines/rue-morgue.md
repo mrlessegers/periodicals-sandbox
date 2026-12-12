@@ -6,7 +6,7 @@ slug: "rue-morgue"
 publisher: ""
 periodical_type: "Magazine"
 issue_count: 3
-article_count: 0
+article_count: 66
 span: "2002–2023"
-years: [{"year": "2002", "issues": [{"id": "UPFI-TCC-PER-00506", "label": "no. 26 (Mar-Apr 2002)", "articles": 0, "cover": "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Rue%20Morgue%20Covers/UPFI-PER-2025-00506.webp"}]}, {"year": "2006", "issues": [{"id": "UPFI-TCC-PER-00507", "label": "no. 61 (Halloween 2006)", "articles": 0, "cover": "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Rue%20Morgue%20Covers/UPFI-PER-2025-00507.webp"}]}, {"year": "2023", "issues": [{"id": "UPFI-TCC-PER-00508", "label": "Special Cannes Edition 2023", "articles": 0, "cover": "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Rue%20Morgue%20Covers/UPFI-PER-2025-00508.webp"}]}]
+years: [{"year": "2002", "issues": [{"id": "UPFI-TCC-PER-00506", "label": "no. 26 (Mar-Apr 2002)", "articles": 0, "cover": "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Rue%20Morgue%20Covers/UPFI-PER-2025-00506.webp"}]}, {"year": "2006", "issues": [{"id": "UPFI-TCC-PER-00507", "label": "no. 61 (Halloween 2006)", "articles": 66, "cover": "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Rue%20Morgue%20Covers/UPFI-PER-2025-00507.webp"}]}, {"year": "2023", "issues": [{"id": "UPFI-TCC-PER-00508", "label": "Special Cannes Edition 2023", "articles": 0, "cover": "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Rue%20Morgue%20Covers/UPFI-PER-2025-00508.webp"}]}]
 ---

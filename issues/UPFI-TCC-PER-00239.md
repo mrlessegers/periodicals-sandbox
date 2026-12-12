@@ -19,9 +19,9 @@ availability: "No. Physical magazine available at the UPFI Film Archives and Lib
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
-checking: {"state": "no", "checked": 0, "total": 0, "by": [], "last": ""}
+checking: {"state": "no", "checked": 0, "total": 7, "by": [], "last": ""}
 history: [{"date": "2025-09-17", "date_display": "17 Sept 2025", "action": "Created", "who": "A. Mendizabal", "note": ""}]
 prev: null
 next: {"id": "UPFI-TCC-PER-00240", "label": "Vol. 2, no. 5 (Oct 1979)"}
-articles: []
+articles: [{"headings": {}, "find": "", "id": "upfiperiod_015281", "title": "Buck Rogers: The Movie and the Man", "creator": "Delson, James", "pages": "pp. 8-17 (10 p)", "nature": "I Interview", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_015282", "title": "Setting the Stage for the Future", "creator": "Stewart, Robert", "pages": "pp. 18-23, 60 (7 p)", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_015283", "title": "R. Cobb: Preproduction Artist on the SF Movie Alien", "creator": "Sunden, E.G., II", "pages": "pp. 24-35, 62 (13 p)", "nature": "I Interview", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_015284", "title": "From Night Until Dawn", "creator": "Stewart, Robert", "pages": "pp. 36-39, 52-55 (8 p)", "nature": "I Interview", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_015285", "title": "Starcrash", "creator": "Cozzi, Luigi", "pages": "pp. 40-47 (8 p)", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_015286", "title": "Why Superheroes Don't Work on TV", "creator": "Gold, Mike", "pages": "pp. 48-51, 61 (5 p)", "nature": "A Article", "abstract": ""}, {"headings": {}, "find": "", "id": "upfiperiod_015287", "title": "Pre-production Artwork from Alien: The Ultimate Hardcore SF Film", "creator": "", "pages": "pp. 56-59 (4 p)", "nature": "PH Photo Section", "abstract": ""}]
 ---
