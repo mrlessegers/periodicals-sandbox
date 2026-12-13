@@ -2,79 +2,328 @@
 
 A searchable index to the film magazines, journals and newsletters held by the **UP Film Institute (UPFI) Film Archives & Library**, University of the Philippines Diliman. Each issue gets a catalogue record, and each article in it gets its own record: source and pages, author, title as printed, type of article, an abstract where one has been written, and index headings for the people, organisations, films and subjects it discusses.
 
-Records follow the indexing standards of the International Federation of Film Archives (FIAF): the *P.I.P. Indexing Rules* and *FIAFCat Procedures* (v1.4, 2016), with FIAF country codes.
+Records follow the indexing standards of the International Federation of Film Archives (FIAF): the *P.I.P. Indexing Rules* and *FIAFCat Procedures* (v1.4, 2016), with FIAF country codes. Library of Congress Subject Headings (LCSH) can be added beside the FIAF subjects, and article titles follow RDA sentence case.
 
 **Site:** <https://mrlessegers.github.io/periodicals-sandbox/>
+**Cataloguing workbook:** [Google Sheet](https://docs.google.com/spreadsheets/d/1lh6cm1p5jBTre3AcBNxtWycF-Obe1z7JY3CG1HRpQUU/edit)
 
 > This repository is the **sandbox** for the redesign. It is where changes are tried before they reach the live index at [upfifilmarchives/periodicals](https://github.com/upfifilmarchives/periodicals). Nothing here changes the live site.
 
+## Contents
+
+- [At a glance](#at-a-glance)
+- [Workflow map](#workflow-map)
+- [Site map](#site-map)
+- [What the site offers](#what-the-site-offers)
+- [Collections](#collections)
+- [How the data is organised](#how-the-data-is-organised)
+- [Cataloguing standards](#cataloguing-standards)
+- [Staff sign-in and roles](#staff-sign-in-and-roles)
+- [Cataloguing tools](#cataloguing-tools)
+- [Checking and edit history](#checking-and-edit-history)
+- [Access requests](#access-requests)
+- [Publishing: the sync and its checks](#publishing-the-sync-and-its-checks)
+- [Images](#images)
+- [Scripts and GitHub Actions](#scripts-and-github-actions)
+- [Setting up and deploying](#setting-up-and-deploying)
+- [Replicating or copying this setup](#replicating-or-copying-this-setup)
+- [Repository layout](#repository-layout)
+- [UPFI local rules](#upfi-local-rules)
+- [Credits and licence](#credits-and-licence)
+
+## At a glance
+
+| | |
+| --- | --- |
+| **What** | Article-level index of film periodicals: 167 titles, 792 issues, about 14,500 article records (figures from `sheets/` at the time of writing; the home and About pages show live counts) |
+| **Site generator** | [CollectionBuilder-GH](https://github.com/CollectionBuilder/collectionbuilder-gh): Jekyll, Bootstrap, Lunr search, published by GitHub Pages |
+| **Source of truth** | A Google Sheet (the cataloguing workbook). The repository keeps a CSV copy of each tab in `sheets/` |
+| **Build** | Python scripts in `scripts/` turn the CSVs into the site's data file and one page per magazine, issue and article |
+| **Staff back end** | Google Apps Script bound to the Sheet (`apps-script/Code.gs`, `Form.html`), published as a web app. There is no other server |
+| **Sign-in** | Google sign-in for staff; roles *indexer* and *admin* |
+| **Standards** | FIAF P.I.P. Indexing Rules and FIAFCat Procedures v1.4; FIAF country codes; LCSH; RDA sentence case for titles |
+
+## Workflow map
+
+How a record travels from the shelf to the public site. Solid arrows are the main path; dotted arrows are optional routes.
+
+```mermaid
+flowchart TD
+    subgraph SRC["1. Source material"]
+        A1["Print issue on the shelf"]
+        A2["Scan of the issue<br/>(PDF / CBR in a project folder,<br/>or an Internet Archive copy)"]
+    end
+
+    subgraph DRAFT["2. Draft records"]
+        B1["Draft articles from Crossref<br/>(GitHub Action)"]
+        B2["Draft articles from the web<br/>(GitHub Action: HKFA, BOMB,<br/>Internet Archive contents pages)"]
+        B3["drafts/*.csv"]
+        B4["Sheet: Draft articles tab<br/>(UPFI Index > Import draft articles)"]
+        B5["Indexer checks each row against<br/>the page, picks Nature 1, ticks add"]
+    end
+
+    subgraph CAT["3. Catalogue"]
+        C1["New magazine form<br/>(duplicate title warning)"]
+        C2["New issue form<br/>(next UPFI-TCC-PER-NNNNN id,<br/>source heading, holdings, cover)"]
+        C3["New article form<br/>(FIAF headings, LoC / Wikidata<br/>lookups, LCSH builder)"]
+        C4["Add batch articles<br/>(table: add or edit many rows)"]
+        C5["Typing straight into the Sheet"]
+    end
+
+    subgraph SHEET["Google Sheet (cataloguing workbook)"]
+        D1["Periodicals / Issues / Articles tabs"]
+        D2["Authority tabs<br/>(new headings marked 'to be checked')"]
+        D3["indexing_history<br/>(Edited; name) (Checked; name)"]
+    end
+
+    subgraph CHK["4. Check"]
+        E1["Checker picks a name in Checked by<br/>(or Mark unchecked articles as checked)"]
+        E2["Edit a record / Edit this record<br/>for corrections"]
+        E3["Title case review tab<br/>(sentence-case suggestions)"]
+    end
+
+    subgraph PUB["5. Publish (Sync from Google Sheet, hourly or by hand)"]
+        F1["pull_sheet.py<br/>download tabs to sheets/"]
+        F2{"validate.py<br/>FIAF + UPFI rules"}
+        F3["make_web_images.py<br/>WebP covers and page scans"]
+        F4["title_case.py<br/>drafts/title-case-review.csv"]
+        F5["build_site_data.py<br/>data file + magazine, issue,<br/>article and index pages"]
+        F6["Commit to main"]
+        F7["GitHub Pages (Jekyll)<br/>public site"]
+        FX["Run stops: errors listed<br/>in the Action summary"]
+    end
+
+    A1 --> C2
+    A2 -.-> B1
+    A2 -.-> B2
+    A2 --> C3
+    B1 --> B3
+    B2 --> B3
+    B3 --> B4 --> B5 -->|"Add ticked drafts to Articles"| D1
+    C1 --> D1
+    C2 --> D1
+    C3 --> D1
+    C3 --> D2
+    C4 --> D1
+    C5 --> D1
+    D1 --> D3
+    D1 --> E1 --> D3
+    E2 --> D1
+    D1 --> F1 --> F2
+    F2 -->|"errors"| FX
+    FX -.->|"fix in the Sheet"| D1
+    F2 -->|"no errors"| F3 --> F4 --> F5 --> F6 --> F7
+    F4 -.-> E3 -.-> D1
+```
+
+Reading-room access requests run beside this, on their own private spreadsheet:
+
+```mermaid
+flowchart LR
+    R1["Visitor adds issues or articles<br/>to the request list<br/>(issue and article pages)"]
+    R2["Request access page<br/>(/request-access.html)"]
+    R3["Apps Script<br/>submitAccessRequest"]
+    R4[("Private Requests spreadsheet<br/>AR-YYYYMMDD-NNN")]
+    R5["Email to upfi.research.upd<br/>and upfi.archives.upd<br/>(Reply-to: requester)"]
+    R6["Admin signs in:<br/>Access requests page<br/>(/requests.html)"]
+    R7["Set status: New, Approved,<br/>Scheduled, Done, Declined<br/>+ visit date, time, note"]
+    R8["Save and email requester"]
+
+    R1 --> R2 --> R3
+    R3 --> R4
+    R3 --> R5
+    R4 --> R6 --> R7 --> R8
+    R7 --> R4
+```
+
+## Site map
+
+Pages marked *staff* are reached through [Staff sign in](#staff-sign-in-and-roles); their links are hidden from visitors, and every save is checked again by the Apps Script.
+
+```mermaid
+flowchart TD
+    HOME["Home /<br/>cover wall, search, figures"]
+
+    subgraph PUBLIC["Public pages"]
+        MAGS["Magazines /magazines/<br/>cover wall or sortable list"]
+        MAG["Magazine /magazines/SLUG.html<br/>issues by year, search in this magazine"]
+        ISS["Issue /issues/ISSUE-ID.html<br/>contents, abstracts, Add to request list"]
+        ART["Article /articles/OBJECTID.html<br/>record, headings, LCSH, citation"]
+        ITEM["/item.html?id=…<br/>forwards old record links"]
+        BROWSE["Browse /browse.html<br/>filters: magazine, year, type,<br/>people, films, subjects, LCSH"]
+        SEARCH["Search /search/<br/>plain or fielded queries"]
+        IDX["Indexes /indexes.html"]
+        SUBJ["Subjects /subjects.html"]
+        LCS["LC subjects /lc-subjects.html"]
+        BIO["Film personalities /biographical.html"]
+        CORP["Film organisations /corporate.html"]
+        TITLES["Film titles /titles.html"]
+        ABOUT["About /about.html<br/>collections, standards, access, privacy"]
+        REQ["Request access /request-access.html<br/>request list, visit form"]
+    end
+
+    subgraph STAFF["Staff pages"]
+        SIGN["Staff sign in /sign-in.html<br/>Google, or an older cataloguer key"]
+        CATP["Catalogue /catalogue.html"]
+        T1["New magazine ?mode=magazine"]
+        T2["New issue ?mode=issue"]
+        T3["New article ?mode=article"]
+        T4["Add batch articles ?mode=bulk"]
+        T5["Issue covers ?mode=cover"]
+        T6["Edit a record ?mode=edit"]
+        REQS["Access requests /requests.html<br/>admins and named staff"]
+        STF["Staff /staff.html<br/>admins only"]
+    end
+
+    HOME --> MAGS --> MAG --> ISS --> ART
+    HOME --> BROWSE --> ART
+    HOME --> SEARCH --> ART
+    HOME --> IDX
+    IDX --> SUBJ & LCS & BIO & CORP & TITLES
+    SUBJ & LCS & BIO & CORP & TITLES --> BROWSE
+    HOME --> ABOUT --> REQ
+    ISS --> REQ
+    ART --> REQ
+    ITEM --> ART
+    ITEM --> ISS
+
+    HOME -.->|"footer: Staff sign in"| SIGN --> CATP
+    CATP --> T1 & T2 & T3 & T4 & T5 & T6
+    CATP --> REQS
+    CATP --> STF
+    MAG -.->|"Edit this record (staff)"| T6
+    ISS -.->|"Edit this record (staff)"| T6
+    ART -.->|"Edit this record (staff)"| T6
+```
+
+The top menu shows Home, Magazines, Browse, Indexes (with the six index pages), About and, for signed-in staff, Catalogue (`_data/config-nav.csv`). The search box in the menu opens `/search/`. A few CollectionBuilder pages are still in `pages/` but not in the menu: `/data.html`, `/timeline.html`, `/map.html`, `/locations.html`. `sitemap.xml` lists every page for search engines (the site is set to `noindex` while it is a sandbox).
+
 ## What the site offers
 
-- **Magazines**: a cover wall of every title. Each magazine page lists its issues by year and lets you search all of its articles.
-- **Issue and article pages**: the contents of each issue, with abstracts and headings. Every article has its own page with a citation.
+- **Magazines**: a cover wall of every title, or a sortable list. Each magazine page lists its issues by year and lets you search all of its articles.
+- **Issue and article pages**: the contents of each issue, with abstracts and headings. Every article has its own page with a citation, its FIAF headings and any LC subject headings.
 - **Browse**: filters for magazine, year, type of article, people, films, subjects and LC subject headings.
 - **Search**: plain words or fielded queries such as `author:"Lumbera"`, `film:Himala`, `subject:censorship`, `year:1985`, with `OR` and `-` (NOT).
 - **Indexes**: A–Z lists of subjects, LC subjects, film personalities, organisations and film titles, with *see* and *see also* references.
 - **Request access**: readers add issues or articles to a request list and send it as one reading-room request. Staff manage requests on the Requests page.
-- **Catalogue**: forms for cataloguers to add or edit magazines, issues and articles, in batches if needed, and to upload covers. Shown only to staff who sign in with their Google account (admins also manage staff accounts and access requests); see [apps-script/README.md](apps-script/README.md#staff-sign-in).
+- **Catalogue** (staff): forms to add or edit magazines, issues and articles, in batches if needed, and to upload covers.
 
-## How it works
+## Collections
 
-```
-Google Sheet (cataloguing workbook)
-   │  hourly "Sync from Google Sheet" Action
-   ▼
-sheets/*.csv ──► validate.py (FIAF + UPFI rules; errors stop the sync)
-   │
-   ▼
-build_site_data.py ──► _data/, magazines/, issues/, articles/, indexes/, assets/data/
-   │
-   ▼
-GitHub Pages (Jekyll) publishes the site
-```
+The UPFI Film Archives & Library holds three collections. The About page describes each one.
 
-1. Cataloguers work in the **[cataloguing workbook](https://docs.google.com/spreadsheets/d/1lh6cm1p5jBTre3AcBNxtWycF-Obe1z7JY3CG1HRpQUU/edit)**, directly or through the site's Catalogue page. The Sheet's **UPFI Index** menu and the Catalogue page both run on the Apps Script in `apps-script/`.
-2. The **Sync from Google Sheet** Action downloads the Sheet, checks it and rebuilds the site. It is scheduled hourly, but GitHub usually runs it only a few times a day. To publish straight away, run it from the **Actions** tab.
-3. The Sheet must stay shared as "Anyone with the link: Viewer" so the sync can read it.
+| Collection | In the index | How the data marks it |
+| --- | --- | --- |
+| **Teddy Co Film Periodical Collection** (donated December 2024) | All 792 issues catalogued so far | Issues tab `source` = `Teddy Co Collection`, `location` = `Teddy Co Periodical Collection Section`, identifiers `UPFI-TCC-PER-NNNNN` |
+| **UPFI Film Periodical Collection** (the Institute's own magazines and journals) | Not yet catalogued | Planned: `source` = `UPFI Periodicals Collection`, identifiers `UPFI-PER-…` |
+| **UPFI News Clippings** (Philippine press clippings since 1976) | Not yet catalogued | Planned as a separate collection with its own records |
 
-Generated files (`_data/upfifilmperiodical-index.csv`, `magazines/`, `issues/`, `articles/`, `indexes/`, `assets/data/`) are rebuilt on every sync. **Edit the Sheet, not these files.**
+The collection is recorded on each **issue**, not on the magazine, because one magazine title can be held in more than one collection. The Issues tab's `copies` column records duplicate copies of the same issue.
 
 ## How the data is organised
 
 | Sheet tab | File | One row per |
 | --- | --- | --- |
-| Periodicals | `sheets/periodicals.csv` | magazine or journal title |
-| Issues | `sheets/issues.csv` | issue (linked to its periodical by name) |
-| Articles | `sheets/articles.csv` | article (linked to its issue by `issue_id`) |
+| Periodicals | `sheets/periodicals.csv` | magazine or journal title (`periodical_name`, type, publisher, FIAF country, language) |
+| Issues | `sheets/issues.csv` | issue, linked to its periodical by name (`identifier` such as `UPFI-TCC-PER-00001`, volume, number, month, date, source heading, cover, holdings, `source` collection, indexing history) |
+| Articles | `sheets/articles.csv` | article, linked to its issue by `issue_id` (pages, title, creator, Nature 1 and 2, abstract, language, biographical / corporate / film / TV / subject headings, `lcsh_subject`, `checked_by`, `date_checked`, indexing history) |
 | Countries, Nature 1, Nature 2 | `sheets/authorities/` | FIAF code |
 | Persons, corporate bodies, films, TV titles, subjects | `sheets/authorities/` | approved heading (`use_for` holds other forms) |
+| Draft articles | (Sheet only) | an article drafted from Crossref or the web, waiting to be checked |
+| Title case review | (Sheet only, filled from `drafts/title-case-review.csv`) | an article title in Title Case, with a suggested sentence-case form |
 
-Year, periodical, publisher, volume, number and month are entered once on the issue and copied onto each of its articles when the site is built. FIAF subject and corporate-name lists are in `data/fiaf/`, and the list of indexers is in `data/indexers.csv`.
+Year, periodical, publisher, volume, number and month are entered once on the issue and copied onto each of its articles when the site is built. The tab IDs are in `sheets/source.json`. FIAF subject and corporate-name lists are in `data/fiaf/`, and the list of indexers is in `data/indexers.csv`.
+
+The words matter on the site: an article is **catalogued** when it has a record, and **indexed** when it also has subject headings.
+
+## Cataloguing standards
+
+- **FIAF P.I.P. Indexing Rules and FIAFCat Procedures v1.4 (2016).** Record layout (Source, Page, Author, Title, Nature 1 and 2, Abstract, headings), Nature codes, and the forms of headings.
+- **FIAF country codes**, not ISO: `JA` is Japan, `SP` Spain, `CN` Canada, `PH` the Philippines. The list is the Countries tab.
+- **Headings.** Persons and corporate bodies are stored as `HEADING (F Film)`; films as `TITLE (CC, Director, Year)`, e.g. `INSIANG (PH, Lino Brocka, 1976)`. Subjects come from the FIAF General Subjects list (1,770 headings) and corporate names from the FIAF Corporate Names list (997), plus local additions marked `source = UPFI local`.
+- **Outside authorities.** The article form looks names up in the Library of Congress name authorities (id.loc.gov) and films in Wikidata, and converts results to FIAF form before they are added.
+- **LCSH.** An optional `lcsh_subject` field holds Library of Congress Subject Headings as LC writes them, `Heading--Subdivision--Subdivision`, several separated by `; `.
+- **Article titles.** RDA sentence case, no trailing full stop added; a section name and the article's own title are joined as `Section. Title`; film titles inside a title are italicised and keep their own capitalisation. Details are under [UPFI local rules](#upfi-local-rules).
+
+## Staff sign-in and roles
+
+Staff sign in at `/sign-in.html` with a Google account. The Apps Script checks the sign-in with Google, then looks the email up in its staff list, which is kept in the script's properties (not in the Sheet, which anyone with the link can view). A sign-in lasts 14 days in that browser.
+
+| Role | Can |
+| --- | --- |
+| **indexer** | use the cataloguing forms: new and edited records, batch articles, covers, LoC and Wikidata lookups, checking |
+| **admin** | everything an indexer can, plus **Access requests** and the **Staff** tab (add, change and remove staff; turn off older keys) |
+
+Visitors do not see the Catalogue menu link, the *Edit this record* buttons, or the Access requests and Staff tabs; they get a small *Staff sign in* link in the footer. Hiding these is for tidiness only: the script checks the sign-in and role on every call. Older cataloguer keys still sign in as indexers until an admin turns keys off. `assets/js/staff-session.js` handles the session in the browser. Setup steps are in [apps-script/README.md](apps-script/README.md#staff-sign-in).
+
+## Cataloguing tools
+
+The same forms run in two places: on the website's Catalogue page, and inside the Sheet from the **UPFI Index** menu. Both write to the Sheet. `catalogue.html` is generated from `apps-script/Form.html` by `scripts/build_catalogue_page.py`.
+
+| Catalogue tab | What it does |
+| --- | --- |
+| **New magazine** | Adds a Periodicals row; warns when a similar title exists |
+| **New issue** | Adds an Issues row under a magazine: next identifier, source heading such as *Asian Trash Cinema, Vol. 2, no. 3 (March 1995)*, holdings copied from the magazine's latest issue, optional cover upload |
+| **New article** | The FIAF record layout, with a search box over each authority list (finds *use for* terms, shows broader and related terms and scope notes), LoC and Wikidata lookups, the LCSH builder, and a sentence-case hint under the title. A heading not on the list can be proposed and is added marked *to be checked* |
+| **Add batch articles** | Pick an issue once, then fill or paste an editable table of rows (title, creator, pages, Nature 1 and 2, abstract, language). Choosing an issue also loads its existing articles for editing |
+| **Issue covers** | Upload a cover photo or scan (stored in a Google Drive folder) or paste a web address |
+| **Edit a record** | Find a magazine, issue or article and correct it. Renaming a magazine or editing an issue updates the source heading and holdings of everything under it. Magazine, issue and article pages show signed-in staff an *Edit this record* button |
+| **Access requests**, **Staff** | See below; admins only |
+
+The Sheet's menu also has **Import FIAF authority lists**, **Import draft articles (Crossref, web)** and **Add ticked drafts to Articles…**, plus the set-up items for checking, staff sign-in and access requests. The full menu is described in [apps-script/README.md](apps-script/README.md).
+
+## Checking and edit history
+
+- Every save from the forms adds `(Edited; name)` to the record's `indexing_history`, but only when something changed. Typing in the Sheet adds `(Edited in the Sheet; name)` once per row per day, using the name each indexer sets under **My name for Sheet edits…**.
+- **Checking.** Picking a name in the Articles tab's **Checked by** column fills **Date checked** and adds `(Checked; name)` to the history; clearing it adds `(Check removed)`. In the forms, an article's edit view has a Checking section, an issue's edit view shows how many of its articles are checked and offers **Mark unchecked articles as checked**, and the Edit finder ticks checked articles. An issue's status is worked out from its articles (`scripts/checking.py`). Past "Entry Checked" history notes count as checks.
+- New headings proposed from the form carry a *to be checked* note and `source = UPFI local`, so a checker can filter for them in the authority tabs.
+
+## Access requests
+
+Visitors ask to consult periodicals in the reading room at `/request-access.html`. Issue and article pages have **Add to request list**; the list (kept in the browser) is sent as one request. No sign-in is needed. The script saves each request to a separate, private spreadsheet with a number such as `AR-20261215-001` and emails `upfi.research.upd@up.edu.ph` and `upfi.archives.upd@up.edu.ph` with Reply-to set to the requester. UPFI and other UP System users must give a UP student or employee number.
+
+Admins (and staff named under *Access request staff…*) manage requests at `/requests.html`: status New, Approved, Scheduled, Done or Declined, visit date, time and note, and **Save and email requester**. Requests are refused for weekends and for dates less than two working days ahead, and are kept for six months (see the About page's Privacy section). Setup is in [apps-script/README.md](apps-script/README.md#access-requests).
+
+## Publishing: the sync and its checks
+
+The **Sync from Google Sheet** Action (`.github/workflows/sync-from-sheet.yml`) is scheduled hourly at :17, though GitHub usually runs it only a few times a day. To publish straight away, run it from the **Actions** tab. Each run:
+
+1. downloads the Sheet's tabs into `sheets/` (`pull_sheet.py`); the Sheet must stay shared as *Anyone with the link: Viewer*;
+2. checks them against FIAF and UPFI rules (`validate.py`). **Errors stop the run** and are listed in the run summary; warnings are a to-do list;
+3. makes web copies of new covers and page scans (`make_web_images.py --pages`);
+4. writes the title-case review list (`title_case.py`);
+5. rebuilds the site data and pages (`build_site_data.py`), commits, and GitHub Pages publishes the site.
+
+Generated files (`_data/upfifilmperiodical-index.csv`, `magazines/`, `issues/`, `articles/`, `indexes/`, `assets/data/`, `catalogue.html`) are rebuilt by scripts. **Edit the Sheet (or `Form.html`), not these files.**
 
 ## Images
 
-Covers and article page scans are served from small WebP copies in `objects/web/`: covers about 50 KB each (787 covers, about 41 MB instead of 328 MB), page scans about 160 KB each (1,245 scans, about 195 MB). `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new scans automatically. Full-resolution master scans are kept outside GitHub. More detail is in [SANDBOX.md](SANDBOX.md).
+Covers and article page scans are served from small WebP copies in `objects/web/`: covers about 50 KB each (787 covers, about 41 MB instead of 328 MB), page scans about 160 KB each (1,245 scans, about 195 MB). `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new scans automatically. `build_site_data.py` uses the web copy wherever one exists; the Sheet keeps the original links. Full-resolution master scans are kept outside GitHub. More detail is in [SANDBOX.md](SANDBOX.md).
 
-## Scripts
+## Scripts and GitHub Actions
 
 | Script | What it does |
 | --- | --- |
 | `scripts/pull_sheet.py` | Downloads the Sheet's tabs into `sheets/` |
 | `scripts/validate.py` | Checks the tabs against FIAF and UPFI rules. Errors block publishing; warnings are a to-do list |
 | `scripts/build_site_data.py` | Builds the site data and all generated pages (calls `build_pages`, `build_articles`, `build_browse`, `build_heading_index`) |
+| `scripts/title_case.py` | Finds Title Case article titles and suggests sentence case (`drafts/title-case-review.csv`) |
+| `scripts/checking.py` | Works out which articles and issues have been checked |
 | `scripts/make_web_images.py` | Makes web-size WebP copies of covers, and with `--pages` of article page scans |
 | `scripts/build_catalogue_page.py` | Builds `catalogue.html` from `apps-script/Form.html` |
-| `scripts/checking.py` | Works out which articles and issues have been checked |
 | `scripts/fetch_crossref_drafts.py`, `scripts/fetch_web_drafts.py` | Draft article lists for uncatalogued issues from Crossref and publishers' sites |
 | `scripts/migrate_legacy.py` | One-time conversion from the live site's single CSV (see `migration-report.md`) |
 
-GitHub Actions (in `.github/workflows/`):
+| Action | When | What it does |
+| --- | --- | --- |
+| **Sync from Google Sheet** | hourly, or by hand | the publishing run above |
+| **Validate index** | every change to `sheets/` or `scripts/` | runs `validate.py` |
+| **Draft articles from Crossref** | by hand | writes `drafts/crossref-articles.csv` |
+| **Draft articles from the web** | by hand | writes `drafts/web-articles.csv` (HKFA Newsletter, BOMB, Internet Archive scans) |
 
-- **Sync from Google Sheet**: hourly, or run by hand.
-- **Validate index**: runs on every change to `sheets/` or `scripts/`.
-- **Draft articles from Crossref** and **Draft articles from the web**: run by hand. Drafts go to `drafts/` and are imported into the Sheet's Draft articles tab for checking.
+## Setting up and deploying
 
-## Building the site locally
+**Build the site locally**
 
 ```sh
 bundle install
@@ -83,6 +332,96 @@ bundle exec jekyll serve
 ```
 
 A full build takes about 4–5 minutes because the site has over 14,000 article pages.
+
+**GitHub Pages.** Pages publishes from `main` (root). Under *Settings → Actions → General*, workflow permissions must be *Read and write* so the sync can commit.
+
+**Apps Script (once).** In the workbook, *Extensions → Apps Script*: paste `apps-script/Code.gs` and an HTML file named `Form` from `apps-script/Form.html`, reload, and run **UPFI Index → Import FIAF authority lists**. Then *Deploy → New deployment → Web app* (Execute as: Me; Who has access: Anyone) and put the `/exec` URL in `_config.yml` as `cataloguer-api`. After any change to `Code.gs`, publish with *Manage deployments → Edit → New version* so the URL stays the same.
+
+**Staff sign-in (once).** Create a Google Cloud OAuth client (Web application, origin `https://mrlessegers.github.io`), run **Set up staff sign-in (Google)…**, add yourself as admin, and publish a new version.
+
+**Access requests (once).** Run **Set up access requests**, allow email and spreadsheet permissions, and publish a new version.
+
+Step-by-step instructions for all three are in [apps-script/README.md](apps-script/README.md). To run a copy of the index somewhere else, see the next section.
+
+## Replicating or copying this setup
+
+Everything needed to run another copy of the index is in this repository and the Google Sheet. A copy can be the same index under a new owner (for example moving it to the UPFI GitHub organisation), or a fresh, empty index for another archive or collection. Nothing needs a paid service: GitHub Pages, GitHub Actions, Google Sheets and Apps Script are all free at this size.
+
+```mermaid
+flowchart LR
+    S1["1. Copy the repository"] --> S2["2. Turn on Pages<br/>and Actions"]
+    S2 --> S3["3. Copy the Google Sheet<br/>(the script comes with it)"]
+    S3 --> S4["4. Point the repo at<br/>the new Sheet"]
+    S4 --> S5["5. Change the hardcoded<br/>addresses"]
+    S5 --> S6["6. Deploy the script<br/>as a web app"]
+    S6 --> S7["7. Staff sign-in and<br/>access requests"]
+    S7 --> S8["8. Run the sync<br/>and check the site"]
+```
+
+**1. Copy the repository.** Either transfer it (*Settings → General → Transfer ownership*, which keeps history, issues and pull requests, and GitHub redirects the old address), or make a new repository and push a copy:
+
+```sh
+git clone https://github.com/mrlessegers/periodicals-sandbox.git
+cd periodicals-sandbox
+git remote set-url origin https://github.com/NEW-OWNER/NEW-NAME.git
+git push -u origin main
+```
+
+A GitHub *fork* also works, but forks of public repositories must stay public and do not run scheduled Actions until you turn them on. The repository is about 350 MB with the web images; GitHub Pages sites must stay under 1 GB.
+
+**2. Turn on GitHub Pages and Actions.** In the new repository:
+
+- *Settings → Pages*: Source *Deploy from a branch*, branch `main`, folder `/ (root)`.
+- *Settings → Actions → General*: allow Actions, and set *Workflow permissions* to **Read and write**, so the sync can commit the rebuilt pages.
+- On the *Actions* tab, enable workflows if GitHub asks (it does for forks and copied repositories).
+
+**3. Copy the Google Sheet.** Open the cataloguing workbook and use *File → Make a copy*. The copy includes the bound Apps Script (`Code.gs` and `Form`), but not the script's stored settings: staff list, Google client ID, cataloguer keys, the access-requests spreadsheet and the covers folder all start empty in the copy. Then:
+
+- Share the copy as **Anyone with the link: Viewer** (the sync reads it without signing in).
+- For a **fresh, empty index**, delete the data rows (keep the header row) in **Periodicals**, **Issues**, **Articles** and **Draft articles**, and keep the authority tabs (Countries, Nature 1, Nature 2, Subjects, Corporate bodies). Clear Persons, Films and TV titles too if the new index should build its own lists. If you start from a blank workbook instead, the tabs and column headings must match the CSV headers in `sheets/`, and **UPFI Index → Import FIAF authority lists** fills Subjects and Corporate bodies.
+
+**4. Point the repository at the new Sheet.** In `sheets/source.json`, set `spreadsheet_id` (the long id in the Sheet's address) and the `gid` of each tab (the number after `#gid=` when the tab is open). For a fresh index, also empty `sheets/*.csv` down to their header rows, or just run the sync, which overwrites them.
+
+**5. Change the hardcoded addresses.** These are the only places that name this repository, its site or UPFI's inboxes:
+
+| File | Setting | Change to |
+| --- | --- | --- |
+| `apps-script/Code.gs` | `FIAF_BASE`, `DRAFT_BASE` | `https://raw.githubusercontent.com/NEW-OWNER/NEW-NAME/main/…` |
+| `apps-script/Code.gs` | `SITE_URL` | the new site address (used in the staff email link) |
+| `apps-script/Code.gs` | `REQUEST_INBOXES` | the email addresses that should receive access requests |
+| `apps-script/Form.html` | `TC_URL` | `https://raw.githubusercontent.com/NEW-OWNER/NEW-NAME/main/assets/data/title-case.json`, then run `python3 scripts/build_catalogue_page.py` |
+| `_config.yml` | `title`, `tagline`, `description`, `author`, `organization-name`, `organization-link`, `source-code` | the new collection's details |
+| `_config.yml` | `noindex` | `false` once the site should appear in search engines |
+| `scripts/fetch_crossref_drafts.py`, `scripts/fetch_web_drafts.py` | `User-Agent` | the new repository address |
+| `pages/about.md`, `README.md` | text | the new collection, contacts and credits |
+| `assets/img/` | logo and favicon | the new organisation's logo |
+
+The generated pages, the cover links and `scripts/make_web_images.py` work out the site address from the repository name, so they update on the next sync. `make_web_images.py` copies covers and page scans from the live UPFI repository (`LIVE_PREFIX`); a new archive with its own scans should either put them in its own repository and change `LIVE_PREFIX`, or upload covers through the **Issue covers** tab, which stores them in Google Drive.
+
+**6. Deploy the script as a web app.** In the copied Sheet, open *Extensions → Apps Script*, paste the edited `Code.gs` (and `Form.html` if you changed it), save, reload the Sheet and allow the permissions when asked. Then *Deploy → New deployment → Web app* (Execute as: **Me**, Who has access: **Anyone**), copy the `/exec` URL and set it as `cataloguer-api` in `_config.yml`. Emails and Drive files belong to whichever Google account deploys the script, so use an institutional account rather than a personal one.
+
+**7. Staff sign-in and access requests.** Make a Google Cloud OAuth client (*Web application*) whose *Authorized JavaScript origins* list the new site's origin (for example `https://new-owner.github.io`), publish the consent screen as *External*, then run **UPFI Index → Set up staff sign-in (Google)…**, paste the client ID and add yourself as admin. Run **Set up access requests** to make the new private Requests spreadsheet. Publish a new version of the deployment after each change to the script (*Manage deployments → Edit → New version*). Staff sign in again at the new address: sign-ins and the browser request list are stored per site. Old cataloguer keys do not carry over; add staff accounts from the **Staff** tab instead. The full steps are in [apps-script/README.md](apps-script/README.md).
+
+**8. Run the sync and check.** Run **Sync from Google Sheet** from the *Actions* tab. If `validate.py` reports errors, fix them in the Sheet and run it again. When it passes, open the site, sign in, save a test record from the Catalogue page, run the sync again and check the record appears. Then send a test access request and check both inboxes.
+
+**Moving the existing UPFI index** (rather than starting a new one) needs only steps 1, 2, 5, 6 and 7: keep the same Sheet, update the addresses, paste the new `Code.gs`, publish a new version, add the new origin to the existing OAuth client, and tell indexers to sign in again at the new address.
+
+## Repository layout
+
+| Path | What is in it |
+| --- | --- |
+| `sheets/` | CSV copy of each Sheet tab (`authorities/` for the heading lists) |
+| `scripts/` | build, check, image and draft scripts |
+| `apps-script/` | `Code.gs` and `Form.html` for the Sheet and the Catalogue page |
+| `_layouts/`, `_includes/`, `_sass/`, `assets/` | site templates, styles and JavaScript (`assets/js/staff-session.js`, `request-list.js`) |
+| `_data/` | site configuration CSVs and the generated data file |
+| `pages/`, `index.md` | hand-written pages: About, Browse, Search, Request access, home |
+| `magazines/`, `issues/`, `articles/`, `indexes/` | generated pages |
+| `catalogue.html`, `requests.html`, `staff.html`, `sign-in.html` | staff pages |
+| `objects/web/` | web-size covers and page scans |
+| `data/` | FIAF authority lists and the indexers list |
+| `drafts/` | draft article lists and the title-case review |
+| `docs/` | CollectionBuilder metadata notes |
 
 ## UPFI local rules
 
