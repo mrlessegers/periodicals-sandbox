@@ -25,7 +25,8 @@ MONTH = r"(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec|Spring|Summer|Autu
 MONTH_RE = re.compile(rf"^{MONTH}(-{MONTH})*$")
 PAGES_RE = re.compile(r"^(p\. \d+|pp\. \d+-\d+(, ?\d+(-\d+)?)*|pp\. \d+(, ?\d+(-\d+)?)+|insert .+|Web \[n\.p\.\])( \(\d+ p\))?$")
 AUTHOR_RE = re.compile(r"^[^,]+, [^,]+$")
-# Collective bylines that need no "Last, First" form (keep in step with COLLECTIVE_RE in apps-script/Form.html).
+# Collective bylines that need no "Last, First" form and no check. Other names with no comma are accepted as
+# collective or corporate bylines but listed for checking (the Catalogue forms accept any of them).
 COLLECTIVE_RE = re.compile(r"^(the )?(editors?|editorial (staff|board|team)|staff|staff writers?|others)$", re.I)
 SECTION_DASH_RE = re.compile(r"^([^-:]{2,40}?) - (?=\S)")  # "Opening shots - Must-see movies."
 FILM_ONLY_RE = re.compile(r"^<em>[^<]+</em>\.?$")  # title is just an italicised film title
@@ -132,7 +133,10 @@ def main():
             warnings["No abstract (FIAF: obligatory except film reviews)"].append(ref)
         for au in split_multi(a["creator"]):
             if not AUTHOR_RE.match(au) and not COLLECTIVE_RE.match(au):
-                warnings["Author not in form 'Last, First'"].append(f"{ref}: {au}")
+                if "," not in au:
+                    warnings["Creator with no comma: check it is a collective or corporate byline, not a person"].append(f"{ref}: {au}")
+                else:
+                    warnings["Author not in form 'Last, First'"].append(f"{ref}: {au}")
         if a["pages"] and not PAGES_RE.match(a["pages"]):
             warnings["Page field in an unexpected form"].append(f'{ref}: {a["pages"]}')
         check_articles(a, ref, indexer_names, indexer_variants, today)
