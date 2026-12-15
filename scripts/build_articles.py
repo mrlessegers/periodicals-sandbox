@@ -189,7 +189,8 @@ def build(periodicals, issues, articles, slugs):
                 "rightsstatement": a.get("rightsstatement") or issue.get("rightsstatement", ""),
                 "source": a.get("source") or issue.get("source", ""),
                 "indexing_history": a.get("indexing_history", ""),
-                "history": checking.history_entries(a.get("indexing_history")),
+                "history": checking.history_entries(a.get("indexing_history"),
+                                                   any((a.get(f) or "").strip() for f in build_pages.HEADING_FIELDS)),
                 "checked": check_info(a),
             }
             (OUT_DIR / f"{a['objectid']}.md").write_text(build_pages.front_matter(page), encoding="utf-8")

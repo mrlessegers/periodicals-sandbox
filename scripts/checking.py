@@ -64,10 +64,14 @@ def long_date(iso):
     return f"{int(m.group(3))} {MONTHS[int(m.group(2)) - 1]} {m.group(1)}"
 
 
-def history_entries(text):
+def history_entries(text, has_headings=None):
+    """Display entries. "Indexed" means the record has subject headings, so for an article with none
+    (has_headings=False) an older "Created & Indexed" entry is shown as plain "Created"."""
     out = []
     for e in parse_history(text):
         action = ACTION_LABEL.get(e["action"].lower(), e["action"])
+        if has_headings is False and e["action"].lower() == "created & indexed":
+            action = "Created"
         out.append({"date": e["date"], "date_display": long_date(e["date"]), "action": action,
                     "who": e["who"], "note": e["note"]})
     return out
@@ -82,7 +86,9 @@ def is_uncheck(entry):
 
 
 def is_edit(entry):
-    return bool(re.search(r"\bedited\b", entry["action"], re.I))
+    """Edits and headings added later ("Indexed" on its own, not "Created & Indexed")."""
+    a = entry["action"].strip().lower()
+    return bool(re.search(r"\bedited\b", a)) or a == "indexed"
 
 
 def check_status(row):
