@@ -25,6 +25,8 @@ MONTH = r"(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec|Spring|Summer|Autu
 MONTH_RE = re.compile(rf"^{MONTH}(-{MONTH})*$")
 PAGES_RE = re.compile(r"^(p\. \d+|pp\. \d+-\d+(, ?\d+(-\d+)?)*|pp\. \d+(, ?\d+(-\d+)?)+|insert .+|Web \[n\.p\.\])( \(\d+ p\))?$")
 AUTHOR_RE = re.compile(r"^[^,]+, [^,]+$")
+# Collective bylines that need no "Last, First" form (keep in step with COLLECTIVE_RE in apps-script/Form.html).
+COLLECTIVE_RE = re.compile(r"^(the )?(editors?|editorial (staff|board|team)|staff|staff writers?|others)$", re.I)
 SECTION_DASH_RE = re.compile(r"^([^-:]{2,40}?) - (?=\S)")  # "Opening shots - Must-see movies."
 FILM_ONLY_RE = re.compile(r"^<em>[^<]+</em>\.?$")  # title is just an italicised film title
 FILM_RE = re.compile(r"^(?P<title>.+) \((?P<countries>[A-Z]{1,3}(/[A-Z]{1,3})*), (?P<rest>.*)\)$")
@@ -129,7 +131,7 @@ def main():
         if not a["abstract"].strip() and not (set(n1) & REVIEW_NATURES):
             warnings["No abstract (FIAF: obligatory except film reviews)"].append(ref)
         for au in split_multi(a["creator"]):
-            if au != "others" and not AUTHOR_RE.match(au):
+            if not AUTHOR_RE.match(au) and not COLLECTIVE_RE.match(au):
                 warnings["Author not in form 'Last, First'"].append(f"{ref}: {au}")
         if a["pages"] and not PAGES_RE.match(a["pages"]):
             warnings["Page field in an unexpected form"].append(f'{ref}: {a["pages"]}')
