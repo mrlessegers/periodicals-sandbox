@@ -14,7 +14,9 @@
  *   My name for Sheet edits…  the name written in the indexing history when you type in the Sheet itself
  *
  * Indexing history: every record keeps "YYYY-MM-DD (Action; Name)" entries, joined with "; ".
- * The forms add "(Edited; name)" when a save changes a record and "(Checked; name)" when an article is
+ * A new record gets "(Created; name)". An article gets "(Indexed; name)" only when subject headings are added
+ * (in the form that creates it, in a later edit, or typed into a heading column in the Sheet).
+ * The forms add "(Edited; name)" when a save changes other fields and "(Checked; name)" when an article is
  * marked as checked. Typing in the Sheet does the same (onEdit below): picking a name in Checked by
  * fills Date checked and adds "(Checked; name)"; any other change adds "(Edited in the Sheet; name)".
  *
@@ -263,7 +265,7 @@ function saveArticle(a) {
 
     var authors = a.authors || [];
     var first = authors[0] || {};
-    appendRow_('articles', {
+    var row = {
       objectid: oid.id, issue_id: a.issue_id, article_identifier: articleId, source_heading: issue.source_heading,
       pages: a.pages || '', title: a.title.trim(),
       creator: authors.map(function (p) { return p.heading; }).join('; '),
@@ -279,9 +281,10 @@ function saveArticle(a) {
       availability: issue.availability || '', copies: issue.copies || '', location: issue.location || '', source: issue.source || '',
       type: issue.type || 'Image;StillImage', format: issue.format || 'image/jpg',
       access_conditions: issue.access_conditions || '', rightsstatement: issue.rightsstatement || '',
-      indexing_history: today_() + ' (Created & Indexed' + (a.indexer ? '; ' + a.indexer : '') + ')',
       originalorder: oid.order
-    });
+    };
+    row.indexing_history = createdHistory_(row, a.indexer);
+    appendRow_('articles', row);
     return { article_identifier: articleId, objectid: oid.id, added: added };
   } finally { lock.releaseLock(); }
 }
@@ -899,6 +902,43 @@ function getIssueArticles(q) {
 
 function history_(old, who) { return addHistory_(old, 'Edited', who); }
 
+/* "Indexed" means the article has subject headings (FIAF subjects, LCSH, films, TV, people, organisations).
+ * A new article is logged "Created"; "Indexed" is added only when headings are added,
+ * whether at creation or in a later edit. Other changes are logged "Edited". */
+var HEADING_COLS = ['subject', 'lcsh_subject', 'biographical_heading', 'corporate_name_heading',
+  'film_description_heading', 'TV_description_heading'];
+
+function headingSet_(v) {
+  return String(v == null ? '' : v).split(/\s*;\s*/).map(function (x) { return x.trim(); }).filter(String);
+}
+
+/* True when the new value holds a heading the old one did not. */
+function headingsAdded_(oldVal, newVal) {
+  var before = headingSet_(oldVal);
+  return headingSet_(newVal).some(function (h) { return before.indexOf(h) < 0; });
+}
+
+function createdHistory_(row, who) {
+  var h = addHistory_('', 'Created', who);
+  var headed = HEADING_COLS.some(function (k) { return headingSet_(row[k]).length > 0; });
+  return headed ? addHistory_(h, 'Indexed', who) : h;
+}
+
+/* History for an edit of an existing article: "Edited" for changes to other fields, "Indexed" when headings were added. */
+function articleHistory_(row, upd, who) {
+  var h = String(row.indexing_history || '');
+  var other = Object.keys(upd).some(function (k) {
+    return HEADING_COLS.indexOf(k) < 0 && k !== 'indexing_history' && row[k] !== undefined && String(row[k]) !== String(upd[k] == null ? '' : upd[k]);
+  });
+  var headingsChanged = HEADING_COLS.some(function (k) {
+    return upd[k] !== undefined && row[k] !== undefined && String(row[k]) !== String(upd[k] == null ? '' : upd[k]);
+  });
+  var indexed = HEADING_COLS.some(function (k) { return upd[k] !== undefined && headingsAdded_(row[k], upd[k]); });
+  if (other || (headingsChanged && !indexed)) h = addHistory_(h, 'Edited', who);
+  if (indexed) h = addHistory_(h, 'Indexed', who);
+  return h;
+}
+
 /* Adds "DATE (Action; who)" to a history. The same entry twice on the same day is written once. */
 function addHistory_(old, action, who, date) {
   var entry = (date || today_()) + ' (' + action + (who ? '; ' + who : '') + ')';
@@ -1024,9 +1064,12 @@ function onEdit(e) {
     if (!hCol) return;
     var byCol = headers.indexOf('checked_by') + 1, dateCol = headers.indexOf('date_checked') + 1;
     var touched = headers.slice(c0 - 1, c0 - 1 + nCols);
-    var editedOther = touched.some(function (h) { return h && h !== 'indexing_history' && h !== 'checked_by' && h !== 'date_checked'; });
+    var isHeading = function (h) { return tab === TABS.articles && HEADING_COLS.indexOf(h) >= 0; };
+    var editedOther = touched.some(function (h) { return h && h !== 'indexing_history' && h !== 'checked_by' && h !== 'date_checked' && !isHeading(h); });
+    var headCols = [];
+    touched.forEach(function (h, j) { if (isHeading(h)) headCols.push(c0 + j); });
     var editedCheck = tab === TABS.articles && byCol && byCol >= c0 && byCol < c0 + nCols;
-    if (!editedOther && !editedCheck) return;
+    if (!editedOther && !editedCheck && !headCols.length) return;
     var who = '';
     try { who = PropertiesService.getUserProperties().getProperty('indexerName') || ''; } catch (x) { who = ''; }
     var today = today_();
@@ -1034,9 +1077,18 @@ function onEdit(e) {
     var by = editedCheck ? sh.getRange(r0, byCol, nRows, 1).getDisplayValues() : null;
     var dates = editedCheck && dateCol ? sh.getRange(r0, dateCol, nRows, 1).getDisplayValues() : null;
     var oldBy = (e.oldValue !== undefined && nRows === 1 && nCols === 1) ? String(e.oldValue) : null;
+    // Headings typed or pasted: "Indexed" when a cell gained a heading, "Edited in the Sheet" when headings were only removed.
+    // Google gives the old value only for a single cell; for a paste, any heading now in a cell counts as added.
+    var single = nRows === 1 && nCols === 1;
+    var heads = headCols.map(function (c) { return sh.getRange(r0, c, nRows, 1).getDisplayValues(); });
     for (var i = 0; i < nRows; i++) {
       var h = hist[i][0], name;
-      if (editedOther) h = addHistory_(h, 'Edited in the Sheet', who, today);
+      var gained = heads.some(function (col) {
+        return single ? headingsAdded_(e.oldValue === undefined ? '' : e.oldValue, col[i][0]) : headingSet_(col[i][0]).length > 0;
+      });
+      var removedOnly = !gained && headCols.length > 0;
+      if (editedOther || removedOnly) h = addHistory_(h, 'Edited in the Sheet', who, today);
+      if (gained) h = addHistory_(h, 'Indexed', who, today);
       if (editedCheck) {
         name = String(by[i][0] || '').trim();
         if (name) {
@@ -1157,7 +1209,8 @@ function updateArticle_(a) {
         film_description_heading: (a.films || []).join('; '), TV_description_heading: (a.tv || []).join('; '),
         subject: (a.subjects || []).join('; '), lcsh_subject: lcshList_(a.lcsh), filename: a.filename || ''
       };
-      if (changes_(r, upd)) upd.indexing_history = history_(r.indexing_history, a.indexer);
+      upd.indexing_history = articleHistory_(r, upd, a.indexer);
+      if (upd.indexing_history === String(r.indexing_history || '')) delete upd.indexing_history;
       if (a.checked_by !== undefined) {
         var ck = checkUpdate_({ checked_by: r.checked_by, date_checked: r.date_checked, indexing_history: upd.indexing_history || r.indexing_history },
           a.checked_by, a.date_checked, a.indexer);
