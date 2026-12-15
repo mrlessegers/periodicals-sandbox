@@ -643,9 +643,10 @@ function openNew(kind, q, pre) {
   pre = pre || {}; if (!pre.note) delete PENDING[kind];
   if (kind === 'authors' || kind === 'persons') {
     var p = q.split(/\s*,\s*/);
-    var guessLast = pre.last || (p.length > 1 ? p[0] : q.split(' ').slice(-1)[0]), guessFirst = pre.last ? (pre.first || '') : (p.length > 1 ? p[1] : q.split(' ').slice(0, -1).join(' '));
+    var whole = kind === 'authors' && p.length < 2 && (/^(the )?editor/i.test(q) || q.trim().split(/\s+/).length > 2);
+    var guessLast = pre.last || (p.length > 1 || whole ? p[0] : q.split(' ').slice(-1)[0]), guessFirst = pre.last ? (pre.first || '') : (p.length > 1 ? p[1] : whole ? '' : q.split(' ').slice(0, -1).join(' '));
     html = '<div class="row"><input type="text" id="nl_' + kind + '" placeholder="Surname" value="' + esc(guessLast) + '"><input type="text" id="nf_' + kind + '" placeholder="Forename(s)" value="' + esc(guessFirst) + '"></div>' +
-      '<div class="hint">' + (kind === 'persons' ? 'Saved as SURNAME, FORENAME (F Film) and added to Persons for checking.' : 'Saved as Surname, Forename.') + '</div>';
+      '<div class="hint">' + (kind === 'persons' ? 'Saved as SURNAME, FORENAME (F Film) and added to Persons for checking.' : 'Saved as Surname, Forename. For a collective or corporate byline (The editors, Hong Kong International Film Festival), put the whole name under Surname and leave Forename empty.') + '</div>';
   } else if (kind === 'films' || kind === 'tv') {
     html = '<div class="row"><input type="text" id="nt_' + kind + '" placeholder="Original or English title" value="' + esc(pre.title || q) + '"></div>' +
       '<div class="row"><input type="text" id="nc_' + kind + '" class="narrow" list="fiafCountries" placeholder="Country, e.g. PH or AG/SP" value="' + esc(pre.country || '') + '"><input type="text" id="nd_' + kind + '" placeholder="Director(s)" value="' + esc(pre.director || '') + '"><input type="text" id="ny_' + kind + '" class="narrow" placeholder="Year" maxlength="9" value="' + esc(pre.year || '') + '"></div>' +
@@ -1055,7 +1056,7 @@ function renderBulk() {
     '<tbody class="existing" id="bulkExisting"></tbody><tbody id="bulkBody"></tbody></table></div>' +
     '<div class="bulkbar"><button type="button" class="btn ghost" id="bulkAdd1">+ Add row</button><button type="button" class="btn ghost" id="bulkAdd5">+ Add 5 rows</button>' +
     '<button type="button" class="btn ghost" id="bulkClear" style="display:none">Clear saved rows</button>' +
-    '<span class="tip">Creator: Surname, Forename; separate several with “;”. A collective byline such as The editors is fine. Pages: type 117-135 and it becomes pp. 117-135 (19 p). You can paste cells copied from a spreadsheet.</span></div>' +
+    '<span class="tip">Creator: Surname, Forename; separate several with “;”. A collective or corporate byline (The editors, Hong Kong International Film Festival) is typed as it appears, with no comma. Pages: type 117-135 and it becomes pp. 117-135 (19 p). You can paste cells copied from a spreadsheet.</span></div>' +
     '<div class="bulkcount" id="bulkCount"></div>';
   bulkAdd(5);
   tcWatchBulk();
@@ -1168,8 +1169,6 @@ function bulkWireOld() {
   }
   box.addEventListener('input', mark); box.addEventListener('change', mark);
 }
-// Collective bylines that need no "Surname, Forename" form (keep in step with COLLECTIVE_RE in scripts/validate.py).
-var COLLECTIVE_RE = /^(the )?(editors?|editorial (staff|board|team)|staff|staff writers?|others)$/i;
 function bulkProblems(tr) {
   var why = [];
   tr.querySelectorAll('td.bad').forEach(function (td) { td.classList.remove('bad'); });
@@ -1178,8 +1177,8 @@ function bulkProblems(tr) {
   if (!bulkVal(tr, 'pages')) bad('pages', 'no pages');
   else if (!/\d/.test(bulkVal(tr, 'pages'))) bad('pages', 'pages need a number');
   if (!bulkVal(tr, 'nature1')) bad('nature1', 'no Nature 1');
-  var cr = bulkVal(tr, 'creator');
-  if (cr && cr.split(/\s*;\s*/).some(function (c) { return c && c.indexOf(',') < 0 && !/^anon/i.test(c) && !/\(/.test(c) && !COLLECTIVE_RE.test(c); })) bad('creator', 'creator: Surname, Forename (or a collective byline such as The editors)');
+  // A creator without a comma is taken as a collective or corporate byline (The editors, Hong Kong International Film Festival).
+  if (bulkVal(tr, 'creator').split(/\s*;\s*/).some(function (c) { return /,\s*$|^\s*,/.test(c); })) bad('creator', 'creator: Surname, Forename (a name has an empty part)');
   tr.classList.toggle('err', why.length > 0);
   return why;
 }
