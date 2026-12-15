@@ -970,7 +970,7 @@ function renderBulk() {
     '<tbody class="existing" id="bulkExisting"></tbody><tbody id="bulkBody"></tbody></table></div>' +
     '<div class="bulkbar"><button type="button" class="btn ghost" id="bulkAdd1">+ Add row</button><button type="button" class="btn ghost" id="bulkAdd5">+ Add 5 rows</button>' +
     '<button type="button" class="btn ghost" id="bulkClear" style="display:none">Clear saved rows</button>' +
-    '<span class="tip">Creator: Surname, Forename; separate several with “;”. Pages: type 117-135 and it becomes pp. 117-135 (19 p). You can paste cells copied from a spreadsheet.</span></div>' +
+    '<span class="tip">Creator: Surname, Forename; separate several with “;”. A collective byline such as The editors is fine. Pages: type 117-135 and it becomes pp. 117-135 (19 p). You can paste cells copied from a spreadsheet.</span></div>' +
     '<div class="bulkcount" id="bulkCount"></div>';
   bulkAdd(5);
   tcWatchBulk();
@@ -1083,6 +1083,8 @@ function bulkWireOld() {
   }
   box.addEventListener('input', mark); box.addEventListener('change', mark);
 }
+// Collective bylines that need no "Surname, Forename" form (keep in step with COLLECTIVE_RE in scripts/validate.py).
+var COLLECTIVE_RE = /^(the )?(editors?|editorial (staff|board|team)|staff|staff writers?|others)$/i;
 function bulkProblems(tr) {
   var why = [];
   tr.querySelectorAll('td.bad').forEach(function (td) { td.classList.remove('bad'); });
@@ -1092,7 +1094,7 @@ function bulkProblems(tr) {
   else if (!/\d/.test(bulkVal(tr, 'pages'))) bad('pages', 'pages need a number');
   if (!bulkVal(tr, 'nature1')) bad('nature1', 'no Nature 1');
   var cr = bulkVal(tr, 'creator');
-  if (cr && cr.split(/\s*;\s*/).some(function (c) { return c && c.indexOf(',') < 0 && !/^anon/i.test(c) && !/\(/.test(c); })) bad('creator', 'creator: Surname, Forename');
+  if (cr && cr.split(/\s*;\s*/).some(function (c) { return c && c.indexOf(',') < 0 && !/^anon/i.test(c) && !/\(/.test(c) && !COLLECTIVE_RE.test(c); })) bad('creator', 'creator: Surname, Forename (or a collective byline such as The editors)');
   tr.classList.toggle('err', why.length > 0);
   return why;
 }
