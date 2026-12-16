@@ -25,7 +25,7 @@ issue_publisher: "CFW Enterprises"
 issue_year: "1982"
 link_external: ""
 position: 16
-issue_total: 19
+issue_total: 32
 nearby: [{"id": "upfiperiod_015345", "title": "Catalog of Cassettes", "pages": "pp. 29, 32 (2 p)", "here": false}, {"id": "upfiperiod_015346", "title": "Videocassette newsreel. Hong Kong producers of videocassettes", "pages": "pp. 30-31 (2 p)", "here": false}, {"id": "upfiperiod_015347", "title": "Videocassette newsreel. Japanese producers of videocassettes", "pages": "p. 31 (1 p)", "here": false}, {"id": "upfiperiod_015348", "title": "Pioneers of Samurai action films", "pages": "pp. 35-39 (5 p)", "here": true}, {"id": "upfiperiod_015349", "title": "Half a loaf of Kung-fu", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_015350", "title": "Slaughter in San Francisco (yellow-faced tiger)", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_015351", "title": "Mean drunken master (iron bridge of Kung-fu)", "pages": "pp. 43-44 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_015347", "title": "Videocassette newsreel. Japanese producers of videocassettes"}
 next: {"id": "upfiperiod_015349", "title": "Half a loaf of Kung-fu"}

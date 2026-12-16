@@ -25,7 +25,7 @@ issue_publisher: "CFW Enterprises"
 issue_year: "1982"
 link_external: ""
 position: 5
-issue_total: 19
+issue_total: 32
 nearby: [{"id": "upfiperiod_015334", "title": "Behind the scenes. A collectors' guide to Jackie Chan", "pages": "pp. 11-14 (4 p)", "here": false}, {"id": "upfiperiod_015335", "title": "Cinema quiz. Before they were stars", "pages": "pp. 16, 69 (2 p)", "here": false}, {"id": "upfiperiod_015336", "title": "The selling of Bruce Le to the American TV", "pages": "pp. 18-22 (7 p)", "here": false}, {"id": "upfiperiod_015337", "title": "Bruce Le* : partial filmography of Insantra productions", "pages": "p. 22 (1 p)", "here": true}, {"id": "upfiperiod_015338", "title": "The complete guide to martial arts videocassettes", "pages": "pp. 26-32 (7 p)", "here": false}, {"id": "upfiperiod_015339", "title": "Videocassette newsreel. America's video boom", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_015340", "title": "Videocassette newsreel. Videotaping of TV shows violates law", "pages": "pp. 26-27 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_015336", "title": "The selling of Bruce Le to the American TV"}
 next: {"id": "upfiperiod_015338", "title": "The complete guide to martial arts videocassettes"}

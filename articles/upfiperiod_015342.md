@@ -25,7 +25,7 @@ issue_publisher: "CFW Enterprises"
 issue_year: "1982"
 link_external: ""
 position: 10
-issue_total: 19
+issue_total: 32
 nearby: [{"id": "upfiperiod_015339", "title": "Videocassette newsreel. America's video boom", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_015340", "title": "Videocassette newsreel. Videotaping of TV shows violates law", "pages": "pp. 26-27 (2 p)", "here": false}, {"id": "upfiperiod_015341", "title": "Videocassette newsreel. Universal's follow-up punch", "pages": "p. 27 (1 p)", "here": false}, {"id": "upfiperiod_015342", "title": "Videocassette newsreel. America's videocassette/TV picture inferior", "pages": "pp. 27-28 (2 p)", "here": true}, {"id": "upfiperiod_015343", "title": "Videocassette newsreel. A \"PAL\" for American VCRs", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_015344", "title": "Videocassette newsreel. Hong Kong's video market", "pages": "p. 28 (1 p)", "here": false}, {"id": "upfiperiod_015345", "title": "Catalog of Cassettes", "pages": "pp. 29, 32 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_015341", "title": "Videocassette newsreel. Universal's follow-up punch"}
 next: {"id": "upfiperiod_015343", "title": "Videocassette newsreel. A \"PAL\" for American VCRs"}

@@ -25,7 +25,7 @@ issue_publisher: "CFW Enterprises"
 issue_year: "1982"
 link_external: ""
 position: 8
-issue_total: 19
+issue_total: 32
 nearby: [{"id": "upfiperiod_015337", "title": "Bruce Le* : partial filmography of Insantra productions", "pages": "p. 22 (1 p)", "here": false}, {"id": "upfiperiod_015338", "title": "The complete guide to martial arts videocassettes", "pages": "pp. 26-32 (7 p)", "here": false}, {"id": "upfiperiod_015339", "title": "Videocassette newsreel. America's video boom", "pages": "p. 26 (1 p)", "here": false}, {"id": "upfiperiod_015340", "title": "Videocassette newsreel. Videotaping of TV shows violates law", "pages": "pp. 26-27 (2 p)", "here": true}, {"id": "upfiperiod_015341", "title": "Videocassette newsreel. Universal's follow-up punch", "pages": "p. 27 (1 p)", "here": false}, {"id": "upfiperiod_015342", "title": "Videocassette newsreel. America's videocassette/TV picture inferior", "pages": "pp. 27-28 (2 p)", "here": false}, {"id": "upfiperiod_015343", "title": "Videocassette newsreel. A \"PAL\" for American VCRs", "pages": "p. 28 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_015339", "title": "Videocassette newsreel. America's video boom"}
 next: {"id": "upfiperiod_015341", "title": "Videocassette newsreel. Universal's follow-up punch"}

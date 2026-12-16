@@ -25,10 +25,10 @@ issue_publisher: "CFW Enterprises"
 issue_year: "1982"
 link_external: ""
 position: 19
-issue_total: 19
-nearby: [{"id": "upfiperiod_015348", "title": "Pioneers of Samurai action films", "pages": "pp. 35-39 (5 p)", "here": false}, {"id": "upfiperiod_015349", "title": "Half a loaf of Kung-fu", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_015350", "title": "Slaughter in San Francisco (yellow-faced tiger)", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_015351", "title": "Mean drunken master (iron bridge of Kung-fu)", "pages": "pp. 43-44 (2 p)", "here": true}]
+issue_total: 32
+nearby: [{"id": "upfiperiod_015348", "title": "Pioneers of Samurai action films", "pages": "pp. 35-39 (5 p)", "here": false}, {"id": "upfiperiod_015349", "title": "Half a loaf of Kung-fu", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_015350", "title": "Slaughter in San Francisco (yellow-faced tiger)", "pages": "pp. 42-43 (2 p)", "here": false}, {"id": "upfiperiod_015351", "title": "Mean drunken master (iron bridge of Kung-fu)", "pages": "pp. 43-44 (2 p)", "here": true}, {"id": "upfiperiod_015352", "title": "Incredible death kick master (the invincible Kung fu legs)", "pages": "pp. 44-46 (3 p)", "here": false}, {"id": "upfiperiod_015353", "title": "Shaolin deadly hands (Shaolin invincible guys)", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_015354", "title": "Dreadnaught", "pages": "p. 47 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_015350", "title": "Slaughter in San Francisco (yellow-faced tiger)"}
-next: null
+next: {"id": "upfiperiod_015352", "title": "Incredible death kick master (the invincible Kung fu legs)"}
 citations: {"chicago": "Gary Kohatsu, “Mean drunken master (iron bridge of Kung-fu),” <em>Martial Arts Movies</em> 2, no. 2 (Feb 1982): 43–44.", "mla": "Kohatsu, Gary. “Mean drunken master (iron bridge of Kung-fu).” <em>Martial Arts Movies</em>, vol. 2, no. 2, Feb 1982, pp. 43–44.", "apa": "Kohatsu, G. (1982, Feb). Mean drunken master (iron bridge of Kung-fu). <em>Martial Arts Movies</em>, <em>2</em>(2), 43–44."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
