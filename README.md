@@ -265,7 +265,7 @@ The same forms run in two places: on the website's Catalogue page, and inside th
 | **New magazine** | Adds a Periodicals row; warns when a similar title exists |
 | **New issue** | Adds an Issues row under a magazine: next identifier, source heading such as *Asian Trash Cinema, Vol. 2, no. 3 (March 1995)*, holdings copied from the magazine's latest issue, optional cover upload |
 | **New article** | The FIAF record layout, with a search box over each authority list (finds *use for* terms, shows broader and related terms and scope notes), LoC and Wikidata lookups, the LCSH builder, and a sentence-case hint under the title. A heading not on the list can be proposed and is added marked *to be checked* |
-| **Add batch articles** | Pick an issue once, then fill or paste an editable table of rows (title, creator, pages, Nature 1 and 2, abstract, language). Choosing an issue also loads its existing articles for editing |
+| **Add batch articles** | Pick an issue once, then fill or paste an editable table of rows (title, creator, pages, Nature 1, up to two Nature 2 headings, abstract, language). Choosing an issue also loads its existing articles for editing |
 | **Issue covers** | Upload a cover photo or scan (stored in a Google Drive folder) or paste a web address |
 | **Edit a record** | Find a magazine, issue or article and correct it. Renaming a magazine or editing an issue updates the source heading and holdings of everything under it. Magazine, issue and article pages show signed-in staff an *Edit this record* button |
 | **Access requests**, **Staff** | See below; admins only |

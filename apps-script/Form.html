@@ -132,7 +132,7 @@
   .upl input { display: none; }
   /* article table (several articles at once) */
   .bulkwrap { overflow-x: auto; border: 1px solid var(--rule); background: #fff; margin-top: 14px; }
-  table.bulk { border-collapse: collapse; width: 100%; min-width: 1080px; font-size: 13px; }
+  table.bulk { border-collapse: collapse; width: 100%; min-width: 1200px; font-size: 13px; }
   table.bulk th { position: sticky; top: 0; background: var(--ink); color: #fff; text-align: left; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; padding: 7px 6px; white-space: nowrap; font-weight: 700; }
   table.bulk th .rq { color: var(--amber); }
   table.bulk td { border-bottom: 1px solid var(--rule); border-right: 1px solid #f0ebe2; padding: 0; vertical-align: top; }
@@ -417,7 +417,7 @@ function renderArticle() {
     row('Author heading', pickerHtml('authors', 'Type a surname: pick an existing author or add a new one'), '', 'Surname, Forename. Add each author.') +
     row('Article title', '<input type="text" id="a_title" placeholder="As printed. Put film titles in <em>…</em> for italics.">', 'req', 'Sentence case: capitals only for the first word and names') +
     row('Nature 1 heading', '<select id="a_n1">' + opts(D.nature1.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), '', 'Choose the article type…') + '</select>', 'req') +
-    row('Nature 2 heading', '<div class="chips" id="chips_nature2"></div><select id="a_n2">' + opts(D.nature2.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), '', 'Add content type (illustrations, filmography…)') + '</select>') +
+    row('Nature 2 heading', '<div class="chips" id="chips_nature2"></div><select id="a_n2">' + opts(D.nature2.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), '', 'Add content type (illustrations, filmography…)') + '</select>', '', 'Choose again to add a second one') +
     row('Abstract', '<textarea id="a_abstract" placeholder="A short summary, or a quoted extract in double quotes."></textarea>') +
     '<tr class="group"><th colspan="2">Index headings</th></tr>' +
     row('Biographical heading', pickerHtml('persons', 'Search people, e.g. herrmann'), '', 'Persons discussed') +
@@ -903,12 +903,13 @@ function renderCover() {
 
 /* ---------------- article table: several articles of one issue at once ---------------- */
 var BULK_COLS = [
-  { k: 'title', label: 'Title', req: true, w: '22%' },
-  { k: 'creator', label: 'Creator', w: '17%' },
-  { k: 'pages', label: 'Pages', req: true, w: '10%' },
-  { k: 'nature1', label: 'Nature 1 heading', req: true, w: '13%' },
-  { k: 'nature2', label: 'Nature 2 heading', w: '12%' },
-  { k: 'abstract', label: 'Abstract', w: '26%' },
+  { k: 'title', label: 'Title', req: true, w: '20%' },
+  { k: 'creator', label: 'Creator', w: '15%' },
+  { k: 'pages', label: 'Pages', req: true, w: '9%' },
+  { k: 'nature1', label: 'Nature 1 heading', req: true, w: '12%' },
+  { k: 'nature2', label: 'Nature 2 heading', w: '11%' },
+  { k: 'nature2b', label: '2nd Nature 2', w: '11%' },
+  { k: 'abstract', label: 'Abstract', w: '22%' },
   { k: 'language', label: 'Language', w: '66px' }
 ];
 var LANGS = [['eng', 'eng  English'], ['fil', 'fil  Filipino'], ['tgl', 'tgl  Tagalog'], ['spa', 'spa  Spanish'], ['fre', 'fre  French'], ['ger', 'ger  German'],
@@ -917,7 +918,7 @@ var BULK_LANG = 'eng';
 function bulkCell(c, v) {
   v = v || '';
   if (c.k === 'nature1') return '<select data-k="nature1">' + opts(D.nature1.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), v, '') + '</select>';
-  if (c.k === 'nature2') return '<select data-k="nature2">' + opts(D.nature2.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), v, '') + '</select>';
+  if (c.k === 'nature2' || c.k === 'nature2b') return '<select data-k="' + c.k + '">' + opts(D.nature2.map(function (n) { return [n[0] + ' ' + n[1], n[0] + '  ' + n[1]]; }), v, '') + '</select>';
   if (c.k === 'language') return '<select data-k="language" title="MARC language code">' + opts(LANGS.map(function (l) { return [l[0], l[0]]; }), v || BULK_LANG) + '</select>';
   if (c.k === 'abstract' || c.k === 'title' || c.k === 'pages') return '<textarea data-k="' + c.k + '" rows="1">' + esc(v) + '</textarea>';
   return '<input type="text" data-k="' + c.k + '" value="' + esc(v) + '"' + (c.k === 'creator' ? ' list="bulkCreators" placeholder=""' : '') + (c.k === 'pages' ? ' placeholder=""' : '') + '>';
@@ -929,7 +930,7 @@ function bulkRowHtml(vals) {
 }
 function bulkRows() { return Array.prototype.slice.call($('bulkBody').rows); }
 function bulkVal(tr, k) { var el = tr.querySelector('[data-k="' + k + '"]'); return el ? el.value.trim() : ''; }
-function bulkEmpty(tr) { return !['title', 'creator', 'pages', 'nature1', 'nature2', 'abstract'].some(function (k) { return bulkVal(tr, k); }); }
+function bulkEmpty(tr) { return !['title', 'creator', 'pages', 'nature1', 'nature2', 'nature2b', 'abstract'].some(function (k) { return bulkVal(tr, k); }); }
 function bulkNumber() {
   var i = D.issues.filter(function (x) { return x.id === $('b_issue').value; })[0], next = i ? i.articles : 0, filled = 0, saved = 0;
   bulkRows().forEach(function (tr, k) {
@@ -1015,7 +1016,12 @@ function renderBulk() {
       cells.forEach(function (v, c) {
         var col = BULK_COLS[startCol + c]; if (!col) return;
         var el = rows[startRow + r].querySelector('[data-k="' + col.k + '"]'); v = v.trim();
-        if (col.k === 'nature1' || col.k === 'nature2') { var m = matchOption(col.k === 'nature1' ? D.nature1 : D.nature2, v); if (v && !m) { unknown++; el.closest('td').classList.add('bad'); } el.value = m; }
+        if (col.k === 'nature2' && v.indexOf(';') > -1 && cells.length === c + 1) {
+          /* one pasted cell holding two Nature 2 codes ("IL; C"): split it over the two Nature 2 columns */
+          var two = v.split(/\s*;\s*/).filter(Boolean), el2 = rows[startRow + r].querySelector('[data-k="nature2b"]');
+          v = two[0] || ''; var m2 = matchOption(D.nature2, two[1] || ''); if (two[1] && !m2) { unknown++; el2.closest('td').classList.add('bad'); } el2.value = m2;
+        }
+        if (col.k === 'nature1' || col.k === 'nature2' || col.k === 'nature2b') { var m = matchOption(col.k === 'nature1' ? D.nature1 : D.nature2, v); if (v && !m) { unknown++; el.closest('td').classList.add('bad'); } el.value = m; }
         else if (col.k === 'language') { if (LANGS.some(function (l) { return l[0] === v.toLowerCase(); })) el.value = v.toLowerCase(); }
         else if (col.k === 'pages') { el.value = normPages(v); growArea(el); }
         else { el.value = v; if (el.tagName === 'TEXTAREA') growArea(el); }
@@ -1048,7 +1054,8 @@ function bulkExisting(i) {
     box.innerHTML = '<tr class="cap"><td colspan="' + span + '">Already in this issue: ' + list.length + ' article' + (list.length === 1 ? '' : 's') +
       (BULK_EDITABLE ? ' · edit any cell; changed rows are saved with the new ones' : ' · to edit them here, update Code.gs in the Sheet and deploy a new version') + '</td></tr>' +
       list.map(function (a) {
-        var v = { title: a.title || '', creator: a.creator || '', pages: a.pages || '', nature1: a.nature1 || '', nature2: a.nature2 || '', abstract: a.abstract || '', language: a.language || '' };
+        var n2 = splitList(a.nature2);
+        var v = { title: a.title || '', creator: a.creator || '', pages: a.pages || '', nature1: a.nature1 || '', nature2: n2[0] || '', nature2b: n2[1] || '', abstract: a.abstract || '', language: a.language || '' };
         return '<tr class="old" data-id="' + esc(a.id) + '"><td class="n" title="' + esc(a.id) + '">.' + esc(a.id.split('.').pop()) + '</td>' +
           BULK_COLS.map(function (c) { return '<td data-c="' + c.k + '">' + bulkCell(c, v[c.k]) + '</td>'; }).join('') +
           '<td class="st">' + (a.checked_by ? '<span class="ck" title="Checked by ' + esc(a.checked_by) + '">✓ checked</span>' : '') + '</td>' +
@@ -1058,7 +1065,11 @@ function bulkExisting(i) {
     bulkOldRows().forEach(function (tr, k) {
       var a = list[k];
       bulkFixOption(tr.querySelector('[data-k=nature1]'), a.nature1 || '');
-      bulkFixOption(tr.querySelector('[data-k=nature2]'), a.nature2 || '');
+      var n2 = splitList(a.nature2);
+      bulkFixOption(tr.querySelector('[data-k=nature2]'), n2[0] || '');
+      bulkFixOption(tr.querySelector('[data-k=nature2b]'), n2[1] || '');
+      /* a third or later Nature 2 code has no column: it is kept and saved back unchanged */
+      if (n2.length > 2) { tr.dataset.n2more = n2.slice(2).join('; '); tr.querySelector('td[data-c=nature2b]').title = 'Also: ' + tr.dataset.n2more + ' (kept)'; }
       bulkFixOption(tr.querySelector('[data-k=language]'), a.language || '');
       tr.querySelector('[data-k=title]').value = a.title || '';
       setTimeout(tcRefreshAll, 0);
@@ -1110,6 +1121,12 @@ function bulkCheck() {
   if (!todo.length) { msg('Nothing to save: type new articles below, or change a cell in an existing one.', 'err'); return null; }
   return todo;
 }
+/* the row's Nature 2 codes, first then second (plus any kept third code), without repeats */
+function bulkNature2(tr) {
+  var out = [];
+  [bulkVal(tr, 'nature2'), bulkVal(tr, 'nature2b')].concat(splitList(tr.dataset.n2more)).forEach(function (n) { if (n && out.indexOf(n) < 0) out.push(n); });
+  return out;
+}
 function bulkAuthors(tr) { return bulkVal(tr, 'creator').split(/\s*;\s*/).filter(Boolean).map(function (h) { var p = h.split(/\s*,\s*/); return { heading: h, last: p[0], first: p.slice(1).join(', ') }; }); }
 function saveBulk() {
   var todo = bulkCheck(); if (!todo) return;
@@ -1130,8 +1147,9 @@ function saveBulk() {
     msg('Saving ' + (done + 1) + ' of ' + todo.length + '…');
     var payload = { title: bulkVal(tr, 'title'), pages: bulkVal(tr, 'pages'), nature1: bulkVal(tr, 'nature1'), abstract: bulkVal(tr, 'abstract'), language: bulkVal(tr, 'language'),
       authors: bulkAuthors(tr), indexer: $('b_indexer').value.trim() };
-    if (old) { payload.id = tr.dataset.id; payload.nature2 = bulkVal(tr, 'nature2'); }
-    else { payload.issue_id = issueId; payload.nature2 = bulkVal(tr, 'nature2') ? [bulkVal(tr, 'nature2')] : [];
+    var n2 = bulkNature2(tr);
+    if (old) { payload.id = tr.dataset.id; payload.nature2 = n2.join('; '); }
+    else { payload.issue_id = issueId; payload.nature2 = n2;
       payload.persons = []; payload.corporate = []; payload.films = []; payload.tv = []; payload.subjects = []; payload.lcsh = []; payload.newHeadings = []; payload.filename = ''; }
     google.script.run.withSuccessHandler(function (r) {
       tr.classList.remove('busy', 'edited'); tr.classList.add('saved');
