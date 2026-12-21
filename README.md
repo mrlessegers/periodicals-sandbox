@@ -312,6 +312,7 @@ Covers and article page scans are served from small WebP copies in `objects/web/
 | `scripts/make_web_images.py` | Makes web-size WebP copies of covers, and with `--pages` of article page scans |
 | `scripts/build_catalogue_page.py` | Builds `catalogue.html` from `apps-script/Form.html` |
 | `scripts/fetch_crossref_drafts.py`, `scripts/fetch_web_drafts.py` | Draft article lists for uncatalogued issues from Crossref and publishers' sites |
+| `scripts/sync_other_sheet.py` | Copies the sandbox's records into the Other Sheet and ticks MONITORING (see below) |
 | `scripts/migrate_legacy.py` | One-time conversion from the live site's single CSV (see `migration-report.md`) |
 
 | Action | When | What it does |
@@ -320,6 +321,19 @@ Covers and article page scans are served from small WebP copies in `objects/web/
 | **Validate index** | every change to `sheets/` or `scripts/` | runs `validate.py` |
 | **Draft articles from Crossref** | by hand | writes `drafts/crossref-articles.csv` |
 | **Draft articles from the web** | by hand | writes `drafts/web-articles.csv` (HKFA Newsletter, BOMB, Internet Archive scans) |
+| **Sync to the Other Sheet** | after each successful sync, or by hand | updates the Other Sheet and its MONITORING tab (`sync_other_sheet.py`) |
+
+### Syncing to the Other Sheet
+
+The *Other Sheet* is the updated copy of UPFI's working file, in the legacy one-tab layout. The **Sync to the Other Sheet** Action keeps it in step with the sandbox:
+
+- Records are matched by `identifier` (issues) and `article_identifier` (articles). Changed cataloguing fields are written into the existing row and the changed cells turn **yellow**. The Other Sheet keeps its own `objectid`, `originalorder`, `filename`, `link` and `month`.
+- New articles are inserted under their issue, coloured **green**, with the next free `objectid` and the contents formula in the unnamed column after `pages`. New issues go at the bottom with their articles.
+- **MONITORING:** each issue that has articles gets *Cataloged?* ticked, *Date Cataloged* (first history entry), *Cataloged by* ("Mendizabal, A.") and *No* = 1, and A:O turns yellow. Rows already ticked, and *Checked?* / *Indexed?*, are never touched.
+- Nothing is deleted. Every change is logged on the *Sandbox changes* tab, and the full list is attached to the run as `other-sheet-changes.csv`.
+- A run that would change more than 300 cells or rows writes nothing and fails, so a bad pull can't rewrite the Sheet. Run it by hand with *Allow a large sync* ticked once you have checked the preview.
+
+**Setup (once).** In the Google Cloud project used for staff sign-in: enable the *Google Sheets API*; under *IAM & Admin → Service accounts* create a service account (no roles needed), then *Keys → Add key → JSON*. In GitHub, *Settings → Secrets and variables → Actions → New repository secret*, name `OTHER_SHEET_SERVICE_ACCOUNT`, paste the whole JSON file. Share the Other Sheet with the service account's e-mail (`…@….iam.gserviceaccount.com`) as **Editor**. Then *Actions → Sync to the Other Sheet → Run workflow* (with *Preview only* ticked) to see what it would change.
 
 ## Setting up and deploying
 

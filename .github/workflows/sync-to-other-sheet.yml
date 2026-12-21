@@ -1,0 +1,67 @@
+name: Sync to the Other Sheet
+
+# Copies the sandbox's records into the "Other Sheet" (the updated copy of UPFI's working file) and
+# ticks the issues that now have articles on its MONITORING tab (scripts/sync_other_sheet.py).
+# Runs after every successful "Sync from Google Sheet", or by hand from the Actions tab.
+#
+# Needs the repository secret OTHER_SHEET_SERVICE_ACCOUNT (a Google service account's JSON key), and the
+# Other Sheet shared with that service account's e-mail address as Editor. Until the secret is added,
+# runs are skipped with a note. Setup steps: README, "Syncing to the Other Sheet".
+on:
+  workflow_run:
+    workflows: ["Sync from Google Sheet"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Preview only: list what would change, write nothing"
+        type: boolean
+        default: true
+      allow_large:
+        description: "Allow a large sync (more than 300 changed cells or new rows)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-to-other-sheet
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the Google sign-in library
+        run: pip install --quiet google-auth requests
+      - name: Update the Other Sheet and MONITORING
+        env:
+          OTHER_SHEET_SERVICE_ACCOUNT: ${{ secrets.OTHER_SHEET_SERVICE_ACCOUNT }}
+          PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview }}
+          ALLOW_LARGE: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_large }}
+        run: |
+          if [ -z "$OTHER_SHEET_SERVICE_ACCOUNT" ]; then
+            echo "The secret OTHER_SHEET_SERVICE_ACCOUNT is not set yet, so nothing was synced. See the README, 'Syncing to the Other Sheet'." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          args=(--summary "$GITHUB_STEP_SUMMARY" --plan-csv other-sheet-changes.csv)
+          [ "$PREVIEW" = "true" ] && args+=(--dry-run)
+          [ "$ALLOW_LARGE" = "true" ] && args+=(--max-edits 0)
+          python3 scripts/sync_other_sheet.py "${args[@]}"
+      - name: Keep the full list of changes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: other-sheet-changes
+          path: other-sheet-changes.csv
+          if-no-files-found: ignore
