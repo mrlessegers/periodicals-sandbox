@@ -5,6 +5,8 @@
   "articles_with_headings": 311,
   "articles_with_abstracts": 257,
   "articles_checked": 1874,
+  "articles_ai_drafted": 1196,
+  "articles_ai_drafted_checked": 0,
   "issues_with_covers": 792,
   "year_from": 1975,
   "year_to": 2023,
@@ -13,5 +15,7 @@
   "articles_fmt": "14,585",
   "articles_with_headings_fmt": "311",
   "articles_with_abstracts_fmt": "257",
-  "articles_checked_fmt": "1,874"
+  "articles_checked_fmt": "1,874",
+  "articles_ai_drafted_fmt": "1,196",
+  "articles_ai_drafted_checked_fmt": "0"
 }
