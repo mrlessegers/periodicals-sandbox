@@ -121,9 +121,11 @@ The UPFI Film Archives & Library runs this site. We collect as little personal i
 
 Some of the work on this index was done with the help of Claude, an AI model made by Anthropic. This section says where, so that readers can judge the records for themselves.
 
-**Article records.** {{ st.articles_ai_drafted_fmt }} of the {{ st.articles_fmt }} article records began as drafts that Claude prepared by reading page scans of the magazines. It took down the title, author and pages of each article and suggested the type of article. UPFI indexers decide which drafts go into the index and set the rules the drafts follow. The drafts did not include abstracts or index headings. {% if st.articles_ai_drafted_checked == 0 %}None of these records has been marked as checked yet.{% else %}So far {{ st.articles_ai_drafted_checked_fmt }} of these records have been checked by a UPFI indexer.{% endif %}
+**Article records.** {{ st.articles_ai_drafted_fmt }} of the {{ st.articles_fmt }} article records began as drafts that Claude prepared by reading page scans of the magazines. It took down the title, author and pages of each article and suggested the type of article. UPFI indexers decide which drafts go into the index and set the rules the drafts follow. {% if st.articles_ai_drafted_checked == 0 %}None of these records has been marked as checked yet.{% else %}So far {{ st.articles_ai_drafted_checked_fmt }} of these records have been checked by a UPFI indexer.{% endif %}
 
 **How to recognise them.** The indexing history on the article page reads "Created from UPFI scan". The name beside it is usually the indexer who added the draft to the index.
+
+**Abstracts and headings.** The abstracts and index headings in the index were supplied by people, not AI. The drafts made by Claude did not include any.
 
 **The website and its tools.** The site, its cataloguing forms and the scripts behind them were built with Claude, and so was much of the explanatory text, including this page. Some of those scripts gathered article lists from publishers' and archives' websites, or made bulk corrections to existing records, such as country codes and the punctuation of titles.
 
