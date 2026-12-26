@@ -96,6 +96,7 @@ def write_stats(issues, articles):
     years = [int(m.group()) for i in issues for m in [re.search(r"\d{4}", i.get("date") or "")] if m]
     headed = [a for a in articles if any(a.get(f) for f in (
         "subject", "lcsh_subject", "biographical_heading", "corporate_name_heading", "film_description_heading", "TV_description_heading"))]
+    ai_drafted = [a for a in articles if "from UPFI scan" in (a.get("indexing_history") or "")]
     stats = {
         "magazines": len({i["periodical_name"] for i in issues}),
         "issues": len(issues),
@@ -103,11 +104,15 @@ def write_stats(issues, articles):
         "articles_with_headings": len(headed),
         "articles_with_abstracts": sum(1 for a in articles if a.get("abstract")),
         "articles_checked": sum(1 for a in articles if checking.check_status(a)[0]),
+        # Records drafted by an AI model from page scans carry "Created from UPFI scan" in their history.
+        "articles_ai_drafted": len(ai_drafted),
+        "articles_ai_drafted_checked": sum(1 for a in ai_drafted if checking.check_status(a)[0]),
         "issues_with_covers": sum(1 for i in issues if i.get("filename")),
         "year_from": min(years) if years else None,
         "year_to": max(years) if years else None,
     }
-    for k in ("magazines", "issues", "articles", "articles_with_headings", "articles_with_abstracts", "articles_checked"):
+    for k in ("magazines", "issues", "articles", "articles_with_headings", "articles_with_abstracts", "articles_checked",
+              "articles_ai_drafted", "articles_ai_drafted_checked"):
         stats[k + "_fmt"] = f"{stats[k]:,}"
     (ROOT / "_data" / "index-stats.json").write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
 
