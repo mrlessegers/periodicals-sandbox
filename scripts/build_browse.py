@@ -1,6 +1,7 @@
 """Write assets/data/browse.json, the data the Browse page filters.
 
-Called by build_site_data.py with the site rows (issues and their articles, in order).
+Called by build_site_data.py with the site rows (issues and their articles, in order), and
+the published UPFI Newsclippings records (record level "Clipping", see build_clippings.py).
 Every repeated value (magazine, author, heading, ...) is stored once in a facet list and
 items point at it by number, which keeps the file small enough to load in one go.
 """
@@ -29,7 +30,7 @@ def short_img(url):
 # key in browse.json -> (label shown in the sidebar, source field)
 FACETS = {
     "lvl": ("Record level", None),
-    "mag": ("Magazine", "periodical_name"),
+    "mag": ("Magazine or newspaper", "periodical_name"),
     "iss": ("Issue", None),
     "yr": ("Year", "date"),
     "au": ("Author", "creator"),
@@ -55,6 +56,15 @@ def load_countries():
         return {r["code"].strip(): r["country"].strip() for r in csv.DictReader(fh) if r.get("code")}
 
 
+def film_countries(r, countries):
+    codes = []
+    for film in build_pages.split_multi(r.get("film_description_heading")):
+        m = FILM_COUNTRY.search(film)
+        if m:
+            codes += re.findall(r"[A-Z]{2,3}", film[m.start():m.end()])
+    return sorted({countries.get(c, c) for c in codes})
+
+
 def facet_entry(key, label, vals):
     """Facet values, plus display labels for headings (title case, film year) used by the result tags."""
     f = {"key": key, "label": label, "values": vals}
@@ -67,7 +77,64 @@ def facet_entry(key, label, vals):
     return f
 
 
-def build(rows, slugs):
+def clipping_item(c, pos, ref, use_for, countries):
+    """One UPFI Newsclippings record. Clippings have their own page (u), newspaper page (su),
+    folder (ii = Vertical File number) and date label (dt) instead of an issue."""
+    import build_clippings
+    import clippings_rules
+    paper = c["newspaper"]
+    it = {
+        "id": c["clipping_id"],
+        "o": pos,
+        "t": build_pages.strip_tags(c.get("headline") or ""),
+        "lvl": [ref("lvl", "Clipping")],
+        "mag": [ref("mag", paper)],
+        "iss": [ref("iss", f"UPFI Newsclippings — {c['vf_number']}")],
+        "ii": c["vf_number"],
+        "u": f"clippings/c/{c['clipping_id']}.html",
+        "su": f"clippings/papers/{build_pages.slugify(paper)}.html",
+        "dt": build_clippings.date_display(c),
+    }
+    if clippings_rules.thumb_path(c).exists():
+        it["img"] = f"clippings/{clippings_rules.sheet_id(c)}"
+    year = build_clippings.year_of(c)
+    if year:
+        it["yr"] = [ref("yr", year)]
+    if c.get("pages") and c["pages"] != "[n.p.]":
+        it["pg"] = c["pages"]
+    extra = []
+    fields = dict(FACETS)
+    c = dict(c, clipping_type_label=build_clippings.label(c.get("clipping_type")))
+    fields["n1"] = (None, "clipping_type_label")
+    fields["n2"] = (None, None)
+    for key, (_, field) in fields.items():
+        if not field or key in ("mag", "yr"):
+            continue
+        vals = build_pages.split_multi(c.get(field))
+        if key == "au":
+            vals = [v for v in vals if v != "Unsigned"]
+        if not vals:
+            continue
+        for v in vals:
+            extra.extend(use_for.get(v, []))
+        show = build_pages.lcsh_display if key == "lcsh" else build_pages.display_heading
+        it[key] = [ref(key, show(v)) for v in vals]
+    names = film_countries(c, countries)
+    if names:
+        it["cty"] = [ref("cty", n) for n in names]
+    if key_text := " ".join(x for x in (c.get("headline_english"), c.get("column_name"), c.get("section")) if x):
+        extra.append(key_text)
+    ab = build_pages.strip_tags(c.get("abstract", ""))
+    if ab:
+        it["ab"] = ab if len(ab) <= ABSTRACT_CHARS else ab[:ABSTRACT_CHARS].rsplit(" ", 1)[0] + "…"
+        if len(ab) > ABSTRACT_CHARS:
+            it["abf"] = ab
+    if extra:
+        it["x"] = " ".join(sorted(set(extra)))
+    return it
+
+
+def build(rows, slugs, clippings=()):
     use_for = build_pages.load_use_for()
     countries = load_countries()
     values = {k: [] for k in FACETS}
@@ -120,12 +187,7 @@ def build(rows, slugs):
                 extra.extend(use_for.get(v, []))
             show = build_pages.lcsh_display if key == "lcsh" else build_pages.display_heading
             it[key] = [ref(key, show(v)) for v in vals]
-        codes = []
-        for film in build_pages.split_multi(r.get("film_description_heading")):
-            m = FILM_COUNTRY.search(film)
-            if m:
-                codes += re.findall(r"[A-Z]{2,3}", film[m.start():m.end()])
-        names = sorted({countries.get(c, c) for c in codes})
+        names = film_countries(r, countries)
         if names:
             it["cty"] = [ref("cty", n) for n in names]
         ab = build_pages.strip_tags(r.get("abstract", ""))
@@ -136,6 +198,9 @@ def build(rows, slugs):
         if extra:
             it["x"] = " ".join(sorted(set(extra)))
         items.append(it)
+
+    for pos, c in enumerate(clippings, start=len(items)):
+        items.append(clipping_item(c, pos, ref, use_for, countries))
 
     data = {
         "img": [IMG_PREFIX, IMG_SUFFIX],

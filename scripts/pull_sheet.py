@@ -21,6 +21,10 @@ URL = "https://docs.google.com/spreadsheets/d/{id}/export?format=csv&gid={gid}"
 def main():
     cfg = json.loads((SHEETS / "source.json").read_text())
     for path, gid in cfg["tabs"].items():
+        if gid is None:
+            # Tab not made in the Sheet yet (e.g. the UPFI Newsclippings tabs): keep the repo copy.
+            print(f"skipped {path} (no tab in the Sheet yet; set its gid in sheets/source.json)")
+            continue
         url = URL.format(id=cfg["spreadsheet_id"], gid=gid)
         try:
             with urllib.request.urlopen(url, timeout=120) as resp:

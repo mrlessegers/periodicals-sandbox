@@ -1,0 +1,101 @@
+---
+# One newspaper clipping. Data: clippings/c/<ID>.md, written by scripts/build_clippings.py
+layout: default
+---
+{%- assign browse = '/browse.html' | relative_url -%}
+{%- assign vf_url = '/clippings/vf/' | append: page.vf | append: '.html' | relative_url -%}
+{%- assign paper_url = '/clippings/papers/' | append: page.newspaper_slug | append: '.html' | relative_url -%}
+{%- assign h = page.headings -%}
+{%- assign n_head = h.films.size | plus: h.people.size | plus: h.organisations.size | plus: h.subjects.size | plus: h.lcsh.size -%}
+<article class="article-record clipping-record">
+<div class="article-head">
+  <div class="container py-4">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb mb-3">
+      <li class="breadcrumb-item"><a href="{{ '/clippings/' | relative_url }}">Clippings</a></li>
+      <li class="breadcrumb-item"><a href="{{ vf_url }}">{{ page.vf }}</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Sheet {{ page.sheet }}</li>
+    </ol></nav>
+    {%- if page.preview %}<div class="alert alert-warning py-2">Not yet checked. This record is shown in a preview only; the public site shows it once it has been checked.</div>{% endif %}
+    <p class="article-kicker mb-2"><span class="badge clip-badge">Clipping</span> <a href="{{ browse }}#ctype={{ page.type | url_encode }}">{{ page.type | escape }}</a>{% if page.language != "" %} <span class="sep">·</span> {{ page.language | escape }}{% endif %}</p>
+    <h1 class="article-title">{{ page.headline | escape }}</h1>
+    {%- if page.headline_english != "" and page.headline_english != page.headline %}<p class="clip-english">{{ page.headline_english | escape }}</p>{% endif %}
+    {%- if page.authors.size > 0 %}<p class="article-byline">by {% for p in page.authors %}<a href="{{ browse }}#au={{ p.name | url_encode }}">{{ p.first_last | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+    <p class="article-source mb-0">{% if page.column_name != "" %}In the column <em>{{ page.column_name | escape }}</em>, {% endif %}{% if page.identified %}<a href="{{ paper_url }}"><em>{{ page.newspaper | escape }}</em></a>{% else %}<a href="{{ paper_url }}">Newspaper not identified</a>{% endif %}, {{ page.date_display | escape }}{% if page.section != "" %}, {{ page.section | escape }}{% endif %}{% if page.pages != "" and page.pages != "[n.p.]" %}, {{ page.pages | escape }}{% endif %}</p>
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row g-5">
+    <aside class="col-lg-5 order-lg-2">
+      {%- if page.thumb != "" %}
+      <figure class="clip-scan">
+        <img src="{{ page.thumb }}" alt="Thumbnail of the mount sheet {{ page.clipping_id }}">
+        <figcaption>Thumbnail of sheet {{ page.sheet }} in {{ page.vf }}. The full scan can be requested at the UPFI Film Archives &amp; Library.</figcaption>
+      </figure>
+      {%- endif %}
+      <div class="issue-panel mt-4">
+        <div class="section-label mb-1">Vertical File</div>
+        <a class="issue-panel-mag" href="{{ vf_url }}">{{ page.vf }}</a>
+        <div class="small">{{ page.vf_title | escape }}</div>
+        <div class="d-grid gap-2 mt-3"><a class="btn btn-outline-secondary btn-sm" href="{{ vf_url }}">All clippings in this folder</a></div>
+      </div>
+    </aside>
+    <div class="col-lg-7 order-lg-1">
+      {%- if page.abstract != "" %}
+      <section class="mb-5 abstract-block" aria-labelledby="abstract-h">
+        <h2 id="abstract-h" class="section-label">Abstract</h2>
+        <p class="article-abstract" lang="en">{{ page.abstract | escape }}</p>
+      </section>
+      {%- endif %}
+      <section class="mb-5" aria-labelledby="index-h">
+        <h2 id="index-h" class="section-label">Indexed under</h2>
+        {%- if n_head == 0 %}<p class="text-muted">No subject headings yet for this clipping.</p>{% endif %}
+        {%- if h.films.size > 0 %}
+        <h3 class="heading-group">Films</h3>
+        <ul class="film-list list-unstyled">{% for f in h.films %}
+          <li><a href="{{ browse }}#film={{ f.heading | url_encode }}" class="film-title">{{ f.title | escape }}</a> <span class="film-meta">{% if f.director %}{{ f.director | escape }}{% endif %}{% if f.country %}{% if f.director %} · {% endif %}{{ f.country | escape }}{% endif %}{% if f.year %} · {{ f.year }}{% endif %}</span></li>{% endfor %}
+        </ul>
+        {%- endif %}
+        {%- if h.people.size > 0 %}<h3 class="heading-group">People</h3><p>{% for x in h.people %}<a class="heading-tag" href="{{ browse }}#per={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>{% endif %}
+        {%- if h.organisations.size > 0 %}<h3 class="heading-group">Organisations</h3><p>{% for x in h.organisations %}<a class="heading-tag" href="{{ browse }}#org={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>{% endif %}
+        {%- if h.subjects.size > 0 %}<h3 class="heading-group">Subjects</h3><p>{% for x in h.subjects %}<a class="heading-tag subject" href="{{ browse }}#sub={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>{% endif %}
+        {%- if h.lcsh.size > 0 %}<h3 class="heading-group">Library of Congress subjects</h3><p>{% for x in h.lcsh %}<a class="heading-tag" href="{{ browse }}#lcsh={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>{% endif %}
+        <p class="small text-muted">A heading leads to every magazine article and clipping indexed under it.</p>
+      </section>
+      <section id="cite" class="mb-5 cite-box" aria-labelledby="cite-h">
+        <h2 id="cite-h" class="section-label">Cite this clipping</h2>
+        <p class="cite-text" id="citeText">{{ page.citation }}</p>
+        <button type="button" class="btn btn-sm btn-primary" id="copyCite">Copy citation</button> <span class="small text-muted ms-2" id="copyNote" aria-live="polite"></span>
+      </section>
+      <section aria-labelledby="record-h">
+        <h2 id="record-h" class="section-label">Record details</h2>
+        <dl class="record-dl">
+          <dt>Clipping ID</dt><dd>{{ page.clipping_id }}</dd>
+          <dt>Newspaper</dt><dd>{{ page.newspaper | escape }}</dd>
+          <dt>Date</dt><dd>{{ page.date_display | escape }}{% if page.date_note != "" %} <span class="text-muted">({{ page.date_note | escape }})</span>{% endif %}</dd>
+          {%- if page.edition != "" %}<dt>Edition</dt><dd>{{ page.edition | escape }}</dd>{% endif %}
+          {%- if page.section != "" %}<dt>Section</dt><dd>{{ page.section | escape }}</dd>{% endif %}
+          {%- if page.pages != "" %}<dt>Page</dt><dd>{% if page.pages == "[n.p.]" %}[n.p.] (no page number){% else %}{{ page.pages | escape }}{% endif %}</dd>{% endif %}
+          <dt>Byline</dt><dd>{% if page.unsigned %}Unsigned{% else %}{% for p in page.authors %}{{ p.name | escape }}{% unless forloop.last %}; {% endunless %}{% endfor %}{% endif %}</dd>
+          <dt>Type · Language</dt><dd>{{ page.type | escape }}{% if page.language != "" %} · {{ page.language | escape }}{% endif %}</dd>
+          <dt>Location</dt><dd>Vertical File {{ page.vf }}, sheet {{ page.sheet }}</dd>
+          {%- if page.condition != "" %}<dt>Condition and notes</dt><dd>{{ page.condition | escape }}</dd>{% endif %}
+          {%- if page.access_conditions != "" %}<dt>Access</dt><dd>{{ page.access_conditions | escape }}</dd>{% endif %}
+          <dt>Checked</dt><dd>{% if page.checked.by != "" %}{{ page.checked.by | escape }}{% if page.checked.date != "" %}, <time datetime="{{ page.checked.date }}">{{ page.checked.date_display }}</time>{% endif %}{% else %}<span class="text-muted">Not yet checked</span>{% endif %}</dd>
+          {%- if page.history.size > 0 %}<dt>Cataloguing history</dt><dd><ol class="history-list">{% for e in page.history %}<li><time datetime="{{ e.date }}">{{ e.date_display }}</time> <span class="hist-action">{{ e.action | escape }}</span>{% if e.who != "" %} <span class="hist-who">{{ e.who | escape }}</span>{% endif %}</li>{% endfor %}</ol></dd>{% endif %}
+        </dl>
+      </section>
+    </div>
+  </div>
+  <nav class="article-pager row g-3 mt-5" aria-label="Previous and next clipping in this folder">
+    <div class="col-md-6">{% if page.prev %}<a class="pager-card" href="{{ '/clippings/c/' | append: page.prev.id | append: '.html' | relative_url }}"><span class="pager-dir">&larr; Previous in {{ page.vf }}</span><span class="pager-title">{{ page.prev.headline | escape }}</span></a>{% endif %}</div>
+    <div class="col-md-6">{% if page.next %}<a class="pager-card text-md-end" href="{{ '/clippings/c/' | append: page.next.id | append: '.html' | relative_url }}"><span class="pager-dir">Next in {{ page.vf }} &rarr;</span><span class="pager-title">{{ page.next.headline | escape }}</span></a>{% endif %}</div>
+  </nav>
+</div>
+</article>
+<script>
+document.getElementById('copyCite').addEventListener('click', function () {
+  var t = document.getElementById('citeText').textContent;
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { document.getElementById('copyNote').textContent = 'Copied'; });
+});
+</script>

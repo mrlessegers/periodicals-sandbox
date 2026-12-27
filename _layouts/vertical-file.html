@@ -1,0 +1,14 @@
+---
+# One Vertical File folder. Data: clippings/vf/<VF>.md, written by scripts/build_clippings.py
+layout: page
+---
+<nav aria-label="breadcrumb"><ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="{{ '/clippings/' | relative_url }}">Clippings</a></li>
+  <li class="breadcrumb-item active" aria-current="page">{{ page.vf }}</li>
+</ol></nav>
+<p class="article-kicker mb-1">Vertical File {{ page.vf }}</p>
+<h1>{{ page.folder_title | escape }}</h1>
+<p class="lead">{% for f in page.films %}<a href="{{ '/browse.html' | relative_url }}#film={{ f.heading | url_encode }}"><em>{{ f.title | escape }}</em></a>{% if f.director %}, {{ f.director | escape }}{% endif %}{% if f.year %}, {{ f.year }}{% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}
+  · {{ page.clippings.size }} clipping{% if page.clippings.size != 1 %}s{% endif %}{% if page.sheets != "" %} on {{ page.sheets }} sheets{% endif %}</p>
+{%- if page.note != "" %}<p>{{ page.note | escape }}</p>{% endif %}
+<ul class="clip-list list-unstyled">{% for c in page.clippings %}{% include clipping-card.html c=c %}{% endfor %}</ul>

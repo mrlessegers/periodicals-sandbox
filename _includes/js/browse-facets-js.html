@@ -178,20 +178,25 @@
     var magV = data.facets.filter(function (f) { return f.key === 'mag'; })[0].values;
     var html = '';
     hits.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (it) {
-      var isIssue = data.facets[0].values[it.lvl[0]] === 'Issue';
-      var href = isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'articles/' + it.id + '.html';
+      var lvlName = data.facets[0].values[it.lvl[0]], isIssue = lvlName === 'Issue', isClip = lvlName === 'Clipping';
+      var href = it.u ? BASE + it.u : isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'articles/' + it.id + '.html';
       var img = it.img ? (it.img.indexOf('http') === 0 ? it.img : data.img[0] + it.img + data.img[1]) : '';
       var yr = it.yr ? facetByKey.yr.values[it.yr[0]] : '';
       html += '<div class="result d-flex gap-3 py-3 border-bottom">' +
         '<a href="' + href + '" tabindex="-1" aria-hidden="true">' + (img ? '<img class="result-thumb" loading="lazy" src="' + esc(img) + '" alt="">' : '<div class="result-thumb"></div>') + '</a>' +
         '<div class="flex-grow-1 min-w-0">' +
-        '<div><span class="badge ' + (isIssue ? 'bg-dark' : 'bg-secondary') + ' me-1">' + (isIssue ? 'Issue' : 'Article') + '</span>' +
+        '<div><span class="badge ' + (isClip ? 'clip-badge' : isIssue ? 'bg-dark' : 'bg-secondary') + ' me-1">' + lvlName + '</span>' +
         '<a class="fw-bold" href="' + href + '">' + esc(it.t || '(untitled)') + '</a></div>' +
+        (isClip ? '<div class="small text-muted">' +
+          '<a class="text-muted" href="' + BASE + it.su + '">' + esc(magV[it.mag[0]]) + '</a> · ' + esc(it.dt || '') +
+          (it.pg ? ' · ' + esc(it.pg) : '') +
+          ' · <a class="text-muted" href="' + BASE + 'clippings/vf/' + it.ii + '.html">' + esc(it.ii) + '</a>' +
+        '</div>' :
         '<div class="small text-muted">' +
           '<a class="text-muted" href="' + BASE + 'magazines/' + it.ms + '.html">' + esc(magV[it.mag[0]]) + '</a>' +
           (isIssue ? '' : ' · <a class="text-muted" href="' + BASE + 'issues/' + it.ii + '.html">' + esc(data.issues[it.ii] || it.ii) + '</a>') +
           (it.pg ? ' · ' + esc(it.pg) : '') + (isIssue && yr ? ' · ' + yr : '') +
-        '</div>' +
+        '</div>') +
         (it.au ? '<div class="small mt-1">' + tags(it, 'au') + '</div>' : '') +
         (it.ab ? '<p class="small text-muted mb-1 mt-1 abstract">' + esc(it.ab) + '</p>' : '') +
         (it.n1 ? '<div class="mt-1">' + tags(it, 'n1') + '</div>' : '') + window.headingGroups(groups(it), BASE + 'browse.html') +

@@ -23,13 +23,18 @@ The UPFI Film Archives & Library holds three periodical collections.
 
 **UPFI Film Periodical Collection.** The Institute's core collection of film magazines and academic journals, built up over many years, with titles such as *Sight & Sound*, *Film Comment* and *Cinema Scope*.
 
-**UPFI News Clippings.** Newspaper and magazine clippings on film, gathered since the UPFI Film Center was established in 1976. They chart Philippine cinema as reported in the mainstream and alternative press.
+**UPFI Newsclippings.** Newspaper and magazine clippings on film, gathered since the UPFI Film Center was established in 1976. They chart Philippine cinema as reported in the mainstream and alternative press. The clippings are kept in Vertical File folders, one per film, and are indexed in their own [section of this site]({{ '/clippings/' | relative_url }}).
 
 ## Scope and coverage
 
 The periodical holdings number around 1,200 volumes. Cataloguing began with the Teddy Co Collection. The index now covers {{ st.issues_fmt }} issues of {{ st.magazines_fmt }} titles, published between {{ st.year_from }} and {{ st.year_to }}, and {{ st.articles_fmt }} article records.
 
 Indexing is done in two passes. First every article in an issue is catalogued with its source, pages, author, title and type. Index headings and abstracts are then added issue by issue, and an article counts as indexed once it has subject headings. So far {{ st.articles_fmt }} articles are catalogued, of which {{ st.articles_with_headings_fmt }} are indexed and {{ st.articles_with_abstracts_fmt }} have abstracts. Records are then checked, and each article page names who checked it and when. {{ st.articles_checked_fmt }} articles have been checked so far. Search and browse by heading will grow as this work continues.
+
+{% assign cs = site.data['clippings-stats'] %}
+### UPFI Newsclippings
+
+Clippings are catalogued separately from the periodicals, with the newspaper, date and page taken from the dateline strip pasted above each clipping, and are indexed with the same headings, so one search finds both. {% if cs.clippings > 0 %}So far {{ cs.clippings_fmt }} clippings in {{ cs.folders_fmt }} Vertical File {% if cs.folders == 1 %}folder{% else %}folders{% endif %} are catalogued, from {{ cs.newspapers_fmt }} {% if cs.newspapers == 1 %}newspaper{% else %}newspapers{% endif %}{% if cs.year_from %}, dated {% if cs.year_from == cs.year_to %}{{ cs.year_from }}{% else %}{{ cs.year_from }} to {{ cs.year_to }}{% endif %}{% endif %}. {{ cs.clippings_checked_fmt }} have been checked. A clipping appears on the site only once it has been checked.{% endif %} The site shows a small, watermarked image of each clipping; the full scan can be seen on request at the UPFI Film Archives & Library.
 
 ## Indexing standards
 
@@ -125,7 +130,9 @@ Some of the work on this index was done with the help of Claude, an AI model mad
 
 **How to recognise them.** The indexing history on the article page reads "Created from UPFI scan". The name beside it is usually the indexer who added the draft to the index.
 
-**Abstracts and headings.** The abstracts and index headings in the index were supplied by people, not AI. The drafts made by Claude did not include any.
+**Abstracts and headings.** The abstracts and index headings on article records were supplied by people, not AI. The article drafts made by Claude did not include any.
+
+**Newspaper clippings.** {% assign cs = site.data['clippings-stats'] %}The first clipping records in UPFI Newsclippings were drafted by Claude from scans of the mount sheets in a Vertical File folder. For these, Claude took down the newspaper, date, page and headline from the dateline strip and the clipping, and also wrote the abstracts and suggested the index headings. Their indexing history reads "Created from UPFI scan". A clipping appears on the site only after a UPFI indexer has checked it{% if cs.clippings_checked > 0 %}; {{ cs.clippings_checked_fmt }} of {{ cs.clippings_fmt }} have been checked so far{% endif %}.
 
 **The website and its tools.** The site, its cataloguing forms and the scripts behind them were built with Claude, and so was much of the explanatory text, including this page. Some of those scripts gathered article lists from publishers' and archives' websites, or made bulk corrections to existing records, such as country codes and the punctuation of titles.
 

@@ -1,0 +1,28 @@
+---
+# One newspaper title. Data: clippings/papers/<slug>.md, written by scripts/build_clippings.py
+layout: page
+---
+<nav aria-label="breadcrumb"><ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="{{ '/clippings/' | relative_url }}">Clippings</a></li>
+  <li class="breadcrumb-item active" aria-current="page">{{ page.newspaper | escape }}</li>
+</ol></nav>
+<h1>{{ page.newspaper | escape }}</h1>
+<p class="lead">{% assign bits = "" | split: "" %}{% if page.language != "" %}{% assign bits = bits | push: page.language %}{% endif %}{% if page.kind != "" %}{% assign bits = bits | push: page.kind %}{% endif %}{% if page.place != "" %}{% assign bits = bits | push: page.place %}{% endif %}{% if page.years_published != "" %}{% assign bits = bits | push: page.years_published %}{% endif %}{{ bits | join: " · " | escape }}{% if bits.size > 0 %} · {% endif %}{{ page.clippings.size }} clipping{% if page.clippings.size != 1 %}s{% endif %}</p>
+{%- if page.use_for != "" %}<p class="small text-muted">Also known as: {{ page.use_for | escape }}</p>{% endif %}
+{%- if page.note != "" %}<p>{{ page.note | escape }}</p>{% endif %}
+{%- if page.years.size > 1 %}
+<div class="mb-3" id="yearFilter" role="group" aria-label="Filter by year">
+  <button type="button" class="btn btn-sm btn-primary me-1 mb-1" data-year="">All years</button>
+  {%- for y in page.years %}<button type="button" class="btn btn-sm btn-outline-primary me-1 mb-1" data-year="{{ y }}">{{ y }}</button>{% endfor %}
+</div>
+{%- endif %}
+<ul class="clip-list list-unstyled" id="clipList">{% for c in page.clippings %}{% include clipping-card.html c=c no_paper=true %}{% endfor %}</ul>
+<script>
+document.querySelectorAll('#yearFilter button').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var y = btn.dataset.year;
+    document.querySelectorAll('#clipList > li').forEach(function (c) { c.style.display = (!y || c.dataset.year === y) ? '' : 'none'; });
+    document.querySelectorAll('#yearFilter button').forEach(function (b) { b.classList.toggle('btn-primary', b === btn); b.classList.toggle('btn-outline-primary', b !== btn); });
+  });
+});
+</script>

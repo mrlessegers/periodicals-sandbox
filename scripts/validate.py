@@ -174,6 +174,7 @@ def main():
             if len(items) > 200:
                 lines.append(f"- ... and {len(items) - 200} more")
             lines += ["", "</details>", ""]
+    lines += clippings_report()
     report = "\n".join(lines)
     if "--summary" in sys.argv:
         with open(sys.argv[sys.argv.index("--summary") + 1], "a", encoding="utf-8") as fh:
@@ -182,6 +183,37 @@ def main():
         for k, items in sorted(group.items(), key=lambda kv: -len(kv[1])):
             print(f"{title}: {k}: {len(items)}")
     sys.exit(1 if errors else 0)
+
+
+def clippings_report():
+    """UPFI Newsclippings (sheets/clippings/). Its problems never stop the sync: a clipping with an
+    error is simply left off the site (build_clippings.py) until it is fixed."""
+    import clippings_rules as rules
+    folders, papers, types, clippings = rules.load()
+    if not clippings:
+        return []
+    errs, warns = collections.defaultdict(list), collections.defaultdict(list)
+    for c in clippings:
+        e, w = rules.problems(c, folders, papers, types)
+        ref = c.get("clipping_id") or "(no ID)"
+        for k in e:
+            errs[k.split(" '")[0].split(" (")[0]].append(f"{ref}: {k}")
+        for k in w:
+            warns[k.split(" '")[0].split(" (")[0].split(":")[0]].append(f"{ref}: {k}")
+    n_checked = sum(1 for c in clippings if checking.check_status(c)[0])
+    lines = ["# UPFI Newsclippings", "",
+             f"{len(clippings)} clippings in {len({c.get('vf_number') for c in clippings})} Vertical File folders. "
+             f"{n_checked} checked (only checked clippings with no errors appear on the site).", ""]
+    for title, group in (("Errors (keep the clipping off the site)", errs), ("Warnings", warns)):
+        lines += [f"## {title}", ""]
+        if not group:
+            lines += ["None.", ""]
+        for k, items in sorted(group.items(), key=lambda kv: -len(kv[1])):
+            lines += [f"<details><summary>{k}: {len(items)}</summary>", ""] + [f"- {x}" for x in items[:200]] + ["", "</details>", ""]
+    for title, group in (("clipping ERROR", errs), ("clipping warning", warns)):
+        for k, items in sorted(group.items(), key=lambda kv: -len(kv[1])):
+            print(f"{title}: {k}: {len(items)}")
+    return lines
 
 
 def check_articles(a, ref, names, variants, today):
