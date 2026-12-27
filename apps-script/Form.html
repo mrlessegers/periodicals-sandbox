@@ -323,10 +323,12 @@ function countryOpts() { return D.countries.map(function (c) { return [c[0], c[1
 google.script.run.withSuccessHandler(function (d) { D = d; render(); }).withFailureHandler(function (e) { $('app').innerHTML = '<p class="loading">Could not read the sheet: ' + esc(e.message) + '</p>'; }).getFormData(MODE === 'bulk' ? 'article' : MODE);
 
 function render() {
-  $('formKind').textContent = EDIT ? 'Edit ' + MODE + ' record' : { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', bulk: 'Add batch articles', cover: 'Issue cover', edit: 'Edit a record' }[MODE];
+  $('formKind').textContent = EDIT ? 'Edit ' + MODE + ' record' : { magazine: 'New magazine record', issue: 'New issue record', article: 'New article record', bulk: 'Add batch articles', cover: 'Issue cover', edit: 'Edit a record', clipping: 'New clipping record', clipedit: 'Edit a clipping' }[MODE];
   $('btnSave').textContent = EDIT ? 'Save changes' : 'Save record';
-  $('btnSave').style.display = MODE === 'edit' ? 'none' : '';
+  $('btnSave').style.display = MODE === 'edit' || MODE === 'clipedit' ? 'none' : '';
   if (MODE === 'edit') { renderFinder(); return; }
+  if (MODE === 'clipedit') { renderClipFinder(); return; }
+  if (MODE === 'clipping') renderClipping();
   if (MODE === 'magazine') renderMagazine();
   if (MODE === 'issue') renderIssue();
   if (MODE === 'article') renderArticle();
@@ -1278,7 +1280,170 @@ function fillRecord(r) {
     var ck = checkOf(r); setVal('a_ckby', ck.by); $('a_ckdate').value = ck.date;
     preview();
     editBar(esc(r.article_identifier) + ' · ' + r.title, r);
+  } else if (MODE === 'clipping') {
+    fillClipping(r);
   }
+}
+
+/* ---------------- UPFI Newsclippings ----------------
+   One record per newspaper clipping. ID = Vertical File folder + mount sheet (VF0675-07); a letter only when
+   one sheet holds two clippings (VF0712-03a). Newspaper, date and page come from the dateline strip pasted above
+   the clipping. Same rules as Code.gs saveClipping and scripts/clippings_rules.py. */
+function clipFolderOpts(sel) {
+  return opts(D.folders.map(function (f) { return [f.vf, f.vf + '  ' + (f.title || '') + '  (' + f.count + ' catalogued)']; }), sel, 'Choose the folder…') +
+    '<option value="__new">Add a new folder…</option>';
+}
+function renderClipping() {
+  STATE = { authors: [], persons: [], corporate: [], films: [], tv: [], subjects: [], lcsh: [], nature2: [], newHeadings: [] };
+  INDEX = {};
+  $('app').innerHTML =
+    '<table class="rec">' +
+    '<tr class="group"><th colspan="2">Where it is kept</th></tr>' +
+    row('Vertical File', '<select id="k_vf">' + clipFolderOpts('') + '</select>' +
+      '<div id="k_newvf" style="display:none;margin-top:6px"><div class="row"><input type="text" id="k_nvf" class="narrow" placeholder="VF0712">' +
+      '<input type="text" id="k_ntitle" placeholder="Folder title as on the label, e.g. 1984 - Bayan Ko - Lino Brocka"></div>' +
+      '<div class="row" style="margin-top:6px"><input type="text" id="k_nfilm" placeholder="Film heading, e.g. BAYAN KO: KAPIT SA PATALIM (PH, Lino Brocka, 1984)">' +
+      '<input type="text" id="k_nsheets" class="narrow" placeholder="sheets"></div></div><div class="hint" id="k_vfinfo"></div>', 'req', 'One folder per film') +
+    row('Mount sheet', '<div class="row"><input type="text" id="k_sheet" class="narrow" inputmode="numeric" placeholder="7">' +
+      '<select id="k_letter" class="narrow"><option value="">no letter</option><option>a</option><option>b</option><option>c</option><option>d</option><option>e</option></select>' +
+      '<div class="hint" id="k_id" style="flex:3;align-self:center"></div></div>', 'req', 'Letter only when one sheet holds two or more clippings') +
+    '<tr class="group"><th colspan="2">From the dateline strip</th></tr>' +
+    row('Newspaper', '<select id="k_paper">' + opts(D.papers, '', 'Choose the newspaper…') + '<option value="__new">Add a newspaper…</option></select>' +
+      '<div id="k_newpaper" style="display:none;margin-top:6px" class="row"><input type="text" id="k_ptitle" placeholder="Title as in the masthead, e.g. Manila Bulletin">' +
+      '<input type="text" id="k_pcode" class="narrow" placeholder="code, e.g. MB"></div>', 'req', 'No strip or masthead: Newspaper not identified') +
+    row('Date', '<div class="row"><input type="date" id="k_date" class="narrow" style="flex:0 0 170px"><input type="text" id="k_datenote" placeholder="Date note, if no full date: e.g. [1982] from pencil note on mount"></div>', 'req', 'Full date, or a note saying what is known') +
+    row('Page(s)', '<input type="text" id="k_pages" placeholder="p. 17   or   pp. D1, D4   or   [n.p.] if the page number is cut off">') +
+    row('Section, edition', '<div class="row"><input type="text" id="k_section" placeholder="Section, e.g. Entertainment"><input type="text" id="k_edition" placeholder="Edition, e.g. Sunday"></div>') +
+    '<tr class="group"><th colspan="2">Description</th></tr>' +
+    row('Headline', '<input type="text" id="k_headline" placeholder="As printed, keeping its capitals and quotation marks">', 'req',
+      'Poster or ad cut-out: Film title [film advertisement]') +
+    row('Headline in English', '<input type="text" id="k_headeng" placeholder="Only for a Filipino headline, or one printed in capitals">') +
+    row('Creator', '<input type="text" id="k_creator" list="k_creators" value="Unsigned"><datalist id="k_creators">' +
+      (D.creators || []).map(function (c) { return '<option value="' + esc(c) + '">'; }).join('') + '</datalist>', '', 'Surname, Forename; or Unsigned') +
+    row('Column name', '<input type="text" id="k_column" placeholder="Name of a regular column, e.g. Guyod ang Pelikulang Pilipino">') +
+    row('Clipping type', '<select id="k_type">' + opts(D.types.map(function (t) { return [t[0], t[1]]; }), '', 'Choose the type…') + '</select>', 'req') +
+    row('Language', '<select id="k_lang">' + opts(D.languages, 'eng') + '</select>') +
+    row('Abstract', '<textarea id="k_abstract" placeholder="A short summary of what the clipping says. For a photo with caption, start with Photo caption:"></textarea>') +
+    '<tr class="group"><th colspan="2">Index headings</th></tr>' +
+    row('Film description heading', pickerHtml('films', 'Search film titles, or add one'), '', 'TITLE (Country, Director, Year)') +
+    row('Biographical heading', pickerHtml('persons', 'Search people, e.g. brocka'), '', 'Persons discussed') +
+    row('Corporate name heading', pickerHtml('corporate', 'Search companies, festivals, archives…')) +
+    row('Subject heading', pickerHtml('subjects', 'Search FIAF subjects, e.g. festivals, censorship')) +
+    row('LC subject heading', lcshHtml(), '', 'Library of Congress Subject Headings') +
+    '<tr class="group"><th colspan="2">Scan and condition</th></tr>' +
+    row('Scan file', '<input type="text" id="k_scans" placeholder="Filled in for you: VF0675-07.pdf">') +
+    row('Condition', '<input type="text" id="k_cond" placeholder="e.g. Page number cut off. Pen marks in the margin. Dateline in two strips.">') +
+    row('Indexer', '<input type="text" id="k_indexer" list="indexerList" placeholder="e.g. A. Mendizabal">' + indexerList()) +
+    (EDIT ? checkRows('k').replace('against the magazine', 'against the clipping') : '') +
+    '</table>';
+  if (EDIT) wireCheck('k');
+  $('k_vf').addEventListener('change', function () {
+    var v = this.value, f = D.folders.filter(function (x) { return x.vf === v; })[0];
+    $('k_newvf').style.display = v === '__new' ? '' : 'none';
+    $('k_vfinfo').textContent = f ? (f.film || '') + (f.sheets ? ' · ' + f.sheets + ' sheets' : '') + ' · ' + f.count + ' clippings catalogued' : '';
+    if (f && f.film && !EDIT && !STATE.films.length) { STATE.films.push(f.film); drawChips('films'); }
+    if (f && !EDIT && !$('k_sheet').value) {
+      var used = D.clippings.filter(function (c) { return c.vf === v; }).map(function (c) { return parseInt(c.sheet, 10) || 0; });
+      $('k_sheet').value = used.length ? Math.max.apply(null, used) + 1 : 1;
+    }
+    clipIdPreview();
+  });
+  $('k_nfilm').addEventListener('change', function () { if (this.value && !STATE.films.length) { STATE.films.push(this.value.trim()); drawChips('films'); } });
+  $('k_paper').addEventListener('change', function () { $('k_newpaper').style.display = this.value === '__new' ? '' : 'none'; });
+  ['k_sheet', 'k_letter', 'k_nvf'].forEach(function (id) { $(id).addEventListener('input', clipIdPreview); $(id).addEventListener('change', clipIdPreview); });
+  if (!$('fiafCountries')) { var dl = document.createElement('datalist'); dl.id = 'fiafCountries'; dl.innerHTML = D.countries.map(function (c) { return '<option value="' + esc(c[0]) + '">' + esc(c[1]) + '</option>'; }).join(''); document.body.appendChild(dl); }
+  ['persons', 'corporate', 'films', 'subjects'].forEach(setupPicker);
+  setupLcsh();
+  clipIdPreview();
+}
+function clipVf() { return $('k_vf').value === '__new' ? $('k_nvf').value.trim().toUpperCase() : $('k_vf').value; }
+function clipId() {
+  var n = parseInt($('k_sheet').value, 10), vf = clipVf();
+  if (!vf || !(n >= 1)) return '';
+  return vf + '-' + (n < 10 ? '0' + n : String(n)) + $('k_letter').value;
+}
+function clipIdPreview() {
+  if (EDIT) return;
+  var id = clipId(), taken = id && D.clippings.some(function (c) { return c.id === id; });
+  $('k_id').innerHTML = id ? 'Clipping ID: <b>' + esc(id) + '</b>' + (taken ? ' <span style="color:var(--crimson)">· already catalogued</span>' : '') : '';
+  $('k_scans').placeholder = id ? 'Filled in for you: ' + id.replace(/[a-z]$/, '') + '.pdf' : 'Filled in for you: VF0675-07.pdf';
+}
+function clipPayload() {
+  if (LC.chain.length) { var pend = lcString(); if (STATE.lcsh.indexOf(pend) < 0) STATE.lcsh.push(pend); LC.chain = []; drawChain(); drawChips('lcsh'); }
+  var vf = $('k_vf').value, paper = $('k_paper').value;
+  var p = { vf_number: vf === '__new' ? '' : vf, sheet: $('k_sheet').value.trim(), letter: $('k_letter').value,
+    newspaper: paper === '__new' ? '' : paper, date: $('k_date').value, date_note: $('k_datenote').value.trim(), pages: $('k_pages').value.trim(),
+    section: $('k_section').value.trim(), edition: $('k_edition').value.trim(), headline: $('k_headline').value.trim(), headline_english: $('k_headeng').value.trim(),
+    creator: $('k_creator').value.trim(), column_name: $('k_column').value.trim(), clipping_type: $('k_type').value, language: $('k_lang').value,
+    abstract: $('k_abstract').value.trim(), films: STATE.films, persons: STATE.persons, corporate: STATE.corporate, subjects: STATE.subjects, lcsh: STATE.lcsh,
+    newHeadings: STATE.newHeadings, scans: $('k_scans').value.trim(), condition: $('k_cond').value.trim(), indexer: $('k_indexer').value.trim() };
+  if (vf === '__new') p.new_folder = { vf_number: $('k_nvf').value.trim(), folder_title: $('k_ntitle').value.trim(), film_description_heading: $('k_nfilm').value.trim(), sheets: $('k_nsheets').value.trim() };
+  if (paper === '__new') {
+    if (!$('k_ptitle').value.trim()) { msg('Enter the new newspaper\u2019s title.', 'err'); return null; }
+    p.new_paper = { title: $('k_ptitle').value.trim(), code: $('k_pcode').value.trim() };
+  }
+  if (!EDIT && clipId() && D.clippings.some(function (c) { return c.id === clipId(); })) { msg(clipId() + ' is already catalogued. Open it with Edit a clipping, or give each clipping on the sheet a letter.', 'err'); return null; }
+  return p;
+}
+function clipSaved(r) {
+  var more = r.added && r.added.length ? '. Added (to be checked): ' + r.added.join('; ') : '';
+  if (EDIT) {
+    msg('Saved changes to ' + r.clipping_id + (r.checked ? (r.checked.checked_by ? '. Marked as checked by ' + r.checked.checked_by + ', ' + r.checked.date_checked + '; it shows on the website after the next sync' : '. Check removed') : '') + more + '.', 'ok');
+    STATE.newHeadings = []; ['persons', 'corporate', 'films', 'subjects'].forEach(drawChips);
+    return;
+  }
+  msg('Saved ' + r.clipping_id + more + '. The form is ready for the next sheet in this folder.', 'ok');
+  var vf = clipVf(), paper = $('k_paper').value, newPaper = paper === '__new' ? $('k_ptitle').value.trim() : '', indexer = $('k_indexer').value, n = parseInt($('k_sheet').value, 10);
+  if ($('k_vf').value === '__new') D.folders.push({ vf: vf, title: $('k_ntitle').value.trim(), film: $('k_nfilm').value.trim(), sheets: $('k_nsheets').value.trim(), count: 0 });
+  if (newPaper && D.papers.indexOf(newPaper) < 0) D.papers.unshift(newPaper);
+  D.clippings.push({ id: r.clipping_id, vf: vf, sheet: String(n), headline: $('k_headline').value.trim() });
+  D.folders.forEach(function (f) { if (f.vf === vf) f.count++; });
+  renderClipping();
+  setVal('k_vf', vf); $('k_vf').dispatchEvent(new Event('change'));
+  $('k_sheet').value = $('k_letter').value ? n : n + 1; clipIdPreview();
+  setVal('k_paper', newPaper || paper); $('k_indexer').value = indexer;
+}
+function fillClipping(r) {
+  setVal('k_vf', r.vf_number); $('k_vf').disabled = true; $('k_sheet').value = parseInt(r.sheet, 10) || r.sheet; $('k_sheet').disabled = true;
+  var m = String(r.clipping_id).match(/([a-z])$/); $('k_letter').value = m ? m[1] : ''; $('k_letter').disabled = true;
+  var f = D.folders.filter(function (x) { return x.vf === r.vf_number; })[0];
+  $('k_vfinfo').textContent = r.clipping_id + ' · ' + (f ? f.title : '') + ' · the folder and sheet cannot be changed here';
+  setVal('k_paper', r.newspaper); setVal('k_date', r.date); setVal('k_datenote', r.date_note); setVal('k_pages', r.pages);
+  setVal('k_section', r.section); setVal('k_edition', r.edition); setVal('k_headline', r.headline); setVal('k_headeng', r.headline_english);
+  setVal('k_creator', r.creator); setVal('k_column', r.column_name); setVal('k_type', r.clipping_type); setVal('k_lang', r.language || 'eng');
+  setVal('k_abstract', r.abstract); setVal('k_scans', r.scans); setVal('k_cond', r.condition);
+  STATE = { authors: [], persons: splitList(r.biographical_heading), corporate: splitList(r.corporate_name_heading), films: splitList(r.film_description_heading),
+    tv: [], subjects: splitList(r.subject), lcsh: splitList(r.lcsh_subject), nature2: [], newHeadings: [] };
+  ['persons', 'corporate', 'films', 'subjects', 'lcsh'].forEach(drawChips);
+  LC.chain = []; drawChain();
+  var ck = checkOf(r); setVal('k_ckby', ck.by); $('k_ckdate').value = ck.date;
+  editBar(esc(r.clipping_id) + ' · ' + esc(r.headline), r);
+}
+function renderClipFinder() {
+  $('app').innerHTML = '<div class="finder"><table class="rec">' +
+    row('Vertical File', '<select id="g_vf">' + opts(D.folders.map(function (f) { return [f.vf, f.vf + '  ' + (f.title || '') + '  (' + f.count + ')']; }), '', 'All folders') + '</select>') +
+    row('Show', '<label style="margin-right:14px"><input type="radio" name="g_show" value="" checked> All</label><label><input type="radio" name="g_show" value="todo"> Not yet checked</label>') +
+    '<tr><th>Clipping<small>Click a clipping to open it</small></th><td><input type="search" id="g_q" placeholder="Filter by headline, newspaper or ID"><div class="alist" id="g_list"></div></td></tr>' +
+    '</table></div>';
+  function draw() {
+    var vf = $('g_vf').value, q = norm($('g_q').value.trim()), todo = (document.querySelector('input[name=g_show]:checked') || {}).value === 'todo';
+    var hits = D.clippings.filter(function (c) { return (!vf || c.vf === vf) && (!todo || !c.checked_by) && (!q || norm(c.id + ' ' + c.headline + ' ' + c.paper).indexOf(q) > -1); })
+      .sort(function (a, b) { return a.id < b.id ? -1 : 1; });
+    $('g_list').innerHTML = hits.length ? hits.map(function (c) {
+      return '<div class="it" data-id="' + esc(c.id) + '"><span class="pg">' + esc(c.id) + '</span><span>' + esc(c.headline) + ' <span class="by">— ' + esc(c.paper || '') + (c.date ? ', ' + esc(c.date) : '') + '</span></span>' +
+        (c.checked_by ? '<span class="ck" title="Checked by ' + esc(c.checked_by) + (c.date_checked ? ', ' + esc(c.date_checked) : '') + '">✓ ' + esc(c.checked_by) + '</span>' : '') + '</div>';
+    }).join('') : '<div class="it" style="cursor:default;color:var(--muted)">No clippings match.</div>';
+  }
+  $('g_vf').addEventListener('change', draw); $('g_q').addEventListener('input', draw);
+  document.querySelectorAll('input[name=g_show]').forEach(function (r) { r.addEventListener('change', draw); });
+  $('g_list').addEventListener('click', function (e) { var it = e.target.closest('.it[data-id]'); if (it) clipOpen(it.dataset.id); });
+  draw();
+}
+/* The finder's data has no authority lists; load the full clipping data, then open the record. */
+function clipOpen(id) {
+  msg('Loading the authority lists…');
+  google.script.run.withSuccessHandler(function (d) { D = d; msg(''); startEdit('clipping', id); })
+    .withFailureHandler(function (e) { msg(e.message, 'err'); }).getFormData('clipping');
 }
 
 /* ---------------- save ---------------- */
@@ -1296,6 +1461,10 @@ function save() {
       pages: $('i_pages').value.trim(), publisher: $('i_pub').value.trim(), filename: $('i_file').value.trim(), link_external: $('i_ext').value.trim(),
       source: $('i_source').value.trim(), location: $('i_loc').value.trim(), availability: $('i_avail').value.trim(), access_conditions: $('i_access').value.trim(),
       rightsstatement: $('i_rights').value.trim(), indexer: $('i_indexer').value.trim() };
+  } else if (MODE === 'clipping') {
+    fn = 'saveClipping';
+    payload = clipPayload();
+    if (!payload) return;
   } else {
     fn = 'saveArticle';
     if (LC.chain.length) { var pend = lcString(); if (STATE.lcsh.indexOf(pend) < 0) STATE.lcsh.push(pend); LC.chain = []; drawChain(); drawChips('lcsh'); }
@@ -1305,10 +1474,12 @@ function save() {
   }
   if (EDIT && MODE !== 'cover') payload.edit_id = EDIT;
   if (EDIT && MODE === 'article') { payload.checked_by = $('a_ckby').value; payload.date_checked = $('a_ckdate').value; }
+  if (EDIT && MODE === 'clipping') { payload.checked_by = $('k_ckby').value; payload.date_checked = $('k_ckdate').value; }
   btn.disabled = true; msg('Saving…');
   google.script.run.withSuccessHandler(function (r) {
     btn.disabled = false;
     if (MODE === 'cover') { msg('Cover saved for ' + r.heading + '. It shows on the site after the next hourly sync.', 'ok'); var it = D.issues.filter(function (x) { return x.id === r.issue_id; })[0]; if (it) it.cover = r.url; }
+    if (MODE === 'clipping') { clipSaved(r); return; }
     if (EDIT) {
       if (MODE === 'magazine') { msg('Saved changes to “' + r.name + '”' + (r.renamed ? ' and updated ' + r.articles + ' article headings' : '') + '.', 'ok'); EDIT = r.name; }
       if (MODE === 'issue') msg('Saved changes to ' + r.identifier + ': ' + r.heading + '.', 'ok');

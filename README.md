@@ -308,7 +308,7 @@ Newspaper clippings are a separate collection beside the periodical index, in th
 | Vertical Files | `sheets/clippings/vertical_files.csv` | folder (`vf_number`, folder title, film heading, number of sheets, scanned or not) |
 | Newspapers | `sheets/clippings/newspapers.csv` | newspaper title, with earlier and later titles (for example *Bulletin Today*, later *Manila Bulletin*). "Newspaper not identified" is always available |
 | Clipping types | `sheets/clippings/clipping_types.csv` | type code and label (Article, News item, Column, Review, Photo with caption, Advertisement, …) |
-| Clippings | `sheets/clippings/clippings.csv` | clipping: newspaper, date, page(s), headline, creator, type, language, the same heading columns as Articles, abstract, scan file, condition, history, `checked_by`, `date_checked` |
+| Clippings | `sheets/clippings/clippings.csv` | clipping (added with the *New clipping* form): newspaper, date, page(s), headline, creator, type, language, the same heading columns as Articles, abstract, scan file, condition, history, `checked_by`, `date_checked` |
 
 **Cataloguing rules in short.** Take the newspaper, date and page from the dateline strip pasted above the clipping. If the page is cut off, enter `[n.p.]` and say so under Condition. If there is no date, leave `date` blank and say what is known in `date_note` (for example "[1982] from pencil note on mount"). Movie poster or ad cut-outs are type Advertisement, headline "Film title [film advertisement]", creator Unsigned, always with the film heading. Language is `eng`, `fil`, or `fil; eng` for Taglish.
 
@@ -322,7 +322,7 @@ python3 scripts/make_clipping_thumbs.py "path/to/1982 - Cain at Abel - Lino Broc
 
 It reads PDF, JPG, PNG or TIFF scans (PDFs need `pdftoppm` from poppler) and writes `objects/web/clippings/VF0675-01.webp` and so on. Commit those files only. The watermark settings (`STYLE`, `LOGO_SIZE`, `OPACITY`) are at the top of the script.
 
-**Adding the tabs to the Sheet.** The clipping tabs are in the repository first. To move cataloguing into the Sheet, make four tabs named as above, paste in the CSV contents, and put each tab's ID (the `gid=` number in its address) in `sheets/source.json` in place of `null`. Until then the sync keeps the repository copies. The Sheet and this repository can be viewed by anyone with the link, so unchecked clipping records can be seen there even though the site hides them.
+**Cataloguing in the Sheet.** The four tabs are in the cataloguing Sheet (Clippings, Vertical Files, Newspapers, Clipping types) and the hourly sync pulls them like the others. Add clippings with **UPFI Index → New clipping…** in the Sheet, or the *New clipping* tab on the Catalogue page. The form works out the clipping ID from the folder and sheet, suggests the next sheet number, and offers the folder's film heading. A new folder or newspaper can be added from the form. **Edit a clipping…** (or the *Edit a clipping* tab) lists the clippings by folder, with a "Not yet checked" filter. Its edit view has the same **Checked by** / **Date checked** fields as articles, and picking a name in the Clippings tab's Checked by column does the same. **Set up clipping tabs (dropdowns)** remakes any missing tab and refreshes the dropdowns. The Sheet and this repository can be viewed by anyone with the link, so unchecked clipping records can be seen there even though the site hides them.
 
 ## Images
 

@@ -78,7 +78,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'updateArticleFields', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
+    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'saveClipping', 'updateArticleFields', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
@@ -97,6 +97,8 @@ NAV = """<div class="filmstrip"></div>
   <a class="tab" data-mode="bulk" href="?mode=bulk">Add batch articles</a>
   <a class="tab" data-mode="cover" href="?mode=cover">Issue covers</a>
   <a class="tab" data-mode="edit" href="?mode=edit">Edit a record</a>
+  <a class="tab" data-mode="clipping" href="?mode=clipping">New clipping</a>
+  <a class="tab" data-mode="clipedit" href="?mode=clipedit">Edit a clipping</a>
   <a class="tab" href="{{ '/requests.html' | relative_url }}" data-requests-only hidden>Access requests</a>
   <a class="tab" href="{{ '/staff.html' | relative_url }}" data-admin-only hidden>Staff</a>
   <div class="key" id="keybox"></div>
@@ -105,7 +107,7 @@ NAV = """<div class="filmstrip"></div>
 
 KEY_UI = """<script>
 (function () {
-  document.querySelectorAll('.catbar a.tab').forEach(function (a) { a.classList.toggle('on', a.dataset.mode === (EDIT ? 'edit' : MODE)); });
+  document.querySelectorAll('.catbar a.tab').forEach(function (a) { a.classList.toggle('on', a.dataset.mode === (EDIT ? (MODE === 'clipping' ? 'clipedit' : 'edit') : MODE)); });
   var box = document.getElementById('keybox');
   function draw(s) {
     if (!s) return;
@@ -134,9 +136,9 @@ out = out.replace(">Close</button>", ">Back to the index</button>")
 out = out.replace('placeholder="e.g. A. Mendizabal"', 'placeholder="Leave blank to use your signed-in name"')
 out = out.replace("var MODE = '<?= mode ?>';",
                   "var MODE = new URLSearchParams(location.search).get('mode');\n"
-                  "if (['magazine', 'issue', 'article', 'bulk', 'cover', 'edit'].indexOf(MODE) < 0) MODE = 'article';\n"
+                  "if (['magazine', 'issue', 'article', 'bulk', 'cover', 'edit', 'clipping', 'clipedit'].indexOf(MODE) < 0) MODE = 'article';\n"
                   "var EDIT_FROM_URL = new URLSearchParams(location.search).get('edit');\n"
-                  "if (EDIT_FROM_URL && ['magazine', 'issue', 'article'].indexOf(MODE) < 0) EDIT_FROM_URL = null;")
+                  "if (EDIT_FROM_URL && ['magazine', 'issue', 'article', 'clipping'].indexOf(MODE) < 0) EDIT_FROM_URL = null;")
 out = out.replace("var EDIT = null;        // key of the record being edited (null when adding)",
                   "var EDIT = EDIT_FROM_URL || null;")
 out = out.replace("</body>", KEY_UI + "</body>")
