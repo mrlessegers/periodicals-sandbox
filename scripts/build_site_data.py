@@ -16,6 +16,7 @@ import build_pages  # noqa: E402
 import build_browse  # noqa: E402
 import build_heading_index
 import build_articles  # noqa: E402
+import build_clippings  # noqa: E402
 import checking  # noqa: E402
 from make_web_images import web_image  # noqa: E402
 
@@ -78,7 +79,8 @@ def main():
         r["magazine_page"] = f"magazines/{slugs.get(r['periodical_name'], build_pages.slugify(r['periodical_name']))}.html"
 
     build_articles.build(periodicals, issues, articles, slugs)
-    build_browse.build(out, slugs)
+    clippings = build_clippings.build()  # UPFI Newsclippings: only checked records are published
+    build_browse.build(out, slugs, clippings)
     build_heading_index.build(articles)
 
     with open(OUT, "w", encoding="utf-8", newline="") as fh:

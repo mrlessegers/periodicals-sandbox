@@ -23,6 +23,7 @@ Records follow the indexing standards of the International Federation of Film Ar
 - [Checking and edit history](#checking-and-edit-history)
 - [Access requests](#access-requests)
 - [Publishing: the sync and its checks](#publishing-the-sync-and-its-checks)
+- [UPFI Newsclippings](#upfi-newsclippings)
 - [Images](#images)
 - [Scripts and GitHub Actions](#scripts-and-github-actions)
 - [Setting up and deploying](#setting-up-and-deploying)
@@ -216,7 +217,7 @@ The UPFI Film Archives & Library holds three collections. The About page describ
 | --- | --- | --- |
 | **Teddy Co Film Periodical Collection** (donated December 2024) | All 792 issues catalogued so far | Issues tab `source` = `Teddy Co Collection`, `location` = `Teddy Co Periodical Collection Section`, identifiers `UPFI-TCC-PER-NNNNN` |
 | **UPFI Film Periodical Collection** (the Institute's own magazines and journals) | Not yet catalogued | Planned: `source` = `UPFI Periodicals Collection`, identifiers `UPFI-PER-…` |
-| **UPFI News Clippings** (Philippine press clippings since 1976) | Not yet catalogued | Planned as a separate collection with its own records |
+| **UPFI Newsclippings** (Philippine press clippings since 1976) | Pilot: Vertical File VF0675 (10 clippings, not yet checked) | Its own tabs and records, `sheets/clippings/`; see [UPFI Newsclippings](#upfi-newsclippings) |
 
 The collection is recorded on each **issue**, not on the magazine, because one magazine title can be held in more than one collection. The Issues tab's `copies` column records duplicate copies of the same issue.
 
@@ -296,6 +297,33 @@ The **Sync from Google Sheet** Action (`.github/workflows/sync-from-sheet.yml`) 
 
 Generated files (`_data/upfifilmperiodical-index.csv`, `magazines/`, `issues/`, `articles/`, `indexes/`, `assets/data/`, `catalogue.html`) are rebuilt by scripts. **Edit the Sheet (or `Form.html`), not these files.**
 
+## UPFI Newsclippings
+
+Newspaper clippings are a separate collection beside the periodical index, in the same Sheet and on the same site (`/clippings/`). They share the authority lists, so one search or Browse covers magazines and clippings, but they have their own tabs, rules and figures.
+
+**How the clippings are held.** Clippings are kept in Vertical File folders, one per film, numbered like `VF0675` ("1982 - Cain at Abel - Lino Brocka"). Each mount sheet in a folder is scanned to one file (`VF0675-01.pdf`, `VF0675-02.pdf`, …). A clipping's ID is the folder and sheet: `VF0675-07`. Add a letter only when one sheet holds two clippings (`VF0712-03a`, `VF0712-03b`).
+
+| Sheet tab | File | One row per |
+| --- | --- | --- |
+| Vertical Files | `sheets/clippings/vertical_files.csv` | folder (`vf_number`, folder title, film heading, number of sheets, scanned or not) |
+| Newspapers | `sheets/clippings/newspapers.csv` | newspaper title, with earlier and later titles (for example *Bulletin Today*, later *Manila Bulletin*). "Newspaper not identified" is always available |
+| Clipping types | `sheets/clippings/clipping_types.csv` | type code and label (Article, News item, Column, Review, Photo with caption, Advertisement, …) |
+| Clippings | `sheets/clippings/clippings.csv` | clipping: newspaper, date, page(s), headline, creator, type, language, the same heading columns as Articles, abstract, scan file, condition, history, `checked_by`, `date_checked` |
+
+**Cataloguing rules in short.** Take the newspaper, date and page from the dateline strip pasted above the clipping. If the page is cut off, enter `[n.p.]` and say so under Condition. If there is no date, leave `date` blank and say what is known in `date_note` (for example "[1982] from pencil note on mount"). Movie poster or ad cut-outs are type Advertisement, headline "Film title [film advertisement]", creator Unsigned, always with the film heading. Language is `eng`, `fil`, or `fil; eng` for Taglish.
+
+**Checking and publishing.** A clipping appears on the site only once it is checked (the same `checked_by` / `date_checked` columns as Articles) and has no errors. `validate.py` lists clipping errors and warnings in its report, but they never stop the sync: a clipping with an error just stays off the site until it is fixed. To look at unchecked clippings on your own computer, build with `CLIPPINGS_PREVIEW=1 python3 scripts/build_clippings.py` and do not commit the result.
+
+**Scans and thumbnails.** The site shows only a small thumbnail of each clipping, with a faint UPFI logo in the lower-right corner. Full scans are seen on request in the reading room and are **never committed** here, because this repository is public. To make the thumbnails for a folder, unzip its scans on your computer and run:
+
+```
+python3 scripts/make_clipping_thumbs.py "path/to/1982 - Cain at Abel - Lino Brocka - VF0675"
+```
+
+It reads PDF, JPG, PNG or TIFF scans (PDFs need `pdftoppm` from poppler) and writes `objects/web/clippings/VF0675-01.webp` and so on. Commit those files only. The watermark settings (`STYLE`, `LOGO_SIZE`, `OPACITY`) are at the top of the script.
+
+**Adding the tabs to the Sheet.** The clipping tabs are in the repository first. To move cataloguing into the Sheet, make four tabs named as above, paste in the CSV contents, and put each tab's ID (the `gid=` number in its address) in `sheets/source.json` in place of `null`. Until then the sync keeps the repository copies. The Sheet and this repository can be viewed by anyone with the link, so unchecked clipping records can be seen there even though the site hides them.
+
 ## Images
 
 Covers and article page scans are served from small WebP copies in `objects/web/`: covers about 50 KB each (787 covers, about 41 MB instead of 328 MB), page scans about 160 KB each (1,245 scans, about 195 MB). `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new scans automatically. `build_site_data.py` uses the web copy wherever one exists; the Sheet keeps the original links. Full-resolution master scans are kept outside GitHub. More detail is in [SANDBOX.md](SANDBOX.md).
@@ -310,6 +338,8 @@ Covers and article page scans are served from small WebP copies in `objects/web/
 | `scripts/title_case.py` | Finds Title Case article titles and suggests sentence case (`drafts/title-case-review.csv`) |
 | `scripts/checking.py` | Works out which articles and issues have been checked |
 | `scripts/make_web_images.py` | Makes web-size WebP copies of covers, and with `--pages` of article page scans |
+| `scripts/build_clippings.py`, `scripts/clippings_rules.py` | Build the UPFI Newsclippings pages (checked clippings only) and check the clipping tabs |
+| `scripts/make_clipping_thumbs.py` | Makes the watermarked clipping thumbnails from a Vertical File folder's scans |
 | `scripts/build_catalogue_page.py` | Builds `catalogue.html` from `apps-script/Form.html` |
 | `scripts/fetch_crossref_drafts.py`, `scripts/fetch_web_drafts.py` | Draft article lists for uncatalogued issues from Crossref and publishers' sites |
 | `scripts/sync_other_sheet.py` | Copies the sandbox's records into the Other Sheet and ticks MONITORING (see below) |

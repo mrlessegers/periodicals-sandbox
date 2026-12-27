@@ -1,0 +1,10 @@
+{%- comment -%} One clipping in a list. include.c = a summary from build_clippings.py {%- endcomment -%}
+{%- assign c = include.c -%}
+<li class="clip-row" data-year="{{ c.sort | slice: 0, 4 }}">
+  <a class="clip-thumb" href="{{ '/clippings/c/' | append: c.id | append: '.html' | relative_url }}" tabindex="-1" aria-hidden="true">{% if c.thumb != "" %}<img src="{{ c.thumb }}" alt="" loading="lazy">{% endif %}</a>
+  <div>
+    <div class="clip-kicker"><span class="badge clip-badge">Clipping</span> {{ c.type | escape }}{% unless c.checked %} <span class="badge bg-warning text-dark">Not yet checked</span>{% endunless %}</div>
+    <a class="clip-headline" href="{{ '/clippings/c/' | append: c.id | append: '.html' | relative_url }}">{{ c.headline | escape }}</a>
+    <div class="clip-meta">{% if include.no_paper == nil %}<em>{{ c.paper | escape }}</em>, {% endif %}{{ c.date | escape }}{% if c.pages != "" and c.pages != "[n.p.]" %}, {{ c.pages | escape }}{% endif %} · {{ c.id }}</div>
+  </div>
+</li>

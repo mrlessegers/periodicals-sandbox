@@ -464,3 +464,33 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
     button { border: 0; background: none; color: $crimson; font-size: .85rem; padding: 0; } }
 .req-empty { border: 1px dashed #d6ccbc; border-radius: 3px; padding: .8rem 1rem; color: $muted; font-size: .92rem; background: #fff; margin-bottom: .5rem; }
 @media (max-width: 991px) { .reqlist-nav { display: inline-block; margin: .25rem 0 .7rem; } .reqlist-nav[hidden] { display: none; } }
+
+/* ---------- UPFI Newsclippings ---------- */
+.clip-badge { background: $crimson; color: #fff; font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; border-radius: 2px; vertical-align: 1px; }
+.clip-stats { display: flex; flex-wrap: wrap; border-top: 1px solid $rule; border-bottom: 1px solid $rule; margin: 1rem 0 1.5rem; }
+.clip-stats > div { flex: 1 1 9rem; padding: .8rem 1rem; border-right: 1px solid $rule; }
+.clip-stats > div:last-child { border-right: 0; }
+.clip-stats b { display: block; font-family: $serif; font-weight: 900; font-size: 1.7rem; color: $ink; line-height: 1.2; }
+.clip-stats span { font-size: .8rem; color: $muted; }
+.paper-card, .vf-card { display: block; height: 100%; background: #fff; border: 1px solid $rule; text-decoration: none; color: $ink; transition: box-shadow .15s; }
+.paper-card { border-top: 4px solid $ink; padding: .9rem 1rem; }
+.paper-card:hover, .vf-card:hover { box-shadow: 0 .4rem 1rem rgba($ink, .15); color: $ink; }
+.paper-name { display: block; font-family: $serif; font-weight: 900; font-size: 1.15rem; line-height: 1.2; border-bottom: 3px double $rule; padding-bottom: .5rem; margin-bottom: .5rem; }
+.paper-meta { display: block; font-size: .8rem; color: $muted; }
+.paper-count { display: block; font-size: .85rem; font-weight: 600; color: $crimson; margin-top: .2rem; }
+.vf-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-bottom: 1px solid $rule; background: $paper-2; }
+.vf-card span { display: block; padding: 0 .8rem; }
+.vf-no { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: $crimson; padding-top: .6rem !important; }
+.vf-title { font-family: $serif; font-weight: 700; line-height: 1.2; margin: .2rem 0; }
+.vf-count { font-size: .8rem; color: $muted; padding-bottom: .7rem !important; }
+.clip-list { margin: 0 0 1.5rem; }
+.clip-row { display: flex; gap: 1rem; align-items: center; padding: .8rem 0; border-bottom: 1px solid $rule; }
+.clip-thumb { flex: none; width: 64px; height: 84px; background: $paper-2; overflow: hidden; box-shadow: 0 .15rem .4rem rgba($ink, .2); }
+.clip-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.clip-kicker { font-size: .8rem; color: $muted; }
+.clip-headline { display: block; font-family: $serif; font-weight: 700; font-size: 1.15rem; color: $ink; line-height: 1.25; margin: .15rem 0; }
+.clip-headline:hover { color: $crimson; }
+.clip-meta { font-size: .85rem; color: $muted; }
+.clip-english { font-family: $serif; font-style: italic; color: $muted; font-size: 1.15rem; margin: -.3rem 0 .5rem; }
+.clip-scan img { width: 100%; box-shadow: 0 .4rem 1rem rgba($ink, .25); background: #fff; }
+.clip-scan figcaption { font-size: .8rem; color: $muted; margin-top: .6rem; }

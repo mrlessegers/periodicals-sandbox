@@ -1,0 +1,45 @@
+---
+# UPFI Newsclippings home. Data: clippings/index.md, written by scripts/build_clippings.py
+layout: page
+---
+{%- assign st = site.data['clippings-stats'] -%}
+<nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item active" aria-current="page">Clippings</li></ol></nav>
+<h1>UPFI Newsclippings</h1>
+<p class="lead">Film news, features, reviews, photos and ads cut from Philippine newspapers and kept in the UPFI Film Archives' Vertical Files, one folder per film. Catalogued to UPFI's own clipping rules, with the same subject, film and people headings as the Periodical Index.</p>
+{%- if page.preview %}<div class="alert alert-warning">Preview: unchecked records are shown. On the public site only checked clippings appear.</div>{% endif %}
+<div class="clip-stats">
+  <div><b>{{ st.folders_fmt }}</b><span>Vertical File folder{% if st.folders != 1 %}s{% endif %}</span></div>
+  <div><b>{{ st.newspapers_fmt }}</b><span>newspapers</span></div>
+  <div><b>{{ st.clippings_fmt }}</b><span>clippings catalogued</span></div>
+  <div><b>{{ st.clippings_checked_fmt }}</b><span>checked and published</span></div>
+  {%- if st.year_from %}<div><b>{% if st.year_from == st.year_to %}{{ st.year_from }}{% else %}{{ st.year_from }}–{{ st.year_to }}{% endif %}</b><span>dates covered</span></div>{% endif %}
+</div>
+
+{%- if page.folders.size == 0 %}
+<p class="text-muted">No clippings are published yet. Clippings appear here once they have been checked.</p>
+{%- else %}
+<h2 class="h3 mt-4">Vertical Files</h2>
+<div class="row row-cols-2 row-cols-md-4 row-cols-lg-5 g-3 mb-4">
+  {%- for f in page.folders %}
+  <div class="col"><a class="vf-card" href="{{ '/clippings/vf/' | append: f.vf | append: '.html' | relative_url }}">
+    {% if f.thumb != "" %}<img src="{{ f.thumb }}" alt="" loading="lazy">{% endif %}
+    <span class="vf-no">{{ f.vf }}</span><span class="vf-title">{{ f.title | escape }}</span><span class="vf-count">{{ f.count }} clipping{% if f.count != 1 %}s{% endif %}</span>
+  </a></div>
+  {%- endfor %}
+</div>
+
+<h2 class="h3">Newspapers</h2>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 mb-4">
+  {%- for p in page.papers %}
+  <div class="col"><a class="paper-card" href="{{ '/clippings/papers/' | append: p.slug | append: '.html' | relative_url }}">
+    <span class="paper-name">{{ p.title | escape }}</span>
+    {% if p.meta != "" %}<span class="paper-meta">{{ p.meta | escape }}</span>{% endif %}
+    <span class="paper-count">{{ p.count }} clipping{% if p.count != 1 %}s{% endif %}{% if p.years != "" %} · {{ p.years }}{% endif %}</span>
+  </a></div>
+  {%- endfor %}
+</div>
+
+<h2 class="h3">Earliest clippings</h2>
+<ul class="clip-list list-unstyled">{% for c in page.recent %}{% include clipping-card.html c=c %}{% endfor %}</ul>
+{%- endif %}
+<p class="small text-muted mt-4">The public site shows thumbnails only. Full scans can be requested at the UPFI Film Archives &amp; Library. Search and Browse cover both the Periodical Index and the clippings.</p>

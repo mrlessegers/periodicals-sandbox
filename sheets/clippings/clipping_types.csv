@@ -1,0 +1,13 @@
+code,label
+A,Article
+NI,News item
+CL,Column
+R,Review
+S,Short review
+I,Interview
+ED,Editorial
+O,Obituary
+CO,Correspondence
+FR,Festival report
+PC,Photo with caption
+AD,Advertisement

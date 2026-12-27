@@ -1,7 +1,7 @@
 <script src="{{ '/assets/js/heading-groups.js' | relative_url }}"></script>
 <script>
 /* Search page. Query language: words (prefix match), "phrases", OR, -word / NOT word, field:word, field:"phrase", year:1990-1999.
- * URL: ?q=…&mag=…&from=…&to=…&type=…&rec=article|issue&sort=…&page=…  (the advanced form only builds these). */
+ * URL: ?q=…&mag=…&from=…&to=…&type=…&rec=article|issue|clipping&sort=…&page=…  (the advanced form only builds these). */
 (function () {
   var BASE = {{ '/' | relative_url | jsonify }};
   var PER_PAGE = 25;
@@ -10,9 +10,9 @@
     title: ['Title', ['t']], author: ['Author', ['au']], abstract: ['Abstract', ['ab']],
     heading: ['Any index heading', ['h']], subject: ['FIAF subject', ['sub']], lc: ['LC subject', ['lcsh']],
     person: ['Person', ['per']], org: ['Organisation', ['org']], film: ['Film', ['film']], tv: ['TV title', ['tv']],
-    magazine: ['Magazine', ['mag']], type: ['Article type', ['n1', 'n2']], year: ['Year', []]
+    magazine: ['Magazine or newspaper', ['mag']], type: ['Article type', ['n1', 'n2']], year: ['Year', []]
   };
-  var ALIAS = { ti: 'title', au: 'author', ab: 'abstract', sub: 'subject', su: 'subject', lcsh: 'lc', per: 'person', name: 'person', organisation: 'org', organization: 'org', corp: 'org', mag: 'magazine', journal: 'magazine', kw: 'any' };
+  var ALIAS = { ti: 'title', au: 'author', ab: 'abstract', sub: 'subject', su: 'subject', lcsh: 'lc', per: 'person', name: 'person', organisation: 'org', organization: 'org', corp: 'org', mag: 'magazine', journal: 'magazine', newspaper: 'magazine', paper: 'magazine', kw: 'any' };
   var WEIGHT = { t: 6, h: 4, sub: 4, lcsh: 4, per: 4, org: 4, film: 4, tv: 4, au: 3, ab: 2, x: 2, mag: 1, iss: 1, n1: 1, n2: 1 };
   var ROW_FIELDS = ['any', 'title', 'author', 'abstract', 'heading', 'subject', 'lc', 'person', 'org', 'film', 'tv'];
 
@@ -61,9 +61,10 @@
       hs.h = [hs.sub, hs.lcsh, hs.per, hs.org, hs.film, hs.tv, hs.x].join(' | ');
       it._h = {}; Object.keys(hs).forEach(function (k) { it._h[k] = norm(hs[k]); });
       it._y = it.yr ? +fk.yr.values[it.yr[0]] : null;
-      it._issue = fk.lvl.values[it.lvl[0]] === 'Issue';
+      it._lvl = fk.lvl.values[it.lvl[0]];
+      it._issue = it._lvl === 'Issue';
     });
-    el('loadNote').textContent = items.length.toLocaleString() + ' issues and articles';
+    el('loadNote').textContent = items.length.toLocaleString() + ' records';
     el('magList').innerHTML = fk.mag.values.slice().sort().map(function (m) { return '<option value="' + esc(m) + '">'; }).join('');
     el('advType').innerHTML += (fk.n1 ? fk.n1.values.slice().sort() : []).map(function (v) { return '<option value="' + esc(v) + '">' + esc(v) + '</option>'; }).join('');
     readUrl(); run(false);
@@ -83,7 +84,7 @@
     if (state.mag) filt.push(function (it) { return fk.mag.values[it.mag[0]] === state.mag; });
     if (state.from || state.to) { var a = +state.from || 0, b = +state.to || 9999; filt.push(function (it) { return it._y !== null && it._y >= a && it._y <= b; }); }
     if (state.type) filt.push(function (it) { return it.n1 && fk.n1.values[it.n1[0]] === state.type; });
-    if (state.rec) filt.push(function (it) { return state.rec === 'issue' ? it._issue : !it._issue; });
+    if (state.rec) filt.push(function (it) { return it._lvl.toLowerCase() === state.rec; });
     var positive = clauses.some(function (c) { return !c.neg; });
     if (!positive && !filt.length) return null;
     var hits = [];
@@ -209,7 +210,7 @@
     });
   }
   function refine(hits) {
-    var defs = [['type', 'n1', 'Article type', 8], ['magazine', 'mag', 'Magazine', 8], ['year', 'yr', 'Year', 10], ['subject', 'sub', 'FIAF subject', 8],
+    var defs = [['type', 'n1', 'Article type', 8], ['magazine', 'mag', 'Magazine or newspaper', 8], ['year', 'yr', 'Year', 10], ['subject', 'sub', 'FIAF subject', 8],
       ['lc', 'lcsh', 'LC subject', 6], ['person', 'per', 'Person', 8], ['film', 'film', 'Film', 6], ['org', 'org', 'Organisation', 5]];
     var html = '<h2 class="h6 refine-h">Refine these results</h2>';
     defs.forEach(function (d) {
@@ -236,25 +237,27 @@
     // active query chips
     var chips = [];
     r.clauses.forEach(function (c, ci) { chips.push('<span class="qchip' + (c.neg ? ' neg' : '') + '">' + (c.neg ? 'not ' : '') + c.alts.map(function (t) { return esc(describe(t)); }).join(' <em>or</em> ') + '<button type="button" data-drop="' + ci + '" aria-label="Remove">&times;</button></span>'); });
-    if (state.mag) chips.push('<span class="qchip">Magazine: ' + esc(state.mag) + '<button type="button" data-unset="mag" aria-label="Remove">&times;</button></span>');
+    if (state.mag) chips.push('<span class="qchip">Source: ' + esc(state.mag) + '<button type="button" data-unset="mag" aria-label="Remove">&times;</button></span>');
     if (state.from || state.to) chips.push('<span class="qchip">Years: ' + esc((state.from || '…') + '–' + (state.to || '…')) + '<button type="button" data-unset="from,to" aria-label="Remove">&times;</button></span>');
     if (state.type) chips.push('<span class="qchip">Type: ' + esc(state.type) + '<button type="button" data-unset="type" aria-label="Remove">&times;</button></span>');
-    if (state.rec) chips.push('<span class="qchip">' + (state.rec === 'issue' ? 'Issues only' : 'Articles only') + '<button type="button" data-unset="rec" aria-label="Remove">&times;</button></span>');
+    if (state.rec) chips.push('<span class="qchip">' + ({ issue: 'Issues only', article: 'Articles only', clipping: 'Clippings only' }[state.rec] || state.rec) + '<button type="button" data-unset="rec" aria-label="Remove">&times;</button></span>');
     el('activeQuery').innerHTML = chips.join('');
     var res = [];
     r.clauses.forEach(function (c) { if (!c.neg) c.alts.forEach(function (t) { if (t.re) res.push(t.re); }); });
     var magV = fk.mag.values, out = el('results');
     out.innerHTML = hits.slice((page - 1) * PER_PAGE, page * PER_PAGE).map(function (h) {
-      var it = h.it, isIssue = it._issue;
-      var href = isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'articles/' + it.id + '.html';
+      var it = h.it, isIssue = it._issue, isClip = it._lvl === 'Clipping';
+      var href = it.u ? BASE + it.u : isIssue ? BASE + 'issues/' + it.ii + '.html' : BASE + 'articles/' + it.id + '.html';
       var img = it.img ? (it.img.indexOf('http') === 0 ? it.img : data.img[0] + it.img + data.img[1]) : '';
       var ab = snippet(it, res);
       return '<div class="result d-flex gap-3 py-3 border-bottom">' +
         '<a href="' + href + '" tabindex="-1" aria-hidden="true">' + (img ? '<img class="result-thumb" loading="lazy" src="' + esc(img) + '" alt="">' : '<div class="result-thumb"></div>') + '</a>' +
         '<div class="flex-grow-1 min-w-0">' +
-        '<div><span class="badge ' + (isIssue ? 'bg-dark' : 'bg-secondary') + ' me-1">' + (isIssue ? 'Issue' : 'Article') + '</span><a class="fw-bold result-title" href="' + href + '">' + esc(it.t || '(untitled)') + '</a></div>' +
+        '<div><span class="badge ' + (isClip ? 'clip-badge' : isIssue ? 'bg-dark' : 'bg-secondary') + ' me-1">' + it._lvl + '</span><a class="fw-bold result-title" href="' + href + '">' + esc(it.t || '(untitled)') + '</a></div>' +
+        (isClip ? '<div class="small text-muted"><a class="text-muted" href="' + BASE + it.su + '">' + esc(magV[it.mag[0]]) + '</a> · ' + esc(it.dt || '') + (it.pg ? ' · ' + esc(it.pg) : '') +
+          ' · <a class="text-muted" href="' + BASE + 'clippings/vf/' + it.ii + '.html">' + esc(it.ii) + '</a></div>' :
         '<div class="small text-muted"><a class="text-muted" href="' + BASE + 'magazines/' + it.ms + '.html">' + esc(magV[it.mag[0]]) + '</a>' +
-          (isIssue ? '' : ' · <a class="text-muted" href="' + BASE + 'issues/' + it.ii + '.html">' + esc(data.issues[it.ii] || it.ii) + '</a>') + (it.pg ? ' · ' + esc(it.pg) : '') + (isIssue && it._y ? ' · ' + it._y : '') + '</div>' +
+          (isIssue ? '' : ' · <a class="text-muted" href="' + BASE + 'issues/' + it.ii + '.html">' + esc(data.issues[it.ii] || it.ii) + '</a>') + (it.pg ? ' · ' + esc(it.pg) : '') + (isIssue && it._y ? ' · ' + it._y : '') + '</div>') +
         (it.au ? '<div class="small mt-1 result-tags">' + tagList(it, 'au') + '</div>' : '') +
         (ab ? '<p class="small text-muted mb-1 mt-1 abstract">' + esc(ab) + '</p>' : '') +
         (it.n1 ? '<div class="mt-1 result-tags">' + tagList(it, 'n1') + '</div>' : '') + window.headingGroups(groups(it), BASE + 'browse.html') +

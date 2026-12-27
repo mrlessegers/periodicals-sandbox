@@ -11,6 +11,10 @@
     "authorities/corporate_bodies.csv": 1601880124,
     "authorities/films.csv": 1859102678,
     "authorities/tv_titles.csv": 1288983388,
-    "authorities/subjects.csv": 1203513750
+    "authorities/subjects.csv": 1203513750,
+    "clippings/vertical_files.csv": null,
+    "clippings/newspapers.csv": null,
+    "clippings/clipping_types.csv": null,
+    "clippings/clippings.csv": null
   }
 }
