@@ -130,7 +130,9 @@ Some of the work on this index was done with the help of Claude, an AI model mad
 
 **How to recognise them.** The indexing history on the article page reads "Created from UPFI scan". The name beside it is usually the indexer who added the draft to the index.
 
-**Abstracts and headings.** The abstracts and index headings in the index were supplied by people, not AI. The drafts made by Claude did not include any.
+**Abstracts and headings.** The abstracts and index headings on article records were supplied by people, not AI. The article drafts made by Claude did not include any.
+
+**Newspaper clippings.** {% assign cs = site.data['clippings-stats'] %}The first clipping records in UPFI Newsclippings were drafted by Claude from scans of the mount sheets in a Vertical File folder. For these, Claude took down the newspaper, date, page and headline from the dateline strip and the clipping, and also wrote the abstracts and suggested the index headings. Their indexing history reads "Created from UPFI scan". A clipping appears on the site only after a UPFI indexer has checked it{% if cs.clippings_checked > 0 %}; {{ cs.clippings_checked_fmt }} of {{ cs.clippings_fmt }} have been checked so far{% endif %}.
 
 **The website and its tools.** The site, its cataloguing forms and the scripts behind them were built with Claude, and so was much of the explanatory text, including this page. Some of those scripts gathered article lists from publishers' and archives' websites, or made bulk corrections to existing records, such as country codes and the punctuation of titles.
 
