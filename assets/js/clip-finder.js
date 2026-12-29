@@ -3,7 +3,7 @@
  * Choices are kept in the address (?q=…&decade=…), so Back returns to the same results. */
 (function () {
   'use strict';
-  var STEP = 24;
+  var STEP = window.matchMedia('(min-width: 992px)').matches ? 30 : 24; /* full rows of 5 cards on desktop, 2 on a phone */
   function $(id) { return document.getElementById(id); }
   function fold(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’‘]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
   function words(s) { var f = fold(s); return f ? f.split(' ') : []; }

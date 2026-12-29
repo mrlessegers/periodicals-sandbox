@@ -528,3 +528,20 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
 .clip-english { font-family: $serif; font-style: italic; color: $muted; font-size: 1.15rem; margin: -.3rem 0 .5rem; }
 .clip-scan img { width: 100%; box-shadow: 0 .4rem 1rem rgba($ink, .25); background: #fff; }
 .clip-scan figcaption { font-size: .8rem; color: $muted; margin-top: .6rem; }
+/* desktop: use the width (two columns of clippings, finder fields side by side) */
+@media (min-width: 992px) {
+  .clip-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+  .clip-list > .clip-year { grid-column: 1 / -1; }
+  .clip-finder { padding: 1.25rem 1.5rem; }
+  .clip-suggest { max-width: 44rem; }
+  #paperFinder { display: grid; grid-template-columns: 1fr 24rem; column-gap: .75rem;
+    > label { grid-column: 1 / -1; }
+    .clip-selects { margin-top: 0; } }
+  #paperFinder[hidden] { display: none; }
+  .clip-visit { display: flex; align-items: center; gap: 1.5rem;
+    p { flex: 1; margin: 0; }
+    .btn { flex: none; } }
+  .clip-step { justify-content: flex-start; gap: 1.5rem; }
+  #folderGrid.as-list { --bs-gutter-x: 2.5rem;
+    > .col { width: 50%; flex: 0 0 50%; } }
+}
