@@ -61,6 +61,29 @@ def year_of(c):
     return m.group() if m else ""
 
 
+OLD_ACCESS = "Thumbnail on the public site; full scan on request at the UPFI Film Archives & Library."
+ACCESS = "Thumbnail on the public site; full scan viewed in person only, in the UPFI Film Archives & Library reading room."
+
+
+def access_text(c):
+    """Records saved before the reading-room-only rule was spelled out show the current wording."""
+    text = (c.get("access_conditions") or "").strip()
+    return ACCESS if text == OLD_ACCESS else text
+
+
+def folder_parts(f):
+    """Film, director and year of a folder, for its card and the folder finder.
+
+    Folder titles are written "1982 - Cain at Abel - Lino Brocka". A title in any other form is
+    shown whole, with the director and year from the folder's film heading if it has one."""
+    title = (f.get("folder_title") or "").strip()
+    m = re.match(r"^(\d{4})\s+-\s+(.+)\s+-\s+(.+)$", title)
+    if m:
+        return {"year": m.group(1), "film": m.group(2).strip(), "director": m.group(3).strip()}
+    m = re.search(r"\([A-Z/ ]+, (.+), (\d{4})\)$", (f.get("film_description_heading") or "").split(";")[0].strip())
+    return {"year": m.group(2) if m else "", "film": title, "director": m.group(1) if m else ""}
+
+
 def label(code_label):
     parts = (code_label or "").split(" ", 1)
     return parts[1] if len(parts) == 2 and parts[0].isupper() else code_label or ""
@@ -234,11 +257,13 @@ def build():
             "vf_title": folder.get("folder_title", ""),
             "sheet": c.get("sheet", ""),
             "condition": c.get("condition", ""),
-            "access_conditions": c.get("access_conditions", ""),
+            "access_conditions": access_text(c),
             "citations": citations(c),
             "history": checking.history_entries(c.get("indexing_history")),
             "checked": {"by": by, "date": date, "date_display": checking.long_date(date)},
             "preview": not by,
+            "position": pos + 1,
+            "folder_count": len(sibs),
             "prev": summary(sibs[pos - 1]) if pos > 0 else None,
             "next": summary(sibs[pos + 1]) if pos + 1 < len(sibs) else None,
         })
@@ -250,7 +275,7 @@ def build():
                  for x in build_pages.split_multi(f.get("film_description_heading"))]
         write(OUT / "vf" / f"{vf}.md", {
             "layout": "vertical-file", "title": f"{vf}: {f.get('folder_title', '')}", "permalink": f"/clippings/vf/{vf}.html",
-            "vf": vf, "folder_title": f.get("folder_title", ""), "films": films, "sheets": f.get("sheets", ""),
+            "vf": vf, "folder_title": f.get("folder_title", ""), "film": folder_parts(f)["film"], "films": films, "sheets": f.get("sheets", ""),
             "note": f.get("note", ""), "clippings": [summary(c) for c in items],
         })
 
@@ -271,7 +296,7 @@ def build():
                            "years": f"{min(year_of(c) for c in v)}–{max(year_of(c) for c in v)}" if any(year_of(c) for c in v) else "",
                            "meta": " · ".join(x for x in (papers[t].get("language", ""), papers[t].get("kind", ""), papers[t].get("place", "")) if x)}
                           for t, v in by_paper.items()), key=lambda x: (x["title"] == rules.NOT_IDENTIFIED, -x["count"], x["title"]))
-    folder_cards = [{"vf": vf, "title": folders[vf].get("folder_title", ""), "count": len(v),
+    folder_cards = [{"vf": vf, "title": folders[vf].get("folder_title", ""), **folder_parts(folders[vf]), "count": len(v),
                      "thumb": next((thumb(c) for c in v if thumb(c)), "")} for vf, v in sorted(by_folder.items())]
     write(OUT / "index.md", {
         "layout": "clippings-home", "title": "UPFI Newsclippings", "permalink": "/clippings/",

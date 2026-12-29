@@ -15,6 +15,11 @@ layout: default
       <li class="breadcrumb-item"><a href="{{ vf_url }}">{{ page.vf }}</a></li>
       <li class="breadcrumb-item active" aria-current="page">Sheet {{ page.sheet }}</li>
     </ol></nav>
+    {%- if page.folder_count > 1 %}<nav class="clip-step" aria-label="Clippings in this folder">
+      {% if page.prev %}<a href="{{ '/clippings/c/' | append: page.prev.id | append: '.html' | relative_url }}">&larr; Previous</a>{% else %}<span></span>{% endif %}
+      <span>{{ page.position }} of {{ page.folder_count }}</span>
+      {% if page.next %}<a href="{{ '/clippings/c/' | append: page.next.id | append: '.html' | relative_url }}">Next &rarr;</a>{% else %}<span></span>{% endif %}
+    </nav>{% endif %}
     {%- if page.preview %}<div class="alert alert-warning py-2">Not yet checked. This record is shown in a preview only; the public site shows it once it has been checked.</div>{% endif %}
     <p class="article-kicker mb-2"><span class="badge clip-badge">Clipping</span> <a href="{{ browse }}#n1={{ page.type | url_encode }}">{{ page.type | escape }}</a>{% if page.language != "" %} <span class="sep">·</span> {{ page.language | escape }}{% endif %}</p>
     <h1 class="article-title">{{ page.headline | escape }}</h1>
@@ -31,7 +36,7 @@ layout: default
       {%- if page.thumb != "" %}
       <figure class="clip-scan">
         <img src="{{ page.thumb }}" alt="Thumbnail of the mount sheet {{ page.clipping_id }}">
-        <figcaption>Thumbnail of sheet {{ page.sheet }} in {{ page.vf }}. The full scan can be requested at the UPFI Film Archives &amp; Library.</figcaption>
+        <figcaption>Thumbnail of sheet {{ page.sheet }} in {{ page.vf }}. The full scan can only be viewed in person in the reading room of the UPFI Film Archives &amp; Library. Scans are not sent or put online.</figcaption>
       </figure>
       {%- endif %}
       <div class="issue-panel mt-4">

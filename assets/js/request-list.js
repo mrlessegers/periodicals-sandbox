@@ -16,7 +16,7 @@
     }
     write(list); return true;
   }
-  function alertFull() { var n = document.querySelector('[data-reqlist-note]'); if (n) n.textContent = 'Your request list is full (' + MAX + ' issues). Send it, then start a new one.'; }
+  function alertFull() { var n = document.querySelector('[data-reqlist-note]'); if (n) n.textContent = 'Your request list is full (' + MAX + ' items). Send it, then start a new one.'; }
   function remove(id) { write(read().filter(function (x) { return x.id !== id; })); }
   function clear() { write([]); }
   function refresh() {

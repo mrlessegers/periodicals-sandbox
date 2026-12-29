@@ -326,7 +326,7 @@ var CLIP_TYPES = [['A', 'Article'], ['NI', 'News item'], ['CL', 'Column'], ['R',
   ['ED', 'Editorial'], ['O', 'Obituary'], ['CO', 'Correspondence'], ['FR', 'Festival report'], ['PC', 'Photo with caption'], ['AD', 'Advertisement']];
 var CLIP_LANGUAGES = [['eng', 'English'], ['fil', 'Filipino'], ['fil; eng', 'Taglish (Filipino and English)'], ['ceb', 'Cebuano'], ['ilo', 'Ilocano'], ['hil', 'Hiligaynon']];
 var NOT_IDENTIFIED = 'Newspaper not identified';
-var CLIP_ACCESS = 'Thumbnail on the public site; full scan on request at the UPFI Film Archives & Library.';
+var CLIP_ACCESS = 'Thumbnail on the public site; full scan viewed in person only, in the UPFI Film Archives & Library reading room.';
 
 function hasTab_(key) { return !!SpreadsheetApp.getActive().getSheetByName(TABS[key]); }
 function readTabIf_(key) { return hasTab_(key) ? readTab_(key).rows : []; }

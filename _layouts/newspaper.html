@@ -10,19 +10,18 @@ layout: page
 <p class="lead">{% assign bits = "" | split: "" %}{% if page.language != "" %}{% assign bits = bits | push: page.language %}{% endif %}{% if page.kind != "" %}{% assign bits = bits | push: page.kind %}{% endif %}{% if page.place != "" %}{% assign bits = bits | push: page.place %}{% endif %}{% if page.years_published != "" %}{% assign bits = bits | push: page.years_published %}{% endif %}{{ bits | join: " · " | escape }}{% if bits.size > 0 %} · {% endif %}{{ page.clippings.size }} clipping{% if page.clippings.size != 1 %}s{% endif %}</p>
 {%- if page.use_for != "" %}<p class="small text-muted">Also known as: {{ page.use_for | escape }}</p>{% endif %}
 {%- if page.note != "" %}<p>{{ page.note | escape }}</p>{% endif %}
-{%- if page.years.size > 1 %}
-<div class="mb-3" id="yearFilter" role="group" aria-label="Filter by year">
-  <button type="button" class="btn btn-sm btn-primary me-1 mb-1" data-year="">All years</button>
-  {%- for y in page.years %}<button type="button" class="btn btn-sm btn-outline-primary me-1 mb-1" data-year="{{ y }}">{{ y }}</button>{% endfor %}
-</div>
+{%- if page.clippings.size > 12 %}
+<form class="clip-finder" id="paperFinder" role="search" hidden>
+  <label for="pfQ">Find a clipping</label>
+  <input type="search" id="pfQ" placeholder="Words in the headline" autocomplete="off">
+  <div class="clip-selects">
+    <select id="pfYear" aria-label="Year"><option value="">All years</option></select>
+    <select id="pfType" aria-label="Type"><option value="">All types</option></select>
+  </div>
+</form>
+<div class="clip-count" id="paperCount" hidden><span id="pfCount" role="status"></span></div>
 {%- endif %}
-<ul class="clip-list list-unstyled" id="clipList">{% for c in page.clippings %}{% include clipping-card.html c=c no_paper=true %}{% endfor %}</ul>
-<script>
-document.querySelectorAll('#yearFilter button').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var y = btn.dataset.year;
-    document.querySelectorAll('#clipList > li').forEach(function (c) { c.style.display = (!y || c.dataset.year === y) ? '' : 'none'; });
-    document.querySelectorAll('#yearFilter button').forEach(function (b) { b.classList.toggle('btn-primary', b === btn); b.classList.toggle('btn-outline-primary', b !== btn); });
-  });
-});
-</script>
+{%- assign last = "none" %}
+<ul class="clip-list list-unstyled" id="clipList">{% for c in page.clippings %}{% assign y = c.sort | slice: 0, 4 %}{% if y != last %}{% assign last = y %}<li class="clip-year" data-year="{{ y }}"><h2>{% if y == "" %}Date unknown{% else %}{{ y }}{% endif %}</h2><span></span></li>{% endif %}{% include clipping-card.html c=c no_paper=true %}{% endfor %}</ul>
+{%- if page.clippings.size > 12 %}<button type="button" class="clip-more" id="pfMore" hidden>Show more clippings</button>
+<script src="{{ '/assets/js/clip-finder.js' | relative_url }}"></script>{% endif %}
