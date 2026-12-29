@@ -63,11 +63,7 @@ layout: default
         {%- if h.lcsh.size > 0 %}<h3 class="heading-group">Library of Congress subjects</h3><p>{% for x in h.lcsh %}<a class="heading-tag" href="{{ browse }}#lcsh={{ x | url_encode }}">{{ x | escape }}</a>{% endfor %}</p>{% endif %}
         <p class="small text-muted">A heading leads to every magazine article and clipping indexed under it.</p>
       </section>
-      <section id="cite" class="mb-5 cite-box" aria-labelledby="cite-h">
-        <h2 id="cite-h" class="section-label">Cite this clipping</h2>
-        <p class="cite-text" id="citeText">{{ page.citation }}</p>
-        <button type="button" class="btn btn-sm btn-primary" id="copyCite">Copy citation</button> <span class="small text-muted ms-2" id="copyNote" aria-live="polite"></span>
-      </section>
+      {% include cite-box.html label="Cite this clipping" %}
       <section aria-labelledby="record-h">
         <h2 id="record-h" class="section-label">Record details</h2>
         <dl class="record-dl">
@@ -94,9 +90,3 @@ layout: default
   </nav>
 </div>
 </article>
-<script>
-document.getElementById('copyCite').addEventListener('click', function () {
-  var t = document.getElementById('citeText').textContent;
-  if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { document.getElementById('copyNote').textContent = 'Copied'; });
-});
-</script>
