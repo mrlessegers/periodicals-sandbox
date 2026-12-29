@@ -29,7 +29,7 @@ issue_total: 37
 nearby: [{"id": "upfiperiod_000393", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000394", "title": "Sam Raimi's <em>Evil Dead III</em>.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000395", "title": "Stephen King, Computer Graphic.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000396", "title": "Sex, Drugs and Special Effects: Cronenberg - <em>Naked Lunch</em>.", "pages": "pp. 8-9, 11, 13-14, 17, 19 (7 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000394", "title": "Sam Raimi's <em>Evil Dead III</em>."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 22, no. 5 (Apr 1992): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 22, no. 5, Apr 1992, p. 3.", "apa": "Clarke, F. S. (1992, Apr). Editorial. <em>Cinefantastique</em>, <em>22</em>(5), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 22, no. 5 (Apr 1992): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 22, no. 5, Apr 1992, p. 3.", "apa": "Clarke, F. S. (1992, Apr). Editorial. <em>Cinefantastique</em>, <em>22</em>(5), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

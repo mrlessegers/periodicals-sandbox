@@ -29,7 +29,7 @@ issue_total: 32
 nearby: [{"id": "upfiperiod_012603", "title": "Gogol Bordello", "pages": "", "here": false}, {"id": "upfiperiod_012604", "title": "Chris Ware's Jimmy Corrigan: The Smartest Kid on Earth", "pages": "", "here": false}, {"id": "upfiperiod_012605", "title": "Brazil: Body and Soul at the Guggenheim", "pages": "", "here": false}, {"id": "upfiperiod_012606", "title": "Tsai Ming-Liang's What Time Is It There?", "pages": "", "here": true}, {"id": "upfiperiod_012607", "title": "Chambliss Giobbi", "pages": "", "here": false}, {"id": "upfiperiod_012608", "title": "On September 11", "pages": "", "here": false}, {"id": "upfiperiod_012609", "title": "Gustaf Sobin's In Pursuit of a Vanishing Star", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012605", "title": "Brazil: Body and Soul at the Guggenheim"}
 next: {"id": "upfiperiod_012607", "title": "Chambliss Giobbi"}
-citations: {"chicago": "William Cohen, “Tsai Ming-Liang's What Time Is It There?,” <em>Bomb</em> no. 79 (Spring 2002).", "mla": "Cohen, William. “Tsai Ming-Liang's What Time Is It There?.” <em>Bomb</em>, no. 79, Spring 2002.", "apa": "Cohen, W. (2002, Spring). Tsai Ming-Liang's What Time Is It There?. <em>Bomb</em>(79)."}
+citations: {"chicago": "William Cohen, “Tsai Ming-Liang's What Time Is It There?,” <em>Bomb</em> no. 79 (Spring 2002).", "mla": "Cohen, William. “Tsai Ming-Liang's What Time Is It There?” <em>Bomb</em>, no. 79, Spring 2002.", "apa": "Cohen, W. (2002, Spring). Tsai Ming-Liang's What Time Is It There? <em>Bomb</em>(79)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

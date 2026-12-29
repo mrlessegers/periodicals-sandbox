@@ -29,7 +29,7 @@ issue_total: 14
 nearby: [{"id": "upfiperiod_015150", "title": "Television Discourse and Governmentality: Considering Da Vinci's Inquest and Da Vinci's City Hall as Citizen Projects", "pages": "pp. 48-57 (10 p)", "here": false}, {"id": "upfiperiod_015151", "title": "Black Christmas: The Slasher Film Was Made in Canada", "pages": "pp. 58-63 (6 p)", "here": false}, {"id": "upfiperiod_015152", "title": "What's So Funny About Class Struggle? Ideology in The Trotsky", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_015153", "title": "Cannes Film Festival 2010", "pages": "pp. 68-72 (5 p)", "here": true}]
 prev: {"id": "upfiperiod_015152", "title": "What's So Funny About Class Struggle? Ideology in The Trotsky"}
 next: null
-citations: {"chicago": "Robert K. Lightning, “Cannes Film Festival 2010,” <em>CineAction</em> no. 82/83 (2010): 68–72.", "mla": "Lightning, Robert K.. “Cannes Film Festival 2010.” <em>CineAction</em>, no. 82/83, 2010, pp. 68–72.", "apa": "Lightning, R. K. (2010). Cannes Film Festival 2010. <em>CineAction</em>(82/83), 68–72."}
+citations: {"chicago": "Robert K. Lightning, “Cannes Film Festival 2010,” <em>CineAction</em> no. 82/83 (2010): 68–72.", "mla": "Lightning, Robert K. “Cannes Film Festival 2010.” <em>CineAction</em>, no. 82/83, 2010, pp. 68–72.", "apa": "Lightning, R. K. (2010). Cannes Film Festival 2010. <em>CineAction</em>(82/83), 68–72."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

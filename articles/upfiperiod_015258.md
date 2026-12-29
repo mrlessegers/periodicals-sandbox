@@ -29,7 +29,7 @@ issue_total: 11
 nearby: [{"id": "upfiperiod_015255", "title": "Traci Lords", "pages": "pp. 32-39, 60 (9 p)", "here": false}, {"id": "upfiperiod_015256", "title": "Robey: Red Hot", "pages": "pp. 40-43, 60 (5 p)", "here": false}, {"id": "upfiperiod_015257", "title": "The Not-So-Silent Lamb", "pages": "pp. 44-47, 60-61 (6 p)", "here": false}, {"id": "upfiperiod_015258", "title": "The Women of Babylon 5", "pages": "pp. 48-53, 61 (7 p)", "here": true}, {"id": "upfiperiod_015259", "title": "The Pistol-Packin' Playmate", "pages": "pp. 54-59 (6 p)", "here": false}, {"id": "upfiperiod_015260", "title": "Chiller Theatre III", "pages": "pp. 61-62 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_015257", "title": "The Not-So-Silent Lamb"}
 next: {"id": "upfiperiod_015259", "title": "The Pistol-Packin' Playmate"}
-citations: {"chicago": "Mark A. Altman, “The Women of Babylon 5,” <em>Femme Fatales</em> 1, no. 4 (Spring 1993): 48–53, 61.", "mla": "Altman, Mark A.. “The Women of Babylon 5.” <em>Femme Fatales</em>, vol. 1, no. 4, Spring 1993, pp. 48–53, 61.", "apa": "Altman, M. A. (1993, Spring). The Women of Babylon 5. <em>Femme Fatales</em>, <em>1</em>(4), 48–53, 61."}
+citations: {"chicago": "Mark A. Altman, “The Women of Babylon 5,” <em>Femme Fatales</em> 1, no. 4 (Spring 1993): 48–53, 61.", "mla": "Altman, Mark A. “The Women of Babylon 5.” <em>Femme Fatales</em>, vol. 1, no. 4, Spring 1993, pp. 48–53, 61.", "apa": "Altman, M. A. (1993, Spring). The Women of Babylon 5. <em>Femme Fatales</em>, <em>1</em>(4), 48–53, 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

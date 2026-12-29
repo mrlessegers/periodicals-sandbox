@@ -29,7 +29,7 @@ issue_total: 23
 nearby: [{"id": "upfiperiod_002280", "title": "<em>Argo.</em>", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002281", "title": "<em>Zero Dark Thirty.</em>", "pages": "pp. 77-76 (2 p)", "here": false}, {"id": "upfiperiod_002282", "title": "<em>To the Wonder.</em>", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_002283", "title": "Exploded View: Bruce Conner's <em>Breakaway.</em>", "pages": "p. 80 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_002282", "title": "<em>To the Wonder.</em>"}
 next: null
-citations: {"chicago": "Chuck Stephens, “Exploded View: Bruce Conner's <em>Breakaway.</em>,” <em>Cinema Scope</em> no. 53 (Winter 2013): 80.", "mla": "Stephens, Chuck. “Exploded View: Bruce Conner's <em>Breakaway.</em>.” <em>Cinema Scope</em>, no. 53, Winter 2013, p. 80.", "apa": "Stephens, C. (2013, Winter). Exploded View: Bruce Conner's Breakaway.. <em>Cinema Scope</em>(53), 80."}
+citations: {"chicago": "Chuck Stephens, “Exploded View: Bruce Conner's <em>Breakaway.</em>,” <em>Cinema Scope</em> no. 53 (Winter 2013): 80.", "mla": "Stephens, Chuck. “Exploded View: Bruce Conner's <em>Breakaway.</em>” <em>Cinema Scope</em>, no. 53, Winter 2013, p. 80.", "apa": "Stephens, C. (2013, Winter). Exploded View: Bruce Conner's Breakaway. <em>Cinema Scope</em>(53), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

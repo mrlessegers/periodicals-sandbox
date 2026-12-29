@@ -29,7 +29,7 @@ issue_total: 38
 nearby: [{"id": "upfiperiod_000570", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000571", "title": "<em>Fortress</em>.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000572", "title": "<em>Ghost in the Machine</em>.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000573", "title": "Computer Graphic Dinosaurs: <em>Jurassic Park</em>.", "pages": "pp. 8-11 (4 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000571", "title": "<em>Fortress</em>."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 24, no. 2 (Aug 1993): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 24, no. 2, Aug 1993, p. 3.", "apa": "Clarke, F. S. (1993, Aug). Editorial. <em>Cinefantastique</em>, <em>24</em>(2), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 24, no. 2 (Aug 1993): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 24, no. 2, Aug 1993, p. 3.", "apa": "Clarke, F. S. (1993, Aug). Editorial. <em>Cinefantastique</em>, <em>24</em>(2), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

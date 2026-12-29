@@ -29,7 +29,7 @@ issue_total: 40
 nearby: [{"id": "upfiperiod_001163", "title": "Hollywood Gothic. First Wave.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001164", "title": "Obituaries. Ferdinand Mayne.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_001165", "title": "<em>Drive</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001166", "title": "Horror's Anthem.", "pages": "p. 6 (1 p)", "here": true}, {"id": "upfiperiod_001167", "title": "<em>Jason Vs. Freddy</em>.", "pages": "p. 6 (1 p)", "here": false}, {"id": "upfiperiod_001168", "title": "<em>Mulan</em>.", "pages": "p. 7 (1 p)", "here": false}, {"id": "upfiperiod_001169", "title": "<em>The Avengers</em>.", "pages": "pp. 8-9 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_001165", "title": "<em>Drive</em>."}
 next: {"id": "upfiperiod_001167", "title": "<em>Jason Vs. Freddy</em>."}
-citations: {"chicago": "Anthony P. Montesano, “Horror's Anthem,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 6.", "mla": "Montesano, Anthony P.. “Horror's Anthem.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 6.", "apa": "Montesano, A. P. (1998, June). Horror's Anthem. <em>Cinefantastique</em>, <em>30</em>(2), 6."}
+citations: {"chicago": "Anthony P. Montesano, “Horror's Anthem,” <em>Cinefantastique</em> 30, no. 2 (June 1998): 6.", "mla": "Montesano, Anthony P. “Horror's Anthem.” <em>Cinefantastique</em>, vol. 30, no. 2, June 1998, p. 6.", "apa": "Montesano, A. P. (1998, June). Horror's Anthem. <em>Cinefantastique</em>, <em>30</em>(2), 6."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

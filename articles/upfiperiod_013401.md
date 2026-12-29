@@ -29,7 +29,7 @@ issue_total: 22
 nearby: [{"id": "upfiperiod_013401", "title": "The Hills Were Alive", "pages": "pp. 12-18, 82 (8 p)", "here": true}, {"id": "upfiperiod_013402", "title": "Raving & Drooling: 2 Stupid 2 Live", "pages": "pp. 20-21 (2 p)", "here": false}, {"id": "upfiperiod_013403", "title": "No Escape for the Wicked", "pages": "pp. 22-26, 77 (6 p)", "here": false}, {"id": "upfiperiod_013404", "title": "The Long Road to The Stand", "pages": "pp. 28-33 (6 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013402", "title": "Raving & Drooling: 2 Stupid 2 Live"}
-citations: {"chicago": "David A. Szulkin, “The Hills Were Alive,” <em>Fangoria</em> no. 132 (May 1994): 12–18, 82.", "mla": "Szulkin, David A.. “The Hills Were Alive.” <em>Fangoria</em>, no. 132, May 1994, pp. 12–18, 82.", "apa": "Szulkin, D. A. (1994, May). The Hills Were Alive. <em>Fangoria</em>(132), 12–18, 82."}
+citations: {"chicago": "David A. Szulkin, “The Hills Were Alive,” <em>Fangoria</em> no. 132 (May 1994): 12–18, 82.", "mla": "Szulkin, David A. “The Hills Were Alive.” <em>Fangoria</em>, no. 132, May 1994, pp. 12–18, 82.", "apa": "Szulkin, D. A. (1994, May). The Hills Were Alive. <em>Fangoria</em>(132), 12–18, 82."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 25
 nearby: [{"id": "upfiperiod_002255", "title": "!Amos Vogel, Presente!", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_002256", "title": "<em>Moonrise Kingdom.</em>", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002257", "title": "<em>Compliance.</em>", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002258", "title": "<em>Room 237.</em>", "pages": "pp. 78-79  (2 p)", "here": true}, {"id": "upfiperiod_002259", "title": "<em>Exploded View.</em>", "pages": "pp. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_002257", "title": "<em>Compliance.</em>"}
 next: {"id": "upfiperiod_002259", "title": "<em>Exploded View.</em>"}
-citations: {"chicago": "Quintin, “<em>Room 237.</em>,” <em>Cinema Scope</em> no. 51 (Summer 2012): 78–79.", "mla": "Quintin. “<em>Room 237.</em>.” <em>Cinema Scope</em>, no. 51, Summer 2012, pp. 78–79.", "apa": "Quintin (2012, Summer). Room 237.. <em>Cinema Scope</em>(51), 78–79."}
+citations: {"chicago": "Quintin, “<em>Room 237.</em>,” <em>Cinema Scope</em> no. 51 (Summer 2012): 78–79.", "mla": "Quintin. “<em>Room 237.</em>” <em>Cinema Scope</em>, no. 51, Summer 2012, pp. 78–79.", "apa": "Quintin (2012, Summer). Room 237. <em>Cinema Scope</em>(51), 78–79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

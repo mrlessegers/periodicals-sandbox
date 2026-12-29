@@ -29,7 +29,7 @@ issue_total: 26
 nearby: [{"id": "upfiperiod_002293", "title": "The Passage of the Idea: Alain Badiou's Cinema.", "pages": "pp. 36-38 (3 p)", "here": false}, {"id": "upfiperiod_002294", "title": "The Long View: Stanley Kauffman, 1916-2013.", "pages": "pp. 39-40 (2 p)", "here": false}, {"id": "upfiperiod_002295", "title": "<em>Hard to be a God.</em>", "pages": "pp. 41-43 (3 p)", "here": false}, {"id": "upfiperiod_002296", "title": "<em>Ida.</em>", "pages": "pp. 44-45 (2 p)", "here": true}, {"id": "upfiperiod_002297", "title": "<em>La Jalousie.</em>", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_002298", "title": "<em>Mouton.</em>", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002299", "title": "<em>Redemption.</em>", "pages": "pp. 50-51 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002295", "title": "<em>Hard to be a God.</em>"}
 next: {"id": "upfiperiod_002297", "title": "<em>La Jalousie.</em>"}
-citations: {"chicago": "Jerry White, “<em>Ida.</em>,” <em>Cinema Scope</em> no. 57 (Winter 2014): 44–45.", "mla": "White, Jerry. “<em>Ida.</em>.” <em>Cinema Scope</em>, no. 57, Winter 2014, pp. 44–45.", "apa": "White, J. (2014, Winter). Ida.. <em>Cinema Scope</em>(57), 44–45."}
+citations: {"chicago": "Jerry White, “<em>Ida.</em>,” <em>Cinema Scope</em> no. 57 (Winter 2014): 44–45.", "mla": "White, Jerry. “<em>Ida.</em>” <em>Cinema Scope</em>, no. 57, Winter 2014, pp. 44–45.", "apa": "White, J. (2014, Winter). Ida. <em>Cinema Scope</em>(57), 44–45."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 36
 nearby: [{"id": "upfiperiod_001117", "title": "<em>Rocket Man</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001118", "title": "<em>Starship Troppers</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001119", "title": "<em>Snow White: A Tale of Terror</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_001120", "title": "Borderland: The Peacemaker.", "pages": "p. 60 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_001119", "title": "<em>Snow White: A Tale of Terror</em>."}
 next: null
-citations: {"chicago": "Anthony P. Montesano, “Borderland: The Peacemaker,” <em>Cinefantastique</em> 29, no. 9 (Jan 1998): 60.", "mla": "Montesano, Anthony P.. “Borderland: The Peacemaker.” <em>Cinefantastique</em>, vol. 29, no. 9, Jan 1998, p. 60.", "apa": "Montesano, A. P. (1998, Jan). Borderland: The Peacemaker. <em>Cinefantastique</em>, <em>29</em>(9), 60."}
+citations: {"chicago": "Anthony P. Montesano, “Borderland: The Peacemaker,” <em>Cinefantastique</em> 29, no. 9 (Jan 1998): 60.", "mla": "Montesano, Anthony P. “Borderland: The Peacemaker.” <em>Cinefantastique</em>, vol. 29, no. 9, Jan 1998, p. 60.", "apa": "Montesano, A. P. (1998, Jan). Borderland: The Peacemaker. <em>Cinefantastique</em>, <em>29</em>(9), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

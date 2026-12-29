@@ -29,7 +29,7 @@ issue_total: 38
 nearby: [{"id": "upfiperiod_000499", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_000500", "title": "<em>Fire in the Sky</em>.", "pages": "pp. 4-5 (2 p)", "here": true}, {"id": "upfiperiod_000501", "title": "<em>Warlock: The Armageddon</em>.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000502", "title": "Comic Creators Revolt: The Mutant Ninja Turtltes Movie Mutiny.", "pages": "pp. 8-9, 11 (3 p)", "here": false}, {"id": "upfiperiod_000503", "title": "<em>Turtles III</em> - Fixing the Franchise.", "pages": "p. 10 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000499", "title": "Editorial."}
 next: {"id": "upfiperiod_000501", "title": "<em>Warlock: The Armageddon</em>."}
-citations: {"chicago": "Mark A. Altman, “<em>Fire in the Sky</em>,” <em>Cinefantastique</em> 23, no. 6 (Apr 1993): 4–5.", "mla": "Altman, Mark A.. “<em>Fire in the Sky</em>.” <em>Cinefantastique</em>, vol. 23, no. 6, Apr 1993, pp. 4–5.", "apa": "Altman, M. A. (1993, Apr). Fire in the Sky. <em>Cinefantastique</em>, <em>23</em>(6), 4–5."}
+citations: {"chicago": "Mark A. Altman, “<em>Fire in the Sky</em>,” <em>Cinefantastique</em> 23, no. 6 (Apr 1993): 4–5.", "mla": "Altman, Mark A. “<em>Fire in the Sky</em>.” <em>Cinefantastique</em>, vol. 23, no. 6, Apr 1993, pp. 4–5.", "apa": "Altman, M. A. (1993, Apr). Fire in the Sky. <em>Cinefantastique</em>, <em>23</em>(6), 4–5."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

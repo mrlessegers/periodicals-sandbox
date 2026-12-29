@@ -29,7 +29,7 @@ issue_total: 29
 nearby: [{"id": "upfiperiod_012697", "title": "Robert Quine", "pages": "", "here": false}, {"id": "upfiperiod_012698", "title": "Ant Farm 1968–1978, Berkeley Art Museum and Pacific Film Archive", "pages": "", "here": false}, {"id": "upfiperiod_012699", "title": "Sylvia Plachy", "pages": "", "here": false}, {"id": "upfiperiod_012700", "title": "Ned Sublette's Cuba and Its Music", "pages": "", "here": true}, {"id": "upfiperiod_012701", "title": "Marjane Satrapi's Peresepolis 2: The Story of Return", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012699", "title": "Sylvia Plachy"}
 next: {"id": "upfiperiod_012701", "title": "Marjane Satrapi's Peresepolis 2: The Story of Return"}
-citations: {"chicago": "Philip L. Sussler, “Ned Sublette's Cuba and Its Music,” <em>Bomb</em> no. 89 (Fall 2004).", "mla": "Sussler, Philip L.. “Ned Sublette's Cuba and Its Music.” <em>Bomb</em>, no. 89, Fall 2004.", "apa": "Sussler, P. L. (2004, Fall). Ned Sublette's Cuba and Its Music. <em>Bomb</em>(89)."}
+citations: {"chicago": "Philip L. Sussler, “Ned Sublette's Cuba and Its Music,” <em>Bomb</em> no. 89 (Fall 2004).", "mla": "Sussler, Philip L. “Ned Sublette's Cuba and Its Music.” <em>Bomb</em>, no. 89, Fall 2004.", "apa": "Sussler, P. L. (2004, Fall). Ned Sublette's Cuba and Its Music. <em>Bomb</em>(89)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

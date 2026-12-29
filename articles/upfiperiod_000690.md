@@ -29,7 +29,7 @@ issue_total: 29
 nearby: [{"id": "upfiperiod_000687", "title": "<em>Frankenstein</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000688", "title": "<em>Frogtown II</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000689", "title": "<em>Hard Target</em>.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000690", "title": "<em>Sea Quest</em>.", "pages": "p. 59 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_000689", "title": "<em>Hard Target</em>."}
 next: null
-citations: {"chicago": "Mark A. Altman, “<em>Sea Quest</em>,” <em>Cinefantastique</em> 24, no. 5 (Dec 1993): 59.", "mla": "Altman, Mark A.. “<em>Sea Quest</em>.” <em>Cinefantastique</em>, vol. 24, no. 5, Dec 1993, p. 59.", "apa": "Altman, M. A. (1993, Dec). Sea Quest. <em>Cinefantastique</em>, <em>24</em>(5), 59."}
+citations: {"chicago": "Mark A. Altman, “<em>Sea Quest</em>,” <em>Cinefantastique</em> 24, no. 5 (Dec 1993): 59.", "mla": "Altman, Mark A. “<em>Sea Quest</em>.” <em>Cinefantastique</em>, vol. 24, no. 5, Dec 1993, p. 59.", "apa": "Altman, M. A. (1993, Dec). Sea Quest. <em>Cinefantastique</em>, <em>24</em>(5), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

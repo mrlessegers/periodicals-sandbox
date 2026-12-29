@@ -29,7 +29,7 @@ issue_total: 47
 nearby: [{"id": "upfiperiod_000692", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": false}, {"id": "upfiperiod_000693", "title": "The Return of Hammer Horror.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000694", "title": "Babylon 5.", "pages": "pp. 6-7 (2 p)", "here": true}, {"id": "upfiperiod_000695", "title": "The Making of '60s \"BATMAN\" Camping Up the Comics.", "pages": "pp. 8-11 (4 p)", "here": false}, {"id": "upfiperiod_000696", "title": "Batman, Series Creator.", "pages": "pp. 12-14 (3 p)", "here": false}, {"id": "upfiperiod_000697", "title": "Batman, The Ridder.", "pages": "pp. 15-17 (3 p)", "here": false}]
 prev: {"id": "upfiperiod_000693", "title": "The Return of Hammer Horror."}
 next: {"id": "upfiperiod_000695", "title": "The Making of '60s \"BATMAN\" Camping Up the Comics."}
-citations: {"chicago": "Mark A. Altman, “Babylon 5,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 6–7.", "mla": "Altman, Mark A.. “Babylon 5.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, pp. 6–7.", "apa": "Altman, M. A. (1994, Feb). Babylon 5. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 6–7."}
+citations: {"chicago": "Mark A. Altman, “Babylon 5,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 6–7.", "mla": "Altman, Mark A. “Babylon 5.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, pp. 6–7.", "apa": "Altman, M. A. (1994, Feb). Babylon 5. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 6–7."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

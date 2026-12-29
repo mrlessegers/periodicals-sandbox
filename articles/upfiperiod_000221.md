@@ -29,7 +29,7 @@ issue_total: 59
 nearby: [{"id": "upfiperiod_000221", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_000222", "title": "Stephen King Strikes Back!", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000223", "title": "Reaching for Demographics: <em>Beauty and the Beast</em>.", "pages": "pp. 6-9 (3 p)", "here": false}, {"id": "upfiperiod_000224", "title": "<em>Back to the Future.</em>", "pages": "p. 10, 59 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000222", "title": "Stephen King Strikes Back!"}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 20, no. 3 (Jan 1990): 2.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 20, no. 3, Jan 1990, p. 2.", "apa": "Clarke, F. S. (1990, Jan). Editorial. <em>Cinefantastique</em>, <em>20</em>(3), 2."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 20, no. 3 (Jan 1990): 2.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 20, no. 3, Jan 1990, p. 2.", "apa": "Clarke, F. S. (1990, Jan). Editorial. <em>Cinefantastique</em>, <em>20</em>(3), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

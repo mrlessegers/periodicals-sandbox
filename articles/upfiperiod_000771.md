@@ -29,7 +29,7 @@ issue_total: 34
 nearby: [{"id": "upfiperiod_000768", "title": "Empire of the Dark.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000769", "title": "Family Dog.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000770", "title": "Flesh Gorden Meets the Cosmic Cheerleaders.", "pages": "pp. 59-60 (2 p)", "here": false}, {"id": "upfiperiod_000771", "title": "Freaked.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_000772", "title": "Nightmare Before Christmas.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000773", "title": "Robocop 3.", "pages": "p. 60 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000770", "title": "Flesh Gorden Meets the Cosmic Cheerleaders."}
 next: {"id": "upfiperiod_000772", "title": "Nightmare Before Christmas."}
-citations: {"chicago": "Judith P. Harris, “Freaked,” <em>Cinefantastique</em> 25, no. 2 (Apr 1994): 60.", "mla": "Harris, Judith P.. “Freaked.” <em>Cinefantastique</em>, vol. 25, no. 2, Apr 1994, p. 60.", "apa": "Harris, J. P. (1994, Apr). Freaked. <em>Cinefantastique</em>, <em>25</em>(2), 60."}
+citations: {"chicago": "Judith P. Harris, “Freaked,” <em>Cinefantastique</em> 25, no. 2 (Apr 1994): 60.", "mla": "Harris, Judith P. “Freaked.” <em>Cinefantastique</em>, vol. 25, no. 2, Apr 1994, p. 60.", "apa": "Harris, J. P. (1994, Apr). Freaked. <em>Cinefantastique</em>, <em>25</em>(2), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

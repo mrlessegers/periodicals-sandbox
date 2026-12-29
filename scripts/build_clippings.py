@@ -24,7 +24,7 @@ from pathlib import Path
 import build_pages
 import checking
 import clippings_rules as rules
-from build_articles import film_parts, load_countries, people, join_names
+from build_articles import film_parts, load_countries, people, join_names, stop
 from make_web_images import site_base
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -85,11 +85,6 @@ def apa_date(c):
     supplied = supplied_date(c)
     year = re.fullmatch(r"\[(\d{4})\]", supplied)
     return f"ca. {year.group(1)}" if year else supplied or "n.d."
-
-
-def stop(text):
-    """End text with a full stop, unless it already ends in one or in a ? or !."""
-    return text if text.endswith((".", "?", "!")) else text + "."
 
 
 def citations(c):

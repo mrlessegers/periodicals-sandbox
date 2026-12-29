@@ -29,7 +29,7 @@ issue_total: 33
 nearby: [{"id": "upfiperiod_000454", "title": "Buffy the Vampire Slayer.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000455", "title": "Cool World.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000456", "title": "Death Becomes Her.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000457", "title": "Disaster in Time.", "pages": "pp. 60-61 (1 p)", "here": true}, {"id": "upfiperiod_000458", "title": "Honey, I Blew Up the Kid.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_000459", "title": "Mom and Dad Save the World.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_000460", "title": "Netherworld.", "pages": "p. 61 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000456", "title": "Death Becomes Her."}
 next: {"id": "upfiperiod_000458", "title": "Honey, I Blew Up the Kid."}
-citations: {"chicago": "Judith P. Harris, “Disaster in Time,” <em>Cinefantastique</em> 23, no. 4 (Dec 1992): 60–61.", "mla": "Harris, Judith P.. “Disaster in Time.” <em>Cinefantastique</em>, vol. 23, no. 4, Dec 1992, pp. 60–61.", "apa": "Harris, J. P. (1992, Dec). Disaster in Time. <em>Cinefantastique</em>, <em>23</em>(4), 60–61."}
+citations: {"chicago": "Judith P. Harris, “Disaster in Time,” <em>Cinefantastique</em> 23, no. 4 (Dec 1992): 60–61.", "mla": "Harris, Judith P. “Disaster in Time.” <em>Cinefantastique</em>, vol. 23, no. 4, Dec 1992, pp. 60–61.", "apa": "Harris, J. P. (1992, Dec). Disaster in Time. <em>Cinefantastique</em>, <em>23</em>(4), 60–61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

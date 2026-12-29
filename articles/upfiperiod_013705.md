@@ -29,7 +29,7 @@ issue_total: 23
 nearby: [{"id": "upfiperiod_013705", "title": "Ghosts of Mars Rule Their Planet", "pages": "pp. 16-20 (5 p)", "here": true}, {"id": "upfiperiod_013706", "title": "Jeepers Creepers", "pages": "pp. 22-25, 74 (5 p)", "here": false}, {"id": "upfiperiod_013707", "title": "Session 9: Souls Asylum", "pages": "pp. 26-29, 74 (5 p)", "here": false}, {"id": "upfiperiod_013708", "title": "The Hole Truth", "pages": "pp. 30-31, 74 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_013706", "title": "Jeepers Creepers"}
-citations: {"chicago": "Craig W. Chrissinger, “Ghosts of Mars Rule Their Planet,” <em>Fangoria</em> no. 205 (Aug 2001): 16–20.", "mla": "Chrissinger, Craig W.. “Ghosts of Mars Rule Their Planet.” <em>Fangoria</em>, no. 205, Aug 2001, pp. 16–20.", "apa": "Chrissinger, C. W. (2001, Aug). Ghosts of Mars Rule Their Planet. <em>Fangoria</em>(205), 16–20."}
+citations: {"chicago": "Craig W. Chrissinger, “Ghosts of Mars Rule Their Planet,” <em>Fangoria</em> no. 205 (Aug 2001): 16–20.", "mla": "Chrissinger, Craig W. “Ghosts of Mars Rule Their Planet.” <em>Fangoria</em>, no. 205, Aug 2001, pp. 16–20.", "apa": "Chrissinger, C. W. (2001, Aug). Ghosts of Mars Rule Their Planet. <em>Fangoria</em>(205), 16–20."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 38
 nearby: [{"id": "upfiperiod_000499", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000500", "title": "<em>Fire in the Sky</em>.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000501", "title": "<em>Warlock: The Armageddon</em>.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000502", "title": "Comic Creators Revolt: The Mutant Ninja Turtltes Movie Mutiny.", "pages": "pp. 8-9, 11 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000500", "title": "<em>Fire in the Sky</em>."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 23, no. 6 (Apr 1993): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 23, no. 6, Apr 1993, p. 3.", "apa": "Clarke, F. S. (1993, Apr). Editorial. <em>Cinefantastique</em>, <em>23</em>(6), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 23, no. 6 (Apr 1993): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 23, no. 6, Apr 1993, p. 3.", "apa": "Clarke, F. S. (1993, Apr). Editorial. <em>Cinefantastique</em>, <em>23</em>(6), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 40
 nearby: [{"id": "upfiperiod_000846", "title": "<em>The Pupper Masters</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000847", "title": "<em>Shatter Dead</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000848", "title": "<em>Shrunken Heads</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000849", "title": "<em>Space Precinct</em>.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_000850", "title": "<em>The Swan Princess</em>.", "pages": "p. 60 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000848", "title": "<em>Shrunken Heads</em>."}
 next: {"id": "upfiperiod_000850", "title": "<em>The Swan Princess</em>."}
-citations: {"chicago": "Judith P. Harris, “<em>Space Precinct</em>,” <em>Cinefantastique</em> 26, no. 3 (Apr 1995): 60.", "mla": "Harris, Judith P.. “<em>Space Precinct</em>.” <em>Cinefantastique</em>, vol. 26, no. 3, Apr 1995, p. 60.", "apa": "Harris, J. P. (1995, Apr). Space Precinct. <em>Cinefantastique</em>, <em>26</em>(3), 60."}
+citations: {"chicago": "Judith P. Harris, “<em>Space Precinct</em>,” <em>Cinefantastique</em> 26, no. 3 (Apr 1995): 60.", "mla": "Harris, Judith P. “<em>Space Precinct</em>.” <em>Cinefantastique</em>, vol. 26, no. 3, Apr 1995, p. 60.", "apa": "Harris, J. P. (1995, Apr). Space Precinct. <em>Cinefantastique</em>, <em>26</em>(3), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

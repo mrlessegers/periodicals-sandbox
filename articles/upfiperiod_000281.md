@@ -29,7 +29,7 @@ issue_total: 61
 nearby: [{"id": "upfiperiod_000281", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000282", "title": "<em>Robocop II</em>.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000283", "title": "<em>Star Trek 6</em>.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000284", "title": "<em>The Guardian</em>.", "pages": "pp. 6-7 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000282", "title": "<em>Robocop II</em>."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 20, no. 4 (Mar 1990): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 20, no. 4, Mar 1990, p. 3.", "apa": "Clarke, F. S. (1990, Mar). Editorial. <em>Cinefantastique</em>, <em>20</em>(4), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 20, no. 4 (Mar 1990): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 20, no. 4, Mar 1990, p. 3.", "apa": "Clarke, F. S. (1990, Mar). Editorial. <em>Cinefantastique</em>, <em>20</em>(4), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

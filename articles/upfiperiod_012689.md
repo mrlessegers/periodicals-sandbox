@@ -29,7 +29,7 @@ issue_total: 29
 nearby: [{"id": "upfiperiod_012686", "title": "Excerpts from a Wisconsin Childhood", "pages": "", "here": false}, {"id": "upfiperiod_012687", "title": "Saturday", "pages": "", "here": false}, {"id": "upfiperiod_012688", "title": "Coming Down", "pages": "", "here": false}, {"id": "upfiperiod_012689", "title": "Loosing My Espanish", "pages": "", "here": true}, {"id": "upfiperiod_012690", "title": "Four Poems", "pages": "", "here": false}, {"id": "upfiperiod_012691", "title": "Three Poems", "pages": "", "here": false}, {"id": "upfiperiod_012692", "title": "Two Poems", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012688", "title": "Coming Down"}
 next: {"id": "upfiperiod_012690", "title": "Four Poems"}
-citations: {"chicago": "H.G. Carillo, “Loosing My Espanish,” <em>Bomb</em> no. 89 (Fall 2004).", "mla": "Carillo, H.G.. “Loosing My Espanish.” <em>Bomb</em>, no. 89, Fall 2004.", "apa": "Carillo, H. (2004, Fall). Loosing My Espanish. <em>Bomb</em>(89)."}
+citations: {"chicago": "H.G. Carillo, “Loosing My Espanish,” <em>Bomb</em> no. 89 (Fall 2004).", "mla": "Carillo, H.G. “Loosing My Espanish.” <em>Bomb</em>, no. 89, Fall 2004.", "apa": "Carillo, H. (2004, Fall). Loosing My Espanish. <em>Bomb</em>(89)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

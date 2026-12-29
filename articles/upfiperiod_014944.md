@@ -29,7 +29,7 @@ issue_total: 12
 nearby: [{"id": "upfiperiod_014941", "title": "Unsung sirens and other sailve screen screamers.", "pages": "pp. 56-64 (9 p)", "here": false}, {"id": "upfiperiod_014942", "title": "An interview with Marie Windsor from classic film noir to B-movies on the moon.", "pages": "pp. 65-71, 94 (8 p)", "here": false}, {"id": "upfiperiod_014943", "title": "A conversation with Jean Rogers the girl who was Dale Arden.", "pages": "pp. 72-75, 96 (5 p)", "here": false}, {"id": "upfiperiod_014944", "title": "Heat of the ice princess Allison Hayes.", "pages": "pp. 76-82, 97 (8 p)", "here": true}]
 prev: {"id": "upfiperiod_014943", "title": "A conversation with Jean Rogers the girl who was Dale Arden."}
 next: null
-citations: {"chicago": "David J. Hogan, “Heat of the ice princess Allison Hayes,” <em>Filmfax</em> no. 46 (Aug-Sept 1994): 76–82, 97.", "mla": "Hogan, David J.. “Heat of the ice princess Allison Hayes.” <em>Filmfax</em>, no. 46, Aug-Sept 1994, pp. 76–82, 97.", "apa": "Hogan, D. J. (1994, Aug-Sept). Heat of the ice princess Allison Hayes. <em>Filmfax</em>(46), 76–82, 97."}
+citations: {"chicago": "David J. Hogan, “Heat of the ice princess Allison Hayes,” <em>Filmfax</em> no. 46 (Aug-Sept 1994): 76–82, 97.", "mla": "Hogan, David J. “Heat of the ice princess Allison Hayes.” <em>Filmfax</em>, no. 46, Aug-Sept 1994, pp. 76–82, 97.", "apa": "Hogan, D. J. (1994, Aug-Sept). Heat of the ice princess Allison Hayes. <em>Filmfax</em>(46), 76–82, 97."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

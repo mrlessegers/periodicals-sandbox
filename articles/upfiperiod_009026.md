@@ -29,7 +29,7 @@ issue_total: 95
 nearby: [{"id": "upfiperiod_009023", "title": "Reviews. Lost and found: Dingo.", "pages": "p. 103 (1 p)", "here": false}, {"id": "upfiperiod_009024", "title": "Book reviews. All in the deails: Jean-Marie Straub and Danielle Huillet; Writings.", "pages": "pp. 104-105 (2 p)", "here": false}, {"id": "upfiperiod_009025", "title": "Book reviews. How films were made and shown.", "pages": "p. 105 (1 p)", "here": false}, {"id": "upfiperiod_009026", "title": "Book reviews. The Chaplin machine.", "pages": "p. 106 (1 p)", "here": true}, {"id": "upfiperiod_009027", "title": "The thing.", "pages": "p. 112 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_009025", "title": "Book reviews. How films were made and shown."}
 next: {"id": "upfiperiod_009027", "title": "The thing."}
-citations: {"chicago": "Henry K. Miller, “Book reviews. The Chaplin machine,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 106.", "mla": "Miller, Henry K.. “Book reviews. The Chaplin machine.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 106.", "apa": "Miller, H. K. (2016, Aug). Book reviews. The Chaplin machine. <em>Sight and Sound</em>, <em>26</em>(8), 106."}
+citations: {"chicago": "Henry K. Miller, “Book reviews. The Chaplin machine,” <em>Sight and Sound</em> 26, no. 8 (Aug 2016): 106.", "mla": "Miller, Henry K. “Book reviews. The Chaplin machine.” <em>Sight and Sound</em>, vol. 26, no. 8, Aug 2016, p. 106.", "apa": "Miller, H. K. (2016, Aug). Book reviews. The Chaplin machine. <em>Sight and Sound</em>, <em>26</em>(8), 106."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

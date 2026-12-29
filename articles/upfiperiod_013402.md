@@ -29,7 +29,7 @@ issue_total: 22
 nearby: [{"id": "upfiperiod_013401", "title": "The Hills Were Alive", "pages": "pp. 12-18, 82 (8 p)", "here": false}, {"id": "upfiperiod_013402", "title": "Raving & Drooling: 2 Stupid 2 Live", "pages": "pp. 20-21 (2 p)", "here": true}, {"id": "upfiperiod_013403", "title": "No Escape for the Wicked", "pages": "pp. 22-26, 77 (6 p)", "here": false}, {"id": "upfiperiod_013404", "title": "The Long Road to The Stand", "pages": "pp. 28-33 (6 p)", "here": false}, {"id": "upfiperiod_013405", "title": "The Video Eye of Dr. Cyclops. <em>Metamorphosis: The Alien Factor</em> (VIDMARK).", "pages": "p. 34 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_013401", "title": "The Hills Were Alive"}
 next: {"id": "upfiperiod_013403", "title": "No Escape for the Wicked"}
-citations: {"chicago": "David J. Schow, “Raving & Drooling: 2 Stupid 2 Live,” <em>Fangoria</em> no. 132 (May 1994): 20–21.", "mla": "Schow, David J.. “Raving & Drooling: 2 Stupid 2 Live.” <em>Fangoria</em>, no. 132, May 1994, pp. 20–21.", "apa": "Schow, D. J. (1994, May). Raving & Drooling: 2 Stupid 2 Live. <em>Fangoria</em>(132), 20–21."}
+citations: {"chicago": "David J. Schow, “Raving & Drooling: 2 Stupid 2 Live,” <em>Fangoria</em> no. 132 (May 1994): 20–21.", "mla": "Schow, David J. “Raving & Drooling: 2 Stupid 2 Live.” <em>Fangoria</em>, no. 132, May 1994, pp. 20–21.", "apa": "Schow, D. J. (1994, May). Raving & Drooling: 2 Stupid 2 Live. <em>Fangoria</em>(132), 20–21."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

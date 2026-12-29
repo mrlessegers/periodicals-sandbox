@@ -29,7 +29,7 @@ issue_total: 31
 nearby: [{"id": "upfiperiod_000538", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000539", "title": "<em>Body Snatchers</em>.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000540", "title": "The New Invasion.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000541", "title": "<em>Boxing Helena</em>.", "pages": "pp. 6-7 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000539", "title": "<em>Body Snatchers</em>."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 24, no. 1 (June 1993): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 24, no. 1, June 1993, p. 3.", "apa": "Clarke, F. S. (1993, June). Editorial. <em>Cinefantastique</em>, <em>24</em>(1), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 24, no. 1 (June 1993): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 24, no. 1, June 1993, p. 3.", "apa": "Clarke, F. S. (1993, June). Editorial. <em>Cinefantastique</em>, <em>24</em>(1), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

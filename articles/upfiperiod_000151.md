@@ -29,7 +29,7 @@ issue_total: 69
 nearby: [{"id": "upfiperiod_000151", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_000152", "title": "Sherlock & Me. ", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000153", "title": "The Amazing Special Effect of <em>RoboJox</em>.", "pages": "pp. 6-11 (5 p)", "here": false}, {"id": "upfiperiod_000154", "title": "John Carpenter's <em>They Live.</em>.", "pages": "pp. 12-13 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000152", "title": "Sherlock & Me. "}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 19, no. 1 & 2 (Jan 1989): 2.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 19, no. 1 & 2, Jan 1989, p. 2.", "apa": "Clarke, F. S. (1989, Jan). Editorial. <em>Cinefantastique</em>, <em>19</em>(1 & 2), 2."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 19, no. 1 & 2 (Jan 1989): 2.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 19, no. 1 & 2, Jan 1989, p. 2.", "apa": "Clarke, F. S. (1989, Jan). Editorial. <em>Cinefantastique</em>, <em>19</em>(1 & 2), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

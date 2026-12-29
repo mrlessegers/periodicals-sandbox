@@ -29,7 +29,7 @@ issue_total: 20
 nearby: [{"id": "upfiperiod_013320", "title": "The Forgotten Phantom", "pages": "pp. 15-19 (5 p)", "here": false}, {"id": "upfiperiod_013321", "title": "Timebomb Explodes!", "pages": "pp. 20-23, 74 (5 p)", "here": true}, {"id": "upfiperiod_013322", "title": "T2 FX: The Cyborg Masters", "pages": "pp. 25-28, 74 (5 p)", "here": false}, {"id": "upfiperiod_013323", "title": "Soulstealer: The Doctor Is Insane", "pages": "pp. 30-33, 77 (5 p)", "here": false}, {"id": "upfiperiod_013324", "title": "Horror in Print: Dan Simmons", "pages": "pp. 35-38 (4 p)", "here": false}]
 prev: {"id": "upfiperiod_013320", "title": "The Forgotten Phantom"}
 next: {"id": "upfiperiod_013322", "title": "T2 FX: The Cyborg Masters"}
-citations: {"chicago": "Daniel Schweiger, “Timebomb Explodes!,” <em>Fangoria</em> no. 107 (Oct 1991): 20–23, 74.", "mla": "Schweiger, Daniel. “Timebomb Explodes!.” <em>Fangoria</em>, no. 107, Oct 1991, pp. 20–23, 74.", "apa": "Schweiger, D. (1991, Oct). Timebomb Explodes!. <em>Fangoria</em>(107), 20–23, 74."}
+citations: {"chicago": "Daniel Schweiger, “Timebomb Explodes!,” <em>Fangoria</em> no. 107 (Oct 1991): 20–23, 74.", "mla": "Schweiger, Daniel. “Timebomb Explodes!” <em>Fangoria</em>, no. 107, Oct 1991, pp. 20–23, 74.", "apa": "Schweiger, D. (1991, Oct). Timebomb Explodes! <em>Fangoria</em>(107), 20–23, 74."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

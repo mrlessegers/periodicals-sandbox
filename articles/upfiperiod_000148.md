@@ -29,7 +29,7 @@ issue_total: 67
 nearby: [{"id": "upfiperiod_000145", "title": "<em>The Running Man.</em>", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_000146", "title": "<em>Slave Girls from Beyond Infinity.</em>", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_000147", "title": "<em>Slumber Party Massacre II.</em>", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_000148", "title": "<em>Stagefright.</em>", "pages": "p. 118 (1 p)", "here": true}, {"id": "upfiperiod_000149", "title": "<em>Zombie High.</em>", "pages": "p. 118 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000147", "title": "<em>Slumber Party Massacre II.</em>"}
 next: {"id": "upfiperiod_000149", "title": "<em>Zombie High.</em>"}
-citations: {"chicago": "John Thonen, “<em>Stagefright.</em>,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 118.", "mla": "Thonen, John. “<em>Stagefright.</em>.” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 118.", "apa": "Thonen, J. (1988, Mar). Stagefright.. <em>Cinefantastique</em>, <em>18</em>(3), 118."}
+citations: {"chicago": "John Thonen, “<em>Stagefright.</em>,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 118.", "mla": "Thonen, John. “<em>Stagefright.</em>” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 118.", "apa": "Thonen, J. (1988, Mar). Stagefright. <em>Cinefantastique</em>, <em>18</em>(3), 118."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

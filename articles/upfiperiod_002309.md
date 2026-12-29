@@ -29,7 +29,7 @@ issue_total: 26
 nearby: [{"id": "upfiperiod_002306", "title": "<em>Inside Llewyn Davis.</em>", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_002307", "title": "<em>12 Years A Slave.</em>", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002308", "title": "<em>Tom A La Ferme.</em>", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002309", "title": "<em>At Berkeley.</em>", "pages": "pp. 78-79 (2 p)", "here": true}, {"id": "upfiperiod_002310", "title": "Exploded View: The Curtis Harrington Film Collection.", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_002308", "title": "<em>Tom A La Ferme.</em>"}
 next: {"id": "upfiperiod_002310", "title": "Exploded View: The Curtis Harrington Film Collection."}
-citations: {"chicago": "Mas Goldberg, “<em>At Berkeley.</em>,” <em>Cinema Scope</em> no. 57 (Winter 2014): 78–79.", "mla": "Goldberg, Mas. “<em>At Berkeley.</em>.” <em>Cinema Scope</em>, no. 57, Winter 2014, pp. 78–79.", "apa": "Goldberg, M. (2014, Winter). At Berkeley.. <em>Cinema Scope</em>(57), 78–79."}
+citations: {"chicago": "Mas Goldberg, “<em>At Berkeley.</em>,” <em>Cinema Scope</em> no. 57 (Winter 2014): 78–79.", "mla": "Goldberg, Mas. “<em>At Berkeley.</em>” <em>Cinema Scope</em>, no. 57, Winter 2014, pp. 78–79.", "apa": "Goldberg, M. (2014, Winter). At Berkeley. <em>Cinema Scope</em>(57), 78–79."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

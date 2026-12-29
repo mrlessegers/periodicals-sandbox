@@ -29,7 +29,7 @@ issue_total: 60
 nearby: [{"id": "upfiperiod_000078", "title": "<em>The Supernaturals.</em>", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_000079", "title": "<em>Wired to Kill.</em>", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_000080", "title": "<em>The Wraith.</em>", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_000081", "title": "<em>Zombie Lake.</em>", "pages": "p. 52 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_000080", "title": "<em>The Wraith.</em>"}
 next: null
-citations: {"chicago": "DS, “<em>Zombie Lake.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 52.", "mla": "DS. “<em>Zombie Lake.</em>.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 52.", "apa": "DS (1987, Mar). Zombie Lake.. <em>Cinefantastique</em>, <em>17</em>(2), 52."}
+citations: {"chicago": "DS, “<em>Zombie Lake.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 52.", "mla": "DS. “<em>Zombie Lake.</em>” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 52.", "apa": "DS (1987, Mar). Zombie Lake. <em>Cinefantastique</em>, <em>17</em>(2), 52."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

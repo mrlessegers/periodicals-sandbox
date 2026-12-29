@@ -29,7 +29,7 @@ issue_total: 29
 nearby: [{"id": "upfiperiod_012617", "title": "Tom Slaughter", "pages": "", "here": false}, {"id": "upfiperiod_012618", "title": "Abby Goldstein by Lucio Pozzi", "pages": "", "here": false}, {"id": "upfiperiod_012619", "title": "Trace Elements of Random Tea Parties", "pages": "", "here": false}, {"id": "upfiperiod_012620", "title": "Three Stories", "pages": "", "here": true}, {"id": "upfiperiod_012621", "title": "Three Stories", "pages": "", "here": false}, {"id": "upfiperiod_012622", "title": "A House", "pages": "", "here": false}, {"id": "upfiperiod_012623", "title": "First Hair", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012619", "title": "Trace Elements of Random Tea Parties"}
 next: {"id": "upfiperiod_012621", "title": "Three Stories"}
-citations: {"chicago": "Stephen P. Williams, “Three Stories,” <em>Bomb</em> no. 84 (Summer 2003).", "mla": "Williams, Stephen P.. “Three Stories.” <em>Bomb</em>, no. 84, Summer 2003.", "apa": "Williams, S. P. (2003, Summer). Three Stories. <em>Bomb</em>(84)."}
+citations: {"chicago": "Stephen P. Williams, “Three Stories,” <em>Bomb</em> no. 84 (Summer 2003).", "mla": "Williams, Stephen P. “Three Stories.” <em>Bomb</em>, no. 84, Summer 2003.", "apa": "Williams, S. P. (2003, Summer). Three Stories. <em>Bomb</em>(84)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

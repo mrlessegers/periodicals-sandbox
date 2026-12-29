@@ -29,7 +29,7 @@ issue_total: 36
 nearby: [{"id": "upfiperiod_000884", "title": "<em>The Secret of Roan Inish</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000885", "title": "<em>Ticks</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000886", "title": "<em>Tokyo Babylon 1</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000887", "title": "<em>Watchers III</em>.", "pages": "p. 60 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_000886", "title": "<em>Tokyo Babylon 1</em>."}
 next: null
-citations: {"chicago": "Judith P. Harris, “<em>Watchers III</em>,” <em>Cinefantastique</em> 26, no. 5 (Aug 1995): 60.", "mla": "Harris, Judith P.. “<em>Watchers III</em>.” <em>Cinefantastique</em>, vol. 26, no. 5, Aug 1995, p. 60.", "apa": "Harris, J. P. (1995, Aug). Watchers III. <em>Cinefantastique</em>, <em>26</em>(5), 60."}
+citations: {"chicago": "Judith P. Harris, “<em>Watchers III</em>,” <em>Cinefantastique</em> 26, no. 5 (Aug 1995): 60.", "mla": "Harris, Judith P. “<em>Watchers III</em>.” <em>Cinefantastique</em>, vol. 26, no. 5, Aug 1995, p. 60.", "apa": "Harris, J. P. (1995, Aug). Watchers III. <em>Cinefantastique</em>, <em>26</em>(5), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

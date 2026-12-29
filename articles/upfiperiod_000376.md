@@ -29,7 +29,7 @@ issue_total: 49
 nearby: [{"id": "upfiperiod_000373", "title": "<em>Baxter</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_000374", "title": "<em>Blood Salvage</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_000375", "title": "<em>Burried Alive</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_000376", "title": "<em>Child's Play</em>.", "pages": "p. 54 (1 p)", "here": true}, {"id": "upfiperiod_000377", "title": "<em>Death Spa</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_000378", "title": "<em>Edward Scissorhands</em>.", "pages": "p. 54 (1 p)", "here": false}, {"id": "upfiperiod_000379", "title": "<em>Eye of Destruction</em>.", "pages": "pp. 54-55 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_000375", "title": "<em>Burried Alive</em>."}
 next: {"id": "upfiperiod_000377", "title": "<em>Death Spa</em>."}
-citations: {"chicago": "Judith P. Harris, “<em>Child's Play</em>,” <em>Cinefantastique</em> 21, no. 5 (Apr 1991): 54.", "mla": "Harris, Judith P.. “<em>Child's Play</em>.” <em>Cinefantastique</em>, vol. 21, no. 5, Apr 1991, p. 54.", "apa": "Harris, J. P. (1991, Apr). Child's Play. <em>Cinefantastique</em>, <em>21</em>(5), 54."}
+citations: {"chicago": "Judith P. Harris, “<em>Child's Play</em>,” <em>Cinefantastique</em> 21, no. 5 (Apr 1991): 54.", "mla": "Harris, Judith P. “<em>Child's Play</em>.” <em>Cinefantastique</em>, vol. 21, no. 5, Apr 1991, p. 54.", "apa": "Harris, J. P. (1991, Apr). Child's Play. <em>Cinefantastique</em>, <em>21</em>(5), 54."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

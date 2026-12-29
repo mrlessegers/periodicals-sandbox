@@ -29,7 +29,7 @@ issue_total: 60
 nearby: [{"id": "upfiperiod_000070", "title": "<em>The Murders in the Rue Morgue.</em>", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000071", "title": "<em>Neon Maniacs.</em>", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000072", "title": "<em>The Plague Dogs.</em>", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000073", "title": "<em>The Quest.</em>", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_000074", "title": "<em>Ratboy.</em>", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_000075", "title": "<em>Revenge.</em>", "pages": "p. 52 (1 p)", "here": false}, {"id": "upfiperiod_000076", "title": "<em>Shadownplay.</em>", "pages": "p. 52 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000072", "title": "<em>The Plague Dogs.</em>"}
 next: {"id": "upfiperiod_000074", "title": "<em>Ratboy.</em>"}
-citations: {"chicago": "JPH, “<em>The Quest.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 51.", "mla": "JPH. “<em>The Quest.</em>.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 51.", "apa": "JPH (1987, Mar). The Quest.. <em>Cinefantastique</em>, <em>17</em>(2), 51."}
+citations: {"chicago": "JPH, “<em>The Quest.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 51.", "mla": "JPH. “<em>The Quest.</em>” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 51.", "apa": "JPH (1987, Mar). The Quest. <em>Cinefantastique</em>, <em>17</em>(2), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

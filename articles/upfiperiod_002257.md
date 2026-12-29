@@ -29,7 +29,7 @@ issue_total: 25
 nearby: [{"id": "upfiperiod_002254", "title": "The Future of History: Hollis Frampton on DVD.", "pages": "pp. 68-70 (3 p)", "here": false}, {"id": "upfiperiod_002255", "title": "!Amos Vogel, Presente!", "pages": "pp. 71-73 (3 p)", "here": false}, {"id": "upfiperiod_002256", "title": "<em>Moonrise Kingdom.</em>", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002257", "title": "<em>Compliance.</em>", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_002258", "title": "<em>Room 237.</em>", "pages": "pp. 78-79  (2 p)", "here": false}, {"id": "upfiperiod_002259", "title": "<em>Exploded View.</em>", "pages": "pp. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_002256", "title": "<em>Moonrise Kingdom.</em>"}
 next: {"id": "upfiperiod_002258", "title": "<em>Room 237.</em>"}
-citations: {"chicago": "Adam Nayman, “<em>Compliance.</em>,” <em>Cinema Scope</em> no. 51 (Summer 2012): 76–77.", "mla": "Nayman, Adam. “<em>Compliance.</em>.” <em>Cinema Scope</em>, no. 51, Summer 2012, pp. 76–77.", "apa": "Nayman, A. (2012, Summer). Compliance.. <em>Cinema Scope</em>(51), 76–77."}
+citations: {"chicago": "Adam Nayman, “<em>Compliance.</em>,” <em>Cinema Scope</em> no. 51 (Summer 2012): 76–77.", "mla": "Nayman, Adam. “<em>Compliance.</em>” <em>Cinema Scope</em>, no. 51, Summer 2012, pp. 76–77.", "apa": "Nayman, A. (2012, Summer). Compliance. <em>Cinema Scope</em>(51), 76–77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

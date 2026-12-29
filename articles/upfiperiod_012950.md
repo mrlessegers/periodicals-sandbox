@@ -29,7 +29,7 @@ issue_total: 7
 nearby: [{"id": "upfiperiod_012175", "title": "Editorial@ChatRoom", "pages": "", "here": false}, {"id": "upfiperiod_012950", "title": "10 Years Old Now!", "pages": "p. 2", "here": true}, {"id": "upfiperiod_012951", "title": "In Search of Everlasting Glamour", "pages": "p. 5", "here": false}, {"id": "upfiperiod_012952", "title": "One for All: The Union Film Spirit", "pages": "p. 8", "here": false}, {"id": "upfiperiod_012953", "title": "A Sketch of Tung Pui-sun", "pages": "p. 12", "here": false}]
 prev: {"id": "upfiperiod_012175", "title": "Editorial@ChatRoom"}
 next: {"id": "upfiperiod_012951", "title": "In Search of Everlasting Glamour"}
-citations: {"chicago": "“10 Years Old Now!,” <em>Hong Kong Film Archive Newsletter</em> no. 55 (Feb 2011): 2.", "mla": "“10 Years Old Now!.” <em>Hong Kong Film Archive Newsletter</em>, no. 55, Feb 2011, p. 2.", "apa": "(2011, Feb). 10 Years Old Now!. <em>Hong Kong Film Archive Newsletter</em>(55), 2."}
+citations: {"chicago": "“10 Years Old Now!,” <em>Hong Kong Film Archive Newsletter</em> no. 55 (Feb 2011): 2.", "mla": "“10 Years Old Now!” <em>Hong Kong Film Archive Newsletter</em>, no. 55, Feb 2011, p. 2.", "apa": "(2011, Feb). 10 Years Old Now! <em>Hong Kong Film Archive Newsletter</em>(55), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

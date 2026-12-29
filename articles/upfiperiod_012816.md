@@ -29,7 +29,7 @@ issue_total: 31
 nearby: [{"id": "upfiperiod_012145", "title": "Kelly Reichardt", "pages": "", "here": false}, {"id": "upfiperiod_012146", "title": "Alan Vega", "pages": "", "here": false}, {"id": "upfiperiod_012815", "title": "The Poet's Ghost", "pages": "", "here": false}, {"id": "upfiperiod_012816", "title": "Captain, Sir, we have plenty of coffee!", "pages": "", "here": true}, {"id": "upfiperiod_012817", "title": "Martyrdom", "pages": "", "here": false}, {"id": "upfiperiod_012818", "title": "Harriet Hosmer: Lost and Found", "pages": "", "here": false}, {"id": "upfiperiod_012819", "title": "Three Poems", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012815", "title": "The Poet's Ghost"}
 next: {"id": "upfiperiod_012817", "title": "Martyrdom"}
-citations: {"chicago": "Dubravka Ugrešić, “Captain, Sir, we have plenty of coffee!,” <em>Bomb</em> no. 105 (Fall 2008).", "mla": "Ugrešić, Dubravka. “Captain, Sir, we have plenty of coffee!.” <em>Bomb</em>, no. 105, Fall 2008.", "apa": "Ugrešić, D. (2008, Fall). Captain, Sir, we have plenty of coffee!. <em>Bomb</em>(105)."}
+citations: {"chicago": "Dubravka Ugrešić, “Captain, Sir, we have plenty of coffee!,” <em>Bomb</em> no. 105 (Fall 2008).", "mla": "Ugrešić, Dubravka. “Captain, Sir, we have plenty of coffee!” <em>Bomb</em>, no. 105, Fall 2008.", "apa": "Ugrešić, D. (2008, Fall). Captain, Sir, we have plenty of coffee! <em>Bomb</em>(105)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 61
 nearby: [{"id": "upfiperiod_000334", "title": "<em>Me and Him</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000335", "title": "<em>Murder Story</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000336", "title": "<em>Phantom of the Opera</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000337", "title": "<em>Pin<em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_000338", "title": "<em>Second Sight</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000339", "title": "<em>Stepfather 2: Make Room For Daddy</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000340", "title": "<em>Watchers</em>.", "pages": "p. 56 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000336", "title": "<em>Phantom of the Opera</em>."}
 next: {"id": "upfiperiod_000338", "title": "<em>Second Sight</em>."}
-citations: {"chicago": "Judith P. Harris, “<em>Pin<em>,” <em>Cinefantastique</em> 20, no. 4 (Mar 1990): 56.", "mla": "Harris, Judith P.. “<em>Pin<em>.” <em>Cinefantastique</em>, vol. 20, no. 4, Mar 1990, p. 56.", "apa": "Harris, J. P. (1990, Mar). Pin. <em>Cinefantastique</em>, <em>20</em>(4), 56."}
+citations: {"chicago": "Judith P. Harris, “<em>Pin<em>,” <em>Cinefantastique</em> 20, no. 4 (Mar 1990): 56.", "mla": "Harris, Judith P. “<em>Pin<em>.” <em>Cinefantastique</em>, vol. 20, no. 4, Mar 1990, p. 56.", "apa": "Harris, J. P. (1990, Mar). Pin. <em>Cinefantastique</em>, <em>20</em>(4), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
