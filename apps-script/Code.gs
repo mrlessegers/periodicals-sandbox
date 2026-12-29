@@ -130,10 +130,14 @@ function lcshList_(list) {
   }).filter(Boolean).join('; ');
 }
 
+/* Google Sheets treats an apostrophe at the start of a value as "keep as text" and drops it, also when a
+ * script writes the value. Doubling it keeps it: a headline such as 'Cain at Abel' is stored as typed. */
+function cellText_(v) { return typeof v === 'string' && v.charAt(0) === "'" ? "'" + v : v; }
+
 function appendRow_(key, obj) {
   var sh = sheet_(key);
   var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String);
-  var row = headers.map(function (h) { return obj[h] === undefined ? '' : obj[h]; });
+  var row = headers.map(function (h) { return obj[h] === undefined ? '' : cellText_(obj[h]); });
   var r = sh.getLastRow() + 1;
   var range = sh.getRange(r, 1, 1, row.length);
   range.setNumberFormat('@'); // keep "05", "1-2", "1994" exactly as typed
@@ -608,7 +612,7 @@ function importDraftArticles() {
     if (issuesWithArticles[o.issue_id]) { skipped++; return; }
     have[key] = 1;
     if (o.nature1_heading && types.indexOf(o.nature1_heading) < 0) o.nature1_heading = '';
-    add.push(headers.map(function (h) { return h === 'add' ? false : (o[h] === undefined ? '' : o[h]); }));
+    add.push(headers.map(function (h) { return h === 'add' ? false : (o[h] === undefined ? '' : cellText_(o[h])); }));
   });
   if (add.length) {
     var start = sh.getLastRow() + 1;
@@ -669,7 +673,7 @@ function addTickedDrafts() {
         access_conditions: issue.access_conditions || '', rightsstatement: issue.rightsstatement || '',
         indexing_history: today_() + ' (Created from ' + (col(r, 'source') || 'draft') + (indexer ? '; ' + indexer : '') + ')', originalorder: pad_(maxObj, 7)
       };
-      out.push(aheaders.map(function (h) { return o[h] === undefined ? '' : o[h]; }));
+      out.push(aheaders.map(function (h) { return o[h] === undefined ? '' : cellText_(o[h]); }));
       done.push(t.row);
     });
     if (out.length) {
@@ -719,7 +723,7 @@ function mergeAuthority_(key, url) {
     r.source = 'FIAF';
   });
   tab.rows.sort(function (a, b) { return a.heading.toLowerCase() < b.heading.toLowerCase() ? -1 : 1; });
-  var values = [headers].concat(tab.rows.map(function (r) { return headers.map(function (h) { return r[h] === undefined ? '' : r[h]; }); }));
+  var values = [headers].concat(tab.rows.map(function (r) { return headers.map(function (h) { return r[h] === undefined ? '' : cellText_(r[h]); }); }));
   if (sh.getMaxRows() < values.length + 50) sh.insertRowsAfter(sh.getMaxRows(), values.length + 50 - sh.getMaxRows());
   if (sh.getMaxColumns() < headers.length) sh.insertColumnsAfter(sh.getMaxColumns(), headers.length - sh.getMaxColumns());
   sh.clearContents();
@@ -1389,7 +1393,7 @@ function editRows_(key, match, change) {
     while (b + 1 < changed.length && changed[b + 1][0] === changed[b][0] + 1) b++;
     var range = sh.getRange(changed[a][0] + 1, 1, b - a + 1, headers.length);
     range.setNumberFormat('@');
-    range.setValues(changed.slice(a, b + 1).map(function (c) { return c[1]; }));
+    range.setValues(changed.slice(a, b + 1).map(function (c) { return c[1].map(cellText_); })); // every cell is rewritten
     a = b + 1;
   }
   return changed.length;
