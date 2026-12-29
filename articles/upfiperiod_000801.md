@@ -29,7 +29,7 @@ issue_total: 35
 nearby: [{"id": "upfiperiod_000798", "title": "Night Swarm.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_000799", "title": "Birds 2: Land's End.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000800", "title": "Body Melt.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000801", "title": "Brainscan.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_000802", "title": "Children of the Night.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000803", "title": "Full Eclipse.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000804", "title": "A Gnome Named Gnorm.", "pages": "p. 59 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000800", "title": "Body Melt."}
 next: {"id": "upfiperiod_000802", "title": "Children of the Night."}
-citations: {"chicago": "James M. Fuller, “Brainscan,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 59.", "mla": "Fuller, James M.. “Brainscan.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 59.", "apa": "Fuller, J. M. (1994, Oct). Brainscan. <em>Cinefantastique</em>, <em>25</em>(5), 59."}
+citations: {"chicago": "James M. Fuller, “Brainscan,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 59.", "mla": "Fuller, James M. “Brainscan.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 59.", "apa": "Fuller, J. M. (1994, Oct). Brainscan. <em>Cinefantastique</em>, <em>25</em>(5), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

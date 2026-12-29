@@ -29,7 +29,7 @@ issue_total: 31
 nearby: [{"id": "upfiperiod_012531", "title": "All Data Is Raw", "pages": "", "here": false}, {"id": "upfiperiod_012532", "title": "Dark Ice", "pages": "", "here": false}, {"id": "upfiperiod_012533", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012534", "title": "Two Poems", "pages": "", "here": true}, {"id": "upfiperiod_012535", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012536", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012537", "title": "Two Poems", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012533", "title": "Two Poems"}
 next: {"id": "upfiperiod_012535", "title": "Two Poems"}
-citations: {"chicago": "Joy T. Dayrit, “Two Poems,” <em>Bomb</em> no. 45 (Fall 1993).", "mla": "Dayrit, Joy T.. “Two Poems.” <em>Bomb</em>, no. 45, Fall 1993.", "apa": "Dayrit, J. T. (1993, Fall). Two Poems. <em>Bomb</em>(45)."}
+citations: {"chicago": "Joy T. Dayrit, “Two Poems,” <em>Bomb</em> no. 45 (Fall 1993).", "mla": "Dayrit, Joy T. “Two Poems.” <em>Bomb</em>, no. 45, Fall 1993.", "apa": "Dayrit, J. T. (1993, Fall). Two Poems. <em>Bomb</em>(45)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

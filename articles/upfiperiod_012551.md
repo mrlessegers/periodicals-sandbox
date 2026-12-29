@@ -29,7 +29,7 @@ issue_total: 25
 nearby: [{"id": "upfiperiod_012548", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012549", "title": "Three Poems", "pages": "", "here": false}, {"id": "upfiperiod_012550", "title": "Amulet", "pages": "", "here": false}, {"id": "upfiperiod_012551", "title": "Excerpts from 1982", "pages": "", "here": true}, {"id": "upfiperiod_012552", "title": "Nothing Physical Is Invented", "pages": "", "here": false}, {"id": "upfiperiod_012553", "title": "From Rent Boy", "pages": "", "here": false}, {"id": "upfiperiod_012554", "title": "Miranda's Lips", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012550", "title": "Amulet"}
 next: {"id": "upfiperiod_012552", "title": "Nothing Physical Is Invented"}
-citations: {"chicago": "Walter K. Lew, “Excerpts from 1982,” <em>Bomb</em> no. 46 (Winter 1994).", "mla": "Lew, Walter K.. “Excerpts from 1982.” <em>Bomb</em>, no. 46, Winter 1994.", "apa": "Lew, W. K. (1994, Winter). Excerpts from 1982. <em>Bomb</em>(46)."}
+citations: {"chicago": "Walter K. Lew, “Excerpts from 1982,” <em>Bomb</em> no. 46 (Winter 1994).", "mla": "Lew, Walter K. “Excerpts from 1982.” <em>Bomb</em>, no. 46, Winter 1994.", "apa": "Lew, W. K. (1994, Winter). Excerpts from 1982. <em>Bomb</em>(46)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

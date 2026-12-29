@@ -29,7 +29,7 @@ issue_total: 26
 nearby: [{"id": "upfiperiod_002382", "title": "Ways of Seeing.", "pages": "pp. 67-71 (5 p)", "here": false}, {"id": "upfiperiod_002383", "title": "<em>Dheepan</em>.", "pages": "pp. 72-73 (2 p)", "here": false}, {"id": "upfiperiod_002384", "title": "<em>Love & Friendship</em>.", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002385", "title": "<em>Everybody Wants Some!!</em>", "pages": "pp. 76-77 (2 p)", "here": true}, {"id": "upfiperiod_002386", "title": "<em>The Walking<em>.", "pages": "pp. 78-79 (2 p)", "here": false}, {"id": "upfiperiod_002387", "title": "Robert Nelson's <em>Bleu Shut</em>.", "pages": "p. 80 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_002384", "title": "<em>Love & Friendship</em>."}
 next: {"id": "upfiperiod_002386", "title": "<em>The Walking<em>."}
-citations: {"chicago": "Sean Rogers, “<em>Everybody Wants Some!!</em>,” <em>Cinema Scope</em> no. 67 (Summer 2016): 76–77.", "mla": "Rogers, Sean. “<em>Everybody Wants Some!!</em>.” <em>Cinema Scope</em>, no. 67, Summer 2016, pp. 76–77.", "apa": "Rogers, S. (2016, Summer). Everybody Wants Some!!. <em>Cinema Scope</em>(67), 76–77."}
+citations: {"chicago": "Sean Rogers, “<em>Everybody Wants Some!!</em>,” <em>Cinema Scope</em> no. 67 (Summer 2016): 76–77.", "mla": "Rogers, Sean. “<em>Everybody Wants Some!!</em>” <em>Cinema Scope</em>, no. 67, Summer 2016, pp. 76–77.", "apa": "Rogers, S. (2016, Summer). Everybody Wants Some!!. <em>Cinema Scope</em>(67), 76–77."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

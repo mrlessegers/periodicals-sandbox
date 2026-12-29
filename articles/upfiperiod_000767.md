@@ -29,7 +29,7 @@ issue_total: 34
 nearby: [{"id": "upfiperiod_000764", "title": "Careful.", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_000765", "title": "Ghost in the Machine.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_000766", "title": "Deceit.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000767", "title": "Demolition Man.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_000768", "title": "Empire of the Dark.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000769", "title": "Family Dog.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000770", "title": "Flesh Gorden Meets the Cosmic Cheerleaders.", "pages": "pp. 59-60 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_000766", "title": "Deceit."}
 next: {"id": "upfiperiod_000768", "title": "Empire of the Dark."}
-citations: {"chicago": "Mark A. Altman, “Demolition Man,” <em>Cinefantastique</em> 25, no. 2 (Apr 1994): 59.", "mla": "Altman, Mark A.. “Demolition Man.” <em>Cinefantastique</em>, vol. 25, no. 2, Apr 1994, p. 59.", "apa": "Altman, M. A. (1994, Apr). Demolition Man. <em>Cinefantastique</em>, <em>25</em>(2), 59."}
+citations: {"chicago": "Mark A. Altman, “Demolition Man,” <em>Cinefantastique</em> 25, no. 2 (Apr 1994): 59.", "mla": "Altman, Mark A. “Demolition Man.” <em>Cinefantastique</em>, vol. 25, no. 2, Apr 1994, p. 59.", "apa": "Altman, M. A. (1994, Apr). Demolition Man. <em>Cinefantastique</em>, <em>25</em>(2), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

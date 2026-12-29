@@ -29,7 +29,7 @@ issue_total: 69
 nearby: [{"id": "upfiperiod_000214", "title": "<em>Phantasm II</em>.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_000215", "title": "<em>Poltergeist III</em>.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_000216", "title": "<em>Short Circuit 2</em>.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_000217", "title": "<em>The Unnamable</em>.", "pages": "p. 118 (1 p)", "here": true}, {"id": "upfiperiod_000218", "title": "<em>Vibes</em>.", "pages": "p. 118 (1 p)", "here": false}, {"id": "upfiperiod_000219", "title": "<em>White on the Eye</em>.", "pages": "p. 118 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000216", "title": "<em>Short Circuit 2</em>."}
 next: {"id": "upfiperiod_000218", "title": "<em>Vibes</em>."}
-citations: {"chicago": "Judith P. Harris, “<em>The Unnamable</em>,” <em>Cinefantastique</em> 19, no. 1 & 2 (Jan 1989): 118.", "mla": "Harris, Judith P.. “<em>The Unnamable</em>.” <em>Cinefantastique</em>, vol. 19, no. 1 & 2, Jan 1989, p. 118.", "apa": "Harris, J. P. (1989, Jan). The Unnamable. <em>Cinefantastique</em>, <em>19</em>(1 & 2), 118."}
+citations: {"chicago": "Judith P. Harris, “<em>The Unnamable</em>,” <em>Cinefantastique</em> 19, no. 1 & 2 (Jan 1989): 118.", "mla": "Harris, Judith P. “<em>The Unnamable</em>.” <em>Cinefantastique</em>, vol. 19, no. 1 & 2, Jan 1989, p. 118.", "apa": "Harris, J. P. (1989, Jan). The Unnamable. <em>Cinefantastique</em>, <em>19</em>(1 & 2), 118."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

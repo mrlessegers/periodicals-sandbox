@@ -29,7 +29,7 @@ issue_total: 35
 nearby: [{"id": "upfiperiod_000802", "title": "Children of the Night.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000803", "title": "Full Eclipse.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000804", "title": "A Gnome Named Gnorm.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000805", "title": "Leprechaun 2.", "pages": "p. 60 (1 p)", "here": true}, {"id": "upfiperiod_000806", "title": "Nemesis.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000807", "title": "Return to the Lost World.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000808", "title": "Skeeter.", "pages": "p. 60 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000804", "title": "A Gnome Named Gnorm."}
 next: {"id": "upfiperiod_000806", "title": "Nemesis."}
-citations: {"chicago": "James M. Faller, “Leprechaun 2,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 60.", "mla": "Faller, James M.. “Leprechaun 2.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 60.", "apa": "Faller, J. M. (1994, Oct). Leprechaun 2. <em>Cinefantastique</em>, <em>25</em>(5), 60."}
+citations: {"chicago": "James M. Faller, “Leprechaun 2,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 60.", "mla": "Faller, James M. “Leprechaun 2.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 60.", "apa": "Faller, J. M. (1994, Oct). Leprechaun 2. <em>Cinefantastique</em>, <em>25</em>(5), 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

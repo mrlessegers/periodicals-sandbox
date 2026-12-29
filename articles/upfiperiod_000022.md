@@ -29,7 +29,7 @@ issue_total: 60
 nearby: [{"id": "upfiperiod_000022", "title": "Editorial.", "pages": "pp. 1 (1 p)", "here": true}, {"id": "upfiperiod_000023", "title": "<em>Gothic.</em>", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000024", "title": "<em>A Nightmare on Elm Street - Part III.</em>", "pages": "pp. 6-7 (3 p)", "here": false}, {"id": "upfiperiod_000025", "title": "Why series creator Wes Craven skilled involvement in Part 2.", "pages": "pp. 6, 53 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000023", "title": "<em>Gothic.</em>"}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 1.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 1.", "apa": "Clarke, F. S. (1987, Mar). Editorial. <em>Cinefantastique</em>, <em>17</em>(2), 1."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 1.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 1.", "apa": "Clarke, F. S. (1987, Mar). Editorial. <em>Cinefantastique</em>, <em>17</em>(2), 1."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

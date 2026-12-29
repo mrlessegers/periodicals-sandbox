@@ -29,7 +29,7 @@ issue_total: 52
 nearby: [{"id": "upfiperiod_000656", "title": "<em>Jurassic Park</em>.", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_000657", "title": "<em>Lunatics: A Love Story</em>.", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_000658", "title": "<em>Stephen King's \"Sometimes They Come Back.\"</em>.", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_000659", "title": "<em>The Tommyknockers</em>.", "pages": "p. 123 (1 p)", "here": true}, {"id": "upfiperiod_000660", "title": "<em>Wild Palms</em>.", "pages": "p. 123 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000658", "title": "<em>Stephen King's \"Sometimes They Come Back.\"</em>."}
 next: {"id": "upfiperiod_000660", "title": "<em>Wild Palms</em>."}
-citations: {"chicago": "Judith P. Harris, “<em>The Tommyknockers</em>,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 123.", "mla": "Harris, Judith P.. “<em>The Tommyknockers</em>.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 123.", "apa": "Harris, J. P. (1993, Oct). The Tommyknockers. <em>Cinefantastique</em>, <em>24</em>(3&4), 123."}
+citations: {"chicago": "Judith P. Harris, “<em>The Tommyknockers</em>,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 123.", "mla": "Harris, Judith P. “<em>The Tommyknockers</em>.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 123.", "apa": "Harris, J. P. (1993, Oct). The Tommyknockers. <em>Cinefantastique</em>, <em>24</em>(3&4), 123."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

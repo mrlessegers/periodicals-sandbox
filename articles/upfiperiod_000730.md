@@ -29,7 +29,7 @@ issue_total: 47
 nearby: [{"id": "upfiperiod_000727", "title": "Coneheads, Stop Motion Garthok.", "pages": "pp. 120-122 (3 p)", "here": false}, {"id": "upfiperiod_000728", "title": "Careful.", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_000729", "title": "Die Watching.", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_000730", "title": "Doctor Mordrid.", "pages": "p. 123 (1 p)", "here": true}, {"id": "upfiperiod_000731", "title": "Hellmaster.", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_000732", "title": "Lois & Clark.", "pages": "p. 123 (1 p)", "here": false}, {"id": "upfiperiod_000733", "title": "Midnight Kiss.", "pages": "pp. 123-124 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_000729", "title": "Die Watching."}
 next: {"id": "upfiperiod_000731", "title": "Hellmaster."}
-citations: {"chicago": "Steven J. Lehti, “Doctor Mordrid,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 123.", "mla": "Lehti, Steven J.. “Doctor Mordrid.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, p. 123.", "apa": "Lehti, S. J. (1994, Feb). Doctor Mordrid. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 123."}
+citations: {"chicago": "Steven J. Lehti, “Doctor Mordrid,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 123.", "mla": "Lehti, Steven J. “Doctor Mordrid.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, p. 123.", "apa": "Lehti, S. J. (1994, Feb). Doctor Mordrid. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 123."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 34
 nearby: [{"id": "upfiperiod_000755", "title": "5. Season Preview.", "pages": "pp. 36-39 (4 p)", "here": false}, {"id": "upfiperiod_000756", "title": "5. Makeup Effects.", "pages": "pp. 40-42 (3 p)", "here": false}, {"id": "upfiperiod_000757", "title": "5. Designing the Future.", "pages": "pp. 43-46 (4 p)", "here": false}, {"id": "upfiperiod_000758", "title": "5. Captain Power.", "pages": "p. 47 (1 p)", "here": true}, {"id": "upfiperiod_000759", "title": "Birds II: Land's End.", "pages": "p. 48 (1 p)", "here": false}, {"id": "upfiperiod_000760", "title": "Birds II: Bird Wrangling.", "pages": "p. 49 (1 p)", "here": false}, {"id": "upfiperiod_000761", "title": "Birds II: Special Effects.", "pages": "p. 50 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000757", "title": "5. Designing the Future."}
 next: {"id": "upfiperiod_000759", "title": "Birds II: Land's End."}
-citations: {"chicago": "Mark A. Altman, “5. Captain Power,” <em>Cinefantastique</em> 25, no. 2 (Apr 1994): 47.", "mla": "Altman, Mark A.. “5. Captain Power.” <em>Cinefantastique</em>, vol. 25, no. 2, Apr 1994, p. 47.", "apa": "Altman, M. A. (1994, Apr). 5. Captain Power. <em>Cinefantastique</em>, <em>25</em>(2), 47."}
+citations: {"chicago": "Mark A. Altman, “5. Captain Power,” <em>Cinefantastique</em> 25, no. 2 (Apr 1994): 47.", "mla": "Altman, Mark A. “5. Captain Power.” <em>Cinefantastique</em>, vol. 25, no. 2, Apr 1994, p. 47.", "apa": "Altman, M. A. (1994, Apr). 5. Captain Power. <em>Cinefantastique</em>, <em>25</em>(2), 47."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

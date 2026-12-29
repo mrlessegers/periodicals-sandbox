@@ -29,7 +29,7 @@ issue_total: 25
 nearby: [{"id": "upfiperiod_002256", "title": "<em>Moonrise Kingdom.</em>", "pages": "pp. 74-75 (2 p)", "here": false}, {"id": "upfiperiod_002257", "title": "<em>Compliance.</em>", "pages": "pp. 76-77 (2 p)", "here": false}, {"id": "upfiperiod_002258", "title": "<em>Room 237.</em>", "pages": "pp. 78-79  (2 p)", "here": false}, {"id": "upfiperiod_002259", "title": "<em>Exploded View.</em>", "pages": "pp. 80 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_002258", "title": "<em>Room 237.</em>"}
 next: null
-citations: {"chicago": "Chuck Stephens, “<em>Exploded View.</em>,” <em>Cinema Scope</em> no. 51 (Summer 2012): 80.", "mla": "Stephens, Chuck. “<em>Exploded View.</em>.” <em>Cinema Scope</em>, no. 51, Summer 2012, p. 80.", "apa": "Stephens, C. (2012, Summer). Exploded View.. <em>Cinema Scope</em>(51), 80."}
+citations: {"chicago": "Chuck Stephens, “<em>Exploded View.</em>,” <em>Cinema Scope</em> no. 51 (Summer 2012): 80.", "mla": "Stephens, Chuck. “<em>Exploded View.</em>” <em>Cinema Scope</em>, no. 51, Summer 2012, p. 80.", "apa": "Stephens, C. (2012, Summer). Exploded View.. <em>Cinema Scope</em>(51), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

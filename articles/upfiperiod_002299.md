@@ -29,7 +29,7 @@ issue_total: 26
 nearby: [{"id": "upfiperiod_002296", "title": "<em>Ida.</em>", "pages": "pp. 44-45 (2 p)", "here": false}, {"id": "upfiperiod_002297", "title": "<em>La Jalousie.</em>", "pages": "pp. 46-47 (2 p)", "here": false}, {"id": "upfiperiod_002298", "title": "<em>Mouton.</em>", "pages": "pp. 48-49 (2 p)", "here": false}, {"id": "upfiperiod_002299", "title": "<em>Redemption.</em>", "pages": "pp. 50-51 (2 p)", "here": true}, {"id": "upfiperiod_002300", "title": "<em>Rhymes for Young Ghouls.</em>", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_002301", "title": "<em>We are the Best!</em>", "pages": "pp. 54-55 (2 p)", "here": false}, {"id": "upfiperiod_002302", "title": "<em>The Wind Rises</em>.", "pages": "pp. 56-57 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_002298", "title": "<em>Mouton.</em>"}
 next: {"id": "upfiperiod_002300", "title": "<em>Rhymes for Young Ghouls.</em>"}
-citations: {"chicago": "Mark Nelson, “<em>Redemption.</em>,” <em>Cinema Scope</em> no. 57 (Winter 2014): 50–51.", "mla": "Nelson, Mark. “<em>Redemption.</em>.” <em>Cinema Scope</em>, no. 57, Winter 2014, pp. 50–51.", "apa": "Nelson, M. (2014, Winter). Redemption.. <em>Cinema Scope</em>(57), 50–51."}
+citations: {"chicago": "Mark Nelson, “<em>Redemption.</em>,” <em>Cinema Scope</em> no. 57 (Winter 2014): 50–51.", "mla": "Nelson, Mark. “<em>Redemption.</em>” <em>Cinema Scope</em>, no. 57, Winter 2014, pp. 50–51.", "apa": "Nelson, M. (2014, Winter). Redemption.. <em>Cinema Scope</em>(57), 50–51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

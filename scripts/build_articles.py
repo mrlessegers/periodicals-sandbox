@@ -62,6 +62,11 @@ def join_names(names, last_sep=" and "):
     return ", ".join(names[:-1]) + last_sep + names[-1]
 
 
+def stop(text):
+    """End text with a full stop, unless it already ends in one or in a ? or ! (also inside </em>)."""
+    return text if re.sub(r"</?em>", "", text).endswith((".", "?", "!")) else text + "."
+
+
 def citations(a, issue, mag):
     """Chicago (notes), MLA and APA strings. Titles keep their <em> for film titles inside them."""
     title = (a.get("title") or "").strip().rstrip(".")
@@ -86,10 +91,10 @@ def citations(a, issue, mag):
     if ppl:
         first = f"{ppl[0]['last']}, {ppl[0]['first']}".strip(", ")
         who = first if len(ppl) == 1 else (f"{first}, and {ppl[1]['first_last']}" if len(ppl) == 2 else f"{first}, et al")
-        m = f"{who}. "
+        m = f"{stop(who)} "
     else:
         m = ""
-    m += f"“{title}.” <em>{mag}</em>"
+    m += f"“{stop(title)}” <em>{mag}</em>"
     bits = [f"vol. {vol}" if vol else "", f"no. {no}" if no else "", when, (f"pp. {pr}" if "–" in pr else f"p. {pr}") if pr else ""]
     m += ", " + ", ".join(b for b in bits if b) + "." if any(bits) else "."
 

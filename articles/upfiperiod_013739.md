@@ -29,7 +29,7 @@ issue_total: 23
 nearby: [{"id": "upfiperiod_013736", "title": "Host of Mars", "pages": "pp. 30-33 (4 p)", "here": false}, {"id": "upfiperiod_013737", "title": "Back to the Park", "pages": "pp. 34-37, 82 (5 p)", "here": false}, {"id": "upfiperiod_013738", "title": "Horror all'Italiana", "pages": "pp. 39-45 (7 p)", "here": false}, {"id": "upfiperiod_013739", "title": "Sleepless Nights", "pages": "pp. 46-49 (4 p)", "here": true}, {"id": "upfiperiod_013740", "title": "Knights of the Quest: Slicing Through History", "pages": "pp. 50-53 (4 p)", "here": false}, {"id": "upfiperiod_013741", "title": "Being John Morghen", "pages": "pp. 54-57 (4 p)", "here": false}, {"id": "upfiperiod_013742", "title": "Muscles and Monsters", "pages": "pp. 58-62 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_013738", "title": "Horror all'Italiana"}
 next: {"id": "upfiperiod_013740", "title": "Knights of the Quest: Slicing Through History"}
-citations: {"chicago": "Roberto E. D'Onofrio, “Sleepless Nights,” <em>Fangoria</em> no. 206 (Sept 2001): 46–49.", "mla": "D'Onofrio, Roberto E.. “Sleepless Nights.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 46–49.", "apa": "D'Onofrio, R. E. (2001, Sept). Sleepless Nights. <em>Fangoria</em>(206), 46–49."}
+citations: {"chicago": "Roberto E. D'Onofrio, “Sleepless Nights,” <em>Fangoria</em> no. 206 (Sept 2001): 46–49.", "mla": "D'Onofrio, Roberto E. “Sleepless Nights.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 46–49.", "apa": "D'Onofrio, R. E. (2001, Sept). Sleepless Nights. <em>Fangoria</em>(206), 46–49."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

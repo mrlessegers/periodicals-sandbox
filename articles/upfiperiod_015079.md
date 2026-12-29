@@ -29,7 +29,7 @@ issue_total: 14
 nearby: [{"id": "upfiperiod_015079", "title": "Cinema sourcebook. \"They're here...\" invasion of the body snatcher.", "pages": "p. 12 (1 p)", "here": true}, {"id": "upfiperiod_015080", "title": "Cinema sourcebook. All of us are dying.", "pages": "p. 14 (1 p)", "here": false}, {"id": "upfiperiod_015081", "title": "Videoscan. Kingdom of shadows.", "pages": "p. 20 (1 p)", "here": false}, {"id": "upfiperiod_015082", "title": "Videoscan. The mummy's curse.", "pages": "pp. 20-22 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_015080", "title": "Cinema sourcebook. All of us are dying."}
-citations: {"chicago": "James J.J. Wilson, “Cinema sourcebook. \"They're here...\" invasion of the body snatcher,” <em>Filmfax</em> no. 77 (Feb-Mar 2000): 12.", "mla": "Wilson, James J.J.. “Cinema sourcebook. \"They're here...\" invasion of the body snatcher.” <em>Filmfax</em>, no. 77, Feb-Mar 2000, p. 12.", "apa": "Wilson, J. J. (2000, Feb-Mar). Cinema sourcebook. \"They're here...\" invasion of the body snatcher. <em>Filmfax</em>(77), 12."}
+citations: {"chicago": "James J.J. Wilson, “Cinema sourcebook. \"They're here...\" invasion of the body snatcher,” <em>Filmfax</em> no. 77 (Feb-Mar 2000): 12.", "mla": "Wilson, James J.J. “Cinema sourcebook. \"They're here...\" invasion of the body snatcher.” <em>Filmfax</em>, no. 77, Feb-Mar 2000, p. 12.", "apa": "Wilson, J. J. (2000, Feb-Mar). Cinema sourcebook. \"They're here...\" invasion of the body snatcher. <em>Filmfax</em>(77), 12."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

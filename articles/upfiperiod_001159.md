@@ -29,7 +29,7 @@ issue_total: 38
 nearby: [{"id": "upfiperiod_001156", "title": "Soundtrax. Music to Crash to.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001157", "title": "Reissues, Revivals, and Restorations: \"The Lost World\"", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_001159", "title": "<em>Hideous!</em>.", "pages": "p. 61 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_001158", "title": "<em>The Creeps</em>."}
 next: null
-citations: {"chicago": "Dennis K. Fisher, “<em>Hideous!</em>,” <em>Cinefantastique</em> 30, no. 1 (May 1998): 61.", "mla": "Fisher, Dennis K.. “<em>Hideous!</em>.” <em>Cinefantastique</em>, vol. 30, no. 1, May 1998, p. 61.", "apa": "Fisher, D. K. (1998, May). Hideous!. <em>Cinefantastique</em>, <em>30</em>(1), 61."}
+citations: {"chicago": "Dennis K. Fisher, “<em>Hideous!</em>,” <em>Cinefantastique</em> 30, no. 1 (May 1998): 61.", "mla": "Fisher, Dennis K. “<em>Hideous!</em>” <em>Cinefantastique</em>, vol. 30, no. 1, May 1998, p. 61.", "apa": "Fisher, D. K. (1998, May). Hideous!. <em>Cinefantastique</em>, <em>30</em>(1), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

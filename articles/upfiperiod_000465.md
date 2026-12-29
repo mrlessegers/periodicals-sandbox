@@ -29,7 +29,7 @@ issue_total: 33
 nearby: [{"id": "upfiperiod_000465", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000466", "title": "Ren & Stimpy Massacre.", "pages": "pp. 4-5, 60 (3 p)", "here": false}, {"id": "upfiperiod_000467", "title": "<em>Teenage Mutant Ninja Turtles III</em>.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000468", "title": "Henson's Christmas Carol: Those Little Dickens, The Muppets. ", "pages": "pp. 8-9, 11 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000466", "title": "Ren & Stimpy Massacre."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 23, no. 5 (Feb 1993): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 23, no. 5, Feb 1993, p. 3.", "apa": "Clarke, F. S. (1993, Feb). Editorial. <em>Cinefantastique</em>, <em>23</em>(5), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 23, no. 5 (Feb 1993): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 23, no. 5, Feb 1993, p. 3.", "apa": "Clarke, F. S. (1993, Feb). Editorial. <em>Cinefantastique</em>, <em>23</em>(5), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 35
 nearby: [{"id": "upfiperiod_000775", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000776", "title": "Star Trek Generations.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000777", "title": "Timecop.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000778", "title": "In the Mouth of Madness.", "pages": "pp. 8-10 (3 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000776", "title": "Star Trek Generations."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 3.", "apa": "Clarke, F. S. (1994, Oct). Editorial. <em>Cinefantastique</em>, <em>25</em>(5), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 3.", "apa": "Clarke, F. S. (1994, Oct). Editorial. <em>Cinefantastique</em>, <em>25</em>(5), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 47
 nearby: [{"id": "upfiperiod_000734", "title": "Needful Things.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_000735", "title": "Preying Mantis.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_000736", "title": "Time Runner.", "pages": "p. 124 (1 p)", "here": false}, {"id": "upfiperiod_000737", "title": "The X Files.", "pages": "p. 124 (1 p)", "here": true}, {"id": "upfiperiod_000738", "title": "Warlock: The Armageddon.", "pages": "p. 124 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000736", "title": "Time Runner."}
 next: {"id": "upfiperiod_000738", "title": "Warlock: The Armageddon."}
-citations: {"chicago": "Judith P. Harris, “The X Files,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 124.", "mla": "Harris, Judith P.. “The X Files.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, p. 124.", "apa": "Harris, J. P. (1994, Feb). The X Files. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 124."}
+citations: {"chicago": "Judith P. Harris, “The X Files,” <em>Cinefantastique</em> 24;25, no. 6 & 1 (Feb 1994): 124.", "mla": "Harris, Judith P. “The X Files.” <em>Cinefantastique</em>, vol. 24;25, no. 6 & 1, Feb 1994, p. 124.", "apa": "Harris, J. P. (1994, Feb). The X Files. <em>Cinefantastique</em>, <em>24;25</em>(6 & 1), 124."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

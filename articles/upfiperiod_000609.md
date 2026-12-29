@@ -29,7 +29,7 @@ issue_total: 52
 nearby: [{"id": "upfiperiod_000609", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000610", "title": "Stallone - <em>Demolition Man</em>.", "pages": "pp. 4-6 (3 p)", "here": false}, {"id": "upfiperiod_000611", "title": "Made for a Fantastic $4 Million! - <em>Fantastic Four</em>.", "pages": "pp. 8-9, 11 (2 p)", "here": false}, {"id": "upfiperiod_000612", "title": "4 - Optic Nerve Makeups.", "pages": "p. 10 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000610", "title": "Stallone - <em>Demolition Man</em>."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 3.", "apa": "Clarke, F. S. (1993, Oct). Editorial. <em>Cinefantastique</em>, <em>24</em>(3&4), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 24, no. 3&4 (Oct 1993): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 24, no. 3&4, Oct 1993, p. 3.", "apa": "Clarke, F. S. (1993, Oct). Editorial. <em>Cinefantastique</em>, <em>24</em>(3&4), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

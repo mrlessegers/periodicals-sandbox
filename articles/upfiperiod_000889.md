@@ -29,7 +29,7 @@ issue_total: 46
 nearby: [{"id": "upfiperiod_000889", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000890", "title": "Release Schedule.", "pages": "p. 4 (1 p)", "here": false}, {"id": "upfiperiod_000891", "title": "Hollywood Gothic. Use the Force, Lucas.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_000892", "title": "Hollywood Gothic. Kevin McCarthy interacts with Sci-Fi CD-Rom.", "pages": "p. 5 (1 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000890", "title": "Release Schedule."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 27, no. 6 (Feb 1996): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 27, no. 6, Feb 1996, p. 3.", "apa": "Clarke, F. S. (1996, Feb). Editorial. <em>Cinefantastique</em>, <em>27</em>(6), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 27, no. 6 (Feb 1996): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 27, no. 6, Feb 1996, p. 3.", "apa": "Clarke, F. S. (1996, Feb). Editorial. <em>Cinefantastique</em>, <em>27</em>(6), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 61
 nearby: [{"id": "upfiperiod_002857", "title": "Short Takes. Burden.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002858", "title": "Short Takes. Ludlow.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002859", "title": "Short Takes. The Reagan Show.", "pages": "p. 80 (1 p)", "here": false}, {"id": "upfiperiod_002860", "title": "Short Takes. Rumble.", "pages": "p. 80 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_002859", "title": "Short Takes. The Reagan Show."}
 next: null
-citations: {"chicago": "Gary M. Kramer, “Short Takes. Rumble,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 80.", "mla": "Kramer, Gary M.. “Short Takes. Rumble.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 80.", "apa": "Kramer, G. M. (2017, Fall). Short Takes. Rumble. <em>Cineaste</em>, <em>42</em>(4), 80."}
+citations: {"chicago": "Gary M. Kramer, “Short Takes. Rumble,” <em>Cineaste</em> 42, no. 4 (Fall 2017): 80.", "mla": "Kramer, Gary M. “Short Takes. Rumble.” <em>Cineaste</em>, vol. 42, no. 4, Fall 2017, p. 80.", "apa": "Kramer, G. M. (2017, Fall). Short Takes. Rumble. <em>Cineaste</em>, <em>42</em>(4), 80."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

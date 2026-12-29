@@ -29,7 +29,7 @@ issue_total: 40
 nearby: [{"id": "upfiperiod_000811", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": true}, {"id": "upfiperiod_000812", "title": "Coming Attractions.", "pages": "pp. 4-5 (2 p)", "here": false}, {"id": "upfiperiod_000813", "title": "<em>Outer Limits</em>.", "pages": "pp. 6-7, 62 (3 p)", "here": false}, {"id": "upfiperiod_000814", "title": "Myths of the West: <em>Tall Tale</em>.", "pages": "pp. 8-9 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000812", "title": "Coming Attractions."}
-citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 26, no. 3 (Apr 1995): 3.", "mla": "Clarke, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 26, no. 3, Apr 1995, p. 3.", "apa": "Clarke, F. S. (1995, Apr). Editorial. <em>Cinefantastique</em>, <em>26</em>(3), 3."}
+citations: {"chicago": "Frederick S. Clarke, “Editorial,” <em>Cinefantastique</em> 26, no. 3 (Apr 1995): 3.", "mla": "Clarke, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 26, no. 3, Apr 1995, p. 3.", "apa": "Clarke, F. S. (1995, Apr). Editorial. <em>Cinefantastique</em>, <em>26</em>(3), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

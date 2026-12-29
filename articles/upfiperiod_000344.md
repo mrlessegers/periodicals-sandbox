@@ -29,7 +29,7 @@ issue_total: 49
 nearby: [{"id": "upfiperiod_000343", "title": "Editorial.", "pages": "p. 3 (1 p)", "here": false}, {"id": "upfiperiod_000344", "title": "<em>Teenage Mutant Ninja Turtles II</em>.", "pages": "pp. 4-5, 60 (3 p)", "here": true}, {"id": "upfiperiod_000345", "title": "<em>Valkenavnia</em>.", "pages": "pp. 6-7 (2 p)", "here": false}, {"id": "upfiperiod_000346", "title": "<em>Highlander 2: The Quickening</em>.", "pages": "pp. 8-9 (2 p)", "here": false}, {"id": "upfiperiod_000347", "title": "<em>Highlander 2: The Quickening</em> - Sean Connery's Superstar Clout.", "pages": "p. 10 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000343", "title": "Editorial."}
 next: {"id": "upfiperiod_000345", "title": "<em>Valkenavnia</em>."}
-citations: {"chicago": "Gary L. Wood, “<em>Teenage Mutant Ninja Turtles II</em>,” <em>Cinefantastique</em> 21, no. 5 (Apr 1991): 4–5, 60.", "mla": "Wood, Gary L.. “<em>Teenage Mutant Ninja Turtles II</em>.” <em>Cinefantastique</em>, vol. 21, no. 5, Apr 1991, pp. 4–5, 60.", "apa": "Wood, G. L. (1991, Apr). Teenage Mutant Ninja Turtles II. <em>Cinefantastique</em>, <em>21</em>(5), 4–5, 60."}
+citations: {"chicago": "Gary L. Wood, “<em>Teenage Mutant Ninja Turtles II</em>,” <em>Cinefantastique</em> 21, no. 5 (Apr 1991): 4–5, 60.", "mla": "Wood, Gary L. “<em>Teenage Mutant Ninja Turtles II</em>.” <em>Cinefantastique</em>, vol. 21, no. 5, Apr 1991, pp. 4–5, 60.", "apa": "Wood, G. L. (1991, Apr). Teenage Mutant Ninja Turtles II. <em>Cinefantastique</em>, <em>21</em>(5), 4–5, 60."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

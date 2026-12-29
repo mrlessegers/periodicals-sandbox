@@ -29,7 +29,7 @@ issue_total: 35
 nearby: [{"id": "upfiperiod_000796", "title": "Delamorte Delamore.", "pages": "pp. 52-53 (2 p)", "here": false}, {"id": "upfiperiod_000797", "title": "Fumetti Inspiration.", "pages": "pp. 51-55 (2 p)", "here": false}, {"id": "upfiperiod_000798", "title": "Night Swarm.", "pages": "pp. 56-58 (3 p)", "here": false}, {"id": "upfiperiod_000799", "title": "Birds 2: Land's End.", "pages": "p. 59 (1 p)", "here": true}, {"id": "upfiperiod_000800", "title": "Body Melt.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000801", "title": "Brainscan.", "pages": "p. 59 (1 p)", "here": false}, {"id": "upfiperiod_000802", "title": "Children of the Night.", "pages": "p. 59 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000798", "title": "Night Swarm."}
 next: {"id": "upfiperiod_000800", "title": "Body Melt."}
-citations: {"chicago": "James M. Fuller, “Birds 2: Land's End,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 59.", "mla": "Fuller, James M.. “Birds 2: Land's End.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 59.", "apa": "Fuller, J. M. (1994, Oct). Birds 2: Land's End. <em>Cinefantastique</em>, <em>25</em>(5), 59."}
+citations: {"chicago": "James M. Fuller, “Birds 2: Land's End,” <em>Cinefantastique</em> 25, no. 5 (Oct 1994): 59.", "mla": "Fuller, James M. “Birds 2: Land's End.” <em>Cinefantastique</em>, vol. 25, no. 5, Oct 1994, p. 59.", "apa": "Fuller, J. M. (1994, Oct). Birds 2: Land's End. <em>Cinefantastique</em>, <em>25</em>(5), 59."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

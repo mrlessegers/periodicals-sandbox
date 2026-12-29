@@ -29,7 +29,7 @@ issue_total: 23
 nearby: [{"id": "upfiperiod_013739", "title": "Sleepless Nights", "pages": "pp. 46-49 (4 p)", "here": false}, {"id": "upfiperiod_013740", "title": "Knights of the Quest: Slicing Through History", "pages": "pp. 50-53 (4 p)", "here": false}, {"id": "upfiperiod_013741", "title": "Being John Morghen", "pages": "pp. 54-57 (4 p)", "here": false}, {"id": "upfiperiod_013742", "title": "Muscles and Monsters", "pages": "pp. 58-62 (5 p)", "here": true}, {"id": "upfiperiod_013743", "title": "Dead Creatures: Parkinson's Disease", "pages": "pp. 64-67 (4 p)", "here": false}, {"id": "upfiperiod_013744", "title": "DVD Dungeon", "pages": "pp. 68-69 (2 p)", "here": false}, {"id": "upfiperiod_013745", "title": "Carnivals of Cruelty", "pages": "pp. 70-73, 82 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_013741", "title": "Being John Morghen"}
 next: {"id": "upfiperiod_013743", "title": "Dead Creatures: Parkinson's Disease"}
-citations: {"chicago": "M.J. Simpson, “Muscles and Monsters,” <em>Fangoria</em> no. 206 (Sept 2001): 58–62.", "mla": "Simpson, M.J.. “Muscles and Monsters.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 58–62.", "apa": "Simpson, M. (2001, Sept). Muscles and Monsters. <em>Fangoria</em>(206), 58–62."}
+citations: {"chicago": "M.J. Simpson, “Muscles and Monsters,” <em>Fangoria</em> no. 206 (Sept 2001): 58–62.", "mla": "Simpson, M.J. “Muscles and Monsters.” <em>Fangoria</em>, no. 206, Sept 2001, pp. 58–62.", "apa": "Simpson, M. (2001, Sept). Muscles and Monsters. <em>Fangoria</em>(206), 58–62."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

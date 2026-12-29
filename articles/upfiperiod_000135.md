@@ -29,7 +29,7 @@ issue_total: 67
 nearby: [{"id": "upfiperiod_000132", "title": "<em>Date with an Angel.</em>", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_000133", "title": "<em>Duck Tales.</em>", "pages": "pp. 116-117 (2 p)", "here": false}, {"id": "upfiperiod_000134", "title": "<em>Flowers in the Attic.</em>", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_000135", "title": "<em>Hellow Again.</em>", "pages": "p. 117 (1 p)", "here": true}, {"id": "upfiperiod_000136", "title": "<em>Hello Mary Lou: Prom Night 2</em>", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_000137", "title": "<em>Hyperspace.</em>", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_000138", "title": "<em>The Jar.</em>", "pages": "p. 117 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000134", "title": "<em>Flowers in the Attic.</em>"}
 next: {"id": "upfiperiod_000136", "title": "<em>Hello Mary Lou: Prom Night 2</em>"}
-citations: {"chicago": "AM, “<em>Hellow Again.</em>,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 117.", "mla": "AM. “<em>Hellow Again.</em>.” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 117.", "apa": "AM (1988, Mar). Hellow Again.. <em>Cinefantastique</em>, <em>18</em>(3), 117."}
+citations: {"chicago": "AM, “<em>Hellow Again.</em>,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 117.", "mla": "AM. “<em>Hellow Again.</em>” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 117.", "apa": "AM (1988, Mar). Hellow Again.. <em>Cinefantastique</em>, <em>18</em>(3), 117."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

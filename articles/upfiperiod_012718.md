@@ -29,7 +29,7 @@ issue_total: 31
 nearby: [{"id": "upfiperiod_012715", "title": "Nine Come", "pages": "", "here": false}, {"id": "upfiperiod_012716", "title": "Godlike by Richard Hell", "pages": "", "here": false}, {"id": "upfiperiod_012717", "title": "Felix Gonzalez-Torres and Roni Horn", "pages": "", "here": false}, {"id": "upfiperiod_012718", "title": "Daniel Clowes's Ice Haven", "pages": "", "here": true}, {"id": "upfiperiod_012719", "title": "John Convertino's Ragland", "pages": "", "here": false}, {"id": "upfiperiod_012720", "title": "Apichatpong Weerasethakul's Tropical Malady", "pages": "", "here": false}, {"id": "upfiperiod_012721", "title": "Harry Mathews's My Life in CIA: A Chronicle of 1973", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012717", "title": "Felix Gonzalez-Torres and Roni Horn"}
 next: {"id": "upfiperiod_012719", "title": "John Convertino's Ragland"}
-citations: {"chicago": "Paul W. Morris, “Daniel Clowes's Ice Haven,” <em>Bomb</em> no. 92 (Summer 2005).", "mla": "Morris, Paul W.. “Daniel Clowes's Ice Haven.” <em>Bomb</em>, no. 92, Summer 2005.", "apa": "Morris, P. W. (2005, Summer). Daniel Clowes's Ice Haven. <em>Bomb</em>(92)."}
+citations: {"chicago": "Paul W. Morris, “Daniel Clowes's Ice Haven,” <em>Bomb</em> no. 92 (Summer 2005).", "mla": "Morris, Paul W. “Daniel Clowes's Ice Haven.” <em>Bomb</em>, no. 92, Summer 2005.", "apa": "Morris, P. W. (2005, Summer). Daniel Clowes's Ice Haven. <em>Bomb</em>(92)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

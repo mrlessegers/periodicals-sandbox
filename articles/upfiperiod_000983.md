@@ -29,7 +29,7 @@ issue_total: 49
 nearby: [{"id": "upfiperiod_000980", "title": "<em>Tales from the Crypt: Bordello of Blood</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000981", "title": "Bibliofantastique: <em>Future Noir</em>.", "pages": "p. 57, 61 (2 p)", "here": false}, {"id": "upfiperiod_000982", "title": "<em>Breaking the Waves</em>.", "pages": "p. 58 (1 p)", "here": false}, {"id": "upfiperiod_000983", "title": "Arthouse: The Visitors & Magic Hunter.", "pages": "p. 58 (1 p)", "here": true}, {"id": "upfiperiod_000984", "title": "<em>Dead Man</em>.", "pages": "pp. 59-60 (2 p)", "here": false}]
 prev: {"id": "upfiperiod_000982", "title": "<em>Breaking the Waves</em>."}
 next: {"id": "upfiperiod_000984", "title": "<em>Dead Man</em>."}
-citations: {"chicago": "David J. Skal, “Arthouse: The Visitors & Magic Hunter,” <em>Cinefantastique</em> 28, no. 6 (Dec 1996): 58.", "mla": "Skal, David J.. “Arthouse: The Visitors & Magic Hunter.” <em>Cinefantastique</em>, vol. 28, no. 6, Dec 1996, p. 58.", "apa": "Skal, D. J. (1996, Dec). Arthouse: The Visitors & Magic Hunter. <em>Cinefantastique</em>, <em>28</em>(6), 58."}
+citations: {"chicago": "David J. Skal, “Arthouse: The Visitors & Magic Hunter,” <em>Cinefantastique</em> 28, no. 6 (Dec 1996): 58.", "mla": "Skal, David J. “Arthouse: The Visitors & Magic Hunter.” <em>Cinefantastique</em>, vol. 28, no. 6, Dec 1996, p. 58.", "apa": "Skal, D. J. (1996, Dec). Arthouse: The Visitors & Magic Hunter. <em>Cinefantastique</em>, <em>28</em>(6), 58."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

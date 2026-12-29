@@ -29,7 +29,7 @@ issue_total: 31
 nearby: [{"id": "upfiperiod_012533", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012534", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012535", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012536", "title": "Two Poems", "pages": "", "here": true}, {"id": "upfiperiod_012537", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012538", "title": "Two Poems", "pages": "", "here": false}, {"id": "upfiperiod_012539", "title": "Two Poems", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012535", "title": "Two Poems"}
 next: {"id": "upfiperiod_012537", "title": "Two Poems"}
-citations: {"chicago": "Alfred A. Yuson, “Two Poems,” <em>Bomb</em> no. 45 (Fall 1993).", "mla": "Yuson, Alfred A.. “Two Poems.” <em>Bomb</em>, no. 45, Fall 1993.", "apa": "Yuson, A. A. (1993, Fall). Two Poems. <em>Bomb</em>(45)."}
+citations: {"chicago": "Alfred A. Yuson, “Two Poems,” <em>Bomb</em> no. 45 (Fall 1993).", "mla": "Yuson, Alfred A. “Two Poems.” <em>Bomb</em>, no. 45, Fall 1993.", "apa": "Yuson, A. A. (1993, Fall). Two Poems. <em>Bomb</em>(45)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

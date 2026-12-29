@@ -29,7 +29,7 @@ issue_total: 67
 nearby: [{"id": "upfiperiod_000083", "title": "Editorial.", "pages": "p. 2 (1 p)", "here": true}, {"id": "upfiperiod_000084", "title": "<em>Star Trek: The Next Generation.</em>", "pages": "pp. 4-5, 119 (3 p)", "here": false}, {"id": "upfiperiod_000085", "title": "<em>...meanwhile the old generation goes to audio...</em>", "pages": "p. 5, 120 (2 p)", "here": false}, {"id": "upfiperiod_000086", "title": "<em>Return of the Living Dead Part II.</em>", "pages": "pp. 6-7 (2 p)", "here": false}]
 prev: null
 next: {"id": "upfiperiod_000084", "title": "<em>Star Trek: The Next Generation.</em>"}
-citations: {"chicago": "Frederick S. Clark, “Editorial,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 2.", "mla": "Clark, Frederick S.. “Editorial.” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 2.", "apa": "Clark, F. S. (1988, Mar). Editorial. <em>Cinefantastique</em>, <em>18</em>(3), 2."}
+citations: {"chicago": "Frederick S. Clark, “Editorial,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 2.", "mla": "Clark, Frederick S. “Editorial.” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 2.", "apa": "Clark, F. S. (1988, Mar). Editorial. <em>Cinefantastique</em>, <em>18</em>(3), 2."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

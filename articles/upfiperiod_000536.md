@@ -29,7 +29,7 @@ issue_total: 38
 nearby: [{"id": "upfiperiod_000533", "title": "<em>Midnight's Child</em>.", "pages": "p. 60 (1 p)", "here": false}, {"id": "upfiperiod_000534", "title": "<em>Pale Blood</em>.", "pages": "pp. 60-61 (1 p)", "here": false}, {"id": "upfiperiod_000535", "title": "<em>Project: Shadowchaser</em>.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_000536", "title": "<em>The Refrigerator</em>.", "pages": "p. 61 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_000535", "title": "<em>Project: Shadowchaser</em>."}
 next: null
-citations: {"chicago": "Judith P. Harris, “<em>The Refrigerator</em>,” <em>Cinefantastique</em> 23, no. 6 (Apr 1993): 61.", "mla": "Harris, Judith P.. “<em>The Refrigerator</em>.” <em>Cinefantastique</em>, vol. 23, no. 6, Apr 1993, p. 61.", "apa": "Harris, J. P. (1993, Apr). The Refrigerator. <em>Cinefantastique</em>, <em>23</em>(6), 61."}
+citations: {"chicago": "Judith P. Harris, “<em>The Refrigerator</em>,” <em>Cinefantastique</em> 23, no. 6 (Apr 1993): 61.", "mla": "Harris, Judith P. “<em>The Refrigerator</em>.” <em>Cinefantastique</em>, vol. 23, no. 6, Apr 1993, p. 61.", "apa": "Harris, J. P. (1993, Apr). The Refrigerator. <em>Cinefantastique</em>, <em>23</em>(6), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

@@ -29,7 +29,7 @@ issue_total: 60
 nearby: [{"id": "upfiperiod_000064", "title": "<em>From Beyond.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000065", "title": "<em>Ghost Warrior.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000066", "title": "<em>Golden Child.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000067", "title": "<em>The Invisible Dead.</em>", "pages": "p. 51 (1 p)", "here": true}, {"id": "upfiperiod_000068", "title": "<em>King Kong Lives.</em>", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000069", "title": "<em>Little Shop of Horrors.</em>", "pages": "p. 51 (1 p)", "here": false}, {"id": "upfiperiod_000070", "title": "<em>The Murders in the Rue Morgue.</em>", "pages": "p. 51 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000066", "title": "<em>Golden Child.</em>"}
 next: {"id": "upfiperiod_000068", "title": "<em>King Kong Lives.</em>"}
-citations: {"chicago": "DS, “<em>The Invisible Dead.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 51.", "mla": "DS. “<em>The Invisible Dead.</em>.” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 51.", "apa": "DS (1987, Mar). The Invisible Dead.. <em>Cinefantastique</em>, <em>17</em>(2), 51."}
+citations: {"chicago": "DS, “<em>The Invisible Dead.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 51.", "mla": "DS. “<em>The Invisible Dead.</em>” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 51.", "apa": "DS (1987, Mar). The Invisible Dead.. <em>Cinefantastique</em>, <em>17</em>(2), 51."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

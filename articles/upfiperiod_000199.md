@@ -29,7 +29,7 @@ issue_total: 69
 nearby: [{"id": "upfiperiod_000196", "title": "<em>Badlands 2005</em>.", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_000197", "title": "<em>Bambi</em>.", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_000198", "title": "<em>Big</em>.", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_000199", "title": "<em>Big Top Pee-Wee</em>.", "pages": "p. 116 (1 p)", "here": true}, {"id": "upfiperiod_000200", "title": "<em>Da</em>.", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_000201", "title": "<em>The Dead Pool</em>.", "pages": "p. 116 (1 p)", "here": false}, {"id": "upfiperiod_000202", "title": "<em>Deep Space</em>.", "pages": "p. 116 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000198", "title": "<em>Big</em>."}
 next: {"id": "upfiperiod_000200", "title": "<em>Da</em>."}
-citations: {"chicago": "Taylor L. White, “<em>Big Top Pee-Wee</em>,” <em>Cinefantastique</em> 19, no. 1 & 2 (Jan 1989): 116.", "mla": "White, Taylor L.. “<em>Big Top Pee-Wee</em>.” <em>Cinefantastique</em>, vol. 19, no. 1 & 2, Jan 1989, p. 116.", "apa": "White, T. L. (1989, Jan). Big Top Pee-Wee. <em>Cinefantastique</em>, <em>19</em>(1 & 2), 116."}
+citations: {"chicago": "Taylor L. White, “<em>Big Top Pee-Wee</em>,” <em>Cinefantastique</em> 19, no. 1 & 2 (Jan 1989): 116.", "mla": "White, Taylor L. “<em>Big Top Pee-Wee</em>.” <em>Cinefantastique</em>, vol. 19, no. 1 & 2, Jan 1989, p. 116.", "apa": "White, T. L. (1989, Jan). Big Top Pee-Wee. <em>Cinefantastique</em>, <em>19</em>(1 & 2), 116."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

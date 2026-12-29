@@ -29,7 +29,7 @@ issue_total: 31
 nearby: [{"id": "upfiperiod_012702", "title": "Beth Campbell", "pages": "", "here": false}, {"id": "upfiperiod_012703", "title": "Paul Ramirez Jonas", "pages": "", "here": false}, {"id": "upfiperiod_012704", "title": "John Newman", "pages": "", "here": false}, {"id": "upfiperiod_012705", "title": "Sue de Beer", "pages": "", "here": true}, {"id": "upfiperiod_012706", "title": "Slamgram", "pages": "", "here": false}, {"id": "upfiperiod_012707", "title": "The Proposal", "pages": "", "here": false}, {"id": "upfiperiod_012708", "title": "Two Stories", "pages": "", "here": false}]
 prev: {"id": "upfiperiod_012704", "title": "John Newman"}
 next: {"id": "upfiperiod_012706", "title": "Slamgram"}
-citations: {"chicago": "Nancy A. Barton, “Sue de Beer,” <em>Bomb</em> no. 92 (Summer 2005).", "mla": "Barton, Nancy A.. “Sue de Beer.” <em>Bomb</em>, no. 92, Summer 2005.", "apa": "Barton, N. A. (2005, Summer). Sue de Beer. <em>Bomb</em>(92)."}
+citations: {"chicago": "Nancy A. Barton, “Sue de Beer,” <em>Bomb</em> no. 92 (Summer 2005).", "mla": "Barton, Nancy A. “Sue de Beer.” <em>Bomb</em>, no. 92, Summer 2005.", "apa": "Barton, N. A. (2005, Summer). Sue de Beer. <em>Bomb</em>(92)."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

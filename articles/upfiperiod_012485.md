@@ -29,7 +29,7 @@ issue_total: 15
 nearby: [{"id": "upfiperiod_012485", "title": "Explorations", "pages": "p. 8", "here": true}, {"id": "upfiperiod_012486", "title": "Newsreel", "pages": "p. 10", "here": false}, {"id": "upfiperiod_012487", "title": "Mondo Video", "pages": "p. 17", "here": false}, {"id": "upfiperiod_012488", "title": "Scanlines", "pages": "p. 19", "here": false}]
 prev: null
 next: {"id": "upfiperiod_012486", "title": "Newsreel"}
-citations: {"chicago": "J. Hoberman, “Explorations,” <em>American Film: Magazine of the Film and Television Arts</em> 7, no. 8 (June 1982): 8.", "mla": "Hoberman, J.. “Explorations.” <em>American Film: Magazine of the Film and Television Arts</em>, vol. 7, no. 8, June 1982, p. 8.", "apa": "Hoberman, J. (1982, June). Explorations. <em>American Film: Magazine of the Film and Television Arts</em>, <em>7</em>(8), 8."}
+citations: {"chicago": "J. Hoberman, “Explorations,” <em>American Film: Magazine of the Film and Television Arts</em> 7, no. 8 (June 1982): 8.", "mla": "Hoberman, J. “Explorations.” <em>American Film: Magazine of the Film and Television Arts</em>, vol. 7, no. 8, June 1982, p. 8.", "apa": "Hoberman, J. (1982, June). Explorations. <em>American Film: Magazine of the Film and Television Arts</em>, <em>7</em>(8), 8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

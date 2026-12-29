@@ -29,7 +29,7 @@ issue_total: 24
 nearby: [{"id": "upfiperiod_002312", "title": "Editor's Note.", "pages": "p. 5 (1 p)", "here": false}, {"id": "upfiperiod_002313", "title": "What is <em>Boyhood</em>?", "pages": "pp. 6-8 (3 p)", "here": true}, {"id": "upfiperiod_002314", "title": "Hardbodies and Soul: The Professional Wrestler as Actor.", "pages": "pp. 9-13 (5 p)", "here": false}, {"id": "upfiperiod_002315", "title": "Game Theories: Corneliu Porumboiu and the New Romanian Wake. ", "pages": "pp. 14-16 (3 p)", "here": false}, {"id": "upfiperiod_002316", "title": "Paolo Sorrentino: A Medium Talent.", "pages": "pp. 17-21 (5 p)", "here": false}]
 prev: {"id": "upfiperiod_002312", "title": "Editor's Note."}
 next: {"id": "upfiperiod_002314", "title": "Hardbodies and Soul: The Professional Wrestler as Actor."}
-citations: {"chicago": "Gabe Klinger, “What is <em>Boyhood</em>?,” <em>Cinema Scope</em> no. 58 (Spring 2014): 6–8.", "mla": "Klinger, Gabe. “What is <em>Boyhood</em>?.” <em>Cinema Scope</em>, no. 58, Spring 2014, pp. 6–8.", "apa": "Klinger, G. (2014, Spring). What is Boyhood?. <em>Cinema Scope</em>(58), 6–8."}
+citations: {"chicago": "Gabe Klinger, “What is <em>Boyhood</em>?,” <em>Cinema Scope</em> no. 58 (Spring 2014): 6–8.", "mla": "Klinger, Gabe. “What is <em>Boyhood</em>?” <em>Cinema Scope</em>, no. 58, Spring 2014, pp. 6–8.", "apa": "Klinger, G. (2014, Spring). What is Boyhood?. <em>Cinema Scope</em>(58), 6–8."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

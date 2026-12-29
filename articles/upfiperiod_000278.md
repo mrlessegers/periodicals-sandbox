@@ -29,7 +29,7 @@ issue_total: 59
 nearby: [{"id": "upfiperiod_000275", "title": "<em>Steel Dawn</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000276", "title": "<em>To Die For</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000277", "title": "<em>UHF</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000278", "title": "<em>The Wizard of Speed and Time</em>.", "pages": "p. 56 (1 p)", "here": true}, {"id": "upfiperiod_000279", "title": "<em>Young Einstein.</em>.", "pages": "p. 56 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000277", "title": "<em>UHF</em>."}
 next: {"id": "upfiperiod_000279", "title": "<em>Young Einstein.</em>."}
-citations: {"chicago": "Dennis K. Fischer, “<em>The Wizard of Speed and Time</em>,” <em>Cinefantastique</em> 20, no. 3 (Jan 1990): 56.", "mla": "Fischer, Dennis K.. “<em>The Wizard of Speed and Time</em>.” <em>Cinefantastique</em>, vol. 20, no. 3, Jan 1990, p. 56.", "apa": "Fischer, D. K. (1990, Jan). The Wizard of Speed and Time. <em>Cinefantastique</em>, <em>20</em>(3), 56."}
+citations: {"chicago": "Dennis K. Fischer, “<em>The Wizard of Speed and Time</em>,” <em>Cinefantastique</em> 20, no. 3 (Jan 1990): 56.", "mla": "Fischer, Dennis K. “<em>The Wizard of Speed and Time</em>.” <em>Cinefantastique</em>, vol. 20, no. 3, Jan 1990, p. 56.", "apa": "Fischer, D. K. (1990, Jan). The Wizard of Speed and Time. <em>Cinefantastique</em>, <em>20</em>(3), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
