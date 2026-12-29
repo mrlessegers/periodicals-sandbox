@@ -5,6 +5,9 @@
  *   New magazine…  adds a row to Periodicals
  *   New issue…     adds a row to Issues, under a chosen magazine
  *   New article…   adds a row to Articles, under a chosen issue, with searchable heading pickers
+ *   New clipping… / Edit a clipping…  UPFI Newsclippings: adds or corrects a row in Clippings (one per newspaper clipping,
+ *                  kept in Vertical File folders; ID = folder + sheet, e.g. VF0675-07), with the same heading pickers
+ *   Set up clipping tabs  makes the Clippings, Vertical Files, Newspapers and Clipping types tabs if missing, with dropdowns
  *   Import FIAF authority lists  merges the FIAF subject and corporate-name lists into the authority tabs
  *   Import draft articles / Add ticked drafts  article lists found in Crossref, BOMB's site and Internet Archive scans, checked in a Draft articles tab
  *   Set up staff sign-in… / Staff accounts…  Google sign-in for the website's Catalogue page, with admin and indexer roles
@@ -30,7 +33,8 @@
 var TABS = {
   periodicals: 'Periodicals', issues: 'Issues', articles: 'Articles',
   countries: 'Countries', nature1: 'Nature 1', nature2: 'Nature 2',
-  persons: 'Persons', corporate: 'Corporate bodies', films: 'Films', tv: 'TV titles', subjects: 'Subjects'
+  persons: 'Persons', corporate: 'Corporate bodies', films: 'Films', tv: 'TV titles', subjects: 'Subjects',
+  clippings: 'Clippings', vfiles: 'Vertical Files', newspapers: 'Newspapers', cliptypes: 'Clipping types'
 };
 var AUTHORITY_TABS = ['persons', 'corporate', 'films', 'tv', 'subjects'];
 var FIAF_BASE = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/data/fiaf/';
@@ -56,6 +60,10 @@ function onOpen() {
     .addItem('Change an issue cover…', 'openCoverForm')
     .addItem('Edit a record…', 'openEditForm')
     .addSeparator()
+    .addItem('New clipping…', 'openClippingForm')
+    .addItem('Edit a clipping…', 'openClipEditForm')
+    .addItem('Set up clipping tabs (dropdowns)', 'setupClippings')
+    .addSeparator()
     .addItem('Import FIAF authority lists', 'importFiafAuthorities')
     .addSeparator()
     .addItem('Import draft articles (Crossref, web)', 'importDraftArticles')
@@ -79,6 +87,8 @@ function openArticleForm() { openForm_('article', 'New article record', 1100, 82
 function openBulkForm() { openForm_('bulk', 'Add batch articles', 1200, 820); }
 function openEditForm() { openForm_('edit', 'Edit a record', 1100, 820); }
 function openCoverForm() { openForm_('cover', 'Issue cover', 820, 720); }
+function openClippingForm() { openForm_('clipping', 'New clipping record', 1100, 820); }
+function openClipEditForm() { openForm_('clipedit', 'Edit a clipping', 1100, 820); }
 
 function openForm_(mode, title, w, h) {
   var t = HtmlService.createTemplateFromFile('Form');
@@ -148,6 +158,7 @@ function nextObjectId_() {
 /* ---------------- data for the forms ---------------- */
 
 function getFormData(mode) {
+  if (mode === 'clipping' || mode === 'clipedit') return getClippingData_(mode);
   var out = { mode: mode, today: today_(), indexers: indexerNames_() };
   out.periodicals = readTab_('periodicals').rows.map(function (r) {
     return { name: r.periodical_name, publisher: r.publisher, country: r.country, language: r.language, type: r.periodical_type };
@@ -287,6 +298,196 @@ function saveArticle(a) {
     appendRow_('articles', row);
     return { article_identifier: articleId, objectid: oid.id, added: added };
   } finally { lock.releaseLock(); }
+}
+
+/* ---------------- UPFI Newsclippings ---------------- */
+/* Newspaper clippings are a separate collection beside the periodical index, with their own tabs:
+ *   Clippings       one row per clipping (columns below; same heading columns as Articles)
+ *   Vertical Files  one row per folder (VF0675 "1982 - Cain at Abel - Lino Brocka"), one folder per film
+ *   Newspapers      one row per newspaper title ("Newspaper not identified" is always there)
+ *   Clipping types  code and label (A Article, NI News item, PC Photo with caption, AD Advertisement…)
+ * A clipping's ID is folder + mount sheet: VF0675-07, with a letter (VF0712-03a) only when one sheet holds two clippings.
+ * Same rules as scripts/clippings_rules.py, which checks the tabs on every sync. A clipping shows on the
+ * website only once it is checked (Checked by / Date checked, as for articles). */
+var CLIP_COLS = ['clipping_id', 'vf_number', 'sheet', 'newspaper', 'date', 'date_note', 'edition', 'section', 'pages',
+  'headline', 'headline_english', 'creator', 'column_name', 'clipping_type', 'language', 'film_description_heading',
+  'biographical_heading', 'corporate_name_heading', 'subject', 'lcsh_subject', 'abstract', 'scans', 'condition',
+  'access_conditions', 'indexing_history', 'checked_by', 'date_checked'];
+var CLIP_TAB_COLS = {
+  vfiles: ['vf_number', 'folder_title', 'film_description_heading', 'sheets', 'scanned', 'note'],
+  newspapers: ['code', 'title', 'use_for', 'language', 'kind', 'place', 'years', 'earlier_title', 'later_title', 'note'],
+  cliptypes: ['code', 'label']
+};
+var CLIP_TYPES = [['A', 'Article'], ['NI', 'News item'], ['CL', 'Column'], ['R', 'Review'], ['S', 'Short review'], ['I', 'Interview'],
+  ['ED', 'Editorial'], ['O', 'Obituary'], ['CO', 'Correspondence'], ['FR', 'Festival report'], ['PC', 'Photo with caption'], ['AD', 'Advertisement']];
+var CLIP_LANGUAGES = [['eng', 'English'], ['fil', 'Filipino'], ['fil; eng', 'Taglish (Filipino and English)'], ['ceb', 'Cebuano'], ['ilo', 'Ilocano'], ['hil', 'Hiligaynon']];
+var NOT_IDENTIFIED = 'Newspaper not identified';
+var CLIP_ACCESS = 'Thumbnail on the public site; full scan on request at the UPFI Film Archives & Library.';
+
+function hasTab_(key) { return !!SpreadsheetApp.getActive().getSheetByName(TABS[key]); }
+function readTabIf_(key) { return hasTab_(key) ? readTab_(key).rows : []; }
+
+function getClippingData_(mode) {
+  if (!hasTab_('clippings')) throw new Error('The Clippings tab is missing. Run UPFI Index → Set up clipping tabs first.');
+  var out = { mode: mode, today: today_(), indexers: indexerNames_(), languages: CLIP_LANGUAGES, notIdentified: NOT_IDENTIFIED };
+  var clips = readTab_('clippings').rows;
+  var counts = {};
+  clips.forEach(function (c) { counts[c.vf_number] = (counts[c.vf_number] || 0) + 1; });
+  out.folders = readTabIf_('vfiles').map(function (f) {
+    return { vf: f.vf_number, title: f.folder_title, film: f.film_description_heading, sheets: f.sheets, count: counts[f.vf_number] || 0 };
+  }).sort(function (a, b) { return a.vf < b.vf ? -1 : 1; });
+  var papers = readTabIf_('newspapers').map(function (n) { return n.title; }).filter(String);
+  if (papers.indexOf(NOT_IDENTIFIED) < 0) papers.push(NOT_IDENTIFIED);
+  out.papers = papers.sort(function (a, b) { return a === NOT_IDENTIFIED ? 1 : b === NOT_IDENTIFIED ? -1 : a.toLowerCase() < b.toLowerCase() ? -1 : 1; });
+  var types = readTabIf_('cliptypes').map(function (t) { return [t.code + ' ' + t.label, t.label]; });
+  out.types = types.length ? types : CLIP_TYPES.map(function (t) { return [t[0] + ' ' + t[1], t[1]]; });
+  out.clippings = clips.map(function (c) {
+    var ck = checkOf_(c);
+    return { id: c.clipping_id, vf: c.vf_number, sheet: c.sheet, headline: c.headline, paper: c.newspaper, date: c.date || c.date_note,
+      checked_by: ck.by, date_checked: ck.date };
+  });
+  if (mode === 'clipedit') return out;
+  out.countries = readTab_('countries').rows.map(function (r) { return [r.code, r.country]; });
+  out.authorities = {};
+  ['persons', 'corporate', 'films', 'subjects'].forEach(function (k) {
+    out.authorities[k] = readTab_(k).rows.map(function (r) { return [r.heading, r.use_for || '', r.broader || '', r.related || '', r.note || ''];
+    });
+  });
+  var creators = {}, lc = {};
+  clips.forEach(function (c) { String(c.creator || '').split(/\s*;\s*/).forEach(function (x) { if (x) creators[x] = 1; }); });
+  readTab_('articles').rows.concat(clips).forEach(function (a) {
+    String(a.lcsh_subject || '').split(/\s*;\s*/).forEach(function (h) { if (h) lc[h] = (lc[h] || 0) + 1; });
+  });
+  out.creators = Object.keys(creators).sort();
+  out.lcsh = Object.keys(lc).sort().map(function (h) { return [h, lc[h]]; });
+  return out;
+}
+
+function clipFields_(c) {
+  var headline = String(c.headline || '').trim();
+  if (!headline) throw new Error('Enter the headline as printed.');
+  var paper = String(c.newspaper || '').trim();
+  if (!paper) throw new Error('Choose the newspaper (or "' + NOT_IDENTIFIED + '").');
+  var date = String(c.date || '').trim(), note = String(c.date_note || '').trim();
+  if (date && !/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error('Enter the full date as YYYY-MM-DD. If only the month or year is known, leave the date blank and write it in the date note, e.g. "[Oct. 1982]".');
+  if (!date && !note) throw new Error('No date: say in the date note what is known, e.g. "[1982] from pencil note on mount".');
+  if (paper === NOT_IDENTIFIED && !note) throw new Error('Newspaper not identified: say in the date note how the date was worked out.');
+  if (!c.clipping_type) throw new Error('Choose the clipping type.');
+  return {
+    newspaper: paper, date: date, date_note: note, edition: c.edition || '', section: c.section || '', pages: String(c.pages || '').trim(),
+    headline: headline, headline_english: String(c.headline_english || '').trim(), creator: String(c.creator || '').trim() || 'Unsigned',
+    column_name: c.column_name || '', clipping_type: c.clipping_type, language: c.language || 'eng',
+    film_description_heading: (c.films || []).join('; '), biographical_heading: (c.persons || []).join('; '),
+    corporate_name_heading: (c.corporate || []).join('; '), subject: (c.subjects || []).join('; '), lcsh_subject: lcshList_(c.lcsh),
+    abstract: c.abstract || '', condition: c.condition || ''
+  };
+}
+
+/* New folders and newspapers typed into the clipping form go onto their tabs. */
+function addClipLists_(c) {
+  var added = [];
+  if (c.new_folder && c.new_folder.vf_number) {
+    var f = c.new_folder, vf = String(f.vf_number).trim().toUpperCase();
+    if (!/^VF\d{4}$/.test(vf)) throw new Error('A Vertical File number is VF and four digits, e.g. VF0675.');
+    if (!readTabIf_('vfiles').some(function (r) { return r.vf_number === vf; })) {
+      appendRow_('vfiles', { vf_number: vf, folder_title: String(f.folder_title || '').trim(), film_description_heading: f.film_description_heading || '',
+        sheets: f.sheets || '', scanned: f.scanned || '', note: 'Added from the clipping form ' + today_() + (c.indexer ? ' by ' + c.indexer : '') });
+      added.push('Vertical Files: ' + vf);
+    }
+    c.vf_number = vf;
+  }
+  if (c.new_paper && c.new_paper.title) {
+    var t = String(c.new_paper.title).trim();
+    if (!readTabIf_('newspapers').some(function (r) { return r.title.toLowerCase() === t.toLowerCase(); })) {
+      appendRow_('newspapers', { code: String(c.new_paper.code || '').trim().toUpperCase(), title: t, language: c.new_paper.language || '',
+        note: 'Added from the clipping form ' + today_() + (c.indexer ? ' by ' + c.indexer : '') + ' — to be checked' });
+      added.push('Newspapers: ' + t);
+    }
+    c.newspaper = t;
+  }
+  return added;
+}
+
+function saveClipping(c) {
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    c.formName = 'clipping';
+    if (c.edit_id) return updateClipping_(c);
+    var added = addClipLists_(c);
+    var vf = String(c.vf_number || '').trim();
+    if (!readTabIf_('vfiles').some(function (r) { return r.vf_number === vf; })) throw new Error('Choose the Vertical File folder (or add a new one).');
+    var n = parseInt(c.sheet, 10);
+    if (!(n >= 1 && n <= 999)) throw new Error('Enter the mount sheet number (1, 2, 3…).');
+    var letter = String(c.letter || '').trim().toLowerCase();
+    if (!/^[a-z]?$/.test(letter)) throw new Error('The letter is a single a, b, c… (only when one sheet holds two clippings).');
+    var sheet = pad_(n, 2), id = vf + '-' + sheet + letter;
+    var rows = readTab_('clippings').rows;
+    if (rows.some(function (r) { return r.clipping_id === id; })) throw new Error(id + ' is already catalogued. If this sheet holds a second clipping, give each one a letter (a, b).');
+    if (!letter && rows.some(function (r) { return r.clipping_id.indexOf(vf + '-' + sheet) === 0; })) throw new Error('Sheet ' + sheet + ' already has lettered clippings: give this one the next letter.');
+    var row = clipFields_(c);
+    added = added.concat(addNewHeadings_(c));
+    row.clipping_id = id; row.vf_number = vf; row.sheet = sheet;
+    row.scans = String(c.scans || '').trim() || (vf + '-' + sheet + '.pdf');
+    row.access_conditions = CLIP_ACCESS;
+    row.indexing_history = createdHistory_(row, c.indexer);
+    appendRow_('clippings', row);
+    return { clipping_id: id, added: added };
+  } finally { lock.releaseLock(); }
+}
+
+function updateClipping_(c) {
+  var id = c.edit_id, added = addClipLists_(c), checkedNow = null;
+  var fields = clipFields_(c);
+  added = added.concat(addNewHeadings_(c));
+  var n = editRows_('clippings', function (r) { return r.clipping_id === id; }, function (r) {
+    var upd = {};
+    Object.keys(fields).forEach(function (k) { upd[k] = fields[k]; });
+    if (c.scans !== undefined) upd.scans = String(c.scans || '').trim() || r.scans;
+    upd.indexing_history = articleHistory_(r, upd, c.indexer);
+    if (upd.indexing_history === String(r.indexing_history || '')) delete upd.indexing_history;
+    if (c.checked_by !== undefined) {
+      var ck = checkUpdate_({ checked_by: r.checked_by, date_checked: r.date_checked, indexing_history: upd.indexing_history || r.indexing_history },
+        c.checked_by, c.date_checked, c.indexer);
+      if (ck) { Object.keys(ck).forEach(function (k) { upd[k] = ck[k]; }); checkedNow = ck; }
+    }
+    return upd;
+  });
+  if (!n && !readTab_('clippings').rows.some(function (r) { return r.clipping_id === id; })) throw new Error('Clipping ' + id + ' not found.');
+  return { clipping_id: id, added: added, edited: true, checked: checkedNow };
+}
+
+/* Menu: make the clipping tabs if they are missing, and (re)set their dropdowns. Safe to run again. */
+function setupClippings() {
+  var ss = SpreadsheetApp.getActive(), made = [];
+  var cols = { clippings: CLIP_COLS, vfiles: CLIP_TAB_COLS.vfiles, newspapers: CLIP_TAB_COLS.newspapers, cliptypes: CLIP_TAB_COLS.cliptypes };
+  Object.keys(cols).forEach(function (k) {
+    var sh = ss.getSheetByName(TABS[k]);
+    if (!sh) {
+      sh = ss.insertSheet(TABS[k]);
+      sh.getRange(1, 1, sh.getMaxRows(), Math.max(cols[k].length, 1)).setNumberFormat('@');
+      sh.getRange(1, 1, 1, cols[k].length).setValues([cols[k]]).setFontWeight('bold');
+      sh.setFrozenRows(1);
+      made.push(TABS[k]);
+    } else {
+      cols[k].forEach(function (c) { ensureColumn_(k, c); });
+    }
+  });
+  if (made.indexOf(TABS.cliptypes) > -1) sheet_('cliptypes').getRange(2, 1, CLIP_TYPES.length, 2).setValues(CLIP_TYPES);
+  if (made.indexOf(TABS.newspapers) > -1) appendRow_('newspapers', { code: 'NI', title: NOT_IDENTIFIED, note: 'For clippings with no dateline strip or masthead' });
+  var sh = sheet_('clippings'), headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(function (h) { return String(h).trim(); });
+  var rows = Math.max(sh.getMaxRows() - 1, 1);
+  function col(name) { return sh.getRange(2, headers.indexOf(name) + 1, rows, 1); }
+  col('vf_number').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInRange(sheet_('vfiles').getRange('A2:A'), true).setAllowInvalid(true).build());
+  col('newspaper').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInRange(sheet_('newspapers').getRange('B2:B'), true).setAllowInvalid(true).build());
+  var types = readTab_('cliptypes').rows.map(function (t) { return t.code + ' ' + t.label; });
+  col('clipping_type').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(types, true).setAllowInvalid(true).build());
+  col('language').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(CLIP_LANGUAGES.map(function (l) { return l[0]; }), true).setAllowInvalid(true).build());
+  col('checked_by').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(indexerNames_(), true).setAllowInvalid(true)
+    .setHelpText('Pick who checked this clipping. Date checked and the indexing history are filled in for you. Only checked clippings appear on the website.').build());
+  col('date_checked').setNumberFormat('@');
+  SpreadsheetApp.getUi().alert('Clipping tabs are set up', (made.length ? 'Made: ' + made.join(', ') + '. ' : 'All four tabs were already there. ') +
+    'The Clippings tab has dropdowns for folder, newspaper, type, language and Checked by.\n\n' +
+    'Add clippings with UPFI Index → New clipping…', SpreadsheetApp.getUi().ButtonSet.OK);
 }
 
 /* ---------------- draft articles (from Crossref and the web) ---------------- */
@@ -494,9 +695,9 @@ function doPost(e) {
 function api_(p) {
   var out;
   try {
-    var saves = { saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, updateArticleFields: updateArticleFields, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
+    var saves = { saveClipping: saveClipping, saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, updateArticleFields: updateArticleFields, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
     if (p.fn === 'getFormData') {
-      out = getFormData(['magazine', 'issue', 'article', 'cover', 'edit'].indexOf(p.mode) > -1 ? p.mode : 'article');
+      out = getFormData(['magazine', 'issue', 'article', 'cover', 'edit', 'clipping', 'clipedit'].indexOf(p.mode) > -1 ? p.mode : 'article');
     } else if (p.fn === 'getRecord') {
       out = getRecord(p.payload || {});
     } else if (p.fn === 'getIssueArticles') {
@@ -860,6 +1061,11 @@ function getRecord(q) {
     if (!a) throw new Error('Article ' + id + ' not found.');
     return { kind: kind, id: a.article_identifier, record: a };
   }
+  if (kind === 'clipping') {
+    var c = readTab_('clippings').rows.filter(function (r) { return r.clipping_id === id; })[0];
+    if (!c) throw new Error('Clipping ' + id + ' not found.');
+    return { kind: kind, id: id, record: c };
+  }
   throw new Error('Unknown record type.');
 }
 
@@ -1053,7 +1259,8 @@ function setMyIndexerName() {
 function onEdit(e) {
   try {
     var sh = e.range.getSheet(), tab = sh.getName();
-    if (tab !== TABS.articles && tab !== TABS.issues) return;
+    if (tab !== TABS.articles && tab !== TABS.issues && tab !== TABS.clippings) return;
+    var withHeadings = tab === TABS.articles || tab === TABS.clippings;
     var r0 = e.range.getRow(), nRows = e.range.getNumRows(), c0 = e.range.getColumn(), nCols = e.range.getNumColumns();
     if (r0 === 1 && nRows === 1) return; // header row
     if (r0 === 1) { r0 = 2; nRows--; }
@@ -1064,11 +1271,11 @@ function onEdit(e) {
     if (!hCol) return;
     var byCol = headers.indexOf('checked_by') + 1, dateCol = headers.indexOf('date_checked') + 1;
     var touched = headers.slice(c0 - 1, c0 - 1 + nCols);
-    var isHeading = function (h) { return tab === TABS.articles && HEADING_COLS.indexOf(h) >= 0; };
+    var isHeading = function (h) { return withHeadings && HEADING_COLS.indexOf(h) >= 0; };
     var editedOther = touched.some(function (h) { return h && h !== 'indexing_history' && h !== 'checked_by' && h !== 'date_checked' && !isHeading(h); });
     var headCols = [];
     touched.forEach(function (h, j) { if (isHeading(h)) headCols.push(c0 + j); });
-    var editedCheck = tab === TABS.articles && byCol && byCol >= c0 && byCol < c0 + nCols;
+    var editedCheck = withHeadings && byCol && byCol >= c0 && byCol < c0 + nCols;
     if (!editedOther && !editedCheck && !headCols.length) return;
     var who = '';
     try { who = PropertiesService.getUserProperties().getProperty('indexerName') || ''; } catch (x) { who = ''; }
@@ -1230,7 +1437,7 @@ function addNewHeadings_(a) {
     if (AUTHORITY_TABS.indexOf(h.tab) < 0) return;
     var tab = readTab_(h.tab);
     if (!tab.rows.some(function (r) { return r.heading === h.heading; })) {
-      appendRow_(h.tab, { heading: h.heading, note: 'Added from the article form ' + today_() + (a.indexer ? ' by ' + a.indexer : '') + ' — to be checked' + (h.note ? '. Source: ' + String(h.note).slice(0, 300) : ''), times_used: '1', source: 'UPFI local' });
+      appendRow_(h.tab, { heading: h.heading, note: 'Added from the ' + (a.formName || 'article') + ' form ' + today_() + (a.indexer ? ' by ' + a.indexer : '') + ' — to be checked' + (h.note ? '. Source: ' + String(h.note).slice(0, 300) : ''), times_used: '1', source: 'UPFI local' });
       added.push(TABS[h.tab] + ': ' + h.heading);
     }
   });

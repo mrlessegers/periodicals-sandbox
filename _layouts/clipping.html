@@ -16,8 +16,9 @@ layout: default
       <li class="breadcrumb-item active" aria-current="page">Sheet {{ page.sheet }}</li>
     </ol></nav>
     {%- if page.preview %}<div class="alert alert-warning py-2">Not yet checked. This record is shown in a preview only; the public site shows it once it has been checked.</div>{% endif %}
-    <p class="article-kicker mb-2"><span class="badge clip-badge">Clipping</span> <a href="{{ browse }}#ctype={{ page.type | url_encode }}">{{ page.type | escape }}</a>{% if page.language != "" %} <span class="sep">·</span> {{ page.language | escape }}{% endif %}</p>
+    <p class="article-kicker mb-2"><span class="badge clip-badge">Clipping</span> <a href="{{ browse }}#n1={{ page.type | url_encode }}">{{ page.type | escape }}</a>{% if page.language != "" %} <span class="sep">·</span> {{ page.language | escape }}{% endif %}</p>
     <h1 class="article-title">{{ page.headline | escape }}</h1>
+{% include edit-record.html kind="clipping" id=page.clipping_id %}
     {%- if page.headline_english != "" and page.headline_english != page.headline %}<p class="clip-english">{{ page.headline_english | escape }}</p>{% endif %}
     {%- if page.authors.size > 0 %}<p class="article-byline">by {% for p in page.authors %}<a href="{{ browse }}#au={{ p.name | url_encode }}">{{ p.first_last | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
     <p class="article-source mb-0">{% if page.column_name != "" %}In the column <em>{{ page.column_name | escape }}</em>, {% endif %}{% if page.identified %}<a href="{{ paper_url }}"><em>{{ page.newspaper | escape }}</em></a>{% else %}<a href="{{ paper_url }}">Newspaper not identified</a>{% endif %}, {{ page.date_display | escape }}{% if page.section != "" %}, {{ page.section | escape }}{% endif %}{% if page.pages != "" and page.pages != "[n.p.]" %}, {{ page.pages | escape }}{% endif %}</p>
