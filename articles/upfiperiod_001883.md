@@ -29,7 +29,7 @@ issue_total: 38
 nearby: [{"id": "upfiperiod_001880", "title": "Kerala Film Festival.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_001881", "title": "Asian Film Festival, Tokyo.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_001882", "title": "I'CYP.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_001883", "title": "Morita is Back!", "pages": "p. 61 (1 p)", "here": true}, {"id": "upfiperiod_001884", "title": "In the Philippines.", "pages": "p. 61 (1 p)", "here": false}, {"id": "upfiperiod_001885", "title": "Award for Xiao Feng.", "pages": "p. 62 (1 p)", "here": false}, {"id": "upfiperiod_001886", "title": "Mira Nair.", "pages": "p. 62 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_001882", "title": "I'CYP."}
 next: {"id": "upfiperiod_001884", "title": "In the Philippines."}
-citations: {"chicago": "“Morita is Back!,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 61.", "mla": "“Morita is Back!” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, p. 61.", "apa": "(1995-1996, Winter). Morita is Back!. <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 61."}
+citations: {"chicago": "“Morita is Back!,” <em>Cinemaya: The Asian Film Quarterly</em> 31, no. 1 (Winter 1995-1996): 61.", "mla": "“Morita is Back!” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 31, no. 1, Winter 1995-1996, p. 61.", "apa": "(1995-1996, Winter). Morita is Back! <em>Cinemaya: The Asian Film Quarterly</em>, <em>31</em>(1), 61."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

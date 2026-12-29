@@ -29,7 +29,7 @@ issue_total: 59
 nearby: [{"id": "upfiperiod_000276", "title": "<em>To Die For</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000277", "title": "<em>UHF</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000278", "title": "<em>The Wizard of Speed and Time</em>.", "pages": "p. 56 (1 p)", "here": false}, {"id": "upfiperiod_000279", "title": "<em>Young Einstein.</em>.", "pages": "p. 56 (1 p)", "here": true}]
 prev: {"id": "upfiperiod_000278", "title": "<em>The Wizard of Speed and Time</em>."}
 next: null
-citations: {"chicago": "Daniel Schweiger, “<em>Young Einstein.</em>,” <em>Cinefantastique</em> 20, no. 3 (Jan 1990): 56.", "mla": "Schweiger, Daniel. “<em>Young Einstein.</em>” <em>Cinefantastique</em>, vol. 20, no. 3, Jan 1990, p. 56.", "apa": "Schweiger, D. (1990, Jan). Young Einstein.. <em>Cinefantastique</em>, <em>20</em>(3), 56."}
+citations: {"chicago": "Daniel Schweiger, “<em>Young Einstein.</em>,” <em>Cinefantastique</em> 20, no. 3 (Jan 1990): 56.", "mla": "Schweiger, Daniel. “<em>Young Einstein.</em>” <em>Cinefantastique</em>, vol. 20, no. 3, Jan 1990, p. 56.", "apa": "Schweiger, D. (1990, Jan). Young Einstein. <em>Cinefantastique</em>, <em>20</em>(3), 56."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

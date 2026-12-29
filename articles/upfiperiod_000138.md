@@ -29,7 +29,7 @@ issue_total: 67
 nearby: [{"id": "upfiperiod_000135", "title": "<em>Hellow Again.</em>", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_000136", "title": "<em>Hello Mary Lou: Prom Night 2</em>", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_000137", "title": "<em>Hyperspace.</em>", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_000138", "title": "<em>The Jar.</em>", "pages": "p. 117 (1 p)", "here": true}, {"id": "upfiperiod_000139", "title": "<em>King Dong.</em>", "pages": "p. 117 (1 p)", "here": false}, {"id": "upfiperiod_000140", "title": "<em>Like Father, Like Son.</em>", "pages": "pp. 117-118 (2 p)", "here": false}, {"id": "upfiperiod_000141", "title": "<em>Made in Heaven.</em>", "pages": "p. 118 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000137", "title": "<em>Hyperspace.</em>"}
 next: {"id": "upfiperiod_000139", "title": "<em>King Dong.</em>"}
-citations: {"chicago": "David Wilt, “<em>The Jar.</em>,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 117.", "mla": "Wilt, David. “<em>The Jar.</em>” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 117.", "apa": "Wilt, D. (1988, Mar). The Jar.. <em>Cinefantastique</em>, <em>18</em>(3), 117."}
+citations: {"chicago": "David Wilt, “<em>The Jar.</em>,” <em>Cinefantastique</em> 18, no. 3 (Mar 1988): 117.", "mla": "Wilt, David. “<em>The Jar.</em>” <em>Cinefantastique</em>, vol. 18, no. 3, Mar 1988, p. 117.", "apa": "Wilt, D. (1988, Mar). The Jar. <em>Cinefantastique</em>, <em>18</em>(3), 117."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

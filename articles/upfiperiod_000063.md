@@ -29,7 +29,7 @@ issue_total: 60
 nearby: [{"id": "upfiperiod_000060", "title": "<em>The Canterville Ghost.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000061", "title": "<em>Crawlspace.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000062", "title": "<em>Deadtime Stories.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000063", "title": "<em>Firewalker.</em>", "pages": "p. 50 (1 p)", "here": true}, {"id": "upfiperiod_000064", "title": "<em>From Beyond.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000065", "title": "<em>Ghost Warrior.</em>", "pages": "p. 50 (1 p)", "here": false}, {"id": "upfiperiod_000066", "title": "<em>Golden Child.</em>", "pages": "p. 50 (1 p)", "here": false}]
 prev: {"id": "upfiperiod_000062", "title": "<em>Deadtime Stories.</em>"}
 next: {"id": "upfiperiod_000064", "title": "<em>From Beyond.</em>"}
-citations: {"chicago": "LPR, “<em>Firewalker.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 50.", "mla": "LPR. “<em>Firewalker.</em>” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 50.", "apa": "LPR (1987, Mar). Firewalker.. <em>Cinefantastique</em>, <em>17</em>(2), 50."}
+citations: {"chicago": "LPR, “<em>Firewalker.</em>,” <em>Cinefantastique</em> 17, no. 2 (Mar 1987): 50.", "mla": "LPR. “<em>Firewalker.</em>” <em>Cinefantastique</em>, vol. 17, no. 2, Mar 1987, p. 50.", "apa": "LPR (1987, Mar). Firewalker. <em>Cinefantastique</em>, <em>17</em>(2), 50."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

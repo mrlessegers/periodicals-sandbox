@@ -29,7 +29,7 @@ issue_total: 14
 nearby: [{"id": "upfiperiod_012988", "title": "Those were the Days' Seminar", "pages": "p. 12", "here": false}, {"id": "upfiperiod_012989", "title": "The Min-nan Culture Film Festival-cum-Forum", "pages": "p. 12", "here": false}, {"id": "upfiperiod_012990", "title": "Diva on Film Classic", "pages": "p. 17", "here": false}, {"id": "upfiperiod_012991", "title": "100 Must-see': Russia Bound!", "pages": "p. 17", "here": true}]
 prev: {"id": "upfiperiod_012990", "title": "Diva on Film Classic"}
 next: null
-citations: {"chicago": "“100 Must-see': Russia Bound!,” <em>Hong Kong Film Archive Newsletter</em> no. 60 (May 2012): 17.", "mla": "“100 Must-see': Russia Bound!” <em>Hong Kong Film Archive Newsletter</em>, no. 60, May 2012, p. 17.", "apa": "(2012, May). 100 Must-see': Russia Bound!. <em>Hong Kong Film Archive Newsletter</em>(60), 17."}
+citations: {"chicago": "“100 Must-see': Russia Bound!,” <em>Hong Kong Film Archive Newsletter</em> no. 60 (May 2012): 17.", "mla": "“100 Must-see': Russia Bound!” <em>Hong Kong Film Archive Newsletter</em>, no. 60, May 2012, p. 17.", "apa": "(2012, May). 100 Must-see': Russia Bound! <em>Hong Kong Film Archive Newsletter</em>(60), 17."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"

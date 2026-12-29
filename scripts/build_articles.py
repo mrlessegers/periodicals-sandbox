@@ -102,7 +102,7 @@ def citations(a, issue, mag):
     names = [f"{p['last']}, {p['initials']}".strip(", ") for p in ppl]
     who = join_names(names, ", & ") if len(names) > 2 else " & ".join(names)
     apa_title = re.sub(r"</?em>", "", title)
-    p = (f"{who} " if who else "") + f"({year or 'n.d.'}{', ' + month if month else ''}). {apa_title}. <em>{mag}</em>"
+    p = (f"{who} " if who else "") + f"({year or 'n.d.'}{', ' + month if month else ''}). {stop(apa_title)} <em>{mag}</em>"
     if vol:
         p += f", <em>{vol}</em>"
     if no:

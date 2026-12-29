@@ -29,7 +29,7 @@ issue_total: 6
 nearby: [{"id": "upfiperiod_012164", "title": "Editorial@ChatRoom", "pages": "", "here": false}, {"id": "upfiperiod_012873", "title": "Australia Bound!", "pages": "p. 3", "here": true}, {"id": "upfiperiod_012874", "title": "Patrick Tam in Udine", "pages": "p. 5", "here": false}, {"id": "upfiperiod_012875", "title": "Film Conservation Jargons (15)", "pages": "p. 11", "here": false}, {"id": "upfiperiod_012876", "title": "Touring Exhibitions", "pages": "p. 4", "here": false}]
 prev: {"id": "upfiperiod_012164", "title": "Editorial@ChatRoom"}
 next: {"id": "upfiperiod_012874", "title": "Patrick Tam in Udine"}
-citations: {"chicago": "“Australia Bound!,” <em>Hong Kong Film Archive Newsletter</em> no. 41 (Aug 2007): 3.", "mla": "“Australia Bound!” <em>Hong Kong Film Archive Newsletter</em>, no. 41, Aug 2007, p. 3.", "apa": "(2007, Aug). Australia Bound!. <em>Hong Kong Film Archive Newsletter</em>(41), 3."}
+citations: {"chicago": "“Australia Bound!,” <em>Hong Kong Film Archive Newsletter</em> no. 41 (Aug 2007): 3.", "mla": "“Australia Bound!” <em>Hong Kong Film Archive Newsletter</em>, no. 41, Aug 2007, p. 3.", "apa": "(2007, Aug). Australia Bound! <em>Hong Kong Film Archive Newsletter</em>(41), 3."}
 location: "Teddy Co Periodical Collection Section"
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 rightsstatement: "http://rightsstatements.org/vocab/InC-EDU/1.0/"
