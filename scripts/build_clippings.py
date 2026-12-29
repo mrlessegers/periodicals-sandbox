@@ -15,6 +15,7 @@ Only CHECKED clippings without errors are published: unchecked records stay off 
 Set CLIPPINGS_PREVIEW=1 to include unchecked records, marked "Not yet checked", for a local
 preview. The sync Action never sets it.
 """
+import html
 import json
 import os
 import re
@@ -65,23 +66,91 @@ def label(code_label):
     return parts[1] if len(parts) == 2 and parts[0].isupper() else code_label or ""
 
 
-def citation(c):
-    """Chicago note style for a newspaper item."""
-    head = (c.get("headline") or "").strip().rstrip(".")
-    ppl = [p for p in people(c.get("creator")) if p["name"].lower() != "unsigned"]
+def mla_date(iso):
+    """'1982-04-29' -> '29 Apr. 1982'. MLA shortens every month except May, June and July."""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", iso or "")
+    if not m:
+        return ""
+    month = MONTHS[int(m.group(2)) - 1]
+    if month not in ("May", "June", "July"):
+        month = "Sept." if month == "September" else month[:3] + "."
+    return f"{int(m.group(3))} {month} {m.group(1)}"
+
+
+def apa_date(c):
+    """'1982, June 6'; a supplied year '[1982]' becomes 'ca. 1982', any other supplied date stays as noted."""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", c.get("date") or "")
+    if m:
+        return f"{m.group(1)}, {MONTHS[int(m.group(2)) - 1]} {int(m.group(3))}"
+    supplied = supplied_date(c)
+    year = re.fullmatch(r"\[(\d{4})\]", supplied)
+    return f"ca. {year.group(1)}" if year else supplied or "n.d."
+
+
+def stop(text):
+    """End text with a full stop, unless it already ends in one or in a ? or !."""
+    return text if text.endswith((".", "?", "!")) else text + "."
+
+
+def citations(c):
+    """Chicago (notes), MLA and APA strings for a newspaper item, as HTML.
+
+    Whatever a clipping lacks (byline, newspaper, date, page) is left out or marked the way each
+    style asks. All three end with where the clipping is kept, since the paper itself may not be.
+    """
+    def field(name):
+        return html.escape((c.get(name) or "").strip(), quote=False)
+
+    head = field("headline")
+    if not head.endswith("..."):
+        head = head.rstrip(".")
+    ppl = [{k: html.escape(v, quote=False) for k, v in p.items()}
+           for p in people(c.get("creator")) if p["name"].lower() != "unsigned"]
+    paper = field("newspaper") if c.get("newspaper") != rules.NOT_IDENTIFIED else ""
+    section = field("section")
+    pages = field("pages")
+    if pages == "[n.p.]":
+        pages = ""
+    kept = f"{field('vf_number')}, sheet {field('sheet')}"
+
+    # Chicago 17 note
     who = join_names([p["first_last"] for p in ppl])
-    paper = c.get("newspaper", "")
-    out = (f"{who}, " if who else "") + f"“{head},” "
-    if paper and paper != rules.NOT_IDENTIFIED:
-        out += f"<em>{paper}</em>, "
-    out += us_date(c.get("date")) or supplied_date(c) or "n.d."
-    if c.get("section"):
-        out += f", {c['section']}"
-    pages = (c.get("pages") or "").strip()
-    if pages and pages != "[n.p.]":
-        out += f", {pages}"
-    out += f". UPFI Newsclippings, {c['vf_number']}, sheet {c.get('sheet') or ''}."
-    return out
+    date = us_date(c.get("date")) or html.escape(supplied_date(c), quote=False) or "n.d."
+    chicago = (f"{who}, " if who else "") + f"“{head},” "
+    chicago += ", ".join(x for x in [f"<em>{paper}</em>" if paper else "", date, section, pages] if x)
+    chicago = f"{stop(chicago)} UPFI Newsclippings, {kept}."
+
+    # MLA 9: an unknown date or page is left out
+    mla = ""
+    if ppl:
+        who = f"{ppl[0]['last']}, {ppl[0]['first']}".strip(", ")
+        if len(ppl) == 2:
+            who += f", and {ppl[1]['first_last']}"
+        elif len(ppl) > 2:
+            who += ", et al"
+        mla = stop(who) + " "
+    mla += f"“{stop(head)}” "
+    date = mla_date(c.get("date")) or html.escape(supplied_date(c), quote=False)
+    if section and "section" not in section.lower():
+        section += " sec."
+    bits = ", ".join(x for x in [f"<em>{paper}</em>" if paper else "", date, section, pages] if x)
+    mla += (stop(bits) + " " if bits else "") + f"UPFI Newsclippings, {kept}."
+
+    # APA 7: with no byline the headline takes the author's place, before the date
+    names = [f"{p['last']}, {p['initials']}".strip(", ") for p in ppl]
+    who = join_names(names, ", & ")
+    title = head
+    if c.get("language", "").strip() != "eng" and field("headline_english"):
+        title += f" [{field('headline_english').rstrip('.')}]"
+    if not paper:
+        title += " [Clipping from an unidentified newspaper]"
+    date = f"({html.escape(apa_date(c), quote=False)})."
+    apa = f"{stop(who)} {date} {stop(title)} " if who else f"{stop(title)} {date} "
+    if paper:
+        number = re.sub(r"^pp?\.\s*", "", pages)
+        apa += f"<em>{paper}</em>" + (f", {number}" if number else "") + ". "
+    apa += f"UPFI Newsclippings ({kept})."
+    return {"chicago": chicago, "mla": mla, "apa": apa}
 
 
 def headings(c, countries):
@@ -171,7 +240,7 @@ def build():
             "sheet": c.get("sheet", ""),
             "condition": c.get("condition", ""),
             "access_conditions": c.get("access_conditions", ""),
-            "citation": citation(c),
+            "citations": citations(c),
             "history": checking.history_entries(c.get("indexing_history")),
             "checked": {"by": by, "date": date, "date_display": checking.long_date(date)},
             "preview": not by,

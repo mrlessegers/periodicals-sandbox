@@ -89,19 +89,7 @@ layout: default
         {%- endif %}
       </section>
 
-      <section id="cite" class="mb-5 cite-box" aria-labelledby="cite-h">
-        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
-          <h2 id="cite-h" class="section-label mb-0">Cite this article</h2>
-          <div class="btn-group btn-group-sm" role="tablist" aria-label="Citation style">
-            <button type="button" class="btn btn-outline-secondary active" data-style="chicago" role="tab" aria-selected="true">Chicago</button>
-            <button type="button" class="btn btn-outline-secondary" data-style="mla" role="tab" aria-selected="false">MLA</button>
-            <button type="button" class="btn btn-outline-secondary" data-style="apa" role="tab" aria-selected="false">APA</button>
-          </div>
-        </div>
-        <p class="cite-text" id="citeText" data-chicago="{{ page.citations.chicago | escape }}" data-mla="{{ page.citations.mla | escape }}" data-apa="{{ page.citations.apa | escape }}">{{ page.citations.chicago }}</p>
-        <button type="button" class="btn btn-sm btn-primary" id="copyCite">Copy citation</button>
-        <span class="small text-muted ms-2" id="copyNote" aria-live="polite"></span>
-      </section>
+      {% include cite-box.html label="Cite this article" %}
 
       <section aria-labelledby="record-h">
         <h2 id="record-h" class="section-label">Record details</h2>
@@ -170,21 +158,3 @@ layout: default
 </div>
 </article>
 <script src="{{ '/assets/lib/spotlight.bundle.js' | relative_url }}"></script>
-<script>
-(function () {
-  var box = document.getElementById('citeText'), note = document.getElementById('copyNote');
-  document.querySelectorAll('[data-style]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      document.querySelectorAll('[data-style]').forEach(function (x) { x.classList.toggle('active', x === b); x.setAttribute('aria-selected', x === b); });
-      box.innerHTML = box.dataset[b.dataset.style]; note.textContent = '';
-    });
-  });
-  document.getElementById('copyCite').addEventListener('click', function () {
-    var html = box.innerHTML, text = box.textContent;
-    function done() { note.textContent = 'Copied'; }
-    if (navigator.clipboard && window.ClipboardItem) {
-      navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([text], { type: 'text/plain' }) })]).then(done, function () { navigator.clipboard.writeText(text).then(done); });
-    } else if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done); }
-  });
-})();
-</script>

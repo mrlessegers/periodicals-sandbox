@@ -60,7 +60,7 @@ Records follow the FIAF *P.I.P. Indexing Rules* of the International Index to Fi
 
 ## Citing
 
-Each article page gives a citation in Chicago note style, for example:
+Each article and clipping page gives a citation in Chicago, MLA or APA style. In Chicago note style, for example:
 
 <p class="about-cite">Lee Server, “<em>Naked Killer</em> (1992) and <em>Naked Killer 2</em> (1993) (Raped by an Angel),” <em>Asian Trash Cinema</em> 1, no. 5 (1994): 15–17.</p>
 
