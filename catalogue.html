@@ -33,7 +33,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'saveClipping', 'updateArticleFields', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
+    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'saveClipping', 'uploadClippingImages', 'updateArticleFields', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
@@ -203,6 +203,8 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
   table.bulk tbody.existing tr.cap.new td { background: #fff8e6; color: var(--gold); }
   .bulkcount { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
   .bulkcount b { color: var(--ink); }
+  .clipscan { display: flex; gap: 12px; align-items: flex-start; }
+  .clipscan img { width: 120px; max-height: 160px; object-fit: contain; border: 1px solid var(--rule); background: #fff; }
   @media (max-width: 700px) { .rec th { width: 110px; } }
 </style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1396,12 +1398,18 @@ function renderClipping() {
     row('Subject heading', pickerHtml('subjects', 'Search FIAF subjects, e.g. festivals, censorship')) +
     row('LC subject heading', lcshHtml(), '', 'Library of Congress Subject Headings') +
     '<tr class="group"><th colspan="2">Scan and condition</th></tr>' +
-    row('Scan file', '<input type="text" id="k_scans" placeholder="Filled in for you: VF0675-07.pdf">') +
+    row('Scan', '<div class="clipscan"><img id="k_tprev" alt="" hidden><div style="flex:1">' +
+      '<input type="file" id="k_file" accept="application/pdf,image/jpeg,image/png,image/webp">' +
+      '<label class="hint" style="display:block;margin-top:4px"><input type="checkbox" id="k_keep" checked> Also keep the full scan in UPFI\u2019s private Drive folder (for requests)</label>' +
+      '<div class="hint" id="k_tstat">PDF or image of the whole mount sheet. The website shows only a small thumbnail with the UPFI logo; the full scan is never public.</div>' +
+      '<input type="hidden" id="k_thumb"></div></div>', '', 'Uploads when you choose the file') +
+    row('Scan file name', '<input type="text" id="k_scans" placeholder="Filled in for you: VF0675-07.pdf">') +
     row('Condition', '<input type="text" id="k_cond" placeholder="e.g. Page number cut off. Pen marks in the margin. Dateline in two strips.">') +
     row('Indexer', '<input type="text" id="k_indexer" list="indexerList" placeholder="Leave blank to use your signed-in name">' + indexerList()) +
     (EDIT ? checkRows('k').replace('against the magazine', 'against the clipping') : '') +
     '</table>';
   if (EDIT) wireCheck('k');
+  setupClipScan();
   $('k_vf').addEventListener('change', function () {
     var v = this.value, f = D.folders.filter(function (x) { return x.vf === v; })[0];
     $('k_newvf').style.display = v === '__new' ? '' : 'none';
@@ -1421,6 +1429,98 @@ function renderClipping() {
   setupLcsh();
   clipIdPreview();
 }
+/* Scan upload: the thumbnail is made here in the browser, the way scripts/make_clipping_thumbs.py makes it
+   (fitted in 480 px, UPFI logo at 22% of the shorter side, 45% opacity, lower right), so the only copy the
+   public can reach already carries the watermark. PDFs are drawn with pdf.js (first page). */
+var CLIP_LOGO = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/assets/img/upfi-logo.png';
+var CLIP_WEB = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/objects/web/clippings/';
+var PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+var CLIP_BOX = 480, CLIP_LOGO_SIZE = 0.22, CLIP_OPACITY = 0.45;
+function clipSheetId() { return EDIT ? String(EDIT).replace(/[a-z]$/, '') : clipId().replace(/[a-z]$/, ''); }
+function showClipThumb(src, note) {
+  var im = $('k_tprev'); if (!im) return;
+  im.onload = function () { im.hidden = false; if (note) $('k_tstat').textContent = note + ' Choose a file to replace it.'; };
+  im.onerror = function () { im.hidden = true; };
+  im.src = src;
+}
+function loadImage(src, cb) { var im = new Image(); im.crossOrigin = 'anonymous'; im.onload = function () { cb(im); }; im.onerror = function () { cb(null); }; im.src = src; }
+function loadPdfJs(cb) {
+  if (window.pdfjsLib) return cb();
+  var sc = document.createElement('script'); sc.src = PDFJS + 'pdf.min.js';
+  sc.onload = function () { pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.js'; cb(); };
+  sc.onerror = function () { cb(new Error('Could not load the PDF reader. Check the connection, or upload a JPEG instead.')); };
+  document.head.appendChild(sc);
+}
+/* file -> canvas of the scan (first page for a PDF) */
+function scanCanvas(file, cb) {
+  if (file.type === 'application/pdf') {
+    loadPdfJs(function (err) {
+      if (err) return cb(null, err);
+      file.arrayBuffer().then(function (buf) { return pdfjsLib.getDocument({ data: buf }).promise; })
+        .then(function (pdf) { return pdf.getPage(1); })
+        .then(function (page) {
+          var v = page.getViewport({ scale: 1 }), sc = Math.min(3, 1200 / Math.max(v.width, v.height));
+          var vp = page.getViewport({ scale: sc }), c = document.createElement('canvas');
+          c.width = Math.round(vp.width); c.height = Math.round(vp.height);
+          return page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise.then(function () { cb(c); });
+        }).catch(function (e) { cb(null, new Error('The PDF could not be read: ' + e.message)); });
+    });
+    return;
+  }
+  var url = URL.createObjectURL(file);
+  loadImage(url, function (im) {
+    URL.revokeObjectURL(url);
+    if (!im) return cb(null, new Error('The browser cannot read that file. Save it as PDF, JPEG or PNG and try again.'));
+    var c = document.createElement('canvas'); c.width = im.naturalWidth; c.height = im.naturalHeight;
+    c.getContext('2d').drawImage(im, 0, 0); cb(c);
+  });
+}
+function watermarkedThumb(src, logo) {
+  var k = Math.min(1, CLIP_BOX / src.width, CLIP_BOX / src.height);
+  var w = Math.max(1, Math.round(src.width * k)), h = Math.max(1, Math.round(src.height * k));
+  var c = document.createElement('canvas'); c.width = w; c.height = h;
+  var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  g.imageSmoothingQuality = 'high'; g.drawImage(src, 0, 0, w, h);
+  if (logo) {
+    var lh = Math.max(24, Math.floor(Math.min(w, h) * CLIP_LOGO_SIZE)), lw = Math.round(logo.naturalWidth * lh / logo.naturalHeight);
+    var m = Math.max(6, Math.floor(Math.min(w, h) * 0.03));
+    g.globalAlpha = CLIP_OPACITY; g.drawImage(logo, w - lw - m, h - lh - m, lw, lh); g.globalAlpha = 1;
+  }
+  var d = c.toDataURL('image/webp', 0.7);
+  return d.indexOf('data:image/webp') === 0 ? d : c.toDataURL('image/jpeg', 0.8);
+}
+function readDataUrl(file, cb) { var fr = new FileReader(); fr.onload = function () { cb(fr.result); }; fr.onerror = function () { cb(null); }; fr.readAsDataURL(file); }
+function setupClipScan() {
+  var stat = $('k_tstat');
+  function say(t, cls) { stat.textContent = t; stat.style.color = cls === 'err' ? 'var(--crimson)' : cls === 'ok' ? '#2f6b4f' : ''; }
+  $('k_file').addEventListener('change', function () {
+    var file = this.files[0], input = this; if (!file) return;
+    var sid = clipSheetId();
+    if (!sid) { say('Choose the folder and sheet first, so the scan can be named.', 'err'); input.value = ''; return; }
+    if (file.size > 25 * 1024 * 1024) { say('That file is over 25 MB. Save it at a lower resolution and try again.', 'err'); input.value = ''; return; }
+    say('Making the thumbnail…');
+    scanCanvas(file, function (canvas, err) {
+      if (!canvas) { say(err.message, 'err'); input.value = ''; return; }
+      loadImage(CLIP_LOGO, function (logo) {
+        if (!logo) { say('Could not load the UPFI logo for the watermark. Check the connection and try again.', 'err'); input.value = ''; return; }
+        var thumb = watermarkedThumb(canvas, logo);
+        $('k_tprev').src = thumb; $('k_tprev').hidden = false;
+        var send = function (scan) {
+          say('Uploading to Google Drive…');
+          google.script.run.withSuccessHandler(function (r) {
+            $('k_thumb').value = r.thumbnail; $('k_thumb').dataset.sid = r.sheet_id;
+            if (r.scan) $('k_scans').value = r.scan;
+            say('Uploaded for ' + r.sheet_id + (r.scan ? ' (full scan kept privately as ' + r.scan + ')' : '') + '. Click Save to keep it with the record; the website shows it after the next sync, once the clipping is checked.', 'ok');
+          }).withFailureHandler(function (e) { say(e.message, 'err'); })
+            .uploadClippingImages({ sheet_id: sid, thumb: thumb, scan: scan });
+          input.value = '';
+        };
+        if ($('k_keep').checked) readDataUrl(file, function (d) { if (!d) { say('The scan could not be read.', 'err'); return; } send(d); });
+        else send('');
+      });
+    });
+  });
+}
 function clipVf() { return $('k_vf').value === '__new' ? $('k_nvf').value.trim().toUpperCase() : $('k_vf').value; }
 function clipId() {
   var n = parseInt($('k_sheet').value, 10), vf = clipVf();
@@ -1430,6 +1530,8 @@ function clipId() {
 function clipIdPreview() {
   if (EDIT) return;
   var id = clipId(), taken = id && D.clippings.some(function (c) { return c.id === id; });
+  var th = $('k_thumb');
+  if (th && th.value && th.dataset.sid !== id.replace(/[a-z]$/, '')) { th.value = ''; $('k_tprev').hidden = true; $('k_tstat').textContent = 'The folder or sheet changed after the scan was uploaded: choose the scan again so it is named ' + (id || 'correctly') + '.'; }
   $('k_id').innerHTML = id ? 'Clipping ID: <b>' + esc(id) + '</b>' + (taken ? ' <span style="color:var(--crimson)">· already catalogued</span>' : '') : '';
   $('k_scans').placeholder = id ? 'Filled in for you: ' + id.replace(/[a-z]$/, '') + '.pdf' : 'Filled in for you: VF0675-07.pdf';
 }
@@ -1441,7 +1543,7 @@ function clipPayload() {
     section: $('k_section').value.trim(), edition: $('k_edition').value.trim(), headline: $('k_headline').value.trim(), headline_english: $('k_headeng').value.trim(),
     creator: $('k_creator').value.trim(), column_name: $('k_column').value.trim(), clipping_type: $('k_type').value, language: $('k_lang').value,
     abstract: $('k_abstract').value.trim(), films: STATE.films, persons: STATE.persons, corporate: STATE.corporate, subjects: STATE.subjects, lcsh: STATE.lcsh,
-    newHeadings: STATE.newHeadings, scans: $('k_scans').value.trim(), condition: $('k_cond').value.trim(), indexer: $('k_indexer').value.trim() };
+    newHeadings: STATE.newHeadings, scans: $('k_scans').value.trim(), thumbnail: $('k_thumb').value, condition: $('k_cond').value.trim(), indexer: $('k_indexer').value.trim() };
   if (vf === '__new') p.new_folder = { vf_number: $('k_nvf').value.trim(), folder_title: $('k_ntitle').value.trim(), film_description_heading: $('k_nfilm').value.trim(), sheets: $('k_nsheets').value.trim() };
   if (paper === '__new') {
     if (!$('k_ptitle').value.trim()) { msg('Enter the new newspaper\u2019s title.', 'err'); return null; }
@@ -1482,6 +1584,7 @@ function fillClipping(r) {
   ['persons', 'corporate', 'films', 'subjects', 'lcsh'].forEach(drawChips);
   LC.chain = []; drawChain();
   var ck = checkOf(r); setVal('k_ckby', ck.by); $('k_ckdate').value = ck.date;
+  showClipThumb(r.thumbnail || CLIP_WEB + String(r.clipping_id).replace(/[a-z]$/, '') + '.webp', r.thumbnail ? 'Current thumbnail.' : '');
   editBar(esc(r.clipping_id) + ' · ' + esc(r.headline), r);
 }
 function renderClipFinder() {

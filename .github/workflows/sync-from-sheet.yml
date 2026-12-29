@@ -31,6 +31,8 @@ jobs:
         run: pip install --quiet Pillow english-words
       - name: Make small web copies of any new cover or article page scans
         run: python3 scripts/make_web_images.py --pages
+      - name: Copy clipping thumbnails uploaded with the clipping form
+        run: python3 scripts/make_clipping_thumbs.py --from-sheet
       - name: List titles still in Title Case, with sentence-case suggestions
         run: python3 scripts/title_case.py
       - name: Rebuild the site data

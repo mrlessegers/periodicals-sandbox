@@ -68,7 +68,7 @@ var UPFI_HOME = '{{ "/" | relative_url }}';
       withSuccessHandler: function (f) { ok = f; return r; },
       withFailureHandler: function (f) { fail = f; return r; }
     };
-    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'saveClipping', 'updateArticleFields', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
+    ['getFormData', 'getRecord', 'getIssueArticles', 'whoami', 'saveMagazine', 'saveIssue', 'saveArticle', 'saveClipping', 'uploadClippingImages', 'updateArticleFields', 'uploadCover', 'setIssueCover', 'checkIssue', 'lookupLoc', 'lookupFilms', 'lookupLcsh'].forEach(function (n) {
       r[n] = function (arg) { call(n, arg, ok, fail); };
     });
     return r;
