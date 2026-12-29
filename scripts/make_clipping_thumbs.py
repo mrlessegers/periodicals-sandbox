@@ -10,6 +10,12 @@ The full scans are NOT copied into the repository: only the thumbnails are.
 PDFs need pdftoppm (poppler-utils).
 
 Usage:  python3 scripts/make_clipping_thumbs.py FOLDER [--force]
+        python3 scripts/make_clipping_thumbs.py --from-sheet
+
+--from-sheet (run by the hourly sync): copies the thumbnails uploaded with the clipping form. The form
+makes each thumbnail in the browser with the same watermark and saves it to Google Drive; its address is
+in the Clippings tab's thumbnail column. This downloads each new or changed one into objects/web/clippings/
+(objects/web/clippings/sources.json remembers which address each file came from).
 """
 import argparse
 import subprocess
@@ -89,11 +95,59 @@ def corner_mark(img):
     return base.convert("RGB")
 
 
+def from_sheet():
+    """Copy thumbnails uploaded with the clipping form (Clippings tab, thumbnail column) into objects/web/clippings/."""
+    import csv
+    import io
+    import json
+    import urllib.request
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import clippings_rules as rules
+    path = ROOT / "sheets" / "clippings" / "clippings.csv"
+    if not path.exists():
+        return
+    src_file = OUT / "sources.json"
+    sources = json.loads(src_file.read_text()) if src_file.exists() else {}
+    with open(path, encoding="utf-8-sig", newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    made = failed = 0
+    for c in rows:
+        url = (c.get("thumbnail") or "").strip()
+        sid = rules.sheet_id(c)
+        if not url.startswith("https://") or not rules.ID_RE.match((c.get("clipping_id") or "").strip()):
+            continue
+        out = OUT / f"{sid}.webp"
+        if sources.get(sid) == url and out.exists():
+            continue
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "upfi-periodicals-sandbox"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read(5 * 1024 * 1024)
+            img = Image.open(io.BytesIO(data)).convert("RGB")  # already watermarked by the form
+            img.thumbnail(THUMB_BOX, Image.LANCZOS)
+            OUT.mkdir(parents=True, exist_ok=True)
+            img.save(out, "WEBP", quality=QUALITY, method=4)
+            sources[sid] = url
+            made += 1
+            print(f"{out.relative_to(ROOT)} from the Sheet ({out.stat().st_size // 1024} KB)")
+        except Exception as e:  # keep going; the clipping just has no thumbnail yet
+            failed += 1
+            print(f"FAILED {sid} ({url}): {e}", file=sys.stderr)
+    if made:
+        src_file.write_text(json.dumps(dict(sorted(sources.items())), indent=2) + "\n")
+    print(f"clipping thumbnails from the Sheet: {made} copied, {failed} failed")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("folder")
+    ap.add_argument("folder", nargs="?")
     ap.add_argument("--force", action="store_true", help="remake thumbnails that already exist")
+    ap.add_argument("--from-sheet", action="store_true", help="copy thumbnails uploaded with the clipping form")
     args = ap.parse_args()
+    if args.from_sheet:
+        return from_sheet()
+    if not args.folder:
+        ap.error("give a FOLDER of scans, or --from-sheet")
     OUT.mkdir(parents=True, exist_ok=True)
     scans = sorted(p for p in Path(args.folder).iterdir() if p.suffix.lower() in EXTS and not p.name.startswith("."))
     if not scans:

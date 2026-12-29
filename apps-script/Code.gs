@@ -130,10 +130,14 @@ function lcshList_(list) {
   }).filter(Boolean).join('; ');
 }
 
+/* Google Sheets treats an apostrophe at the start of a value as "keep as text" and drops it, also when a
+ * script writes the value. Doubling it keeps it: a headline such as 'Cain at Abel' is stored as typed. */
+function cellText_(v) { return typeof v === 'string' && v.charAt(0) === "'" ? "'" + v : v; }
+
 function appendRow_(key, obj) {
   var sh = sheet_(key);
   var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String);
-  var row = headers.map(function (h) { return obj[h] === undefined ? '' : obj[h]; });
+  var row = headers.map(function (h) { return obj[h] === undefined ? '' : cellText_(obj[h]); });
   var r = sh.getLastRow() + 1;
   var range = sh.getRange(r, 1, 1, row.length);
   range.setNumberFormat('@'); // keep "05", "1-2", "1994" exactly as typed
@@ -312,7 +316,7 @@ function saveArticle(a) {
 var CLIP_COLS = ['clipping_id', 'vf_number', 'sheet', 'newspaper', 'date', 'date_note', 'edition', 'section', 'pages',
   'headline', 'headline_english', 'creator', 'column_name', 'clipping_type', 'language', 'film_description_heading',
   'biographical_heading', 'corporate_name_heading', 'subject', 'lcsh_subject', 'abstract', 'scans', 'condition',
-  'access_conditions', 'indexing_history', 'checked_by', 'date_checked'];
+  'access_conditions', 'indexing_history', 'checked_by', 'date_checked', 'thumbnail'];
 var CLIP_TAB_COLS = {
   vfiles: ['vf_number', 'folder_title', 'film_description_heading', 'sheets', 'scanned', 'note'],
   newspapers: ['code', 'title', 'use_for', 'language', 'kind', 'place', 'years', 'earlier_title', 'later_title', 'note'],
@@ -428,6 +432,8 @@ function saveClipping(c) {
     added = added.concat(addNewHeadings_(c));
     row.clipping_id = id; row.vf_number = vf; row.sheet = sheet;
     row.scans = String(c.scans || '').trim() || (vf + '-' + sheet + '.pdf');
+    row.thumbnail = clipThumbUrl_(c.thumbnail);
+    if (row.thumbnail) ensureColumn_('clippings', 'thumbnail');
     row.access_conditions = CLIP_ACCESS;
     row.indexing_history = createdHistory_(row, c.indexer);
     appendRow_('clippings', row);
@@ -439,10 +445,12 @@ function updateClipping_(c) {
   var id = c.edit_id, added = addClipLists_(c), checkedNow = null;
   var fields = clipFields_(c);
   added = added.concat(addNewHeadings_(c));
+  if (c.thumbnail) ensureColumn_('clippings', 'thumbnail');
   var n = editRows_('clippings', function (r) { return r.clipping_id === id; }, function (r) {
     var upd = {};
     Object.keys(fields).forEach(function (k) { upd[k] = fields[k]; });
     if (c.scans !== undefined) upd.scans = String(c.scans || '').trim() || r.scans;
+    if (c.thumbnail) upd.thumbnail = clipThumbUrl_(c.thumbnail);
     upd.indexing_history = articleHistory_(r, upd, c.indexer);
     if (upd.indexing_history === String(r.indexing_history || '')) delete upd.indexing_history;
     if (c.checked_by !== undefined) {
@@ -454,6 +462,57 @@ function updateClipping_(c) {
   });
   if (!n && !readTab_('clippings').rows.some(function (r) { return r.clipping_id === id; })) throw new Error('Clipping ' + id + ' not found.');
   return { clipping_id: id, added: added, edited: true, checked: checkedNow };
+}
+
+/* Clipping scans from the form. The form makes the thumbnail in the browser (fitted in 480 px, faint UPFI logo
+ * lower right, as scripts/make_clipping_thumbs.py does) and sends it here with the original scan.
+ *   thumbnail  -> Drive folder "UPFI Newsclippings - thumbnails", shared "anyone with the link" so the sync can
+ *                 copy it to objects/web/clippings/ (the only image the public sees)
+ *   full scan  -> Drive folder "UPFI Newsclippings - full scans (private)", NOT shared: for requests in the reading room
+ * The row's thumbnail column keeps the thumbnail's address; the scans column keeps the scan's file name. */
+function clipFolder_(prop, name) {
+  var props = PropertiesService.getScriptProperties(), id = props.getProperty(prop);
+  if (id) { try { return DriveApp.getFolderById(id); } catch (e) { /* folder deleted: make a new one */ } }
+  var folder = DriveApp.createFolder(name);
+  props.setProperty(prop, folder.getId());
+  return folder;
+}
+
+function clipThumbUrl_(u) {
+  u = String(u || '').trim();
+  if (u && !/^https:\/\//.test(u)) throw new Error('The thumbnail must be an https:// address (use the Scan upload in the form).');
+  return u;
+}
+
+function uploadClippingImages(u) {
+  var sid = String(u.sheet_id || '').trim();
+  if (!/^VF\d{4}-\d{2,3}$/.test(sid)) throw new Error('Choose the folder and sheet first, so the scan can be named (e.g. VF0675-07).');
+  var stamp = Utilities.formatDate(new Date(), Session.getScriptTimeZone(), 'yyyyMMdd-HHmmss');
+  var t = String(u.thumb || '').match(/^data:(image\/(jpeg|png|webp));base64,(.+)$/);
+  if (!t) throw new Error('The thumbnail could not be made from that file. Use a PDF, JPEG or PNG scan.');
+  var tb = Utilities.base64Decode(t[3]);
+  if (tb.length > 2 * 1024 * 1024) throw new Error('The thumbnail is too large.');
+  var thumb = clipFolder_('clipThumbFolderId', 'UPFI Newsclippings - thumbnails')
+    .createFile(Utilities.newBlob(tb, t[1], sid + '_' + stamp + '.' + (t[2] === 'jpeg' ? 'jpg' : t[2])));
+  try {
+    thumb.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+  } catch (e) {
+    throw new Error('The thumbnail was saved to Drive, but Drive would not share it by link, so the website cannot copy it. Check your Google account\'s sharing settings.');
+  }
+  var out = { sheet_id: sid, thumbnail: 'https://lh3.googleusercontent.com/d/' + thumb.getId(), scan: '' };
+  if (u.scan) {
+    var m = String(u.scan).match(/^data:(application\/pdf|image\/(?:jpeg|png|webp|tiff));base64,(.+)$/);
+    if (!m) throw new Error('The full scan must be a PDF, JPEG, PNG or TIFF file.');
+    var bytes = Utilities.base64Decode(m[2]);
+    if (bytes.length > 25 * 1024 * 1024) throw new Error('That scan is over 25 MB. Save it at a lower resolution and try again.');
+    var ext = { 'application/pdf': 'pdf', 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/tiff': 'tif' }[m[1]];
+    var folder = clipFolder_('clipScanFolderId', 'UPFI Newsclippings - full scans (private)');
+    var name = sid + '.' + ext, old = folder.getFilesByName(name);
+    while (old.hasNext()) old.next().setName(sid + '_replaced-' + stamp + '.' + ext); // keep earlier scans, renamed
+    folder.createFile(Utilities.newBlob(bytes, m[1], name)); // private: not shared
+    out.scan = name;
+  }
+  return out;
 }
 
 /* Menu: make the clipping tabs if they are missing, and (re)set their dropdowns. Safe to run again. */
@@ -553,7 +612,7 @@ function importDraftArticles() {
     if (issuesWithArticles[o.issue_id]) { skipped++; return; }
     have[key] = 1;
     if (o.nature1_heading && types.indexOf(o.nature1_heading) < 0) o.nature1_heading = '';
-    add.push(headers.map(function (h) { return h === 'add' ? false : (o[h] === undefined ? '' : o[h]); }));
+    add.push(headers.map(function (h) { return h === 'add' ? false : (o[h] === undefined ? '' : cellText_(o[h])); }));
   });
   if (add.length) {
     var start = sh.getLastRow() + 1;
@@ -614,7 +673,7 @@ function addTickedDrafts() {
         access_conditions: issue.access_conditions || '', rightsstatement: issue.rightsstatement || '',
         indexing_history: today_() + ' (Created from ' + (col(r, 'source') || 'draft') + (indexer ? '; ' + indexer : '') + ')', originalorder: pad_(maxObj, 7)
       };
-      out.push(aheaders.map(function (h) { return o[h] === undefined ? '' : o[h]; }));
+      out.push(aheaders.map(function (h) { return o[h] === undefined ? '' : cellText_(o[h]); }));
       done.push(t.row);
     });
     if (out.length) {
@@ -664,7 +723,7 @@ function mergeAuthority_(key, url) {
     r.source = 'FIAF';
   });
   tab.rows.sort(function (a, b) { return a.heading.toLowerCase() < b.heading.toLowerCase() ? -1 : 1; });
-  var values = [headers].concat(tab.rows.map(function (r) { return headers.map(function (h) { return r[h] === undefined ? '' : r[h]; }); }));
+  var values = [headers].concat(tab.rows.map(function (r) { return headers.map(function (h) { return r[h] === undefined ? '' : cellText_(r[h]); }); }));
   if (sh.getMaxRows() < values.length + 50) sh.insertRowsAfter(sh.getMaxRows(), values.length + 50 - sh.getMaxRows());
   if (sh.getMaxColumns() < headers.length) sh.insertColumnsAfter(sh.getMaxColumns(), headers.length - sh.getMaxColumns());
   sh.clearContents();
@@ -695,7 +754,7 @@ function doPost(e) {
 function api_(p) {
   var out;
   try {
-    var saves = { saveClipping: saveClipping, saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, updateArticleFields: updateArticleFields, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
+    var saves = { saveClipping: saveClipping, uploadClippingImages: uploadClippingImages, saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, updateArticleFields: updateArticleFields, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
     if (p.fn === 'getFormData') {
       out = getFormData(['magazine', 'issue', 'article', 'cover', 'edit', 'clipping', 'clipedit'].indexOf(p.mode) > -1 ? p.mode : 'article');
     } else if (p.fn === 'getRecord') {
@@ -1334,7 +1393,7 @@ function editRows_(key, match, change) {
     while (b + 1 < changed.length && changed[b + 1][0] === changed[b][0] + 1) b++;
     var range = sh.getRange(changed[a][0] + 1, 1, b - a + 1, headers.length);
     range.setNumberFormat('@');
-    range.setValues(changed.slice(a, b + 1).map(function (c) { return c[1]; }));
+    range.setValues(changed.slice(a, b + 1).map(function (c) { return c[1].map(cellText_); })); // every cell is rewritten
     a = b + 1;
   }
   return changed.length;
