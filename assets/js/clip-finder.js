@@ -39,6 +39,18 @@
     return { rows: hit, close: hit.length > 0 };
   }
 
+  /* A Vertical File code as people type it: VF0675, vf 675, 0675, 675, or one sheet, VF0675-07. Else null. */
+  function vfCode(q) {
+    var m = /^\s*(vf)?[\s.-]*(\d{1,4})(?:\s*[-\/]\s*(\d{1,4})([a-z]?))?\s*$/i.exec(q || '');
+    return m && { prefix: !!m[1] || !!m[3], digits: m[2], number: +m[2], sheet: m[3] ? +m[3] : 0, letter: (m[4] || '').toLowerCase() };
+  }
+  /* Folders for a code: the exact number, or, while a VF code is still being typed, those that begin with it. */
+  function matchCode(rows, code) {
+    var exact = rows.filter(function (r) { return +r.vf.slice(2) === code.number; });
+    if (code.sheet || !code.prefix) return exact;
+    return exact.concat(rows.filter(function (r) { return exact.indexOf(r) < 0 && r.vf.slice(2).indexOf(code.digits) === 0; }));
+  }
+
   function readState(keys) {
     var p = new URLSearchParams(location.search), s = {};
     keys.forEach(function (k) { s[k] = p.get(k) || ''; });
@@ -66,7 +78,7 @@
 
     var rows = Array.prototype.map.call(grid.children, function (el) {
       var d = el.dataset, key = sortKey(d.film);
-      var r = { el: el, label: d.film, director: d.director, year: d.year, vf: d.vf, kind: d.kind, count: +d.count, key: key,
+      var r = { el: el, label: d.film, director: d.director, year: d.year, vf: d.vf, kind: d.kind, count: +d.count, sheets: (d.sheets || '').split(' '), key: key,
         letter: letterOf(key), decade: d.year ? d.year.slice(0, 3) + '0s' : '', href: el.querySelector('a').href };
       r.text = fold([d.film, d.director, d.year, d.vf].join(' ')); r.words = r.text.split(' '); r.within = [];
       return r;
@@ -97,6 +109,15 @@
     /* Folders for the present choices. Folders matched by their own title come before those matched by a heading inside. */
     function findFolders(q) {
       var h = chosen(), pool = h ? h.folders : S.kind === 'film' ? rows.filter(function (r) { return r.kind === 'film'; }) : rows;
+      var code = vfCode(q), byCode = code ? matchCode(pool, code) : [];
+      rows.forEach(function (r) { r.first = 1; });
+      if (code && (code.prefix || byCode.length)) {
+        byCode.forEach(function (r) { if (+r.vf.slice(2) === code.number) r.first = 0; });
+        /* a bare number can also be a year or part of a title */
+        var others = code.prefix ? [] : match(pool, q);
+        if (others.rows && !others.close) others.rows.forEach(function (r) { if (byCode.indexOf(r) < 0) byCode.push(r); });
+        return { rows: byCode, close: false, ranked: true };
+      }
       if (h || S.kind === 'film') return match(pool, q);
       var qs = words(q), m = match(pool.map(function (r) { return r.wide; }), q);
       var list = m.rows.map(function (w) { return w.row; });
@@ -213,7 +234,8 @@
     function suggest() {
       sug.textContent = ''; active = -1; box.removeAttribute('aria-activedescendant');
       var q = fold(box.value), h = chosen();
-      if (q.length < 2) return closeSuggest();
+      var code = vfCode(box.value), coded = code ? matchCode(rows, code) : [];
+      if (q.length < 2 && !coded.length) return closeSuggest();
       var best = function (x) { return x.key.indexOf(q) === 0 || fold(x.label).indexOf(q) === 0 ? 0 : 1; };
       var rank = function (a, b) { return best(a) - best(b) || byName(a, b); };
       var pool = h ? h.folders : rows.filter(function (r) { return !S.kind || r.kind === S.kind; });
@@ -221,11 +243,28 @@
       var hm = h ? { rows: [], close: false } : match(heads.filter(function (x) { return (!S.kind || x.kind === S.kind) && !(x.kind === 'film' && x.own.length); }), box.value);
       if (fm.close !== hm.close) { if (fm.close && hm.rows.length) fm.rows = []; if (hm.close && fm.rows.length) hm.rows = []; }
       var f = fm.rows.slice().sort(rank).map(function (r) {
-        return { label: r.label, kind: r.kind ? KIND[r.kind].name + ' folder' : 'Folder', note: [r.director, r.year, r.vf].filter(Boolean).join(' · '), go: function () { location.href = r.href; } };
+        return { label: r.label, kind: r.kind ? KIND[r.kind].name + ' folder' : 'Folder', note: [r.director, r.year, r.vf].filter(Boolean).join(' · '), href: r.href, go: function () { location.href = r.href; } };
       });
       var g = hm.rows.slice().sort(rank).map(function (x) {
         return { label: x.label, kind: KIND[x.kind].name, note: plural(x.n, 'clipping') + ' in ' + plural(x.folders.length, 'folder'), go: function () { choose(x); } };
       });
+      if (code && (code.prefix || coded.length)) {
+        var c = [];
+        coded.slice(0, 6).forEach(function (r) {
+          if (code.sheet) {
+            r.sheets.forEach(function (s) {
+              if (parseInt(s, 10) === code.sheet && (!code.letter || s.slice(-1) === code.letter)) {
+                c.push({ label: r.vf + '-' + s, kind: 'Clipping', note: 'Sheet ' + s + ' in ' + r.label, exact: true, go: function () { location.href = r.href.replace(/vf\/[^\/]*$/, 'c/' + r.vf + '-' + s + '.html'); } });
+              }
+            });
+          }
+          c.push({ label: r.label, kind: r.vf, note: code.sheet && !c.length ? 'Sheet ' + code.sheet + ' is not on the site. Open the folder.' : [r.director, r.year, plural(r.count, 'clipping')].filter(Boolean).join(' · '),
+            exact: code.prefix && !c.length && +r.vf.slice(2) === code.number, go: function () { location.href = r.href; } });
+        });
+        var seen = coded.map(function (r) { return r.href; });
+        f = c.concat(code.prefix ? [] : fm.close ? [] : f.filter(function (x) { return seen.indexOf(x.href) < 0; }));
+        if (code.prefix || hm.close) g = [];
+      }
       var room = 7, nf = Math.min(f.length, Math.max(4, room - g.length));
       shown = f.slice(0, nf).concat(g.slice(0, room - nf));
       shown.forEach(function (r, i) {
@@ -252,7 +291,7 @@
     });
     $('folderFinder').addEventListener('submit', function (e) {
       e.preventDefault();
-      if (active >= 0 && !sug.hidden) { shown[active].go(); return; }
+      if (!sug.hidden && (active >= 0 || (shown[0] && shown[0].exact))) { shown[Math.max(active, 0)].go(); return; } /* Enter on a full code opens it */
       closeSuggest(); box.blur();
     });
     $('ffSort').addEventListener('change', function () { S.sort = this.value === 'name' ? '' : this.value; S.show = STEP; render(); });

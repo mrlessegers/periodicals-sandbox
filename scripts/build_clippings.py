@@ -354,6 +354,7 @@ def build():
                           for t, v in by_paper.items()), key=lambda x: (x["title"] == rules.NOT_IDENTIFIED, -x["count"], x["title"]))
     folder_cards = [{"vf": vf, "title": folders[vf].get("folder_title", ""), **folder_parts(folders[vf]),
                      "kind": folder_kind(folders[vf]), "count": len(v),
+                     "sheets": " ".join(c["clipping_id"].split("-", 1)[1] for c in v),
                      "thumb": next((thumb(c) for c in v if thumb(c)), "")} for vf, v in sorted(by_folder.items())]
     write(OUT / "index.md", {
         "layout": "clippings-home", "title": "UPFI Newsclippings", "permalink": "/clippings/",
