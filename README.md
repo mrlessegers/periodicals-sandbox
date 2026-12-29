@@ -172,6 +172,8 @@ flowchart TD
         T4["Add batch articles ?mode=bulk"]
         T5["Issue covers ?mode=cover"]
         T6["Edit a record ?mode=edit"]
+        T7["New clipping ?mode=clipping"]
+        T8["Edit a clipping ?mode=clipedit"]
         REQS["Access requests /requests.html<br/>admins and named staff"]
         STF["Staff /staff.html<br/>admins only"]
     end
@@ -189,7 +191,7 @@ flowchart TD
     ITEM --> ISS
 
     HOME -.->|"footer: Staff sign in"| SIGN --> CATP
-    CATP --> T1 & T2 & T3 & T4 & T5 & T6
+    CATP --> T1 & T2 & T3 & T4 & T5 & T6 & T7 & T8
     CATP --> REQS
     CATP --> STF
     MAG -.->|"Edit this record (staff)"| T6
@@ -261,6 +263,8 @@ Visitors do not see the Catalogue menu link, the *Edit this record* buttons, or 
 
 The same forms run in two places: on the website's Catalogue page, and inside the Sheet from the **UPFI Index** menu. Both write to the Sheet. `catalogue.html` is generated from `apps-script/Form.html` by `scripts/build_catalogue_page.py`.
 
+The page's tabs come in two rows: first the kind of work (**Magazines**, **News clippings**, and **Administration** for those who can open it), then the tabs of that group. They are written once, in `_includes/staff-tabs.html`, for `catalogue.html`, `requests.html` and `staff.html`.
+
 | Catalogue tab | What it does |
 | --- | --- |
 | **New magazine** | Adds a Periodicals row; warns when a similar title exists |
@@ -269,7 +273,8 @@ The same forms run in two places: on the website's Catalogue page, and inside th
 | **Add batch articles** | Pick an issue once, then fill or paste an editable table of rows (title, creator, pages, Nature 1, up to two Nature 2 headings, abstract, language). Choosing an issue also loads its existing articles for editing |
 | **Issue covers** | Upload a cover photo or scan (stored in a Google Drive folder) or paste a web address |
 | **Edit a record** | Find a magazine, issue or article and correct it. Renaming a magazine or editing an issue updates the source heading and holdings of everything under it. Magazine, issue and article pages show signed-in staff an *Edit this record* button |
-| **Access requests**, **Staff** | See below; admins only |
+| **New clipping**, **Edit a clipping** | Under *News clippings*: the UPFI Newsclippings form and its finder |
+| **Access requests**, **Staff** | Under *Administration*. See below; admins only (access requests also open for named staff) |
 
 The Sheet's menu also has **Import FIAF authority lists**, **Import draft articles (Crossref, web)** and **Add ticked drafts to Articles…**, plus the set-up items for checking, staff sign-in and access requests. The full menu is described in [apps-script/README.md](apps-script/README.md).
 
