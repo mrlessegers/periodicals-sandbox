@@ -77,11 +77,65 @@ def folder_parts(f):
     Folder titles are written "1982 - Cain at Abel - Lino Brocka". A title in any other form is
     shown whole, with the director and year from the folder's film heading if it has one."""
     title = (f.get("folder_title") or "").strip()
+    if folder_kind(f) != "film":
+        return {"year": "", "film": title, "director": ""}
     m = re.match(r"^(\d{4})\s+-\s+(.+)\s+-\s+(.+)$", title)
     if m:
         return {"year": m.group(1), "film": m.group(2).strip(), "director": m.group(3).strip()}
     m = re.search(r"\([A-Z/ ]+, (.+), (\d{4})\)$", (f.get("film_description_heading") or "").split(";")[0].strip())
     return {"year": m.group(2) if m else "", "film": title, "director": m.group(1) if m else ""}
+
+
+# Kinds of heading in the folder finder: (kind, column, Browse key)
+KINDS = [("film", "film_description_heading", "film"), ("person", "biographical_heading", "per"),
+         ("org", "corporate_name_heading", "org"), ("subject", "subject", "sub"), ("subject", "lcsh_subject", "lcsh")]
+
+
+def heading_label(key, heading):
+    """'BROCKA, LINO' -> 'Brocka, Lino'; 'FESTIVALS/SAN SEBASTIAN. 1982' -> 'Festivals/San Sebastian. 1982'."""
+    if key == "lcsh":
+        return heading
+    if key == "film":
+        title, year, _ = build_pages.film_label(heading)
+        return f"{title} ({year})" if year else title
+    return "/".join(build_pages.smart_title(p) for p in heading.split("/"))
+
+
+def headings_of(row):
+    """[(kind, Browse key, heading)] for a clipping or a folder. Folder rows may lack some columns."""
+    out = []
+    for kind, field, key in KINDS:
+        show = build_pages.lcsh_display if key == "lcsh" else build_pages.display_heading
+        out += [(kind, key, show(h)) for h in build_pages.split_multi(row.get(field))]
+    return out
+
+
+def folder_kind(f):
+    """What a folder is about: the kind of the first heading on its Vertical Files row, else a film if
+    its title is written like one, else '' (shown under All only)."""
+    own = headings_of(f)
+    if own:
+        return own[0][0]
+    return "film" if re.match(r"^\d{4}\s+-\s+.+\s+-\s+", (f.get("folder_title") or "").strip()) else ""
+
+
+def finder_headings(by_folder, folders):
+    """Every heading in the published clippings and their folders, for the finder: kind, label, Browse
+    key and heading, clippings (n), positions of the folders that hold it (f) and of the folders about it (own)."""
+    found = {}
+    for pos, (vf, items) in enumerate(sorted(by_folder.items())):
+        for own, rows in ((True, [folders[vf]]), (False, items)):
+            for row in rows:
+                for kind, key, h in dict.fromkeys(headings_of(row)):
+                    e = found.setdefault((key, h), {"kind": kind, "label": heading_label(key, h), "key": key,
+                                                    "heading": h, "n": 0, "f": [], "own": []})
+                    if pos not in e["f"]:
+                        e["f"].append(pos)
+                    if own:
+                        e["own"].append(pos)
+                    else:
+                        e["n"] += 1
+    return sorted(found.values(), key=lambda e: (e["kind"], e["label"].lower()))
 
 
 def label(code_label):
@@ -275,7 +329,9 @@ def build():
                  for x in build_pages.split_multi(f.get("film_description_heading"))]
         write(OUT / "vf" / f"{vf}.md", {
             "layout": "vertical-file", "title": f"{vf}: {f.get('folder_title', '')}", "permalink": f"/clippings/vf/{vf}.html",
-            "vf": vf, "folder_title": f.get("folder_title", ""), "film": folder_parts(f)["film"], "films": films, "sheets": f.get("sheets", ""),
+            "vf": vf, "folder_title": f.get("folder_title", ""), "film": folder_parts(f)["film"], "kind": folder_kind(f),
+            "about": [{"key": k, "heading": h, "label": heading_label(k, h)} for kind, k, h in headings_of(f) if kind != "film"],
+            "films": films, "sheets": f.get("sheets", ""),
             "note": f.get("note", ""), "clippings": [summary(c) for c in items],
         })
 
@@ -296,11 +352,12 @@ def build():
                            "years": f"{min(year_of(c) for c in v)}–{max(year_of(c) for c in v)}" if any(year_of(c) for c in v) else "",
                            "meta": " · ".join(x for x in (papers[t].get("language", ""), papers[t].get("kind", ""), papers[t].get("place", "")) if x)}
                           for t, v in by_paper.items()), key=lambda x: (x["title"] == rules.NOT_IDENTIFIED, -x["count"], x["title"]))
-    folder_cards = [{"vf": vf, "title": folders[vf].get("folder_title", ""), **folder_parts(folders[vf]), "count": len(v),
+    folder_cards = [{"vf": vf, "title": folders[vf].get("folder_title", ""), **folder_parts(folders[vf]),
+                     "kind": folder_kind(folders[vf]), "count": len(v),
                      "thumb": next((thumb(c) for c in v if thumb(c)), "")} for vf, v in sorted(by_folder.items())]
     write(OUT / "index.md", {
         "layout": "clippings-home", "title": "UPFI Newsclippings", "permalink": "/clippings/",
-        "papers": paper_cards, "folders": folder_cards,
+        "papers": paper_cards, "folders": folder_cards, "headings": finder_headings(by_folder, folders),
         "recent": [summary(c) for c in sorted(published, key=lambda c: c.get("date") or year_of(c))[:8]],
         "preview": preview,
     })

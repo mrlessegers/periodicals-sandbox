@@ -484,9 +484,20 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
 .vf-title { font-family: $serif; font-weight: 700; line-height: 1.2; margin: .2rem 0; }
 .vf-count { font-size: .8rem; color: $muted; padding-bottom: .7rem !important; }
 .vf-by { font-size: .8rem; color: $muted; }
-.clip-tabs { display: flex; border-bottom: 2px solid $ink; margin: 0 0 1rem; }
-.clip-tabs button { flex: 1; max-width: 14rem; border: 0; background: none; padding: .7rem .5rem; font-weight: 600; color: $muted; }
-.clip-tabs button[aria-selected=true] { background: $ink; color: #fff; }
+.clip-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: $rule; border: 1px solid $rule; border-bottom: 2px solid $ink; margin: 0 0 1rem;
+  button { border: 0; background: $paper; padding: .7rem .3rem; font-size: .92rem; font-weight: 600; color: $muted; }
+  button[aria-pressed=true] { background: $ink; color: #fff; } }
+.clip-chosen { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.25rem; background: #fff; border: 1px solid $rule; border-left: 3px solid $crimson; padding: .8rem 1rem; margin: 0 0 1rem;
+  div { flex: 1 1 16rem; }
+  span { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: $crimson; }
+  b { font-family: $serif; font-size: 1.25rem; }
+  a { font-size: .9rem; }
+  button { border: 1px solid $muted; background: #fff; padding: .3rem .8rem; font-size: .9rem; } }
+.clip-headings { margin: 0 0 1.5rem;
+  button { display: flex; width: 100%; justify-content: space-between; align-items: baseline; gap: 1rem; border: 0; border-bottom: 1px solid $rule; background: none; padding: .75rem 0; text-align: left; }
+  b { font-family: $serif; font-size: 1.08rem; color: $ink; }
+  button:hover b { color: $crimson; }
+  span { flex: none; max-width: 45%; font-size: .82rem; color: $muted; text-align: right; } }
 .clip-finder { background: $paper-2; border: 1px solid $rule; padding: 1rem; margin: 0 0 1rem;
   > label { font-weight: 600; margin-bottom: .4rem; }
   input { width: 100%; font-size: 1.1rem; padding: .7rem .85rem; border: 1px solid $muted; background: #fff; }
@@ -497,6 +508,7 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
   ul { position: absolute; z-index: 20; left: 0; right: 0; top: 100%; margin: 0; padding: 0; list-style: none; background: #fff; border: 1px solid $muted; box-shadow: 0 .5rem 1.2rem rgba($ink, .2); }
   li { padding: .6rem .85rem; cursor: pointer; border-bottom: 1px solid $rule; }
   li b { font-family: $serif; }
+  li i { float: right; margin-left: .75rem; font-style: normal; font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: $crimson; }
   li span { display: block; font-size: .8rem; color: $muted; }
   li[aria-selected=true], li:hover { background: $paper-2; } }
 .clip-chips { display: flex; gap: .35rem; overflow-x: auto; margin-top: .7rem; padding-bottom: .25rem;
@@ -510,7 +522,7 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
 .clip-visit { border-left: 3px solid $crimson; background: $paper-2; padding: .8rem 1rem; margin: 0 0 1rem; p { margin: 0 0 .6rem; font-size: .92rem; } }
 .clip-step { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; font-size: .9rem; color: $muted;
   a { padding: .4rem 0; font-weight: 600; } > * { align-self: center; } }
-.clip-tabs [hidden], .clip-finder[hidden], .clip-count[hidden], .clip-more[hidden], .clip-row[hidden], .clip-year[hidden] { display: none; }
+.clip-chosen[hidden], .clip-headings[hidden], #folderGrid[hidden], #ffAlso[hidden], .clip-chips[hidden], .clip-tools [hidden], .clip-finder[hidden], .clip-count[hidden], .clip-more[hidden], .clip-row[hidden], .clip-year[hidden] { display: none; }
 #folderGrid.as-list { --bs-gutter-y: 0;
   > .col { width: 100%; flex: 0 0 100%; }
   .vf-card { display: grid; grid-template-columns: 48px 1fr auto; column-gap: .85rem; padding: .6rem 0; background: none; border-width: 0 0 1px; box-shadow: none; }
@@ -531,6 +543,9 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
 /* desktop: use the width (two columns of clippings, finder fields side by side) */
 @media (min-width: 992px) {
   .clip-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+  .clip-headings { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+  .clip-tabs { display: flex; gap: 0; background: none; border-width: 0 0 2px;
+    button { padding: .7rem 1.3rem; } }
   .clip-list > .clip-year { grid-column: 1 / -1; }
   .clip-finder { padding: 1.25rem 1.5rem; }
   .clip-suggest { max-width: 44rem; }
