@@ -2,23 +2,23 @@
 # One newspaper clipping. Data: clippings/c/<ID>.md, written by scripts/build_clippings.py
 layout: default
 ---
-{%- assign browse = '/browse.html' | relative_url -%}
-{%- assign vf_url = '/clippings/vf/' | append: page.vf | append: '.html' | relative_url -%}
-{%- assign paper_url = '/clippings/papers/' | append: page.newspaper_slug | append: '.html' | relative_url -%}
+{%- capture browse %}{% include_cached url.html to='/browse.html' %}{% endcapture -%}
+{%- capture vf_url %}{% include_cached url.html to='/clippings/vf/' %}{{ page.vf }}.html{% endcapture -%}
+{%- capture paper_url %}{% include_cached url.html to='/clippings/papers/' %}{{ page.newspaper_slug }}.html{% endcapture -%}
 {%- assign h = page.headings -%}
 {%- assign n_head = h.films.size | plus: h.people.size | plus: h.organisations.size | plus: h.subjects.size | plus: h.lcsh.size -%}
 <article class="article-record clipping-record">
 <div class="article-head">
   <div class="container py-4">
     <nav aria-label="breadcrumb"><ol class="breadcrumb mb-3">
-      <li class="breadcrumb-item"><a href="{{ '/clippings/' | relative_url }}">Clippings</a></li>
+      <li class="breadcrumb-item"><a href="{% include_cached url.html to='/clippings/' %}">Clippings</a></li>
       <li class="breadcrumb-item"><a href="{{ vf_url }}">{{ page.vf }}</a></li>
       <li class="breadcrumb-item active" aria-current="page">Sheet {{ page.sheet }}</li>
     </ol></nav>
     {%- if page.folder_count > 1 %}<nav class="clip-step" aria-label="Clippings in this folder">
-      {% if page.prev %}<a href="{{ '/clippings/c/' | append: page.prev.id | append: '.html' | relative_url }}">&larr; Previous</a>{% else %}<span></span>{% endif %}
+      {% if page.prev %}<a href="{% include_cached url.html to='/clippings/c/' %}{{ page.prev.id }}.html">&larr; Previous</a>{% else %}<span></span>{% endif %}
       <span>{{ page.position }} of {{ page.folder_count }}</span>
-      {% if page.next %}<a href="{{ '/clippings/c/' | append: page.next.id | append: '.html' | relative_url }}">Next &rarr;</a>{% else %}<span></span>{% endif %}
+      {% if page.next %}<a href="{% include_cached url.html to='/clippings/c/' %}{{ page.next.id }}.html">Next &rarr;</a>{% else %}<span></span>{% endif %}
     </nav>{% endif %}
     {%- if page.preview %}<div class="alert alert-warning py-2">Not yet checked. This record is shown in a preview only; the public site shows it once it has been checked.</div>{% endif %}
     <p class="article-kicker mb-2"><span class="badge clip-badge">Clipping</span> <a href="{{ browse }}#n1={{ page.type | url_encode }}">{{ page.type | escape }}</a>{% if page.language != "" %} <span class="sep">·</span> {{ page.language | escape }}{% endif %}</p>
@@ -90,8 +90,8 @@ layout: default
     </div>
   </div>
   <nav class="article-pager row g-3 mt-5" aria-label="Previous and next clipping in this folder">
-    <div class="col-md-6">{% if page.prev %}<a class="pager-card" href="{{ '/clippings/c/' | append: page.prev.id | append: '.html' | relative_url }}"><span class="pager-dir">&larr; Previous in {{ page.vf }}</span><span class="pager-title">{{ page.prev.headline | escape }}</span></a>{% endif %}</div>
-    <div class="col-md-6">{% if page.next %}<a class="pager-card text-md-end" href="{{ '/clippings/c/' | append: page.next.id | append: '.html' | relative_url }}"><span class="pager-dir">Next in {{ page.vf }} &rarr;</span><span class="pager-title">{{ page.next.headline | escape }}</span></a>{% endif %}</div>
+    <div class="col-md-6">{% if page.prev %}<a class="pager-card" href="{% include_cached url.html to='/clippings/c/' %}{{ page.prev.id }}.html"><span class="pager-dir">&larr; Previous in {{ page.vf }}</span><span class="pager-title">{{ page.prev.headline | escape }}</span></a>{% endif %}</div>
+    <div class="col-md-6">{% if page.next %}<a class="pager-card text-md-end" href="{% include_cached url.html to='/clippings/c/' %}{{ page.next.id }}.html"><span class="pager-dir">Next in {{ page.vf }} &rarr;</span><span class="pager-title">{{ page.next.headline | escape }}</span></a>{% endif %}</div>
   </nav>
 </div>
 </article>

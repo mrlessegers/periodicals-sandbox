@@ -3,17 +3,17 @@
 layout: page
 ---
 <nav aria-label="breadcrumb"><ol class="breadcrumb">
-  <li class="breadcrumb-item"><a href="{{ '/clippings/' | relative_url }}">Clippings</a></li>
+  <li class="breadcrumb-item"><a href="{% include_cached url.html to='/clippings/' %}">Clippings</a></li>
   <li class="breadcrumb-item active" aria-current="page">{{ page.vf }}</li>
 </ol></nav>
 <p class="article-kicker mb-1">Vertical File {{ page.vf }}</p>
 <h1>{{ page.folder_title | escape }}</h1>
-<p class="lead">{% for f in page.films %}<a href="{{ '/browse.html' | relative_url }}#film={{ f.heading | url_encode }}"><em>{{ f.title | escape }}</em></a>{% if f.director %}, {{ f.director | escape }}{% endif %}{% if f.year %}, {{ f.year }}{% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}{% if page.films.size > 0 and page.about.size > 0 %}; {% endif %}{% for a in page.about %}<a href="{{ '/browse.html' | relative_url }}#{{ a.key }}={{ a.heading | url_encode }}">{{ a.label | escape }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}
+<p class="lead">{% for f in page.films %}<a href="{% include_cached url.html to='/browse.html' %}#film={{ f.heading | url_encode }}"><em>{{ f.title | escape }}</em></a>{% if f.director %}, {{ f.director | escape }}{% endif %}{% if f.year %}, {{ f.year }}{% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}{% if page.films.size > 0 and page.about.size > 0 %}; {% endif %}{% for a in page.about %}<a href="{% include_cached url.html to='/browse.html' %}#{{ a.key }}={{ a.heading | url_encode }}">{{ a.label | escape }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}
   {% if page.films.size > 0 or page.about.size > 0 %}· {% endif %}{{ page.clippings.size }} clipping{% if page.clippings.size != 1 %}s{% endif %}{% if page.sheets != "" %} on {{ page.sheets }} sheets{% endif %}</p>
 <div class="clip-visit">
   <p><b>View the full scans in person.</b> This page shows thumbnails. The full scans can only be viewed in the reading room; they are not sent or put online.</p>
   <button type="button" class="btn btn-sm btn-outline-secondary" data-reqlist-add data-text="Request a visit to view this folder" data-id="{{ page.vf }}" data-label="Newsclippings folder {{ page.vf }}: {{ page.film | escape }}" data-url="{{ page.url | relative_url }}">Request a visit to view this folder</button>
-  <a data-reqlist-after hidden class="small ms-2" href="{{ '/request-access.html' | relative_url }}">Choose a date and send request &rarr;</a>
+  <a data-reqlist-after hidden class="small ms-2" href="{% include_cached url.html to='/request-access.html' %}">Choose a date and send request &rarr;</a>
 </div>
 {%- if page.note != "" %}<p>{{ page.note | escape }}</p>{% endif %}
 <ul class="clip-list list-unstyled">{% for c in page.clippings %}{% include clipping-card.html c=c %}{% endfor %}</ul>

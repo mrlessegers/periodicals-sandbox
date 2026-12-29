@@ -3,7 +3,7 @@
   include.g = {"f": films, "p": people & organisations, "t": TV, "s": subjects, "l": LC subjects}; each entry [label, heading, note].
   Long groups show the first few and a "+N more" button (handled by assets/js/heading-groups.js).
 {%- endcomment -%}
-{%- assign g = include.g -%}{%- assign b = '/browse.html' | relative_url -%}
+{%- assign g = include.g -%}{%- capture b %}{% include_cached url.html to='/browse.html' %}{% endcapture -%}
 {%- if g.f or g.p or g.t or g.s or g.l -%}
 <div class="hg">
   {%- if g.s %}<div class="hg-row hg-subjects"><span class="hg-label">Subjects</span><div class="hg-items">{% for x in g.s %}<a class="hg-subject{% if forloop.index > 8 %} hg-extra{% endif %}" href="{{ b }}#sub={{ x[1] | url_encode }}">{{ x[0] | escape }}</a>{% endfor %}{% if g.s.size > 8 %}<button type="button" class="hg-toggle" data-more="+{{ g.s.size | minus: 8 }} more">+{{ g.s.size | minus: 8 }} more</button>{% endif %}</div></div>{% endif %}

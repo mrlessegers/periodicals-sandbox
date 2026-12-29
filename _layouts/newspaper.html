@@ -3,7 +3,7 @@
 layout: page
 ---
 <nav aria-label="breadcrumb"><ol class="breadcrumb">
-  <li class="breadcrumb-item"><a href="{{ '/clippings/' | relative_url }}">Clippings</a></li>
+  <li class="breadcrumb-item"><a href="{% include_cached url.html to='/clippings/' %}">Clippings</a></li>
   <li class="breadcrumb-item active" aria-current="page">{{ page.newspaper | escape }}</li>
 </ol></nav>
 <h1>{{ page.newspaper | escape }}</h1>
@@ -24,4 +24,4 @@ layout: page
 {%- assign last = "none" %}
 <ul class="clip-list list-unstyled" id="clipList">{% for c in page.clippings %}{% assign y = c.sort | slice: 0, 4 %}{% if y != last %}{% assign last = y %}<li class="clip-year" data-year="{{ y }}"><h2>{% if y == "" %}Date unknown{% else %}{{ y }}{% endif %}</h2><span></span></li>{% endif %}{% include clipping-card.html c=c no_paper=true %}{% endfor %}</ul>
 {%- if page.clippings.size > 12 %}<button type="button" class="clip-more" id="pfMore" hidden>Show more clippings</button>
-<script src="{{ '/assets/js/clip-finder.js' | relative_url }}"></script>{% endif %}
+<script src="{% include_cached url.html to='/assets/js/clip-finder.js' %}"></script>{% endif %}

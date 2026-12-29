@@ -1,17 +1,26 @@
 <!doctype html>
 <html lang="en" class="h-100">
   <head prefix="og: http://ogp.me/ns#">
-    {% include head/head.html %}
+    {%- comment -%} The head, masthead, menu and footer are the same on every page, so they are built once and
+    reused (include_cached). Page title and address are filled in after; anything else that changes them must be a parameter. {%- endcomment -%}
+    {%- capture page_title %}{{ page.title | escape }}{% endcapture -%}
+    {%- capture page_address %}{{ page.url | absolute_url }}{% endcapture -%}
+    {%- assign has_title = false %}{% if page.title %}{% assign has_title = true %}{% endif -%}
+    {%- assign no_index = false %}{% if page.noindex == true or layout.noindex == true %}{% assign no_index = true %}{% endif -%}
+    {%- capture head_html %}{% include_cached head/head.html layout=page.layout has_title=has_title noindex=no_index %}{% endcapture -%}
+    {%- assign nav_stubs = site.data.config-nav | map: 'stub' -%}
+    {%- assign nav_url = '' %}{% if nav_stubs contains page.url %}{% assign nav_url = page.url %}{% endif %}
+    {{ head_html | replace: '@@PAGE-TITLE@@', page_title | replace: '@@PAGE-ADDRESS@@', page_address }}
   </head>
   <body class="d-flex flex-column h-100">
     <div id="skip-to-content"><a href="#maincontent">Skip to main content</a></div>
-    {% include collection-banner.html %}
-    {% include collection-nav.html %}
+    {% include_cached collection-banner.html %}
+    {% include_cached collection-nav.html url=nav_url %}
     <main id="maincontent" role="main" class="flex-shrink-0">
     {{ content }}
     </main>
-    {% include footer.html %}
-    {% include foot.html %}
-    {% include scroll-to-top.html %}
+    {% include_cached footer.html %}
+    {% if layout.gallery or page.gallery or page.custom-foot or layout.custom-foot %}{% include foot.html %}{% else %}{% include_cached foot.html %}{% endif %}
+    {% include_cached scroll-to-top.html %}
   </body>
 </html>
