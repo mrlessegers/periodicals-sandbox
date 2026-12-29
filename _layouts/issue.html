@@ -3,8 +3,8 @@
 layout: page
 ---
 <nav aria-label="breadcrumb"><ol class="breadcrumb">
-  <li class="breadcrumb-item"><a href="{{ '/magazines/' | relative_url }}">Magazines</a></li>
-  <li class="breadcrumb-item"><a href="{{ '/magazines/' | append: page.magazine_slug | append: '.html' | relative_url }}">{{ page.magazine | escape }}</a></li>
+  <li class="breadcrumb-item"><a href="{% include_cached url.html to='/magazines/' %}">Magazines</a></li>
+  <li class="breadcrumb-item"><a href="{% include_cached url.html to='/magazines/' %}{{ page.magazine_slug }}.html">{{ page.magazine | escape }}</a></li>
   <li class="breadcrumb-item active" aria-current="page">{{ page.label | escape }}</li>
 </ol></nav>
 <div class="row">
@@ -26,7 +26,7 @@ layout: page
       {%- if page.location != "" %}<dt class="col-sm-3">Shelf location</dt><dd class="col-sm-9">{{ page.location | escape }}</dd>{% endif %}
       <dt class="col-sm-3">Access</dt><dd class="col-sm-9">{% if page.access_conditions != "" %}{{ page.access_conditions | escape }}{% endif %}
         <div class="issue-request"><button type="button" class="btn btn-sm btn-outline-secondary" data-reqlist-add data-id="{{ page.issue_id | escape }}" data-label="{{ page.title | escape }}" data-url="{{ page.url | relative_url }}">Add to request list</button>
-          <a data-reqlist-after hidden class="small ms-2" href="{{ '/request-access.html' | relative_url }}">View list and send request &rarr;</a></div></dd>
+          <a data-reqlist-after hidden class="small ms-2" href="{% include_cached url.html to='/request-access.html' %}">View list and send request &rarr;</a></div></dd>
       {%- if page.history.size > 0 %}<dt class="col-sm-3">Indexing history</dt><dd class="col-sm-9"><ol class="history-list">
         {%- for e in page.history %}<li><time datetime="{{ e.date }}">{{ e.date_display }}</time> <span class="hist-action">{{ e.action | escape }}</span>{% if e.who != "" %} <span class="hist-who">{{ e.who | escape }}</span>{% endif %}{% if e.note != "" %} <span class="hist-note">({{ e.note | escape }})</span>{% endif %}</li>{% endfor %}
       </ol></dd>
@@ -41,7 +41,7 @@ layout: page
   {%- for a in page.articles %}
   <li class="art-row" data-find="{{ a.find | escape }}">
     <div class="art-meta">{% if a.pages != "" %}<span>{{ a.pages | escape }}</span>{% endif %}{% if a.nature != "" %}<span>{{ a.nature | escape }}</span>{% endif %}{% if a.creator != "" %}<span>by {{ a.creator | escape }}</span>{% endif %}</div>
-    <a class="art-title" href="{{ '/articles/' | append: a.id | append: '.html' | relative_url }}">{{ a.title }}</a>
+    <a class="art-title" href="{% include_cached url.html to='/articles/' %}{{ a.id }}.html">{{ a.title }}</a>
     {%- if a.abstract != "" %}<p class="art-abstract">{{ a.abstract | escape }}</p>{% endif %}
     {% include heading-groups.html g=a.headings %}
   </li>
@@ -50,10 +50,10 @@ layout: page
 <p id="issueNone" class="text-muted" style="display:none">No articles in this issue match.</p>
 
 <nav class="d-flex justify-content-between my-4" aria-label="Other issues">
-  <span>{% if page.prev %}<a href="{{ '/issues/' | append: page.prev.id | append: '.html' | relative_url }}">&laquo; {{ page.prev.label | escape }}</a>{% endif %}</span>
-  <span>{% if page.next %}<a href="{{ '/issues/' | append: page.next.id | append: '.html' | relative_url }}">{{ page.next.label | escape }} &raquo;</a>{% endif %}</span>
+  <span>{% if page.prev %}<a href="{% include_cached url.html to='/issues/' %}{{ page.prev.id }}.html">&laquo; {{ page.prev.label | escape }}</a>{% endif %}</span>
+  <span>{% if page.next %}<a href="{% include_cached url.html to='/issues/' %}{{ page.next.id }}.html">{{ page.next.label | escape }} &raquo;</a>{% endif %}</span>
 </nav>
-<script src="{{ '/assets/js/heading-groups.js' | relative_url }}"></script>
+<script src="{% include_cached url.html to='/assets/js/heading-groups.js' %}"></script>
 <script>
 var issueFilter = document.getElementById('issueFilter');
 issueFilter.addEventListener('input', function () {

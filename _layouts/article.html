@@ -2,16 +2,16 @@
 # One article record. Data: front matter written by scripts/build_articles.py
 layout: default
 ---
-{%- assign browse = '/browse.html' | relative_url -%}
-{%- assign issue_url = '/issues/' | append: page.issue_id | append: '.html' | relative_url -%}
-{%- assign mag_url = '/magazines/' | append: page.magazine_slug | append: '.html' | relative_url -%}
+{%- capture browse %}{% include_cached url.html to='/browse.html' %}{% endcapture -%}
+{%- capture issue_url %}{% include_cached url.html to='/issues/' %}{{ page.issue_id }}.html{% endcapture -%}
+{%- capture mag_url %}{% include_cached url.html to='/magazines/' %}{{ page.magazine_slug }}.html{% endcapture -%}
 {%- assign h = page.headings -%}
 {%- assign n_head = h.films.size | plus: h.people.size | plus: h.organisations.size | plus: h.tv.size | plus: h.subjects.size | plus: h.lcsh.size -%}
 <article class="article-record" itemscope itemtype="https://schema.org/Article">
 <div class="article-head">
   <div class="container py-4">
     <nav aria-label="breadcrumb"><ol class="breadcrumb mb-3">
-      <li class="breadcrumb-item"><a href="{{ '/magazines/' | relative_url }}">Magazines</a></li>
+      <li class="breadcrumb-item"><a href="{% include_cached url.html to='/magazines/' %}">Magazines</a></li>
       <li class="breadcrumb-item"><a href="{{ mag_url }}">{{ page.magazine | escape }}</a></li>
       <li class="breadcrumb-item"><a href="{{ issue_url }}">{{ page.issue_label | escape }}</a></li>
       <li class="breadcrumb-item active" aria-current="page">Article {{ page.position }} of {{ page.issue_total }}</li>
@@ -32,7 +32,7 @@ layout: default
       <div class="col-lg-3 text-lg-end">
         <a class="btn btn-warning" href="#cite">Cite this article</a>
         <div class="article-request mt-2"><button type="button" class="btn btn-sm btn-outline-secondary" data-reqlist-add data-text="Add issue to request list" data-id="{{ page.issue_id | escape }}" data-label="{{ page.magazine | append: ', ' | append: page.issue_label | escape }}" data-url="{{ issue_url }}" data-article="{{ page.title | strip_html | truncate: 120 }}{% if page.page_range != "" %}, {% if page.page_range contains '–' %}pp.{% else %}p.{% endif %} {{ page.page_range }}{% endif %}">Add issue to request list</button>
-          <div><a data-reqlist-after hidden class="small" href="{{ '/request-access.html' | relative_url }}">View list and send request &rarr;</a></div></div>
+          <div><a data-reqlist-after hidden class="small" href="{% include_cached url.html to='/request-access.html' %}">View list and send request &rarr;</a></div></div>
       </div>
     </div>
   </div>
@@ -143,7 +143,7 @@ layout: default
         <div class="section-label mb-2">In this issue</div>
         <ol class="list-unstyled mb-2">
           {%- for n in page.nearby %}
-          <li{% if n.here %} class="here" aria-current="page"{% endif %}>{% if n.here %}<span>{{ n.title }}</span>{% else %}<a href="{{ '/articles/' | append: n.id | append: '.html' | relative_url }}">{{ n.title }}</a>{% endif %}<small>{{ n.pages | escape }}</small></li>
+          <li{% if n.here %} class="here" aria-current="page"{% endif %}>{% if n.here %}<span>{{ n.title }}</span>{% else %}<a href="{% include_cached url.html to='/articles/' %}{{ n.id }}.html">{{ n.title }}</a>{% endif %}<small>{{ n.pages | escape }}</small></li>
           {%- endfor %}
         </ol>
         <a class="small fw-semibold" href="{{ issue_url }}">All {{ page.issue_total }} articles &rarr;</a>
@@ -152,9 +152,9 @@ layout: default
   </div>
 
   <nav class="article-pager row g-3 mt-5" aria-label="Previous and next article in this issue">
-    <div class="col-md-6">{% if page.prev %}<a class="pager-card" href="{{ '/articles/' | append: page.prev.id | append: '.html' | relative_url }}"><span class="pager-dir">&larr; Previous in issue</span><span class="pager-title">{{ page.prev.title }}</span></a>{% endif %}</div>
-    <div class="col-md-6">{% if page.next %}<a class="pager-card text-md-end" href="{{ '/articles/' | append: page.next.id | append: '.html' | relative_url }}"><span class="pager-dir">Next in issue &rarr;</span><span class="pager-title">{{ page.next.title }}</span></a>{% endif %}</div>
+    <div class="col-md-6">{% if page.prev %}<a class="pager-card" href="{% include_cached url.html to='/articles/' %}{{ page.prev.id }}.html"><span class="pager-dir">&larr; Previous in issue</span><span class="pager-title">{{ page.prev.title }}</span></a>{% endif %}</div>
+    <div class="col-md-6">{% if page.next %}<a class="pager-card text-md-end" href="{% include_cached url.html to='/articles/' %}{{ page.next.id }}.html"><span class="pager-dir">Next in issue &rarr;</span><span class="pager-title">{{ page.next.title }}</span></a>{% endif %}</div>
   </nav>
 </div>
 </article>
-<script src="{{ '/assets/lib/spotlight.bundle.js' | relative_url }}"></script>
+<script src="{% include_cached url.html to='/assets/lib/spotlight.bundle.js' %}"></script>

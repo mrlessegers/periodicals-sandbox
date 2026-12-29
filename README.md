@@ -199,7 +199,7 @@ flowchart TD
     ART -.->|"Edit this record (staff)"| T6
 ```
 
-The top menu shows Home, Magazines, Browse, Indexes (with the six index pages), About and, for signed-in staff, Catalogue (`_data/config-nav.csv`). The search box in the menu opens `/search/`. A few CollectionBuilder pages are still in `pages/` but not in the menu: `/data.html`, `/timeline.html`, `/map.html`, `/locations.html`. `sitemap.xml` lists every page for search engines (the site is set to `noindex` while it is a sandbox).
+The top menu shows Home, Magazines, Browse, Indexes (with the six index pages), About and, for signed-in staff, Catalogue (`_data/config-nav.csv`). The search box in the menu opens `/search/`. CollectionBuilder's own data table, timeline, map and locations pages, and the data files only they used, were removed because nothing linked to them and they slowed every build. `sitemap.xml` lists every page for search engines (the site is set to `noindex` while it is a sandbox).
 
 ## What the site offers
 
@@ -299,6 +299,8 @@ The **Sync from Google Sheet** Action (`.github/workflows/sync-from-sheet.yml`) 
 3. makes web copies of new covers and page scans (`make_web_images.py --pages`);
 4. writes the title-case review list (`title_case.py`);
 5. rebuilds the site data and pages (`build_site_data.py`), commits, and GitHub Pages publishes the site.
+
+**Build time.** GitHub Pages stops a build at about 10 minutes, so the parts shared by every page (head, masthead, menu, footer) are built once and reused with `include_cached` in `_layouts/default.html`. If you add something to them that differs from page to page, pass it as a parameter there, or every page will show the first page's value.
 
 Generated files (`_data/upfifilmperiodical-index.csv`, `magazines/`, `issues/`, `articles/`, `indexes/`, `assets/data/`, `catalogue.html`) are rebuilt by scripts. **Edit the Sheet (or `Form.html`), not these files.**
 
