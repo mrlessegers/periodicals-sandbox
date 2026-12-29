@@ -1,6 +1,6 @@
 {%- comment -%} One clipping in a list. include.c = a summary from build_clippings.py {%- endcomment -%}
 {%- assign c = include.c -%}
-<li class="clip-row" data-year="{{ c.sort | slice: 0, 4 }}">
+<li class="clip-row" data-year="{{ c.sort | slice: 0, 4 }}" data-type="{{ c.type | escape }}">
   <a class="clip-thumb" href="{{ '/clippings/c/' | append: c.id | append: '.html' | relative_url }}" tabindex="-1" aria-hidden="true">{% if c.thumb != "" %}<img src="{{ c.thumb }}" alt="" loading="lazy">{% endif %}</a>
   <div>
     <div class="clip-kicker"><span class="badge clip-badge">Clipping</span> {{ c.type | escape }}{% unless c.checked %} <span class="badge bg-warning text-dark">Not yet checked</span>{% endunless %}</div>

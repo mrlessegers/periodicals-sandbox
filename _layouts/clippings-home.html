@@ -5,8 +5,10 @@ layout: page
 {%- assign st = site.data['clippings-stats'] -%}
 <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item active" aria-current="page">Clippings</li></ol></nav>
 <h1>UPFI Newsclippings</h1>
-<p class="lead">Film news, features, reviews, photos and ads cut from Philippine newspapers and kept in the UPFI Film Archives' Vertical Files, one folder per film. Catalogued to UPFI's own clipping rules, with the same subject, film and people headings as the Periodical Index.</p>
+<p class="lead">Film news, features, reviews, photos and ads cut from Philippine newspapers and kept in the UPFI Film Archives' Vertical Files. Catalogued to UPFI's own clipping rules, with the same subject, film and people headings as the Periodical Index.</p>
 {%- if page.preview %}<div class="alert alert-warning">Preview: unchecked records are shown. On the public site only checked clippings appear.</div>{% endif %}
+{%- assign finder = false %}{% if page.folders.size > 12 %}{% assign finder = true %}{% endif -%}
+{%- capture stats %}
 <div class="clip-stats">
   <div><b>{{ st.folders_fmt }}</b><span>Vertical File folder{% if st.folders != 1 %}s{% endif %}</span></div>
   <div><b>{{ st.newspapers_fmt }}</b><span>newspapers</span></div>
@@ -14,21 +16,64 @@ layout: page
   <div><b>{{ st.clippings_checked_fmt }}</b><span>checked and published</span></div>
   {%- if st.year_from %}<div><b>{% if st.year_from == st.year_to %}{{ st.year_from }}{% else %}{{ st.year_from }}–{{ st.year_to }}{% endif %}</b><span>dates covered</span></div>{% endif %}
 </div>
+{%- endcapture %}
+{%- unless finder %}{{ stats }}{% endunless %}
 
 {%- if page.folders.size == 0 %}
 <p class="text-muted">No clippings are published yet. Clippings appear here once they have been checked.</p>
 {%- else %}
-<h2 class="h3 mt-4">Vertical Files</h2>
-<div class="row row-cols-2 row-cols-md-4 row-cols-lg-5 g-3 mb-4">
+{%- if finder %}
+<div class="clip-tabs" id="clipKinds" role="group" aria-label="Browse the clippings by">
+  <button type="button" data-kind="" aria-pressed="true">All</button>
+  <button type="button" data-kind="film" aria-pressed="false">Films</button>
+  <button type="button" data-kind="person" aria-pressed="false">Personalities</button>
+  <button type="button" data-kind="org" aria-pressed="false">Organisations</button>
+  <button type="button" data-kind="subject" aria-pressed="false">Subjects</button>
+  <button type="button" data-kind="papers" aria-pressed="false">Newspapers</button>
+</div>
+{%- endif %}
+<section id="panelFolders">
+<h2 class="h3 mt-4{% if finder %} visually-hidden{% endif %}">Vertical Files</h2>
+{%- if finder %}
+<form class="clip-finder" id="folderFinder" role="search" hidden>
+  <label for="ffQ" id="ffLabel">Find a film, person, organisation or subject</label>
+  <div class="clip-suggest">
+    <input type="search" id="ffQ" placeholder="Name, title or VF code" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ffSuggest" aria-autocomplete="list">
+    <ul id="ffSuggest" role="listbox" aria-label="Suggestions" hidden></ul>
+  </div>
+  <div class="clip-chips" id="ffDecades" role="group" aria-label="Decade"></div>
+  <div class="clip-chips" id="ffLetters" role="group" aria-label="First letter"></div>
+</form>
+<div class="clip-chosen" id="ffChosen" hidden>
+  <div><span id="ffChosenKind"></span><b id="ffChosenLabel"></b></div>
+  <a id="ffChosenBrowse" href="{{ '/browse.html' | relative_url }}">See its clippings and magazine articles</a>
+  <button type="button" id="ffChosenClear">Clear</button>
+</div>
+<div class="clip-count" id="folderCount" hidden>
+  <span id="ffCount" role="status"></span>
+  <span class="clip-tools">
+    <select id="ffSort" aria-label="Sort folders by"><option value="name">Title A–Z</option><option value="year">Oldest first</option><option value="new">Newest first</option><option value="vf">Folder number</option><option value="count">Most clippings</option></select>
+    <button type="button" id="ffView">List</button>
+  </span>
+</div>
+{%- endif %}
+<div class="row row-cols-2 row-cols-md-4 row-cols-lg-5 g-3 mb-4" id="folderGrid">
   {%- for f in page.folders %}
-  <div class="col"><a class="vf-card" href="{{ '/clippings/vf/' | append: f.vf | append: '.html' | relative_url }}">
+  <div class="col" data-film="{{ f.film | escape }}" data-director="{{ f.director | escape }}" data-year="{{ f.year }}" data-vf="{{ f.vf }}" data-count="{{ f.count }}" data-kind="{{ f.kind }}" data-sheets="{{ f.sheets }}"><a class="vf-card" href="{{ '/clippings/vf/' | append: f.vf | append: '.html' | relative_url }}">
     {% if f.thumb != "" %}<img src="{{ f.thumb }}" alt="" loading="lazy">{% endif %}
-    <span class="vf-no">{{ f.vf }}</span><span class="vf-title">{{ f.title | escape }}</span><span class="vf-count">{{ f.count }} clipping{% if f.count != 1 %}s{% endif %}</span>
+    <span class="vf-no">{{ f.vf }}</span><span class="vf-title">{{ f.film | escape }}</span>{% if f.director != "" or f.year != "" %}<span class="vf-by">{{ f.director | escape }}{% if f.director != "" and f.year != "" %}, {% endif %}{{ f.year }}</span>{% elsif f.kind == "person" %}<span class="vf-by">Personality</span>{% elsif f.kind == "org" %}<span class="vf-by">Organisation</span>{% elsif f.kind == "subject" %}<span class="vf-by">Subject</span>{% endif %}<span class="vf-count">{{ f.count }} clipping{% if f.count != 1 %}s{% endif %}</span>
   </a></div>
   {%- endfor %}
 </div>
+{%- if finder %}<button type="button" class="clip-more" id="ffMore" hidden>Show more</button>
+<h2 class="h4" id="ffAlso" hidden>Films inside other folders</h2>
+<ul class="clip-headings list-unstyled" id="ffHeadings" hidden></ul>
+<button type="button" class="clip-more" id="ffMoreHeadings" hidden>Show more</button>
+<script type="application/json" id="ffData">{{ page.headings | jsonify | replace: "</", "<\/" }}</script>{% endif %}
+</section>
 
-<h2 class="h3">Newspapers</h2>
+<section id="panelPapers">
+<h2 class="h3" id="papers-h">Newspapers</h2>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 mb-4">
   {%- for p in page.papers %}
   <div class="col"><a class="paper-card" href="{{ '/clippings/papers/' | append: p.slug | append: '.html' | relative_url }}">
@@ -38,8 +83,13 @@ layout: page
   </a></div>
   {%- endfor %}
 </div>
+</section>
 
+{%- unless finder %}
 <h2 class="h3">Earliest clippings</h2>
 <ul class="clip-list list-unstyled">{% for c in page.recent %}{% include clipping-card.html c=c %}{% endfor %}</ul>
+{%- endunless %}
+{%- if finder %}<script src="{{ '/assets/js/clip-finder.js' | relative_url }}"></script>{% endif %}
 {%- endif %}
-<p class="small text-muted mt-4">The public site shows thumbnails only. Full scans can be requested at the UPFI Film Archives &amp; Library. Search and Browse cover both the Periodical Index and the clippings.</p>
+{% if finder %}{{ stats }}{% endif %}
+<p class="small text-muted mt-4">The site shows thumbnails only. Full scans can only be viewed in person in the reading room of the UPFI Film Archives &amp; Library; they are not sent or put online. Search and Browse cover both the Periodical Index and the clippings.</p>

@@ -8,15 +8,15 @@ permalink: /request-access.html
   <div class="container">
     <p class="kicker">Access and visits</p>
     <h1>Request access</h1>
-    <p class="about-lede">Ask to consult periodicals in the UPFI Film Archives &amp; Library reading room. Send your request at least two working days before your visit. Staff will reply by email.</p>
+    <p class="about-lede">Ask to consult periodicals and newsclippings in the UPFI Film Archives &amp; Library reading room. Send your request at least two working days before your visit. Staff will reply by email.</p>
   </div>
 </header>
 <div class="container req-wrap">
   <form id="reqForm" class="req-form" novalidate>
     <div class="req-f">
-      <label id="r_listLabel">Periodicals you want to consult <span class="rq">*</span></label>
+      <label id="r_listLabel">Periodicals and clipping folders you want to consult <span class="rq">*</span></label>
       <ul class="req-list" id="r_list" aria-labelledby="r_listLabel" hidden></ul>
-      <div class="req-empty" id="r_listEmpty">Your request list is empty. Use <b>Add to request list</b> on any issue or article page while you browse, or type the periodicals below.</div>
+      <div class="req-empty" id="r_listEmpty">Your request list is empty. Use <b>Add to request list</b> on any issue or article page, or <b>Request a visit</b> on a clippings folder, or type what you need below.</div>
       <div class="req-hint" data-reqlist-note></div>
       <label for="r_periodicals" class="mt-2" style="font-weight:600;font-size:.9rem">Other periodicals, or details for staff</label>
       <textarea id="r_periodicals" rows="2" maxlength="1500" placeholder="Titles not in the index, or specific articles and pages. One per line."></textarea>
@@ -52,7 +52,7 @@ permalink: /request-access.html
     <fieldset class="req-f">
       <legend>Will you need photocopies or scans?</legend>
       <div class="req-chips">{%- assign copies = "Yes|No|Not sure" | split: "|" -%}{% for a in copies %}<label><input type="radio" name="copies" value="{{ a }}"><span>{{ a }}</span></label>{% endfor %}</div>
-      <div class="req-hint">Copying needs staff approval, and some issues cannot be copied.</div>
+      <div class="req-hint">Copying needs staff approval, and some issues cannot be copied. Full scans of newsclippings are for viewing in the reading room only.</div>
     </fieldset>
     <div class="req-hp" aria-hidden="true"><label>Leave this empty <input id="r_website" type="text" tabindex="-1" autocomplete="off"></label></div>
     <label class="req-consent"><input type="checkbox" id="r_consent"> <span>I agree that UPFI uses these details only to handle this request, in line with the Data Privacy Act of 2012 (see <a href="{{ '/about.html#privacy' | relative_url }}" target="_blank" rel="noopener">Privacy</a>). <span class="rq">*</span></span></label>
