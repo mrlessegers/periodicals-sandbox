@@ -9,9 +9,20 @@ Records follow the indexing standards of the International Federation of Film Ar
 
 > This repository is the **sandbox** for the redesign. It is where changes are tried before they reach the live index at [upfifilmarchives/periodicals](https://github.com/upfifilmarchives/periodicals). Nothing here changes the live site.
 
+**Which document do I need?**
+
+| You want to | Read |
+| --- | --- |
+| Understand, change, deploy or copy the site | this README |
+| Use the site: search it, catalogue in it, check records, answer access requests | [Manual of Operations](docs/manual-of-operations.md) |
+| See what was decided, what is finished and what is still to be built | [Handoff](docs/handoff.md) |
+| Install or update the Google Sheet's script | [apps-script/README.md](apps-script/README.md) |
+
 ## Contents
 
 - [At a glance](#at-a-glance)
+- [How the site works](#how-the-site-works)
+- [Changing the basic elements of the site](#changing-the-basic-elements-of-the-site)
 - [Workflow map](#workflow-map)
 - [Site map](#site-map)
 - [What the site offers](#what-the-site-offers)
@@ -27,6 +38,8 @@ Records follow the indexing standards of the International Federation of Film Ar
 - [Images](#images)
 - [Scripts and GitHub Actions](#scripts-and-github-actions)
 - [Setting up and deploying](#setting-up-and-deploying)
+- [Looking after the site](#looking-after-the-site)
+- [Troubleshooting](#troubleshooting)
 - [Replicating or copying this setup](#replicating-or-copying-this-setup)
 - [Repository layout](#repository-layout)
 - [UPFI local rules](#upfi-local-rules)
@@ -36,13 +49,236 @@ Records follow the indexing standards of the International Federation of Film Ar
 
 | | |
 | --- | --- |
-| **What** | Article-level index of film periodicals: 167 titles, 792 issues, about 14,500 article records (figures from `sheets/` at the time of writing; the home and About pages show live counts) |
-| **Site generator** | [CollectionBuilder-GH](https://github.com/CollectionBuilder/collectionbuilder-gh): Jekyll, Bootstrap, Lunr search, published by GitHub Pages |
+| **What** | Article-level index of film periodicals: 166 titles, 792 issues and 14,585 article records, plus the first newspaper clippings (1 January 2027; the home and About pages show live counts) |
+| **Site generator** | [CollectionBuilder-GH](https://github.com/CollectionBuilder/collectionbuilder-gh): Jekyll and Bootstrap, published by GitHub Pages. Search and Browse run in the reader's browser from one data file (`assets/data/browse.json`) |
 | **Source of truth** | A Google Sheet (the cataloguing workbook). The repository keeps a CSV copy of each tab in `sheets/` |
 | **Build** | Python scripts in `scripts/` turn the CSVs into the site's data file and one page per magazine, issue and article |
 | **Staff back end** | Google Apps Script bound to the Sheet (`apps-script/Code.gs`, `Form.html`), published as a web app. There is no other server |
 | **Sign-in** | Google sign-in for staff; roles *indexer* and *admin* |
 | **Standards** | FIAF P.I.P. Indexing Rules and FIAFCat Procedures v1.4; FIAF country codes; LCSH; RDA sentence case for titles |
+
+## How the site works
+
+The public site is a set of ready-made web pages. There is no database behind it and no server to look after. Three free services do the work:
+
+| Part | Service | Its job |
+| --- | --- | --- |
+| **The records** | Google Sheet | The only place records are kept. Everything else is made from it |
+| **The staff tools** | Google Apps Script, attached to the Sheet | Saves what staff enter on the website's forms, checks who is signed in, emails access requests |
+| **The public pages** | GitHub | Keeps the site's files, rebuilds the pages when records change, and publishes them |
+
+**What happens to a record**
+
+1. An indexer saves a record, in a form on the website, in a form in the Sheet, or by typing in the Sheet. All three write to the same tabs.
+2. Several times a day, GitHub downloads the Sheet as CSV files into `sheets/`.
+3. A script checks every record against the FIAF and UPFI rules. One error in the magazine tabs stops the run, and the site stays as it was.
+4. If there are no errors, Python scripts write one small page file for each magazine, issue, article and clipping, plus the data file that Search and Browse use.
+5. GitHub Pages puts those files through the templates in `_layouts/` and publishes the result. This takes about three minutes.
+
+**Three kinds of files.** Before changing anything, check which kind it is:
+
+| Kind | Where | How to change it |
+| --- | --- | --- |
+| **Records** | the Google Sheet | With the forms or in the Sheet. Changes made to `sheets/` on GitHub are overwritten at the next sync |
+| **Generated files** | `magazines/`, `issues/`, `articles/`, `indexes/`, `clippings/`, `assets/data/`, `catalogue.html`, `_data/upfifilmperiodical-index.csv` and the `_data/*-stats.json` files | Never by hand. Change the Sheet, the script or `Form.html` that makes them |
+| **The site itself** | `_config.yml`, `_data/` (menu and theme), `_layouts/`, `_includes/`, `_sass/`, `assets/`, `pages/` | On GitHub, as described in the next section |
+
+Data moves one way, from the Sheet to the site and to the Other Sheet. Nothing typed on GitHub or in the Other Sheet goes back to the Sheet.
+
+## Changing the basic elements of the site
+
+### How to make a change safely
+
+You need a GitHub account with write access to this repository. Small text changes need no other software.
+
+1. Open the file on GitHub and click the **pencil** (*Edit this file*).
+2. Make the change, then click **Commit changes…**.
+3. Choose **Create a new branch for this commit and start a pull request**. The pull request shows exactly what will change, and nothing is published yet.
+4. Read it over and click **Merge pull request**. The site rebuilds in about three minutes. Reload the page with Ctrl+Shift+R (Cmd+Shift+R on a Mac).
+
+**To undo a change**, open the merged pull request and click **Revert**, then merge the new pull request it makes.
+
+Change one thing at a time. If a page looks wrong afterwards, you will know why. For anything larger than text, [build the site on your own computer](#setting-up-and-deploying) first.
+
+### Where everything is
+
+| To change | Open |
+| --- | --- |
+| Site name, tagline, description, organisation | [`_config.yml`](_config.yml) |
+| Menu | [`_data/config-nav.csv`](_data/config-nav.csv) |
+| Home page | [`_layouts/home-infographic.html`](_layouts/home-infographic.html) |
+| About page: collections, access rules, opening hours, privacy, AI use, credits | [`pages/about.md`](pages/about.md) |
+| Access request form | [`pages/request-access.html`](pages/request-access.html) |
+| Introductions on Search and Browse | [`pages/search.md`](pages/search.md), [`pages/browse.md`](pages/browse.md) |
+| Footer | [`_includes/footer.html`](_includes/footer.html) |
+| Dark band at the top, with logo and name | [`_includes/collection-banner.html`](_includes/collection-banner.html) |
+| Logo and browser-tab icon | `assets/img/`, `favicon.ico` |
+| Colours and fonts | [`_sass/_custom.scss`](_sass/_custom.scss), [`_data/theme.yml`](_data/theme.yml), [`_data/config-theme-colors.csv`](_data/config-theme-colors.csv) |
+| Layout of one kind of page | `_layouts/`: `magazines`, `magazine`, `issue`, `article`, `clippings-home`, `vertical-file`, `clipping`, `newspaper`, `heading-index`, `search`, `browse` |
+| Citation box | [`_includes/cite-box.html`](_includes/cite-box.html). The citations themselves are written by `scripts/build_articles.py` and `scripts/build_clippings.py` |
+| Staff tabs | [`_includes/staff-tabs.html`](_includes/staff-tabs.html) |
+| Cataloguing forms | [`apps-script/Form.html`](apps-script/Form.html) and [`apps-script/Code.gs`](apps-script/Code.gs) |
+| A record, cover or heading | The Google Sheet, never this repository |
+
+### Site name, tagline and description
+
+In `_config.yml`:
+
+```yaml
+title: UPFI Film Periodical Index (SANDBOX)
+tagline: An index of film periodicals from the UPFI Film Archives & Library
+description: "The UPFI Film Periodical Index is a curated, searchable database …"
+organization-name: "UPFI Film Archives & Library"
+organization-link: https://www.facebook.com/…
+```
+
+- `title` appears in the top band, the home page, the footer, browser tabs and search engine results. At launch, remove the words ` (SANDBOX)`, with the space in front. The small **Sandbox** badge beside the name has to be removed separately: in `_includes/collection-banner.html`, delete the part of the line that reads `{% if is_sandbox %} … {% endif %}`. (It was meant to follow the title, but it always shows.)
+- `description` is the paragraph under "A finding aid for film writing" on the home page, and it is also in the footer.
+- `organization-link` is where the name under "The archive" in the footer leads.
+- Keep the quotation marks around any text that contains a colon.
+
+### Menu
+
+Each line of `_data/config-nav.csv` is one menu item: its name, its address, and the menu it belongs under.
+
+```csv
+display_name,stub,dropdown_parent
+About,/about.html
+Indexes,
+Subjects,/subjects.html,Indexes
+```
+
+- **Rename or reorder:** change the name, or move the line.
+- **Remove:** delete the line. The page still exists for anyone with its address.
+- **Add:** add a line with the new page's address.
+- **Dropdown:** an item with no address becomes a dropdown, and lines that name it in the third column go inside it.
+- Put quotation marks around a name that contains a comma.
+- The footer's *Explore* list follows the same file. The line for `/catalogue.html` is shown only to signed-in staff.
+
+### Home page
+
+Everything on it is in `_layouts/home-infographic.html`, from top to bottom:
+
+| What you see | What to look for in the file |
+| --- | --- |
+| Opening sentence | `hero-lead` |
+| Example text in the search box | `placeholder="Search by film, director, critic or subject"` |
+| Two buttons under the search box | `Browse magazines`, `Filter all articles` |
+| Figures (magazines, issues, articles, years) | `stats-bar`. The numbers are counted from the records, so do not type them |
+| "On the shelf" covers | `coverReel`. A random choice of covers at every visit |
+| "A finding aid for film writing" | `section-title`. Its paragraph is `description` in `_config.yml` |
+| Four cards (Magazines, Browse & filter, Film personalities, Film titles) | `way-in` |
+| Frequent subjects | the line with `featured-terms.html`. Add `max=8` inside it to show eight instead of five |
+
+To leave out a whole block, delete it from its `<section …>` to the matching `</section>`.
+
+### About page
+
+`pages/about.md` is written in Markdown: `## Heading`, `**bold**`, `*italic*`, `- list item`, `[words](address)`. Change the text freely, with three cautions:
+
+- Leave the parts in `{{ … }}` and `{% … %}` alone. They fill in the current counts and links.
+- Keep `{#privacy}` and `{#ai-use}` after their headings. The footer, the sign-in page and the Google sign-in settings link to them.
+- The orange notes marked `<span class="todo">…</span>` are reminders of missing details: a contact email or phone, the UP Diliman Data Protection Officer's contact, and the project lead. Replace the whole span with the real text.
+
+**Opening hours and address** appear in two places. Change both: `pages/about.md` and the function `emailRequester_` in `apps-script/Code.gs`, which writes them in the emails to readers.
+
+### Adding a new page
+
+1. Create a file in `pages/`, for example `pages/visit.md`:
+
+   ```markdown
+   ---
+   title: Plan a visit
+   layout: page-narrow
+   permalink: /visit.html
+   ---
+
+   ## Before you come
+
+   Your text here.
+   ```
+
+2. Add it to the menu with the line `Plan a visit,/visit.html` in `_data/config-nav.csv`.
+
+To link to another page of the site from your text, write `[About]({{ '/about.html' | relative_url }})`, so the link still works if the site moves.
+
+### Logo and icons
+
+Replace these files with new ones of the **same name**:
+
+| File | Size now | Where it shows |
+| --- | --- | --- |
+| `assets/img/upfi-logo.png` | 87 × 160 px, transparent | Top band, and the watermark on clipping thumbnails |
+| `assets/img/favicon-32.png`, `favicon.ico` | 32 × 32 px; 16 × 16 px and larger | Browser tab |
+| `assets/img/apple-touch-icon.png` | 180 × 180 px | Phone home screen |
+
+A logo with different proportions also needs the `width` and `height` in `_includes/collection-banner.html` changed. Thumbnails that were already made keep the old watermark.
+
+### Colours
+
+The palette is at the top of `_sass/_custom.scss`:
+
+| Name | Colour | Used for |
+| --- | --- | --- |
+| `$ink` | `#141210` | Top band, footer, headings |
+| `$paper`, `$paper-2` | `#faf7f1`, `#f1ebe0` | Page background, shaded bands |
+| `$crimson`, `$crimson-dark` | `#8e1b1b`, `#6b1212` | Links, buttons, the figures on the home page |
+| `$amber` | `#d9a21b` | Small accents and the Sandbox badge |
+| `$muted`, `$rule` | `#6d655c`, `#e2d9ca` | Secondary text, thin lines |
+
+**To change the crimson**, change it in all of these, or the site will show two reds:
+
+1. `$crimson` and `$crimson-dark` in `_sass/_custom.scss`
+2. `link-color` in `_data/theme.yml`
+3. `primary` in `_data/config-theme-colors.csv` (buttons)
+4. `--crimson` near the top of `staff.html`, `requests.html`, `sign-in.html` and `apps-script/Form.html`, then [republish the forms](#cataloguing-forms)
+
+Keep text dark enough to read against the page background.
+
+### Fonts
+
+Headings use Playfair Display and text uses Inter. Both are stored in `assets/fonts/`, so the site does not load them from Google. To change one, add its `.woff2` files to that folder, edit the matching `@font-face` lines in `_sass/_custom.scss`, and then change `$serif` there (headings) or `base-font-family` in `_data/theme.yml` (text). The general text size is `base-font-size` in `_data/theme.yml`.
+
+### Collections
+
+Collection descriptions are in `pages/about.md`. Which collection an issue belongs to comes from the `source` column of the Issues tab. A new collection with its own number series also needs changes in the form and the checks: see `ISSUE_PREFIX` in `Code.gs` and the identifier rule in `scripts/validate.py`.
+
+### Lists used by the forms
+
+| List | Where |
+| --- | --- |
+| Staff accounts and roles | The **Staff** tab on the website |
+| Names offered under *Checked by* | Everyone with a staff account, plus `INDEXERS` in `Code.gs`. The forms follow the staff list at once. For the dropdown in the Sheet, run **UPFI Index → Set up checking** again. Also add the name to `data/indexers.csv`, which the publishing check uses to spot misspelled names |
+| Newspapers, Vertical File folders | Their tabs in the Sheet, or the clipping form |
+| Clipping types | The *Clipping types* tab |
+| Months in the issue form | `MONTHS` in `Form.html` |
+| People, films, subjects, organisations, TV titles | Their tabs in the Sheet |
+| Countries, Nature 1 and 2 | Fixed FIAF lists. Do not change them |
+| Who receives access requests | `REQUEST_INBOXES` in `Code.gs`. The addresses on the About page are typed separately |
+| Kinds of reader on the request form | `REQUEST_AFFILIATIONS` and `UP_AFFILIATIONS` in `Code.gs` **and** the list in `pages/request-access.html`. The wording must match exactly |
+
+### Cataloguing forms
+
+The forms exist in two copies, so a change is finished only after every step that applies:
+
+1. Edit `apps-script/Form.html` or `apps-script/Code.gs` in this repository.
+2. If `Form.html` changed, run `python3 scripts/build_catalogue_page.py` and commit the new `catalogue.html` with it. The website's copy is then up to date.
+3. In the Sheet, open **Extensions → Apps Script** and paste the whole file over the old one. Save, and reload the Sheet.
+4. If `Code.gs` changed, choose **Deploy → Manage deployments → Edit (pencil) → Version: New version → Deploy**. Never choose *New deployment*: that gives the script a new address, and the website would still use the old one.
+
+**Adding a field to the records** touches five places: the column in the Sheet, `Form.html`, `Code.gs`, the script that builds the page (`scripts/build_articles.py`, `build_pages.py` or `build_clippings.py`) and its layout in `_layouts/`. Add a rule to `scripts/validate.py` if the field must follow one.
+
+### Clipping thumbnails
+
+The size, watermark position and strength are set twice: at the top of `scripts/make_clipping_thumbs.py` (`STYLE`, `LOGO_SIZE`, `OPACITY`), and in the scan-upload part of `Form.html` (`CLIP_BOX`, `CLIP_LOGO_SIZE`, `CLIP_OPACITY`). Change both. At the present size, readers can make out a headline but not the article, which fits the rule that full scans are seen only in the reading room.
+
+### How often the site updates
+
+The schedule is the `cron` line in `.github/workflows/sync-from-sheet.yml`. `"17 * * * *"` means 17 minutes past every hour. GitHub treats this as a request and really runs it a few times a day, so a more frequent schedule would not help much. To publish at once, use [**Run workflow**](https://github.com/mrlessegers/periodicals-sandbox/actions/workflows/sync-from-sheet.yml).
+
+### Letting search engines find the site
+
+The site asks search engines not to list it while it is a sandbox. At launch, change `noindex: true` to `noindex: false` in `_config.yml`.
 
 ## Workflow map
 
@@ -74,7 +310,7 @@ flowchart TD
     subgraph SHEET["Google Sheet (cataloguing workbook)"]
         D1["Periodicals / Issues / Articles tabs"]
         D2["Authority tabs<br/>(new headings marked 'to be checked')"]
-        D3["indexing_history<br/>(Edited; name) (Checked; name)"]
+        D3["indexing_history<br/>(Created; name) (Indexed; name)<br/>(Edited; name) (Checked; name)"]
     end
 
     subgraph CHK["4. Check"]
@@ -159,6 +395,10 @@ flowchart TD
         BIO["Film personalities /biographical.html"]
         CORP["Film organisations /corporate.html"]
         TITLES["Film titles /titles.html"]
+        CLIP["Clippings /clippings/<br/>folders, finder once there are more than 12"]
+        VF["Folder /clippings/vf/VF0675.html"]
+        CLIPREC["Clipping /clippings/c/VF0675-07.html<br/>thumbnail, record, citation"]
+        PAPER["Newspaper /clippings/papers/…<br/>its clippings by year"]
         ABOUT["About /about.html<br/>collections, standards, access, privacy"]
         REQ["Request access /request-access.html<br/>request list, visit form"]
     end
@@ -179,7 +419,11 @@ flowchart TD
     end
 
     HOME --> MAGS --> MAG --> ISS --> ART
+    HOME --> CLIP --> VF --> CLIPREC
+    CLIP --> PAPER --> CLIPREC
+    VF --> REQ
     HOME --> BROWSE --> ART
+    BROWSE --> CLIPREC
     HOME --> SEARCH --> ART
     HOME --> IDX
     IDX --> SUBJ & LCS & BIO & CORP & TITLES
@@ -199,17 +443,18 @@ flowchart TD
     ART -.->|"Edit this record (staff)"| T6
 ```
 
-The top menu shows Home, Magazines, Browse, Indexes (with the six index pages), About and, for signed-in staff, Catalogue (`_data/config-nav.csv`). The search box in the menu opens `/search/`. CollectionBuilder's own data table, timeline, map and locations pages, and the data files only they used, were removed because nothing linked to them and they slowed every build. `sitemap.xml` lists every page for search engines (the site is set to `noindex` while it is a sandbox).
+The top menu shows Home, Magazines, Clippings, Browse, Indexes (with the six index pages), About and, for signed-in staff, Catalogue (`_data/config-nav.csv`). The search box in the menu opens `/search/`. CollectionBuilder's own data table, timeline, map and locations pages, and the data files only they used, were removed because nothing linked to them and they slowed every build. `sitemap.xml` lists every page for search engines (the site is set to `noindex` while it is a sandbox).
 
 ## What the site offers
 
 - **Magazines**: a cover wall of every title, or a sortable list. Each magazine page lists its issues by year and lets you search all of its articles.
-- **Issue and article pages**: the contents of each issue, with abstracts and headings. Every article has its own page with a citation, its FIAF headings and any LC subject headings.
+- **Issue and article pages**: the contents of each issue, with abstracts and headings. Every article has its own page with a citation in Chicago, MLA or APA style, its FIAF headings and any LC subject headings.
+- **Clippings**: the UPFI Newsclippings by Vertical File folder and by newspaper, with a small thumbnail of each. The full scan is for the reading room only.
 - **Browse**: filters for magazine, year, type of article, people, films, subjects and LC subject headings.
 - **Search**: plain words or fielded queries such as `author:"Lumbera"`, `film:Himala`, `subject:censorship`, `year:1985`, with `OR` and `-` (NOT).
 - **Indexes**: A–Z lists of subjects, LC subjects, film personalities, organisations and film titles, with *see* and *see also* references.
 - **Request access**: readers add issues or articles to a request list and send it as one reading-room request. Staff manage requests on the Requests page.
-- **Catalogue** (staff): forms to add or edit magazines, issues and articles, in batches if needed, and to upload covers.
+- **Catalogue** (staff): forms to add or edit magazines, issues, articles and clippings, in batches if needed, and to upload covers and clipping scans.
 
 ## Collections
 
@@ -219,7 +464,7 @@ The UPFI Film Archives & Library holds three collections. The About page describ
 | --- | --- | --- |
 | **Teddy Co Film Periodical Collection** (donated December 2024) | All 792 issues catalogued so far | Issues tab `source` = `Teddy Co Collection`, `location` = `Teddy Co Periodical Collection Section`, identifiers `UPFI-TCC-PER-NNNNN` |
 | **UPFI Film Periodical Collection** (the Institute's own magazines and journals) | Not yet catalogued | Planned: `source` = `UPFI Periodicals Collection`, identifiers `UPFI-PER-…` |
-| **UPFI Newsclippings** (Philippine press clippings since 1976) | Pilot: Vertical File VF0675 (10 clippings, not yet checked) | Its own tabs and records, `sheets/clippings/`; see [UPFI Newsclippings](#upfi-newsclippings) |
+| **UPFI Newsclippings** (Philippine press clippings since 1976) | Pilot: Vertical File VF0675 (10 clippings, 9 checked and on the site) | Its own tabs and records, `sheets/clippings/`; see [UPFI Newsclippings](#upfi-newsclippings) |
 
 The collection is recorded on each **issue**, not on the magazine, because one magazine title can be held in more than one collection. The Issues tab's `copies` column records duplicate copies of the same issue.
 
@@ -280,7 +525,7 @@ The Sheet's menu also has **Import FIAF authority lists**, **Import draft articl
 
 ## Checking and edit history
 
-- Every save from the forms adds `(Edited; name)` to the record's `indexing_history`, but only when something changed. Typing in the Sheet adds `(Edited in the Sheet; name)` once per row per day, using the name each indexer sets under **My name for Sheet edits…**.
+- The forms write the record's `indexing_history`. A new record gets `(Created; name)`. Adding subject headings, in the same save or later, adds `(Indexed; name)`. Any other change adds `(Edited; name)`, and a save that changes nothing adds nothing. Typing in the Sheet adds `(Edited in the Sheet; name)` once per row per day, using the name each indexer sets under **My name for Sheet edits…**.
 - **Checking.** Picking a name in the Articles tab's **Checked by** column fills **Date checked** and adds `(Checked; name)` to the history; clearing it adds `(Check removed)`. In the forms, an article's edit view has a Checking section, an issue's edit view shows how many of its articles are checked and offers **Mark unchecked articles as checked**, and the Edit finder ticks checked articles. An issue's status is worked out from its articles (`scripts/checking.py`). Past "Entry Checked" history notes count as checks.
 - New headings proposed from the form carry a *to be checked* note and `source = UPFI local`, so a checker can filter for them in the authority tabs.
 
@@ -288,7 +533,7 @@ The Sheet's menu also has **Import FIAF authority lists**, **Import draft articl
 
 Visitors ask to consult periodicals in the reading room at `/request-access.html`. Issue and article pages have **Add to request list**; the list (kept in the browser) is sent as one request. No sign-in is needed. The script saves each request to a separate, private spreadsheet with a number such as `AR-20261215-001` and emails `upfi.research.upd@up.edu.ph` and `upfi.archives.upd@up.edu.ph` with Reply-to set to the requester. UPFI and other UP System users must give a UP student or employee number.
 
-Admins (and staff named under *Access request staff…*) manage requests at `/requests.html`: status New, Approved, Scheduled, Done or Declined, visit date, time and note, and **Save and email requester**. Requests are refused for weekends and for dates less than two working days ahead, and are kept for six months (see the About page's Privacy section). Setup is in [apps-script/README.md](apps-script/README.md#access-requests).
+Admins (and staff named under *Access request staff…*) manage requests at `/requests.html`: status New, Approved, Scheduled, Done or Declined, visit date, time and note, and **Save and email requester**. Requests are refused for weekends and for dates less than two working days ahead. The About page promises that they are deleted after six months. Nothing in the script does this, so an admin has to delete the old rows by hand. Setup is in [apps-script/README.md](apps-script/README.md#access-requests).
 
 ## Publishing: the sync and its checks
 
@@ -302,7 +547,7 @@ The **Sync from Google Sheet** Action (`.github/workflows/sync-from-sheet.yml`) 
 
 **Build time.** GitHub Pages stops a build at about 10 minutes, so the parts shared by every page (head, masthead, menu, footer) are built once and reused with `include_cached` in `_layouts/default.html`. If you add something to them that differs from page to page, pass it as a parameter there, or every page will show the first page's value.
 
-Generated files (`_data/upfifilmperiodical-index.csv`, `magazines/`, `issues/`, `articles/`, `indexes/`, `assets/data/`, `catalogue.html`) are rebuilt by scripts. **Edit the Sheet (or `Form.html`), not these files.**
+Generated files (`_data/upfifilmperiodical-index.csv`, `_data/*-stats.json`, `magazines/`, `issues/`, `articles/`, `indexes/`, `clippings/`, `assets/data/`, `catalogue.html`) are rebuilt by scripts. **Edit the Sheet (or `Form.html`), not these files.**
 
 ## UPFI Newsclippings
 
@@ -337,7 +582,7 @@ It reads PDF, JPG, PNG or TIFF scans (PDFs need `pdftoppm` from poppler) and wri
 
 ## Images
 
-Covers and article page scans are served from small WebP copies in `objects/web/`: covers about 50 KB each (787 covers, about 41 MB instead of 328 MB), page scans about 160 KB each (1,245 scans, about 195 MB). `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new scans automatically. `build_site_data.py` uses the web copy wherever one exists; the Sheet keeps the original links. Full-resolution master scans are kept outside GitHub. More detail is in [SANDBOX.md](SANDBOX.md).
+Covers and article page scans are served from small WebP copies in `objects/web/`: covers about 50 KB each (787 covers, about 41 MB instead of 328 MB), page scans about 160 KB each (1,245 scans, about 195 MB). `scripts/make_web_images.py` makes them from the scans in the live repository, and the sync makes copies of new scans automatically. `build_site_data.py` uses the web copy wherever one exists; the Sheet keeps the original links. Full-resolution master scans are kept outside GitHub. Covers are fitted inside 600 × 850 pixels and page scans inside 1400 × 1400 (`COVER_BOX` and `PAGE_BOX` at the top of the script).
 
 ## Scripts and GitHub Actions
 
@@ -386,7 +631,7 @@ python3 scripts/build_site_data.py   # after changing sheets/ or the scripts
 bundle exec jekyll serve
 ```
 
-A full build takes about 4–5 minutes because the site has over 14,000 article pages.
+A full build takes two to three minutes because the site has over 14,000 article pages. On a slower computer it can take longer.
 
 **GitHub Pages.** Pages publishes from `main` (root). Under *Settings → Actions → General*, workflow permissions must be *Read and write* so the sync can commit.
 
@@ -397,6 +642,47 @@ A full build takes about 4–5 minutes because the site has over 14,000 article 
 **Access requests (once).** Run **Set up access requests**, allow email and spreadsheet permissions, and publish a new version.
 
 Step-by-step instructions for all three are in [apps-script/README.md](apps-script/README.md). To run a copy of the index somewhere else, see the next section.
+
+## Looking after the site
+
+**Accounts.** The Google account that owns the Sheet and its script, and the GitHub account that owns this repository, control everything. Use 2-step verification on both. Give a second trusted person access to each, so that the index does not depend on one person.
+
+**What must stay private**
+
+| Item | Where it is kept |
+| --- | --- |
+| Staff list, sign-in settings, old cataloguer keys | The script's properties |
+| Access requests, with names, emails and ID numbers | A separate private spreadsheet. Share it only with reading-room staff |
+| Full clipping scans | A private Google Drive folder. Never put them in this repository |
+| The key used by the Other Sheet sync | The GitHub secret `OTHER_SHEET_SERVICE_ACCOUNT` |
+
+This repository and the cataloguing Sheet can be read by anyone with the link, so never put personal details, passwords or keys in either. That includes unchecked clippings: the site hides them, but the Sheet and repository do not.
+
+**Regular checks**
+
+| How often | What to do |
+| --- | --- |
+| Weekly | Look at the [sync runs](https://github.com/mrlessegers/periodicals-sandbox/actions/workflows/sync-from-sheet.yml). A red cross means new records are not reaching the site |
+| Monthly | Delete access requests older than six months, as the About page promises. Remove staff accounts that are no longer needed |
+| Before adding many folders or scans | Check the size of the site. GitHub Pages allows 1 GB, and it was about 610 MB in December 2026 |
+| Yearly | Make a dated copy of the Sheet (*File → Make a copy*) and keep it somewhere else |
+
+**Backups.** The Sheet has its own version history, and every sync leaves a full CSV copy in this repository's history. The access requests, full clipping scans and uploaded covers exist only in Google Drive.
+
+## Troubleshooting
+
+| Problem | Likely cause and fix |
+| --- | --- |
+| New records do not appear | The sync has not run yet, or it found an error. Open the latest [sync run](https://github.com/mrlessegers/periodicals-sandbox/actions/workflows/sync-from-sheet.yml) and read its summary |
+| The sync says Google did not return CSV | The Sheet is no longer shared as *Anyone with the link: Viewer* |
+| The sync works but the site does not change | Open the **Actions** tab and look at *pages build and deployment*. A mistake in a template or in `_config.yml` stops the build. Revert the last change |
+| A change shows on one page's head, menu or footer and then on all of them | Those parts are built once and reused. See *Build time* under [Publishing](#publishing-the-sync-and-its-checks) |
+| The website's form has a field that the Sheet's form lacks | The Sheet has an older copy of `Form.html`. Paste in the new one |
+| A form on the website refuses to save, or says "Unknown request" | The web app is running an older `Code.gs`. Publish a *New version* |
+| Nobody can sign in with Google | The site's address is missing from the OAuth client's *Authorized JavaScript origins*, or the client ID was not saved in the script |
+| A clipping is not on the site | It has no name under `checked_by`, or the sync report lists an error for it |
+| The Other Sheet did not update | The change was larger than 300 cells. Run that Action by hand with *Allow a large sync* ticked, after reading the preview |
+| Access request emails do not arrive | Check the spam folder first. The `log` column of the private requests spreadsheet says whether the email was sent |
 
 ## Replicating or copying this setup
 
@@ -422,7 +708,7 @@ git remote set-url origin https://github.com/NEW-OWNER/NEW-NAME.git
 git push -u origin main
 ```
 
-A GitHub *fork* also works, but forks of public repositories must stay public and do not run scheduled Actions until you turn them on. The repository is about 350 MB with the web images; GitHub Pages sites must stay under 1 GB.
+A GitHub *fork* also works, but forks of public repositories must stay public and do not run scheduled Actions until you turn them on. The repository is about 280 MB to download. The published site was about 610 MB in December 2026, and GitHub Pages sites must stay under 1 GB.
 
 **2. Turn on GitHub Pages and Actions.** In the new repository:
 
@@ -445,10 +731,11 @@ A GitHub *fork* also works, but forks of public repositories must stay public an
 | `apps-script/Code.gs` | `SITE_URL` | the new site address (used in the staff email link) |
 | `apps-script/Code.gs` | `REQUEST_INBOXES` | the email addresses that should receive access requests |
 | `apps-script/Form.html` | `TC_URL` | `https://raw.githubusercontent.com/NEW-OWNER/NEW-NAME/main/assets/data/title-case.json`, then run `python3 scripts/build_catalogue_page.py` |
+| `apps-script/Form.html` | `CLIP_LOGO`, `CLIP_WEB` | the same `raw.githubusercontent.com` address in the clipping form (logo for the watermark, current thumbnails). Do this together with `TC_URL` |
 | `_config.yml` | `title`, `tagline`, `description`, `author`, `organization-name`, `organization-link`, `source-code` | the new collection's details |
 | `_config.yml` | `noindex` | `false` once the site should appear in search engines |
 | `scripts/fetch_crossref_drafts.py`, `scripts/fetch_web_drafts.py` | `User-Agent` | the new repository address |
-| `pages/about.md`, `README.md` | text | the new collection, contacts and credits |
+| `pages/about.md`, `README.md`, `docs/` | text | the new collection, contacts and credits |
 | `assets/img/` | logo and favicon | the new organisation's logo |
 
 The generated pages, the cover links and `scripts/make_web_images.py` work out the site address from the repository name, so they update on the next sync. `make_web_images.py` copies covers and page scans from the live UPFI repository (`LIVE_PREFIX`); a new archive with its own scans should either put them in its own repository and change `LIVE_PREFIX`, or upload covers through the **Issue covers** tab, which stores them in Google Drive.
@@ -468,15 +755,16 @@ The generated pages, the cover links and `scripts/make_web_images.py` work out t
 | `sheets/` | CSV copy of each Sheet tab (`authorities/` for the heading lists) |
 | `scripts/` | build, check, image and draft scripts |
 | `apps-script/` | `Code.gs` and `Form.html` for the Sheet and the Catalogue page |
-| `_layouts/`, `_includes/`, `_sass/`, `assets/` | site templates, styles and JavaScript (`assets/js/staff-session.js`, `request-list.js`) |
+| `_layouts/`, `_includes/`, `_sass/`, `assets/` | site templates, styles and JavaScript (`assets/js/`: `staff-session.js`, `request-list.js`, `clip-finder.js`, `heading-groups.js`) |
 | `_data/` | site configuration CSVs and the generated data file |
 | `pages/`, `index.md` | hand-written pages: About, Browse, Search, Request access, home |
-| `magazines/`, `issues/`, `articles/`, `indexes/` | generated pages |
+| `magazines/`, `issues/`, `articles/`, `indexes/`, `clippings/` | generated pages |
 | `catalogue.html`, `requests.html`, `staff.html`, `sign-in.html` | staff pages |
-| `objects/web/` | web-size covers and page scans |
+| `objects/web/` | web-size covers, page scans and clipping thumbnails |
 | `data/` | FIAF authority lists and the indexers list |
 | `drafts/` | draft article lists and the title-case review |
-| `docs/` | CollectionBuilder metadata notes |
+| `docs/` | the [Manual of Operations](docs/manual-of-operations.md), the [Handoff](docs/handoff.md) and CollectionBuilder's notes. Not published on the site |
+| `SANDBOX.md` | short early description of the sandbox, now covered by this README |
 
 ## UPFI local rules
 
