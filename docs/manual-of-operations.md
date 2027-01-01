@@ -31,6 +31,7 @@ Part 10 has [the rules and codes on one page](#part-10-rules-and-codes).
 | **The Sheet** | The Google Sheet where all records are kept |
 | **Sync** | The automatic step that copies the Sheet to the site |
 | **Vertical File (VF)** | A folder of newspaper clippings, such as VF0675 |
+| **Collection** | Whose copy it is: the Teddy Co Film Periodical Collection or the UPFI Film Periodical Collection (and, separately, UPFI Newsclippings) |
 
 # Part 1. For readers
 
@@ -79,7 +80,7 @@ You can also use `title:`, `abstract:`, `org:` (organisations), `tv:`, `lc:` (Li
 
 ## 1.4 Read a record
 
-**An issue page** shows the cover, the contents and where the issue is kept. **An article page** shows:
+**An issue page** shows the cover, the contents and where the issue is kept. The labels above the title say which collection has it. When both collections have the same issue, **Held in** lists the copies and shelf of each. A magazine page shows how many issues each collection holds, and when a magazine is in both, a **Collection** filter narrows the issues to one of them. **An article page** shows:
 
 - the title, author, magazine, issue and pages
 - the type of article, and whether it has illustrations, credits or a filmography
@@ -186,16 +187,23 @@ Type the title as it appears on the cover. If the form shows a similar title und
 
 ## 3.3 New issue
 
-1. Choose the magazine.
-2. Enter the volume and number as figures only: `17`, not "Vol. 17".
-3. Choose the month and type the four-digit year.
-4. Check the holdings, which are copied from the last issue entered.
-5. Upload a photo or scan of the cover, if you have one.
-6. Save. The form makes the issue's number and heading for you.
+1. Choose the **collection**: the Teddy Co Film Periodical Collection or the UPFI Film Periodical Collection. This decides the issue's number (`UPFI-TCC-PER-…` or `UPFI-PER-…`), its collection and its shelf location. The form shows the number it will give.
+2. Enter the number of **copies** that collection holds. It starts at 1.
+3. Choose the magazine.
+4. Enter the volume and number as figures only: `17`, not "Vol. 17".
+5. Choose the month and type the four-digit year. For a **double issue**, choose the second month in the *to* box as well (July, to Aug, gives `July-Aug`). The list includes June, July, Fall and the seasons.
+6. Upload a photo or scan of the cover, if you have one.
+7. Save. The form makes the issue's heading for you.
 
-**June, July, Fall and double issues.** The month list lacks some of these. Save the issue with the nearest choice. Then, in the Sheet's **Issues** tab, correct the `month` cell to `June`, `July`, `Fall` or, for example, `July-Aug`. Last, open the issue in **Edit a record** and press **Save changes**, which corrects its heading. Do this before you add articles.
+**If the issue is already in the index,** a box appears under the date and Save is blocked. It shows the record that exists and how many copies each collection has. Do not make a second record:
 
-**A second copy of an issue you already have** is not a new record. In the Issues tab, change the number in `copies`.
+- **Same collection, more copies.** Type how many copies you are adding and press **Add copies to …**. The count goes up; no new number is made.
+- **The other collection has it.** For example, you are entering UPFI's copy of an issue catalogued from the Teddy Co Collection. Type UPFI's number of copies and press **Add copies to …**. The record keeps its number and shows both collections. Its articles are already indexed.
+- **It is a different issue** that only looks the same. Press **It's a different issue**, then add the volume, number or month that tells the two apart. Two issues cannot share a heading.
+
+A box that says the issue **may** already be in the index means the magazine, number and year match but the heading differs. Check the record it shows before you save.
+
+**Copies of issues entered before January 2027** were mostly saved as 1. To correct a count, use **Edit a record** (3.7).
 
 ## 3.4 Add batch articles
 
@@ -248,6 +256,7 @@ Open **Edit a record**, choose *Magazine*, *Issue* or *Article*, and find it. Ch
 
 - Renaming a magazine corrects all its issues and articles too.
 - Correcting an issue corrects the headings of all its articles.
+- An issue's **Held in** rows have a tick and a number of copies for each collection. Tick a collection that also holds the issue, or change its number of copies. At least one must stay ticked.
 - An article cannot be moved to another issue. Ask an administrator.
 - Never change a record's number (`objectid`, `identifier`, `article_identifier`). The page's address is made from it.
 

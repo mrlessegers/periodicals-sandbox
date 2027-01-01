@@ -17,6 +17,7 @@ cover: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Cinema%20S
 link_external: "https://cinema-scope.com/cinema-scope-magazine/issue-63-table-of-contents/"
 availability: "Yes"
 location: "Teddy Co Periodical Collection Section"
+holdings: [{"key": "tcc", "label": "Teddy Co Film Periodical Collection", "short": "Teddy Co", "source": "Teddy Co Collection", "location": "Teddy Co Periodical Collection Section", "copies": 1}]
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-06-20 (Created; A. Mendizabal)"
 checking: {"state": "no", "checked": 0, "total": 24, "by": [], "last": ""}

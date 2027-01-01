@@ -58,7 +58,7 @@ A suggested order. The first group is short and finishes work already started.
 
 **Next: small builds that remove obstacles**
 
-6. Allow `UPFI-PER` numbers and the missing months in the issue form ([5.1](#51-upfis-own-periodicals-and-the-month-list)).
+6. Paste the new `Code.gs` and `Form.html` into the Sheet and publish a *New version*, so the issue form gets the collection choice, copies and duplicate check ([5.1](#51-upfis-own-periodicals-and-the-month-list)). Then confirm UPFI's real shelf location name.
 7. Make the security improvements from the December review ([5.3](#53-security-improvements)).
 8. Choose how the collections appear on the home page ([5.2](#52-collections-on-the-home-page)).
 
@@ -119,7 +119,9 @@ These were settled in discussion. Please do not reopen them by accident.
 
 - There are three: the **Teddy Co Film Periodical Collection**, the **UPFI Film Periodical Collection** and **UPFI Newsclippings**.
 - The collection is recorded on each issue, because one magazine can be in two collections.
-- UPFI's own periodicals will use the numbers `UPFI-PER-…` and the source "UPFI Periodicals Collection".
+- UPFI's own periodicals use the numbers `UPFI-PER-…` and the source "UPFI Periodicals Collection".
+- **One record per issue** (ADRIAN, 1 January 2027). When both collections hold the same issue, the collection and copies of each are added to the one record, which keeps the number it was first given. The Issues tab's `source`, `location` and `copies` hold matching `; ` lists.
+- Staff enter the **number of copies** when they add an issue, and can add copies to an existing issue (ADRIAN, 1 January 2027).
 
 ### AI
 
@@ -144,6 +146,7 @@ These were settled in discussion. Please do not reopen them by accident.
 | **Privacy and AI** | Privacy section, and a statement on the use of AI | 38, 39, 46 |
 | **Other Sheet** | Automatic updates with every change coloured and logged | 45 |
 | **Newsclippings** | Own section of the site, forms, scan upload, and a finder ready for 1,000 folders | 47, 48, 50, 53 |
+| **Collections and copies** | Collection choice and copies in the issue form, duplicate check with *Add copies*, one record per issue, collection labels and filter on the site | 56 |
 | **Documentation** | README, and a data entry guide for the Sheet and forms | 32, 40 |
 
 **Scans already drafted into records:** 35 issues of *Fangoria* (between nos. 107 and 228), a run of *American Cinematographer*, and issues of *CineAction*, *Cinefex*, *Rue Morgue*, *Femme Fatales*, *Starlog* and *Fantastic Films*.
@@ -154,17 +157,15 @@ The folder finder on the Clippings page is finished but hidden. It appears by it
 
 ### 5.1 UPFI's own periodicals, and the month list
 
-**Problem.** The issue form always gives a Teddy Co number, and the publishing check rejects an article numbered `UPFI-PER-…`. One such record would stop the whole site from updating. The form's month list also has no Fall or double months (July-Aug), and it saves *Jun* and *Jul* where the index uses *June* and *July*.
+**Built** in January 2027 (PR 56), tested in the sandbox with sample records. What it does is in the README under *Collections*, and for staff in the Manual, 3.3.
 
-**To build**
+- The **New issue** form has a collection choice, which sets the number series, source and shelf location, and a **copies** box.
+- If the issue is already in the index, the form shows the existing record and offers **Add copies** instead of a second record. **Edit a record** has *Held in* rows for each collection's copies.
+- The month list has June, July, Fall and double months.
+- The publishing check accepts `UPFI-PER` numbers and checks the collection lists and copies. The Other Sheet sync needed no change: it matches records by number, whatever the series.
+- Issue and magazine pages show the collections.
 
-- A collection choice in the **New issue** form, which sets the number series, source and shelf location.
-- The `UPFI-PER` series in the publishing check (`scripts/validate.py`) and in the Other Sheet sync.
-- Fall, double months, *June* and *July* in the month list.
-
-**To confirm first:** when both collections hold the same issue, we proposed **one record** that lists both collections and the number of copies in each, not two records.
-
-Until this is done, do not enter UPFI's own periodicals.
+**Still to do:** paste `Code.gs` and `Form.html` into the Sheet and publish a new version; confirm the UPFI shelf location name (the placeholder is *UPFI Periodical Collection Section*, set in `COLLECTIONS` in `Code.gs`); correct the copies of older issues where UPFI holds more than one (the old form always saved 1; 20 issues already record 2 or 3). Do not enter UPFI's own periodicals until the new script is published.
 
 ### 5.2 Collections on the home page
 
@@ -279,7 +280,7 @@ ADRIAN postponed this step. The full checklist is in [Moving the sandbox to the 
 1. Had the newest script been published before the clipping edits on the morning of 29 December? If it had, the fix for opening quotation marks needs another look.
 2. Are any Vertical File folders about a person, organisation or topic instead of a film? How are they labelled?
 3. Which home page design should show the collections: A, B or C?
-4. When two collections hold the same issue, is one record for both correct?
+4. What is the real shelf location name for UPFI's own periodicals? The forms use the placeholder *UPFI Periodical Collection Section*.
 5. Should the security improvements go ahead?
 6. Who should be named as project lead, and what are the contact and DPO details?
 7. Should these be indexed: video game and music pages, comics, laser disc and DVD columns, and lists? Some *Cinefex*, *Rue Morgue* and *Femme Fatales* drafts depend on this.
