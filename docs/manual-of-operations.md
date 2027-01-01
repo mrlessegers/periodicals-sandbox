@@ -54,19 +54,19 @@ Type a few words and press Enter. Every word you type must appear in the record.
 
 | To find | Type |
 | --- | --- |
-| An exact phrase | `"third cinema"` |
+| An exact phrase | `"film festival"` |
 | Either of two words | `brocka OR bernal` (OR in capitals) |
 | Everything except a word | `horror -hollywood` |
-| Articles written by someone | `author:lumbera` |
+| Articles written by someone | `author:christie` |
 | Articles about a person | `person:brocka` |
-| Articles about a film | `film:himala` |
-| Articles under a FIAF subject | `subject:censorship` |
+| Articles about a film | `film:insiang` |
+| Articles under a FIAF subject | `subject:horror` |
 | A magazine or a newspaper | `magazine:fangoria`, `newspaper:bulletin` |
 | One kind of article | `type:interview` |
-| A year, or a range of years | `year:1985`, `year:1975-1985` |
+| A year, or a range of years | `year:1994`, `year:1975-1985` |
 | Several of these together | `film:insiang OR person:brocka year:1975-1985` |
 
-You can also use `title:`, `abstract:`, `org:` (organisations), `tv:`, `lc:` (Library of Congress subjects) and `heading:` (any heading).
+You can also use `title:`, `abstract:`, `org:` (organisations), `tv:`, `lc:` (Library of Congress subjects) and `heading:` (any heading). `tv:` and `lc:` find nothing yet, because no magazine article has those headings so far.
 
 **Advanced search** under the box builds these for you. **Search tips** repeats this list. Results can be sorted by best match, date, magazine or title. Each search has its own web address, so you can save it or send it to someone.
 
@@ -179,7 +179,7 @@ Your records appear on the site after the next sync, normally the same day.
 
 **What to index:** features, interviews, reviews, festival and production reports, obituaries, editorials and similar. Leave out readers' letters, advertisements and short news items.
 
-> **Do not enter UPFI's own periodicals yet.** The forms give every new issue a Teddy Co number (`UPFI-TCC-PER-`). See the [Handoff](handoff.md#51-upfis-own-periodicals-and-the-month-list).
+> **Choose the right collection.** It decides the issue's accession number, which should not be changed afterwards. See [8.5](#85-accession-numbers-and-how-to-change-their-format).
 
 ## 3.2 New magazine
 
@@ -406,7 +406,8 @@ Nothing new is published until the error is corrected, and the site stays as it 
 | Nature 1 missing | Choose the type of article |
 | Nature code not on the FIAF list | Choose it again from the dropdown |
 | Article points at an issue that does not exist | Correct `issue_id` |
-| Article identifier malformed | It must look like `UPFI-TCC-PER-00206.024` |
+| Article identifier malformed | It must look like `UPFI-TCC-PER-00206.024` or `UPFI-PER-00001.001` |
+| Issue number not in a collection's series | It must look like `UPFI-TCC-PER-00206` or `UPFI-PER-00001`. If the format was just changed, see [8.5](#85-accession-numbers-and-how-to-change-their-format) |
 | Duplicate objectid | Give the newer record the next free number |
 | Country code not on the FIAF list | Look it up in the Countries tab |
 | Issue's periodical is not on the Periodicals tab | Make the name match exactly |
@@ -468,6 +469,45 @@ The weekly, monthly and yearly duties are suggestions. Adjust them to your staff
 - Keep the Sheet shared as *Anyone with the link: Viewer*. Give *Editor* only to staff. If link sharing is turned off, publishing stops.
 - Do not rename, delete or unshare the Drive folders for covers and clipping thumbnails.
 - Keep the Drive folder of full clipping scans, and the access requests spreadsheet, shared with staff only.
+
+## 8.5 Accession numbers, and how to change their format
+
+**How to read a number**
+
+| Number | Meaning |
+| --- | --- |
+| `UPFI-TCC-PER-00206` | Issue 206 of the Teddy Co Film Periodical Collection |
+| `UPFI-PER-00001` | Issue 1 of the UPFI Film Periodical Collection |
+| `UPFI-TCC-PER-00206.024` | Article 24 in issue 206 of the Teddy Co collection |
+| `VF0675-07` | Sheet 7 of clippings folder VF0675 |
+
+The forms give the next free number by themselves. Nobody types it. An issue held by both collections keeps the number it was given first.
+
+**Never change the number of a record that is already saved.** Its articles, its page address and the Other Sheet all depend on it.
+
+**The format of new numbers can be changed,** for example from `UPFI-TCC-PER-00793` to `UPFI-TC-00001`. An administrator does this in the site's code, because there is no setting for it in the forms or the Sheet.
+
+*Decide first*
+
+1. **The new series.** Use only capital letters, numbers and hyphens, and end with a hyphen: `UPFI-TC-`. Do not use spaces, slashes or full stops. Each collection needs a different one.
+2. **The first number.** A new series starts again at 00001.
+3. **The date of the change.** Ask everyone to stop adding issues while it is being made.
+4. **Who needs to know.** Write down the old format, the new format and the date, so that later staff understand why there are two.
+
+*Then make the change, in this order*
+
+1. On GitHub, open `scripts/periodical_collections.py`. Change the collection's `prefix`, and add the new series to the two rules below it. **Keep the old series in the rules,** or the whole site stops updating.
+2. In `apps-script/Code.gs`, find `COLLECTIONS` and change the same `prefix`.
+3. Merge both changes.
+4. In the Sheet, open **Extensions → Apps Script**, paste in the new `Code.gs` and save. Choose **Deploy → Manage deployments → Edit → New version → Deploy**.
+5. Open **New issue**, choose the collection, and check the number the form shows.
+6. Save one real issue, [publish](#72-publish-now), and check for a green tick.
+
+The exact lines to change, and how to change the number of digits or add the year, are in the README under [Accession number format](../README.md#accession-number-format).
+
+Old issues keep their old numbers. Renumbering them is not recommended: links and citations to their pages would stop working.
+
+**If the sync fails afterwards** with "Issue number not in a collection's series" or "Article identifier malformed", the new series is missing from a rule in step 1. Add it and run the sync again.
 
 # Part 9. When something goes wrong
 

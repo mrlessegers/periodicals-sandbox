@@ -50,7 +50,7 @@ A suggested order. The first group is short and finishes work already started.
 
 **First: finish what is started**
 
-1. Make sure the newest `Code.gs` and `Form.html` are pasted into the Sheet and published as a *New version*. They include the scan upload and the fix for opening quotation marks.
+1. Check that the Sheet's own copy of `Form.html` is the newest one: open **UPFI Index → New issue…** in the Sheet and look for the collection choice. The website's forms and the published `Code.gs` are already up to date (checked on 1 January 2027).
 2. Upload one clipping scan as a test, and check the last clipping, VF0675-10.
 3. Send one access request from the public form and check both inboxes.
 4. Fill in the missing details on the About page: a contact email or phone, the UP Diliman Data Protection Officer's contact, the project lead or supervising archivist, and other contributors.
@@ -58,7 +58,7 @@ A suggested order. The first group is short and finishes work already started.
 
 **Next: small builds that remove obstacles**
 
-6. Paste the new `Code.gs` and `Form.html` into the Sheet and publish a *New version*, so the issue form gets the collection choice, copies and duplicate check ([5.1](#51-upfis-own-periodicals-and-the-month-list)). Then confirm UPFI's real shelf location name.
+6. Confirm the real name of UPFI's shelf location, then start entering UPFI's own periodicals ([5.1](#51-upfis-own-periodicals-and-the-month-list)).
 7. Make the security improvements from the December review ([5.3](#53-security-improvements)).
 8. Choose how the collections appear on the home page ([5.2](#52-collections-on-the-home-page)).
 
@@ -119,7 +119,7 @@ These were settled in discussion. Please do not reopen them by accident.
 
 - There are three: the **Teddy Co Film Periodical Collection**, the **UPFI Film Periodical Collection** and **UPFI Newsclippings**.
 - The collection is recorded on each issue, because one magazine can be in two collections.
-- UPFI's own periodicals use the numbers `UPFI-PER-…` and the source "UPFI Periodicals Collection".
+- UPFI's own periodicals use the numbers `UPFI-PER-…` and the source "UPFI Periodicals Collection". How to change the number format is in the README under [Accession number format](../README.md#accession-number-format).
 - **One record per issue** (ADRIAN, 1 January 2027). When both collections hold the same issue, the collection and copies of each are added to the one record, which keeps the number it was first given. The Issues tab's `source`, `location` and `copies` hold matching `; ` lists.
 - Staff enter the **number of copies** when they add an issue, and can add copies to an existing issue (ADRIAN, 1 January 2027).
 
@@ -165,7 +165,9 @@ The folder finder on the Clippings page is finished but hidden. It appears by it
 - The publishing check accepts `UPFI-PER` numbers and checks the collection lists and copies. The Other Sheet sync needed no change: it matches records by number, whatever the series.
 - Issue and magazine pages show the collections.
 
-**Still to do:** paste `Code.gs` and `Form.html` into the Sheet and publish a new version; confirm the UPFI shelf location name (the placeholder is *UPFI Periodical Collection Section*, set in `COLLECTIONS` in `Code.gs`); correct the copies of older issues where UPFI holds more than one (the old form always saved 1; 20 issues already record 2 or 3). Do not enter UPFI's own periodicals until the new script is published.
+The new `Code.gs` was published on 1 January 2027, so the website's forms can be used for UPFI's own periodicals.
+
+**Still to do:** confirm the UPFI shelf location name (the placeholder is *UPFI Periodical Collection Section*, set in `COLLECTIONS` in `Code.gs`); correct the copies of older issues where UPFI holds more than one (the old form always saved 1; 20 issues already record 2 or 3).
 
 ### 5.2 Collections on the home page
 

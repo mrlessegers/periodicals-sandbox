@@ -246,6 +246,66 @@ Collection descriptions are in `pages/about.md`. The periodical collections, wit
 - **To rename a shelf location**, change `location` in `COLLECTIONS` in `Code.gs`, paste the script into the Sheet and publish a new version. New records then get the new name. Records already saved keep the old one until they are corrected in the Issues tab (and on their articles). The UPFI shelf name, *UPFI Periodical Collection Section*, is a placeholder until UPFI confirms it.
 - **To add a collection** with its own number series, add an entry to both lists. The form, the number series and the checks follow from them.
 
+### Accession number format
+
+Every issue has an accession number, and every article's number is built on its issue's:
+
+| Number | How it is made |
+| --- | --- |
+| `UPFI-TCC-PER-00206` | the series `UPFI-TCC-PER-`, then the issue in 5 digits |
+| `UPFI-TCC-PER-00206.024` | the issue's number, a full stop, then the article in 3 digits |
+
+| Series | Used for | Example |
+| --- | --- | --- |
+| `UPFI-TCC-PER-` | Teddy Co Film Periodical Collection | `UPFI-TCC-PER-00206` |
+| `UPFI-PER-` | UPFI Film Periodical Collection | `UPFI-PER-00001` |
+
+The script gives the next free number in each series when a record is saved. These numbers are in the Sheet's `identifier` column (Issues) and `issue_id` and `article_identifier` columns (Articles). Do not confuse them with `objectid` (`upfiperiod_…`), which makes the article pages' addresses and should never change. Clipping numbers (`VF0675-07`) follow their own rule in `scripts/clippings_rules.py` and `Code.gs`.
+
+**Choose a format that works.** Use only capital letters, numbers and hyphens, and end the series with a hyphen. Spaces, slashes and full stops break page addresses or article numbers. Each collection needs its own series.
+
+**To change the format for new issues.** Existing issues keep their numbers. The example changes the Teddy Co series from `UPFI-TCC-PER-` to `UPFI-TC-`.
+
+1. In `apps-script/Code.gs`, find `COLLECTIONS` and change that collection's `prefix`:
+
+   ```js
+   location: 'Teddy Co Periodical Collection Section', prefix: 'UPFI-TC-' },
+   ```
+
+2. In `scripts/periodical_collections.py`, change the same `"prefix"`. In the two rules below it, **add** the new series and keep the old one. Without the old one, every existing record becomes an error and the site stops updating:
+
+   ```python
+   ISSUE_ID_RE = re.compile(r"^(UPFI-(?:TCC-)?PER-|UPFI-TC-)\d{5}$")
+   ARTICLE_ID_RE = re.compile(r"^(?:UPFI-(?:[A-Z]+-)?PER-|UPFI-TC-)\d+\.\d+$")
+   ```
+
+3. Run `python3 scripts/validate.py`. It should report no errors. Commit both files and merge them.
+4. **Only then** paste `Code.gs` into the Sheet and publish a *New version* ([steps 3 and 4 here](#cataloguing-forms)). In the other order, the first new issue would stop the site from updating.
+5. Open **New issue**, choose the collection, and check the number shown. Save one real issue, run the sync, and look for a green tick.
+6. Correct the examples in this README, the [Manual](docs/manual-of-operations.md) and the messages in `scripts/validate.py`.
+
+**A new series starts again at `00001`,** because the script counts only numbers that begin with the current series. To start from another number, such as `00793`, correct the first new issue's `identifier` in the Sheet straight after saving it, before a sync runs and before adding articles to it. The next issue continues from there.
+
+**To put the year in the number,** use a series such as `UPFI-PER-2027-`, which gives `UPFI-PER-2027-00001`. The year does not change by itself: repeat the steps each January.
+
+**To change the number of digits**
+
+| Part | Change all of these |
+| --- | --- |
+| Issue, now 5 digits | The `5` in `nextIssueNumber_` in `Code.gs`; `'0000'` and `-5` where `i_num` is filled in `Form.html`; `\d{5}` in `ISSUE_ID_RE`. To move to 6 digits and still accept old numbers, write `\d{5,6}` |
+| Article, now 3 digits | The `3` in `saveArticle` and in `addTickedDrafts` in `Code.gs`. The check accepts any length |
+
+After editing `Form.html`, rebuild the Catalogue page too. Keep the full stop between the issue and article numbers, because several scripts split the number there.
+
+**Renumbering existing records is a separate project.** It would:
+
+- change the address of every renumbered issue page, so saved links and citations stop working
+- need `identifier`, `issue_id` and `article_identifier` changed together for 792 issues and 14,585 articles
+- make the Other Sheet sync treat them as new records, because it matches by number
+- no longer match numbers already written on shelves, labels or the files of scans
+
+If it is ever needed, have a script do it on a copy of the Sheet first, and correct the Other Sheet at the same time.
+
 ### Lists used by the forms
 
 | List | Where |
@@ -256,6 +316,7 @@ Collection descriptions are in `pages/about.md`. The periodical collections, wit
 | Clipping types | The *Clipping types* tab |
 | Months in the issue form | `MONTHS` in `Form.html`, and `MONTHS` in `Code.gs` for the full names in headings |
 | Periodical collections and their shelf locations | `COLLECTIONS` in `Code.gs` and `scripts/periodical_collections.py` (see [Collections](#collections) above) |
+| Accession numbers | See [Accession number format](#accession-number-format) above |
 | People, films, subjects, organisations, TV titles | Their tabs in the Sheet |
 | Countries, Nature 1 and 2 | Fixed FIAF lists. Do not change them |
 | Who receives access requests | `REQUEST_INBOXES` in `Code.gs`. The addresses on the About page are typed separately |
@@ -455,7 +516,7 @@ The top menu shows Home, Magazines, Clippings, Browse, Indexes (with the six ind
 - **Issue and article pages**: the contents of each issue, with abstracts and headings. Every article has its own page with a citation in Chicago, MLA or APA style, its FIAF headings and any LC subject headings.
 - **Clippings**: the UPFI Newsclippings by Vertical File folder and by newspaper, with a small thumbnail of each. The full scan is for the reading room only.
 - **Browse**: filters for magazine, year, type of article, people, films, subjects and LC subject headings.
-- **Search**: plain words or fielded queries such as `author:"Lumbera"`, `film:Himala`, `subject:censorship`, `year:1985`, with `OR` and `-` (NOT).
+- **Search**: plain words or fielded queries such as `author:christie`, `film:insiang`, `subject:horror`, `year:1994`, with `OR` and `-` (NOT).
 - **Indexes**: A–Z lists of subjects, LC subjects, film personalities, organisations and film titles, with *see* and *see also* references.
 - **Request access**: readers add issues or articles to a request list and send it as one reading-room request. Staff manage requests on the Requests page.
 - **Catalogue** (staff): forms to add or edit magazines, issues, articles and clippings, in batches if needed, and to upload covers and clipping scans.
