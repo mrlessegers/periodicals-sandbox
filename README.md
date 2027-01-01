@@ -241,7 +241,10 @@ Headings use Playfair Display and text uses Inter. Both are stored in `assets/fo
 
 ### Collections
 
-Collection descriptions are in `pages/about.md`. Which collection an issue belongs to comes from the `source` column of the Issues tab. A new collection with its own number series also needs changes in the form and the checks: see `ISSUE_PREFIX` in `Code.gs` and the identifier rule in `scripts/validate.py`.
+Collection descriptions are in `pages/about.md`. The periodical collections, with their names, number series and shelf locations, are listed in **`COLLECTIONS` in `apps-script/Code.gs`** (the forms use it) and again in **`scripts/periodical_collections.py`** (the website and the publishing check use it). Keep the two lists the same.
+
+- **To rename a shelf location**, change `location` in `COLLECTIONS` in `Code.gs`, paste the script into the Sheet and publish a new version. New records then get the new name. Records already saved keep the old one until they are corrected in the Issues tab (and on their articles). The UPFI shelf name, *UPFI Periodical Collection Section*, is a placeholder until UPFI confirms it.
+- **To add a collection** with its own number series, add an entry to both lists. The form, the number series and the checks follow from them.
 
 ### Lists used by the forms
 
@@ -251,7 +254,8 @@ Collection descriptions are in `pages/about.md`. Which collection an issue belon
 | Names offered under *Checked by* | Everyone with a staff account, plus `INDEXERS` in `Code.gs`. The forms follow the staff list at once. For the dropdown in the Sheet, run **UPFI Index → Set up checking** again. Also add the name to `data/indexers.csv`, which the publishing check uses to spot misspelled names |
 | Newspapers, Vertical File folders | Their tabs in the Sheet, or the clipping form |
 | Clipping types | The *Clipping types* tab |
-| Months in the issue form | `MONTHS` in `Form.html` |
+| Months in the issue form | `MONTHS` in `Form.html`, and `MONTHS` in `Code.gs` for the full names in headings |
+| Periodical collections and their shelf locations | `COLLECTIONS` in `Code.gs` and `scripts/periodical_collections.py` (see [Collections](#collections) above) |
 | People, films, subjects, organisations, TV titles | Their tabs in the Sheet |
 | Countries, Nature 1 and 2 | Fixed FIAF lists. Do not change them |
 | Who receives access requests | `REQUEST_INBOXES` in `Code.gs`. The addresses on the About page are typed separately |
@@ -301,7 +305,7 @@ flowchart TD
 
     subgraph CAT["3. Catalogue"]
         C1["New magazine form<br/>(duplicate title warning)"]
-        C2["New issue form<br/>(next UPFI-TCC-PER-NNNNN id,<br/>source heading, holdings, cover)"]
+        C2["New issue form<br/>(collection and copies, next UPFI-TCC-PER<br/>or UPFI-PER id, duplicate check, cover)"]
         C3["New article form<br/>(FIAF headings, LoC / Wikidata<br/>lookups, LCSH builder)"]
         C4["Add batch articles<br/>(table: add or edit many rows)"]
         C5["Typing straight into the Sheet"]
@@ -463,10 +467,20 @@ The UPFI Film Archives & Library holds three collections. The About page describ
 | Collection | In the index | How the data marks it |
 | --- | --- | --- |
 | **Teddy Co Film Periodical Collection** (donated December 2024) | All 792 issues catalogued so far | Issues tab `source` = `Teddy Co Collection`, `location` = `Teddy Co Periodical Collection Section`, identifiers `UPFI-TCC-PER-NNNNN` |
-| **UPFI Film Periodical Collection** (the Institute's own magazines and journals) | Not yet catalogued | Planned: `source` = `UPFI Periodicals Collection`, identifiers `UPFI-PER-…` |
+| **UPFI Film Periodical Collection** (the Institute's own magazines and journals) | Not yet catalogued. The forms are ready for it | `source` = `UPFI Periodicals Collection`, `location` = `UPFI Periodical Collection Section` (placeholder name), identifiers `UPFI-PER-NNNNN` |
 | **UPFI Newsclippings** (Philippine press clippings since 1976) | Pilot: Vertical File VF0675 (10 clippings, 9 checked and on the site) | Its own tabs and records, `sheets/clippings/`; see [UPFI Newsclippings](#upfi-newsclippings) |
 
-The collection is recorded on each **issue**, not on the magazine, because one magazine title can be held in more than one collection. The Issues tab's `copies` column records duplicate copies of the same issue.
+The collection is recorded on each **issue**, not on the magazine, because one magazine title can be held in more than one collection.
+
+**One record per issue.** When both collections hold the same issue, it stays one record, so its articles are indexed once. The record keeps the number it was first catalogued under (a Teddy Co issue keeps `UPFI-TCC-PER-…` when UPFI's copy is added). The Issues tab then lists each collection in three matching `; ` lists, in the same order:
+
+| Column | One collection | Two collections |
+| --- | --- | --- |
+| `source` | `Teddy Co Collection` | `Teddy Co Collection; UPFI Periodicals Collection` |
+| `location` | `Teddy Co Periodical Collection Section` | `Teddy Co Periodical Collection Section; UPFI Periodical Collection Section` |
+| `copies` | `2` | `1; 2` |
+
+The forms write these lists and copy them onto the issue's articles. The publishing check stops the site update if a shared issue's lists do not match in length, or if `copies` is not a whole number from 1 up. On the site, an issue page shows a label for each collection and, for a shared issue, a **Held in** line with the copies and shelf of each. A magazine page shows how many issues each collection holds and, when there is more than one collection, a label on each issue and a **Collection** filter.
 
 ## How the data is organised
 
@@ -513,11 +527,11 @@ The page's tabs come in two rows: first the kind of work (**Magazines**, **News 
 | Catalogue tab | What it does |
 | --- | --- |
 | **New magazine** | Adds a Periodicals row; warns when a similar title exists |
-| **New issue** | Adds an Issues row under a magazine: next identifier, source heading such as *Asian Trash Cinema, Vol. 2, no. 3 (March 1995)*, holdings copied from the magazine's latest issue, optional cover upload |
+| **New issue** | Adds an Issues row under a magazine. First choose the **collection** (it sets the number series `UPFI-TCC-PER-` or `UPFI-PER-`, the source and the shelf location) and the **number of copies**. Then the source heading, such as *Asian Trash Cinema, Vol. 2, no. 3 (March 1995)*, double months (*July-Aug*) and an optional cover. If the issue is already in the index, a warning shows the existing record and offers **Add copies to …** instead of saving a second record (`addIssueCopies` in `Code.gs`); Save stays blocked while the warning is open |
 | **New article** | The FIAF record layout, with a search box over each authority list (finds *use for* terms, shows broader and related terms and scope notes), LoC and Wikidata lookups, the LCSH builder, and a sentence-case hint under the title. A heading not on the list can be proposed and is added marked *to be checked* |
 | **Add batch articles** | Pick an issue once, then fill or paste an editable table of rows (title, creator, pages, Nature 1, up to two Nature 2 headings, abstract, language). Choosing an issue also loads its existing articles for editing |
 | **Issue covers** | Upload a cover photo or scan (stored in a Google Drive folder) or paste a web address |
-| **Edit a record** | Find a magazine, issue or article and correct it. Renaming a magazine or editing an issue updates the source heading and holdings of everything under it. Magazine, issue and article pages show signed-in staff an *Edit this record* button |
+| **Edit a record** | Find a magazine, issue or article and correct it. Renaming a magazine or editing an issue updates the source heading and holdings of everything under it. An issue's **Held in** rows (a tick and a number of copies for each collection) set its collections and copies. Magazine, issue and article pages show signed-in staff an *Edit this record* button |
 | **New clipping**, **Edit a clipping** | Under *News clippings*: the UPFI Newsclippings form and its finder |
 | **Access requests**, **Staff** | Under *Administration*. See below; admins only (access requests also open for named staff) |
 
