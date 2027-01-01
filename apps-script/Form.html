@@ -166,6 +166,18 @@
   .clipscan { display: flex; gap: 12px; align-items: flex-start; }
   .clipscan img { width: 120px; max-height: 160px; object-fit: contain; border: 1px solid var(--rule); background: #fff; }
   @media (max-width: 700px) { .rec th { width: 110px; } }
+.collpick { display: flex; gap: 10px; flex-wrap: wrap; }
+  .collpick label { flex: 1; min-width: 220px; border: 1px solid var(--rule); background: #fff; padding: 9px 12px; cursor: pointer; display: block; }
+  .collpick label.on { border: 2px solid var(--crimson); background: #fdf6f3; padding: 8px 11px; }
+  .collpick b { display: block; } .collpick span { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .cpy { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; } .cpy input[type=number] { width: 80px; }
+  .heldrow { display: flex; align-items: center; gap: 10px; padding: 4px 0; } .heldrow label { min-width: 280px; font-weight: 600; } .heldrow input[type=number] { width: 80px; }
+  .numrow { font: 600 13px/1.4 ui-monospace, Menlo, monospace; } .numrow small { font: 400 12px Inter, sans-serif; color: var(--muted); margin-left: 8px; }
+  .dupbox { border: 1px solid var(--amber); border-left: 5px solid var(--amber); background: #fff8e6; padding: 10px 12px; margin-top: 8px; }
+  .dupbox.same { border-color: var(--crimson); background: #fdf1ef; }
+  .dupbox h4 { margin: 0 0 6px; font-size: 14px; } .dupbox p { margin: 4px 0; }
+  .dupbox .recline { background: #fff; border: 1px solid var(--rule); padding: 7px 10px; margin: 8px 0; }
+  .dupbox .acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
 </style>
 </head>
 <body>
@@ -184,7 +196,8 @@ var PENDING = {};       // source notes for headings taken from LoC / Wikidata
 var D = null;           // data from the sheet
 var STATE = { authors: [], persons: [], corporate: [], films: [], tv: [], subjects: [], lcsh: [], nature2: [], newHeadings: [] };
 var LABELS = { persons: 'Biographical heading', corporate: 'Corporate name heading', films: 'Film description heading', tv: 'TV description heading', subjects: 'Subject heading' };
-var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sept','Oct','Nov','Dec','Spring','Summer','Autumn','Winter'];
+var MONTHS = ['Jan','Feb','Mar','Apr','May','June','July','Aug','Sept','Oct','Nov','Dec','Spring','Summer','Fall','Autumn','Winter'];
+var MONTH_FULL = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', June: 'June', July: 'July', Aug: 'August', Sept: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
 
 function $(id) { return document.getElementById(id); }
 /* ---------------- title case hint ----------------
@@ -359,18 +372,30 @@ function renderMagazine() {
 
 /* ---------------- issue ---------------- */
 function renderIssue() {
+  var C = D.collections || [];
+  var pick = EDIT ? '' :
+    '<tr class="req"><th>Collection <span class="rq">*</span><small>Whose copy is this?</small></th><td><div class="collpick" id="i_coll">' +
+      C.map(function (c, n) { return '<label' + (n === 0 ? ' class="on"' : '') + '><input type="radio" name="i_coll" value="' + esc(c.key) + '"' + (n === 0 ? ' checked' : '') + '> <b>' + esc(c.label) + '</b><span>Numbers ' + esc(c.prefix) + '… · shelf: ' + esc(c.location) + '</span></label>'; }).join('') +
+    '</div></td></tr>' +
+    '<tr class="req"><th>Copies <span class="rq">*</span><small>How many copies of this issue the collection holds</small></th><td><div class="cpy"><input type="number" id="i_copies" min="1" max="999" value="1"> <span id="i_copies_in"></span></div></td></tr>';
+  var held = !EDIT ? '' :
+    '<tr class="req"><th>Held in <span class="rq">*</span><small>Tick each collection that has this issue, with its number of copies</small></th><td id="i_held">' +
+      C.map(function (c) { return '<div class="heldrow"><label><input type="checkbox" data-coll="' + esc(c.key) + '"> ' + esc(c.label) + '</label><input type="number" min="1" max="999" data-copies="' + esc(c.key) + '" placeholder="copies" disabled> <span class="hint">' + esc(c.location) + '</span></div>'; }).join('') +
+    '<div class="hint" id="i_heldother"></div></td></tr>';
   $('app').innerHTML =
-    '<table class="rec">' +
+    '<table class="rec">' + pick +
     '<tr class="req"><th>Magazine <span class="rq">*</span></th><td><select id="i_mag">' + opts(D.periodicals.map(function (p) { return p.name; }), '', 'Choose a magazine…') + '</select><div class="hint" id="i_last"></div></td></tr>' +
     '<tr><th>Volume / Number</th><td><div class="row"><input type="text" id="i_vol" placeholder="Volume, e.g. 17 or IV"><input type="text" id="i_no" placeholder="Number, e.g. 2 or 1 & 2"></div></td></tr>' +
-    '<tr class="req"><th>Month / Year <span class="rq">*</span></th><td><div class="row"><select id="i_month" class="narrow">' + opts(MONTHS, '', '—') + '</select><input type="text" id="i_year" placeholder="Year, e.g. 1994" maxlength="4"></div></td></tr>' +
+    '<tr class="req"><th>Month / Year <span class="rq">*</span><small>For a double issue, choose the second month too (July-Aug)</small></th><td><div class="row"><select id="i_month" class="narrow">' + opts(MONTHS, '', '—') + '</select><select id="i_month2" class="narrow" title="to (double issues)">' + opts(MONTHS, '', 'to —') + '</select><input type="text" id="i_year" placeholder="Year, e.g. 1994" maxlength="4"></div><div id="i_dup"></div></td></tr>' +
+    (EDIT ? '' : '<tr><th>Record number<small>Given on save</small></th><td><div class="numrow" id="i_num">—</div></td></tr>') +
+    held +
     '<tr><th>Pages</th><td><input type="text" id="i_pages" placeholder="pp. 1-64 (64 p)"></td></tr>' +
     '<tr><th>Publisher<small>Leave blank to use the magazine’s</small></th><td><input type="text" id="i_pub"></td></tr>' +
     '<tr><th>Cover image<small>Upload a photo or scan of the cover, or paste a web address</small></th><td>' + coverField('i', false) + '</td></tr>' +
     '<tr><th>Online copy URL</th><td><input type="url" id="i_ext" placeholder="https://archive.org/details/…"></td></tr>' +
     '<tr class="group"><th colspan="2">Holdings</th></tr>' +
-    '<tr><th>Collection</th><td><input type="text" id="i_source"></td></tr>' +
-    '<tr><th>Shelf location</th><td><input type="text" id="i_loc"></td></tr>' +
+    '<tr><th>Collection<small>Set by the collection choice</small></th><td><input type="text" id="i_source" readonly></td></tr>' +
+    '<tr><th>Shelf location<small>Set by the collection choice</small></th><td><input type="text" id="i_loc" readonly></td></tr>' +
     '<tr><th>Availability</th><td><input type="text" id="i_avail"></td></tr>' +
     '<tr><th>Access conditions</th><td><input type="text" id="i_access"></td></tr>' +
     '<tr><th>Rights statement URL</th><td><input type="url" id="i_rights"></td></tr>' +
@@ -385,21 +410,123 @@ function renderIssue() {
     var last = its[its.length - 1] || D.issues[D.issues.length - 1] || {};
     $('i_last').textContent = its.length ? its.length + (its.length === 1 ? ' issue' : ' issues') + ' catalogued; latest: ' + (its[its.length - 1].heading || '') : 'No issues catalogued yet.';
     $('i_pub').placeholder = mag.publisher || '';
-    $('i_source').value = last.source || ''; $('i_loc').value = last.location || '';
     $('i_access').value = last.access_conditions || ''; $('i_rights').value = last.rightsstatement || '';
     $('i_avail').value = last.availability || '';
     issuePreview();
   });
-  ['i_vol', 'i_no', 'i_month', 'i_year'].forEach(function (id) { $(id).addEventListener('input', issuePreview); $(id).addEventListener('change', issuePreview); });
+  ['i_vol', 'i_no', 'i_month', 'i_month2', 'i_year'].forEach(function (id) { $(id).addEventListener('input', issuePreview); $(id).addEventListener('change', issuePreview); });
+  if (!EDIT) {
+    document.querySelectorAll('input[name=i_coll]').forEach(function (r) { r.addEventListener('change', issueCollection); });
+    issueCollection();
+  } else {
+    document.querySelectorAll('#i_held input[data-coll]').forEach(function (cb) {
+      cb.addEventListener('change', function () { var n = document.querySelector('#i_held input[data-copies="' + cb.dataset.coll + '"]'); n.disabled = !cb.checked; if (cb.checked && !n.value) n.value = 1; heldCells(); });
+    });
+    document.querySelectorAll('#i_held input[data-copies]').forEach(function (n) { n.addEventListener('input', heldCells); });
+  }
   setupCover('i', function () { return ''; });
 }
-function issuePreview() {
-  var full = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', Jun: 'June', Jul: 'July', Aug: 'August', Sept: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
+function collByKey(k) { return (D.collections || []).filter(function (c) { return c.key === k || c.source === k; })[0]; }
+function issueColl() { var r = document.querySelector('input[name=i_coll]:checked'); return r ? collByKey(r.value) : null; }
+/* New issue: the collection sets the number series, source and shelf location. */
+function issueCollection() {
+  var c = issueColl();
+  document.querySelectorAll('#i_coll label').forEach(function (l) { l.classList.toggle('on', l.querySelector('input').checked); });
+  if (!c) return;
+  $('i_copies_in').textContent = 'in the ' + c.label;
+  $('i_source').value = c.source; $('i_loc').value = c.location;
+  var max = 0;
+  D.issues.forEach(function (i) { var id = String(i.id || ''); if (id.indexOf(c.prefix) === 0) { var m = id.slice(c.prefix.length).match(/^(\d+)$/); if (m) max = Math.max(max, parseInt(m[1], 10)); } });
+  $('i_num').innerHTML = esc(c.prefix + ('0000' + (max + 1)).slice(-5)) + '<small>next free number in the ' + esc(c.short) + ' series</small>';
+  issueDupCheck();
+}
+/* Edit: the "Held in" rows, shown in the read-only Collection and Shelf location fields as they will be saved. */
+function heldList() {
+  var out = [];
+  document.querySelectorAll('#i_held input[data-coll]').forEach(function (cb) {
+    if (!cb.checked) return;
+    var c = collByKey(cb.dataset.coll), n = document.querySelector('#i_held input[data-copies="' + cb.dataset.coll + '"]').value;
+    out.push({ collection: c.key, copies: n, source: c.source, location: c.location });
+  });
+  return out;
+}
+function heldCells() {
+  var l = heldList();
+  $('i_source').value = l.map(function (h) { return h.source; }).join('; ');
+  $('i_loc').value = l.map(function (h) { return h.location; }).join('; ');
+}
+function fillHeld(r) {
+  var src = String(r.source || '').split(/\s*;\s*/), cop = String(r.copies || '').split(/\s*;\s*/), other = [];
+  src.forEach(function (s, i) {
+    if (!s) return;
+    var c = collByKey(s);
+    if (!c) { other.push(s); return; }
+    var cb = document.querySelector('#i_held input[data-coll="' + c.key + '"]'), n = document.querySelector('#i_held input[data-copies="' + c.key + '"]');
+    cb.checked = true; n.disabled = false; n.value = parseInt(cop[i], 10) || 1;
+  });
+  if (other.length) $('i_heldother').textContent = 'Also recorded: ' + other.join('; ') + '. Saving replaces it with the collections ticked above.';
+  $('i_source').value = r.source || ''; $('i_loc').value = r.location || '';
+}
+function issueMonth() { var a = $('i_month').value, b = $('i_month2').value; return a && b && b !== a ? a + '-' + b : a; }
+function issueHeadingText() {
   var parts = [$('i_mag').value || '…'];
-  if ($('i_vol').value) parts.push('Vol. ' + $('i_vol').value);
-  if ($('i_no').value) parts.push('no. ' + $('i_no').value);
-  var when = [full[$('i_month').value] || $('i_month').value, $('i_year').value].filter(Boolean).join(' ');
-  $('i_preview').textContent = parts.join(', ') + (when ? ' (' + when + ')' : '');
+  if ($('i_vol').value.trim()) parts.push('Vol. ' + $('i_vol').value.trim());
+  if ($('i_no').value.trim()) parts.push('no. ' + $('i_no').value.trim());
+  var m = issueMonth().split('-').map(function (p) { return MONTH_FULL[p] || p; }).join('-');
+  var when = [m, $('i_year').value.trim()].filter(Boolean).join(' ');
+  return parts.join(', ') + (when ? ' (' + when + ')' : '');
+}
+function issuePreview() {
+  $('i_preview').textContent = issueHeadingText();
+  issueDupCheck();
+}
+function holdingText(i) {
+  var src = String(i.source || '').split(/\s*;\s*/).filter(Boolean), cop = String(i.copies || '').split(/\s*;\s*/);
+  return src.map(function (s, n) { var c = collByKey(s), k = parseInt(cop[n], 10) || 1; return (c ? c.label : s) + ': ' + k + (k === 1 ? ' copy' : ' copies'); }).join(' · ');
+}
+/* Headings compared without commas, case or spacing: older records write "Fangoria no. 107", the form "Fangoria, no. 107". */
+function headingKey(h) { return String(h || '').toLowerCase().replace(/[,.]/g, ' ').replace(/\s+/g, ' ').trim(); }
+var UPFI_SITE = typeof UPFI_HOME !== 'undefined' ? UPFI_HOME : 'https://mrlessegers.github.io/periodicals-sandbox/';
+var DUP = null;  // the catalogued issue the form's entry matches (blocks Save until dealt with)
+function issueDupCheck() {
+  var box = $('i_dup'); if (!box) return;
+  DUP = null; box.innerHTML = '';
+  if (EDIT || !$('i_mag').value || !$('i_year').value.trim()) return;
+  var heading = issueHeadingText(), no = $('i_no').value.trim(), vol = $('i_vol').value.trim(), year = $('i_year').value.trim();
+  var key = headingKey(heading);
+  var same = D.issues.filter(function (i) { return headingKey(i.heading) === key; })[0];
+  var near = same ? null : (no ? D.issues.filter(function (i) { return i.mag === $('i_mag').value && i.no === no && (i.vol || '') === vol && i.year === year; })[0] : null);
+  var hit = same || near; if (!hit) return;
+  var c = issueColl(), inColl = c && String(hit.source || '').split(/\s*;\s*/).some(function (s) { var x = collByKey(s); return x && x.key === c.key; });
+  var rec = '<div class="recline"><b>' + esc(hit.id) + '</b> · ' + esc(hit.heading) + '<br><span class="hint">' + esc(holdingText(hit)) + '</span></div>';
+  var issueUrl = UPFI_SITE ? UPFI_SITE + 'issues/' + encodeURIComponent(hit.id) + '.html' : '';
+  if (same) DUP = hit;
+  box.innerHTML = '<div class="dupbox' + (inColl ? ' same' : '') + '">' +
+    (same ? (inColl ? '<h4>The ' + esc(c.label) + ' already has this issue</h4>' : '<h4>This issue is already in the index</h4><p>It was catalogued from another collection. Its articles are already indexed, so a second record is not needed.</p>')
+          : '<h4>This may be an issue that is already in the index</h4><p>Same magazine, number and year, but the heading differs. If it is the same issue, add your copies to it.</p>') +
+    rec +
+    '<p>' + (inColl ? 'If you have more copies, add them to that record’s count.' : 'Add the ' + esc(c ? c.short : '') + ' copies to that record instead. It will then show both collection labels.') + ' No new record or number is made.</p>' +
+    '<div class="cpy">' + esc(c ? c.short : '') + ' copies to add: <input type="number" id="i_addn" min="1" max="999" value="' + esc($('i_copies').value || 1) + '"></div>' +
+    '<div class="acts"><button type="button" class="btn" id="i_addgo">Add copies to ' + esc(hit.id) + '</button>' +
+    (issueUrl ? '<a class="btn ghost" href="' + esc(issueUrl) + '" target="_blank" rel="noopener">Open the record</a>' : '') +
+    '<button type="button" class="btn ghost" id="i_notdup">It’s a different issue</button></div></div>';
+  $('i_addgo').onclick = function () {
+    var btn = this, n = $('i_addn').value; btn.disabled = true; msg('Adding copies…');
+    google.script.run.withSuccessHandler(function (r) {
+      btn.disabled = false;
+      var list = String(hit.source || '').split(/\s*;\s*/).filter(Boolean), cops = String(hit.copies || '').split(/\s*;\s*/), k = list.findIndex(function (s) { var x = collByKey(s); return x && x.key === c.key; });
+      if (k > -1) cops[k] = String(r.copies); else { list.push(c.source); cops.push(String(r.copies)); }
+      hit.source = list.join('; '); hit.copies = cops.slice(0, list.length).join('; ');
+      msg('Added. ' + r.identifier + ' now has ' + r.copies + (r.copies === 1 ? ' copy' : ' copies') + ' in the ' + r.collection + '. It shows on the site after the next sync.', 'ok');
+      issueDupCheck();
+    }).withFailureHandler(function (e) { btn.disabled = false; msg(e.message, 'err'); })
+      .addIssueCopies({ id: hit.id, collection: c.key, copies: n, indexer: $('i_indexer').value.trim() });
+  };
+  $('i_notdup').onclick = function () {
+    DUP = null;
+    box.innerHTML = '<div class="hint">' + (same ? 'Two issues cannot share a heading. Add the volume, number or month that tells them apart, then save.' : 'OK. You can save this as a new issue.') + '</div>';
+    if (same) DUP = hit;
+  };
 }
 
 /* ---------------- article ---------------- */
@@ -1263,9 +1390,11 @@ function fillRecord(r) {
   } else if (MODE === 'issue') {
     setVal('i_mag', r.periodical_name); $('i_mag').disabled = true;
     $('i_last').textContent = r.identifier + ' · the magazine cannot be changed here';
-    setVal('i_vol', r.volume); setVal('i_no', r.issue_number); setVal('i_month', r.month); setVal('i_year', r.date);
+    var mm = String(r.month || '').split('-');
+    setVal('i_vol', r.volume); setVal('i_no', r.issue_number); setVal('i_year', r.date);
+    if (mm.length === 2) { setVal('i_month', mm[0]); setVal('i_month2', mm[1]); } else setVal('i_month', r.month);
     setVal('i_pages', r.pages); setVal('i_pub', r.publisher); setVal('i_file', r.filename); setVal('i_ext', r.link_external);
-    setVal('i_source', r.source); setVal('i_loc', r.location); setVal('i_avail', r.availability); setVal('i_access', r.access_conditions); setVal('i_rights', r.rightsstatement);
+    fillHeld(r); setVal('i_avail', r.availability); setVal('i_access', r.access_conditions); setVal('i_rights', r.rightsstatement);
     showCover('i'); issuePreview(); issueChecking(r.identifier);
     editBar(esc(r.source_heading) + ' <span style="color:var(--muted)">(' + esc(r.identifier) + ')</span>', r);
   } else if (MODE === 'article') {
@@ -1560,10 +1689,17 @@ function save() {
     payload = { periodical_name: $('m_name').value, periodical_type: $('m_type').value, publisher: $('m_pub').value, country: $('m_country').value, language: $('m_lang').value };
   } else if (MODE === 'issue') {
     fn = 'saveIssue';
-    payload = { periodical_name: $('i_mag').value, volume: $('i_vol').value.trim(), issue_number: $('i_no').value.trim(), month: $('i_month').value, date: $('i_year').value.trim(),
+    if (!EDIT && DUP) { msg('This issue is already catalogued as ' + DUP.id + '. Add your copies to it, or change the details if it is a different issue.', 'err'); return; }
+    payload = { periodical_name: $('i_mag').value, volume: $('i_vol').value.trim(), issue_number: $('i_no').value.trim(), month: issueMonth(), date: $('i_year').value.trim(),
       pages: $('i_pages').value.trim(), publisher: $('i_pub').value.trim(), filename: $('i_file').value.trim(), link_external: $('i_ext').value.trim(),
-      source: $('i_source').value.trim(), location: $('i_loc').value.trim(), availability: $('i_avail').value.trim(), access_conditions: $('i_access').value.trim(),
+      availability: $('i_avail').value.trim(), access_conditions: $('i_access').value.trim(),
       rightsstatement: $('i_rights').value.trim(), indexer: $('i_indexer').value.trim() };
+    if (EDIT) {
+      payload.holdings = heldList().map(function (h) { return { collection: h.collection, copies: h.copies }; });
+      if (!payload.holdings.length) { msg('Tick at least one collection that holds this issue.', 'err'); return; }
+    } else {
+      var ic = issueColl(); payload.collection = ic ? ic.key : ''; payload.copies = $('i_copies').value;
+    }
   } else if (MODE === 'clipping') {
     fn = 'saveClipping';
     payload = clipPayload();
@@ -1590,7 +1726,11 @@ function save() {
       return;
     }
     if (MODE === 'magazine') msg('Saved “' + r.name + '”. You can now add its issues.', 'ok');
-    if (MODE === 'issue') msg('Saved ' + r.identifier + ': ' + r.heading, 'ok');
+    if (MODE === 'issue') {
+      msg('Saved ' + r.identifier + ': ' + r.heading + ' (' + r.collection + ', ' + r.copies + (r.copies === 1 ? ' copy' : ' copies') + ')', 'ok');
+      D.issues.push({ id: r.identifier, mag: $('i_mag').value, vol: $('i_vol').value.trim(), no: $('i_no').value.trim(), month: issueMonth(), year: $('i_year').value.trim(), heading: r.heading, source: $('i_source').value, copies: String(r.copies) });
+      issueCollection();
+    }
     if (MODE === 'article') {
       msg('Saved ' + r.article_identifier + (r.added.length ? '. New headings to check: ' + r.added.join('; ') : '') + '. The form is ready for the next article in this issue.', 'ok');
       var keepMag = $('a_mag').value, keepIssue = $('a_issue').value, indexer = $('a_indexer').value;

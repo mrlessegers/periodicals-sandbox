@@ -15,6 +15,7 @@ import shutil
 from pathlib import Path
 
 import checking
+import periodical_collections as pc
 
 ROOT = Path(__file__).resolve().parent.parent
 MAG_DIR = ROOT / "magazines"
@@ -187,9 +188,11 @@ def build(periodicals, issues, articles):
         for pos, i in enumerate(iss):
             arts = by_issue.get(i["identifier"], [])
             label = issue_label(i)
+            held = pc.holdings(i)
             years.setdefault(i.get("date") or "Undated", []).append(
                 {"id": i["identifier"], "label": label, "articles": len(arts),
-                 "cover": i.get("filename", "")})
+                 "cover": i.get("filename", ""),
+                 "colls": [{"key": h["key"], "short": h["short"]} for h in held]})
             prev_i = iss[pos - 1] if pos > 0 else None
             next_i = iss[pos + 1] if pos + 1 < len(iss) else None
             page = {
@@ -211,6 +214,7 @@ def build(periodicals, issues, articles):
                 "link_external": i.get("link_external", ""),
                 "availability": i.get("availability", ""),
                 "location": i.get("location", ""),
+                "holdings": held,
                 "access_conditions": i.get("access_conditions", ""),
                 "indexing_history": i.get("indexing_history", ""),
                 "checking": checking.issue_status(arts),
@@ -236,6 +240,11 @@ def build(periodicals, issues, articles):
         yrs = sorted({int(y) for k in years for y in re.findall(r"\d{4}", k)})
         span = "" if not yrs else str(yrs[0]) if yrs[0] == yrs[-1] else f"{yrs[0]}–{yrs[-1]}"
         n_articles = sum(len(by_issue.get(i["identifier"], [])) for i in iss)
+        coll_count = collections.OrderedDict()
+        for i in iss:
+            for h in pc.holdings(i):
+                c = coll_count.setdefault(h["source"], {"key": h["key"], "label": h["label"], "short": h["short"], "issues": 0})
+                c["issues"] += 1
         page = {
             "layout": "magazine",
             "title": name,
@@ -247,6 +256,7 @@ def build(periodicals, issues, articles):
             "article_count": n_articles,
             "span": span,
             "years": [{"year": y, "issues": v} for y, v in years.items()],
+            "collections": list(coll_count.values()),
         }
         (MAG_DIR / f"{slug}.md").write_text(front_matter(page), encoding="utf-8")
         (JSON_DIR / f"{slug}.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")),

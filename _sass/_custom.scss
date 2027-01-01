@@ -560,3 +560,18 @@ ol.hi-top { list-style: decimal; padding-left: 1.6rem; }
   #folderGrid.as-list { --bs-gutter-x: 2.5rem;
     > .col { width: 50%; flex: 0 0 50%; } }
 }
+
+/* ---------- collections (issue and magazine pages) ---------- */
+.coll-badges { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .5rem; }
+.coll-badge { display: inline-flex; align-items: center; gap: .4rem; font-size: .7rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 700;
+  color: $crimson; border: 1px solid $crimson; padding: .25rem .6rem; background: #fff; }
+.coll-badge::before { content: ""; width: .55rem; height: .55rem; background: currentColor; display: inline-block; }
+.coll-badge.coll-upfi { color: #7a5a06; border-color: #b8870f; }
+.coll-badge.coll-upfi::before { background: $amber; }
+.coll-badge.coll-other { color: $muted; border-color: $muted; }
+.coll-mini { display: inline-block; font-size: .58rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; padding: .1rem .35rem;
+  margin: .2rem .2rem 0 0; border: 1px solid $crimson; color: $crimson; background: #fff; }
+.coll-mini.coll-upfi { border-color: #b8870f; color: #7a5a06; background: #fff8e6; }
+.coll-mini.coll-other { border-color: $muted; color: $muted; }
+.held-table td { padding: .1rem 1.2rem .1rem 0; vertical-align: top; }
+.held-table td:nth-child(2) { white-space: nowrap; }

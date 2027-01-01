@@ -39,14 +39,27 @@ var TABS = {
 var AUTHORITY_TABS = ['persons', 'corporate', 'films', 'tv', 'subjects'];
 var FIAF_BASE = 'https://raw.githubusercontent.com/mrlessegers/periodicals-sandbox/main/data/fiaf/';
 var OBJECT_PREFIX = 'upfiperiod_';
-var ISSUE_PREFIX = 'UPFI-TCC-PER-';
+/* The periodical collections. An issue records which collections hold it in three parallel "; " lists:
+ *   source    Teddy Co Collection; UPFI Periodicals Collection
+ *   location  Teddy Co Periodical Collection Section; UPFI Periodical Collection Section
+ *   copies    1; 2
+ * One record per issue: when a second collection holds the same issue, its copies are added to the existing
+ * record, which keeps its first number. To rename a shelf location, change it here (and in
+ * scripts/periodical_collections.py, which the website and the publishing check use). */
+var COLLECTIONS = [
+  { key: 'tcc', label: 'Teddy Co Film Periodical Collection', short: 'Teddy Co', source: 'Teddy Co Collection',
+    location: 'Teddy Co Periodical Collection Section', prefix: 'UPFI-TCC-PER-' },
+  { key: 'upfi', label: 'UPFI Film Periodical Collection', short: 'UPFI', source: 'UPFI Periodicals Collection',
+    location: 'UPFI Periodical Collection Section', prefix: 'UPFI-PER-' }
+];
+var ISSUE_PREFIX = COLLECTIONS[0].prefix;
 /* Names offered in the Checked by and Indexer fields. Names of staff accounts and cataloguer keys are added to this list.
  * Keep in step with data/indexers.csv in the repo (validate.py warns about names not on it). */
 var INDEXERS = ['A. Mendizabal', 'A. Aquino', 'K.C. Rodrin'];
 var CHECK_COLS = ['checked_by', 'date_checked'];
 /* Other spellings of indexers' names in older histories, standardised by "Set up checking" (confirmed by ADRIAN 2026-12-11). */
 var NAME_VARIANTS = { 'K. Rodrin': 'K.C. Rodrin' };
-var MONTHS = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July',
+var MONTHS = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', June: 'June', Jul: 'July', July: 'July',
   Aug: 'August', Sep: 'September', Sept: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
 
 /* ---------------- menu and dialogs ---------------- */
@@ -168,6 +181,7 @@ function getFormData(mode) {
     return { name: r.periodical_name, publisher: r.publisher, country: r.country, language: r.language, type: r.periodical_type };
   }).sort(function (a, b) { return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1; });
   out.countries = readTab_('countries').rows.map(function (r) { return [r.code, r.country]; });
+  out.collections = COLLECTIONS;
   if (mode === 'edit') mode = 'article';
   if (mode === 'issue' || mode === 'article' || mode === 'cover') {
     var issues = readTab_('issues').rows;
@@ -176,7 +190,7 @@ function getFormData(mode) {
     out.issues = issues.map(function (r) {
       return { id: r.identifier, mag: r.periodical_name, vol: r.volume, no: r.issue_number, month: r.month, year: r.date,
         heading: r.source_heading, publisher: r.publisher, link_external: r.link_external, articles: counts[r.identifier] || 0,
-        location: r.location, source: r.source, access_conditions: r.access_conditions, rightsstatement: r.rightsstatement, pages: r.pages, cover: r.filename };
+        location: r.location, source: r.source, copies: r.copies, access_conditions: r.access_conditions, rightsstatement: r.rightsstatement, pages: r.pages, cover: r.filename };
     });
   }
   if (mode === 'article') {
@@ -223,8 +237,67 @@ function issueHeading_(mag, vol, no, month, year) {
   var parts = [mag];
   if (vol) parts.push('Vol. ' + vol);
   if (no) parts.push('no. ' + no);
-  var when = [MONTHS[month] || month, year].filter(String).join(' ');
+  var m = String(month || '').split('-').map(function (p) { return MONTHS[p] || p; }).join('-');
+  var when = [m, year].filter(String).join(' ');
   return parts.join(', ') + (when ? ' (' + when + ')' : '');
+}
+
+/* ---------------- collections and copies ---------------- */
+
+function collection_(keyOrSource) {
+  var k = String(keyOrSource || '').trim();
+  return COLLECTIONS.filter(function (c) { return c.key === k || c.source === k || c.label === k; })[0] || null;
+}
+/* Headings compared without commas, case or spacing (older records write "Fangoria no. 107", the form "Fangoria, no. 107"). */
+function headingKey_(h) { return String(h || '').toLowerCase().replace(/[,.]/g, ' ').replace(/\s+/g, ' ').trim(); }
+function splitList_(v) { return String(v || '').split(/\s*;\s*/).filter(function (x) { return x !== ''; }); }
+function copiesOf_(n) {
+  var c = parseInt(n, 10);
+  if (!(c >= 1 && c <= 999)) throw new Error('Enter the number of copies as a whole number from 1 up.');
+  return c;
+}
+/* The collections holding an issue, from its source / location / copies cells. */
+function holdings_(r) {
+  var src = splitList_(r.source), loc = splitList_(r.location), cop = splitList_(r.copies);
+  return src.map(function (s, i) {
+    var c = collection_(s);
+    return { key: c ? c.key : '', source: s, location: loc[i] || (c ? c.location : ''), copies: parseInt(cop[i], 10) || 1 };
+  });
+}
+function holdingCells_(list) {
+  return { source: list.map(function (h) { return h.source; }).join('; '),
+    location: list.map(function (h) { return h.location; }).join('; '),
+    copies: list.map(function (h) { return String(h.copies); }).join('; ') };
+}
+function nextIssueNumber_(issues, prefix) {
+  var max = 0;
+  issues.forEach(function (r) {
+    var id = String(r.identifier || '');
+    if (id.indexOf(prefix) === 0) { var m = id.slice(prefix.length).match(/^(\d+)$/); if (m) max = Math.max(max, parseInt(m[1], 10)); }
+  });
+  return prefix + pad_(max + 1, 5);
+}
+
+/* Add copies from a collection to an issue that is already catalogued (the form's duplicate warning).
+ * Adds to that collection's count, or adds the collection to the record. The issue keeps its number. */
+function addIssueCopies(q) {
+  var lock = LockService.getDocumentLock(); lock.waitLock(30000);
+  try {
+    var c = collection_(q.collection);
+    if (!c) throw new Error('Choose a collection.');
+    var add = copiesOf_(q.copies), cells = null, total = 0;
+    var n = editRows_('issues', function (r) { return r.identifier === q.id; }, function (r) {
+      var list = holdings_(r), h = list.filter(function (x) { return x.key === c.key; })[0];
+      if (h) h.copies += add; else { h = { key: c.key, source: c.source, location: c.location, copies: add }; list.push(h); }
+      total = h.copies; cells = holdingCells_(list);
+      var upd = { source: cells.source, location: cells.location, copies: cells.copies };
+      upd.indexing_history = addHistory_(r.indexing_history, 'Edited', q.indexer);
+      return upd;
+    });
+    if (!n) throw new Error('Issue ' + q.id + ' not found.');
+    var arts = editRows_('articles', function (r) { return r.issue_id === q.id; }, function () { return cells; });
+    return { identifier: q.id, collection: c.label, copies: total, articles: arts };
+  } finally { lock.releaseLock(); }
 }
 
 function saveIssue(x) {
@@ -237,10 +310,12 @@ function saveIssue(x) {
     if (!x.volume && !x.issue_number && !x.month) throw new Error('Enter at least a volume, an issue number or a month.');
     var issues = readTab_('issues').rows;
     var heading = issueHeading_(mag.periodical_name, x.volume, x.issue_number, x.month, x.date);
-    if (issues.some(function (r) { return r.source_heading === heading; })) throw new Error('This issue is already catalogued: ' + heading);
-    var max = 0;
-    issues.forEach(function (r) { var m = String(r.identifier).match(/(\d+)$/); if (m) max = Math.max(max, parseInt(m[1], 10)); });
-    var identifier = ISSUE_PREFIX + pad_(max + 1, 5);
+    var dup = issues.filter(function (r) { return headingKey_(r.source_heading) === headingKey_(heading); })[0];
+    if (dup) throw new Error('This issue is already catalogued as ' + dup.identifier + ': ' + heading + '. Add your copies to that record instead.');
+    var coll = collection_(x.collection || x.source || COLLECTIONS[0].key);
+    if (!coll) throw new Error('Choose the collection this copy belongs to.');
+    var copies = copiesOf_(x.copies === undefined || x.copies === '' ? 1 : x.copies);
+    var identifier = nextIssueNumber_(issues, coll.prefix);
     var oid = nextObjectId_();
     appendRow_('issues', {
       objectid: oid.id, identifier: identifier, periodical_name: mag.periodical_name,
@@ -248,13 +323,13 @@ function saveIssue(x) {
       source_heading: heading, title: heading, publisher: x.publisher || mag.publisher || '',
       pages: x.pages || '', language: x.language || mag.language || 'eng', filename: x.filename || '',
       link_external: x.link_external || '', availability: x.link_external ? 'Yes' : (x.availability || ''),
-      copies: x.copies || '1', location: x.location || '', source: x.source || '',
+      copies: String(copies), location: coll.location, source: coll.source,
       type: 'Image;StillImage', format: 'image/jpg',
       access_conditions: x.access_conditions || '', rightsstatement: x.rightsstatement || '',
       indexing_history: today_() + ' (Created' + (x.indexer ? '; ' + x.indexer : '') + ')',
       originalorder: oid.order
     });
-    return { identifier: identifier, heading: heading };
+    return { identifier: identifier, heading: heading, collection: coll.label, copies: copies };
   } finally { lock.releaseLock(); }
 }
 
@@ -754,7 +829,7 @@ function doPost(e) {
 function api_(p) {
   var out;
   try {
-    var saves = { saveClipping: saveClipping, uploadClippingImages: uploadClippingImages, saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, updateArticleFields: updateArticleFields, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue };
+    var saves = { saveClipping: saveClipping, uploadClippingImages: uploadClippingImages, saveMagazine: saveMagazine, saveIssue: saveIssue, saveArticle: saveArticle, updateArticleFields: updateArticleFields, uploadCover: uploadCover, setIssueCover: setIssueCover, checkIssue: checkIssue, addIssueCopies: addIssueCopies };
     if (p.fn === 'getFormData') {
       out = getFormData(['magazine', 'issue', 'article', 'cover', 'edit', 'clipping', 'clipedit'].indexOf(p.mode) > -1 ? p.mode : 'article');
     } else if (p.fn === 'getRecord') {
@@ -1434,19 +1509,31 @@ function updateIssue_(x) {
     if (!x.volume && !x.issue_number && !x.month) throw new Error('Enter at least a volume, an issue number or a month.');
     var heading = issueHeading_(cur.periodical_name, x.volume, x.issue_number, x.month, x.date);
     if (issues.some(function (r) { return r.identifier !== id && r.source_heading === heading; })) throw new Error('Another issue already has this heading: ' + heading);
+    var cells = { source: x.source || '', location: x.location || '', copies: cur.copies || '' };
+    if (x.holdings) {  // the form's "Held in" rows: [{ collection: 'tcc', copies: 2 }, …]
+      var old = holdings_(cur), list = [];
+      x.holdings.forEach(function (h) {
+        var c = collection_(h.collection);
+        if (!c) throw new Error('Unknown collection: ' + h.collection);
+        var was = old.filter(function (o) { return o.key === c.key; })[0];
+        list.push({ key: c.key, source: c.source, location: was ? was.location : c.location, copies: copiesOf_(h.copies) });
+      });
+      if (!list.length) throw new Error('Tick at least one collection that holds this issue.');
+      cells = holdingCells_(list);
+    }
     editRows_('issues', function (r) { return r.identifier === id; }, function (r) {
       var upd = {
         volume: x.volume || '', issue_number: x.issue_number || '', month: x.month || '', date: x.date,
         source_heading: heading, title: heading, publisher: x.publisher || '', pages: x.pages || '',
         filename: x.filename || '', link_external: x.link_external || '', availability: x.availability || '',
-        location: x.location || '', source: x.source || '', access_conditions: x.access_conditions || '',
+        location: cells.location, source: cells.source, copies: cells.copies, access_conditions: x.access_conditions || '',
         rightsstatement: x.rightsstatement || ''
       };
       if (changes_(r, upd)) upd.indexing_history = history_(r.indexing_history, x.indexer);
       return upd;
     });
     var n = editRows_('articles', function (r) { return r.issue_id === id; }, function () {
-      return { source_heading: heading, link_external: x.link_external || '', location: x.location || '', source: x.source || '',
+      return { source_heading: heading, link_external: x.link_external || '', location: cells.location, source: cells.source, copies: cells.copies,
         access_conditions: x.access_conditions || '', rightsstatement: x.rightsstatement || '' };
     });
     return { identifier: id, heading: heading, articles: n };

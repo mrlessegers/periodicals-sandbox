@@ -17,6 +17,7 @@ cover: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Asian%20Tr
 link_external: "https://archive.org/details/Asian_Trash_Cinema_06/mode/2up"
 availability: "Yes"
 location: "Teddy Co Periodical Collection Section"
+holdings: [{"key": "tcc", "label": "Teddy Co Film Periodical Collection", "short": "Teddy Co", "source": "Teddy Co Collection", "location": "Teddy Co Periodical Collection Section", "copies": 1}]
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-06-08 (Created & Indexed; A. Mendizabal); 2025-08-06 (Indexed; A. Mendizabal)"
 checking: {"state": "no", "checked": 0, "total": 19, "by": [], "last": ""}

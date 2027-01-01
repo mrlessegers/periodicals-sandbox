@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import checking  # noqa: E402
+import periodical_collections as collections_rules  # noqa: E402
 from title_case import is_title_case  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -82,6 +83,18 @@ def main():
         issue_ids.add(i["identifier"])
         if i["periodical_name"] not in periodicals:
             errors["Issue's periodical is not on the Periodicals tab"].append(f'{ref}: {i["periodical_name"]}')
+        if not collections_rules.ISSUE_ID_RE.match(i["identifier"]):
+            errors["Issue number not in a collection's series (UPFI-TCC-PER-00001, UPFI-PER-00001)"].append(f'{i["objectid"]}: {i["identifier"] or "(blank)"}')
+        src = collections_rules.split_list(i.get("source"))
+        for s in src:
+            if s not in collections_rules.BY_SOURCE:
+                warnings["Collection (source) not one of the periodical collections"].append(f'{ref}: {s}')
+        loc, cop = collections_rules.split_list(i.get("location")), collections_rules.split_list(i.get("copies"))
+        if len(src) > 1 and (len(loc) != len(src) or len(cop) != len(src)):
+            errors["Issue held by several collections needs one shelf location and one number of copies for each"].append(
+                f'{ref}: {i.get("source")} | {i.get("location")} | {i.get("copies")}')
+        if any(not re.match(r"^[1-9]\d{0,2}$", c) for c in cop):
+            errors["Copies must be whole numbers from 1 up"].append(f'{ref}: {i.get("copies")}')
         if i["month"] and not MONTH_RE.match(i["month"]):
             warnings["Month not in FIAF form (Jan, Sept, Mar-Apr, Summer)"].append(f'{ref}: {i["month"]}')
         if not re.match(r"^\d{4}(-\d{4})?$", i["date"]):
@@ -100,7 +113,7 @@ def main():
         ref = a["article_identifier"] or a["objectid"]
         if a["issue_id"] not in issue_ids:
             errors["Article points at an issue that does not exist"].append(f'{ref}: {a["issue_id"]}')
-        if not re.match(r"^UPFI-[A-Z]+-PER-\d+\.\d+$", a["article_identifier"]):
+        if not collections_rules.ARTICLE_ID_RE.match(a["article_identifier"]):
             errors["Article identifier malformed"].append(f'{a["objectid"]}: {a["article_identifier"]}')
         n1 = codes(a["nature1_heading"])
         if not n1:

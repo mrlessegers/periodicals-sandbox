@@ -6,6 +6,7 @@ layout: page
   <li class="breadcrumb-item"><a href="{{ '/magazines/' | relative_url }}">Magazines</a></li>
   <li class="breadcrumb-item active" aria-current="page">{{ page.title | escape }}</li>
 </ol></nav>
+{%- if page.collections.size > 0 %}<div class="coll-badges">{% for c in page.collections %}<span class="coll-badge coll-{{ c.key | default: 'other' }}">{{ c.label | escape }}{% if page.collections.size > 1 %} · {{ c.issues }} issue{% if c.issues != 1 %}s{% endif %}{% endif %}</span>{% endfor %}</div>{% endif %}
 <h1>{{ page.title | escape }}</h1>
 {% include edit-record.html kind="magazine" id=page.title %}
 <p class="lead">{% if page.publisher != "" %}{{ page.publisher | escape }} · {% endif %}{{ page.issue_count }} issue{% if page.issue_count != 1 %}s{% endif %}{% if page.span != "" %}, {{ page.span }}{% endif %} · {{ page.article_count }} articles catalogued</p>
@@ -18,29 +19,45 @@ layout: page
 <div id="magResults" class="mb-4"></div>
 
 <h2 class="h3">Issues</h2>
+{% if page.collections.size > 1 %}
+<div class="mb-2" id="collFilter" role="group" aria-label="Filter issues by collection">
+  <span class="small text-muted me-2">Collection:</span><button type="button" class="btn btn-sm btn-primary me-1 mb-1" data-coll="">All</button>
+  {%- for c in page.collections %}<button type="button" class="btn btn-sm btn-outline-primary me-1 mb-1" data-coll="{{ c.key | default: c.short | escape }}">{{ c.short | escape }}</button>{% endfor %}
+</div>{% endif %}
 <div class="mb-3" id="yearFilter" role="group" aria-label="Filter issues by year">
   <button type="button" class="btn btn-sm btn-primary me-1 mb-1" data-year="">All years</button>
   {%- for y in page.years %}<button type="button" class="btn btn-sm btn-outline-primary me-1 mb-1" data-year="{{ y.year | escape }}">{{ y.year | escape }}</button>{% endfor %}
 </div>
 <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 g-3 mb-4" id="issueGrid">
   {%- for y in page.years %}{% for i in y.issues %}
-  <div class="col" data-year="{{ y.year | escape }}"><a class="card h-100 text-decoration-none" href="{{ '/issues/' | append: i.id | append: '.html' | relative_url }}">
+  <div class="col" data-year="{{ y.year | escape }}" data-colls="{% for c in i.colls %} {{ c.key | default: c.short | escape }}{% endfor %} "><a class="card h-100 text-decoration-none" href="{{ '/issues/' | append: i.id | append: '.html' | relative_url }}">
     {%- if i.cover != "" %}<img class="card-img-top lazyload" data-src="{{ i.cover }}" alt="Cover of {{ i.label | escape }}">{% else %}<div class="card-img-top bg-light d-flex align-items-center justify-content-center text-muted small" style="aspect-ratio:3/4">No cover</div>{% endif %}
-    <div class="card-body p-2"><span class="badge bg-secondary mb-1">{{ y.year | escape }}</span><div class="small fw-bold">{{ i.label | escape }}</div><div class="small text-muted">{{ i.articles }} article{% if i.articles != 1 %}s{% endif %}</div></div>
+    <div class="card-body p-2"><span class="badge bg-secondary mb-1">{{ y.year | escape }}</span><div class="small fw-bold">{{ i.label | escape }}</div><div class="small text-muted">{{ i.articles }} article{% if i.articles != 1 %}s{% endif %}</div>{% if page.collections.size > 1 %}<div>{% for c in i.colls %}<span class="coll-mini coll-{{ c.key | default: 'other' }}">{{ c.short | escape }}</span>{% endfor %}</div>{% endif %}</div>
   </a></div>
   {%- endfor %}{% endfor %}
 </div>
 
 <script>
-document.querySelectorAll('#yearFilter button').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var y = btn.dataset.year;
-    document.querySelectorAll('#issueGrid > .col').forEach(function (c) { c.style.display = (!y || c.dataset.year === y) ? '' : 'none'; });
-    document.querySelectorAll('#yearFilter button').forEach(function (b) {
-      b.classList.toggle('btn-primary', b === btn); b.classList.toggle('btn-outline-primary', b !== btn);
+(function () {
+  var year = '', coll = '';
+  function apply() {
+    document.querySelectorAll('#issueGrid > .col').forEach(function (c) {
+      var ok = (!year || c.dataset.year === year) && (!coll || (c.dataset.colls || '').indexOf(' ' + coll + ' ') > -1);
+      c.style.display = ok ? '' : 'none';
     });
-  });
-});
+  }
+  function group(sel, set) {
+    document.querySelectorAll(sel + ' button').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        set(btn);
+        document.querySelectorAll(sel + ' button').forEach(function (b) { b.classList.toggle('btn-primary', b === btn); b.classList.toggle('btn-outline-primary', b !== btn); });
+        apply();
+      });
+    });
+  }
+  group('#yearFilter', function (b) { year = b.dataset.year; });
+  group('#collFilter', function (b) { coll = b.dataset.coll; });
+})();
 </script>
 <script src="{{ '/assets/js/heading-groups.js' | relative_url }}"></script>
 <script>

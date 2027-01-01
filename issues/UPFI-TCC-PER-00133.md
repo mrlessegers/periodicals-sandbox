@@ -17,6 +17,7 @@ cover: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/Film%20Com
 link_external: ""
 availability: "No. Physical magazine available at the UPFI Film Archives and Library."
 location: "Teddy Co Periodical Collection Section"
+holdings: [{"key": "tcc", "label": "Teddy Co Film Periodical Collection", "short": "Teddy Co", "source": "Teddy Co Collection", "location": "Teddy Co Periodical Collection Section", "copies": 1}]
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-09-17 (Entry Created; A. Mendizabal)"
 checking: {"state": "yes", "checked": 20, "total": 20, "by": ["A. Mendizabal"], "last": "2026-09-02"}

@@ -17,6 +17,7 @@ cover: "https://mrlessegers.github.io/periodicals-sandbox/objects/web/CFQ_25_5_O
 link_external: "https://archive.org/details/cinefantastique_1970-2002/Cinefantastique%20Vol%2025%20No%205%20%28Oct%201994%29/"
 availability: "Yes"
 location: "Teddy Co Periodical Collection Section"
+holdings: [{"key": "tcc", "label": "Teddy Co Film Periodical Collection", "short": "Teddy Co", "source": "Teddy Co Collection", "location": "Teddy Co Periodical Collection Section", "copies": 1}]
 access_conditions: "Open for research access (on-site basis only) at the UPFI Film Archives & Library."
 indexing_history: "2025-07-18 (Created; A. Mendizabal)"
 checking: {"state": "no", "checked": 0, "total": 35, "by": [], "last": ""}
