@@ -54,19 +54,19 @@ Type a few words and press Enter. Every word you type must appear in the record.
 
 | To find | Type |
 | --- | --- |
-| An exact phrase | `"third cinema"` |
+| An exact phrase | `"film festival"` |
 | Either of two words | `brocka OR bernal` (OR in capitals) |
 | Everything except a word | `horror -hollywood` |
-| Articles written by someone | `author:lumbera` |
+| Articles written by someone | `author:christie` |
 | Articles about a person | `person:brocka` |
-| Articles about a film | `film:himala` |
-| Articles under a FIAF subject | `subject:censorship` |
+| Articles about a film | `film:insiang` |
+| Articles under a FIAF subject | `subject:horror` |
 | A magazine or a newspaper | `magazine:fangoria`, `newspaper:bulletin` |
 | One kind of article | `type:interview` |
-| A year, or a range of years | `year:1985`, `year:1975-1985` |
+| A year, or a range of years | `year:1994`, `year:1975-1985` |
 | Several of these together | `film:insiang OR person:brocka year:1975-1985` |
 
-You can also use `title:`, `abstract:`, `org:` (organisations), `tv:`, `lc:` (Library of Congress subjects) and `heading:` (any heading).
+You can also use `title:`, `abstract:`, `org:` (organisations), `tv:`, `lc:` (Library of Congress subjects) and `heading:` (any heading). `tv:` and `lc:` find nothing yet, because no magazine article has those headings so far.
 
 **Advanced search** under the box builds these for you. **Search tips** repeats this list. Results can be sorted by best match, date, magazine or title. Each search has its own web address, so you can save it or send it to someone.
 

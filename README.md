@@ -516,7 +516,7 @@ The top menu shows Home, Magazines, Clippings, Browse, Indexes (with the six ind
 - **Issue and article pages**: the contents of each issue, with abstracts and headings. Every article has its own page with a citation in Chicago, MLA or APA style, its FIAF headings and any LC subject headings.
 - **Clippings**: the UPFI Newsclippings by Vertical File folder and by newspaper, with a small thumbnail of each. The full scan is for the reading room only.
 - **Browse**: filters for magazine, year, type of article, people, films, subjects and LC subject headings.
-- **Search**: plain words or fielded queries such as `author:"Lumbera"`, `film:Himala`, `subject:censorship`, `year:1985`, with `OR` and `-` (NOT).
+- **Search**: plain words or fielded queries such as `author:christie`, `film:insiang`, `subject:horror`, `year:1994`, with `OR` and `-` (NOT).
 - **Indexes**: A–Z lists of subjects, LC subjects, film personalities, organisations and film titles, with *see* and *see also* references.
 - **Request access**: readers add issues or articles to a request list and send it as one reading-room request. Staff manage requests on the Requests page.
 - **Catalogue** (staff): forms to add or edit magazines, issues, articles and clippings, in batches if needed, and to upload covers and clipping scans.
